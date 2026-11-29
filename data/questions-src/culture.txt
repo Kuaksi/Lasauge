@@ -710,7 +710,6 @@ Need for Speed | 1
 Rampage | 2
 The Angry Birds Movie | 2
 Ratchet & Clank | 1
-Monster Hunter | 1
 Borderlands | 2
 Gran Turismo | 2
 Until Dawn | 1
@@ -2269,7 +2268,7 @@ Hobby Consolas | 1
 GameStar | 1
 Amiga Format | 1
 PC Zone | 1
-Games™ | GamesTM | 1
+Games™ | 1
 Sega Visions | 1
 PSM | 1
 
@@ -2286,7 +2285,7 @@ Software Etc. | 1
 Game Crazy | 1
 CeX | 3
 Micromania | 1
-Toys "R" Us | Toys R Us | 4
+Toys "R" Us | 4
 Best Buy | 6
 Walmart | 4
 Target | 3
@@ -2300,7 +2299,7 @@ HMV | 2
 Gamestation | 1
 Circuit City | 1
 Fnac | 1
-MediaMarkt | Media Markt | 1
+MediaMarkt | 1
 Argos | 1
 
 ## cult-0074 | hard | Name a game known for live-action full-motion video (FMV)
@@ -2308,7 +2307,7 @@ notes: Games built around filmed live-action footage, any era
 Night Trap | 12
 Phantasmagoria | 8
 Her Story | 10
-The 7th Guest | 7th Guest | 8
+The 7th Guest | 8
 Wing Commander III: Heart of the Tiger | Wing Commander III | 4
 Command & Conquer | 3
 Sewer Shark | 3
@@ -2457,3 +2456,668 @@ Max Potion | 1
 Healing salve | 1
 Sitrus Berry | Oran Berry | 1
 Red potion | 1
+
+## cult-0079 | medium | Name a common fan abbreviation for a specific game
+notes: Widely used short forms of individual game titles (e.g. "OoT"); type the abbreviation or the title
+BotW | Breath of the Wild | 12
+OoT | Ocarina of Time | 10
+TotK | Tears of the Kingdom | 8
+SM64 | Super Mario 64 | 6
+MK8 | Mario Kart 8 | 4
+SSBU | Smash Ultimate | 3
+SSBM | Melee | 3
+FF7 | FFVII | 6
+KH2 | Kingdom Hearts 2 | 3
+RDR2 | Red Dead Redemption 2 | 8
+GTA V | GTAV | 8
+CS:GO | 6
+TF2 | Team Fortress 2 | 4
+HL2 | Half-Life 2 | 4
+L4D2 | Left 4 Dead 2 | 3
+MGS | Metal Gear Solid | 3
+DMC | Devil May Cry | 2
+RE4 | Resident Evil 4 | 4
+DS3 | Dark Souls 3 | 3
+ER | Elden Ring | 2
+P5R | Persona 5 Royal | 3
+KOTOR | Knights of the Old Republic | 4
+ME2 | Mass Effect 2 | 2
+DAO | Dragon Age: Origins | 1
+BG3 | Baldur's Gate 3 | 6
+FNV | New Vegas | 3
+ACNH | Animal Crossing: New Horizons | 3
+PvZ | Plants vs. Zombies | 2
+FNAF | Five Nights at Freddy's | 4
+DDLC | Doki Doki Literature Club | 2
+HK | Hollow Knight | 1
+R6S | Rainbow Six Siege | 2
+PUBG | 3
+DBD | Dead by Daylight | 2
+MHW | Monster Hunter World | 2
+SotN | Symphony of the Night | 2
+TTYD | Thousand-Year Door | 2
+SMW | Super Mario World | 1
+DKC | Donkey Kong Country | 1
+TLOU | The Last of Us | 4
+GoW | God of War | 3
+HZD | Horizon Zero Dawn | 1
+GoT | Ghost of Tsushima | 1
+
+## cult-0080 | hard | Name a famous arcade chain or arcade venue
+notes: Arcade chains, game centers or famous arcade venues (current or past)
+Dave & Buster's | 18
+Chuck E. Cheese | Chuck E Cheese's | 14
+Round1 | Round One | 8
+Funspot | 4
+Timezone | 4
+Sega Joypolis | Joypolis | 4
+GiGO | Sega GiGO | 3
+Taito Station | 4
+Namco Funscape | 1
+Sega World | 2
+Barcade | 3
+Main Event | 2
+Tilt | 1
+Golfland | 1
+Galloping Ghost Arcade | 2
+Aladdin's Castle | 2
+GameWorks | 2
+DisneyQuest | 2
+ShowBiz Pizza Place | ShowBiz Pizza | 2
+Peter Piper Pizza | 1
+Twin Galaxies | 2
+Tokyo Leisure Land | 1
+
+## cult-0081 | easy | Name a classic fantasy enemy type found in many games
+notes: Generic monster archetypes (not specific named monsters)
+Slime | 16
+Skeleton | 14
+Goblin | 12
+Dragon | 12
+Orc | 8
+Zombie | 10
+Bat | 5
+Rat | 4
+Spider | 6
+Wolf | 4
+Ghost | 5
+Troll | 4
+Ogre | 3
+Golem | 4
+Mimic | 4
+Wraith | 2
+Lich | 3
+Vampire | 3
+Werewolf | 2
+Harpy | 2
+Imp | 2
+Demon | 3
+Kobold | 1
+Giant | 1
+Elemental | 1
+Basilisk | 1
+Cyclops | 1
+Minotaur | 2
+Wyvern | 2
+Griffin | Gryphon | 1
+Necromancer | 1
+Bandit | 2
+Witch | 1
+Mummy | 1
+Gargoyle | 1
+Hydra | 1
+Banshee | 1
+Ghoul | 1
+
+## cult-0082 | medium | Name a gaming term for a cheap or unsporting tactic
+notes: Slang for tactics other players consider annoying, cheap or unsporting
+Camping | Camper | 16
+Spawn camping | Spawn killing | 10
+Spamming | Spam | 10
+Cheese | Cheesing | 8
+Griefing | 8
+Smurfing | 6
+Teabagging | Teabag | 6
+Kill stealing | KS | 5
+Turtling | 3
+Ganking | 3
+Zerg rush | Zerging | 3
+Kiting | 2
+Noob tubing | Noob tube | 3
+Lag switching | Lag switch | 2
+Boosting | 2
+Win trading | 1
+Corner camping | 1
+Button mashing | 2
+Ninja looting | 1
+Ghosting | Stream sniping | 2
+Rage quitting | 2
+Tower diving | 1
+Bunny hopping | 1
+Dolphin diving | 1
+Drop shotting | 1
+Throwing | 1
+
+## cult-0083 | hard | Name a game that was delisted from digital storefronts
+notes: Games removed from sale on major digital stores (often due to expired licenses), at any point before 2026
+P.T. | 18
+Scott Pilgrim vs. the World: The Game | Scott Pilgrim | 6
+Deadpool | 4
+Transformers: Fall of Cybertron | Fall of Cybertron | 4
+Transformers: War for Cybertron | War for Cybertron | 3
+Spider-Man: Shattered Dimensions | Shattered Dimensions | 3
+The Amazing Spider-Man | 3
+Forza Horizon | 2
+Forza Horizon 2 | 2
+Forza Horizon 3 | 4
+Forza Horizon 4 | 4
+Spec Ops: The Line | 5
+Alan Wake | 3
+Marvel vs. Capcom 3 | 1
+Marvel Ultimate Alliance | 1
+OutRun Online Arcade | 1
+Driveclub | 3
+The Crew | 3
+Afro Samurai | 1
+Final Fight: Double Impact | 1
+Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled | Turtles in Time Re-Shelled | 1
+
+## cult-0084 | medium | Name a game built around sharing player-made levels or creations
+notes: Games whose core feature is creating and sharing user-generated content
+Super Mario Maker | 14
+Super Mario Maker 2 | 8
+LittleBigPlanet | LBP | 12
+Dreams | 6
+Roblox | 10
+Minecraft | 8
+Geometry Dash | 6
+Trackmania | 4
+Levelhead | 1
+Fortnite Creative | UEFN | 4
+Garry's Mod | GMod | 3
+Rec Room | 2
+Project Spark | 1
+Game Builder Garage | 2
+WarioWare: D.I.Y. | 1
+RPG Maker | 3
+Mario Paint | 1
+Spore | 2
+Halo Forge | Forge | 2
+Portal 2 | Perpetual Testing Initiative | 1
+Core | 1
+Bloxels | 1
+Kodu Game Lab | 1
+Trials Evolution | 1
+
+## cult-0085 | easy | Name a common power-up effect in video games
+notes: Generic power-up effects (not specific named items)
+Invincibility | Invincible; Star power | 18
+Speed boost | Speed | 12
+Extra life | 1-Up | 12
+Double damage | Damage boost | 8
+Shield | 8
+Magnet | Coin magnet | 4
+Triple shot | Spread shot | 3
+Flight | Flying | 4
+Giant size | Grow | 4
+Shrink | 2
+Invisibility | 4
+Rapid fire | 3
+Health regeneration | Regen | 3
+Slow motion | Bullet time | 3
+Double jump | 3
+Fireballs | Fire power | 3
+Score multiplier | Double points | 3
+Infinite ammo | 2
+Freeze enemies | Time stop | 2
+Multiball | 1
+Extra time | 1
+Homing missiles | 1
+Laser | 1
+Ghost mode | Intangibility | 1
+Super jump | High jump | 2
+Weapon upgrade | 1
+Bomb | Smart bomb | 1
+
+## cult-0086 | medium | Name a video game accessibility feature or option
+notes: Settings that make games easier to play for more people
+Subtitles | Closed captions | 16
+Colorblind mode | Colorblind filter | 14
+Difficulty options | Easy mode; Story mode | 8
+Button remapping | Control remapping; Remap controls | 10
+Aim assist | Auto-aim | 6
+Text-to-speech | TTS | 3
+High contrast mode | 3
+Screen reader | 3
+Text size | Larger text; UI scaling | 4
+Hold to toggle | Toggle instead of hold | 3
+One-handed mode | 2
+Audio cues | Sound cues | 2
+Visual sound indicators | Sound visualization | 2
+Motion sickness options | FOV slider | 3
+Camera shake toggle | Disable camera shake | 2
+Game speed adjustment | Slow-motion mode | 2
+Puzzle skip | Skip puzzle | 2
+Invincibility mode | God mode; Assist mode | 3
+QTE toggle | Skip quick time events | 1
+Haptic feedback | Controller vibration | 2
+Navigation assistance | Navigation assist | 1
+Copilot | Xbox Copilot | 1
+Sign language | 1
+Dyslexia-friendly font | 1
+Photosensitivity filter | Flash reduction | 2
+
+## cult-0087 | hard | Name a named difficulty setting from a specific game
+notes: Difficulty names beyond plain Easy/Normal/Hard (e.g. Doom's "Ultra-Violence")
+Legendary | 14
+Heroic | 6
+Ultra-Violence | 10
+Nightmare! | 8
+I'm Too Young to Die | 5
+Hurt Me Plenty | 5
+Hey, Not Too Rough | 3
+Ultra-Nightmare | 4
+Veteran | 8
+Recruit | 3
+Hardened | 3
+Grounded | 6
+Crushing | 4
+Survivor | 3
+Dante Must Die | DMD | 4
+Son of Sparda | 2
+Heaven or Hell | 2
+Give Me God of War | 4
+Death March | 4
+Just the Story | 1
+Blood and Broken Bones | 2
+Lunatic | 3
+Maddening | 3
+Insane | 2
+Hell | 1
+Tactician | 2
+
+## cult-0088 | easy | Name a TV series based on a video game
+notes: Live-action or animated TV/streaming series adapted from games, premiered before 2026
+The Last of Us | 20
+Arcane | 16
+Castlevania | 8
+Fallout | 10
+Cyberpunk: Edgerunners | Edgerunners | 8
+Halo | 6
+Twisted Metal | 4
+Pokémon | Pokemon anime | 8
+The Super Mario Bros. Super Show! | 3
+Sonic the Hedgehog (SatAM) | SatAM | 2
+Sonic X | 3
+Sonic Boom | 2
+Sonic Prime | 2
+Knuckles | 2
+Kirby: Right Back at Ya! | Right Back at Ya | 2
+Captain N: The Game Master | Captain N | 2
+The Legend of Zelda (1989) | Legend of Zelda cartoon | 2
+Dota: Dragon's Blood | Dragon's Blood | 2
+Tomb Raider: The Legend of Lara Croft | 1
+Resident Evil (2022) | 1
+Devil May Cry | 2
+Splinter Cell: Deathwatch | 1
+Mega Man | 1
+Street Fighter | 1
+Mortal Kombat: Defenders of the Realm | 1
+Earthworm Jim | 1
+Donkey Kong Country | 1
+Angry Birds Toons | 1
+Persona 4: The Animation | 1
+The Cuphead Show! | 2
+Castlevania: Nocturne | 2
+Resident Evil: Infinite Darkness | 1
+Dragon Age: Absolution | 1
+Pac-Man | 1
+Adventures of Sonic the Hedgehog | 1
+Sonic Underground | 1
+Carmen Sandiego | 1
+
+## cult-0089 | medium | Name a shooter slang term
+notes: Common FPS/TPS community slang for shots, tactics and moves
+Headshot | 16
+No-scope | 12
+Quickscope | 10
+360 no-scope | 8
+Camping | Camper | 8
+Spawn trap | 2
+Prefire | 2
+Wallbang | 3
+Flick | Flick shot | 3
+Peek | Jiggle peek | 3
+Spray | Spray and pray | 4
+Tap | One-tap | 4
+Trickshot | 4
+Collateral | 2
+Ace | 4
+Clutch | 5
+Entry | Entry frag | 2
+Trade | Trade kill | 2
+Eco round | Eco | 2
+Force buy | 1
+Rotate | Rotation | 2
+Flank | Flanking | 3
+Drop shot | 2
+Jump shot | 1
+Hipfire | 2
+ADS | Aim down sights | 2
+Killstreak | 4
+Teabag | 2
+Noob tube | 2
+Rush B | 2
+Frag | 2
+
+## cult-0090 | hard | Name a famous fan-made web series or animation about games
+notes: Unofficial web series, machinima, animations or parodies about games or gamers
+Red vs. Blue | RvB | 18
+SMG4 | Super Mario 64 Bloopers | 10
+Super Mario Bros. Z | 5
+Sonic for Hire | 3
+Arby 'n' the Chief | 3
+Freeman's Mind | 3
+Hey Ash, Whatcha Playin'? | 2
+Battlefield Friends | 4
+Dorkly Bits | 2
+Gmod Idiot Box | 3
+Mega64 | 2
+Sonic Shorts | 1
+Super Mario Logan | SML | 3
+Zelda CD-i YouTube Poops | YouTube Poop; YTP | 3
+Strangerhood | 1
+Pokémon: The Abridged Series | 1
+Legend of Neil | 2
+Pure Pwnage | 2
+The Guild | 2
+
+## cult-0091 | easy | Name a game that blew up thanks to YouTubers or streamers
+notes: Games whose popularity famously exploded through Let's Plays, streams or viral videos
+Five Nights at Freddy's | FNAF | 18
+Among Us | 16
+Fall Guys | 8
+Goat Simulator | 6
+Lethal Company | 8
+Phasmophobia | 6
+Getting Over It with Bennett Foddy | Getting Over It | 6
+Amnesia: The Dark Descent | Amnesia | 4
+Slender: The Eight Pages | Slender | 6
+Happy Wheels | 4
+Undertale | 3
+Poppy Playtime | 4
+Bendy and the Ink Machine | Bendy | 2
+Hello Neighbor | 3
+Baldi's Basics | 3
+Granny | 2
+Doki Doki Literature Club! | DDLC | 2
+Content Warning | 2
+R.E.P.O. | 3
+Only Up! | 3
+Surgeon Simulator | 2
+I Am Bread | 1
+Octodad: Dadliest Catch | Octodad | 1
+Outlast | 2
+Garry's Mod | GMod | 2
+Minecraft | 4
+Vampire Survivors | 2
+Peak | 2
+Schedule I | 2
+Palworld | 2
+Jump King | 1
+Chained Together | 1
+Who's Your Daddy?! | 1
+
+## cult-0092 | medium | Name a popular type of gaming YouTube video format
+notes: Common genres/formats of gaming videos on YouTube
+Let's Play | 18
+Walkthrough | Guide | 10
+Speedrun | 6
+Review | 8
+Retrospective | 4
+Video essay | 4
+Tier list | 6
+Reaction | 4
+Unboxing | 3
+Montage | Frag movie | 4
+Lore video | Lore | 4
+Top 10 | Top 10 list | 5
+Challenge run | 3
+Mod showcase | 2
+Tutorial | 3
+Highlights | Compilation | 3
+Machinima | 2
+Funny moments | 4
+Blind playthrough | 2
+No commentary | 2
+Ranking | 1
+Trailer breakdown | 1
+Iceberg | Iceberg explained | 2
+Fails compilation | Fails | 2
+Podcast | 1
+Livestream VOD | VOD | 1
+
+## cult-0093 | medium | Name a famous Minecraft server, minigame or SMP
+notes: Well-known Minecraft servers, multiplayer minigames or creator SMPs
+Hypixel | 18
+Bedwars | 10
+SkyWars | 6
+Skyblock | 8
+2b2t | 8
+Hermitcraft | 6
+Dream SMP | 8
+Mineplex | 4
+Wynncraft | 2
+The Hive | 3
+CubeCraft | 2
+Minecraft Championship | MCC | 4
+UHC | Ultra Hardcore | 3
+Hunger Games | Survival Games | 3
+Spleef | 3
+Parkour | 2
+Prison | 2
+Factions | 2
+Murder Mystery | 2
+Build Battle | 2
+The Walls | 1
+Manhunt | 2
+Lifesteal SMP | 2
+Origins SMP | 1
+Empires SMP | 1
+Life Series | 3rd Life | 1
+Hide and Seek | 1
+TNT Run | 1
+
+## cult-0094 | hard | Name a fictional video game that appears in a movie or TV show
+notes: Made-up games featured in film or TV (incl. those later made real)
+Fix-It Felix Jr. | 12
+Sugar Rush | 10
+Hero's Duty | 6
+OASIS | 8
+Free City | 6
+Bonestorm | 8
+Roy: A Life Well Lived | Roy | 6
+Space Paranoids | 3
+Global Thermonuclear War | 3
+Starfighter | 2
+Mythic Quest | 4
+Better Than Life | 2
+Striking Vipers | 2
+Slayers | 1
+Demonik | 2
+Bandersnatch | 3
+Blips and Chitz | 1
+Stay Alive | 1
+Jumanji | 2
+Sword Art Online | SAO | 2
+
+## cult-0095 | easy | Name a common NPC role found in RPG towns
+notes: Generic townsperson roles (not named characters)
+Shopkeeper | Merchant; Vendor | 20
+Blacksmith | Smith | 14
+Innkeeper | 10
+Quest giver | 8
+Guard | Town guard | 8
+Healer | Priest | 4
+Mayor | 3
+King | Queen | 4
+Villager | 3
+Bartender | Barkeep | 4
+Farmer | 2
+Fisherman | 2
+Librarian | 1
+Guild master | 3
+Trainer | 2
+Banker | 2
+Stable master | 2
+Fortune teller | 2
+Alchemist | Potion seller | 3
+Enchanter | 1
+Tailor | 1
+Chef | Cook | 1
+Armorer | 2
+Beggar | 1
+Bard | 1
+Child | Kid | 1
+Mysterious stranger | 1
+
+## cult-0096 | medium | Name a website famous for free browser or Flash games
+notes: Web portals that hosted free browser/Flash games (current or past)
+Newgrounds | 16
+Miniclip | 14
+Kongregate | 10
+Armor Games | 8
+Addicting Games | 6
+Coolmath Games | 12
+Y8 | 4
+Poki | 4
+CrazyGames | 3
+Nitrome | 2
+Friv | 4
+Pogo | 3
+Shockwave.com | Shockwave | 2
+MSN Games | 1
+Yahoo! Games | 1
+Kizi | 1
+Agame | 1
+Max Games | 1
+Not Doppler | 1
+Big Fish Games | 1
+Neopets | 2
+Albino Blacksheep | 1
+Itch.io | itch | 2
+Game Jolt | 1
+
+## cult-0097 | medium | Name a website or app for tracking, rating or researching games
+notes: Databases, trackers and tools gamers use to log, compare or look up games (not news sites)
+HowLongToBeat | HLTB | 14
+Backloggd | 8
+Metacritic | 10
+OpenCritic | 5
+GameFAQs | 8
+MobyGames | 4
+IGDB | 2
+PSNProfiles | 4
+TrueAchievements | 3
+Exophase | 2
+SteamDB | 5
+ProtonDB | 3
+PCGamingWiki | 3
+IsThereAnyDeal | 2
+Grouvee | 1
+RAWG | 1
+Completionator | 1
+Steam Charts | 3
+Speedrun.com | 4
+Fandom | Wikia; Fandom wikis | 4
+Nexus Mods | 3
+GG.deals | 1
+Glitchwave | 1
+Infinite Backlog | 1
+
+## cult-0098 | easy | Name a video game franchise that has sold over 100 million copies
+notes: Series with 100M+ lifetime sales as of 2025 (company-reported or widely cited)
+Super Mario | Mario | 22
+Pokémon | 18
+Call of Duty | CoD | 12
+Grand Theft Auto | GTA | 10
+FIFA | EA Sports FC | 6
+Tetris | 6
+Minecraft | 8
+The Sims | 5
+Lego video games | Lego | 3
+Sonic the Hedgehog | Sonic | 5
+Need for Speed | NFS | 3
+Final Fantasy | FF | 4
+Assassin's Creed | 4
+Resident Evil | 4
+Mario Kart | 3
+The Legend of Zelda | Zelda | 4
+Madden NFL | Madden | 2
+NBA 2K | 1
+
+## cult-0099 | hard | Name a genre label coined from a specific game's name
+notes: Genre/subgenre terms derived from a particular game or series (e.g. Roguelike from Rogue)
+Roguelike | Roguelite | 18
+Metroidvania | 16
+Soulslike | 14
+Doom clone | 6
+GTA clone | Grand Theft Auto clone | 3
+Diablo-like | Diablo clone | 4
+Vampire Survivors-like | Survivors-like; Bullet heaven | 4
+Zelda-like | 2
+Musou | Dynasty Warriors-like | 2
+Myst-like | Myst clone | 1
+Elite-like | 1
+Breakout clone | 1
+Pac-Man clone | 1
+Wolfenstein clone | 1
+Zachlike | 1
+Slay the Spire-like | 1
+Balatro-like | 1
+Tetris clone | 1
+Minecraft clone | 2
+Dota-like | DotA clone | 2
+PUBG clone | 1
+Smash clone | Smash-like; Platform fighter | 2
+Mario Kart clone | 1
+Space Invaders clone | 1
+Guitar Hero clone | 1
+Harvest Moon-like | 1
+Dwarf Fortress-like | 1
+
+## cult-0100 | medium | Name a popular gaming community on Reddit
+notes: Gaming subreddits; type the name with or without "r/"
+r/gaming | gaming | 22
+r/pcmasterrace | pcmasterrace | 12
+r/patientgamers | patientgamers | 5
+r/speedrun | speedrun | 3
+r/truegaming | truegaming | 3
+r/gamingcirclejerk | gamingcirclejerk | 3
+r/NintendoSwitch | NintendoSwitch | 5
+r/PS5 | PS5 | 4
+r/xbox | xbox | 3
+r/Games | Games | 5
+r/pcgaming | pcgaming | 5
+r/gamedev | gamedev | 3
+r/indiegaming | indiegaming | 2
+r/leagueoflegends | leagueoflegends | 4
+r/Minecraft | Minecraft | 5
+r/FortNiteBR | FortNiteBR; Fortnite | 3
+r/Eldenring | Eldenring | 3
+r/darksouls | darksouls | 2
+r/skyrim | skyrim | 3
+r/pokemon | pokemon | 4
+r/GlobalOffensive | GlobalOffensive | 2
+r/DotA2 | DotA2 | 2
+r/wow | wow | 2
+r/Overwatch | Overwatch | 2
+r/GirlGamers | GirlGamers | 2
+r/GameDeals | GameDeals | 3
+r/Steam | Steam | 2
+r/retrogaming | retrogaming | 2
+r/tipofmyjoystick | tipofmyjoystick | 2
+r/ShouldIbuythisgame | ShouldIbuythisgame | 1
+r/gamingsuggestions | gamingsuggestions | 1
+r/Nintendo | Nintendo | 2
+r/PlayStation | PlayStation | 1

@@ -3744,7 +3744,7 @@
         "aliases": [
           "Mario Movie"
         ],
-        "seedPopularity": 0.1463
+        "seedPopularity": 0.1475
       },
       {
         "canonical": "Sonic the Hedgehog (2020)",
@@ -3752,209 +3752,204 @@
           "Sonic the Hedgehog",
           "Sonic Movie"
         ],
-        "seedPopularity": 0.0976
+        "seedPopularity": 0.0984
       },
       {
         "canonical": "Sonic the Hedgehog 2",
         "aliases": [
           "Sonic 2"
         ],
-        "seedPopularity": 0.0325
+        "seedPopularity": 0.0328
       },
       {
         "canonical": "Sonic the Hedgehog 3",
         "aliases": [
           "Sonic 3"
         ],
-        "seedPopularity": 0.0325
+        "seedPopularity": 0.0328
       },
       {
         "canonical": "Pokémon Detective Pikachu",
         "aliases": [
           "Detective Pikachu"
         ],
-        "seedPopularity": 0.065
+        "seedPopularity": 0.0656
       },
       {
         "canonical": "A Minecraft Movie",
         "aliases": [
           "Minecraft Movie"
         ],
-        "seedPopularity": 0.065
+        "seedPopularity": 0.0656
       },
       {
         "canonical": "Mortal Kombat (1995)",
         "aliases": [
           "Mortal Kombat"
         ],
-        "seedPopularity": 0.0488
+        "seedPopularity": 0.0492
       },
       {
         "canonical": "Mortal Kombat (2021)",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Resident Evil (2002)",
         "aliases": [
           "Resident Evil"
         ],
-        "seedPopularity": 0.0407
+        "seedPopularity": 0.041
       },
       {
         "canonical": "Lara Croft: Tomb Raider",
         "aliases": [
           "Tomb Raider (2001)"
         ],
-        "seedPopularity": 0.0325
+        "seedPopularity": 0.0328
       },
       {
         "canonical": "Tomb Raider (2018)",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Prince of Persia: The Sands of Time",
         "aliases": [
           "Prince of Persia"
         ],
-        "seedPopularity": 0.0244
+        "seedPopularity": 0.0246
       },
       {
         "canonical": "Warcraft",
         "aliases": [],
-        "seedPopularity": 0.0244
+        "seedPopularity": 0.0246
       },
       {
         "canonical": "Assassin's Creed",
         "aliases": [],
-        "seedPopularity": 0.0244
+        "seedPopularity": 0.0246
       },
       {
         "canonical": "Street Fighter (1994)",
         "aliases": [
           "Street Fighter"
         ],
-        "seedPopularity": 0.0244
+        "seedPopularity": 0.0246
       },
       {
         "canonical": "Uncharted",
         "aliases": [],
-        "seedPopularity": 0.0325
+        "seedPopularity": 0.0328
       },
       {
         "canonical": "Five Nights at Freddy's",
         "aliases": [
           "FNAF movie"
         ],
-        "seedPopularity": 0.0407
+        "seedPopularity": 0.041
       },
       {
         "canonical": "Silent Hill",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Doom",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Hitman",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Max Payne",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Need for Speed",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Rampage",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "The Angry Birds Movie",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Ratchet & Clank",
         "aliases": [],
-        "seedPopularity": 0.0081
-      },
-      {
-        "canonical": "Monster Hunter",
-        "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Borderlands",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Gran Turismo",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Until Dawn",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Super Mario Bros. (1993)",
         "aliases": [],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Double Dragon",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Wing Commander",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Dead or Alive",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "House of the Dead",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Alone in the Dark",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Tekken",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       },
       {
         "canonical": "Pokémon: The First Movie",
         "aliases": [
           "Mewtwo Strikes Back"
         ],
-        "seedPopularity": 0.0163
+        "seedPopularity": 0.0164
       },
       {
         "canonical": "Mortal Kombat Annihilation",
         "aliases": [],
-        "seedPopularity": 0.0081
+        "seedPopularity": 0.0082
       }
     ],
     "notes": "Feature films adapted from games, released in cinemas or streaming before 2026"
@@ -12124,9 +12119,7 @@
       },
       {
         "canonical": "Games™",
-        "aliases": [
-          "GamesTM"
-        ],
+        "aliases": [],
         "seedPopularity": 0.0103
       },
       {
@@ -12209,9 +12202,7 @@
       },
       {
         "canonical": "Toys \"R\" Us",
-        "aliases": [
-          "Toys R Us"
-        ],
+        "aliases": [],
         "seedPopularity": 0.043
       },
       {
@@ -12281,9 +12272,7 @@
       },
       {
         "canonical": "MediaMarkt",
-        "aliases": [
-          "Media Markt"
-        ],
+        "aliases": [],
         "seedPopularity": 0.0108
       },
       {
@@ -12317,9 +12306,7 @@
       },
       {
         "canonical": "The 7th Guest",
-        "aliases": [
-          "7th Guest"
-        ],
+        "aliases": [],
         "seedPopularity": 0.0952
       },
       {
@@ -12873,5 +12860,3924 @@
       }
     ],
     "notes": "Generic cosmetic item types (no gameplay effect)"
+  },
+  {
+    "id": "cult-0077",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a famous meme quote from a gaming press event or executive",
+    "answers": [
+      {
+        "canonical": "It just works",
+        "aliases": [],
+        "seedPopularity": 0.1782
+      },
+      {
+        "canonical": "Don't you guys have phones?",
+        "aliases": [
+          "Do you guys not have phones"
+        ],
+        "seedPopularity": 0.1386
+      },
+      {
+        "canonical": "My body is ready",
+        "aliases": [],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "599 US dollars",
+        "aliases": [
+          "Five hundred ninety-nine US dollars",
+          "$599"
+        ],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "Giant enemy crab",
+        "aliases": [],
+        "seedPopularity": 0.0792
+      },
+      {
+        "canonical": "Riiiidge Racer",
+        "aliases": [
+          "Ridge Racer"
+        ],
+        "seedPopularity": 0.0594
+      },
+      {
+        "canonical": "You're breathtaking",
+        "aliases": [],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "Sixteen times the detail",
+        "aliases": [
+          "16 times the detail"
+        ],
+        "seedPopularity": 0.0495
+      },
+      {
+        "canonical": "Please understand",
+        "aliases": [],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Directly to you",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "You think you do, but you don't",
+        "aliases": [],
+        "seedPopularity": 0.0396
+      },
+      {
+        "canonical": "Sense of pride and accomplishment",
+        "aliases": [
+          "Pride and accomplishment"
+        ],
+        "seedPopularity": 0.0594
+      },
+      {
+        "canonical": "It's called Xbox 360",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Massive damage",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Jump in",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      }
+    ],
+    "notes": "Memorable lines said publicly by industry figures at showcases, interviews or online"
+  },
+  {
+    "id": "cult-0078",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name an item that restores health in a video game",
+    "answers": [
+      {
+        "canonical": "Health potion",
+        "aliases": [
+          "Potion"
+        ],
+        "seedPopularity": 0.1765
+      },
+      {
+        "canonical": "Medkit",
+        "aliases": [
+          "First aid kit",
+          "Health pack"
+        ],
+        "seedPopularity": 0.1373
+      },
+      {
+        "canonical": "Heart",
+        "aliases": [
+          "Hearts"
+        ],
+        "seedPopularity": 0.0784
+      },
+      {
+        "canonical": "Estus Flask",
+        "aliases": [
+          "Estus"
+        ],
+        "seedPopularity": 0.0588
+      },
+      {
+        "canonical": "Green Herb",
+        "aliases": [
+          "Herb",
+          "Red Herb"
+        ],
+        "seedPopularity": 0.0588
+      },
+      {
+        "canonical": "Stimpak",
+        "aliases": [],
+        "seedPopularity": 0.049
+      },
+      {
+        "canonical": "Food",
+        "aliases": [],
+        "seedPopularity": 0.0392
+      },
+      {
+        "canonical": "Chicken",
+        "aliases": [
+          "Wall chicken",
+          "Wall meat"
+        ],
+        "seedPopularity": 0.0392
+      },
+      {
+        "canonical": "Elixir",
+        "aliases": [],
+        "seedPopularity": 0.0294
+      },
+      {
+        "canonical": "Hi-Potion",
+        "aliases": [],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Bandage",
+        "aliases": [
+          "Bandages"
+        ],
+        "seedPopularity": 0.0392
+      },
+      {
+        "canonical": "Fairy",
+        "aliases": [],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Super Mushroom",
+        "aliases": [
+          "Mushroom"
+        ],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Ration",
+        "aliases": [],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Painkillers",
+        "aliases": [],
+        "seedPopularity": 0.0294
+      },
+      {
+        "canonical": "Medi-gel",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Blood Vial",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Healing Gourd",
+        "aliases": [
+          "Gourd"
+        ],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Flask of Crimson Tears",
+        "aliases": [
+          "Crimson Flask"
+        ],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Senzu Bean",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Bacta",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Med pen",
+        "aliases": [
+          "Syringe"
+        ],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Pizza",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Apple",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Soda",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Golden apple",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Phoenix Down",
+        "aliases": [],
+        "seedPopularity": 0.0196
+      },
+      {
+        "canonical": "Bread",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Max Potion",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Healing salve",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Sitrus Berry",
+        "aliases": [
+          "Oran Berry"
+        ],
+        "seedPopularity": 0.0098
+      },
+      {
+        "canonical": "Red potion",
+        "aliases": [],
+        "seedPopularity": 0.0098
+      }
+    ],
+    "notes": "Healing items from any game (generic or game-specific names)"
+  },
+  {
+    "id": "cult-0079",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a common fan abbreviation for a specific game",
+    "answers": [
+      {
+        "canonical": "BotW",
+        "aliases": [
+          "Breath of the Wild"
+        ],
+        "seedPopularity": 0.0764
+      },
+      {
+        "canonical": "OoT",
+        "aliases": [
+          "Ocarina of Time"
+        ],
+        "seedPopularity": 0.0637
+      },
+      {
+        "canonical": "TotK",
+        "aliases": [
+          "Tears of the Kingdom"
+        ],
+        "seedPopularity": 0.051
+      },
+      {
+        "canonical": "SM64",
+        "aliases": [
+          "Super Mario 64"
+        ],
+        "seedPopularity": 0.0382
+      },
+      {
+        "canonical": "MK8",
+        "aliases": [
+          "Mario Kart 8"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "SSBU",
+        "aliases": [
+          "Smash Ultimate"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "SSBM",
+        "aliases": [
+          "Melee"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "FF7",
+        "aliases": [
+          "FFVII"
+        ],
+        "seedPopularity": 0.0382
+      },
+      {
+        "canonical": "KH2",
+        "aliases": [
+          "Kingdom Hearts 2"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "RDR2",
+        "aliases": [
+          "Red Dead Redemption 2"
+        ],
+        "seedPopularity": 0.051
+      },
+      {
+        "canonical": "GTA V",
+        "aliases": [
+          "GTAV"
+        ],
+        "seedPopularity": 0.051
+      },
+      {
+        "canonical": "CS:GO",
+        "aliases": [],
+        "seedPopularity": 0.0382
+      },
+      {
+        "canonical": "TF2",
+        "aliases": [
+          "Team Fortress 2"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "HL2",
+        "aliases": [
+          "Half-Life 2"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "L4D2",
+        "aliases": [
+          "Left 4 Dead 2"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "MGS",
+        "aliases": [
+          "Metal Gear Solid"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "DMC",
+        "aliases": [
+          "Devil May Cry"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "RE4",
+        "aliases": [
+          "Resident Evil 4"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "DS3",
+        "aliases": [
+          "Dark Souls 3"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "ER",
+        "aliases": [
+          "Elden Ring"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "P5R",
+        "aliases": [
+          "Persona 5 Royal"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "KOTOR",
+        "aliases": [
+          "Knights of the Old Republic"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "ME2",
+        "aliases": [
+          "Mass Effect 2"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "DAO",
+        "aliases": [
+          "Dragon Age: Origins"
+        ],
+        "seedPopularity": 0.0064
+      },
+      {
+        "canonical": "BG3",
+        "aliases": [
+          "Baldur's Gate 3"
+        ],
+        "seedPopularity": 0.0382
+      },
+      {
+        "canonical": "FNV",
+        "aliases": [
+          "New Vegas"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "ACNH",
+        "aliases": [
+          "Animal Crossing: New Horizons"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "PvZ",
+        "aliases": [
+          "Plants vs. Zombies"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "FNAF",
+        "aliases": [
+          "Five Nights at Freddy's"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "DDLC",
+        "aliases": [
+          "Doki Doki Literature Club"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "HK",
+        "aliases": [
+          "Hollow Knight"
+        ],
+        "seedPopularity": 0.0064
+      },
+      {
+        "canonical": "R6S",
+        "aliases": [
+          "Rainbow Six Siege"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "PUBG",
+        "aliases": [],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "DBD",
+        "aliases": [
+          "Dead by Daylight"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "MHW",
+        "aliases": [
+          "Monster Hunter World"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "SotN",
+        "aliases": [
+          "Symphony of the Night"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "TTYD",
+        "aliases": [
+          "Thousand-Year Door"
+        ],
+        "seedPopularity": 0.0127
+      },
+      {
+        "canonical": "SMW",
+        "aliases": [
+          "Super Mario World"
+        ],
+        "seedPopularity": 0.0064
+      },
+      {
+        "canonical": "DKC",
+        "aliases": [
+          "Donkey Kong Country"
+        ],
+        "seedPopularity": 0.0064
+      },
+      {
+        "canonical": "TLOU",
+        "aliases": [
+          "The Last of Us"
+        ],
+        "seedPopularity": 0.0255
+      },
+      {
+        "canonical": "GoW",
+        "aliases": [
+          "God of War"
+        ],
+        "seedPopularity": 0.0191
+      },
+      {
+        "canonical": "HZD",
+        "aliases": [
+          "Horizon Zero Dawn"
+        ],
+        "seedPopularity": 0.0064
+      },
+      {
+        "canonical": "GoT",
+        "aliases": [
+          "Ghost of Tsushima"
+        ],
+        "seedPopularity": 0.0064
+      }
+    ],
+    "notes": "Widely used short forms of individual game titles (e.g. \"OoT\"); type the abbreviation or the title"
+  },
+  {
+    "id": "cult-0080",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a famous arcade chain or arcade venue",
+    "answers": [
+      {
+        "canonical": "Dave & Buster's",
+        "aliases": [],
+        "seedPopularity": 0.2169
+      },
+      {
+        "canonical": "Chuck E. Cheese",
+        "aliases": [
+          "Chuck E Cheese's"
+        ],
+        "seedPopularity": 0.1687
+      },
+      {
+        "canonical": "Round1",
+        "aliases": [
+          "Round One"
+        ],
+        "seedPopularity": 0.0964
+      },
+      {
+        "canonical": "Funspot",
+        "aliases": [],
+        "seedPopularity": 0.0482
+      },
+      {
+        "canonical": "Timezone",
+        "aliases": [],
+        "seedPopularity": 0.0482
+      },
+      {
+        "canonical": "Sega Joypolis",
+        "aliases": [
+          "Joypolis"
+        ],
+        "seedPopularity": 0.0482
+      },
+      {
+        "canonical": "GiGO",
+        "aliases": [
+          "Sega GiGO"
+        ],
+        "seedPopularity": 0.0361
+      },
+      {
+        "canonical": "Taito Station",
+        "aliases": [],
+        "seedPopularity": 0.0482
+      },
+      {
+        "canonical": "Namco Funscape",
+        "aliases": [],
+        "seedPopularity": 0.012
+      },
+      {
+        "canonical": "Sega World",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "Barcade",
+        "aliases": [],
+        "seedPopularity": 0.0361
+      },
+      {
+        "canonical": "Main Event",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "Tilt",
+        "aliases": [],
+        "seedPopularity": 0.012
+      },
+      {
+        "canonical": "Golfland",
+        "aliases": [],
+        "seedPopularity": 0.012
+      },
+      {
+        "canonical": "Galloping Ghost Arcade",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "Aladdin's Castle",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "GameWorks",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "DisneyQuest",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "ShowBiz Pizza Place",
+        "aliases": [
+          "ShowBiz Pizza"
+        ],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "Peter Piper Pizza",
+        "aliases": [],
+        "seedPopularity": 0.012
+      },
+      {
+        "canonical": "Twin Galaxies",
+        "aliases": [],
+        "seedPopularity": 0.0241
+      },
+      {
+        "canonical": "Tokyo Leisure Land",
+        "aliases": [],
+        "seedPopularity": 0.012
+      }
+    ],
+    "notes": "Arcade chains, game centers or famous arcade venues (current or past)"
+  },
+  {
+    "id": "cult-0081",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a classic fantasy enemy type found in many games",
+    "answers": [
+      {
+        "canonical": "Slime",
+        "aliases": [],
+        "seedPopularity": 0.1088
+      },
+      {
+        "canonical": "Skeleton",
+        "aliases": [],
+        "seedPopularity": 0.0952
+      },
+      {
+        "canonical": "Goblin",
+        "aliases": [],
+        "seedPopularity": 0.0816
+      },
+      {
+        "canonical": "Dragon",
+        "aliases": [],
+        "seedPopularity": 0.0816
+      },
+      {
+        "canonical": "Orc",
+        "aliases": [],
+        "seedPopularity": 0.0544
+      },
+      {
+        "canonical": "Zombie",
+        "aliases": [],
+        "seedPopularity": 0.068
+      },
+      {
+        "canonical": "Bat",
+        "aliases": [],
+        "seedPopularity": 0.034
+      },
+      {
+        "canonical": "Rat",
+        "aliases": [],
+        "seedPopularity": 0.0272
+      },
+      {
+        "canonical": "Spider",
+        "aliases": [],
+        "seedPopularity": 0.0408
+      },
+      {
+        "canonical": "Wolf",
+        "aliases": [],
+        "seedPopularity": 0.0272
+      },
+      {
+        "canonical": "Ghost",
+        "aliases": [],
+        "seedPopularity": 0.034
+      },
+      {
+        "canonical": "Troll",
+        "aliases": [],
+        "seedPopularity": 0.0272
+      },
+      {
+        "canonical": "Ogre",
+        "aliases": [],
+        "seedPopularity": 0.0204
+      },
+      {
+        "canonical": "Golem",
+        "aliases": [],
+        "seedPopularity": 0.0272
+      },
+      {
+        "canonical": "Mimic",
+        "aliases": [],
+        "seedPopularity": 0.0272
+      },
+      {
+        "canonical": "Wraith",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Lich",
+        "aliases": [],
+        "seedPopularity": 0.0204
+      },
+      {
+        "canonical": "Vampire",
+        "aliases": [],
+        "seedPopularity": 0.0204
+      },
+      {
+        "canonical": "Werewolf",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Harpy",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Imp",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Demon",
+        "aliases": [],
+        "seedPopularity": 0.0204
+      },
+      {
+        "canonical": "Kobold",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Giant",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Elemental",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Basilisk",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Cyclops",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Minotaur",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Wyvern",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Griffin",
+        "aliases": [
+          "Gryphon"
+        ],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Necromancer",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Bandit",
+        "aliases": [],
+        "seedPopularity": 0.0136
+      },
+      {
+        "canonical": "Witch",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Mummy",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Gargoyle",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Hydra",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Banshee",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      },
+      {
+        "canonical": "Ghoul",
+        "aliases": [],
+        "seedPopularity": 0.0068
+      }
+    ],
+    "notes": "Generic monster archetypes (not specific named monsters)"
+  },
+  {
+    "id": "cult-0082",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a gaming term for a cheap or unsporting tactic",
+    "answers": [
+      {
+        "canonical": "Camping",
+        "aliases": [
+          "Camper"
+        ],
+        "seedPopularity": 0.1584
+      },
+      {
+        "canonical": "Spawn camping",
+        "aliases": [
+          "Spawn killing"
+        ],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "Spamming",
+        "aliases": [
+          "Spam"
+        ],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "Cheese",
+        "aliases": [
+          "Cheesing"
+        ],
+        "seedPopularity": 0.0792
+      },
+      {
+        "canonical": "Griefing",
+        "aliases": [],
+        "seedPopularity": 0.0792
+      },
+      {
+        "canonical": "Smurfing",
+        "aliases": [],
+        "seedPopularity": 0.0594
+      },
+      {
+        "canonical": "Teabagging",
+        "aliases": [
+          "Teabag"
+        ],
+        "seedPopularity": 0.0594
+      },
+      {
+        "canonical": "Kill stealing",
+        "aliases": [
+          "KS"
+        ],
+        "seedPopularity": 0.0495
+      },
+      {
+        "canonical": "Turtling",
+        "aliases": [],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Ganking",
+        "aliases": [],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Zerg rush",
+        "aliases": [
+          "Zerging"
+        ],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Kiting",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Noob tubing",
+        "aliases": [
+          "Noob tube"
+        ],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Lag switching",
+        "aliases": [
+          "Lag switch"
+        ],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Boosting",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Win trading",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Corner camping",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Button mashing",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Ninja looting",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Ghosting",
+        "aliases": [
+          "Stream sniping"
+        ],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Rage quitting",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Tower diving",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Bunny hopping",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Dolphin diving",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Drop shotting",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Throwing",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      }
+    ],
+    "notes": "Slang for tactics other players consider annoying, cheap or unsporting"
+  },
+  {
+    "id": "cult-0083",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a game that was delisted from digital storefronts",
+    "answers": [
+      {
+        "canonical": "P.T.",
+        "aliases": [],
+        "seedPopularity": 0.2466
+      },
+      {
+        "canonical": "Scott Pilgrim vs. the World: The Game",
+        "aliases": [
+          "Scott Pilgrim"
+        ],
+        "seedPopularity": 0.0822
+      },
+      {
+        "canonical": "Deadpool",
+        "aliases": [],
+        "seedPopularity": 0.0548
+      },
+      {
+        "canonical": "Transformers: Fall of Cybertron",
+        "aliases": [
+          "Fall of Cybertron"
+        ],
+        "seedPopularity": 0.0548
+      },
+      {
+        "canonical": "Transformers: War for Cybertron",
+        "aliases": [
+          "War for Cybertron"
+        ],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "Spider-Man: Shattered Dimensions",
+        "aliases": [
+          "Shattered Dimensions"
+        ],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "The Amazing Spider-Man",
+        "aliases": [],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "Forza Horizon",
+        "aliases": [],
+        "seedPopularity": 0.0274
+      },
+      {
+        "canonical": "Forza Horizon 2",
+        "aliases": [],
+        "seedPopularity": 0.0274
+      },
+      {
+        "canonical": "Forza Horizon 3",
+        "aliases": [],
+        "seedPopularity": 0.0548
+      },
+      {
+        "canonical": "Forza Horizon 4",
+        "aliases": [],
+        "seedPopularity": 0.0548
+      },
+      {
+        "canonical": "Spec Ops: The Line",
+        "aliases": [],
+        "seedPopularity": 0.0685
+      },
+      {
+        "canonical": "Alan Wake",
+        "aliases": [],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "Marvel vs. Capcom 3",
+        "aliases": [],
+        "seedPopularity": 0.0137
+      },
+      {
+        "canonical": "Marvel Ultimate Alliance",
+        "aliases": [],
+        "seedPopularity": 0.0137
+      },
+      {
+        "canonical": "OutRun Online Arcade",
+        "aliases": [],
+        "seedPopularity": 0.0137
+      },
+      {
+        "canonical": "Driveclub",
+        "aliases": [],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "The Crew",
+        "aliases": [],
+        "seedPopularity": 0.0411
+      },
+      {
+        "canonical": "Afro Samurai",
+        "aliases": [],
+        "seedPopularity": 0.0137
+      },
+      {
+        "canonical": "Final Fight: Double Impact",
+        "aliases": [],
+        "seedPopularity": 0.0137
+      },
+      {
+        "canonical": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+        "aliases": [
+          "Turtles in Time Re-Shelled"
+        ],
+        "seedPopularity": 0.0137
+      }
+    ],
+    "notes": "Games removed from sale on major digital stores (often due to expired licenses), at any point before 2026"
+  },
+  {
+    "id": "cult-0084",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a game built around sharing player-made levels or creations",
+    "answers": [
+      {
+        "canonical": "Super Mario Maker",
+        "aliases": [],
+        "seedPopularity": 0.1474
+      },
+      {
+        "canonical": "Super Mario Maker 2",
+        "aliases": [],
+        "seedPopularity": 0.0842
+      },
+      {
+        "canonical": "LittleBigPlanet",
+        "aliases": [
+          "LBP"
+        ],
+        "seedPopularity": 0.1263
+      },
+      {
+        "canonical": "Dreams",
+        "aliases": [],
+        "seedPopularity": 0.0632
+      },
+      {
+        "canonical": "Roblox",
+        "aliases": [],
+        "seedPopularity": 0.1053
+      },
+      {
+        "canonical": "Minecraft",
+        "aliases": [],
+        "seedPopularity": 0.0842
+      },
+      {
+        "canonical": "Geometry Dash",
+        "aliases": [],
+        "seedPopularity": 0.0632
+      },
+      {
+        "canonical": "Trackmania",
+        "aliases": [],
+        "seedPopularity": 0.0421
+      },
+      {
+        "canonical": "Levelhead",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Fortnite Creative",
+        "aliases": [
+          "UEFN"
+        ],
+        "seedPopularity": 0.0421
+      },
+      {
+        "canonical": "Garry's Mod",
+        "aliases": [
+          "GMod"
+        ],
+        "seedPopularity": 0.0316
+      },
+      {
+        "canonical": "Rec Room",
+        "aliases": [],
+        "seedPopularity": 0.0211
+      },
+      {
+        "canonical": "Project Spark",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Game Builder Garage",
+        "aliases": [],
+        "seedPopularity": 0.0211
+      },
+      {
+        "canonical": "WarioWare: D.I.Y.",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "RPG Maker",
+        "aliases": [],
+        "seedPopularity": 0.0316
+      },
+      {
+        "canonical": "Mario Paint",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Spore",
+        "aliases": [],
+        "seedPopularity": 0.0211
+      },
+      {
+        "canonical": "Halo Forge",
+        "aliases": [
+          "Forge"
+        ],
+        "seedPopularity": 0.0211
+      },
+      {
+        "canonical": "Portal 2",
+        "aliases": [
+          "Perpetual Testing Initiative"
+        ],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Core",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Bloxels",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Kodu Game Lab",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      },
+      {
+        "canonical": "Trials Evolution",
+        "aliases": [],
+        "seedPopularity": 0.0105
+      }
+    ],
+    "notes": "Games whose core feature is creating and sharing user-generated content"
+  },
+  {
+    "id": "cult-0085",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a common power-up effect in video games",
+    "answers": [
+      {
+        "canonical": "Invincibility",
+        "aliases": [
+          "Invincible",
+          "Star power"
+        ],
+        "seedPopularity": 0.1636
+      },
+      {
+        "canonical": "Speed boost",
+        "aliases": [
+          "Speed"
+        ],
+        "seedPopularity": 0.1091
+      },
+      {
+        "canonical": "Extra life",
+        "aliases": [
+          "1-Up"
+        ],
+        "seedPopularity": 0.1091
+      },
+      {
+        "canonical": "Double damage",
+        "aliases": [
+          "Damage boost"
+        ],
+        "seedPopularity": 0.0727
+      },
+      {
+        "canonical": "Shield",
+        "aliases": [],
+        "seedPopularity": 0.0727
+      },
+      {
+        "canonical": "Magnet",
+        "aliases": [
+          "Coin magnet"
+        ],
+        "seedPopularity": 0.0364
+      },
+      {
+        "canonical": "Triple shot",
+        "aliases": [
+          "Spread shot"
+        ],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Flight",
+        "aliases": [
+          "Flying"
+        ],
+        "seedPopularity": 0.0364
+      },
+      {
+        "canonical": "Giant size",
+        "aliases": [
+          "Grow"
+        ],
+        "seedPopularity": 0.0364
+      },
+      {
+        "canonical": "Shrink",
+        "aliases": [],
+        "seedPopularity": 0.0182
+      },
+      {
+        "canonical": "Invisibility",
+        "aliases": [],
+        "seedPopularity": 0.0364
+      },
+      {
+        "canonical": "Rapid fire",
+        "aliases": [],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Health regeneration",
+        "aliases": [
+          "Regen"
+        ],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Slow motion",
+        "aliases": [
+          "Bullet time"
+        ],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Double jump",
+        "aliases": [],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Fireballs",
+        "aliases": [
+          "Fire power"
+        ],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Score multiplier",
+        "aliases": [
+          "Double points"
+        ],
+        "seedPopularity": 0.0273
+      },
+      {
+        "canonical": "Infinite ammo",
+        "aliases": [],
+        "seedPopularity": 0.0182
+      },
+      {
+        "canonical": "Freeze enemies",
+        "aliases": [
+          "Time stop"
+        ],
+        "seedPopularity": 0.0182
+      },
+      {
+        "canonical": "Multiball",
+        "aliases": [],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Extra time",
+        "aliases": [],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Homing missiles",
+        "aliases": [],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Laser",
+        "aliases": [],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Ghost mode",
+        "aliases": [
+          "Intangibility"
+        ],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Super jump",
+        "aliases": [
+          "High jump"
+        ],
+        "seedPopularity": 0.0182
+      },
+      {
+        "canonical": "Weapon upgrade",
+        "aliases": [],
+        "seedPopularity": 0.0091
+      },
+      {
+        "canonical": "Bomb",
+        "aliases": [
+          "Smart bomb"
+        ],
+        "seedPopularity": 0.0091
+      }
+    ],
+    "notes": "Generic power-up effects (not specific named items)"
+  },
+  {
+    "id": "cult-0086",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a video game accessibility feature or option",
+    "answers": [
+      {
+        "canonical": "Subtitles",
+        "aliases": [
+          "Closed captions"
+        ],
+        "seedPopularity": 0.1649
+      },
+      {
+        "canonical": "Colorblind mode",
+        "aliases": [
+          "Colorblind filter"
+        ],
+        "seedPopularity": 0.1443
+      },
+      {
+        "canonical": "Difficulty options",
+        "aliases": [
+          "Easy mode",
+          "Story mode"
+        ],
+        "seedPopularity": 0.0825
+      },
+      {
+        "canonical": "Button remapping",
+        "aliases": [
+          "Control remapping",
+          "Remap controls"
+        ],
+        "seedPopularity": 0.1031
+      },
+      {
+        "canonical": "Aim assist",
+        "aliases": [
+          "Auto-aim"
+        ],
+        "seedPopularity": 0.0619
+      },
+      {
+        "canonical": "Text-to-speech",
+        "aliases": [
+          "TTS"
+        ],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "High contrast mode",
+        "aliases": [],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "Screen reader",
+        "aliases": [],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "Text size",
+        "aliases": [
+          "Larger text",
+          "UI scaling"
+        ],
+        "seedPopularity": 0.0412
+      },
+      {
+        "canonical": "Hold to toggle",
+        "aliases": [
+          "Toggle instead of hold"
+        ],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "One-handed mode",
+        "aliases": [],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Audio cues",
+        "aliases": [
+          "Sound cues"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Visual sound indicators",
+        "aliases": [
+          "Sound visualization"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Motion sickness options",
+        "aliases": [
+          "FOV slider"
+        ],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "Camera shake toggle",
+        "aliases": [
+          "Disable camera shake"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Game speed adjustment",
+        "aliases": [
+          "Slow-motion mode"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Puzzle skip",
+        "aliases": [
+          "Skip puzzle"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Invincibility mode",
+        "aliases": [
+          "God mode",
+          "Assist mode"
+        ],
+        "seedPopularity": 0.0309
+      },
+      {
+        "canonical": "QTE toggle",
+        "aliases": [
+          "Skip quick time events"
+        ],
+        "seedPopularity": 0.0103
+      },
+      {
+        "canonical": "Haptic feedback",
+        "aliases": [
+          "Controller vibration"
+        ],
+        "seedPopularity": 0.0206
+      },
+      {
+        "canonical": "Navigation assistance",
+        "aliases": [
+          "Navigation assist"
+        ],
+        "seedPopularity": 0.0103
+      },
+      {
+        "canonical": "Copilot",
+        "aliases": [
+          "Xbox Copilot"
+        ],
+        "seedPopularity": 0.0103
+      },
+      {
+        "canonical": "Sign language",
+        "aliases": [],
+        "seedPopularity": 0.0103
+      },
+      {
+        "canonical": "Dyslexia-friendly font",
+        "aliases": [],
+        "seedPopularity": 0.0103
+      },
+      {
+        "canonical": "Photosensitivity filter",
+        "aliases": [
+          "Flash reduction"
+        ],
+        "seedPopularity": 0.0206
+      }
+    ],
+    "notes": "Settings that make games easier to play for more people"
+  },
+  {
+    "id": "cult-0087",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a named difficulty setting from a specific game",
+    "answers": [
+      {
+        "canonical": "Legendary",
+        "aliases": [],
+        "seedPopularity": 0.125
+      },
+      {
+        "canonical": "Heroic",
+        "aliases": [],
+        "seedPopularity": 0.0536
+      },
+      {
+        "canonical": "Ultra-Violence",
+        "aliases": [],
+        "seedPopularity": 0.0893
+      },
+      {
+        "canonical": "Nightmare!",
+        "aliases": [],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "I'm Too Young to Die",
+        "aliases": [],
+        "seedPopularity": 0.0446
+      },
+      {
+        "canonical": "Hurt Me Plenty",
+        "aliases": [],
+        "seedPopularity": 0.0446
+      },
+      {
+        "canonical": "Hey, Not Too Rough",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Ultra-Nightmare",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Veteran",
+        "aliases": [],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "Recruit",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Hardened",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Grounded",
+        "aliases": [],
+        "seedPopularity": 0.0536
+      },
+      {
+        "canonical": "Crushing",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Survivor",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Dante Must Die",
+        "aliases": [
+          "DMD"
+        ],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Son of Sparda",
+        "aliases": [],
+        "seedPopularity": 0.0179
+      },
+      {
+        "canonical": "Heaven or Hell",
+        "aliases": [],
+        "seedPopularity": 0.0179
+      },
+      {
+        "canonical": "Give Me God of War",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Death March",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Just the Story",
+        "aliases": [],
+        "seedPopularity": 0.0089
+      },
+      {
+        "canonical": "Blood and Broken Bones",
+        "aliases": [],
+        "seedPopularity": 0.0179
+      },
+      {
+        "canonical": "Lunatic",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Maddening",
+        "aliases": [],
+        "seedPopularity": 0.0268
+      },
+      {
+        "canonical": "Insane",
+        "aliases": [],
+        "seedPopularity": 0.0179
+      },
+      {
+        "canonical": "Hell",
+        "aliases": [],
+        "seedPopularity": 0.0089
+      },
+      {
+        "canonical": "Tactician",
+        "aliases": [],
+        "seedPopularity": 0.0179
+      }
+    ],
+    "notes": "Difficulty names beyond plain Easy/Normal/Hard (e.g. Doom's \"Ultra-Violence\")"
+  },
+  {
+    "id": "cult-0088",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a TV series based on a video game",
+    "answers": [
+      {
+        "canonical": "The Last of Us",
+        "aliases": [],
+        "seedPopularity": 0.1613
+      },
+      {
+        "canonical": "Arcane",
+        "aliases": [],
+        "seedPopularity": 0.129
+      },
+      {
+        "canonical": "Castlevania",
+        "aliases": [],
+        "seedPopularity": 0.0645
+      },
+      {
+        "canonical": "Fallout",
+        "aliases": [],
+        "seedPopularity": 0.0806
+      },
+      {
+        "canonical": "Cyberpunk: Edgerunners",
+        "aliases": [
+          "Edgerunners"
+        ],
+        "seedPopularity": 0.0645
+      },
+      {
+        "canonical": "Halo",
+        "aliases": [],
+        "seedPopularity": 0.0484
+      },
+      {
+        "canonical": "Twisted Metal",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "Pokémon",
+        "aliases": [
+          "Pokemon anime"
+        ],
+        "seedPopularity": 0.0645
+      },
+      {
+        "canonical": "The Super Mario Bros. Super Show!",
+        "aliases": [],
+        "seedPopularity": 0.0242
+      },
+      {
+        "canonical": "Sonic the Hedgehog (SatAM)",
+        "aliases": [
+          "SatAM"
+        ],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Sonic X",
+        "aliases": [],
+        "seedPopularity": 0.0242
+      },
+      {
+        "canonical": "Sonic Boom",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Sonic Prime",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Knuckles",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Kirby: Right Back at Ya!",
+        "aliases": [
+          "Right Back at Ya"
+        ],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Captain N: The Game Master",
+        "aliases": [
+          "Captain N"
+        ],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "The Legend of Zelda (1989)",
+        "aliases": [
+          "Legend of Zelda cartoon"
+        ],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Dota: Dragon's Blood",
+        "aliases": [
+          "Dragon's Blood"
+        ],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Tomb Raider: The Legend of Lara Croft",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Resident Evil (2022)",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Devil May Cry",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Splinter Cell: Deathwatch",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Mega Man",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Street Fighter",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Mortal Kombat: Defenders of the Realm",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Earthworm Jim",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Donkey Kong Country",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Angry Birds Toons",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Persona 4: The Animation",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "The Cuphead Show!",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Castlevania: Nocturne",
+        "aliases": [],
+        "seedPopularity": 0.0161
+      },
+      {
+        "canonical": "Resident Evil: Infinite Darkness",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Dragon Age: Absolution",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Pac-Man",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Adventures of Sonic the Hedgehog",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Sonic Underground",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "Carmen Sandiego",
+        "aliases": [],
+        "seedPopularity": 0.0081
+      }
+    ],
+    "notes": "Live-action or animated TV/streaming series adapted from games, premiered before 2026"
+  },
+  {
+    "id": "cult-0089",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a shooter slang term",
+    "answers": [
+      {
+        "canonical": "Headshot",
+        "aliases": [],
+        "seedPopularity": 0.1322
+      },
+      {
+        "canonical": "No-scope",
+        "aliases": [],
+        "seedPopularity": 0.0992
+      },
+      {
+        "canonical": "Quickscope",
+        "aliases": [],
+        "seedPopularity": 0.0826
+      },
+      {
+        "canonical": "360 no-scope",
+        "aliases": [],
+        "seedPopularity": 0.0661
+      },
+      {
+        "canonical": "Camping",
+        "aliases": [
+          "Camper"
+        ],
+        "seedPopularity": 0.0661
+      },
+      {
+        "canonical": "Spawn trap",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Prefire",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Wallbang",
+        "aliases": [],
+        "seedPopularity": 0.0248
+      },
+      {
+        "canonical": "Flick",
+        "aliases": [
+          "Flick shot"
+        ],
+        "seedPopularity": 0.0248
+      },
+      {
+        "canonical": "Peek",
+        "aliases": [
+          "Jiggle peek"
+        ],
+        "seedPopularity": 0.0248
+      },
+      {
+        "canonical": "Spray",
+        "aliases": [
+          "Spray and pray"
+        ],
+        "seedPopularity": 0.0331
+      },
+      {
+        "canonical": "Tap",
+        "aliases": [
+          "One-tap"
+        ],
+        "seedPopularity": 0.0331
+      },
+      {
+        "canonical": "Trickshot",
+        "aliases": [],
+        "seedPopularity": 0.0331
+      },
+      {
+        "canonical": "Collateral",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Ace",
+        "aliases": [],
+        "seedPopularity": 0.0331
+      },
+      {
+        "canonical": "Clutch",
+        "aliases": [],
+        "seedPopularity": 0.0413
+      },
+      {
+        "canonical": "Entry",
+        "aliases": [
+          "Entry frag"
+        ],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Trade",
+        "aliases": [
+          "Trade kill"
+        ],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Eco round",
+        "aliases": [
+          "Eco"
+        ],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Force buy",
+        "aliases": [],
+        "seedPopularity": 0.0083
+      },
+      {
+        "canonical": "Rotate",
+        "aliases": [
+          "Rotation"
+        ],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Flank",
+        "aliases": [
+          "Flanking"
+        ],
+        "seedPopularity": 0.0248
+      },
+      {
+        "canonical": "Drop shot",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Jump shot",
+        "aliases": [],
+        "seedPopularity": 0.0083
+      },
+      {
+        "canonical": "Hipfire",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "ADS",
+        "aliases": [
+          "Aim down sights"
+        ],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Killstreak",
+        "aliases": [],
+        "seedPopularity": 0.0331
+      },
+      {
+        "canonical": "Teabag",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Noob tube",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Rush B",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      },
+      {
+        "canonical": "Frag",
+        "aliases": [],
+        "seedPopularity": 0.0165
+      }
+    ],
+    "notes": "Common FPS/TPS community slang for shots, tactics and moves"
+  },
+  {
+    "id": "cult-0090",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a famous fan-made web series or animation about games",
+    "answers": [
+      {
+        "canonical": "Red vs. Blue",
+        "aliases": [
+          "RvB"
+        ],
+        "seedPopularity": 0.2571
+      },
+      {
+        "canonical": "SMG4",
+        "aliases": [
+          "Super Mario 64 Bloopers"
+        ],
+        "seedPopularity": 0.1429
+      },
+      {
+        "canonical": "Super Mario Bros. Z",
+        "aliases": [],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "Sonic for Hire",
+        "aliases": [],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Arby 'n' the Chief",
+        "aliases": [],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Freeman's Mind",
+        "aliases": [],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Hey Ash, Whatcha Playin'?",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Battlefield Friends",
+        "aliases": [],
+        "seedPopularity": 0.0571
+      },
+      {
+        "canonical": "Dorkly Bits",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Gmod Idiot Box",
+        "aliases": [],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Mega64",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Sonic Shorts",
+        "aliases": [],
+        "seedPopularity": 0.0143
+      },
+      {
+        "canonical": "Super Mario Logan",
+        "aliases": [
+          "SML"
+        ],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Zelda CD-i YouTube Poops",
+        "aliases": [
+          "YouTube Poop",
+          "YTP"
+        ],
+        "seedPopularity": 0.0429
+      },
+      {
+        "canonical": "Strangerhood",
+        "aliases": [],
+        "seedPopularity": 0.0143
+      },
+      {
+        "canonical": "Pokémon: The Abridged Series",
+        "aliases": [],
+        "seedPopularity": 0.0143
+      },
+      {
+        "canonical": "Legend of Neil",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Pure Pwnage",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "The Guild",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      }
+    ],
+    "notes": "Unofficial web series, machinima, animations or parodies about games or gamers"
+  },
+  {
+    "id": "cult-0091",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a game that blew up thanks to YouTubers or streamers",
+    "answers": [
+      {
+        "canonical": "Five Nights at Freddy's",
+        "aliases": [
+          "FNAF"
+        ],
+        "seedPopularity": 0.1364
+      },
+      {
+        "canonical": "Among Us",
+        "aliases": [],
+        "seedPopularity": 0.1212
+      },
+      {
+        "canonical": "Fall Guys",
+        "aliases": [],
+        "seedPopularity": 0.0606
+      },
+      {
+        "canonical": "Goat Simulator",
+        "aliases": [],
+        "seedPopularity": 0.0455
+      },
+      {
+        "canonical": "Lethal Company",
+        "aliases": [],
+        "seedPopularity": 0.0606
+      },
+      {
+        "canonical": "Phasmophobia",
+        "aliases": [],
+        "seedPopularity": 0.0455
+      },
+      {
+        "canonical": "Getting Over It with Bennett Foddy",
+        "aliases": [
+          "Getting Over It"
+        ],
+        "seedPopularity": 0.0455
+      },
+      {
+        "canonical": "Amnesia: The Dark Descent",
+        "aliases": [
+          "Amnesia"
+        ],
+        "seedPopularity": 0.0303
+      },
+      {
+        "canonical": "Slender: The Eight Pages",
+        "aliases": [
+          "Slender"
+        ],
+        "seedPopularity": 0.0455
+      },
+      {
+        "canonical": "Happy Wheels",
+        "aliases": [],
+        "seedPopularity": 0.0303
+      },
+      {
+        "canonical": "Undertale",
+        "aliases": [],
+        "seedPopularity": 0.0227
+      },
+      {
+        "canonical": "Poppy Playtime",
+        "aliases": [],
+        "seedPopularity": 0.0303
+      },
+      {
+        "canonical": "Bendy and the Ink Machine",
+        "aliases": [
+          "Bendy"
+        ],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Hello Neighbor",
+        "aliases": [],
+        "seedPopularity": 0.0227
+      },
+      {
+        "canonical": "Baldi's Basics",
+        "aliases": [],
+        "seedPopularity": 0.0227
+      },
+      {
+        "canonical": "Granny",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Doki Doki Literature Club!",
+        "aliases": [
+          "DDLC"
+        ],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Content Warning",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "R.E.P.O.",
+        "aliases": [],
+        "seedPopularity": 0.0227
+      },
+      {
+        "canonical": "Only Up!",
+        "aliases": [],
+        "seedPopularity": 0.0227
+      },
+      {
+        "canonical": "Surgeon Simulator",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "I Am Bread",
+        "aliases": [],
+        "seedPopularity": 0.0076
+      },
+      {
+        "canonical": "Octodad: Dadliest Catch",
+        "aliases": [
+          "Octodad"
+        ],
+        "seedPopularity": 0.0076
+      },
+      {
+        "canonical": "Outlast",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Garry's Mod",
+        "aliases": [
+          "GMod"
+        ],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Minecraft",
+        "aliases": [],
+        "seedPopularity": 0.0303
+      },
+      {
+        "canonical": "Vampire Survivors",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Peak",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Schedule I",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Palworld",
+        "aliases": [],
+        "seedPopularity": 0.0152
+      },
+      {
+        "canonical": "Jump King",
+        "aliases": [],
+        "seedPopularity": 0.0076
+      },
+      {
+        "canonical": "Chained Together",
+        "aliases": [],
+        "seedPopularity": 0.0076
+      },
+      {
+        "canonical": "Who's Your Daddy?!",
+        "aliases": [],
+        "seedPopularity": 0.0076
+      }
+    ],
+    "notes": "Games whose popularity famously exploded through Let's Plays, streams or viral videos"
+  },
+  {
+    "id": "cult-0092",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a popular type of gaming YouTube video format",
+    "answers": [
+      {
+        "canonical": "Let's Play",
+        "aliases": [],
+        "seedPopularity": 0.1714
+      },
+      {
+        "canonical": "Walkthrough",
+        "aliases": [
+          "Guide"
+        ],
+        "seedPopularity": 0.0952
+      },
+      {
+        "canonical": "Speedrun",
+        "aliases": [],
+        "seedPopularity": 0.0571
+      },
+      {
+        "canonical": "Review",
+        "aliases": [],
+        "seedPopularity": 0.0762
+      },
+      {
+        "canonical": "Retrospective",
+        "aliases": [],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Video essay",
+        "aliases": [],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Tier list",
+        "aliases": [],
+        "seedPopularity": 0.0571
+      },
+      {
+        "canonical": "Reaction",
+        "aliases": [],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Unboxing",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Montage",
+        "aliases": [
+          "Frag movie"
+        ],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Lore video",
+        "aliases": [
+          "Lore"
+        ],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Top 10",
+        "aliases": [
+          "Top 10 list"
+        ],
+        "seedPopularity": 0.0476
+      },
+      {
+        "canonical": "Challenge run",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Mod showcase",
+        "aliases": [],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "Tutorial",
+        "aliases": [],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Highlights",
+        "aliases": [
+          "Compilation"
+        ],
+        "seedPopularity": 0.0286
+      },
+      {
+        "canonical": "Machinima",
+        "aliases": [],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "Funny moments",
+        "aliases": [],
+        "seedPopularity": 0.0381
+      },
+      {
+        "canonical": "Blind playthrough",
+        "aliases": [],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "No commentary",
+        "aliases": [],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "Ranking",
+        "aliases": [],
+        "seedPopularity": 0.0095
+      },
+      {
+        "canonical": "Trailer breakdown",
+        "aliases": [],
+        "seedPopularity": 0.0095
+      },
+      {
+        "canonical": "Iceberg",
+        "aliases": [
+          "Iceberg explained"
+        ],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "Fails compilation",
+        "aliases": [
+          "Fails"
+        ],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "Podcast",
+        "aliases": [],
+        "seedPopularity": 0.0095
+      },
+      {
+        "canonical": "Livestream VOD",
+        "aliases": [
+          "VOD"
+        ],
+        "seedPopularity": 0.0095
+      }
+    ],
+    "notes": "Common genres/formats of gaming videos on YouTube"
+  },
+  {
+    "id": "cult-0093",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a famous Minecraft server, minigame or SMP",
+    "answers": [
+      {
+        "canonical": "Hypixel",
+        "aliases": [],
+        "seedPopularity": 0.1667
+      },
+      {
+        "canonical": "Bedwars",
+        "aliases": [],
+        "seedPopularity": 0.0926
+      },
+      {
+        "canonical": "SkyWars",
+        "aliases": [],
+        "seedPopularity": 0.0556
+      },
+      {
+        "canonical": "Skyblock",
+        "aliases": [],
+        "seedPopularity": 0.0741
+      },
+      {
+        "canonical": "2b2t",
+        "aliases": [],
+        "seedPopularity": 0.0741
+      },
+      {
+        "canonical": "Hermitcraft",
+        "aliases": [],
+        "seedPopularity": 0.0556
+      },
+      {
+        "canonical": "Dream SMP",
+        "aliases": [],
+        "seedPopularity": 0.0741
+      },
+      {
+        "canonical": "Mineplex",
+        "aliases": [],
+        "seedPopularity": 0.037
+      },
+      {
+        "canonical": "Wynncraft",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "The Hive",
+        "aliases": [],
+        "seedPopularity": 0.0278
+      },
+      {
+        "canonical": "CubeCraft",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Minecraft Championship",
+        "aliases": [
+          "MCC"
+        ],
+        "seedPopularity": 0.037
+      },
+      {
+        "canonical": "UHC",
+        "aliases": [
+          "Ultra Hardcore"
+        ],
+        "seedPopularity": 0.0278
+      },
+      {
+        "canonical": "Hunger Games",
+        "aliases": [
+          "Survival Games"
+        ],
+        "seedPopularity": 0.0278
+      },
+      {
+        "canonical": "Spleef",
+        "aliases": [],
+        "seedPopularity": 0.0278
+      },
+      {
+        "canonical": "Parkour",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Prison",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Factions",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Murder Mystery",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Build Battle",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "The Walls",
+        "aliases": [],
+        "seedPopularity": 0.0093
+      },
+      {
+        "canonical": "Manhunt",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Lifesteal SMP",
+        "aliases": [],
+        "seedPopularity": 0.0185
+      },
+      {
+        "canonical": "Origins SMP",
+        "aliases": [],
+        "seedPopularity": 0.0093
+      },
+      {
+        "canonical": "Empires SMP",
+        "aliases": [],
+        "seedPopularity": 0.0093
+      },
+      {
+        "canonical": "Life Series",
+        "aliases": [
+          "3rd Life"
+        ],
+        "seedPopularity": 0.0093
+      },
+      {
+        "canonical": "Hide and Seek",
+        "aliases": [],
+        "seedPopularity": 0.0093
+      },
+      {
+        "canonical": "TNT Run",
+        "aliases": [],
+        "seedPopularity": 0.0093
+      }
+    ],
+    "notes": "Well-known Minecraft servers, multiplayer minigames or creator SMPs"
+  },
+  {
+    "id": "cult-0094",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a fictional video game that appears in a movie or TV show",
+    "answers": [
+      {
+        "canonical": "Fix-It Felix Jr.",
+        "aliases": [],
+        "seedPopularity": 0.1429
+      },
+      {
+        "canonical": "Sugar Rush",
+        "aliases": [],
+        "seedPopularity": 0.119
+      },
+      {
+        "canonical": "Hero's Duty",
+        "aliases": [],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "OASIS",
+        "aliases": [],
+        "seedPopularity": 0.0952
+      },
+      {
+        "canonical": "Free City",
+        "aliases": [],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "Bonestorm",
+        "aliases": [],
+        "seedPopularity": 0.0952
+      },
+      {
+        "canonical": "Roy: A Life Well Lived",
+        "aliases": [
+          "Roy"
+        ],
+        "seedPopularity": 0.0714
+      },
+      {
+        "canonical": "Space Paranoids",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Global Thermonuclear War",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Starfighter",
+        "aliases": [],
+        "seedPopularity": 0.0238
+      },
+      {
+        "canonical": "Mythic Quest",
+        "aliases": [],
+        "seedPopularity": 0.0476
+      },
+      {
+        "canonical": "Better Than Life",
+        "aliases": [],
+        "seedPopularity": 0.0238
+      },
+      {
+        "canonical": "Striking Vipers",
+        "aliases": [],
+        "seedPopularity": 0.0238
+      },
+      {
+        "canonical": "Slayers",
+        "aliases": [],
+        "seedPopularity": 0.0119
+      },
+      {
+        "canonical": "Demonik",
+        "aliases": [],
+        "seedPopularity": 0.0238
+      },
+      {
+        "canonical": "Bandersnatch",
+        "aliases": [],
+        "seedPopularity": 0.0357
+      },
+      {
+        "canonical": "Blips and Chitz",
+        "aliases": [],
+        "seedPopularity": 0.0119
+      },
+      {
+        "canonical": "Stay Alive",
+        "aliases": [],
+        "seedPopularity": 0.0119
+      },
+      {
+        "canonical": "Jumanji",
+        "aliases": [],
+        "seedPopularity": 0.0238
+      },
+      {
+        "canonical": "Sword Art Online",
+        "aliases": [
+          "SAO"
+        ],
+        "seedPopularity": 0.0238
+      }
+    ],
+    "notes": "Made-up games featured in film or TV (incl. those later made real)"
+  },
+  {
+    "id": "cult-0095",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a common NPC role found in RPG towns",
+    "answers": [
+      {
+        "canonical": "Shopkeeper",
+        "aliases": [
+          "Merchant",
+          "Vendor"
+        ],
+        "seedPopularity": 0.1887
+      },
+      {
+        "canonical": "Blacksmith",
+        "aliases": [
+          "Smith"
+        ],
+        "seedPopularity": 0.1321
+      },
+      {
+        "canonical": "Innkeeper",
+        "aliases": [],
+        "seedPopularity": 0.0943
+      },
+      {
+        "canonical": "Quest giver",
+        "aliases": [],
+        "seedPopularity": 0.0755
+      },
+      {
+        "canonical": "Guard",
+        "aliases": [
+          "Town guard"
+        ],
+        "seedPopularity": 0.0755
+      },
+      {
+        "canonical": "Healer",
+        "aliases": [
+          "Priest"
+        ],
+        "seedPopularity": 0.0377
+      },
+      {
+        "canonical": "Mayor",
+        "aliases": [],
+        "seedPopularity": 0.0283
+      },
+      {
+        "canonical": "King",
+        "aliases": [
+          "Queen"
+        ],
+        "seedPopularity": 0.0377
+      },
+      {
+        "canonical": "Villager",
+        "aliases": [],
+        "seedPopularity": 0.0283
+      },
+      {
+        "canonical": "Bartender",
+        "aliases": [
+          "Barkeep"
+        ],
+        "seedPopularity": 0.0377
+      },
+      {
+        "canonical": "Farmer",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Fisherman",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Librarian",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Guild master",
+        "aliases": [],
+        "seedPopularity": 0.0283
+      },
+      {
+        "canonical": "Trainer",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Banker",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Stable master",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Fortune teller",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Alchemist",
+        "aliases": [
+          "Potion seller"
+        ],
+        "seedPopularity": 0.0283
+      },
+      {
+        "canonical": "Enchanter",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Tailor",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Chef",
+        "aliases": [
+          "Cook"
+        ],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Armorer",
+        "aliases": [],
+        "seedPopularity": 0.0189
+      },
+      {
+        "canonical": "Beggar",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Bard",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Child",
+        "aliases": [
+          "Kid"
+        ],
+        "seedPopularity": 0.0094
+      },
+      {
+        "canonical": "Mysterious stranger",
+        "aliases": [],
+        "seedPopularity": 0.0094
+      }
+    ],
+    "notes": "Generic townsperson roles (not named characters)"
+  },
+  {
+    "id": "cult-0096",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a website famous for free browser or Flash games",
+    "answers": [
+      {
+        "canonical": "Newgrounds",
+        "aliases": [],
+        "seedPopularity": 0.1584
+      },
+      {
+        "canonical": "Miniclip",
+        "aliases": [],
+        "seedPopularity": 0.1386
+      },
+      {
+        "canonical": "Kongregate",
+        "aliases": [],
+        "seedPopularity": 0.099
+      },
+      {
+        "canonical": "Armor Games",
+        "aliases": [],
+        "seedPopularity": 0.0792
+      },
+      {
+        "canonical": "Addicting Games",
+        "aliases": [],
+        "seedPopularity": 0.0594
+      },
+      {
+        "canonical": "Coolmath Games",
+        "aliases": [],
+        "seedPopularity": 0.1188
+      },
+      {
+        "canonical": "Y8",
+        "aliases": [],
+        "seedPopularity": 0.0396
+      },
+      {
+        "canonical": "Poki",
+        "aliases": [],
+        "seedPopularity": 0.0396
+      },
+      {
+        "canonical": "CrazyGames",
+        "aliases": [],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Nitrome",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Friv",
+        "aliases": [],
+        "seedPopularity": 0.0396
+      },
+      {
+        "canonical": "Pogo",
+        "aliases": [],
+        "seedPopularity": 0.0297
+      },
+      {
+        "canonical": "Shockwave.com",
+        "aliases": [
+          "Shockwave"
+        ],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "MSN Games",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Yahoo! Games",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Kizi",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Agame",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Max Games",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Not Doppler",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Big Fish Games",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Neopets",
+        "aliases": [],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Albino Blacksheep",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      },
+      {
+        "canonical": "Itch.io",
+        "aliases": [
+          "itch"
+        ],
+        "seedPopularity": 0.0198
+      },
+      {
+        "canonical": "Game Jolt",
+        "aliases": [],
+        "seedPopularity": 0.0099
+      }
+    ],
+    "notes": "Web portals that hosted free browser/Flash games (current or past)"
+  },
+  {
+    "id": "cult-0097",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a website or app for tracking, rating or researching games",
+    "answers": [
+      {
+        "canonical": "HowLongToBeat",
+        "aliases": [
+          "HLTB"
+        ],
+        "seedPopularity": 0.1505
+      },
+      {
+        "canonical": "Backloggd",
+        "aliases": [],
+        "seedPopularity": 0.086
+      },
+      {
+        "canonical": "Metacritic",
+        "aliases": [],
+        "seedPopularity": 0.1075
+      },
+      {
+        "canonical": "OpenCritic",
+        "aliases": [],
+        "seedPopularity": 0.0538
+      },
+      {
+        "canonical": "GameFAQs",
+        "aliases": [],
+        "seedPopularity": 0.086
+      },
+      {
+        "canonical": "MobyGames",
+        "aliases": [],
+        "seedPopularity": 0.043
+      },
+      {
+        "canonical": "IGDB",
+        "aliases": [],
+        "seedPopularity": 0.0215
+      },
+      {
+        "canonical": "PSNProfiles",
+        "aliases": [],
+        "seedPopularity": 0.043
+      },
+      {
+        "canonical": "TrueAchievements",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "Exophase",
+        "aliases": [],
+        "seedPopularity": 0.0215
+      },
+      {
+        "canonical": "SteamDB",
+        "aliases": [],
+        "seedPopularity": 0.0538
+      },
+      {
+        "canonical": "ProtonDB",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "PCGamingWiki",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "IsThereAnyDeal",
+        "aliases": [],
+        "seedPopularity": 0.0215
+      },
+      {
+        "canonical": "Grouvee",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      },
+      {
+        "canonical": "RAWG",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      },
+      {
+        "canonical": "Completionator",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      },
+      {
+        "canonical": "Steam Charts",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "Speedrun.com",
+        "aliases": [],
+        "seedPopularity": 0.043
+      },
+      {
+        "canonical": "Fandom",
+        "aliases": [
+          "Wikia",
+          "Fandom wikis"
+        ],
+        "seedPopularity": 0.043
+      },
+      {
+        "canonical": "Nexus Mods",
+        "aliases": [],
+        "seedPopularity": 0.0323
+      },
+      {
+        "canonical": "GG.deals",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      },
+      {
+        "canonical": "Glitchwave",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      },
+      {
+        "canonical": "Infinite Backlog",
+        "aliases": [],
+        "seedPopularity": 0.0108
+      }
+    ],
+    "notes": "Databases, trackers and tools gamers use to log, compare or look up games (not news sites)"
+  },
+  {
+    "id": "cult-0098",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Name a video game franchise that has sold over 100 million copies",
+    "answers": [
+      {
+        "canonical": "Super Mario",
+        "aliases": [
+          "Mario"
+        ],
+        "seedPopularity": 0.1833
+      },
+      {
+        "canonical": "Pokémon",
+        "aliases": [],
+        "seedPopularity": 0.15
+      },
+      {
+        "canonical": "Call of Duty",
+        "aliases": [
+          "CoD"
+        ],
+        "seedPopularity": 0.1
+      },
+      {
+        "canonical": "Grand Theft Auto",
+        "aliases": [
+          "GTA"
+        ],
+        "seedPopularity": 0.0833
+      },
+      {
+        "canonical": "FIFA",
+        "aliases": [
+          "EA Sports FC"
+        ],
+        "seedPopularity": 0.05
+      },
+      {
+        "canonical": "Tetris",
+        "aliases": [],
+        "seedPopularity": 0.05
+      },
+      {
+        "canonical": "Minecraft",
+        "aliases": [],
+        "seedPopularity": 0.0667
+      },
+      {
+        "canonical": "The Sims",
+        "aliases": [],
+        "seedPopularity": 0.0417
+      },
+      {
+        "canonical": "Lego video games",
+        "aliases": [
+          "Lego"
+        ],
+        "seedPopularity": 0.025
+      },
+      {
+        "canonical": "Sonic the Hedgehog",
+        "aliases": [
+          "Sonic"
+        ],
+        "seedPopularity": 0.0417
+      },
+      {
+        "canonical": "Need for Speed",
+        "aliases": [
+          "NFS"
+        ],
+        "seedPopularity": 0.025
+      },
+      {
+        "canonical": "Final Fantasy",
+        "aliases": [
+          "FF"
+        ],
+        "seedPopularity": 0.0333
+      },
+      {
+        "canonical": "Assassin's Creed",
+        "aliases": [],
+        "seedPopularity": 0.0333
+      },
+      {
+        "canonical": "Resident Evil",
+        "aliases": [],
+        "seedPopularity": 0.0333
+      },
+      {
+        "canonical": "Mario Kart",
+        "aliases": [],
+        "seedPopularity": 0.025
+      },
+      {
+        "canonical": "The Legend of Zelda",
+        "aliases": [
+          "Zelda"
+        ],
+        "seedPopularity": 0.0333
+      },
+      {
+        "canonical": "Madden NFL",
+        "aliases": [
+          "Madden"
+        ],
+        "seedPopularity": 0.0167
+      },
+      {
+        "canonical": "NBA 2K",
+        "aliases": [],
+        "seedPopularity": 0.0083
+      }
+    ],
+    "notes": "Series with 100M+ lifetime sales as of 2025 (company-reported or widely cited)"
+  },
+  {
+    "id": "cult-0099",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Name a genre label coined from a specific game's name",
+    "answers": [
+      {
+        "canonical": "Roguelike",
+        "aliases": [
+          "Roguelite"
+        ],
+        "seedPopularity": 0.2
+      },
+      {
+        "canonical": "Metroidvania",
+        "aliases": [],
+        "seedPopularity": 0.1778
+      },
+      {
+        "canonical": "Soulslike",
+        "aliases": [],
+        "seedPopularity": 0.1556
+      },
+      {
+        "canonical": "Doom clone",
+        "aliases": [],
+        "seedPopularity": 0.0667
+      },
+      {
+        "canonical": "GTA clone",
+        "aliases": [
+          "Grand Theft Auto clone"
+        ],
+        "seedPopularity": 0.0333
+      },
+      {
+        "canonical": "Diablo-like",
+        "aliases": [
+          "Diablo clone"
+        ],
+        "seedPopularity": 0.0444
+      },
+      {
+        "canonical": "Vampire Survivors-like",
+        "aliases": [
+          "Survivors-like",
+          "Bullet heaven"
+        ],
+        "seedPopularity": 0.0444
+      },
+      {
+        "canonical": "Zelda-like",
+        "aliases": [],
+        "seedPopularity": 0.0222
+      },
+      {
+        "canonical": "Musou",
+        "aliases": [
+          "Dynasty Warriors-like"
+        ],
+        "seedPopularity": 0.0222
+      },
+      {
+        "canonical": "Myst-like",
+        "aliases": [
+          "Myst clone"
+        ],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Elite-like",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Breakout clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Pac-Man clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Wolfenstein clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Zachlike",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Slay the Spire-like",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Balatro-like",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Tetris clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Minecraft clone",
+        "aliases": [],
+        "seedPopularity": 0.0222
+      },
+      {
+        "canonical": "Dota-like",
+        "aliases": [
+          "DotA clone"
+        ],
+        "seedPopularity": 0.0222
+      },
+      {
+        "canonical": "PUBG clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Smash clone",
+        "aliases": [
+          "Smash-like",
+          "Platform fighter"
+        ],
+        "seedPopularity": 0.0222
+      },
+      {
+        "canonical": "Mario Kart clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Space Invaders clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Guitar Hero clone",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Harvest Moon-like",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      },
+      {
+        "canonical": "Dwarf Fortress-like",
+        "aliases": [],
+        "seedPopularity": 0.0111
+      }
+    ],
+    "notes": "Genre/subgenre terms derived from a particular game or series (e.g. Roguelike from Rogue)"
+  },
+  {
+    "id": "cult-0100",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Name a popular gaming community on Reddit",
+    "answers": [
+      {
+        "canonical": "r/gaming",
+        "aliases": [
+          "gaming"
+        ],
+        "seedPopularity": 0.1789
+      },
+      {
+        "canonical": "r/pcmasterrace",
+        "aliases": [
+          "pcmasterrace"
+        ],
+        "seedPopularity": 0.0976
+      },
+      {
+        "canonical": "r/patientgamers",
+        "aliases": [
+          "patientgamers"
+        ],
+        "seedPopularity": 0.0407
+      },
+      {
+        "canonical": "r/speedrun",
+        "aliases": [
+          "speedrun"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/truegaming",
+        "aliases": [
+          "truegaming"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/gamingcirclejerk",
+        "aliases": [
+          "gamingcirclejerk"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/NintendoSwitch",
+        "aliases": [
+          "NintendoSwitch"
+        ],
+        "seedPopularity": 0.0407
+      },
+      {
+        "canonical": "r/PS5",
+        "aliases": [
+          "PS5"
+        ],
+        "seedPopularity": 0.0325
+      },
+      {
+        "canonical": "r/xbox",
+        "aliases": [
+          "xbox"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/Games",
+        "aliases": [
+          "Games"
+        ],
+        "seedPopularity": 0.0407
+      },
+      {
+        "canonical": "r/pcgaming",
+        "aliases": [
+          "pcgaming"
+        ],
+        "seedPopularity": 0.0407
+      },
+      {
+        "canonical": "r/gamedev",
+        "aliases": [
+          "gamedev"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/indiegaming",
+        "aliases": [
+          "indiegaming"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/leagueoflegends",
+        "aliases": [
+          "leagueoflegends"
+        ],
+        "seedPopularity": 0.0325
+      },
+      {
+        "canonical": "r/Minecraft",
+        "aliases": [
+          "Minecraft"
+        ],
+        "seedPopularity": 0.0407
+      },
+      {
+        "canonical": "r/FortNiteBR",
+        "aliases": [
+          "FortNiteBR",
+          "Fortnite"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/Eldenring",
+        "aliases": [
+          "Eldenring"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/darksouls",
+        "aliases": [
+          "darksouls"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/skyrim",
+        "aliases": [
+          "skyrim"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/pokemon",
+        "aliases": [
+          "pokemon"
+        ],
+        "seedPopularity": 0.0325
+      },
+      {
+        "canonical": "r/GlobalOffensive",
+        "aliases": [
+          "GlobalOffensive"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/DotA2",
+        "aliases": [
+          "DotA2"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/wow",
+        "aliases": [
+          "wow"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/Overwatch",
+        "aliases": [
+          "Overwatch"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/GirlGamers",
+        "aliases": [
+          "GirlGamers"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/GameDeals",
+        "aliases": [
+          "GameDeals"
+        ],
+        "seedPopularity": 0.0244
+      },
+      {
+        "canonical": "r/Steam",
+        "aliases": [
+          "Steam"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/retrogaming",
+        "aliases": [
+          "retrogaming"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/tipofmyjoystick",
+        "aliases": [
+          "tipofmyjoystick"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/ShouldIbuythisgame",
+        "aliases": [
+          "ShouldIbuythisgame"
+        ],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "r/gamingsuggestions",
+        "aliases": [
+          "gamingsuggestions"
+        ],
+        "seedPopularity": 0.0081
+      },
+      {
+        "canonical": "r/Nintendo",
+        "aliases": [
+          "Nintendo"
+        ],
+        "seedPopularity": 0.0163
+      },
+      {
+        "canonical": "r/PlayStation",
+        "aliases": [
+          "PlayStation"
+        ],
+        "seedPopularity": 0.0081
+      }
+    ],
+    "notes": "Gaming subreddits; type the name with or without \"r/\""
   }
 ]
