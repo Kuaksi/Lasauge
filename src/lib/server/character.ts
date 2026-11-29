@@ -10,6 +10,7 @@ import { dayKeyFor, msUntilReset } from "@/lib/time/day";
 import type { Character, Item } from "@/generated/prisma/client";
 import { Prisma } from "@/generated/prisma/client";
 import { db } from "./db";
+import { parseTalents, pointsSpent, pointsTotal } from "@/lib/combat/talents";
 import { HttpError } from "./api";
 
 export async function isNameTaken(name: string): Promise<boolean> {
@@ -84,6 +85,7 @@ export async function heroSummary(character: Character) {
     highestStage: character.highestStage,
     gear: equippedTiers(items),
     activeTitle: character.activeTitle,
+    abilityPoints: pointsTotal(character.level) - pointsSpent(parseTalents(character.talents)),
     dayKey: today,
     msUntilReset: msUntilReset(),
     quest: { started: !!run, finished: !!run?.finishedAt, score: run?.totalScore ?? 0 },

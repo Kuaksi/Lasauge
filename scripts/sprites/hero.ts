@@ -561,8 +561,8 @@ function drawCape(b: PixBuf, p: Pose, family: ArmorFamily, tier: Tier) {
   const top = s.torso.y;
   const len = 21 + Math.min(3, lvl);
   for (let i = 0; i < len; i++) {
-    const half = 7 + Math.floor(i / 2);
-    const cx = s.torso.x + 4 - Math.floor(i / 3) + Math.round(Math.sin(i / 4 + p.bob));
+    const half = 6 + Math.floor(i / 3);
+    const cx = s.torso.x + 5 - Math.floor(i / 4) + Math.round(Math.sin(i / 4 + p.bob));
     b.hline(cx - half, cx + half - 4, top + i, i === len - 1 && lvl >= 2 ? c.trim : i % 6 === 5 ? c.dark : c.main);
   }
   b.hline(s.torso.x - 3, s.torso.x + s.torso.w + 1, top, family === "plate" ? METAL.light : c.light);

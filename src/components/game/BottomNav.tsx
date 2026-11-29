@@ -30,6 +30,9 @@ export function BottomNav() {
               >
                 <span aria-hidden className={cn("text-[22px] leading-none", active && "-translate-y-0.5")}>{t.icon}</span>
                 {t.label}
+                {t.href === "/hero" && hero.abilityPoints > 0 && (
+                  <span className="absolute right-2 top-0.5 min-w-4 border-2 border-[#140d08] bg-[#3f9bff] px-0.5 text-[9px] leading-3 text-white" aria-label={`${hero.abilityPoints} ability points to spend`}>{hero.abilityPoints}</span>
+                )}
                 {t.href === "/quest" && questAvailable && (
                   <span className="absolute right-3 top-1 h-3 w-3 animate-pulse border-2 border-[#140d08] bg-[#ff4d5e]" aria-label="Daily quest available" />
                 )}
