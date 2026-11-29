@@ -1,0 +1,57 @@
+import { expect, test } from "@playwright/test";
+import { latestMailLink, signUp, uniqueEmail } from "./helpers";
+
+test.setTimeout(180_000);
+
+test("core loop: sign up → create hero → daily trivia → equip gear → boss stage fight", async ({ page, request }) => {
+  const email = uniqueEmail("loop");
+  await signUp(page, email);
+  await page.goto(await latestMailLink(request, email, /verify/i));
+
+  // character
+  await page.goto("/create");
+  await page.getByRole("radio", { name: /Warrior/ }).click();
+  await page.getByRole("button", { name: /Next: Look/ }).click();
+  await page.getByRole("button", { name: /Next: Name/ }).click();
+  await page.getByLabel("Hero name").fill(`Loop${Date.now().toString().slice(-8)}`);
+  await expect(page.locator("#name-status")).toContainText("Available");
+  await page.getByRole("button", { name: /Next: Begin/ }).click();
+  await page.getByRole("button", { name: "Begin Your Legend" }).click();
+  await expect(page).toHaveURL(/\/hub/);
+
+  // daily trivia (answers may be right or wrong; both paths must work)
+  await page.goto("/quest");
+  await page.getByRole("button", { name: /Start Daily Quest|Continue/ }).click();
+  for (let i = 0; i < 5; i++) {
+    const input = page.getByLabel("Your answer");
+    await input.fill(i % 2 ? "Mario" : "Zelda");
+    await input.press("Enter");
+    const next = page.getByRole("button", { name: /Next Question|See Results/ });
+    await expect(next).toBeEnabled({ timeout: 15_000 });
+    if (await page.getByRole("dialog").isVisible().catch(() => false)) await page.getByRole("button", { name: "Equip" }).click();
+    await next.click();
+  }
+  await expect(page.getByText("Your Drops")).toBeVisible();
+  await expect(page.getByText(/LASAUGE —/)).toBeVisible();
+
+  // bag: equip whatever is there
+  await page.goto("/bag");
+  await expect(page.getByText(/^Bag/)).toBeVisible();
+  const bagItem = page.locator("ul li button").first();
+  if (await bagItem.isVisible().catch(() => false)) {
+    await bagItem.click();
+    const equip = page.getByRole("button", { name: "Equip" });
+    if (await equip.isEnabled().catch(() => false)) await equip.click();
+  }
+
+  // battle stage 1 and see a verified result
+  await page.goto("/battle");
+  await page.getByRole("link", { name: /Pixel Plains 1/ }).click();
+  await expect(page).toHaveURL(/\/battle\/1/);
+  for (let i = 0; i < 120; i++) {
+    await page.keyboard.press(["Digit1", "Digit2", "Digit3", "KeyQ"][i % 4]);
+    if (await page.getByText(/VICTORY!|DEFEAT/).isVisible().catch(() => false)) break;
+    await page.waitForTimeout(400);
+  }
+  await expect(page.getByText(/VICTORY!|DEFEAT/)).toBeVisible({ timeout: 30_000 });
+});

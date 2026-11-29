@@ -109,6 +109,8 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
 
       <PreferencesPanel />
 
+      <p className="mt-6 text-center text-[13px]"><a className="text-gold-300 underline" href="/credits">Credits</a> · <a className="text-gold-300 underline" href="/terms">Terms</a></p>
+
       <Section title="Danger Zone">
         <p className="mb-3 text-[14px]">Deleting your account permanently removes your hero, gear and history. This cannot be undone.</p>
         <Button variant="red" onClick={() => setDeleteOpen(true)}>Delete account</Button>

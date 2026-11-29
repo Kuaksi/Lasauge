@@ -20,7 +20,7 @@ export default defineConfig({
     launchOptions: process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {},
   },
   webServer: {
-    command: `pnpm exec prisma migrate deploy && pnpm exec tsx prisma/seed.ts --if-empty && pnpm exec next dev -p ${PORT}`,
+    command: `pnpm exec prisma migrate deploy && pnpm exec tsx prisma/seed.ts && pnpm exec next dev -p ${PORT}`,
     url: `http://localhost:${PORT}/login`,
     timeout: 180_000,
     reuseExistingServer: !process.env.CI,

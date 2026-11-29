@@ -9,7 +9,8 @@ import { renderSheet, validateSprite } from "./render";
 import type { MatrixSprite } from "./types";
 
 const [id, out] = process.argv.slice(2);
-const mod = (await import(path.resolve(__dirname, "monsters", `${id}.ts`))) as { sprite: MatrixSprite };
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const mod = require(path.resolve(__dirname, "monsters", `${id}.ts`)) as { sprite: MatrixSprite };
 const errs = validateSprite(mod.sprite);
 if (errs.length) {
   console.error(errs.slice(0, 30).join("\n"));

@@ -32,6 +32,13 @@ export function selectDailyQuestions(candidates: Candidate[], dayKey: string, co
     const byAge = ordered.filter((c) => !fresh(c)).sort((a, b) => (a.lastUsedDay ?? "").localeCompare(b.lastUsedDay ?? ""));
     take(byAge);
   }
+  if (picked.length < count) {
+    // Tiny pools (dev/tests): allow repeated categories rather than failing.
+    for (const c of ordered) {
+      if (picked.length >= count) break;
+      if (!picked.includes(c)) picked.push(c);
+    }
+  }
   return picked.map((c) => c.id);
 }
 
