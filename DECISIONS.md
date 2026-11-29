@@ -71,3 +71,12 @@ Newest entries are added at the bottom of each section.
   Weapons→weapon; the rest map by name. Stats and class base types are still generated.
 - **Mythic / Legendary auras**: the paper doll traces the hero's silhouette into an animated glow (gold for
   Legendary, flowing rainbow flames for Mythic) with rising sparks, plus a rune circle at 3+ Mythics.
+- **Battle view is top-down 3/4 orthographic** (requested), not side view: a tile courtyard per zone,
+  Y-sorted sprites, giant bosses (128 px ×1.6), additive-blend VFX, a translucent D-pad (movement dodges
+  telegraphed ground AoE circles) and round skill buttons. Movement is part of the deterministic input log.
+- **The crowd are asynchronous "echoes"** of other real players' heroes (their actual look and gear).
+  They're cosmetic: they don't change the fight, so server verification stays exact. Live real-time co-op
+  would need a persistent WebSocket game server, which doesn't fit Vercel serverless; it's a candidate for a
+  later version (e.g. a realtime service such as Ably/Pusher or a small dedicated server).
+- **Stamina is charged when a battle starts** (1 attempt); a verified loss refunds half. Abandoning a fight
+  costs the full attempt, which stops "restart until lucky" abuse.

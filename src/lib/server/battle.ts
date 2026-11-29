@@ -57,8 +57,8 @@ export async function battleMap(character: Character) {
 /** Other real players' heroes to fill the arena as cosmetic "echoes". */
 async function echoesFor(character: Character, stageId: number) {
   const rows = await db.$queryRaw<{ id: string }[]>`
-    SELECT c.id FROM "Character" c WHERE c.id <> ${character.id} AND c."highestStage" >= ${Math.max(0, stageId - 10)}
-    ORDER BY random() LIMIT 24`;
+    SELECT c.id FROM "Character" c WHERE c.id <> ${character.id}
+    ORDER BY abs(c."highestStage" - ${stageId}) + random() * 10 LIMIT 24`;
   if (!rows.length) return [];
   const chars = await db.character.findMany({ where: { id: { in: rows.map((r) => r.id) } }, include: { items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true } } } });
   return chars.map((c) => ({ name: c.name, cls: fromDbClass(c.class), appearance: parseAppearance(c.appearance), gear: equippedTiers(c.items), level: c.level }));
