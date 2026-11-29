@@ -36,3 +36,9 @@ Drop final art into `public/sprites/` with the same file names and frame layout;
 
 ### Scenes (`public/sprites/scenes/`)
 - `guild-hall.png`, `town-square.png`: 96×160, rendered ×4. `cat.png`: 6 frames of 16×16 (4 walk, 2 sit).
+
+## Hand-authored pixel art (current)
+Monsters and bosses are hand-authored pixel matrices in `scripts/sprites/pixelart/monsters/<id>.ts`
+(32×32 regular, 96×96 bosses; 4-tone hue-shifted ramps; see that folder's README). Heroes are moving to
+hand-authored 32×32 layers in `scripts/sprites/pixelart/hero/` (rendered ×2 into the 64×64 frames).
+The older procedural generators remain as fallbacks for anything without a hand-authored file.
