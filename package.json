@@ -19,7 +19,8 @@
     "postinstall": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
-    "db:seed": "prisma db seed"
+    "db:seed": "prisma db seed",
+    "sim": "tsx scripts/sim.ts"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
