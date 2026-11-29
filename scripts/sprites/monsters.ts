@@ -25,6 +25,8 @@ const slime: Drawer = (b, f, p, S) => {
   const rx = Math.round(S * 0.32) + squash, ry = Math.round(S * 0.26) - squash;
   blob(b, cx, base - ry, rx, ry, p.main, 2);
   blob(b, cx - rx / 3, base - ry * 1.5, rx / 3, ry / 4, p.light, 2);
+  blob(b, cx - rx / 2.4, base - ry * 1.6, Math.max(1, rx / 9), Math.max(1, ry / 9), "#ffffff", 2); // wet specular glint
+  b.set(cx + rx * 0.55, base - ry * 1.2, "#ffffff");
   for (const dx of [-0.35, 0.05]) {
     const ex = cx + rx * dx, ey = base - ry * 1.1;
     blob(b, ex, ey, Math.max(1, S / 28), Math.max(2, S / 18), "#ffffff", 2);
@@ -45,10 +47,16 @@ const beast: Drawer = (b, f, p, S) => {
   const cx = S / 2, base = S - 6;
   const lunge = f === 2 ? -5 : 0, bob = f === 1 ? 1 : 0;
   shadowT(b, cx, base, S * 0.36);
-  blob(b, cx + 2, base - 14 + bob, 14, 8, p.main, 2.4); // body
+  const crouch = f === 0 || f === 1 ? 2 : 0; // weight forward
+  blob(b, cx + 2, base - 14 + bob + crouch / 2, 14, 8, p.main, 2.4); // body
+  blob(b, cx + 3, base - 9 + bob, 11, 3, p.dark, 2); // darker belly
   b.hline(cx - 8, cx + 12, base - 20 + bob, p.light);
   for (const [lx, d] of [[cx - 8, p.dark], [cx - 2, p.main], [cx + 8, p.dark], [cx + 13, p.main]] as const) b.rect(lx, base - 8, 3, 7, d);
-  blob(b, cx - 14 + lunge, base - 20 + bob, 7, 6, p.main, 2.2); // head
+  // glowing veins along the flank
+  b.line(cx - 6, base - 16 + bob, cx + 4, base - 13 + bob, p.accent);
+  b.line(cx + 4, base - 13 + bob, cx + 12, base - 17 + bob, p.accent);
+  b.line(cx + 2, base - 18 + bob, cx + 6, base - 21 + bob, p.accent);
+  blob(b, cx - 14 + lunge, base - 20 + bob + crouch, 7, 6, p.main, 2.2); // head (lowered when crouching)
   b.rect(cx - 22 + lunge, base - 18 + bob, 6, 4, p.light); // snout
   b.set(cx - 23 + lunge, base - 18 + bob, OUT);
   b.rect(cx - 15 + lunge, base - 22 + bob, 2, 2, p.eye);
@@ -89,6 +97,10 @@ const golem: Drawer = (b, f, p, S) => {
   b.rect(cx, base - k(42) + bob, k(3), k(2), p.eye);
   blob(b, cx - k(17), base - k(22) + bob + lift, k(5), k(9), p.dark, 2.4); // arms
   blob(b, cx + k(17), base - k(22) + bob, k(5), k(9), p.dark, 2.4);
+  blob(b, cx - k(19), base - k(12) + bob + lift, k(6), k(5), p.main, 2.4); // fists forward
+  blob(b, cx + k(15), base - k(12) + bob, k(5), k(4), p.main, 2.4);
+  blob(b, cx - k(13), base - k(33) + bob, k(6), k(4), p.light, 2.4); // rocky shoulders
+  blob(b, cx + k(12), base - k(33) + bob, k(6), k(4), p.light, 2.4);
   if (S > 64) for (let i = 0; i < 9; i++) b.set(cx - 30 + i * 7, base - 72 + (i % 3) * 4, p.accent); // moss / glitch
 };
 
@@ -160,8 +172,10 @@ const lich: Drawer = (b, f, p, S) => {
   const cx = S / 2, base = S - 10 + (f === 1 ? -2 : 0);
   shadowT(b, cx, S - 6, S * 0.3);
   for (let y = 0; y < 60; y++) {
-    const w = 10 + Math.floor(y / 2);
+    const w = 10 + Math.floor(y / 1.8);
     b.hline(cx - w, cx + w, base - 64 + y, y % 9 === 0 ? p.dark : p.main);
+    for (const fold of [-0.55, -0.15, 0.3, 0.65]) b.set(cx + w * fold, base - 64 + y, y > 8 ? p.dark : p.main); // robe folds
+    if (y > 20) b.set(cx + w * 0.42, base - 64 + y, p.light);
   }
   for (let i = 0; i < 8; i++) b.vline(cx - 34 + i * 10, base - 6, base - 2 + (i % 2) * 3, p.dark); // tattered hem
   blob(b, cx, base - 76, 14, 13, "#e8e0d0", 2.4); // skull
@@ -205,16 +219,102 @@ const SPRITES: Record<string, { draw: Drawer; pal: Pal; size: number }> = {
   "lich-patch": { draw: lich, size: 128, pal: { main: "#3a2a5e", light: "#6a5a90", dark: "#1e1236", accent: "#3fd3ff", eye: "#3fffb0" } },
 };
 
+
+// ───────────── Volume / texture / glow post-process (applied to every monster frame) ─────────────
+
+const hexRgb = (h: string): [number, number, number] => {
+  const n = parseInt(h.slice(1), 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+};
+
+/**
+ * Turns flat fills into layered volumes: staircase gradient lit from the top-left, darker undersides,
+ * rim light on top edges, inner lines where parts meet, speckled texture, and white-hot glowing details.
+ */
+function volumize(fr: PixBuf, pal: Pal, material: "slime" | "rock" | "fur" | "metal" | "cloth" | "scale") {
+  const W = fr.width, H = fr.height;
+  const glowSet = new Set([pal.eye, pal.accent].map((c) => hexRgb(c).join()));
+  const src = new Uint8Array(fr.data);
+  const op = (x: number, y: number) => x >= 0 && y >= 0 && x < W && y < H && src[(y * W + x) * 4 + 3] > 200;
+  const rgb = (x: number, y: number): [number, number, number] => { const i = (y * W + x) * 4; return [src[i], src[i + 1], src[i + 2]]; };
+  const luma = (c: number[]) => c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11;
+  const rnd = artRng(W * 31 + material.length);
+  // vertical extents per column, horizontal per row
+  const top = new Array(W).fill(-1), bot = new Array(W).fill(-1), left = new Array(H).fill(-1), right = new Array(H).fill(-1);
+  for (let x = 0; x < W; x++) for (let y = 0; y < H; y++) if (op(x, y)) { if (top[x] < 0) top[x] = y; bot[x] = y; }
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (op(x, y)) { if (left[y] < 0) left[y] = x; right[y] = x; }
+  const glowPix: [number, number, number[]][] = [];
+  for (let y = 0; y < H; y++)
+    for (let x = 0; x < W; x++) {
+      if (!op(x, y)) continue;
+      const c = rgb(x, y);
+      const i = (y * W + x) * 4;
+      if (glowSet.has(c.join())) {
+        // white-hot core, saturated edge
+        const edge = !op(x - 1, y) || !op(x + 1, y) || !glowSet.has(rgb(Math.max(0, x - 1), y).join()) || !glowSet.has(rgb(Math.min(W - 1, x + 1), y).join());
+        if (!edge) { fr.data[i] = Math.min(255, c[0] + 120); fr.data[i + 1] = Math.min(255, c[1] + 120); fr.data[i + 2] = Math.min(255, c[2] + 120); }
+        glowPix.push([x, y, c]);
+        continue;
+      }
+      if (c[0] > 235 && c[1] > 235 && c[2] > 235) continue; // keep pure highlights
+      const t = bot[x] > top[x] ? (y - top[x]) / (bot[x] - top[x]) : 0.5;
+      const u = right[y] > left[y] ? (x - left[y]) / (right[y] - left[y]) : 0.5;
+      // staircase: quantize the light into 4 bands
+      let f = 1.16 - 0.38 * t - 0.12 * u;
+      f = Math.round(f * 8) / 8;
+      if (!op(x, y - 1)) f += 0.22; // rim light on top edges
+      if (!op(x, y + 1) || !op(x + 1, y)) f -= 0.1; // underside / far side
+      // inner lines where differently colored parts meet
+      for (const [nx, ny] of [[x + 1, y], [x, y + 1]]) if (op(nx, ny) && Math.abs(luma(rgb(nx, ny)) - luma(c)) > 55 && luma(c) < luma(rgb(nx, ny))) f -= 0.2;
+      // material texture
+      const r = rnd();
+      if (material === "rock") f += r < 0.18 ? -0.16 : r > 0.9 ? 0.12 : 0;
+      else if (material === "fur") f += (x + y * 2) % 5 === 0 ? -0.08 : 0;
+      else if (material === "scale") f += (x % 4 === 0 && y % 3 === 0) ? 0.12 : (x + y) % 6 === 0 ? -0.08 : 0;
+      else if (material === "metal") f += (x - y) % 9 === 0 && t < 0.6 ? 0.35 : 0; // specular streaks
+      else if (material === "cloth") f += (x + y) % 2 === 0 && t > 0.6 ? -0.06 : 0; // dithered folds
+      else if (material === "slime") f += t < 0.3 && u < 0.4 ? 0.1 : 0;
+      fr.data[i] = Math.max(0, Math.min(255, Math.round(c[0] * f)));
+      fr.data[i + 1] = Math.max(0, Math.min(255, Math.round(c[1] * f)));
+      fr.data[i + 2] = Math.max(0, Math.min(255, Math.round(c[2] * f * (f < 0.9 ? 1.06 : 1)))); // cool shadows
+    }
+  return glowPix;
+}
+
+/** Soft halo around glowing pixels plus a few 1-px magic sparkles (drawn after the outline). */
+function glowHalo(fr: PixBuf, glowPix: [number, number, number[]][], sparkles: number, seed: number) {
+  const rnd = artRng(seed);
+  for (const [x, y, c] of glowPix)
+    for (let dy = -2; dy <= 2; dy++)
+      for (let dx = -2; dx <= 2; dx++) {
+        const nx = x + dx, ny = y + dy;
+        if (nx < 0 || ny < 0 || nx >= fr.width || ny >= fr.height || fr.isSet(nx, ny)) continue;
+        fr.set(nx, ny, [c[0], c[1], c[2], Math.round(110 - Math.hypot(dx, dy) * 35)]);
+      }
+  for (let i = 0; i < sparkles; i++) {
+    const x = Math.floor(rnd() * fr.width), y = Math.floor(rnd() * fr.height * 0.8);
+    if (fr.isSet(x, y)) continue;
+    fr.set(x, y, rnd() < 0.5 ? "#ffffff" : "#fff3b0");
+  }
+}
+
+const MATERIAL: Record<string, "slime" | "rock" | "fur" | "metal" | "cloth" | "scale"> = {
+  slime: "slime", beast: "fur", flyer: "fur", golem: "rock", humanoid: "metal", wyrm: "scale", lich: "cloth",
+};
+const MAGIC = /sprite|mage|lich|elder|wraith|glitch/;
+
 export const MONSTER_SIZES: Record<string, number> = Object.fromEntries(Object.entries(SPRITES).map(([k, v]) => [k, v.size]));
 
-function monsterSheet(def: (typeof SPRITES)[string]): PixBuf {
+function monsterSheet(id: string, def: (typeof SPRITES)[string]): PixBuf {
   const S = def.size;
   const out = new PixBuf(S * 4, S);
   for (let f = 0; f < 4; f++) {
     const fr = new PixBuf(S, S);
     def.draw(fr, f, def.pal, S);
-    // keep the shadow out of the outline: outline only opaque-ish pixels
+    const material = id.startsWith("humanoid-skeleton") ? "rock" : MATERIAL[id.split("-")[0]] ?? "fur";
+    const glowPix = volumize(fr, def.pal, material);
     fr.outline(OUT);
+    glowHalo(fr, glowPix, MAGIC.test(id) ? (S > 64 ? 26 : 8) : S > 64 ? 6 : 0, f * 97 + S);
     if (f === 3) for (let i = 0; i < fr.data.length; i += 4) if (fr.data[i + 3] > 100) { fr.data[i] = Math.min(255, fr.data[i] + 90); fr.data[i + 1] = Math.min(255, fr.data[i + 1] + 60); fr.data[i + 2] = Math.min(255, fr.data[i + 2] + 60); }
     out.blit(fr, f * S, 0);
   }
@@ -286,7 +386,7 @@ function glow(size: number, r: number, g: number, bl: number): PixBuf {
 
 export function buildMonsterSprites(): Record<string, PixBuf> {
   const out: Record<string, PixBuf> = {};
-  for (const [id, def] of Object.entries(SPRITES)) out[`monsters/${id}.png`] = monsterSheet(def);
+  for (const [id, def] of Object.entries(SPRITES)) out[`monsters/${id}.png`] = monsterSheet(id, def);
   for (const zone of Object.keys(ZONE_FLOORS)) {
     out[`arena/floor-${zone}.png`] = floorSheet(zone);
     out[`arena/props-${zone}.png`] = propsSheet(zone);
