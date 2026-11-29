@@ -563,7 +563,7 @@ Cities: Skylines II | 1
 MindsEye | 2
 Skull and Bones | 1
 
-## cult-0017 | hard | Name a famous death or game over screen message
+## cult-0017 | medium | Name a famous death or game over screen message
 notes: Iconic text shown when you die, fail or lose in a specific game (quote the message)
 You Died | 22
 Wasted | 16
@@ -869,7 +869,6 @@ Shadowrun Returns | 2
 Planetary Annihilation | 1
 Grim Dawn | 1
 Battletech | 1
-Indivisible | 1
 Sea of Stars | 2
 Eiyuden Chronicle: Hundred Heroes | Eiyuden Chronicle | 2
 Octodad: Dadliest Catch | 1
@@ -2421,6 +2420,8 @@ Sense of pride and accomplishment | Pride and accomplishment | 6
 It's called Xbox 360 | 2
 Massive damage | 2
 Jump in | 1
+TV, TV, TV, sports | TV TV TV | 2
+The fish AI moves out of the way | Fish AI | 2
 
 ## cult-0078 | easy | Name an item that restores health in a video game
 notes: Healing items from any game (generic or game-specific names)
@@ -2946,7 +2947,6 @@ Striking Vipers | 2
 Slayers | 1
 Demonik | 2
 Bandersnatch | 3
-Blips and Chitz | 1
 Stay Alive | 1
 Jumanji | 2
 Sword Art Online | SAO | 2

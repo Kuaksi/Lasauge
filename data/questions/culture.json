@@ -3098,7 +3098,7 @@
   {
     "id": "cult-0017",
     "category": "culture",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "Name a famous death or game over screen message",
     "answers": [
       {
@@ -4598,152 +4598,147 @@
       {
         "canonical": "Shovel Knight",
         "aliases": [],
-        "seedPopularity": 0.1071
+        "seedPopularity": 0.1081
       },
       {
         "canonical": "Pillars of Eternity",
         "aliases": [
           "Project Eternity"
         ],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0721
       },
       {
         "canonical": "Broken Age",
         "aliases": [
           "Double Fine Adventure"
         ],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0721
       },
       {
         "canonical": "Mighty No. 9",
         "aliases": [],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0721
       },
       {
         "canonical": "Shenmue III",
         "aliases": [],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0721
       },
       {
         "canonical": "Bloodstained: Ritual of the Night",
         "aliases": [
           "Bloodstained"
         ],
-        "seedPopularity": 0.0536
+        "seedPopularity": 0.0541
       },
       {
         "canonical": "Wasteland 2",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.036
       },
       {
         "canonical": "Torment: Tides of Numenera",
         "aliases": [],
-        "seedPopularity": 0.0179
+        "seedPopularity": 0.018
       },
       {
         "canonical": "Divinity: Original Sin",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.036
       },
       {
         "canonical": "Elite Dangerous",
         "aliases": [],
-        "seedPopularity": 0.0268
+        "seedPopularity": 0.027
       },
       {
         "canonical": "FTL: Faster Than Light",
         "aliases": [
           "FTL"
         ],
-        "seedPopularity": 0.0446
+        "seedPopularity": 0.045
       },
       {
         "canonical": "Hyper Light Drifter",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.036
       },
       {
         "canonical": "Yooka-Laylee",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.036
       },
       {
         "canonical": "Undertale",
         "aliases": [],
-        "seedPopularity": 0.0536
+        "seedPopularity": 0.0541
       },
       {
         "canonical": "Darkest Dungeon",
         "aliases": [],
-        "seedPopularity": 0.0268
+        "seedPopularity": 0.027
       },
       {
         "canonical": "Kingdom Come: Deliverance",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.036
       },
       {
         "canonical": "Hollow Knight",
         "aliases": [],
-        "seedPopularity": 0.0536
+        "seedPopularity": 0.0541
       },
       {
         "canonical": "A Hat in Time",
         "aliases": [],
-        "seedPopularity": 0.0268
+        "seedPopularity": 0.027
       },
       {
         "canonical": "The Banner Saga",
         "aliases": [],
-        "seedPopularity": 0.0179
+        "seedPopularity": 0.018
       },
       {
         "canonical": "Shadowrun Returns",
         "aliases": [],
-        "seedPopularity": 0.0179
+        "seedPopularity": 0.018
       },
       {
         "canonical": "Planetary Annihilation",
         "aliases": [],
-        "seedPopularity": 0.0089
+        "seedPopularity": 0.009
       },
       {
         "canonical": "Grim Dawn",
         "aliases": [],
-        "seedPopularity": 0.0089
+        "seedPopularity": 0.009
       },
       {
         "canonical": "Battletech",
         "aliases": [],
-        "seedPopularity": 0.0089
-      },
-      {
-        "canonical": "Indivisible",
-        "aliases": [],
-        "seedPopularity": 0.0089
+        "seedPopularity": 0.009
       },
       {
         "canonical": "Sea of Stars",
         "aliases": [],
-        "seedPopularity": 0.0179
+        "seedPopularity": 0.018
       },
       {
         "canonical": "Eiyuden Chronicle: Hundred Heroes",
         "aliases": [
           "Eiyuden Chronicle"
         ],
-        "seedPopularity": 0.0179
+        "seedPopularity": 0.018
       },
       {
         "canonical": "Octodad: Dadliest Catch",
         "aliases": [],
-        "seedPopularity": 0.0089
+        "seedPopularity": 0.009
       },
       {
         "canonical": "Frog Fractions 2",
         "aliases": [],
-        "seedPopularity": 0.0089
+        "seedPopularity": 0.009
       }
     ],
     "notes": "Games that raised development funds via a Kickstarter campaign and were released"
@@ -12870,19 +12865,19 @@
       {
         "canonical": "It just works",
         "aliases": [],
-        "seedPopularity": 0.1782
+        "seedPopularity": 0.1714
       },
       {
         "canonical": "Don't you guys have phones?",
         "aliases": [
           "Do you guys not have phones"
         ],
-        "seedPopularity": 0.1386
+        "seedPopularity": 0.1333
       },
       {
         "canonical": "My body is ready",
         "aliases": [],
-        "seedPopularity": 0.099
+        "seedPopularity": 0.0952
       },
       {
         "canonical": "599 US dollars",
@@ -12890,68 +12885,82 @@
           "Five hundred ninety-nine US dollars",
           "$599"
         ],
-        "seedPopularity": 0.099
+        "seedPopularity": 0.0952
       },
       {
         "canonical": "Giant enemy crab",
         "aliases": [],
-        "seedPopularity": 0.0792
+        "seedPopularity": 0.0762
       },
       {
         "canonical": "Riiiidge Racer",
         "aliases": [
           "Ridge Racer"
         ],
-        "seedPopularity": 0.0594
+        "seedPopularity": 0.0571
       },
       {
         "canonical": "You're breathtaking",
         "aliases": [],
-        "seedPopularity": 0.099
+        "seedPopularity": 0.0952
       },
       {
         "canonical": "Sixteen times the detail",
         "aliases": [
           "16 times the detail"
         ],
-        "seedPopularity": 0.0495
+        "seedPopularity": 0.0476
       },
       {
         "canonical": "Please understand",
         "aliases": [],
-        "seedPopularity": 0.0297
+        "seedPopularity": 0.0286
       },
       {
         "canonical": "Directly to you",
         "aliases": [],
-        "seedPopularity": 0.0198
+        "seedPopularity": 0.019
       },
       {
         "canonical": "You think you do, but you don't",
         "aliases": [],
-        "seedPopularity": 0.0396
+        "seedPopularity": 0.0381
       },
       {
         "canonical": "Sense of pride and accomplishment",
         "aliases": [
           "Pride and accomplishment"
         ],
-        "seedPopularity": 0.0594
+        "seedPopularity": 0.0571
       },
       {
         "canonical": "It's called Xbox 360",
         "aliases": [],
-        "seedPopularity": 0.0198
+        "seedPopularity": 0.019
       },
       {
         "canonical": "Massive damage",
         "aliases": [],
-        "seedPopularity": 0.0198
+        "seedPopularity": 0.019
       },
       {
         "canonical": "Jump in",
         "aliases": [],
-        "seedPopularity": 0.0099
+        "seedPopularity": 0.0095
+      },
+      {
+        "canonical": "TV, TV, TV, sports",
+        "aliases": [
+          "TV TV TV"
+        ],
+        "seedPopularity": 0.019
+      },
+      {
+        "canonical": "The fish AI moves out of the way",
+        "aliases": [
+          "Fish AI"
+        ],
+        "seedPopularity": 0.019
       }
     ],
     "notes": "Memorable lines said publicly by industry figures at showcases, interviews or online"
@@ -15724,106 +15733,101 @@
       {
         "canonical": "Fix-It Felix Jr.",
         "aliases": [],
-        "seedPopularity": 0.1429
+        "seedPopularity": 0.1446
       },
       {
         "canonical": "Sugar Rush",
         "aliases": [],
-        "seedPopularity": 0.119
+        "seedPopularity": 0.1205
       },
       {
         "canonical": "Hero's Duty",
         "aliases": [],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0723
       },
       {
         "canonical": "OASIS",
         "aliases": [],
-        "seedPopularity": 0.0952
+        "seedPopularity": 0.0964
       },
       {
         "canonical": "Free City",
         "aliases": [],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0723
       },
       {
         "canonical": "Bonestorm",
         "aliases": [],
-        "seedPopularity": 0.0952
+        "seedPopularity": 0.0964
       },
       {
         "canonical": "Roy: A Life Well Lived",
         "aliases": [
           "Roy"
         ],
-        "seedPopularity": 0.0714
+        "seedPopularity": 0.0723
       },
       {
         "canonical": "Space Paranoids",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.0361
       },
       {
         "canonical": "Global Thermonuclear War",
         "aliases": [],
-        "seedPopularity": 0.0357
+        "seedPopularity": 0.0361
       },
       {
         "canonical": "Starfighter",
         "aliases": [],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       },
       {
         "canonical": "Mythic Quest",
         "aliases": [],
-        "seedPopularity": 0.0476
+        "seedPopularity": 0.0482
       },
       {
         "canonical": "Better Than Life",
         "aliases": [],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       },
       {
         "canonical": "Striking Vipers",
         "aliases": [],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       },
       {
         "canonical": "Slayers",
         "aliases": [],
-        "seedPopularity": 0.0119
+        "seedPopularity": 0.012
       },
       {
         "canonical": "Demonik",
         "aliases": [],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       },
       {
         "canonical": "Bandersnatch",
         "aliases": [],
-        "seedPopularity": 0.0357
-      },
-      {
-        "canonical": "Blips and Chitz",
-        "aliases": [],
-        "seedPopularity": 0.0119
+        "seedPopularity": 0.0361
       },
       {
         "canonical": "Stay Alive",
         "aliases": [],
-        "seedPopularity": 0.0119
+        "seedPopularity": 0.012
       },
       {
         "canonical": "Jumanji",
         "aliases": [],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       },
       {
         "canonical": "Sword Art Online",
         "aliases": [
           "SAO"
         ],
-        "seedPopularity": 0.0238
+        "seedPopularity": 0.0241
       }
     ],
     "notes": "Made-up games featured in film or TV (incl. those later made real)"
