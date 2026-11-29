@@ -1,6 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
 import { PaperDoll, auraFor } from "@/components/game/PaperDoll";
+import { PetSprite } from "@/components/game/PetSprite";
+import { TierBadge } from "@/components/ui";
+import type { Tier } from "@/lib/game/config";
 import { useGame } from "@/components/game/GameContext";
 import { Button, Modal, Panel, cn, useToast } from "@/components/ui";
 import { CLASSES } from "@/lib/character/classes";
@@ -9,6 +12,7 @@ import { ROW_LEVELS, TALENT_TREES, ULTIMATES, canSpend, type TalentNode, type Ta
 import { play } from "@/lib/client/sfx";
 import type { PoseName } from "@/lib/sprites/hero-manifest";
 
+interface PetRow { id: string; name: string; sprite: string; rarity: Tier; blurb: string; owned: boolean; power: { strike: number; hpPct: number; crit: number } }
 interface TalentState { ranks: TalentRanks; total: number; spent: number; level: number }
 
 const PREVIEW_POSES: { label: string; poses: PoseName[] }[] = [
@@ -25,15 +29,18 @@ export function HeroClient() {
   const [facing, setFacing] = useState<"left" | "right">("right");
   const [pose, setPose] = useState<PoseName | undefined>();
   const [node, setNode] = useState<TalentNode | null>(null);
+  const [pets, setPets] = useState<{ activePetId: string | null; pets: PetRow[] } | null>(null);
+  const [petInfo, setPetInfo] = useState<PetRow | null>(null);
   const def = CLASSES[hero.cls];
   const aura = auraFor(hero.gear);
 
   useEffect(() => {
     let alive = true;
-    Promise.all([fetch("/api/items").then((r) => r.json()), fetch("/api/talents").then((r) => r.json())]).then(([inv, t]) => {
+    Promise.all([fetch("/api/items").then((r) => r.json()), fetch("/api/talents").then((r) => r.json()), fetch("/api/pets").then((r) => r.json())]).then(([inv, t, p]) => {
       if (!alive) return;
       setStats((inv as { stats: CombatStats }).stats);
       setTalents(t as TalentState);
+      setPets(p as { activePetId: string | null; pets: PetRow[] });
     });
     return () => {
       alive = false;
@@ -65,6 +72,17 @@ export function HeroClient() {
       toast("Ability points refunded.", "info");
       void refresh();
     }
+  }
+
+  async function choosePet(id: string | null) {
+    const res = await fetch("/api/pets", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ petId: id }) });
+    if (!res.ok) return toast("Could not change pet.", "error");
+    play("equip");
+    setPets((p) => (p ? { ...p, activePetId: id } : p));
+    setPetInfo(null);
+    const inv = await fetch("/api/items").then((r) => r.json());
+    setStats((inv as { stats: CombatStats }).stats);
+    void refresh();
   }
 
   const tree = TALENT_TREES[hero.cls];
@@ -129,6 +147,52 @@ export function HeroClient() {
           </dl>
         </Panel>
       )}
+
+      {pets && (
+        <Panel title="Pets" className="mt-10">
+          <p className="mb-2 text-[12px] text-[#c9c3b6]">Rare daily answers can hatch pet eggs (7-day streaks too). Your active pet fights beside you every turn and gives a small HP and crit bonus.</p>
+          <ul className="grid grid-cols-4 gap-1.5">
+            {pets.pets.map((p) => (
+              <li key={p.id}>
+                <button
+                  type="button"
+                  onClick={() => setPetInfo(p)}
+                  aria-label={p.owned ? `${p.name}, ${p.rarity}${pets.activePetId === p.id ? ", active" : ""}` : `Unknown ${p.rarity} pet, not hatched yet`}
+                  className={cn("relative flex w-full flex-col items-center rounded border-[3px] bg-[#1a1626] p-1 focus-pixel", pets.activePetId === p.id ? "border-gold-400" : "border-[#3a3448]")}
+                >
+                  <PetSprite sprite={p.sprite} size={44} locked={!p.owned} />
+                  <span className="mt-0.5 w-full truncate text-center font-pixel text-[9px]">{p.owned ? p.name : "???"}</span>
+                  <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: { common: "#c9c3b6", uncommon: "#3fd35c", rare: "#3f9bff", epic: "#b45cff", legendary: "#ff9a2e", mythic: "#ff4d5e" }[p.rarity] }} aria-hidden />
+                  {pets.activePetId === p.id && <span className="absolute left-0.5 top-0.5 text-[10px]" aria-hidden>⭐</span>}
+                </button>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-2 text-center text-[12px]">{pets.pets.filter((p) => p.owned).length}/{pets.pets.length} collected</p>
+        </Panel>
+      )}
+
+      <Modal open={!!petInfo} onClose={() => setPetInfo(null)} title={petInfo?.owned ? petInfo.name : "Unknown pet"}>
+        {petInfo && (
+          <div className="space-y-3 text-center">
+            <PetSprite sprite={petInfo.sprite} size={96} locked={!petInfo.owned} />
+            <div><TierBadge tier={petInfo.rarity} /></div>
+            {petInfo.owned ? (
+              <>
+                <p className="text-[14px]">{petInfo.blurb}</p>
+                <p className="font-pixel text-[12px] text-[#8fd3ff]">Strikes for {Math.round(petInfo.power.strike * 100)}% attack · +{Math.round(petInfo.power.hpPct * 100)}% HP · +{petInfo.power.crit}% crit</p>
+                {pets?.activePetId === petInfo.id ? (
+                  <Button block variant="dark" onClick={() => choosePet(null)}>Send to rest</Button>
+                ) : (
+                  <Button block variant="green" onClick={() => choosePet(petInfo.id)}>Make active</Button>
+                )}
+              </>
+            ) : (
+              <p className="text-[14px]">Not hatched yet. Give rarer daily answers for a better chance at a {petInfo.rarity} egg!</p>
+            )}
+          </div>
+        )}
+      </Modal>
 
       {talents && (
         <Panel title="Ability Tree" className="mt-10">

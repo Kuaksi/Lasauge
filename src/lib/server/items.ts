@@ -5,10 +5,8 @@ import { HttpError } from "./api";
 import { db } from "./db";
 import { fromDbClass } from "@/lib/character/classes";
 import { GEAR, type Tier } from "@/lib/game/config";
-import { sumStats } from "@/lib/gear/items";
-import { deriveStats } from "@/lib/combat/stats";
+import { buildProfile } from "@/lib/combat/profile";
 import { itemView } from "./run";
-import { talentBonuses } from "@/lib/combat/talents";
 
 /** Equip an item from the bag, unequipping whatever was in that slot. */
 export async function equipItem(character: Character, itemId: string) {
@@ -28,7 +26,7 @@ export async function inventory(character: Character) {
   const cls = fromDbClass(character.class);
   const items = await db.item.findMany({ where: { characterId: character.id }, orderBy: [{ equipped: "desc" }, { createdAt: "desc" }] });
   const equipped = items.filter((i) => i.equipped);
-  const stats = deriveStats(cls, character.level, sumStats(equipped), talentBonuses(cls, character.talents));
+  const stats = buildProfile(character.name, cls, character.level, equipped, character.talents, character.activePetId).stats;
   return {
     cls,
     level: character.level,

@@ -116,6 +116,7 @@ model Character {
   titles           String[]  @default([])
   /// ability tree: { nodeId: rank }. Points available = level - 1 - spent.
   talents          Json      @default("{}")
+  activePetId      String?
   activeTitle      String?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
@@ -123,6 +124,7 @@ model Character {
   items            Item[]
   stageProgress    StageProgress[]
   battleAttempts   BattleAttempt[]
+  pets             CharacterPet[]
 
   @@index([class])
   @@index([highestStage])
@@ -302,4 +304,15 @@ model AuthRateLimit {
   lastRequest BigInt
 
   @@map("auth_rate_limit")
+}
+
+/// Pets collected from daily-question eggs.
+model CharacterPet {
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  petId       String
+  obtainedAt  DateTime  @default(now())
+  source      String    @default("daily")
+
+  @@id([characterId, petId])
 }

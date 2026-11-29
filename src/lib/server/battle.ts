@@ -21,7 +21,7 @@ const DROP_CHANCE = 0.25;
 
 async function serverProfile(character: Character) {
   const equipped = await db.item.findMany({ where: { characterId: character.id, equipped: true } });
-  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents);
+  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents, character.activePetId);
 }
 
 export async function battleMap(character: Character) {

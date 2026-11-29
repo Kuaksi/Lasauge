@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
+import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
 import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
@@ -234,7 +235,8 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
     const t = setTimeout(() => {
       setOpened(true);
       playLoot(result.item?.tier ?? result.tier!);
-      if (result.item && result.equipped && result.item.power > result.equipped.power) setTimeout(() => setUpgradeOpen(true), 700);
+      if (result.pet) setTimeout(() => playLoot(result.pet!.rarity), 500);
+      if (result.item && result.equipped && result.item.power > result.equipped.power) setTimeout(() => setUpgradeOpen(true), 900);
     }, prefersReducedMotion() ? 50 : 900);
     return () => clearTimeout(t);
   }, [result]);
@@ -286,6 +288,16 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
         </div>
       )}
       {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
+      {opened && result.pet && (
+        <div className="pop-in mt-3 flex items-center gap-3 border-[3px] border-[#140d08] bg-[#2a2444] p-2">
+          <PetSprite sprite={result.pet.sprite} size={56} label={result.pet.name} />
+          <div className="text-left">
+            <p className="font-pixel text-[14px] text-gold-300">🥚 A pet egg hatched!</p>
+            <p className="text-[14px]"><b>{result.pet.name}</b> <TierBadge tier={result.pet.rarity} size="sm" /></p>
+            <p className="text-[12px] text-[#c9c3b6]">{result.pet.isNew ? "New companion! Set it active on the Hero screen." : `Already owned — converted to +${result.pet.essence} 💠`}</p>
+          </div>
+        </div>
+      )}
       <Button size="lg" block className="mt-4" onClick={onNext} disabled={busy || (result.correct && !opened)}>
         {result.runFinished ? "See Results" : "Next Question"}
       </Button>

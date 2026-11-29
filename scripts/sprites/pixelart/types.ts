@@ -6,7 +6,7 @@
 export interface MatrixSprite {
   id: string;
   /** 32 for regular monsters, 96 for bosses */
-  size: 32 | 96;
+  size: 32 | 48 | 64 | 96;
   /** char → "#rrggbb". Use 4-tone hue-shifted ramps per material (outline, shadow, base, highlight). */
   palette: Record<string, string>;
   /** Palette keys that glow (eyes, fire, runes): the renderer adds a soft halo around them. */

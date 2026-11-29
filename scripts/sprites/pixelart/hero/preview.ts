@@ -24,7 +24,7 @@ if (body) layers.push(renderPosed(body));
 const face = load<{ faces: HeadLayer[] }>("faces.ts")?.faces?.[Number(faceIdx)];
 if (face) layers.push(pickRow(renderHead(face, anchors, null, true), 0));
 if (hair) layers.push(pickRow(renderHead(hair, anchors, null, true), 1));
-if (gear && t) for (const k of ["pants", "boots", "chest", "belt", "gloves"]) gear[k] && layers.push(renderPosed(gear[k] as PosedLayer, t));
+if (gear && t) for (const k of ["pants", "boots", "chest", "belt", "gloves"]) if (gear[k]) layers.push(renderPosed(gear[k] as PosedLayer, t));
 if (gear && t && gear.helmet) layers.push(renderHead(gear.helmet as HeadLayer, anchors, t));
 if (weapons && t) {
   if (weapons.offhands?.[cls]) layers.push(renderPosed(weapons.offhands[cls], t));

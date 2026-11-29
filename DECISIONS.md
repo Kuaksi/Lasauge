@@ -103,3 +103,8 @@ Newest entries are added at the bottom of each section.
 - The input log is now just the ordered list of actions; the server replays it (seed + server stats).
   A log that stops before the fight ends counts as a loss.
 - Re-tuned with `pnpm sim --fit` (`hpK` 16, `atkK` 0.26); see BALANCE.md.
+- **Pets unlock through the daily questions** (requested): every correct daily answer rolls for an egg
+  (0% Common → 35% Mythic answers); the pet's rarity is rolled from `PET_DROP` (Mythic pets ≤5% even from a
+  Mythic answer). 7-day streak milestones also hatch an egg. 12 pets, 2 per rarity, using the hand-drawn
+  monster art as baby companions; duplicates convert to Essence. The active pet attacks every turn for any
+  class (Hunters' class pet still scales with Pack Bond) and grants +HP% and +crit by rarity.

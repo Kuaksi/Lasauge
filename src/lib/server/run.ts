@@ -10,6 +10,8 @@ import { HttpError } from "./api";
 import { ensureDailySet, yesterdayOf } from "./daily";
 import { db } from "./db";
 import { applyXp, nextStreak, streakMilestone } from "./progression";
+import { grantPet, type PetDrop } from "./pets";
+import { hatch, rollPet } from "@/lib/game/pets";
 
 type Tx = Parameters<Parameters<typeof db.$transaction>[0]>[0];
 
@@ -73,6 +75,7 @@ export interface AnswerResult {
   equipped: ItemView | null;
   levelUp: { from: number; to: number } | null;
   runFinished: boolean;
+  pet: PetDrop | null;
 }
 
 export type QuestState = {
@@ -214,6 +217,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
     let item: Item | null = null;
     let equipped: Item | null = null;
     let essenceGained = 0;
+    let petDrop: PetDrop | null = null;
 
     if (answer) {
       const [{ count }] = await tx.$queryRaw<{ count: number }[]>`
@@ -228,6 +232,8 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       const gen = generateItem({ cls, slot: sub.slot as Slot, tier: rollDropTier(tier), itemLevel: fresh.level });
       item = await tx.item.create({ data: { characterId: fresh.id, ...gen, stats: gen.stats, source: "trivia" } });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });
+      const egg = rollPet(tier);
+      if (egg) petDrop = await grantPet(tx, fresh.id, egg, "daily");
       if (elapsed < TRIVIA.suspiciousFastMs && rawText.length >= TRIVIA.suspiciousMinLength) {
         await tx.suspiciousEvent.create({ data: { characterId: fresh.id, kind: "fast_correct", detail: { dayKey, questionId: question.id, elapsed, rawText } } });
       }
@@ -284,6 +290,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       equipped: equipped ? itemView(equipped, cls) : null,
       levelUp: xp.levelsGained > 0 ? { from: fresh.level, to: xp.level } : null,
       runFinished: isLast,
+      pet: petDrop,
     } satisfies AnswerResult;
   });
   return result;
@@ -313,6 +320,7 @@ async function finishRun(tx: Tx, runId: string, characterId: string, now: Date) 
       titles: milestone?.title && !c.titles.includes(milestone.title) ? { push: milestone.title } : undefined,
     },
   });
+  if (milestone) await grantPet(tx, characterId, hatch(streak >= 28 ? "legendary" : streak >= 14 ? "epic" : "rare"), "streak");
 }
 
 export interface RunResults {
@@ -374,6 +382,7 @@ export async function runResults(character: Character, dayKey: string, opts: { e
       equipped: null,
       levelUp: null,
       runFinished: true,
+      pet: null,
       rarest,
     };
   });

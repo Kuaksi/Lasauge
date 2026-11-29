@@ -32,6 +32,8 @@ export interface HeroProfile {
   mods: SkillMods[];
   ultimate: boolean;
   uniqueEffects: string[];
+  /** active companion pet (any class) */
+  pet?: { id: string; name: string; sprite: string; strike: number } | null;
 }
 
 export interface SkillDef {
@@ -150,7 +152,7 @@ export class Battle {
     this.rng = createRng(seed);
     const s = profile.stats;
     this.skills = SKILLS[profile.cls];
-    this.hasPet = profile.cls === "hunter";
+    this.hasPet = profile.cls === "hunter" || !!profile.pet;
     this.hero = {
       hp: s.hp,
       maxHp: s.hp,
@@ -408,11 +410,13 @@ export class Battle {
 
   private petTurn(out: BattleEvent[]) {
     if (!this.hasPet || this.boss.hp <= 0) return;
-    const frenzy = this.hero.buffs.petFrenzy > 0;
-    const packBond = 1 + this.profile.level * 0.02;
+    const hunter = this.profile.cls === "hunter";
+    const frenzy = hunter && this.hero.buffs.petFrenzy > 0;
+    // Hunters' class pet scales with Pack Bond; other classes' companions hit by pet rarity.
+    const base = hunter ? Math.max(0.45, this.profile.pet?.strike ?? 0) * (1 + this.profile.level * 0.02) : (this.profile.pet?.strike ?? 0);
     const hits = (frenzy ? 2 : 1) * (this.has("Pet attacks twice") ? 2 : 1);
     out.push({ t: "attack", source: "pet" });
-    for (let k = 0; k < hits; k++) this.hit(0.45 * packBond * (frenzy ? 1 + this.profile.mods[2].effectPct : 1), "physical", "pet", out);
+    for (let k = 0; k < hits; k++) this.hit(base * (frenzy ? 1 + this.profile.mods[2].effectPct : 1), "physical", "pet", out);
   }
 
   private bossTurn(out: BattleEvent[]) {

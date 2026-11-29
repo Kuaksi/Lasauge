@@ -44,6 +44,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
   const bossDef = opts.stage.enemies[0].def;
   const bossSize = MONSTER_SIZE(bossDef.sprite);
   const R = opts.reducedMotion;
+  const petSprite = opts.profile.pet?.sprite ?? (opts.profile.cls === "hunter" ? "beast-wolf" : null);
 
   let ready!: (s: ArenaScene) => void;
   const sceneReady = new Promise<ArenaScene>((r) => (ready = r));
@@ -68,7 +69,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.load.spritesheet("floor", `/sprites/arena/floor-${bg}.png`, { frameWidth: 32, frameHeight: 32 });
       this.load.spritesheet("props", `/sprites/arena/props-${bg}.png`, { frameWidth: 32, frameHeight: 48 });
       this.load.spritesheet("boss", `/sprites/monsters/${bossDef.sprite}.png`, { frameWidth: bossSize, frameHeight: bossSize });
-      if (opts.profile.cls === "hunter") this.load.spritesheet("wolf", "/sprites/monsters/beast-wolf.png", { frameWidth: MONSTER_SIZE("beast-wolf"), frameHeight: MONSTER_SIZE("beast-wolf") });
+      if (petSprite) this.load.spritesheet("pet", `/sprites/monsters/${petSprite}.png`, { frameWidth: MONSTER_SIZE(petSprite), frameHeight: MONSTER_SIZE(petSprite) });
       this.load.image("glow", "/sprites/fx/glow.png");
       this.load.image("spark", "/sprites/fx/spark.png");
     }
@@ -104,7 +105,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.boss = this.add.sprite(BOSS_POS.x, BOSS_POS.y, "boss", 0).setOrigin(0.5, 0.95).setScale(scale).setDepth(BOSS_POS.y);
       this.add.ellipse(HERO_POS.x, HERO_POS.y + 2, 46, 12, 0x000000, 0.35).setDepth(HERO_POS.y - 300);
       this.hero = this.add.sprite(HERO_POS.x, HERO_POS.y, "hero", 0).setOrigin(0.5, 0.95).setDepth(HERO_POS.y);
-      if (opts.profile.cls === "hunter") this.pet = this.add.sprite(HERO_POS.x - 40, HERO_POS.y + 14, "wolf", 0).setOrigin(0.5, 0.95).setScale(44 / MONSTER_SIZE("beast-wolf")).setFlipX(true).setDepth(HERO_POS.y + 14);
+      if (petSprite) this.pet = this.add.sprite(HERO_POS.x - 42, HERO_POS.y + 14, "pet", 0).setOrigin(0.5, 0.95).setScale(44 / MONSTER_SIZE(petSprite)).setFlipX(true).setDepth(HERO_POS.y + 14);
       this.cameras.main.flash(300, 255, 255, 255);
       ready(this);
     }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
+import { PetSprite } from "@/components/game/PetSprite";
 import { TorchFlame } from "@/components/game/TorchFlame";
 import { useGame } from "@/components/game/GameContext";
 import { Button, Panel } from "@/components/ui";
@@ -64,6 +65,11 @@ export function HubScene({ emailVerified }: { emailVerified: boolean }) {
           <div className="absolute" style={{ left: 94, top: 128 * S + OFFSET_Y - 61 * 3 }}>
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} label={`${hero.name} idling in the town square`} />
           </div>
+          {hero.pet && (
+            <div className="bob absolute" style={{ left: 60, top: 128 * S + OFFSET_Y - 46 }}>
+              <span className="inline-block -scale-x-100"><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
+            </div>
+          )}
           {/* wandering cat */}
           <div aria-hidden className="cat-walk absolute" style={{ top: 140 * S + OFFSET_Y - 48 }} />
         </div>
