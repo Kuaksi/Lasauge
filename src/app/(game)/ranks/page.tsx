@@ -1,5 +1,7 @@
-import { Panel } from "@/components/ui";
+import { RanksClient } from "./RanksClient";
 
-export default function Page() {
-  return <div className="p-4 pt-10"><Panel title="Coming soon"><p>This screen is being forged.</p></Panel></div>;
+export const metadata = { title: "Ranks" };
+
+export default function RanksPage() {
+  return <RanksClient />;
 }
