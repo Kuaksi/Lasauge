@@ -156,8 +156,8 @@ export function CharacterCreator() {
         <div className="absolute left-1/2 top-0 h-full w-[384px] -translate-x-1/2">
           <TorchFlame x={8 * 4 + 2} y={64 * 4 - 188} />
           <TorchFlame x={88 * 4 + 2} y={64 * 4 - 188} />
-          <div className={cn("absolute left-1/2 -translate-x-1/2", rolling && "shake")} style={{ top: 300 - 186 }}>
-            <PaperDoll appearance={look} cls={cls} gear={STARTER} scale={4} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
+          <div className={cn("absolute left-1/2 -translate-x-1/2", rolling && "shake")} style={{ top: 300 - 61 * 3 }}>
+            <PaperDoll appearance={look} cls={cls} gear={STARTER} scale={3} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
           </div>
           {step === 1 && (
             <>

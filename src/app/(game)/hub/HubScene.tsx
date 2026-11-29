@@ -61,7 +61,7 @@ export function HubScene({ emailVerified }: { emailVerified: boolean }) {
             )}
           </Link>
           {/* hero */}
-          <div className="absolute" style={{ left: 30 * S, top: 118 * S + OFFSET_Y - 46 * 3 }}>
+          <div className="absolute" style={{ left: 94, top: 120 * S + OFFSET_Y - 61 * 3 }}>
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} label={`${hero.name} idling in the town square`} />
           </div>
           {/* wandering cat */}

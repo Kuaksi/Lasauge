@@ -49,7 +49,7 @@ export const EYE_COLORS: { name: string; color: string }[] = [
 ];
 
 export const FACES = ["Calm", "Grin", "Fierce", "Freckled", "Scarred", "Bearded"] as const;
-export const HAIR_STYLES = ["Short", "Spiky", "Long", "Ponytail", "Mohawk", "Bob", "Shaved", "Braids", "Messy", "Topknot"] as const;
+export const HAIR_STYLES = ["Short", "Spiky", "Long", "Ponytail", "Mohawk", "Bob", "Shaved", "Twin Tails", "Messy", "Topknot"] as const;
 export const BODY_TYPES = ["Lean", "Sturdy"] as const;
 
 export const appearanceSchema = z.object({

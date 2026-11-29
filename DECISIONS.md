@@ -64,3 +64,10 @@ Newest entries are added at the bottom of each section.
 - Questions are served one at a time; the next question's 20 s timer starts only when the player taps
   "Next question" (`POST /api/daily/next`), so the reveal animation never eats into the timer.
 - A full bag never destroys loot: drops always land in the bag; the UI asks you to salvage when over 30.
+- **Chibi art style** (requested, reference: collection/costume screens of chibi mobile MMOs): heroes are
+  ~2.3 heads tall on 64×64 frames with big anime eyes, blush and two-part hair (back + bangs).
+- **Item names come from the design sheet** "Weapons & Gear Names" (1,837 names, 11 slots × 6 rarities),
+  imported to `data/gear-names.json`. Sheet slots map Hat→helmet, Shoes→boots, Shield→off-hand,
+  Weapons→weapon; the rest map by name. Stats and class base types are still generated.
+- **Mythic / Legendary auras**: the paper doll traces the hero's silhouette into an animated glow (gold for
+  Legendary, flowing rainbow flames for Mythic) with rising sparks, plus a rune circle at 3+ Mythics.

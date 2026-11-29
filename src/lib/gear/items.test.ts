@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { TIERS } from "@/lib/game/config";
-import { effectiveStats, generateItem, mainBudget, powerScore } from "./items";
+import { SLOTS, TIERS } from "@/lib/game/config";
+import { effectiveStats, generateItem, mainBudget, namePoolFor, powerScore } from "./items";
 
 const seeded = (s: number) => () => ((s = (s * 16807) % 2147483647) / 2147483647);
 
@@ -32,8 +32,10 @@ describe("item generation", () => {
     const it = { slot: "weapon", tier: "common", itemLevel: 1, upgradeLevel: 5, stats: { attack: 100 } };
     expect(effectiveStats(it).attack).toBe(130);
   });
-  it("names include the tier word above common", () => {
-    expect(generateItem({ cls: "hunter", slot: "helmet", tier: "epic", itemLevel: 3, rand: seeded(3) }).name).toMatch(/^Epic /);
+  it("takes names from the curated gear list", () => {
+    const it = generateItem({ cls: "hunter", slot: "helmet", tier: "mythic", itemLevel: 3, rand: seeded(3) });
+    expect(namePoolFor("helmet", "mythic")).toContain(it.name);
+    for (const slot of SLOTS) for (const tier of TIERS) expect(namePoolFor(slot, tier).length).toBeGreaterThan(0);
     expect(generateItem({ cls: "hunter", slot: "weapon", tier: "common", itemLevel: 1, starter: true }).name).toBe("Recruit's Bow");
   });
 });

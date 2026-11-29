@@ -1,6 +1,18 @@
 import { CLASSES, type ClassId, type PrimaryStat } from "@/lib/character/classes";
 import { GEAR, TIER_BY_ID, type Slot, type Tier } from "@/lib/game/config";
 import { ARMOR_FAMILY_BY_CLASS } from "@/lib/sprites/hero-manifest";
+import gearNames from "../../../data/gear-names.json";
+
+/** Curated item names (data/gear-names.json, imported from the design sheet), keyed by our slot ids. */
+const SHEET_SLOT: Record<Slot, string> = {
+  weapon: "Weapons", offhand: "Shield", helmet: "Hat", chest: "Chest", pants: "Pants", gloves: "Gloves",
+  boots: "Shoes", belt: "Belt", cape: "Cape", amulet: "Amulet", ring: "Ring",
+};
+const NAMES = gearNames as Record<string, Partial<Record<Tier, string[]>>>;
+
+export function namePoolFor(slot: Slot, tier: Tier): string[] {
+  return NAMES[SHEET_SLOT[slot]]?.[tier] ?? [];
+}
 
 export type StatKey = "str" | "agi" | "int" | "spi" | "sta" | "armor" | "crit" | "haste" | "attack";
 export type ItemStats = Partial<Record<StatKey, number>>;
@@ -152,11 +164,13 @@ export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemL
   }
 
   const baseType = opts.starter ? baseTypeFor(cls, slot, rand, true) : baseTypeFor(cls, slot, rand);
+  const namePool = opts.starter ? [] : namePoolFor(slot, tier);
   const adj = opts.starter ? "Recruit's" : pick(rand, ADJECTIVES[tier]);
   const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` of ${pick(rand, SUFFIXES)}` : "";
   const tierWord = tier === "common" ? "" : `${TIER_BY_ID[tier].label} `;
+  const generatedName = `${tierWord}${adj} ${baseType}${suffix}`;
   const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || slot === "ring" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
-  return { slot, tier, baseType, name: `${tierWord}${adj} ${baseType}${suffix}`, itemLevel, stats, uniqueEffect };
+  return { slot, tier, baseType, name: namePool.length ? pick(rand, namePool) : generatedName, itemLevel, stats, uniqueEffect };
 }
 
 /** Item stats with upgrade levels applied (+6% per level). */

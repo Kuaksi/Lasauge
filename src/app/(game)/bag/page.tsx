@@ -1,5 +1,7 @@
-import { Panel } from "@/components/ui";
+import { BagClient } from "./BagClient";
 
-export default function Page() {
-  return <div className="p-4 pt-10"><Panel title="Coming soon"><p>This screen is being forged.</p></Panel></div>;
+export const metadata = { title: "Bag" };
+
+export default function BagPage() {
+  return <BagClient />;
 }

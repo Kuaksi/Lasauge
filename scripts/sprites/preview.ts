@@ -20,12 +20,16 @@ combos.forEach((c, ci) => {
   KEY_COLORS.skin.forEach((k, i) => swap.set(hex(k).join(), hex(SKIN_TONES[c.skin].colors[i])));
   KEY_COLORS.hair.forEach((k, i) => swap.set(hex(k).join(), hex(HAIR_COLORS[c.hc].colors[i])));
   swap.set(hex(KEY_COLORS.eye[0]).join(), hex(EYE_COLORS[c.eye].color));
-  const layers = [`hero/body-${c.body}.png`, `hero/face-${c.face}.png`, `hero/hair-${c.hair}.png`];
-  if (c.tier !== "none") layers.push(`hero/pants-${c.fam}-${c.tier}.png`, `hero/chest-${c.fam}-${c.tier}.png`, `hero/helmet-${c.fam}-${c.tier}.png`, `hero/weapon-${c.cls}-${c.tier}.png`, `hero/amulet-${c.tier}.png`);
-  for (const l of layers) {
+  const layers: (string | [string, number])[] = [[`hero/hair-${c.hair}.png`, 0], `hero/body-${c.body}.png`, `hero/face-${c.face}.png`, [`hero/hair-${c.hair}.png`, 1]];
+  if (c.tier !== "none") {
+    layers.splice(1, 0, `hero/cape-${c.fam}-${c.tier}.png`);
+    layers.push(`hero/pants-${c.fam}-${c.tier}.png`, `hero/boots-${c.fam}-${c.tier}.png`, `hero/chest-${c.fam}-${c.tier}.png`, `hero/belt-${c.fam}-${c.tier}.png`, `hero/gloves-${c.fam}-${c.tier}.png`, `hero/helmet-${c.fam}-${c.tier}.png`, `hero/offhand-${c.cls}-${c.tier}.png`, `hero/weapon-${c.cls}-${c.tier}.png`, `hero/amulet-${c.tier}.png`);
+  }
+  for (const entry of layers) {
+    const [l, row] = typeof entry === "string" ? [entry, 0] : entry;
     const png = load(l);
     for (let y = 0; y < FRAME; y++) for (let x = 0; x < FRAME; x++) {
-      const si = (y * png.width + c.pose * FRAME + x) * 4;
+      const si = ((y + row * FRAME) * png.width + c.pose * FRAME + x) * 4;
       const a = png.data[si + 3];
       if (!a) continue;
       let rgb = [png.data[si], png.data[si + 1], png.data[si + 2]];

@@ -46,22 +46,31 @@ export interface HeroLook {
 export function heroLookKey(look: HeroLook): string {
   const a = look.appearance;
   const g = look.gear;
-  return [a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, g.weapon, g.helmet, g.chest, g.pants, g.amulet].join("|");
+  return [a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
 }
 
-export function heroLayerUrls(look: HeroLook): { url: string; rows: 1 | 2 }[] {
+/** row: a fixed sheet row, or "blink" (row 0 open / row 1 closed, following the output row). */
+export type Layer = { url: string; row: number | "blink" };
+
+export function heroLayerUrls(look: HeroLook): Layer[] {
   const { appearance: a, cls, gear } = look;
   const fam = ARMOR_FAMILY_BY_CLASS[cls];
-  const layers: { url: string; rows: 1 | 2 }[] = [
-    { url: heroSheet.body(a.bodyType), rows: 1 },
-    { url: heroSheet.face(a.face), rows: 2 },
-    { url: heroSheet.hair(a.hairStyle), rows: 1 },
-  ];
-  if (gear.pants) layers.push({ url: heroSheet.armor("pants", fam, gear.pants), rows: 1 });
-  if (gear.chest) layers.push({ url: heroSheet.armor("chest", fam, gear.chest), rows: 1 });
-  if (gear.helmet) layers.push({ url: heroSheet.armor("helmet", fam, gear.helmet), rows: 1 });
-  if (gear.weapon) layers.push({ url: heroSheet.weapon(cls, gear.weapon), rows: 1 });
-  if (gear.amulet) layers.push({ url: heroSheet.amulet(gear.amulet), rows: 1 });
+  const layers: Layer[] = [{ url: heroSheet.hair(a.hairStyle), row: 0 }];
+  if (gear.cape) layers.push({ url: heroSheet.armor("cape", fam, gear.cape), row: 0 });
+  layers.push(
+    { url: heroSheet.body(a.bodyType), row: 0 },
+    { url: heroSheet.face(a.face), row: "blink" },
+    { url: heroSheet.hair(a.hairStyle), row: 1 },
+  );
+  if (gear.pants) layers.push({ url: heroSheet.armor("pants", fam, gear.pants), row: 0 });
+  if (gear.boots) layers.push({ url: heroSheet.armor("boots", fam, gear.boots), row: 0 });
+  if (gear.chest) layers.push({ url: heroSheet.armor("chest", fam, gear.chest), row: 0 });
+  if (gear.belt) layers.push({ url: heroSheet.armor("belt", fam, gear.belt), row: 0 });
+  if (gear.gloves) layers.push({ url: heroSheet.armor("gloves", fam, gear.gloves), row: 0 });
+  if (gear.helmet) layers.push({ url: heroSheet.armor("helmet", fam, gear.helmet), row: 0 });
+  if (gear.offhand) layers.push({ url: heroSheet.offhand(cls, gear.offhand), row: 0 });
+  if (gear.weapon) layers.push({ url: heroSheet.weapon(cls, gear.weapon), row: 0 });
+  if (gear.amulet) layers.push({ url: heroSheet.amulet(gear.amulet), row: 0 });
   return layers;
 }
 
@@ -81,7 +90,7 @@ export function composeHero(look: HeroLook): Promise<HTMLCanvasElement> {
       ctx.imageSmoothingEnabled = false;
       for (let row = 0; row < 2; row++) {
         layers.forEach((l, i) => {
-          const srcRow = l.rows === 2 ? row : 0;
+          const srcRow = l.row === "blink" ? row : l.row;
           ctx.drawImage(images[i], 0, srcRow * FRAME, canvas.width, FRAME, 0, row * FRAME, canvas.width, FRAME);
         });
       }
