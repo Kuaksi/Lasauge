@@ -11,11 +11,12 @@ import type { StageSpec } from "@/lib/combat/stages";
 import { composeHero, type HeroLook } from "@/lib/client/hero-compositor";
 import { play } from "@/lib/client/sfx";
 import { FRAME, POSE_INDEX, type PoseName } from "@/lib/sprites/hero-manifest";
+import monsterSizes from "@/lib/sprites/monster-sizes.json";
+
 
 export const VIEW = { w: 360, h: 640 };
 /** Engine coordinates → screen: the arena sits under the top HUD. */
 const OFFSET_Y = 150;
-const BOSS_SCALE = 1.6;
 
 export interface ArenaOptions {
   seed: number;
@@ -34,7 +35,10 @@ export interface ArenaController {
   destroy(): void;
 }
 
-const MONSTER_SIZE = (sprite: string) => (/king|elder|champion|wyrm|lich/.test(sprite) ? 128 : 48);
+
+const MONSTER_SIZE = (sprite: string) => (monsterSizes as Record<string, number>)[sprite] ?? 48;
+/** On-screen height: regular monsters ~64 px, bosses ~200 px, whatever the source grid. */
+const displayScale = (sprite: string, boss: boolean) => (boss ? 200 : 64) / MONSTER_SIZE(sprite);
 
 export async function createArena(parent: HTMLElement, opts: ArenaOptions): Promise<ArenaController> {
   const PhaserLib = (await import("phaser")).default;
@@ -71,7 +75,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
         const size = MONSTER_SIZE(e.def.sprite);
         this.load.spritesheet(`m-${e.def.sprite}`, `/sprites/monsters/${e.def.sprite}.png`, { frameWidth: size, frameHeight: size });
       }
-      if (opts.profile.cls === "hunter") this.load.spritesheet("m-beast-wolf", "/sprites/monsters/beast-wolf.png", { frameWidth: 48, frameHeight: 48 });
+      if (opts.profile.cls === "hunter") this.load.spritesheet("m-beast-wolf", "/sprites/monsters/beast-wolf.png", { frameWidth: MONSTER_SIZE("beast-wolf"), frameHeight: MONSTER_SIZE("beast-wolf") });
       this.load.image("glow", "/sprites/fx/glow.png");
       this.load.image("spark", "/sprites/fx/spark.png");
     }
@@ -110,7 +114,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       // Enemies
       for (const e of battle.enemies) {
         const size = MONSTER_SIZE(e.spec.def.sprite);
-        const scale = e.spec.isBoss ? BOSS_SCALE : 1;
+        const scale = displayScale(e.spec.def.sprite, e.spec.isBoss);
         const shadow = this.add.ellipse(e.x, OFFSET_Y + e.y + 2, size * 0.7 * scale, size * 0.18 * scale, 0x000000, 0.35);
         const sprite = this.add.sprite(e.x, OFFSET_Y + e.y, `m-${e.spec.def.sprite}`, 0).setOrigin(0.5, 0.95).setScale(scale);
         this.enemies.set(e.key, { sprite, shadow, size, baseX: e.x, baseY: OFFSET_Y + e.y });
@@ -119,7 +123,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       // Hero (+ aura glow and pet)
       this.add.ellipse(0, 0, 1, 1); // keeps the display list warm
       this.hero = this.add.sprite(battle.hero.x, OFFSET_Y + battle.hero.y, "hero", 0).setOrigin(0.5, 0.95);
-      if (opts.profile.cls === "hunter") this.pet = this.add.sprite(battle.hero.x - 26, OFFSET_Y + battle.hero.y + 8, "m-beast-wolf", 0).setOrigin(0.5, 0.95).setScale(0.75).setFlipX(true);
+      if (opts.profile.cls === "hunter") this.pet = this.add.sprite(battle.hero.x - 26, OFFSET_Y + battle.hero.y + 8, "m-beast-wolf", 0).setOrigin(0.5, 0.95).setScale(40 / MONSTER_SIZE("beast-wolf")).setFlipX(true);
 
       this.input.keyboard?.on("keydown", (ev: KeyboardEvent) => {
         const map: Record<string, Action> = { Digit1: "s0", Digit2: "s1", Digit3: "s2", Digit4: "s3", KeyQ: "potion" };

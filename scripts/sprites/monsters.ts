@@ -2,7 +2,14 @@
  * Monster + boss sprites (top-down 3/4 view, facing left toward the hero), and arena floor tiles.
  * Monsters: 48×48 frames, bosses: 128×128 frames. 4 frames per sheet: idle0, idle1, attack, hurt.
  */
+import fs from "node:fs";
+import path from "node:path";
 import { PixBuf, artRng } from "../../src/lib/sprites/pixbuf";
+import { renderSheet, validateSprite } from "./pixelart/render";
+import type { MatrixSprite } from "./pixelart/types";
+
+/** Sizes of hand-authored sprites (filled during the build). */
+export const HAND_SIZES: Record<string, number> = {};
 
 const OUT = "#120a10";
 type Pal = { main: string; light: string; dark: string; accent: string; eye: string };
@@ -386,7 +393,18 @@ function glow(size: number, r: number, g: number, bl: number): PixBuf {
 
 export function buildMonsterSprites(): Record<string, PixBuf> {
   const out: Record<string, PixBuf> = {};
-  for (const [id, def] of Object.entries(SPRITES)) out[`monsters/${id}.png`] = monsterSheet(id, def);
+  for (const [id, def] of Object.entries(SPRITES)) {
+    // Prefer the hand-authored pixel-art matrix when one exists.
+    const file = path.join(__dirname, "pixelart", "monsters", `${id}.ts`);
+    if (fs.existsSync(file)) {
+      // eslint-disable-next-line @typescript-eslint/no-require-imports
+      const { sprite } = require(file) as { sprite: MatrixSprite };
+      const errs = validateSprite(sprite);
+      if (errs.length) throw new Error(errs.slice(0, 10).join("\n"));
+      out[`monsters/${id}.png`] = renderSheet(sprite);
+      HAND_SIZES[id] = sprite.size;
+    } else out[`monsters/${id}.png`] = monsterSheet(id, def);
+  }
   for (const zone of Object.keys(ZONE_FLOORS)) {
     out[`arena/floor-${zone}.png`] = floorSheet(zone);
     out[`arena/props-${zone}.png`] = propsSheet(zone);

@@ -1,0 +1,22 @@
+{
+ "slime-green": 48,
+ "slime-king": 128,
+ "beast-rat": 48,
+ "beast-wolf": 48,
+ "beast-mole": 48,
+ "flyer-bee": 48,
+ "flyer-sprite": 48,
+ "flyer-bat": 48,
+ "flyer-wraith": 48,
+ "golem-bark": 48,
+ "golem-elder": 128,
+ "golem-crab": 48,
+ "golem-glitch": 48,
+ "humanoid-skeleton": 48,
+ "humanoid-knight": 48,
+ "humanoid-champion": 128,
+ "humanoid-mage": 48,
+ "humanoid-dread": 48,
+ "wyrm-lag": 128,
+ "lich-patch": 128
+}

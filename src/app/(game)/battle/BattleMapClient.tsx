@@ -1,5 +1,4 @@
 "use client";
-/* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Panel, cn } from "@/components/ui";
@@ -71,7 +70,7 @@ export function BattleMapClient() {
                             isNext && "animate-pulse outline-3 outline-gold-300",
                           )}
                         >
-                          {s.isBoss ? <img src={`/sprites/monsters/${s.enemies[0].sprite}.png`} alt="" className="pixelated h-12 w-12 object-cover object-left" style={{ objectPosition: "0 0", width: 48, height: 48 }} /> : s.id}
+                          {s.isBoss ? <span aria-hidden className="pixelated block h-12 w-12" style={{ backgroundImage: `url(/sprites/monsters/${s.enemies[0].sprite}.png)`, backgroundSize: "192px 48px", backgroundPosition: "0 0" }} /> : s.id}
                           {s.cleared && <span className="absolute -right-1 -top-1 text-[12px]" aria-hidden>⭐</span>}
                         </Link>
                       ) : (

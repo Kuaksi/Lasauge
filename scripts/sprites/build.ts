@@ -5,7 +5,7 @@ import { PNG } from "pngjs";
 import type { PixBuf } from "../../src/lib/sprites/pixbuf";
 import { buildHeroSprites } from "./hero";
 import { buildIconSprites } from "./icons";
-import { buildMonsterSprites } from "./monsters";
+import { HAND_SIZES, MONSTER_SIZES, buildMonsterSprites } from "./monsters";
 import { buildSceneSprites } from "./scenes";
 import { buildUiSprites } from "./ui";
 
@@ -31,6 +31,8 @@ async function main() {
     }
     console.log(`${name}: ${Object.keys(files).length} sprites`);
   }
+  const sizes = { ...MONSTER_SIZES, ...HAND_SIZES };
+  fs.writeFileSync(path.resolve(__dirname, "../../src/lib/sprites/monster-sizes.json"), JSON.stringify(sizes, null, 1) + "\n");
   console.log(`wrote ${count} sprites to public/sprites`);
 }
 main();
