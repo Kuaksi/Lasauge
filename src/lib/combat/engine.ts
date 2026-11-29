@@ -17,7 +17,14 @@ export const POTIONS_PER_FIGHT = 3;
 const POTION_HEAL = 0.35;
 const POTION_CD = 30;
 
-export type Action = "s0" | "s1" | "s2" | "s3" | "potion";
+/** Skills, potion, or a movement change: `m:dx,dy` with dx, dy ∈ {-1, 0, 1} (held until the next `m:`). */
+export type MoveAction = `m:${number},${number}`;
+export type Action = "s0" | "s1" | "s2" | "s3" | "potion" | MoveAction;
+const MOVE_RE = /^m:(-1|0|1),(-1|0|1)$/;
+
+/** Arena in logical units (the renderer maps 1 unit = 1 px at scale 1). */
+export const ARENA = { w: 360, h: 280, heroSpeed: 3.2 };
+export interface Aoe { x: number; y: number; r: number }
 export type InputLog = [number, Action][];
 export type DamageKind = "physical" | "magic";
 
@@ -82,7 +89,7 @@ export type BattleEvent =
   | { t: "attack"; source: string }
   | { t: "dodge"; target: string }
   | { t: "death"; target: string }
-  | { t: "telegraph"; source: string; kind: "breath" | "root"; ticks: number }
+  | { t: "telegraph"; source: string; kind: "breath" | "root" | "slam"; ticks: number; aoe: Aoe }
   | { t: "interrupt"; source: string }
   | { t: "stunned"; target: string; ticks: number }
   | { t: "banner"; text: string }
@@ -105,7 +112,11 @@ interface EnemyState {
   revived: boolean;
   reviveAt: number;
   windupUntil: number;
-  windupKind: "breath" | "root" | null;
+  windupKind: "breath" | "root" | "slam" | null;
+  aoe: Aoe | null;
+  nextSlam: number;
+  x: number;
+  y: number;
   nextMechanic: number;
   alive: boolean;
 }
@@ -125,6 +136,9 @@ export interface HeroState {
   spells: number;
   secondWindUsed: boolean;
   nextPet: number;
+  x: number;
+  y: number;
+  move: [number, number];
 }
 
 export class Battle {
@@ -159,6 +173,9 @@ export class Battle {
       spells: 0,
       secondWindUsed: false,
       nextPet: 12,
+      x: 110,
+      y: 190,
+      move: [0, 0],
     };
     this.enemies = stage.enemies.map((e, i) => ({
       key: e.key,
@@ -175,6 +192,10 @@ export class Battle {
       reviveAt: 0,
       windupUntil: 0,
       windupKind: null,
+      aoe: null,
+      nextSlam: e.isBoss ? 60 : Infinity,
+      x: e.isBoss ? 255 : 230 + (i % 2) * 40,
+      y: e.isBoss ? 120 : 110 + i * 45,
       nextMechanic: e.mechanic === "breath" ? 100 : e.mechanic === "root" ? 80 : e.mechanic === "weakness" ? 0 : Infinity,
       alive: true,
     }));
@@ -191,7 +212,9 @@ export class Battle {
   /** Is the action usable right now? (Invalid actions are ignored — deterministic on replay too.) */
   canUse(action: Action): boolean {
     const h = this.hero;
-    if (this.over || this.tick < h.stunUntil) return false;
+    if (this.over) return false;
+    if (action.startsWith("m:")) return MOVE_RE.test(action);
+    if (this.tick < h.stunUntil) return false;
     if (action === "potion") return h.potions > 0 && this.tick >= h.potionReadyAt && h.hp < h.maxHp;
     const i = Number(action[1]);
     if (i === 3 && !this.profile.ultimate) return false;
@@ -204,6 +227,10 @@ export class Battle {
 
   cooldownTicks(i: number) {
     return Math.round((this.skills[i].cd * TICKS_PER_SECOND * (1 - this.profile.mods[i].cdPct)) / (1 + this.profile.stats.hastePct));
+  }
+
+  heroInside(aoe: Aoe | null): boolean {
+    return !!aoe && Math.hypot(this.hero.x - aoe.x, this.hero.y - aoe.y) <= aoe.r;
   }
 
   private target(): EnemyState | undefined {
@@ -304,8 +331,9 @@ export class Battle {
     }
     const counterWindup = (kind: "interrupt") => {
       if (kind !== "interrupt") return;
-      for (const e of this.alive()) if (e.windupKind && this.tick < e.windupUntil) {
+      for (const e of this.alive()) if (e.windupKind && e.windupKind !== "slam" && this.tick < e.windupUntil) {
         e.windupKind = null;
+        e.aoe = null;
         out.push({ t: "interrupt", source: e.key });
       }
     };
@@ -419,6 +447,11 @@ export class Battle {
     // player actions
     for (const a of actions) {
       if (!this.canUse(a)) continue;
+      if (a.startsWith("m:")) {
+        const [dx, dy] = a.slice(2).split(",").map(Number);
+        h.move = [dx, dy];
+        continue;
+      }
       if (a === "potion") {
         h.potions--;
         h.potionReadyAt = t + POTION_CD;
@@ -427,6 +460,13 @@ export class Battle {
         out.push({ t: "potion", amount: h.hp - before });
       } else this.cast(Number(a[1]), out);
       if (this.alive().length === 0 && !this.enemies.some((e) => e.reviveAt > t)) break;
+    }
+
+    // movement (rooted/stunned heroes can't move)
+    if ((h.move[0] || h.move[1]) && t >= h.stunUntil) {
+      const len = Math.hypot(h.move[0], h.move[1]);
+      h.x = Math.min(ARENA.w - 16, Math.max(16, h.x + (h.move[0] / len) * ARENA.heroSpeed));
+      h.y = Math.min(ARENA.h - 12, Math.max(60, h.y + (h.move[1] / len) * ARENA.heroSpeed));
     }
 
     // regen
@@ -481,21 +521,32 @@ export class Battle {
         out.push({ t: "banner", text: `${e.spec.def.name} is ENRAGED!` });
       }
       if (t < e.stunUntil) continue;
-      // telegraphed mechanics
-      if ((e.spec.mechanic === "breath" || e.spec.mechanic === "root") && t >= e.nextMechanic && !e.windupKind) {
-        const kind = e.spec.mechanic;
-        e.windupKind = kind;
-        e.windupUntil = t + (kind === "breath" ? 30 : 15);
-        e.nextMechanic = t + (kind === "breath" ? 120 : 100);
-        out.push({ t: "telegraph", source: e.key, kind, ticks: e.windupUntil - t });
+      // telegraphed mechanics: a ground circle at the hero's position — move out or counter it
+      const special = e.spec.mechanic === "breath" || e.spec.mechanic === "root" ? e.spec.mechanic : null;
+      if (!e.windupKind && special && t >= e.nextMechanic) {
+        e.windupKind = special;
+        e.aoe = { x: Math.round(h.x), y: Math.round(h.y), r: special === "breath" ? 58 : 44 };
+        e.windupUntil = t + (special === "breath" ? 30 : 15);
+        e.nextMechanic = t + (special === "breath" ? 120 : 100);
+        out.push({ t: "telegraph", source: e.key, kind: special, ticks: e.windupUntil - t, aoe: e.aoe });
+      } else if (!e.windupKind && t >= e.nextSlam) {
+        e.windupKind = "slam";
+        e.aoe = { x: Math.round(h.x), y: Math.round(h.y), r: 40 };
+        e.windupUntil = t + 16;
+        e.nextSlam = t + 85;
+        out.push({ t: "telegraph", source: e.key, kind: "slam", ticks: 16, aoe: e.aoe });
       }
       if (e.windupKind && t >= e.windupUntil) {
         const kind = e.windupKind;
+        const inside = this.heroInside(e.aoe);
         e.windupKind = null;
-        if (kind === "breath") {
+        e.aoe = null;
+        if (!inside) out.push({ t: "dodge", target: "hero" });
+        else if (kind === "breath") {
           if (t < h.buffs.petFrenzy) out.push({ t: "banner", text: "Your pet takes the breath!" });
           else this.hurtHero(e, 3.5, out, `${e.key}:breath`);
-        } else {
+        } else if (kind === "slam") this.hurtHero(e, 2.2, out, `${e.key}:slam`);
+        else {
           h.stunUntil = t + 15;
           out.push({ t: "stunned", target: "hero", ticks: 15 });
         }
@@ -539,6 +590,11 @@ export function autoPlay(seed: number, stage: StageSpec, profile: HeroProfile): 
   const counterIdx = b.skills.findIndex((s) => s.counter);
   while (!b.over) {
     const acts: Action[] = [];
+    const danger = b.enemies.find((e) => e.alive && e.aoe && b.heroInside(e.aoe));
+    const want: [number, number] = danger?.aoe
+      ? [Math.sign(b.hero.x - danger.aoe.x) || -1, Math.sign(b.hero.y - danger.aoe.y) || 1]
+      : [Math.sign(110 - b.hero.x) * (Math.abs(110 - b.hero.x) > 4 ? 1 : 0), Math.sign(190 - b.hero.y) * (Math.abs(190 - b.hero.y) > 4 ? 1 : 0)];
+    if (want[0] !== b.hero.move[0] || want[1] !== b.hero.move[1]) acts.push(`m:${want[0]},${want[1]}`);
     const winding = b.enemies.some((e) => e.alive && e.windupKind === "breath");
     if (winding && counterIdx >= 0 && b.canUse(`s${counterIdx}` as Action)) acts.push(`s${counterIdx}` as Action);
     else {
