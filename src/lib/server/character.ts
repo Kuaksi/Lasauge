@@ -4,7 +4,7 @@ import { parseAppearance } from "@/lib/character/appearance";
 import { fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
 import { cleanName, nameKey } from "@/lib/character/names";
 import { generateItem } from "@/lib/gear/items";
-import { PROGRESSION, SLOTS, STAMINA, type Slot, type Tier } from "@/lib/game/config";
+import { PROGRESSION, STAMINA, TRIVIA_SLOTS, type Slot, type Tier } from "@/lib/game/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { dayKeyFor, msUntilReset } from "@/lib/time/day";
 import type { Character, Item } from "@/generated/prisma/client";
@@ -30,7 +30,7 @@ export async function createCharacter(userId: string, input: { name: string; cls
           appearance: input.appearance,
         },
       });
-      for (const slot of SLOTS) {
+      for (const slot of TRIVIA_SLOTS) {
         const item = generateItem({ cls: input.cls, slot, tier: "common", itemLevel: 1, starter: true });
         await tx.item.create({
           data: { characterId: character.id, ...item, stats: item.stats, equipped: true, source: "starter" },

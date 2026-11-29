@@ -1,0 +1,382 @@
+"use client";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ItemCard } from "@/components/game/ItemCard";
+import { useGame } from "@/components/game/GameContext";
+import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
+import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
+import { play, playLoot } from "@/lib/client/sfx";
+import { prefersReducedMotion } from "@/lib/client/prefs";
+import { formatShare } from "@/lib/trivia/scoring";
+import type { AnswerResult, QuestState, RunResults } from "@/lib/server/run";
+
+type Phase = { kind: "loading" } | { kind: "intro" } | { kind: "question" } | { kind: "reveal"; result: AnswerResult } | { kind: "results" } | { kind: "error"; message: string };
+
+async function api<T>(url: string, body?: unknown): Promise<T> {
+  const res = await fetch(url, body === undefined ? { cache: "no-store" } : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error((data as { error?: string }).error ?? "Something went wrong.");
+  return data as T;
+}
+
+export function QuestClient() {
+  const { hero, refresh } = useGame();
+  const [state, setState] = useState<QuestState | null>(null);
+  const [phase, setPhase] = useState<Phase>({ kind: "loading" });
+  const [results, setResults] = useState<RunResults | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  const loadResults = useCallback(async () => {
+    setResults(await api<RunResults>("/api/daily/results"));
+    setPhase({ kind: "results" });
+  }, []);
+
+  const apply = useCallback(
+    async (s: QuestState) => {
+      setState(s);
+      if (s.status === "finished") await loadResults();
+      else if (s.current) setPhase({ kind: "question" });
+      else setPhase({ kind: "intro" });
+    },
+    [loadResults],
+  );
+
+  useEffect(() => {
+    api<QuestState>("/api/daily").then(apply).catch((e: Error) => setPhase({ kind: "error", message: e.message }));
+  }, [apply]);
+
+  async function start() {
+    setBusy(true);
+    play("select");
+    try {
+      await apply(await api<QuestState>(state?.status === "in_progress" ? "/api/daily/next" : "/api/daily/start", {}));
+    } catch (e) {
+      setPhase({ kind: "error", message: (e as Error).message });
+    }
+    setBusy(false);
+  }
+
+  async function submit(answer: string) {
+    if (!state?.current || busy) return;
+    setBusy(true);
+    try {
+      const result = await api<AnswerResult>("/api/daily/answer", { index: state.current.index, answer });
+      setPhase({ kind: "reveal", result });
+      void refresh();
+    } catch (e) {
+      // e.g. answered in another tab: resync
+      const s = await api<QuestState>("/api/daily");
+      await apply(s);
+      setPhase((p) => (p.kind === "question" ? p : { kind: "error", message: (e as Error).message }));
+    }
+    setBusy(false);
+  }
+
+  async function next(result: AnswerResult) {
+    if (result.runFinished) {
+      setBusy(true);
+      await loadResults();
+      void refresh();
+      setBusy(false);
+      return;
+    }
+    setBusy(true);
+    try {
+      await apply(await api<QuestState>("/api/daily/next", {}));
+    } catch (e) {
+      setPhase({ kind: "error", message: (e as Error).message });
+    }
+    setBusy(false);
+  }
+
+  if (phase.kind === "loading" || !state) return <p className="p-6 text-center font-pixel text-gold-300">Unrolling the quest scroll…</p>;
+  if (phase.kind === "error")
+    return (
+      <div className="p-4 pt-10">
+        <Panel title="Hmm…"><p>{phase.message}</p><Button className="mt-3" onClick={() => location.reload()}>Retry</Button></Panel>
+      </div>
+    );
+
+  return (
+    <div className="px-3 pt-3">
+      <Progress state={state} reveal={phase.kind === "reveal" ? phase.result : null} />
+      {phase.kind === "intro" && <Intro state={state} onStart={start} busy={busy} />}
+      {phase.kind === "question" && state.current && <QuestionCard key={state.current.index} q={state.current} total={state.total} onSubmit={submit} busy={busy} />}
+      {phase.kind === "reveal" && <Reveal result={phase.result} cls={hero.cls} onNext={() => next(phase.result)} busy={busy} />}
+      {phase.kind === "results" && results && <Results results={results} cls={hero.cls} />}
+    </div>
+  );
+}
+
+function Progress({ state, reveal }: { state: QuestState; reveal: AnswerResult | null }) {
+  const answered = new Map(state.answered.map((a) => [a.index, a]));
+  if (reveal) answered.set(reveal.index, { index: reveal.index, slot: reveal.slot, tier: reveal.tier, points: reveal.points, correct: reveal.correct });
+  return (
+    <ol className="mb-3 flex justify-center gap-2" aria-label="Quest progress">
+      {state.slotOrder.map((slot, i) => {
+        const a = answered.get(i);
+        const color = a ? (a.tier ? TIER_BY_ID[a.tier].color : "#3a3448") : "#1c1830";
+        return (
+          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#140d08] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`${SLOT_META[slot].label}: ${a ? (a.tier ? TIER_BY_ID[a.tier].label : "no drop") : "not answered"}`}>
+            <span aria-hidden>{SLOT_META[slot].emoji}</span>
+            {a && <span className="font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{a.points}</span>}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => void; busy: boolean }) {
+  const resuming = state.status === "in_progress";
+  return (
+    <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
+      <div className="space-y-3 text-[15px] leading-snug">
+        <p>Five open-ended questions. <b>Any correct answer scores</b> — but the <b>rarer</b> your answer among all players, the more points and the better the loot.</p>
+        <ul className="space-y-1 text-[14px]">
+          <li>⏳ {TRIVIA.timerSeconds} seconds per question, one answer each.</li>
+          <li>🎁 Each question drops gear for its slot: {state.slotOrder.map((s) => SLOT_META[s].emoji).join(" ")}</li>
+          <li>💠 Wrong or no answer: no drop, +5 Essence.</li>
+        </ul>
+        <div className="flex flex-wrap gap-1">
+          {(["mythic", "legendary", "epic", "rare", "uncommon", "common"] as Tier[]).map((t) => <TierBadge key={t} tier={t} size="sm" />)}
+        </div>
+      </div>
+      <Button size="lg" block className="mt-4" onClick={onStart} disabled={busy}>
+        {resuming ? `Continue (question ${state.nextIndex + 1} of ${state.total})` : "Start Daily Quest"}
+      </Button>
+    </Panel>
+  );
+}
+
+function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState["current"]>; total: number; onSubmit: (a: string) => void; busy: boolean }) {
+  const [value, setValue] = useState("");
+  const deadline = useRef(0);
+  const [left, setLeft] = useState(q.msLeft);
+  const fired = useRef(false);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    inputRef.current?.focus();
+    deadline.current = Date.now() + q.msLeft;
+    const iv = setInterval(() => {
+      const l = Math.max(0, deadline.current - Date.now());
+      setLeft(l);
+      if (l <= 5000 && l > 0 && Math.ceil(l / 1000) !== Math.ceil((l + 100) / 1000)) play("tick");
+      if (l <= 0 && !fired.current) {
+        fired.current = true;
+        onSubmit(inputRef.current?.value ?? "");
+      }
+    }, 100);
+    return () => clearInterval(iv);
+  }, [onSubmit, q.msLeft]);
+
+  const secs = Math.ceil(left / 1000);
+  const pct = (left / q.timerMs) * 100;
+  const meta = SLOT_META[q.slot];
+  return (
+    <Panel variant="stone" className="mt-2">
+      <div className="flex items-center justify-between">
+        <span className="border-2 border-[#140d08] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
+          {meta.emoji} {meta.label} Drop
+        </span>
+        <span className="font-pixel text-[13px] text-[#c9c3b6]">Q{q.index + 1}/{total} · {q.difficulty}</span>
+      </div>
+      <h1 className="mt-4 text-[22px] font-bold leading-snug text-[#fff7e6]">{q.prompt}</h1>
+      <div className="mt-4 flex items-center gap-2">
+        <span aria-hidden className={cn("text-[22px]", secs <= 5 && "animate-pulse")}>⏳</span>
+        <div className="bar-pixel flex-1" aria-hidden>
+          <div className="bar-fill" style={{ width: `${pct}%`, background: secs <= 5 ? "#e0403f" : "#f2c94c", transition: "none" }} />
+        </div>
+        <span className={cn("w-8 text-right font-pixel text-[16px]", secs <= 5 ? "text-[#ff6b6b]" : "text-gold-300")}>{secs}</span>
+      </div>
+      <p className="sr-only" role="timer" aria-live={secs % 5 === 0 ? "polite" : "off"}>{secs} seconds left</p>
+      <form
+        className="mt-4 flex gap-2"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (!fired.current && value.trim()) {
+            fired.current = true;
+            onSubmit(value);
+          }
+        }}
+      >
+        <input
+          ref={inputRef}
+          className="input-pixel flex-1"
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          placeholder="Your answer…"
+          aria-label="Your answer"
+          autoComplete="off"
+          autoCorrect="off"
+          spellCheck={false}
+          maxLength={120}
+          enterKeyHint="send"
+          disabled={busy}
+        />
+        <Button type="submit" disabled={busy || !value.trim()}>Go</Button>
+      </form>
+      <p className="mt-2 text-[12px] text-[#c9c3b6]">Think past the obvious — rare answers drop rare loot.</p>
+    </Panel>
+  );
+}
+
+function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Parameters<typeof ItemCard>[0]["cls"]; onNext: () => void; busy: boolean }) {
+  const [opened, setOpened] = useState(false);
+  const [upgradeOpen, setUpgradeOpen] = useState(false);
+  const toast = useToast();
+  useEffect(() => {
+    if (!result.correct) {
+      play("wrong");
+      return;
+    }
+    play("correct");
+    const t = setTimeout(() => {
+      setOpened(true);
+      playLoot(result.item?.tier ?? result.tier!);
+      if (result.item && result.equipped && result.item.power > result.equipped.power) setTimeout(() => setUpgradeOpen(true), 700);
+    }, prefersReducedMotion() ? 50 : 900);
+    return () => clearTimeout(t);
+  }, [result]);
+
+  async function equip() {
+    if (!result.item) return;
+    const res = await fetch("/api/items/equip", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ itemId: result.item.id }) });
+    if (res.ok) {
+      play("equip");
+      toast(`Equipped ${result.item.name}`, "success");
+    } else toast("Could not equip.", "error");
+    setUpgradeOpen(false);
+  }
+
+  return (
+    <Panel variant="stone" className="mt-2">
+      <p className="text-[14px] text-[#c9c3b6]">{result.prompt}</p>
+      <p className="mt-1 text-[17px]">
+        You said: <b>{result.rawText ?? (result.timedOut ? "(time ran out)" : "—")}</b>
+      </p>
+      {result.correct ? (
+        <div className="mt-3 text-center">
+          {result.matched && result.matched.toLowerCase() !== (result.rawText ?? "").toLowerCase() && <p className="text-[13px] text-[#c9c3b6]">Counted as <b>{result.matched}</b></p>}
+          <p className="mt-1 text-[12px] text-[#c9c3b6]">Answer rarity</p>
+          <div className="pop-in flex justify-center"><TierBadge tier={result.tier!} size="lg" /></div>
+          <p className="mt-2 font-pixel text-[15px]">
+            {formatShare(result.share ?? 0)} of players · <span className="text-gold-300">+{result.points} pts</span>
+          </p>
+          <div className="relative mx-auto mt-4 h-28 w-28">
+            {!opened ? (
+              <div className="shake absolute inset-0 flex items-center justify-center text-[72px]" style={{ animationIterationCount: "infinite" }} aria-label="Opening loot chest">🧰</div>
+            ) : (
+              <>
+                <Burst color={TIER_BY_ID[result.item?.tier ?? result.tier!].color} rainbow={result.item?.tier === "mythic"} count={result.item?.tier === "mythic" ? 40 : result.item?.tier === "legendary" ? 28 : result.item?.tier === "common" ? 8 : 16} />
+                <div className="pop-in absolute inset-0 flex items-center justify-center text-[64px]" aria-hidden>✨</div>
+              </>
+            )}
+          </div>
+          {opened && result.item && (
+            <div className="pop-in mt-2 text-left">
+              <ItemCard item={result.item} cls={cls} />
+            </div>
+          )}
+        </div>
+      ) : (
+        <div className="mt-4 text-center">
+          <p className="pop-in font-pixel text-[28px] text-[#ff6b6b]">✗ {result.timedOut ? "Time's up" : "Wrong"}</p>
+          <p className="mt-2 text-[14px]">No drop this time. <span className="text-essence">+{result.essenceGained} 💠 Essence</span></p>
+        </div>
+      )}
+      {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
+      <Button size="lg" block className="mt-4" onClick={onNext} disabled={busy || (result.correct && !opened)}>
+        {result.runFinished ? "See Results" : "Next Question"}
+      </Button>
+
+      {result.item && result.equipped && (
+        <Modal open={upgradeOpen} onClose={() => setUpgradeOpen(false)} title="UPGRADE! ⬆">
+          <ItemCard item={result.item} cls={cls} compareTo={result.equipped} />
+          <p className="mt-3 text-[12px] text-[#c9c3b6]">Replaces: {result.equipped.name} (Power {result.equipped.power})</p>
+          <div className="mt-3 flex gap-2">
+            <Button variant="dark" onClick={() => setUpgradeOpen(false)}>Keep in bag</Button>
+            <Button block variant="green" onClick={equip}>Equip</Button>
+          </div>
+        </Modal>
+      )}
+    </Panel>
+  );
+}
+
+function Burst({ color, count, rainbow }: { color: string; count: number; rainbow?: boolean }) {
+  const [parts] = useState(() =>
+    Array.from({ length: count }, (_, i) => {
+      const a = (i / count) * Math.PI * 2 + Math.random() * 0.3;
+      const d = 40 + Math.random() * 40;
+      return { x: Math.cos(a) * d, y: Math.sin(a) * d, c: rainbow ? `hsl(${(i * 360) / count} 100% 65%)` : color, s: 4 + Math.floor(Math.random() * 3) * 2 };
+    }),
+  );
+  return (
+    <div aria-hidden className="absolute inset-0">
+      {parts.map((p, i) => (
+        <span key={i} className="absolute left-1/2 top-1/2" style={{ width: p.s, height: p.s, background: p.c, animation: "burst 900ms steps(9) forwards", ["--x" as string]: `${p.x}px`, ["--y" as string]: `${p.y}px` }} />
+      ))}
+      <style>{`@keyframes burst { from { transform: translate(0,0); opacity: 1; } to { transform: translate(var(--x), var(--y)); opacity: 0; } }`}</style>
+    </div>
+  );
+}
+
+function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof ItemCard>[0]["cls"] }) {
+  const toast = useToast();
+  async function share() {
+    try {
+      if (navigator.share) await navigator.share({ text: results.shareText });
+      else {
+        await navigator.clipboard.writeText(results.shareText);
+        toast("Copied to clipboard!", "success");
+      }
+    } catch {
+      /* cancelled */
+    }
+  }
+  return (
+    <div className="space-y-2 pb-4">
+      <Panel title={`Results · ${results.dayLabel}`} className="mt-8">
+        <div className="grid grid-cols-3 text-center">
+          <div><p className="font-pixel text-[26px] text-gold-300">{results.totalScore}</p><p className="text-[12px]">Score</p></div>
+          <div><p className="font-pixel text-[26px] text-[#ff9a2e]">🔥{results.streak}</p><p className="text-[12px]">Streak</p></div>
+          <div>
+            <p className="font-pixel text-[26px] text-[#8fd3ff]">{results.rank ? `#${results.rank}` : "—"}</p>
+            <p className="text-[12px]">{results.rank ? `of ${results.players}` : "Verify email to rank"}</p>
+          </div>
+        </div>
+        {results.milestone && (
+          <p className="mt-2 text-center text-[13px] text-gold-300">🏅 {results.streak}-day streak! +{results.milestone.essence} 💠{results.milestone.title ? ` · Title: ${results.milestone.title}` : ""}</p>
+        )}
+        <pre className="mt-3 whitespace-pre-wrap border-2 border-[#140d08] bg-[#1a1524] p-2 text-center text-[14px] leading-relaxed">{results.shareText}</pre>
+        <Button block className="mt-3" onClick={share} icon="📤">Share</Button>
+      </Panel>
+
+      <Panel title="Your Drops" className="mt-10">
+        <ul className="space-y-3">
+          {results.answers.map((a) => (
+            <li key={a.index} className="border-b-2 border-[#3a3448] pb-3 last:border-0">
+              <p className="text-[13px] text-[#c9c3b6]">{SLOT_META[a.slot].emoji} {a.prompt}</p>
+              <p className="text-[15px]">
+                {a.correct ? (
+                  <>
+                    <b>{a.matched}</b> · <TierBadge tier={a.tier!} size="sm" /> · {formatShare(a.share ?? 0)} · +{a.points}
+                  </>
+                ) : (
+                  <span className="text-[#ff8f8f]">✗ {a.rawText ?? "no answer"}</span>
+                )}
+              </p>
+              {a.item && <ItemCard item={a.item} cls={cls} className="mt-2" />}
+              {a.rarest.length > 0 && (
+                <p className="mt-1.5 text-[12px] text-[#d8cdb4]">
+                  💎 Rarest today: {a.rarest.map((r) => `${r.canonical} (${formatShare(r.share)})`).join(", ")}
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
+      </Panel>
+    </div>
+  );
+}

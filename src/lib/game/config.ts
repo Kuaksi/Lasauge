@@ -52,15 +52,28 @@ export const TRIVIA = {
   suspiciousMinLength: 8,
 } as const;
 
-export const SLOTS = ["weapon", "helmet", "chest", "pants", "amulet"] as const;
+/** Every equipment slot, in display order. */
+export const SLOTS = ["weapon", "offhand", "helmet", "chest", "pants", "gloves", "boots", "belt", "cape", "amulet", "ring"] as const;
 export type Slot = (typeof SLOTS)[number];
-export const SLOT_META: Record<Slot, { label: string; emoji: string }> = {
-  weapon: { label: "Weapon", emoji: "⚔" },
-  helmet: { label: "Helmet", emoji: "⛑" },
-  chest: { label: "Chest", emoji: "🛡" },
-  pants: { label: "Pants", emoji: "👖" },
-  amulet: { label: "Amulet", emoji: "📿" },
+/** The 5 slots the daily trivia questions drop for (order is shuffled per day). */
+export const TRIVIA_SLOTS = ["weapon", "helmet", "chest", "pants", "amulet"] as const satisfies readonly Slot[];
+export type TriviaSlot = (typeof TRIVIA_SLOTS)[number];
+export const SLOT_META: Record<Slot, { label: string; emoji: string; unlockLevel: number }> = {
+  weapon: { label: "Weapon", emoji: "⚔", unlockLevel: 1 },
+  helmet: { label: "Helmet", emoji: "⛑", unlockLevel: 1 },
+  chest: { label: "Chest", emoji: "🛡", unlockLevel: 1 },
+  pants: { label: "Pants", emoji: "👖", unlockLevel: 1 },
+  amulet: { label: "Amulet", emoji: "📿", unlockLevel: 1 },
+  gloves: { label: "Gloves", emoji: "🧤", unlockLevel: 3 },
+  boots: { label: "Boots", emoji: "👢", unlockLevel: 5 },
+  belt: { label: "Belt", emoji: "🎗", unlockLevel: 8 },
+  offhand: { label: "Off-hand", emoji: "🔰", unlockLevel: 10 },
+  ring: { label: "Ring", emoji: "💍", unlockLevel: 12 },
+  cape: { label: "Cape", emoji: "🧣", unlockLevel: 15 },
 };
+export function unlockedSlots(level: number): Slot[] {
+  return SLOTS.filter((s) => SLOT_META[s].unlockLevel <= level);
+}
 
 export const GEAR = {
   bagSize: 30,
@@ -95,6 +108,31 @@ export const STREAK = {
     { days: 365, title: "Year of Legends" },
   ],
 } as const;
+
+/**
+ * Gear drop odds (%) by ANSWER rarity tier. Rarer answers shift the odds upward, but Mythic gear
+ * stays super rare: never from Common–Rare answers, and at most 5% even from a one-of-a-kind answer.
+ * Each row sums to 100. Columns: common, uncommon, rare, epic, legendary, mythic.
+ */
+export const DROP_TABLE: Record<Tier, Record<Tier, number>> = {
+  common: { common: 70, uncommon: 25, rare: 5, epic: 0, legendary: 0, mythic: 0 },
+  uncommon: { common: 30, uncommon: 50, rare: 17, epic: 3, legendary: 0, mythic: 0 },
+  rare: { common: 0, uncommon: 30, rare: 50, epic: 18, legendary: 2, mythic: 0 },
+  epic: { common: 0, uncommon: 0, rare: 35, epic: 50, legendary: 14.5, mythic: 0.5 },
+  legendary: { common: 0, uncommon: 0, rare: 0, epic: 45, legendary: 52, mythic: 3 },
+  mythic: { common: 0, uncommon: 0, rare: 0, epic: 25, legendary: 70, mythic: 5 },
+};
+
+/** Roll the gear tier that drops for an answer of the given rarity tier. */
+export function rollDropTier(answerTier: Tier, rand: () => number = Math.random): Tier {
+  const row = DROP_TABLE[answerTier];
+  let r = rand() * 100;
+  for (const t of TIERS) {
+    r -= row[t];
+    if (r < 0) return t;
+  }
+  return answerTier === "mythic" ? "legendary" : answerTier;
+}
 
 /** Find the tier for a rarity share (0..1). */
 export function tierForShare(share: number): Tier {

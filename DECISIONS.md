@@ -47,3 +47,20 @@ Newest entries are added at the bottom of each section.
   hand-written source by ~3× and removed a whole class of "doesn't sum to 1" errors.
 - The pool was written in parallel (2 categories per writer, batches of 50 with validation after each).
 - **You should review the pool before launch** — see "Question pool review" below.
+
+## Gameplay changes requested during the build
+- **11 gear slots** (requested): Weapon, Off-hand, Helmet, Chest, Pants, Gloves, Boots, Belt, Cape, Amulet,
+  Ring. The daily trivia still drops the spec's 5 core slots (Weapon/Helmet/Chest/Pants/Amulet); the other 6
+  unlock with level (Gloves 3, Boots 5, Belt 8, Off-hand 10, Ring 12, Cape 15) and drop from battles/bosses.
+  The warrior's shield moved from the weapon to the Off-hand slot.
+- **Gear tier is a roll, weighted by answer rarity** (requested). Answer rarity still sets the points
+  (spec table unchanged); the dropped item's tier is rolled from `DROP_TABLE` in `src/lib/game/config.ts`.
+  Mythic gear is deliberately super rare: 0% from Common–Rare answers, 0.5% Epic, 3% Legendary, 5% Mythic.
+- **Ability tree + MP** (requested): 1 ability point per level, spent in a per-class tree; skills cost MP.
+- **Platforms:** web only — mobile and desktop browsers (installable via the web app manifest). The
+  "PlayStation" and "Xbox & PC" names are trivia question categories, not target platforms.
+
+## Daily run
+- Questions are served one at a time; the next question's 20 s timer starts only when the player taps
+  "Next question" (`POST /api/daily/next`), so the reveal animation never eats into the timer.
+- A full bag never destroys loot: drops always land in the bag; the UI asks you to salvage when over 30.

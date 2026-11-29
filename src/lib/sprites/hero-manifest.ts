@@ -35,4 +35,11 @@ export const heroSheet = {
   amulet: (tier: Tier) => `/sprites/hero/amulet-${tier}.png`,
 };
 
+/** 16×16 item icon for a slot/tier (variant = class for weapon/off-hand, armor family for armor). */
+export function itemIconUrl(slot: Slot, tier: Tier, cls: ClassId): string {
+  if (slot === "weapon" || slot === "offhand") return `/sprites/icons/${slot}-${cls}-${tier}.png`;
+  if (slot === "amulet" || slot === "ring") return `/sprites/icons/${slot}-any-${tier}.png`;
+  return `/sprites/icons/${slot}-${ARMOR_FAMILY_BY_CLASS[cls]}-${tier}.png`;
+}
+
 export type EquippedTiers = Partial<Record<Slot, Tier>>;

@@ -1,0 +1,114 @@
+/**
+ * Integration tests for the server-authoritative daily run (needs Postgres; uses TEST_DATABASE_URL).
+ * Times are injected, so we can fake the clock across midnight ET and DST changes.
+ */
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+
+process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasauge:lasauge@localhost:5432/lasauge_test";
+
+const { db } = await import("@/lib/server/db");
+const { startRun, submitAnswer, getQuestState, serveNext } = await import("@/lib/server/run");
+const { ensureDailySet } = await import("@/lib/server/daily");
+const { dayKeyFor } = await import("@/lib/time/day");
+
+const tag = `it${Date.now()}`;
+const CATS = ["c1", "c2", "c3", "c4", "c5", "c6"];
+
+async function makeCharacter(n: number) {
+  const user = await db.user.create({ data: { id: `${tag}-u${n}`, name: "t", email: `${tag}-${n}@x.test`, emailVerified: true } });
+  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: "WIZARD", appearance: {} } });
+}
+
+beforeAll(async () => {
+  // A private pool for this test run: wipe sets so selection only sees our questions.
+  await db.dailySet.deleteMany({ where: { dayKey: { in: ["2026-03-08", "2026-03-09", "2026-11-01"] } } });
+  await db.question.updateMany({ data: { active: false } });
+  for (let i = 0; i < 12; i++) {
+    await db.question.create({
+      data: {
+        id: `${tag}-q${i}`,
+        category: CATS[i % CATS.length],
+        difficulty: "easy",
+        prompt: `Test prompt ${i}`,
+        shuffleKey: `${tag}-${String(i).padStart(2, "0")}`,
+        answers: { create: [{ canonical: "Ifrit", aliases: [], seedPopularity: 0.6 }, { canonical: "Knights of the Round", aliases: ["KotR"], seedPopularity: 0.4 }] },
+      },
+    });
+  }
+});
+
+afterAll(async () => {
+  await db.question.deleteMany({ where: { id: { startsWith: tag } } });
+  await db.question.updateMany({ data: { active: true } });
+  await db.user.deleteMany({ where: { id: { startsWith: tag } } });
+  await db.$disconnect();
+});
+
+describe("daily run", () => {
+  it("assigns the same set to everyone and switches day at 00:00 ET across DST", async () => {
+    // 2026-03-08 is spring-forward day. 03:59 UTC Mar 9 is still Mar 8 in New York (EDT).
+    const before = new Date("2026-03-09T03:59:00Z");
+    const after = new Date("2026-03-09T04:00:30Z");
+    expect(dayKeyFor(before)).toBe("2026-03-08");
+    expect(dayKeyFor(after)).toBe("2026-03-09");
+    const a = await ensureDailySet("2026-03-08");
+    const b = await ensureDailySet("2026-03-08");
+    expect(a).toEqual(b);
+    const c = await ensureDailySet("2026-03-09");
+    expect(c.questionIds.some((id) => a.questionIds.includes(id))).toBe(false);
+    expect(new Set(a.questionIds.map((id) => CATS[Number(id.split("-q")[1]) % CATS.length])).size).toBe(5);
+  });
+
+  it("rejects answers after 20s + 1.5s grace, and serves one question at a time", async () => {
+    const ch = await makeCharacter(1);
+    const day = "2026-11-01"; // fall-back DST day
+    const t0 = new Date("2026-11-01T16:00:00Z");
+    const s = await startRun(ch, day, t0);
+    expect(s.current?.index).toBe(0);
+    // asking for the next question while one is open returns the same one
+    const again = await serveNext(ch, day, new Date(t0.getTime() + 5000));
+    expect(again.current?.index).toBe(0);
+
+    const ok = await submitAnswer(ch, day, 0, "kotr", new Date(t0.getTime() + 21_000));
+    expect(ok.correct).toBe(true);
+    expect(ok.matched).toBe("Knights of the Round");
+    expect(ok.item).not.toBeNull();
+    await expect(submitAnswer(ch, day, 0, "ifrit", new Date(t0.getTime() + 22_000))).rejects.toThrow(/already answered/);
+
+    const t1 = new Date(t0.getTime() + 60_000);
+    await serveNext(ch, day, t1);
+    const late = await submitAnswer(ch, day, 1, "Ifrit", new Date(t1.getTime() + 21_600));
+    expect(late.correct).toBe(false);
+    expect(late.timedOut).toBe(true);
+    expect(late.essenceGained).toBe(5);
+  });
+
+  it("expires an unanswered question when the next one is requested, and finishes after 5", async () => {
+    const ch = await makeCharacter(2);
+    const day = "2026-11-01";
+    let t = new Date("2026-11-01T18:00:00Z");
+    await startRun(ch, day, t);
+    for (let i = 0; i < 5; i++) {
+      t = new Date(t.getTime() + 30_000); // let every question time out
+      const st = await serveNext(ch, day, t);
+      if (i < 4) expect(st.current?.index).toBe(i + 1);
+    }
+    const final = await getQuestState(ch, day, new Date(t.getTime() + 30_000));
+    expect(final.status).toBe("finished");
+    expect(final.totalScore).toBe(0);
+    const fresh = await db.character.findUniqueOrThrow({ where: { id: ch.id } });
+    expect(fresh.essence).toBe(25);
+    expect(fresh.streak).toBe(1);
+  });
+
+  it("counts answers atomically under concurrency", async () => {
+    const chars = await Promise.all([3, 4, 5, 6, 7, 8].map(makeCharacter));
+    const day = "2026-03-08";
+    const t = new Date("2026-03-08T15:00:00Z");
+    await Promise.all(chars.map((c) => startRun(c, day, t)));
+    await Promise.all(chars.map((c) => submitAnswer(c, day, 0, "Ifrit", new Date(t.getTime() + 3000))));
+    const set = await ensureDailySet(day);
+    const counts = await db.answerDailyCount.findMany({ where: { dayKey: day, questionId: set.questionIds[0] } });
+    expect(counts.reduce((a, c) => a + c.count, 0)).toBe(6);
+  });
+});

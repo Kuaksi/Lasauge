@@ -40,12 +40,27 @@ const BASES: Record<Exclude<Slot, "weapon">, Record<"cloth" | "leather" | "plate
   chest: { cloth: ["Robe", "Vestments", "Raiment"], leather: ["Jerkin", "Tunic", "Harness"], plate: ["Breastplate", "Hauberk", "Cuirass"] },
   pants: { cloth: ["Trousers", "Leggings", "Wraps"], leather: ["Breeches", "Leggings", "Chaps"], plate: ["Greaves", "Legplates", "Tassets"] },
   amulet: { cloth: ["Amulet", "Pendant", "Talisman"], leather: ["Charm", "Pendant", "Fang Necklace"], plate: ["Medallion", "Amulet", "Torc"] },
+  gloves: { cloth: ["Handwraps", "Gloves", "Mitts"], leather: ["Grips", "Gloves", "Bracers"], plate: ["Gauntlets", "Fists", "Handguards"] },
+  boots: { cloth: ["Slippers", "Sandals", "Shoes"], leather: ["Boots", "Treads", "Striders"], plate: ["Sabatons", "Warboots", "Stompers"] },
+  belt: { cloth: ["Sash", "Cord", "Girdle"], leather: ["Belt", "Strap", "Bandolier"], plate: ["Waistguard", "Girdle", "Buckle"] },
+  cape: { cloth: ["Cloak", "Mantle", "Shawl"], leather: ["Cape", "Drape", "Shroud"], plate: ["Cape", "Banner Cloak", "Warcloak"] },
+  ring: { cloth: ["Ring", "Band", "Loop"], leather: ["Ring", "Signet", "Band"], plate: ["Ring", "Seal", "Signet"] },
+  offhand: { cloth: ["Tome", "Orb", "Grimoire"], leather: ["Quiver", "Parrying Dagger", "Buckler"], plate: ["Shield", "Kite Shield", "Tower Shield"] },
+};
+
+/** Off-hand bases depend on class rather than armor family. */
+const OFFHAND_BASES: Record<ClassId, string[]> = {
+  wizard: ["Tome", "Orb", "Grimoire"],
+  rogue: ["Parrying Dagger", "Smoke Pouch", "Buckler"],
+  warrior: ["Shield", "Kite Shield", "Tower Shield"],
+  shaman: ["Spirit Fetish", "Orb", "Totem Charm"],
+  hunter: ["Quiver", "Lure Horn", "Buckler"],
 };
 
 const WEAPON_BASES: Record<ClassId, string[]> = {
   wizard: ["Staff", "Wand", "Spellstaff"],
   rogue: ["Dual Daggers", "Twin Shivs", "Dual Kris"],
-  warrior: ["Sword & Shield", "Greataxe", "Longsword & Buckler"],
+  warrior: ["Longsword", "Greataxe", "Broadsword"],
   shaman: ["Totem Mace", "Spirit Maul", "Totem Club"],
   hunter: ["Bow", "Longbow", "Recurve Bow"],
 };
@@ -81,6 +96,7 @@ export function mainBudget(tier: Tier, itemLevel: number): number {
 
 export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false): string {
   if (slot === "weapon") return first ? WEAPON_BASES[cls][0] : pick(rand, WEAPON_BASES[cls]);
+  if (slot === "offhand") return first ? OFFHAND_BASES[cls][0] : pick(rand, OFFHAND_BASES[cls]);
   const list = BASES[slot][ARMOR_FAMILY_BY_CLASS[cls]];
   return first ? list[0] : pick(rand, list);
 }
@@ -96,23 +112,39 @@ export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemL
     stats[k] = Math.round(((stats[k] ?? 0) + v) * 10) / 10;
   };
 
-  if (slot === "weapon") {
-    add("attack", Math.round(budget * 0.9));
-    add(primary, Math.round(budget * 0.45));
-  } else if (slot === "amulet") {
-    add(primary, Math.round(budget * 0.4));
-    add("sta", Math.round(budget * 0.2));
-  } else {
-    const armorShare = { helmet: 0.5, chest: 0.8, pants: 0.65 }[slot];
-    const famMult = { cloth: 0.6, leather: 1, plate: 1.6 }[ARMOR_FAMILY_BY_CLASS[cls]];
-    add("armor", Math.round(budget * armorShare * famMult));
-    add(primary, Math.round(budget * 0.35));
-    add("sta", Math.round(budget * 0.3));
+  const famMult = { cloth: 0.6, leather: 1, plate: 1.6 }[ARMOR_FAMILY_BY_CLASS[cls]];
+  switch (slot) {
+    case "weapon":
+      add("attack", Math.round(budget * 0.9));
+      add(primary, Math.round(budget * 0.45));
+      break;
+    case "amulet":
+    case "ring":
+      add(primary, Math.round(budget * 0.4));
+      add(slot === "ring" ? "crit" : "sta", slot === "ring" ? Math.round(Math.max(1, budget * 0.05) * 10) / 10 : Math.round(budget * 0.2));
+      break;
+    case "offhand":
+      if (cls === "warrior") add("armor", Math.round(budget * 0.9));
+      else add("attack", Math.round(budget * 0.35));
+      add(primary, Math.round(budget * 0.35));
+      add("sta", Math.round(budget * 0.2));
+      break;
+    case "cape":
+      add("armor", Math.round(budget * 0.3 * famMult));
+      add(primary, Math.round(budget * 0.3));
+      add("haste", Math.round(Math.max(1, budget * 0.03) * 10) / 10);
+      break;
+    default: {
+      const armorShare: Record<string, number> = { helmet: 0.5, chest: 0.8, pants: 0.65, gloves: 0.35, boots: 0.4, belt: 0.3 };
+      add("armor", Math.round(budget * (armorShare[slot] ?? 0.4) * famMult));
+      add(primary, Math.round(budget * 0.35));
+      add("sta", Math.round(budget * 0.3));
+    }
   }
 
   const secondaryCount = TIER_BY_ID[tier].secondaryStats;
   const pool: StatKey[] = ["sta", "crit", "haste", "armor", primary];
-  const secondaryScale = slot === "amulet" ? 1.6 : 1;
+  const secondaryScale = slot === "amulet" || slot === "ring" ? 1.6 : 1;
   for (let i = 0; i < secondaryCount; i++) {
     const k = pick(rand, pool);
     if (k === "crit" || k === "haste") add(k, Math.round(Math.max(1, budget * 0.04 * secondaryScale) * 10) / 10);
@@ -123,7 +155,7 @@ export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemL
   const adj = opts.starter ? "Recruit's" : pick(rand, ADJECTIVES[tier]);
   const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` of ${pick(rand, SUFFIXES)}` : "";
   const tierWord = tier === "common" ? "" : `${TIER_BY_ID[tier].label} `;
-  const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
+  const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || slot === "ring" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
   return { slot, tier, baseType, name: `${tierWord}${adj} ${baseType}${suffix}`, itemLevel, stats, uniqueEffect };
 }
 

@@ -38,14 +38,17 @@ async function main() {
           create: { id: q.id, category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
           update: { category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
         });
+        const existing = await tx.answer.findMany({ where: { questionId: q.id }, select: { id: true, canonical: true, aliases: true } });
+        const byCanonical = new Map(existing.map((a) => [a.canonical, a]));
+        const missing = q.answers.filter((a) => !byCanonical.has(a.canonical));
+        if (missing.length)
+          await tx.answer.createMany({ data: missing.map((a) => ({ questionId: q.id, canonical: a.canonical, aliases: a.aliases, seedPopularity: a.seedPopularity })) });
         for (const a of q.answers) {
-          await tx.answer.upsert({
-            where: { questionId_canonical: { questionId: q.id, canonical: a.canonical } },
-            create: { questionId: q.id, canonical: a.canonical, aliases: a.aliases, seedPopularity: a.seedPopularity },
-            update: { aliases: a.aliases, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) },
-          });
-          aCount++;
+          const cur = byCanonical.get(a.canonical);
+          if (cur && (resetPriors || cur.aliases.join("|") !== a.aliases.join("|")))
+            await tx.answer.update({ where: { id: cur.id }, data: { aliases: a.aliases, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) } });
         }
+        aCount += q.answers.length;
       });
       qCount++;
     }
