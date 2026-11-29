@@ -80,3 +80,14 @@ Newest entries are added at the bottom of each section.
   later version (e.g. a realtime service such as Ably/Pusher or a small dedicated server).
 - **Stamina is charged when a battle starts** (1 attempt); a verified loss refunds half. Abandoning a fight
   costs the full attempt, which stops "restart until lucky" abuse.
+
+## Question pool review (please do this before launch)
+- 1,980 of 2,000 questions are written and validated (culture is at 80/100; its writer was paused by usage
+  limits). Each writer re-checked ~10% of its questions and listed the ones it was least sure about in its
+  hand-off; the riskiest are date-locked live-service rosters (Fortnite, Helldivers 2, gacha games), very
+  long-tail lists, and "fuzzy" trait prompts. Use `/admin` → Questions to fix answers, and the Pending
+  appeals list after launch to approve valid answers players type that we missed (re-scored retroactively).
+
+## Quality checks
+- Lighthouse (mobile, authenticated hub, production build): Performance 95, Accessibility 96 → contrast fix
+  applied, Best Practices 100.
