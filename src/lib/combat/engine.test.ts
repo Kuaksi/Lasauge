@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { generateItem } from "@/lib/gear/items";
 import { SLOTS, type Tier } from "@/lib/game/config";
 import { CLASS_IDS, type ClassId } from "@/lib/character/classes";
-import { Battle, autoPlay, replay } from "./engine";
+import { Battle, MAX_TURNS, autoPlay, replay } from "./engine";
 import { buildProfile } from "./profile";
 import { stageSpec, TOTAL_STAGES } from "./stages";
 
@@ -13,58 +13,63 @@ function hero(cls: ClassId, level: number, tier: Tier, talents: Record<string, n
   return buildProfile("Test", cls, level, items, talents);
 }
 
-describe("battle engine", () => {
-  it("is deterministic: same seed + inputs ⇒ same result", () => {
+describe("turn-based battle engine", () => {
+  it("is deterministic: same seed + actions ⇒ same result", () => {
     const p = hero("wizard", 5, "rare");
     const stage = stageSpec(3);
     const run = autoPlay(1234, stage, p);
     const again = replay(1234, stage, p, run.inputs);
     expect(again.result).toBe(run.result);
-    expect(again.ticks).toBe(run.ticks);
+    expect(again.turns).toBe(run.turns);
   });
-  it("a different seed can change the outcome details", () => {
+  it("different seeds roll different damage", () => {
     const p = hero("rogue", 5, "rare");
-    const dmg = (seed: number) => {
-      const b = new Battle(seed, stageSpec(5), p);
-      let total = 0;
-      for (let i = 0; i < 60; i++) for (const e of b.step()) if (e.t === "dmg") total += e.amount;
-      return total;
-    };
-    expect(dmg(1)).not.toBe(dmg(2));
+    const dmg = (seed: number) => new Battle(seed, stageSpec(5), p).act("attack").filter((e) => e.t === "dmg" && e.target === "boss").reduce((a, e) => a + (e.t === "dmg" ? e.amount : 0), 0);
     expect(dmg(1)).toBe(dmg(1));
+    expect([dmg(1), dmg(2), dmg(3)].some((d) => d !== dmg(1))).toBe(true);
   });
-  it("an overgeared hero wins and a starter loses late stages", () => {
+  it("an overgeared hero wins and a starter loses late bosses", () => {
     for (const cls of CLASS_IDS) {
-      expect(autoPlay(9, stageSpec(1), hero(cls, 3, "uncommon")).result).toBe("win");
+      expect(autoPlay(9, stageSpec(1), hero(cls, 4, "uncommon")).result).toBe("win");
       expect(autoPlay(9, stageSpec(TOTAL_STAGES), hero(cls, 1, "common")).result).toBe("loss");
     }
   });
-  it("ignores invalid inputs (on cooldown, no mana, locked ultimate)", () => {
-    const p = hero("warrior", 5, "rare");
-    const stage = stageSpec(2);
-    const spam: [number, "s0" | "s3"][] = Array.from({ length: 200 }, (_, i) => [i, i % 2 ? "s0" : "s3"]);
-    const b = new Battle(5, stage, p);
-    expect(b.canUse("s3")).toBe(false); // ultimate not learned
-    const r = replay(5, stage, p, spam);
-    expect(["win", "loss"]).toContain(r.result);
+  it("turns unusable choices into a basic attack (locked ultimate, cooldown, no mana)", () => {
+    const b = new Battle(5, stageSpec(2), hero("warrior", 5, "rare"));
+    expect(b.canUse("s3")).toBe(false);
+    const ev = b.act("s3");
+    expect(ev.some((e) => e.t === "action" && e.action === "attack")).toBe(true);
+    b.act("s0");
+    expect(b.canUse("s0")).toBe(false); // on cooldown
   });
-  it("Lag Wyrm breath is countered by the defensive skill", () => {
-    const p = hero("warrior", 20, "epic");
-    const stage = stageSpec(30);
-    const b = new Battle(3, stage, p);
-    let breathHit = 0;
-    while (!b.over && b.tick < 400) {
-      const winding = b.enemies.some((e) => e.windupKind === "breath");
-      const ev = b.step(winding && b.canUse("s1") ? ["s1"] : []);
-      breathHit += ev.filter((e) => e.t === "dmg" && e.source.endsWith(":breath")).length;
-    }
-    expect(breathHit).toBeGreaterThan(0); // the breath fires (reduced, not removed, by Shield Wall)
+  it("telegraphs a charge one turn ahead; Defend greatly reduces it", () => {
+    const p = hero("warrior", 25, "epic");
+    const charged = (defend: boolean) => {
+      const b = new Battle(3, stageSpec(30), p);
+      for (let i = 0; i < 20 && !b.over; i++) {
+        const ev = b.act(b.boss.charging && defend ? "defend" : "attack");
+        const hit = ev.find((e) => e.t === "dmg" && e.target === "hero" && e.source === "breath");
+        if (hit && hit.t === "dmg") return hit.amount;
+      }
+      return -1;
+    };
+    const open = charged(false), guarded = charged(true);
+    expect(open).toBeGreaterThan(0);
+    expect(guarded).toBeGreaterThan(0);
+    expect(guarded).toBeLessThan(open * 0.5);
   });
   it("the Undying Champion revives once", () => {
-    const p = hero("wizard", 40, "legendary");
-    const b = new Battle(11, stageSpec(40), p);
+    const b = new Battle(11, stageSpec(40), hero("wizard", 40, "legendary"));
     let revives = 0;
-    while (!b.over) revives += b.step(["s0", "s2", "s1"]).filter((e) => e.t === "revive").length;
+    while (!b.over) revives += b.act("attack").filter((e) => e.t === "revive").length;
     expect(revives).toBe(1);
+  });
+  it("an unfinished action log counts as a loss and fights end by the turn limit", () => {
+    const p = hero("hunter", 5, "rare");
+    expect(replay(1, stageSpec(10), p, ["attack"]).result).toBe("loss");
+    const b = new Battle(1, stageSpec(1), p);
+    let n = 0;
+    while (!b.over) { b.act("defend"); n++; }
+    expect(n).toBeLessThanOrEqual(MAX_TURNS + 1);
   });
 });

@@ -46,10 +46,10 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
 
   // battle stage 1 and see a verified result
   await page.goto("/battle");
-  await page.getByRole("link", { name: /Pixel Plains 1/ }).click();
+  await page.getByRole("link", { name: /^Green Slime/ }).click();
   await expect(page).toHaveURL(/\/battle\/1/);
   for (let i = 0; i < 120; i++) {
-    await page.keyboard.press(["Digit1", "Digit2", "Digit3", "KeyQ"][i % 4]);
+    await page.keyboard.press(["KeyA", "Digit1", "Digit2", "KeyD", "Digit3"][i % 5]);
     if (await page.getByText(/VICTORY!|DEFEAT/).isVisible().catch(() => false)) break;
     await page.waitForTimeout(400);
   }

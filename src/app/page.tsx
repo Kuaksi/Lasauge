@@ -15,7 +15,7 @@ export default async function Landing() {
           <li>📜 Every day at midnight Eastern: <b>5 open-ended gamer questions</b>, the same for everyone.</li>
           <li>💎 Any correct answer scores — but <b>the rarer your answer, the more points</b>.</li>
           <li>⚔ Each answer drops gear for a slot. Rarer answer, better loot.</li>
-          <li>🐉 Gear up your hero and push through 50 stages and 5 bosses.</li>
+          <li>🐉 Gear up your hero and take on 50 boss fights across 5 zones.</li>
         </ol>
         <div className="mt-3 flex flex-wrap gap-1">
           {TIER_DEFS.slice().reverse().map((t) => (

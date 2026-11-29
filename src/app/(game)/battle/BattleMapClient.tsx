@@ -70,7 +70,8 @@ export function BattleMapClient() {
                             isNext && "animate-pulse outline-3 outline-gold-300",
                           )}
                         >
-                          {s.isBoss ? <span aria-hidden className="pixelated block h-12 w-12" style={{ backgroundImage: `url(/sprites/monsters/${s.enemies[0].sprite}.png)`, backgroundSize: "192px 48px", backgroundPosition: "0 0" }} /> : s.id}
+                          <span aria-hidden className={cn("pixelated block", s.isBoss ? "h-12 w-12" : "h-9 w-9")} style={{ backgroundImage: `url(/sprites/monsters/${s.enemies[0].sprite}.png)`, backgroundSize: s.isBoss ? "192px 48px" : "144px 36px", backgroundPosition: "0 0" }} />
+                          {!s.isBoss && <span className="absolute -bottom-1 -left-1 rounded-sm bg-[#140d08] px-0.5 text-[9px] leading-3">{s.id}</span>}
                           {s.cleared && <span className="absolute -right-1 -top-1 text-[12px]" aria-hidden>⭐</span>}
                         </Link>
                       ) : (

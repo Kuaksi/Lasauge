@@ -1,5 +1,6 @@
 /**
- * The campaign: 5 zones × 10 stages. Stages 1–9 are 1–3 monsters, stage 10 is the zone boss.
+ * The campaign: 5 zones × 10 stages, every one a boss fight. Stages 1–9 are elite bosses (the zone's
+ * creatures, returning stronger), stage 10 is the zone's arch-boss.
  * Enemy strength follows a curve tuned with `pnpm sim` (see BALANCE.md).
  */
 
@@ -91,6 +92,7 @@ export const ZONES: ZoneDef[] = [
 ];
 
 export const STAGES_PER_ZONE = 10;
+export const ELITE_RANKS = ["", "Elder ", "Ancient "] as const;
 export const TOTAL_STAGES = ZONES.length * STAGES_PER_ZONE;
 
 import curveData from "./curve.json";
@@ -103,7 +105,7 @@ import curveData from "./curve.json";
  */
 export const CURVE = {
   hpK: 16,
-  atkK: 0.24,
+  atkK: 0.26,
   armorPerLevel: 6,
   levelPerStage: 0.8,
 };
@@ -141,34 +143,33 @@ export function stageSpec(id: number): StageSpec {
   const hp = ref.atk * CURVE.hpK;
   const atk = ref.hp * CURVE.atkK;
   const armor = 10 + level * CURVE.armorPerLevel;
-  // deterministic group composition: 1–3 monsters, more as the zone goes on
-  const count = isBoss ? 1 : 1 + Math.min(2, Math.floor((index - 1) / 3));
-  const share = (count === 1 ? 1 : count === 2 ? 0.62 : 0.46) * 1.6;
-  const bossScale = 0.42;
-  const enemies: EnemySpec[] = [];
-  for (let i = 0; i < count; i++) {
-    const def = isBoss ? zone.boss : zone.monsters[(index + i * 2) % zone.monsters.length];
-    enemies.push({
-      key: `${def.id}-${i}`,
-      def,
+  // Every fight is a single boss. Stages 1–9: the zone's creatures as elite bosses that return stronger
+  // (rank 0/1/2 → "", "Elder ", "Ancient "); stage 10: the zone's arch-boss with its signature mechanic.
+  const rank = isBoss ? 0 : Math.floor((index - 1) / 3);
+  const def = isBoss ? zone.boss : zone.monsters[(index - 1) % zone.monsters.length];
+  const title = isBoss ? def.name : `${ELITE_RANKS[rank]}${def.name}`;
+  const enemies: EnemySpec[] = [
+    {
+      key: `${def.id}-0`,
+      def: isBoss ? def : { ...def, name: title },
       level,
-      hp: Math.round(hp * def.hpMult * (isBoss ? bossScale : share)),
-      attack: Math.round(atk * def.atkMult * (isBoss ? 0.9 : count === 1 ? 1 : 0.7)),
+      hp: Math.round(hp * (isBoss ? def.hpMult * 0.42 : def.hpMult * 1.6 * (1 + rank * 0.12))),
+      attack: Math.round(atk * def.atkMult * (isBoss ? 0.9 : 1)),
       armor: Math.round(armor * def.armorMult),
-      isBoss,
-      mechanic: isBoss ? zone.boss.mechanic : undefined,
-    });
-  }
+      isBoss: true,
+      mechanic: isBoss ? zone.boss.mechanic : rank === 2 ? "enrage" : undefined,
+    },
+  ];
   const recommendedPower = Math.round(ref.hp / 6 + ref.atk * 2.2);
   return {
     id,
     zone,
     index,
-    name: isBoss ? zone.boss.name : `${zone.name} ${index}`,
+    name: enemies[0].def.name,
     isBoss,
     enemies,
     rewards: {
-      xp: Math.round((25 + id * 6) * (isBoss ? 3 : 1)),
+      xp: Math.round((30 + id * 7) * (isBoss ? 3 : 1)),
       essence: Math.round((6 + id * 1.5) * (isBoss ? 3 : 1)),
       gold: Math.round((10 + id * 4) * (isBoss ? 4 : 1)),
     },

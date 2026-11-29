@@ -83,7 +83,7 @@ export async function startBattle(character: Character, stageId: number) {
   return { attemptId: attempt.id, seed, stageId, profile, echoes };
 }
 
-const MAX_INPUTS = 4000;
+const MAX_INPUTS = 200;
 
 export async function finishBattle(character: Character, attemptId: string, inputs: InputLog) {
   if (inputs.length > MAX_INPUTS) throw new HttpError(400, "Input log too long.");
@@ -101,20 +101,20 @@ export async function finishBattle(character: Character, attemptId: string, inpu
   const today = dayKeyFor();
 
   return db.$transaction(async (tx) => {
-    const claimed = await tx.battleAttempt.updateMany({ where: { id: attempt.id, result: "pending" }, data: { result: sim.result, verified: true, inputLog: inputs, ticks: sim.ticks } });
+    const claimed = await tx.battleAttempt.updateMany({ where: { id: attempt.id, result: "pending" }, data: { result: sim.result, verified: true, inputLog: inputs, ticks: sim.turns } });
     if (claimed.count === 0) throw new HttpError(409, "Battle already finished.");
     const c = await tx.character.findUniqueOrThrow({ where: { id: fresh.id } });
     if (sim.result === "loss") {
       // a loss only costs half an attempt: refund one half
       if (c.staminaDay === today && c.staminaSpentHalves > 0) await tx.character.update({ where: { id: c.id }, data: { staminaSpentHalves: { decrement: 1 } } });
-      return { result: "loss" as const, verified: true, ticks: sim.ticks, rewards: null, drops: [], levelUp: null, firstClear: false };
+      return { result: "loss" as const, verified: true, turns: sim.turns, rewards: null, drops: [], levelUp: null, firstClear: false };
     }
 
     const firstClear = !(await tx.stageProgress.findUnique({ where: { characterId_stageId: { characterId: c.id, stageId: stage.id } } }));
     await tx.stageProgress.upsert({
       where: { characterId_stageId: { characterId: c.id, stageId: stage.id } },
-      create: { characterId: c.id, stageId: stage.id, bestTicks: sim.ticks },
-      update: { bestTicks: { set: sim.ticks } },
+      create: { characterId: c.id, stageId: stage.id, bestTicks: sim.turns },
+      update: { bestTicks: { set: sim.turns } },
     });
     const mult = firstClear ? 1 : 0.5;
     const rewards = { xp: Math.round(stage.rewards.xp * mult), essence: Math.round(stage.rewards.essence * mult), gold: Math.round(stage.rewards.gold * mult) };
@@ -147,7 +147,7 @@ export async function finishBattle(character: Character, attemptId: string, inpu
     return {
       result: "win" as const,
       verified: true,
-      ticks: sim.ticks,
+      turns: sim.turns,
       rewards,
       drops: drops.map((d) => itemView(d, cls)),
       levelUp: xp.levelsGained ? { from: c.level, to: xp.level } : null,

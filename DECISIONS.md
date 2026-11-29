@@ -91,3 +91,15 @@ Newest entries are added at the bottom of each section.
 ## Quality checks
 - Lighthouse (mobile, authenticated hub, production build): Performance 95, Accessibility 96 → contrast fix
   applied, Best Practices 100.
+
+## Combat redesign (requested)
+- **Every fight is a boss fight.** 5 zones × 10 stages: stages 1–9 are elite bosses (the zone's creatures
+  as giants, returning as Elder/Ancient ranks), stage 10 is the zone's arch-boss with its signature
+  mechanic and guaranteed first-clear drop.
+- **Classic turn-based combat** replaced the real-time/D-pad prototype: each round the hero picks Attack,
+  a skill (cooldowns in turns, MP cost), Defend or Potion; the pet acts; then the boss acts. Bosses
+  telegraph charged attacks one turn ahead (breath, slam, roots) — Defend cuts them by 75%, and each class
+  has a counter skill (interrupt, dodge, shield, pet taunt). Haste can grant an extra attack.
+- The input log is now just the ordered list of actions; the server replays it (seed + server stats).
+  A log that stops before the fight ends counts as a loss.
+- Re-tuned with `pnpm sim --fit` (`hpK` 16, `atkK` 0.26); see BALANCE.md.
