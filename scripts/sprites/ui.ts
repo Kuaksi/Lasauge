@@ -85,7 +85,6 @@ function ribbon(): PixBuf {
   }
   b.set(0, 1, "#7a2222"); b.set(23, 1, "#7a2222"); b.set(0, 10, "#7a2222"); b.set(23, 10, "#7a2222");
   b.hline(2, 21, 0, OUTLINE); b.hline(2, 21, 11, OUTLINE);
-  b.hline(3, 20, 4, "#f2c94c");
   return b;
 }
 

@@ -1,0 +1,39 @@
+import { describe, expect, it } from "vitest";
+import { TIERS } from "@/lib/game/config";
+import { effectiveStats, generateItem, mainBudget, powerScore } from "./items";
+
+const seeded = (s: number) => () => ((s = (s * 16807) % 2147483647) / 2147483647);
+
+describe("item generation", () => {
+  it("scales the main stat budget by tier and item level", () => {
+    expect(mainBudget("common", 1)).toBeCloseTo(12);
+    expect(mainBudget("mythic", 10)).toBeCloseTo(3.8 * 30);
+  });
+  it("gives weapons attack and armor slots armor", () => {
+    const w = generateItem({ cls: "warrior", slot: "weapon", tier: "rare", itemLevel: 5, rand: seeded(1) });
+    expect(w.stats.attack).toBeGreaterThan(0);
+    expect(w.stats.str).toBeGreaterThan(0);
+    const c = generateItem({ cls: "wizard", slot: "chest", tier: "rare", itemLevel: 5, rand: seeded(2) });
+    expect(c.stats.armor).toBeGreaterThan(0);
+    expect(c.stats.int).toBeGreaterThan(0);
+  });
+  it("only mythics roll unique effects; higher tiers are stronger", () => {
+    let prev = 0;
+    for (const tier of TIERS) {
+      const it = generateItem({ cls: "rogue", slot: "amulet", tier, itemLevel: 10, rand: seeded(7) });
+      if (tier !== "mythic") expect(it.uniqueEffect).toBeNull();
+      else expect(it.uniqueEffect).toBeTruthy();
+      const score = powerScore({ ...it, upgradeLevel: 0 }, "rogue");
+      expect(score).toBeGreaterThan(prev);
+      prev = score;
+    }
+  });
+  it("applies +6% per upgrade level", () => {
+    const it = { slot: "weapon", tier: "common", itemLevel: 1, upgradeLevel: 5, stats: { attack: 100 } };
+    expect(effectiveStats(it).attack).toBe(130);
+  });
+  it("names include the tier word above common", () => {
+    expect(generateItem({ cls: "hunter", slot: "helmet", tier: "epic", itemLevel: 3, rand: seeded(3) }).name).toMatch(/^Epic /);
+    expect(generateItem({ cls: "hunter", slot: "weapon", tier: "common", itemLevel: 1, starter: true }).name).toBe("Recruit's Bow");
+  });
+});

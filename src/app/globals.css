@@ -79,13 +79,16 @@ body {
   }
 }
 
+@layer components {
 .pixelated,
 .pixelated img,
 canvas.pixelated {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
+}
 
+@layer components {
 /* ── 9-slice panels ──────────────────────────────────────── */
 .frame-wood {
   border-style: solid;
@@ -196,6 +199,8 @@ canvas.pixelated {
   transition: width 300ms steps(8);
 }
 
+}
+
 /* ── Misc animations ─────────────────────────────────────── */
 @keyframes pixel-flash {
   0% { opacity: 0; }
@@ -251,6 +256,7 @@ html[data-reduced-motion="true"] *::after {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
 }
 
+@layer components {
 input.input-pixel,
 select.input-pixel,
 textarea.input-pixel {
@@ -267,4 +273,5 @@ textarea.input-pixel {
 input.input-pixel:focus-visible {
   outline: 3px solid var(--color-gold-400);
   outline-offset: 0;
+}
 }

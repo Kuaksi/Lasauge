@@ -1,0 +1,98 @@
+import "server-only";
+import type { Appearance } from "@/lib/character/appearance";
+import { parseAppearance } from "@/lib/character/appearance";
+import { fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
+import { cleanName, nameKey } from "@/lib/character/names";
+import { generateItem } from "@/lib/gear/items";
+import { PROGRESSION, SLOTS, STAMINA, type Slot, type Tier } from "@/lib/game/config";
+import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
+import { dayKeyFor, msUntilReset } from "@/lib/time/day";
+import type { Character, Item } from "@/generated/prisma/client";
+import { Prisma } from "@/generated/prisma/client";
+import { db } from "./db";
+import { HttpError } from "./api";
+
+export async function isNameTaken(name: string): Promise<boolean> {
+  const found = await db.character.findUnique({ where: { nameKey: nameKey(name) }, select: { id: true } });
+  return !!found;
+}
+
+export async function createCharacter(userId: string, input: { name: string; cls: ClassId; appearance: Appearance }) {
+  const name = cleanName(input.name);
+  try {
+    return await db.$transaction(async (tx) => {
+      const character = await tx.character.create({
+        data: {
+          userId,
+          name,
+          nameKey: nameKey(name),
+          class: toDbClass(input.cls),
+          appearance: input.appearance,
+        },
+      });
+      for (const slot of SLOTS) {
+        const item = generateItem({ cls: input.cls, slot, tier: "common", itemLevel: 1, starter: true });
+        await tx.item.create({
+          data: { characterId: character.id, ...item, stats: item.stats, equipped: true, source: "starter" },
+        });
+      }
+      return character;
+    });
+  } catch (e) {
+    if (e instanceof Prisma.PrismaClientKnownRequestError && e.code === "P2002") {
+      const target = String((e.meta as { target?: unknown })?.target ?? "");
+      throw new HttpError(409, target.includes("userId") ? "You already have a hero." : "That name was just taken.");
+    }
+    throw e;
+  }
+}
+
+export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped">[]): EquippedTiers {
+  const out: EquippedTiers = {};
+  for (const it of items) if (it.equipped) out[it.slot as Slot] = it.tier as Tier;
+  return out;
+}
+
+/** Stamina for today, resetting lazily at the ET day boundary. Units are half-attempts. */
+export function staminaFor(c: Pick<Character, "staminaDay" | "staminaSpentHalves" | "staminaBonus">, today = dayKeyFor()) {
+  const spentHalves = c.staminaDay === today ? c.staminaSpentHalves : 0;
+  const bonus = c.staminaDay === today ? c.staminaBonus : 0;
+  const max = STAMINA.baseAttempts + bonus;
+  return { max, remaining: Math.max(0, max - spentHalves / 2), spentHalves, bonus };
+}
+
+export async function heroSummary(character: Character) {
+  const today = dayKeyFor();
+  const [items, run] = await Promise.all([
+    db.item.findMany({ where: { characterId: character.id, equipped: true } }),
+    db.run.findUnique({ where: { characterId_dayKey: { characterId: character.id, dayKey: today } }, select: { finishedAt: true, totalScore: true } }),
+  ]);
+  const stamina = staminaFor(character, today);
+  const streakAlive = character.lastRunDay === today || character.lastRunDay === prevDay(today);
+  return {
+    id: character.id,
+    name: character.name,
+    cls: fromDbClass(character.class),
+    appearance: parseAppearance(character.appearance),
+    level: character.level,
+    xp: character.xp,
+    xpToNext: character.level >= PROGRESSION.maxLevel ? 0 : PROGRESSION.xpToNext(character.level),
+    gold: character.gold,
+    essence: character.essence,
+    streak: streakAlive ? character.streak : 0,
+    stamina,
+    highestStage: character.highestStage,
+    gear: equippedTiers(items),
+    activeTitle: character.activeTitle,
+    dayKey: today,
+    msUntilReset: msUntilReset(),
+    quest: { started: !!run, finished: !!run?.finishedAt, score: run?.totalScore ?? 0 },
+  };
+}
+
+function prevDay(day: string) {
+  const [y, m, d] = day.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d - 1, 12)).toISOString().slice(0, 10);
+}
+
+export type HeroSummary = Awaited<ReturnType<typeof heroSummary>>;

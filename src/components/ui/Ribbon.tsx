@@ -5,7 +5,7 @@ export function Ribbon({ children, className }: { children: ReactNode; className
   return (
     <h2
       className={cn(
-        "ribbon font-pixel text-[15px] leading-none text-gold-300 py-[10px] px-2 [text-shadow:2px_2px_0_#140d08]",
+        "ribbon font-pixel font-semibold text-[16px] leading-none text-[#fff3c4] py-[9px] px-3 [text-shadow:2px_2px_0_#140d08]",
         className,
       )}
     >

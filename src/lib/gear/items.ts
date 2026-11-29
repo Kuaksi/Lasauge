@@ -1,0 +1,158 @@
+import { CLASSES, type ClassId, type PrimaryStat } from "@/lib/character/classes";
+import { GEAR, TIER_BY_ID, type Slot, type Tier } from "@/lib/game/config";
+import { ARMOR_FAMILY_BY_CLASS } from "@/lib/sprites/hero-manifest";
+
+export type StatKey = "str" | "agi" | "int" | "spi" | "sta" | "armor" | "crit" | "haste" | "attack";
+export type ItemStats = Partial<Record<StatKey, number>>;
+
+export const STAT_LABELS: Record<StatKey, string> = {
+  str: "STR",
+  agi: "AGI",
+  int: "INT",
+  spi: "SPI",
+  sta: "STA",
+  armor: "Armor",
+  crit: "Crit %",
+  haste: "Haste %",
+  attack: "Attack",
+};
+
+export interface GeneratedItem {
+  slot: Slot;
+  tier: Tier;
+  baseType: string;
+  name: string;
+  itemLevel: number;
+  stats: ItemStats;
+  uniqueEffect: string | null;
+}
+
+export interface ItemLike {
+  slot: string;
+  tier: string;
+  itemLevel: number;
+  upgradeLevel: number;
+  stats: unknown;
+}
+
+const BASES: Record<Exclude<Slot, "weapon">, Record<"cloth" | "leather" | "plate", string[]>> = {
+  helmet: { cloth: ["Hood", "Hat", "Circlet"], leather: ["Cowl", "Cap", "Mask"], plate: ["Helm", "Greathelm", "Visage"] },
+  chest: { cloth: ["Robe", "Vestments", "Raiment"], leather: ["Jerkin", "Tunic", "Harness"], plate: ["Breastplate", "Hauberk", "Cuirass"] },
+  pants: { cloth: ["Trousers", "Leggings", "Wraps"], leather: ["Breeches", "Leggings", "Chaps"], plate: ["Greaves", "Legplates", "Tassets"] },
+  amulet: { cloth: ["Amulet", "Pendant", "Talisman"], leather: ["Charm", "Pendant", "Fang Necklace"], plate: ["Medallion", "Amulet", "Torc"] },
+};
+
+const WEAPON_BASES: Record<ClassId, string[]> = {
+  wizard: ["Staff", "Wand", "Spellstaff"],
+  rogue: ["Dual Daggers", "Twin Shivs", "Dual Kris"],
+  warrior: ["Sword & Shield", "Greataxe", "Longsword & Buckler"],
+  shaman: ["Totem Mace", "Spirit Maul", "Totem Club"],
+  hunter: ["Bow", "Longbow", "Recurve Bow"],
+};
+
+const ADJECTIVES: Record<Tier, string[]> = {
+  common: ["Worn", "Simple", "Patched", "Plain", "Sturdy", "Old"],
+  uncommon: ["Polished", "Reinforced", "Hunter's", "Tempered", "Fine", "Keen"],
+  rare: ["Frostwoven", "Runed", "Gleaming", "Stormforged", "Moonlit", "Ironbark"],
+  epic: ["Frostwoven", "Voidtouched", "Dragonscale", "Starforged", "Shadowsilk", "Emberheart"],
+  legendary: ["Sunforged", "Kingsguard", "Wyrmbone", "Celestial", "Doomforged", "Phoenix"],
+  mythic: ["Glitchborn", "Worldbreaker", "Eternal", "Godslayer", "Paradox", "Infinite"],
+};
+
+const SUFFIXES = ["the Owl", "the Bear", "the Fox", "the Wolf", "the Hawk", "the Tiger", "the Whale", "the Crit", "the Speedrunner", "Lag", "the Respawn", "the Patch", "the Boss", "the Combo", "Frames", "the Pixel", "the Dragon", "Ages", "the Final Hit", "the Hidden Level"];
+
+/** Mythic unique effects, per class. Engine reads these by exact text. */
+export const UNIQUE_EFFECTS: Record<ClassId, string[]> = {
+  wizard: ["Fireball chains to 1 extra target", "Frost Nova also deals heavy damage", "Arcane Barrage fires 2 extra bolts"],
+  rogue: ["Poison stacks twice as fast", "Backstab always crits", "Smoke Bomb lasts twice as long"],
+  warrior: ["Cleave hits twice", "Shield Wall reflects damage", "Battle Cry heals 15% HP"],
+  shaman: ["Chain Lightning jumps 2 extra times", "Healing Totem heals twice as fast", "Earthbind also stuns"],
+  hunter: ["Pet attacks twice", "Aimed Shot ignores armor", "Multi-Shot fires twice"],
+};
+
+export const PRIMARY_STATS: PrimaryStat[] = ["str", "agi", "int", "spi"];
+
+type Rand = () => number;
+const pick = <T,>(rand: Rand, xs: readonly T[]): T => xs[Math.floor(rand() * xs.length)];
+
+export function mainBudget(tier: Tier, itemLevel: number): number {
+  return TIER_BY_ID[tier].gearMultiplier * (10 + itemLevel * 2);
+}
+
+export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false): string {
+  if (slot === "weapon") return first ? WEAPON_BASES[cls][0] : pick(rand, WEAPON_BASES[cls]);
+  const list = BASES[slot][ARMOR_FAMILY_BY_CLASS[cls]];
+  return first ? list[0] : pick(rand, list);
+}
+
+export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; rand?: Rand; starter?: boolean }): GeneratedItem {
+  const rand = opts.rand ?? Math.random;
+  const { cls, slot, tier } = opts;
+  const itemLevel = Math.max(1, opts.itemLevel);
+  const primary = CLASSES[cls].primary;
+  const budget = mainBudget(tier, itemLevel);
+  const stats: ItemStats = {};
+  const add = (k: StatKey, v: number) => {
+    stats[k] = Math.round(((stats[k] ?? 0) + v) * 10) / 10;
+  };
+
+  if (slot === "weapon") {
+    add("attack", Math.round(budget * 0.9));
+    add(primary, Math.round(budget * 0.45));
+  } else if (slot === "amulet") {
+    add(primary, Math.round(budget * 0.4));
+    add("sta", Math.round(budget * 0.2));
+  } else {
+    const armorShare = { helmet: 0.5, chest: 0.8, pants: 0.65 }[slot];
+    const famMult = { cloth: 0.6, leather: 1, plate: 1.6 }[ARMOR_FAMILY_BY_CLASS[cls]];
+    add("armor", Math.round(budget * armorShare * famMult));
+    add(primary, Math.round(budget * 0.35));
+    add("sta", Math.round(budget * 0.3));
+  }
+
+  const secondaryCount = TIER_BY_ID[tier].secondaryStats;
+  const pool: StatKey[] = ["sta", "crit", "haste", "armor", primary];
+  const secondaryScale = slot === "amulet" ? 1.6 : 1;
+  for (let i = 0; i < secondaryCount; i++) {
+    const k = pick(rand, pool);
+    if (k === "crit" || k === "haste") add(k, Math.round(Math.max(1, budget * 0.04 * secondaryScale) * 10) / 10);
+    else add(k, Math.round(budget * 0.25 * secondaryScale));
+  }
+
+  const baseType = opts.starter ? baseTypeFor(cls, slot, rand, true) : baseTypeFor(cls, slot, rand);
+  const adj = opts.starter ? "Recruit's" : pick(rand, ADJECTIVES[tier]);
+  const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` of ${pick(rand, SUFFIXES)}` : "";
+  const tierWord = tier === "common" ? "" : `${TIER_BY_ID[tier].label} `;
+  const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
+  return { slot, tier, baseType, name: `${tierWord}${adj} ${baseType}${suffix}`, itemLevel, stats, uniqueEffect };
+}
+
+/** Item stats with upgrade levels applied (+6% per level). */
+export function effectiveStats(item: ItemLike): ItemStats {
+  const base = (item.stats ?? {}) as ItemStats;
+  const mult = 1 + GEAR.upgradeStatBonus * item.upgradeLevel;
+  const out: ItemStats = {};
+  for (const [k, v] of Object.entries(base)) out[k as StatKey] = Math.round((v as number) * mult * 10) / 10;
+  return out;
+}
+
+/** Weights used to rank items ("power score"). Primary stat counts for the class only. */
+export function powerScore(item: ItemLike, cls: ClassId): number {
+  const s = effectiveStats(item);
+  const primary = CLASSES[cls].primary;
+  let score = 0;
+  score += (s.attack ?? 0) * 1.2;
+  score += (s[primary] ?? 0) * 1.5;
+  for (const p of PRIMARY_STATS) if (p !== primary) score += (s[p] ?? 0) * 0.2;
+  score += (s.sta ?? 0) * 0.9;
+  score += (s.armor ?? 0) * 0.35;
+  score += (s.crit ?? 0) * 6;
+  score += (s.haste ?? 0) * 5;
+  return Math.round(score);
+}
+
+export function sumStats(items: ItemLike[]): ItemStats {
+  const total: ItemStats = {};
+  for (const it of items) for (const [k, v] of Object.entries(effectiveStats(it))) total[k as StatKey] = Math.round(((total[k as StatKey] ?? 0) + (v as number)) * 10) / 10;
+  return total;
+}

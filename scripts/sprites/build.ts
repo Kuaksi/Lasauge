@@ -3,6 +3,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { PNG } from "pngjs";
 import type { PixBuf } from "../../src/lib/sprites/pixbuf";
+import { buildHeroSprites } from "./hero";
+import { buildSceneSprites } from "./scenes";
 import { buildUiSprites } from "./ui";
 
 const OUT = path.resolve(__dirname, "../../public/sprites");
@@ -15,7 +17,7 @@ function write(rel: string, buf: PixBuf) {
   fs.writeFileSync(file, PNG.sync.write(png));
 }
 
-const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites };
+const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites, hero: buildHeroSprites, scenes: buildSceneSprites };
 
 async function main() {
   let count = 0;

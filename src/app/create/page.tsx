@@ -1,6 +1,13 @@
+import { redirect } from "next/navigation";
+import { CharacterCreator } from "@/components/create/CharacterCreator";
 import { requireUser } from "@/lib/auth/session";
+import { db } from "@/lib/server/db";
+
+export const metadata = { title: "Create your hero" };
 
 export default async function CreatePage() {
-  await requireUser();
-  return <main className="p-6 font-pixel text-gold-300">Create your hero</main>;
+  const user = await requireUser();
+  const existing = await db.character.findUnique({ where: { userId: user.id }, select: { id: true } });
+  if (existing) redirect("/hub");
+  return <CharacterCreator />;
 }
