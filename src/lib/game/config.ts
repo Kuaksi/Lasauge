@@ -1,0 +1,103 @@
+/**
+ * All tunable game numbers live here. Change values, not code.
+ */
+
+export const TIERS = ["common", "uncommon", "rare", "epic", "legendary", "mythic"] as const;
+export type Tier = (typeof TIERS)[number];
+
+export interface TierDef {
+  id: Tier;
+  label: string;
+  /** Rarity share must be strictly below this to reach the tier (checked from rarest down). */
+  maxShare: number;
+  points: number;
+  color: string;
+  /** Emoji square used in the share text. */
+  square: string;
+  /** Short icon/glyph so tier is never conveyed by color alone. */
+  glyph: string;
+  gearMultiplier: number;
+  secondaryStats: number;
+}
+
+/** Ordered rarest → most common. */
+export const TIER_DEFS: TierDef[] = [
+  { id: "mythic", label: "Mythic", maxShare: 0.01, points: 100, color: "#ff4d5e", square: "🟥", glyph: "✦", gearMultiplier: 3.8, secondaryStats: 3 },
+  { id: "legendary", label: "Legendary", maxShare: 0.03, points: 75, color: "#ff9a2e", square: "🟧", glyph: "★", gearMultiplier: 2.9, secondaryStats: 3 },
+  { id: "epic", label: "Epic", maxShare: 0.08, points: 50, color: "#b45cff", square: "🟪", glyph: "◆", gearMultiplier: 2.2, secondaryStats: 2 },
+  { id: "rare", label: "Rare", maxShare: 0.15, points: 35, color: "#3f9bff", square: "🟦", glyph: "▲", gearMultiplier: 1.7, secondaryStats: 1 },
+  { id: "uncommon", label: "Uncommon", maxShare: 0.3, points: 20, color: "#3fd35c", square: "🟩", glyph: "●", gearMultiplier: 1.3, secondaryStats: 1 },
+  { id: "common", label: "Common", maxShare: Infinity, points: 10, color: "#c9c3b6", square: "⬜", glyph: "○", gearMultiplier: 1.0, secondaryStats: 0 },
+];
+
+export const TIER_BY_ID: Record<Tier, TierDef> = Object.fromEntries(TIER_DEFS.map((t) => [t.id, t])) as Record<Tier, TierDef>;
+export const TIER_RANK: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2, epic: 3, legendary: 4, mythic: 5 };
+
+export const WRONG_ANSWER = { points: 0, essence: 5, square: "⬛" } as const;
+
+export const TRIVIA = {
+  questionsPerDay: 5,
+  timerSeconds: 20,
+  graceSeconds: 1.5,
+  /** Weight of the seed prior in the cold-start blend. */
+  priorK: 50,
+  /** Moving-average weight of a new day's data when updating seedPopularity nightly. */
+  priorLearningRate: 0.2,
+  /** Minimum correct answers on a day before it updates the priors. */
+  priorMinSamples: 20,
+  /** Don't reuse a question within this many days. */
+  reuseCooldownDays: 365,
+  /** Answers faster than this (ms) with a long answer get logged as suspicious. */
+  suspiciousFastMs: 1000,
+  suspiciousMinLength: 8,
+} as const;
+
+export const SLOTS = ["weapon", "helmet", "chest", "pants", "amulet"] as const;
+export type Slot = (typeof SLOTS)[number];
+export const SLOT_META: Record<Slot, { label: string; emoji: string }> = {
+  weapon: { label: "Weapon", emoji: "⚔" },
+  helmet: { label: "Helmet", emoji: "⛑" },
+  chest: { label: "Chest", emoji: "🛡" },
+  pants: { label: "Pants", emoji: "👖" },
+  amulet: { label: "Amulet", emoji: "📿" },
+};
+
+export const GEAR = {
+  bagSize: 30,
+  maxUpgrade: 10,
+  upgradeStatBonus: 0.06,
+  /** Essence cost to go from +n to +n+1. */
+  upgradeCost: (current: number, itemLevel: number) => Math.round((10 + itemLevel) * (current + 1) * 1.5),
+  salvageValue: { common: 4, uncommon: 8, rare: 15, epic: 30, legendary: 60, mythic: 120 } as Record<Tier, number>,
+} as const;
+
+export const PROGRESSION = {
+  maxLevel: 60,
+  xpToNext: (level: number) => Math.round(100 * Math.pow(level, 1.5)),
+  skillUnlockLevels: [5, 10, 20, 30, 40, 50],
+} as const;
+
+export const STAMINA = {
+  baseAttempts: 10,
+  /** +1 attempt per this many daily trivia points. */
+  pointsPerBonus: 100,
+} as const;
+
+export const STREAK = {
+  milestoneEvery: 7,
+  milestoneEssence: 100,
+  titles: [
+    { days: 7, title: "Week Warrior" },
+    { days: 14, title: "Fortnight Fiend" },
+    { days: 30, title: "Monthly Mythic" },
+    { days: 60, title: "Relentless" },
+    { days: 100, title: "Centurion" },
+    { days: 365, title: "Year of Legends" },
+  ],
+} as const;
+
+/** Find the tier for a rarity share (0..1). */
+export function tierForShare(share: number): Tier {
+  for (const t of TIER_DEFS) if (share < t.maxShare) return t.id;
+  return "common";
+}

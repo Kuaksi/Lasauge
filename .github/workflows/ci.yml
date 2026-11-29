@@ -1,0 +1,31 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: lasauge
+          POSTGRES_PASSWORD: lasauge
+          POSTGRES_DB: lasauge
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U lasauge" --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://lasauge:lasauge@localhost:5432/lasauge
+      BETTER_AUTH_SECRET: ci-secret-ci-secret-ci-secret-ci-secret
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      DAILY_SEED_SECRET: ci
+      CRON_SECRET: ci
+      MAIL_TRANSPORT: console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm ci
+      - run: pnpm build

@@ -1,0 +1,293 @@
+// Lasauge data model. Better Auth owns User/Session/Account/Verification.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────────── Auth (Better Auth) ─────────────────────────────
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  role          String    @default("user")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+  character     Character?
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  /// argon2id hash for the email+password ("credential") provider
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+model RateLimit {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+}
+
+// ───────────────────────────────── Character ─────────────────────────────────
+
+enum HeroClass {
+  WIZARD
+  ROGUE
+  WARRIOR
+  SHAMAN
+  HUNTER
+}
+
+model Character {
+  id               String    @id @default(cuid())
+  userId           String    @unique
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name             String
+  /// lowercase name, enforces case-insensitive uniqueness
+  nameKey          String    @unique
+  class            HeroClass
+  appearance       Json
+  level            Int       @default(1)
+  xp               Int       @default(0)
+  gold             Int       @default(0)
+  essence          Int       @default(0)
+  /// stamina is tracked in half-attempts so a loss can cost 0.5
+  staminaSpentHalves Int     @default(0)
+  staminaDay       String?
+  staminaBonus     Int       @default(0)
+  streak           Int       @default(0)
+  bestStreak       Int       @default(0)
+  lastRunDay       String?
+  highestStage     Int       @default(0)
+  bagSize          Int       @default(30)
+  titles           String[]  @default([])
+  activeTitle      String?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  runs             Run[]
+  items            Item[]
+  stageProgress    StageProgress[]
+  battleAttempts   BattleAttempt[]
+
+  @@index([class])
+  @@index([highestStage])
+  @@index([xp])
+}
+
+// ───────────────────────────────── Trivia ─────────────────────────────────
+
+model Question {
+  id          String   @id
+  category    String
+  difficulty  String
+  prompt      String
+  notes       String?
+  active      Boolean  @default(true)
+  lastUsedDay String?
+  /// deterministic position in the secret shuffle (lower = earlier)
+  shuffleKey  String   @default("")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  answers     Answer[]
+
+  @@index([category])
+  @@index([shuffleKey])
+}
+
+model Answer {
+  id             String    @id @default(cuid())
+  questionId     String
+  question       Question  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  canonical      String
+  aliases        String[]  @default([])
+  seedPopularity Float
+  /// set when an admin approved this answer from an appeal
+  approvedAt     DateTime?
+  source         String    @default("seed")
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@unique([questionId, canonical])
+  @@index([questionId])
+}
+
+model DailySet {
+  dayKey      String   @id
+  questionIds String[]
+  slotOrder   String[]
+  createdAt   DateTime @default(now())
+  finalizedAt DateTime?
+}
+
+model Run {
+  id           String       @id @default(cuid())
+  characterId  String
+  character    Character    @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  dayKey       String
+  startedAt    DateTime     @default(now())
+  finishedAt   DateTime?
+  totalScore   Int          @default(0)
+  finalScore   Int          @default(0)
+  submissions  Submission[]
+
+  @@unique([characterId, dayKey])
+  @@index([dayKey, finalScore])
+}
+
+model Submission {
+  id              String    @id @default(cuid())
+  runId           String
+  run             Run       @relation(fields: [runId], references: [id], onDelete: Cascade)
+  questionId      String
+  index           Int
+  slot            String
+  rawText         String?
+  normalizedText  String?
+  answerId        String?
+  servedAt        DateTime  @default(now())
+  submittedAt     DateTime?
+  estimatedShare  Float?
+  estimatedTier   String?
+  finalTier       String?
+  points          Int       @default(0)
+  finalPoints     Int       @default(0)
+  itemId          String?
+
+  @@unique([runId, index])
+  @@index([questionId, answerId])
+}
+
+model AnswerDailyCount {
+  dayKey     String
+  questionId String
+  answerId   String
+  count      Int    @default(0)
+
+  @@id([dayKey, questionId, answerId])
+  @@index([dayKey, questionId])
+}
+
+model AnswerAppeal {
+  dayKey         String
+  questionId     String
+  normalizedText String
+  sampleRaw      String
+  count          Int      @default(0)
+  status         String   @default("pending")
+  resolvedAt     DateTime?
+  createdAt      DateTime @default(now())
+
+  @@id([dayKey, questionId, normalizedText])
+  @@index([status, count])
+}
+
+model SuspiciousEvent {
+  id          String   @id @default(cuid())
+  characterId String?
+  kind        String
+  detail      Json
+  createdAt   DateTime @default(now())
+
+  @@index([kind, createdAt])
+}
+
+// ───────────────────────────────── Gear ─────────────────────────────────
+
+model Item {
+  id           String    @id @default(cuid())
+  characterId  String
+  character    Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  slot         String
+  tier         String
+  baseType     String
+  name         String
+  itemLevel    Int
+  upgradeLevel Int       @default(0)
+  stats        Json
+  uniqueEffect String?
+  equipped     Boolean   @default(false)
+  source       String    @default("trivia")
+  createdAt    DateTime  @default(now())
+
+  @@index([characterId, equipped])
+}
+
+// ──────────────────────────────── Campaign ────────────────────────────────
+
+model StageProgress {
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  stageId     Int
+  clearedAt   DateTime  @default(now())
+  bestTicks   Int
+
+  @@id([characterId, stageId])
+}
+
+model BattleAttempt {
+  id          String    @id @default(cuid())
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  stageId     Int
+  seed        Int
+  inputLog    Json
+  result      String
+  verified    Boolean   @default(false)
+  ticks       Int       @default(0)
+  createdAt   DateTime  @default(now())
+
+  @@index([characterId, createdAt])
+}
