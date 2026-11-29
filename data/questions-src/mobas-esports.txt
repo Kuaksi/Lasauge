@@ -1,0 +1,3903 @@
+## moba-0001 | easy | Name a League of Legends champion
+notes: Any champion released before 2024
+Ahri | 12
+Yasuo | 14
+Jinx | 12
+Teemo | 11
+Lux | 10
+Garen | 8
+Darius | 6
+Ezreal | 7
+Thresh | 7
+Lee Sin | 7
+Zed | 7
+Master Yi | 5
+Annie | 4
+Ashe | 5
+Katarina | 4
+Vayne | 4
+Caitlyn | 4
+Riven | 4
+Akali | 4
+Vi | 4
+Ekko | 4
+Blitzcrank | 3
+Jax | 3
+Singed | 2
+Malphite | 3
+Draven | 3
+Miss Fortune | MF | 3
+Twisted Fate | TF | 3
+Kai'Sa | 3
+Yone | 3
+Sett | 2
+Pyke | 2
+Viego | 2
+Leona | 2
+Nasus | 2
+Morgana | 2
+Sona | 2
+Soraka | 2
+Amumu | 2
+Fiora | 2
+Irelia | 2
+Kayle | 1
+Rengar | 2
+Kha'Zix | 2
+Zoe | 1
+Lulu | 2
+Janna | 1
+Heimerdinger | Heimer | 2
+Veigar | 2
+Cho'Gath | 1
+Malzahar | 1
+Gragas | 1
+Graves | 1
+Jhin | 2
+Lucian | 1
+Sion | 1
+Shaco | 1
+Nidalee | 1
+Evelynn | 1
+Sylas | 1
+Aphelios | 1
+Zeri | 1
+K'Sante | 1
+Bel'Veth | 1
+Hwei | 1
+Briar | 1
+Naafiri | 1
+Milio | 1
+Nilah | 1
+Renata Glasc | Renata | 1
+Aurelion Sol | ASol | 1
+Tahm Kench | 1
+Kindred | 1
+Kled | 1
+Ivern | 1
+Rammus | 1
+Udyr | 1
+Volibear | 1
+Xin Zhao | 1
+Jarvan IV | J4 | 1
+Dr. Mundo | Mundo | 1
+Nunu & Willump | Nunu | 1
+Taliyah | 1
+Qiyana | 1
+Yuumi | 1
+
+## moba-0002 | medium | Name a hero's ultimate ability in Dota 2
+notes: Abilities that are or were a hero's ultimate (R) slot; any patch before 2024
+Black Hole | 12
+Chronosphere | Chrono | 12
+Ravage | 10
+Echo Slam | 9
+Reverse Polarity | RP | 7
+Dismember | 6
+Requiem of Souls | Requiem | 5
+Thundergod's Wrath | 4
+Laguna Blade | 5
+Finger of Death | 4
+Freezing Field | 3
+Mana Void | 3
+Global Silence | 2
+Doom | 2
+Rupture | 2
+Assassinate | 2
+Ghostship | 2
+Primal Split | 1
+Culling Blade | 3
+Overgrowth | 1
+Chain Frost | 2
+Mass Serpent Ward | 1
+Static Storm | 1
+Ball Lightning | 2
+Sonic Wave | 1
+Exorcism | 1
+Reincarnation | 2
+Borrowed Time | 1
+Duel | 2
+Supernova | 1
+False Promise | 1
+Chemical Rage | 1
+Rearm | 1
+Wrath of Nature | 1
+Death Ward | 1
+Fiend's Grip | 1
+Elder Dragon Form | 1
+Song of the Siren | 1
+Eclipse | 1
+God's Strength | 1
+Dream Coil | 1
+Ice Blast | 1
+Sanity's Eclipse | 1
+Haunt | 1
+Shapeshift | 1
+Infest | 1
+Coup de Grace | 1
+Omnislash | 3
+Sunder | 1
+Life Drain | 1
+Nether Swap | 1
+Walrus Punch | 1
+Mystic Flare | 1
+Epicenter | 1
+Viper Strike | 1
+Vendetta | 1
+Wall of Replica | 1
+Pulse Nova | 1
+Arena of Blood | 1
+Mortimer Kisses | 1
+Astral Step | 1
+Tempest Double | 1
+Hookshot | 1
+Dark Ascension | 1
+Nether Strike | 1
+Phantasm | 1
+Earth Splitter | 1
+Shadow Dance | 1
+Enrage | 1
+Primal Roar | 1
+Reaper's Scythe | 1
+Flesh Golem | 1
+Fire Remnant | 1
+Magnetize | 1
+Chaotic Offering | 1
+Pulverize | 1
+
+## moba-0003 | medium | Name a team that has competed in the LCK (Korean LoL league)
+notes: Includes the OGN Champions era; lineage renames grouped as aliases
+T1 | SK Telecom T1; SKT; SKT T1 | 20
+Gen.G | KSV | 12
+KT Rolster | KT | 8
+Hanwha Life Esports | HLE; Hanwha Life | 7
+DRX | DragonX | 7
+Dplus KIA | DAMWON Gaming; DWG KIA; DWG; Damwon; Dplus | 8
+Samsung Galaxy | Samsung White; Samsung Blue; SSG; Samsung | 6
+Afreeca Freecs | Kwangdong Freecs; KDF; DN Freecs; Freecs | 4
+Kingzone DragonX | Kingzone; KZ | 3
+Longzhu Gaming | Longzhu | 2
+ROX Tigers | KOO Tigers; GE Tigers; Tigers | 3
+CJ Entus | CJ | 2
+NaJin e-mFire | NaJin; NaJin Sword; NaJin Shield | 2
+Jin Air Green Wings | Jin Air | 2
+Nongshim RedForce | NS RedForce; Nongshim | 2
+Liiv SANDBOX | Sandbox Gaming; BNK FearX; FearX | 2
+OKSavingsBank BRION | Fredit BRION; BRION | 2
+Griffin | 2
+MVP | MVP Ozone | 1
+Team Dynamics | 1
+bbq Olivers | 1
+SeolHaeOne Prince | 1
+Ever8 Winners | 1
+Rebels Anarchy | 1
+Incredible Miracle | 1
+Kongdoo Monster | 1
+
+## moba-0004 | hard | Name a player who won The International in Dota 2
+notes: Members of the TI-winning five, TI1 (2011) through TI12 (2023)
+Dendi | 12
+Puppey | 10
+N0tail | Notail | 10
+Miracle- | 8
+KuroKy | Kuro | 6
+Topson | 6
+Ceb | 5
+JerAx | 5
+ana | 5
+s4 | 4
+AdmiralBulldog | Bulldog | 4
+Loda | 3
+Akke | 2
+EGM | 2
+Fear | 3
+SumaiL | 4
+UNiVeRsE | 2
+Aui_2000 | Aui | 2
+ppd | 3
+MATUMBAMAN | Matu | 3
+MinD_ContRoL | MC | 2
+GH | 2
+Yatoro | 4
+Collapse | 4
+TORONTOTOKYO | 2
+Miposhka | 2
+Mira | 2
+Larl | 2
+XBOCT | 2
+ARS-ART | 1
+LighTofHeaveN | 1
+Zhou | 1
+Ferrari_430 | 1
+YYF | 1
+ChuaN | 1
+Faith | 1
+Hao | 1
+Mu | 1
+xiao8 | 1
+Banana | 1
+SanSheng | 1
+shadow | 1
+bLink | 1
+Faith_bian | 1
+iceice | 1
+y` | 1
+skiter | 2
+Nine | 1
+33 | 1
+Saksa | 1
+Sneyking | 1
+
+## moba-0005 | easy | Name a Dota 2 hero
+notes: Any hero released before 2024
+Pudge | 15
+Invoker | 12
+Anti-Mage | AM | 8
+Juggernaut | Jugg | 7
+Crystal Maiden | CM | 7
+Shadow Fiend | SF; Nevermore | 7
+Axe | 6
+Phantom Assassin | PA | 5
+Sniper | 5
+Drow Ranger | Drow | 5
+Earthshaker | ES | 4
+Lina | 4
+Lion | 4
+Zeus | 4
+Techies | 4
+Faceless Void | Void | 3
+Rubick | 3
+Tinker | 3
+Meepo | 3
+Storm Spirit | 2
+Slark | 2
+Sven | 2
+Tiny | 2
+Windranger | WR | 2
+Queen of Pain | QoP | 2
+Bristleback | BB | 2
+Legion Commander | LC | 2
+Phantom Lancer | PL | 2
+Spectre | 2
+Terrorblade | TB | 2
+Mirana | 2
+Witch Doctor | WD | 2
+Riki | 2
+Earth Spirit | 1
+Ember Spirit | 1
+Void Spirit | 1
+Monkey King | MK | 2
+Magnus | 1
+Tidehunter | 1
+Enigma | 1
+Kunkka | 1
+Sand King | 1
+Slardar | 1
+Bloodseeker | 1
+Bounty Hunter | 1
+Lich | 1
+Lifestealer | 1
+Necrophos | 1
+Nature's Prophet | Furion | 1
+Outworld Destroyer | OD; Outworld Devourer | 1
+Timbersaw | 1
+Ursa | 1
+Viper | 1
+Venomancer | 1
+Wraith King | Skeleton King | 1
+Abaddon | 1
+Alchemist | 1
+Arc Warden | 1
+Dark Willow | 1
+Grimstroke | 1
+Hoodwink | 1
+Marci | 1
+Mars | 1
+Muerta | 1
+Pangolier | 1
+Primal Beast | 1
+Snapfire | 1
+Dawnbreaker | 1
+Io | Wisp | 1
+Chen | 1
+Huskar | 1
+Morphling | 1
+Puck | 1
+Razor | 1
+Clinkz | 1
+Templar Assassin | TA | 1
+Visage | 1
+Weaver | 1
+Gyrocopter | Gyro | 1
+Luna | 1
+Medusa | 1
+Naga Siren | 1
+Doom | 1
+Batrider | 1
+Broodmother | 1
+Undying | 1
+Oracle | 1
+Silencer | 1
+Skywrath Mage | 1
+Shadow Shaman | Rhasta | 1
+
+## moba-0006 | medium | Name a champion from Ionia in League of Legends
+notes: Champions whose official home region is Ionia (as of 2025)
+Yasuo | 16
+Ahri | 12
+Zed | 10
+Lee Sin | 8
+Yone | 8
+Master Yi | 7
+Irelia | 6
+Akali | 6
+Shen | 5
+Karma | 4
+Jhin | 4
+Kennen | 3
+Syndra | 3
+Xayah | 3
+Rakan | 3
+Varus | 2
+Wukong | 2
+Kayn | 2
+Sett | 2
+Lillia | 1
+Ivern | 1
+Hwei | 1
+
+## moba-0007 | medium | Name a Heroes of the Storm hero from the Warcraft universe
+Illidan | 12
+Arthas | 12
+Thrall | 10
+Jaina | 9
+Sylvanas | 8
+Uther | 6
+Malfurion | 5
+Tyrande | 4
+Anub'arak | 4
+Muradin | 4
+Kael'thas | 3
+Gul'dan | 3
+Varian | 3
+Ragnaros | 3
+Rexxar | 2
+Gazlowe | 2
+Rehgar | 2
+Valeera | 2
+Chen | 2
+Li Li | 2
+Brightwing | 2
+Falstad | 2
+Greymane | 2
+Garrosh | 2
+Anduin | 2
+Deathwing | 2
+Murky | 2
+E.T.C. | 1
+Mal'Ganis | 1
+Whitemane | 1
+Yrel | 1
+Maiev | 1
+Medivh | 1
+Lunara | 1
+Cho'gall | Cho; Gall | 1
+Samuro | 1
+Zul'jin | 1
+Kel'Thuzad | 1
+Stitches | 1
+Hogger | 1
+
+## moba-0008 | easy | Name a professional esports organization
+notes: Any multi-game or single-game pro team organization
+Team Liquid | Liquid; TL | 10
+Cloud9 | C9 | 9
+Fnatic | 8
+G2 Esports | G2 | 7
+T1 | SK Telecom T1; SKT | 8
+TSM | Team SoloMid | 6
+FaZe Clan | FaZe | 6
+Natus Vincere | NaVi | 5
+100 Thieves | 100T | 4
+Evil Geniuses | EG | 4
+OpTic Gaming | OpTic | 4
+Team Vitality | Vitality | 3
+Astralis | 3
+Gen.G | 3
+Team Secret | 2
+OG | 2
+Ninjas in Pyjamas | NiP | 2
+Virtus.pro | VP | 2
+Sentinels | 2
+NRG | NRG Esports | 2
+FlyQuest | 1
+Counter Logic Gaming | CLG | 2
+Team Spirit | 1
+MOUZ | mousesports | 1
+Team Heretics | Heretics | 1
+MAD Lions | 1
+Karmine Corp | KCorp | 1
+Dignitas | 1
+Complexity | compLexity Gaming | 1
+Excel Esports | Excel | 1
+Misfits Gaming | Misfits | 1
+Origen | 1
+SK Gaming | 1
+LOUD | 1
+FURIA | 1
+Paper Rex | 1
+DRX | 1
+Royal Never Give Up | RNG | 1
+EDward Gaming | EDG | 1
+Invictus Gaming | iG | 1
+Team Envy | Envy; EnVyUs | 1
+Tundra Esports | Tundra | 1
+Gaimin Gladiators | 1
+Team Falcons | Falcons | 1
+Immortals | 1
+Echo Fox | 1
+Golden Guardians | 1
+Alliance | 1
+Newbee | 1
+Spacestation Gaming | 1
+
+## moba-0009 | medium | Name a god from the Greek pantheon in Smite
+notes: Gods listed under the Greek pantheon in the original Smite
+Zeus | 16
+Hades | 10
+Poseidon | 10
+Athena | 8
+Ares | 7
+Aphrodite | 6
+Apollo | 6
+Artemis | 6
+Hermes | 4
+Medusa | 5
+Chronos | 3
+Nemesis | 3
+Arachne | 3
+Scylla | 3
+Thanatos | 3
+Persephone | 3
+Hera | 3
+Achilles | 3
+Cerberus | 2
+Charybdis | 1
+Nike | 1
+Chiron | 1
+
+## moba-0010 | hard | Name a keystone rune or keystone mastery in League of Legends
+notes: Runes Reforged keystones (2018 onward) plus the Season 6–7 keystone masteries
+Electrocute | 12
+Conqueror | 12
+Dark Harvest | 7
+Hail of Blades | 5
+Predator | 4
+Lethal Tempo | 6
+Press the Attack | PTA | 6
+Fleet Footwork | 5
+Summon Aery | Aery | 6
+Arcane Comet | Comet | 5
+Phase Rush | 4
+Grasp of the Undying | Grasp | 6
+Aftershock | 4
+Guardian | 3
+Glacial Augment | 2
+Unsealed Spellbook | 2
+First Strike | 2
+Kleptomancy | 2
+Prototype: Omnistone | Omnistone | 1
+Thunderlord's Decree | Thunderlords | 3
+Fervor of Battle | 1
+Warlord's Bloodlust | 1
+Deathfire Touch | 1
+Stormraider's Surge | 1
+Windspeaker's Blessing | 1
+Strength of the Ages | 1
+Bond of Stone | 1
+Courage of the Colossus | 1
+
+## moba-0011 | medium | Name a Dota 2 hero whose primary attribute was Strength
+notes: Primary attribute as classified before patch 7.33 (April 2023) introduced Universal
+Pudge | 15
+Axe | 12
+Tiny | 6
+Earthshaker | 6
+Sven | 6
+Kunkka | 4
+Centaur Warrunner | Centaur | 4
+Tidehunter | 4
+Bristleback | 4
+Legion Commander | 4
+Dragon Knight | DK | 3
+Wraith King | Skeleton King | 3
+Slardar | 3
+Doom | 3
+Lifestealer | Naix | 3
+Beastmaster | 2
+Clockwerk | 2
+Omniknight | 2
+Alchemist | 2
+Huskar | 2
+Undying | 2
+Night Stalker | 2
+Spirit Breaker | 2
+Lycan | 1
+Chaos Knight | 2
+Treant Protector | Treant | 1
+Io | Wisp | 1
+Magnus | 2
+Timbersaw | 1
+Tusk | 1
+Abaddon | 1
+Elder Titan | 1
+Earth Spirit | 1
+Underlord | Pit Lord | 1
+Phoenix | 1
+Mars | 1
+Snapfire | 1
+Dawnbreaker | 1
+Primal Beast | 1
+Sand King | 1
+Brewmaster | 1
+
+## moba-0012 | easy | Name a MOBA video game
+League of Legends | LoL; League | 25
+Dota 2 | 20
+Heroes of the Storm | HotS | 8
+Smite | 8
+Defense of the Ancients | DotA; DotA Allstars | 5
+Pokémon Unite | 5
+League of Legends: Wild Rift | Wild Rift | 4
+Mobile Legends: Bang Bang | Mobile Legends; MLBB | 4
+Heroes of Newerth | HoN | 3
+Arena of Valor | AoV | 2
+Honor of Kings | 2
+Paragon | 2
+Predecessor | 1
+Vainglory | 2
+Smite 2 | 1
+Deadlock | 1
+Battlerite | 1
+Strife | 1
+Dawngate | 1
+Infinite Crisis | 1
+Demigod | 1
+Awesomenauts | 1
+Gigantic | 1
+Master x Master | 1
+Marvel Super War | 1
+Onmyoji Arena | 1
+Heroes Evolved | 1
+Heroes of Order & Chaos | 1
+Prime World | 1
+Super Monday Night Combat | 1
+
+## moba-0013 | hard | Name a player who won the League of Legends World Championship
+notes: Rostered starters of Worlds-winning teams, 2011 through 2023
+Faker | 30
+Bengi | 6
+Bang | 6
+Wolf | 5
+Impact | 4
+Piglet | 4
+PoohManDoo | 2
+MaRin | 3
+Easyhoon | 2
+Duke | 3
+Blank | 2
+Peanut | 3
+Looper | 2
+DanDy | 2
+PawN | 2
+imp | 2
+Mata | 3
+CuVee | 2
+Ambition | 2
+Crown | 2
+Ruler | 4
+CoreJJ | 3
+Haru | 1
+TheShy | 5
+Ning | 2
+Rookie | 4
+JackeyLove | 3
+Baolan | 1
+GimGoon | 1
+Tian | 1
+Doinb | 3
+Lwx | 1
+Crisp | 1
+Nuguri | 1
+Canyon | 3
+ShowMaker | 3
+Ghost | 1
+BeryL | 2
+Flandre | 1
+JieJie | 1
+Scout | 2
+Viper | 2
+Meiko | 1
+Kingen | 1
+Pyosik | 1
+Zeka | 1
+Deft | 4
+Zeus | 3
+Oner | 2
+Gumayusi | 2
+Keria | 3
+xPeke | 3
+Cyanide | 1
+Shushei | 1
+LaMiaZeaLoT | 1
+Toyz | 1
+Stanley | 1
+bebe | 1
+MiSTakE | 1
+Lilballz | 1
+
+## moba-0014 | medium | Name a jungle camp or epic monster on Summoner's Rift
+notes: Any era, including old camp names and each elemental drake
+Baron Nashor | Baron | 18
+Dragon | Drake | 12
+Elder Dragon | Elder; Elder Drake | 7
+Rift Herald | Herald | 8
+Red Brambleback | Red Buff; Red; Brambleback | 7
+Blue Sentinel | Blue Buff; Blue | 7
+Gromp | 6
+Krugs | Krug; Ancient Krug | 5
+Murk Wolves | Wolves; Greater Murk Wolf | 4
+Raptors | Crimson Raptor | 4
+Rift Scuttler | Scuttle Crab; Scuttle | 5
+Voidgrubs | Grubs | 3
+Infernal Drake | Infernal Dragon; Fire Drake; Fire Dragon | 2
+Mountain Drake | Mountain Dragon; Earth Drake | 2
+Ocean Drake | Ocean Dragon; Water Drake | 2
+Cloud Drake | Cloud Dragon; Air Drake | 2
+Hextech Drake | Hextech Dragon | 1
+Chemtech Drake | Chemtech Dragon | 1
+Atakhan | 1
+Ancient Golem | 1
+Lizard Elder | 1
+Wraiths | 1
+Golems | 1
+Wight | 1
+
+## moba-0015 | medium | Name an Overwatch League team
+notes: Any franchise that played in the Overwatch League, 2018–2023
+San Francisco Shock | SF Shock; Shock | 10
+Seoul Dynasty | Dynasty | 9
+London Spitfire | Spitfire | 8
+New York Excelsior | NYXL; Excelsior | 7
+Dallas Fuel | Fuel | 8
+Shanghai Dragons | Dragons | 7
+Philadelphia Fusion | Fusion | 5
+Los Angeles Gladiators | LA Gladiators; Gladiators | 5
+Los Angeles Valiant | LA Valiant; Valiant | 4
+Houston Outlaws | Outlaws | 5
+Boston Uprising | Uprising | 4
+Florida Mayhem | Mayhem | 4
+Atlanta Reign | Reign | 3
+Toronto Defiant | Defiant | 3
+Vancouver Titans | Titans | 3
+Washington Justice | Justice | 2
+Paris Eternal | 2
+Chengdu Hunters | Hunters | 2
+Guangzhou Charge | Charge | 2
+Hangzhou Spark | Spark | 2
+Vegas Eternal | 1
+Seoul Infernal | Infernal | 1
+
+## moba-0016 | easy | Name an item in League of Legends
+notes: Any item from Summoner's Rift, current or removed
+Infinity Edge | IE | 12
+Rabadon's Deathcap | Deathcap; Rabadon's | 9
+Zhonya's Hourglass | Zhonya's | 9
+Trinity Force | Triforce | 8
+Blade of the Ruined King | BotRK; BORK | 7
+Guardian Angel | GA | 6
+Warmog's Armor | Warmog's | 4
+Thornmail | 4
+Randuin's Omen | Randuin's | 3
+Banshee's Veil | Banshee's | 3
+Void Staff | 3
+Lich Bane | 3
+Morellonomicon | Morello | 2
+Luden's Echo | Luden's; Luden's Tempest | 3
+Black Cleaver | 3
+Sunfire Aegis | Sunfire Cape; Sunfire | 3
+Spirit Visage | 2
+Last Whisper | 2
+Lord Dominik's Regards | LDR; Lord Dominik's | 2
+Mercurial Scimitar | 2
+Quicksilver Sash | QSS | 2
+Phantom Dancer | PD | 2
+Statikk Shiv | 2
+Rapid Firecannon | RFC | 1
+Runaan's Hurricane | Runaan's | 2
+Bloodthirster | BT | 3
+Youmuu's Ghostblade | Youmuu's | 2
+Duskblade of Draktharr | Duskblade | 2
+Hextech Gunblade | Gunblade | 1
+Rylai's Crystal Scepter | Rylai's | 2
+Doran's Blade | 3
+Doran's Ring | 2
+Doran's Shield | 2
+Mejai's Soulstealer | Mejai's | 2
+Ardent Censer | 1
+Redemption | 1
+Mikael's Blessing | Mikael's Crucible; Mikael's | 1
+Frozen Heart | 1
+Dead Man's Plate | 1
+Titanic Hydra | 1
+Ravenous Hydra | 2
+Tiamat | 1
+Sterak's Gage | Sterak's | 2
+Maw of Malmortius | Maw | 1
+Edge of Night | 1
+Seraph's Embrace | 1
+Archangel's Staff | 1
+Manamune | 1
+Nashor's Tooth | 1
+Rod of Ages | 1
+Liandry's Torment | Liandry's Anguish; Liandry's | 1
+Zeke's Convergence | 1
+Knight's Vow | 1
+Gargoyle Stoneplate | 1
+Wit's End | 1
+Guinsoo's Rageblade | Guinsoo's; Rageblade | 2
+Kraken Slayer | 1
+Navori Quickblades | 1
+Essence Reaver | 1
+Spear of Shojin | 1
+Deathfire Grasp | 1
+Hextech Rocketbelt | 1
+Goredrinker | 1
+Galeforce | 1
+
+## moba-0017 | hard | Name a battleground (map) in Heroes of the Storm
+notes: Ranked/Quick Match battlegrounds plus ARAM and Brawl-only maps
+Cursed Hollow | 12
+Dragon Shire | 11
+Sky Temple | 8
+Garden of Terror | 7
+Haunted Mines | 6
+Blackheart's Bay | 6
+Tomb of the Spider Queen | 6
+Battlefield of Eternity | BoE | 6
+Infernal Shrines | 5
+Towers of Doom | 5
+Braxis Holdout | 4
+Volskaya Foundry | Volskaya | 3
+Hanamura Temple | Hanamura | 3
+Warhead Junction | 3
+Alterac Pass | 3
+Lost Cavern | 1
+Silver City | 1
+
+## moba-0018 | medium | Name a LoL champion in K/DA, True Damage, Pentakill or Heartsteel
+notes: Members of Riot's virtual bands (base skin lines only)
+Ahri | 14
+Akali | 14
+Evelynn | 9
+Kai'Sa | 10
+Seraphine | 6
+Ekko | 7
+Qiyana | 4
+Senna | 4
+Yasuo | 6
+Karthus | 4
+Mordekaiser | 4
+Olaf | 3
+Sona | 4
+Yorick | 2
+Kayle | 2
+Aphelios | 2
+Ezreal | 3
+Kayn | 3
+K'Sante | 2
+Sett | 3
+Yone | 3
+
+## moba-0019 | easy | Name a hero playable in Heroes of the Storm
+Illidan | 10
+Arthas | 9
+Diablo | 9
+Kerrigan | 8
+Tracer | 8
+Jaina | 7
+Raynor | Jim Raynor | 7
+Thrall | 6
+Sylvanas | 6
+Zeratul | 5
+Tyrael | 4
+Li-Ming | 4
+Genji | 3
+D.Va | 3
+Abathur | 3
+Murky | 3
+Nova | 3
+Valla | 3
+Uther | 3
+Malfurion | 2
+Anub'arak | 2
+Muradin | 2
+Johanna | 2
+Nazeebo | 2
+Butcher | 2
+Leoric | 2
+Lúcio | 2
+Hanzo | 2
+Junkrat | 2
+Mei | 2
+Zarya | 2
+Ana | 2
+Tassadar | 2
+Artanis | 2
+Alarak | 2
+Stitches | 2
+Zagara | 1
+Sonya | 1
+Lt. Morales | Morales | 1
+Sgt. Hammer | Hammer | 1
+Tychus | 1
+Stukov | 1
+Dehaka | 1
+Fenix | 1
+Probius | 1
+Mengsk | 1
+Blaze | 1
+Deckard | Deckard Cain | 1
+Malthael | 1
+Auriel | 1
+Kharazim | 1
+Xul | 1
+Cassia | 1
+Mephisto | 1
+Imperius | 1
+Orphea | 1
+Qhira | 1
+The Lost Vikings | 1
+E.T.C. | 1
+Brightwing | 1
+Rehgar | 1
+Gazlowe | 1
+Kael'thas | 1
+Gul'dan | 1
+Ragnaros | 1
+Deathwing | 1
+Cho'gall | Cho; Gall | 1
+Medivh | 1
+Samuro | 1
+Zul'jin | 1
+Varian | 1
+Valeera | 1
+Garrosh | 1
+Anduin | 1
+Whitemane | 1
+Yrel | 1
+Maiev | 1
+Hogger | 1
+
+## moba-0020 | hard | Name a Teamfight Tactics set by its name
+notes: Named sets and mid-sets through Set 15 (2025)
+Rise of the Elements | 4
+Galaxies | 8
+Fates | 6
+Festival of Beasts | 2
+Reckoning | 6
+Dawn of Heroes | 3
+Gizmos & Gadgets | 6
+Neon Nights | 3
+Dragonlands | 6
+Uncharted Realms | 2
+Monsters Attack! | 4
+Glitched Out!! | 2
+Runeterra Reforged | 4
+Horizonbound | 2
+Remix Rumble | 6
+Inkborn Fables | 4
+Magic n' Mayhem | Magic and Mayhem | 4
+Into the Arcane | 4
+Cyber City | 3
+K.O. Coliseum | 2
+
+## moba-0021 | easy | Name an esports tournament, league or event
+notes: Any recurring pro tournament, league or circuit, any game
+League of Legends World Championship | Worlds; LoL Worlds | 15
+The International | TI | 14
+Evo | Evolution Championship Series | 8
+IEM Katowice | Intel Extreme Masters; IEM | 6
+Mid-Season Invitational | MSI | 5
+ESL One | 4
+BLAST Premier | BLAST | 3
+PGL Major | PGL | 3
+Counter-Strike Major | CS Major; CS:GO Major | 4
+LCS | League Championship Series; NA LCS | 4
+LEC | League of Legends EMEA Championship; EU LCS | 3
+LCK | League of Legends Champions Korea; OGN Champions | 4
+LPL | League of Legends Pro League | 3
+Overwatch League | OWL | 4
+Call of Duty League | CDL | 3
+VCT Champions | Valorant Champions | 4
+VCT Masters | Valorant Masters | 2
+Fortnite World Cup | 4
+Rocket League Championship Series | RLCS | 3
+Capcom Cup | 2
+Six Invitational | 2
+DreamHack | 3
+Esports World Cup | EWC | 2
+Gamers8 | 1
+Halo World Championship | 1
+Riyadh Masters | 1
+Dota Pro Circuit | DPC | 1
+DreamLeague | 1
+Global StarCraft II League | GSL | 2
+World Cyber Games | WCG | 2
+Major League Gaming | MLG | 2
+Genesis | 1
+Smash Summit | 1
+The Big House | 1
+Tekken World Tour | 1
+Hearthstone World Championship | 1
+Overwatch World Cup | 1
+Pokémon World Championships | 1
+Apex Legends Global Series | ALGS | 1
+BlizzCon | 1
+Smite World Championship | 1
+LoL All-Star | All-Star Event | 1
+
+## moba-0022 | medium | Name a professional Counter-Strike team
+notes: Any organization that fielded a top-level CS 1.6, CS:GO or CS2 roster
+Natus Vincere | NaVi | 14
+Astralis | 10
+FaZe Clan | FaZe | 9
+Fnatic | 7
+Ninjas in Pyjamas | NiP | 7
+Team Vitality | Vitality | 6
+G2 Esports | G2 | 6
+Team Liquid | Liquid | 5
+Cloud9 | C9 | 5
+Virtus.pro | VP | 5
+MOUZ | mousesports | 3
+Heroic | 2
+ENCE | 2
+BIG | 2
+FURIA | 3
+MIBR | 3
+SK Gaming | 3
+Luminosity Gaming | Luminosity | 2
+Gambit Esports | Gambit | 2
+OpTic Gaming | OpTic | 2
+Evil Geniuses | EG | 2
+Complexity | 2
+Team Spirit | Spirit | 2
+North | 1
+Outsiders | 1
+Eternal Fire | 1
+Team EnVyUs | EnVyUs; Envy | 2
+Team LDLC | LDLC | 1
+Titan | 1
+Team Dignitas | Dignitas | 1
+HellRaisers | 1
+Renegades | 1
+The MongolZ | 1
+Team Falcons | Falcons | 1
+Imperial Esports | Imperial | 1
+paiN Gaming | paiN | 1
+TYLOO | 1
+GamerLegion | 1
+Apeks | 1
+3DMAX | 1
+100 Thieves | 1
+Copenhagen Flames | 1
+
+## moba-0023 | medium | Name a Noxian champion in League of Legends
+notes: Champions whose official home region is Noxus (as of 2025)
+Darius | 18
+Draven | 14
+Katarina | 10
+Swain | 8
+LeBlanc | 6
+Talon | 6
+Riven | 5
+Sion | 5
+Cassiopeia | 4
+Samira | 4
+Mordekaiser | 3
+Vladimir | 3
+Kled | 3
+Briar | 2
+Rell | 2
+Ambessa | 2
+Mel | 2
+
+## moba-0024 | hard | Name a neutral creep or monster in Dota 2
+notes: Jungle camp creeps from any patch, plus Roshan and the Tormentor
+Roshan | 15
+Hellbear Smasher | Hellbear | 6
+Centaur Conqueror | 6
+Satyr Tormenter | 4
+Satyr Mindstealer | 3
+Satyr Banisher | 3
+Kobold | Kobold Foreman; Kobold Soldier; Kobold Tunneler | 5
+Hill Troll Priest | Hill Troll; Hill Troll Berserker | 3
+Vhoul Assassin | 2
+Harpy Scout | Harpy | 3
+Harpy Stormcrafter | 2
+Ghost | 2
+Fell Spirit | 1
+Centaur Courser | 2
+Mud Golem | 2
+Ogre Bruiser | Ogre Mauler | 2
+Ogre Frostmage | 1
+Alpha Wolf | 3
+Giant Wolf | 2
+Wildwing Ripper | Wildwing | 2
+Dark Troll Summoner | Dark Troll | 2
+Ancient Black Dragon | Black Dragon | 3
+Ancient Black Drake | Black Drake | 2
+Ancient Granite Golem | Granite Golem | 2
+Ancient Rock Golem | Rock Golem | 1
+Ancient Thunderhide | Thunderhide | 2
+Ancient Rumblehide | Rumblehide | 1
+Ancient Prowler Shaman | Prowler Shaman | 1
+Ancient Prowler Acolyte | Prowler Acolyte | 1
+Ancient Frostbitten Golem | Frostbitten Golem | 1
+Ancient Ice Shaman | Ice Shaman | 1
+Tormentor | 2
+
+## moba-0025 | easy | Name a Pokémon playable in Pokémon Unite
+notes: Unite licenses released before 2024 (use the final evolution's name)
+Pikachu | 14
+Charizard | 12
+Lucario | 9
+Greninja | 8
+Snorlax | 6
+Gengar | 6
+Cinderace | 5
+Venusaur | 4
+Blastoise | 4
+Zeraora | 4
+Absol | 3
+Gardevoir | 3
+Machamp | 3
+Slowbro | 2
+Wigglytuff | 2
+Talonflame | 2
+Eldegoss | 1
+Cramorant | 2
+Alolan Ninetales | Ninetales | 2
+Mr. Mime | 1
+Crustle | 1
+Garchomp | 3
+Blissey | 2
+Decidueye | 2
+Greedent | 1
+Tsareena | 1
+Sylveon | 3
+Dragonite | 3
+Aegislash | 2
+Trevenant | 1
+Hoopa | 1
+Duraludon | 1
+Mamoswine | 1
+Glaceon | 2
+Espeon | 2
+Umbreon | 2
+Tyranitar | 2
+Scizor | 1
+Buzzwole | 1
+Mew | 2
+Mewtwo | 3
+Zacian | 2
+Dodrio | 1
+Lapras | 1
+Comfey | 1
+Urshifu | 1
+Chandelure | 1
+Inteleon | 1
+Goodra | 1
+Leafeon | 1
+Delphox | 1
+Dragapult | 1
+Clefable | 1
+Azumarill | 1
+Sableye | 1
+Mimikyu | 1
+Zoroark | 1
+
+## moba-0026 | medium | Name a game mode or map in League of Legends
+notes: Any era, including limited-time rotating modes; TFT excluded
+Summoner's Rift | 12
+ARAM | All Random All Mid | 14
+Howling Abyss | 6
+Twisted Treeline | 6
+Dominion | 4
+Crystal Scar | 3
+URF | Ultra Rapid Fire | 9
+ARURF | All Random URF | 3
+One for All | OFA | 4
+Nexus Blitz | 3
+Arena | 4
+Swarm | Operation: Anima Squad | 2
+Ultimate Spellbook | 2
+Hexakill | 2
+Doom Bots of Doom | Doom Bots | 2
+Black Market Brawlers | 1
+Ascension | 1
+Legend of the Poro King | Poro King | 1
+Snowdown Showdown | 1
+Nemesis Draft | 1
+Odyssey: Extraction | Odyssey | 1
+Star Guardian Invasion | Invasion | 1
+Butcher's Bridge | 1
+Clash | 2
+Draft Pick | 1
+Blind Pick | 1
+Ranked Solo/Duo | Ranked; Solo Queue | 2
+Definitely Not Dominion | 1
+PROJECT: OVERCHARGE | Overcharge | 1
+Hunt of the Blood Moon | 1
+
+## moba-0027 | medium | Name a League of Legends champion who is a yordle or a vastaya
+notes: Species per Riot's official lore (as of 2025)
+Teemo | 16
+Ahri | 10
+Tristana | 7
+Heimerdinger | Heimer | 6
+Lulu | 6
+Veigar | 5
+Poppy | 5
+Gnar | 4
+Ziggs | 3
+Corki | 3
+Rumble | 3
+Kennen | 3
+Kled | 2
+Vex | 2
+Yuumi | 3
+Xayah | 3
+Rakan | 3
+Wukong | 2
+Nami | 2
+Neeko | 2
+Rengar | 2
+Sett | 1
+
+## moba-0028 | easy | Name a character from the animated series Arcane
+notes: Named characters from Arcane seasons 1 and 2
+Jinx | Powder | 18
+Vi | Violet | 14
+Caitlyn | Cait | 10
+Jayce | 9
+Viktor | 9
+Silco | 8
+Ekko | 7
+Heimerdinger | Heimer | 5
+Vander | 5
+Mel | Mel Medarda | 4
+Singed | 3
+Sevika | 3
+Ambessa | 2
+Warwick | 2
+Marcus | 1
+Grayson | 1
+Huck | 1
+Smeech | 1
+Finn | 1
+Cassandra Kiramman | Cassandra | 1
+Mylo | 1
+Claggor | 1
+Benzo | 1
+Babette | 1
+Isha | 1
+Rictus | 1
+LeBlanc | 1
+Loris | 1
+Maddie | 1
+Renni | 1
+Sky | 1
+
+## moba-0029 | medium | Name a Dota 2 hero whose primary attribute was Intelligence
+notes: Primary attribute as classified before patch 7.33 (April 2023) introduced Universal
+Invoker | 15
+Crystal Maiden | CM | 12
+Lina | 8
+Lion | 7
+Zeus | 7
+Witch Doctor | WD | 4
+Lich | 3
+Shadow Shaman | Rhasta | 3
+Rubick | 4
+Skywrath Mage | 2
+Storm Spirit | 4
+Queen of Pain | QoP | 4
+Puck | 3
+Disruptor | 2
+Silencer | 2
+Warlock | 2
+Jakiro | 2
+Ancient Apparition | AA | 2
+Chen | 1
+Enchantress | 1
+Keeper of the Light | KotL | 2
+Leshrac | 1
+Death Prophet | DP | 2
+Pugna | 1
+Necrophos | Necrolyte | 2
+Outworld Destroyer | OD; Outworld Devourer | 2
+Tinker | 3
+Nature's Prophet | Furion | 2
+Dark Willow | 1
+Grimstroke | 1
+Oracle | 1
+Winter Wyvern | 1
+Shadow Demon | 1
+Bane | 1
+Batrider | 1
+Dazzle | 1
+Enigma | 1
+Visage | 1
+Techies | 2
+Dark Seer | 1
+Windranger | 1
+Muerta | 1
+
+## moba-0030 | hard | Name a Mythic item from League of Legends (2021–2023)
+notes: Items with Mythic status at any point from preseason 2021 until Mythics were removed in 2024
+Galeforce | 8
+Kraken Slayer | 8
+Immortal Shieldbow | Shieldbow | 6
+Divine Sunderer | 5
+Trinity Force | Triforce | 6
+Goredrinker | 6
+Stridebreaker | 4
+Sunfire Aegis | 4
+Frostfire Gauntlet | 3
+Turbo Chemtank | 2
+Jak'Sho, The Protean | Jak'Sho | 2
+Luden's Tempest | Luden's | 5
+Liandry's Anguish | Liandry's | 4
+Everfrost | 4
+Riftmaker | 3
+Night Harvester | 2
+Crown of the Shattered Queen | Crown | 2
+Hextech Rocketbelt | Rocketbelt | 3
+Duskblade of Draktharr | Duskblade | 4
+Eclipse | 4
+Prowler's Claw | 3
+Moonstone Renewer | Moonstone | 3
+Shurelya's Battlesong | Shurelya's | 2
+Locket of the Iron Solari | Locket | 2
+Imperial Mandate | 2
+Evenshroud | 1
+Infinity Edge | IE | 2
+Rod of Ages | 1
+
+## moba-0031 | medium | Name a team that has played in the LEC or EU LCS
+notes: European top-flight League of Legends league, 2013–2025
+Fnatic | 18
+G2 Esports | G2 | 16
+Origen | 6
+Misfits Gaming | Misfits | 5
+Rogue | 4
+MAD Lions | Movistar KOI; MAD Lions KOI | 5
+Team Vitality | Vitality | 4
+Excel Esports | Excel | 3
+Astralis | 2
+SK Gaming | 3
+Team Heretics | Heretics | 3
+Team BDS | BDS | 2
+Karmine Corp | KCorp | 3
+Splyce | 3
+Schalke 04 | FC Schalke 04 | 3
+H2K | H2K Gaming | 3
+Unicorns of Love | UoL | 4
+Elements | 1
+Gambit Gaming | Gambit | 2
+Alliance | 1
+Copenhagen Wolves | 1
+Giants Gaming | Giants | 1
+Team ROCCAT | ROCCAT | 2
+Ninjas in Pyjamas | NiP | 1
+Lemondogs | 1
+Evil Geniuses | 1
+GIANTX | 1
+
+## moba-0032 | easy | Name an item in Dota 2
+notes: Any shop or Roshan item from any patch
+Black King Bar | BKB | 14
+Blink Dagger | Blink | 12
+Aghanim's Scepter | Aghs; Aghanim's | 9
+Divine Rapier | Rapier | 8
+Battle Fury | BF | 6
+Desolator | Deso | 5
+Butterfly | 5
+Daedalus | 4
+Manta Style | Manta | 4
+Monkey King Bar | MKB | 4
+Radiance | 4
+Eye of Skadi | Skadi | 3
+Heart of Tarrasque | Heart | 3
+Satanic | 3
+Shadow Blade | Invis Sword | 3
+Silver Edge | 2
+Power Treads | Treads | 3
+Phase Boots | 2
+Boots of Travel | BoT | 2
+Arcane Boots | 2
+Tranquil Boots | 1
+Magic Wand | Wand | 3
+Bottle | 3
+Tango | 3
+Healing Salve | Salve | 2
+Clarity | 1
+Town Portal Scroll | TP Scroll; TP | 2
+Observer Ward | Ward | 2
+Sentry Ward | 1
+Smoke of Deceit | Smoke | 1
+Dust of Appearance | Dust | 1
+Hand of Midas | Midas | 3
+Force Staff | 2
+Glimmer Cape | Glimmer | 1
+Eul's Scepter of Divinity | Eul's | 2
+Scythe of Vyse | Hex; Sheepstick | 2
+Orchid Malevolence | Orchid | 1
+Bloodthorn | 1
+Linken's Sphere | Linken's | 2
+Lotus Orb | 1
+Mjollnir | 2
+Maelstrom | 1
+Assault Cuirass | AC | 1
+Shiva's Guard | Shiva's | 1
+Refresher Orb | Refresher | 2
+Octarine Core | 1
+Abyssal Blade | 1
+Skull Basher | Basher | 1
+Sange and Yasha | SnY | 2
+Heaven's Halberd | Halberd | 1
+Vanguard | 1
+Crimson Guard | 1
+Pipe of Insight | Pipe | 1
+Mekansm | Mek | 1
+Guardian Greaves | Greaves | 1
+Echo Sabre | 1
+Armlet of Mordiggian | Armlet | 2
+Mask of Madness | MoM | 1
+Ethereal Blade | 1
+Dagon | 2
+Diffusal Blade | Diffusal | 1
+Aether Lens | 1
+Spirit Vessel | 1
+Urn of Shadows | Urn | 1
+Aegis of the Immortal | Aegis | 3
+Cheese | 1
+Iron Branch | Branch | 1
+Quelling Blade | 1
+Vladmir's Offering | Vlads | 1
+Nullifier | 1
+Bloodstone | 1
+Meteor Hammer | 1
+Solar Crest | 1
+Medallion of Courage | Medallion | 1
+Wraith Band | 1
+Null Talisman | 1
+Bracer | 1
+Gem of True Sight | Gem | 1
+Helm of the Dominator | 1
+
+## moba-0033 | hard | Name a playable hero from Heroes of Newerth
+Pyromancer | 6
+Hellbringer | 3
+Devourer | 6
+Glacius | 4
+Andromeda | 3
+Moon Queen | 5
+Pestilence | 3
+Witch Slayer | 4
+Thunderbringer | 4
+Legionnaire | 4
+Magebane | 4
+Valkyrie | 4
+Arachna | 3
+Night Hound | 3
+Chronos | 4
+Maliken | 2
+Scout | 3
+Swiftblade | 4
+Soulstealer | 3
+Tempest | 2
+Defiler | 2
+Wildsoul | 2
+Electrician | 2
+Puppet Master | 3
+Zephyr | 2
+Behemoth | 3
+Pebbles | 2
+Kraken | 2
+Accursed | 2
+Plague Rider | 2
+Slither | 2
+Blacksmith | 2
+Sand Wraith | 2
+Keeper of the Forest | 2
+Jeraziah | 1
+Pharaoh | 2
+Engineer | 1
+Pollywog Priest | 1
+Nymphora | 1
+Succubus | 2
+Wretched Hag | 2
+Gauntlet | 1
+Torturer | 1
+Revenant | 1
+Tundra | 1
+Amun-Ra | 1
+Gemini | 1
+Monarch | 1
+Artillery | 1
+Flint Beastwood | 2
+Blood Hunter | 1
+Bombardier | 1
+Dampeer | 1
+Demented Shaman | 2
+Empath | 1
+Forsaken Archer | 1
+Gravekeeper | 1
+Hammerstorm | 1
+Martyr | 1
+Myrmidon | 1
+Nomad | 1
+Parasite | 1
+Rampage | 1
+Rhapsody | 1
+Riptide | 1
+
+## moba-0034 | medium | Name a fighting game or Super Smash Bros. pro player
+notes: Well-known competitive players; use their gamer tag
+Daigo Umehara | Daigo; The Beast | 16
+Justin Wong | 10
+Mang0 | Mango | 8
+Hungrybox | HBox | 7
+Armada | 6
+Mew2King | M2K | 5
+Leffen | 5
+SonicFox | 6
+Tokido | 5
+MenaRD | 4
+Punk | 3
+ZeRo | 4
+MkLeo | Leo | 4
+PPMD | Dr. PeePee | 3
+Knee | 3
+Arslan Ash | 3
+JDCR | 2
+Infiltration | 2
+Fuudo | 1
+Xian | 1
+Bonchan | 1
+Sako | 1
+Momochi | 1
+Kazunoko | 1
+Chris G | 1
+NuckleDu | 1
+iDom | 1
+Problem X | 1
+Gachikun | 1
+Mago | 1
+Poongko | 1
+Luffy | 1
+Ricki Ortiz | 1
+Filipino Champ | 1
+Alex Valle | 1
+Ryan Hart | 1
+Snake Eyez | 1
+Smug | 1
+Kakeru | 1
+Gamerbee | 1
+Kayane | 1
+Plup | 2
+Zain | 2
+Cody Schwab | 1
+Axe | 1
+aMSa | 1
+Tweek | 1
+Sparg0 | 1
+Dabuz | 1
+Nairo | 1
+Samsora | 1
+Glutonny | 1
+Marss | 1
+
+## moba-0035 | medium | Name a League of Legends champion who fights with a gun
+notes: Champions whose main weapon is a firearm or cannon
+Jinx | 16
+Caitlyn | 14
+Graves | 10
+Miss Fortune | MF | 10
+Lucian | 8
+Gangplank | GP | 6
+Tristana | 6
+Jhin | 6
+Aphelios | 4
+Samira | 4
+Akshan | 3
+Senna | 3
+Urgot | 2
+Zeri | 3
+Jayce | 2
+Corki | 2
+
+## moba-0036 | easy | Name a summoner spell in League of Legends
+notes: Any era, including removed spells and mode-specific spells
+Flash | 25
+Ignite | 15
+Teleport | TP; Unleashed Teleport | 12
+Heal | 8
+Smite | 9
+Exhaust | 7
+Barrier | 6
+Cleanse | 5
+Ghost | 6
+Clarity | 2
+Mark | Snowball; Dash | 2
+Clairvoyance | 2
+Revive | 1
+Fortify | 1
+Promote | 1
+Garrison | 1
+Surge | 1
+Rally | 1
+Poro Toss | 1
+To the King! | 1
+
+## moba-0037 | hard | Name a city that has hosted a Counter-Strike Major
+notes: Valve-sponsored Majors from DreamHack Winter 2013 through 2025
+Katowice | 16
+Cologne | Köln | 14
+Jönköping | 5
+Cluj-Napoca | Cluj | 4
+Columbus | 4
+Atlanta | 5
+Kraków | 5
+Boston | 6
+London | 4
+Berlin | 4
+Stockholm | 5
+Antwerp | 4
+Rio de Janeiro | Rio | 4
+Paris | 4
+Copenhagen | 4
+Shanghai | 3
+Austin | 3
+Budapest | 2
+
+## moba-0038 | medium | Name a region or nation of Runeterra
+notes: Regions from League of Legends lore
+Demacia | 16
+Noxus | 16
+Ionia | 12
+Piltover | 10
+Zaun | 9
+Freljord | 8
+Shurima | 6
+Bilgewater | 6
+Shadow Isles | Blessed Isles | 6
+Targon | Mount Targon | 4
+Ixtal | 2
+Bandle City | 3
+The Void | 3
+Icathia | 1
+Kumungu | 1
+Camavor | 1
+
+## moba-0039 | easy | Name a League of Legends champion played as an ADC (bot lane carry)
+notes: Marksmen commonly played bot lane; champions released before 2025
+Jinx | 14
+Caitlyn | 11
+Ashe | 9
+Vayne | 9
+Ezreal | 9
+Jhin | 7
+Kai'Sa | 7
+Miss Fortune | MF | 6
+Lucian | 5
+Draven | 5
+Tristana | 4
+Sivir | 3
+Twitch | 3
+Kog'Maw | 2
+Varus | 3
+Xayah | 3
+Aphelios | 2
+Samira | 2
+Kalista | 2
+Zeri | 1
+Nilah | 1
+Corki | 1
+Senna | 1
+Smolder | 1
+Quinn | 1
+Graves | 1
+
+## moba-0040 | hard | Name a Dota 2 hero's lore name (e.g. Rylai)
+notes: Personal names from hero lore, not hero titles (Rylai = Crystal Maiden, Nevermore = Shadow Fiend)
+Rylai | 10
+Nevermore | 10
+Magina | 7
+Traxex | 5
+Lyralei | 4
+Rhasta | 4
+Mogul Khan | 3
+Raigor Stonehoof | Raigor | 3
+Yurnero | 4
+Mortred | 3
+Kardel Sharpeye | Kardel | 2
+Rattletrap | 2
+Davion | 3
+Purist Thunderwrath | Purist | 2
+Ostarion | 1
+Leoric | 2
+Akasha | 2
+Furion | 4
+Karroch | 1
+Mangix | 1
+Lanaya | 2
+Rikimaru | 2
+Gondar | 2
+Strygwyr | 2
+Darkterror | 2
+Aiushtha | 1
+Ezalor | 1
+Nessaj | 1
+Barathrum | 2
+Banehallow | 1
+Balanar | 1
+Mercurial | 1
+Slithice | 1
+Krobelus | 1
+Lucifer | 1
+Rotund'jere | 1
+Aggron Stonebreak | 1
+Dirge | 1
+N'aix | 2
+Boush | 1
+Lesale | 1
+Harbinger | 1
+Nortrom | 1
+Jin'zakk | 1
+Rooftrellen | 1
+Ymir | 1
+Rizzrack | 1
+Rigwarl | 1
+Bradwarden | 1
+Razzil Darkbrew | Razzil | 1
+Sylla | 1
+Azwraith | 1
+Crixalis | 1
+Skitskurr | 1
+Black Arachnia | 1
+Shendelzare | 1
+Kaolin | 1
+Raijin Thunderkeg | Raijin | 1
+Demnok Lannik | 1
+Zharvakko | 1
+Ethreain | 1
+Kaldr | 1
+Leviathan | 1
+Jah'rakal | 1
+Vrogros | 1
+Zet | 1
+Mireska Sunbreeze | Mireska | 1
+Donté Panlin | 1
+Inai | 1
+Valora | 1
+Aurel | 1
+Ulfsaar | 1
+Atropos | 1
+Beatrix | 1
+
+## moba-0041 | easy | Name a god playable in Smite
+notes: Gods released in the original Smite before 2024
+Zeus | 10
+Thor | 9
+Loki | 8
+Odin | 6
+Anubis | 7
+Ra | 6
+Hades | 5
+Poseidon | 5
+Athena | 4
+Ares | 4
+Kali | 4
+Fenrir | 4
+Sun Wukong | Wukong | 4
+Ymir | 3
+Neith | 3
+Ao Kuang | 3
+Kukulkan | 3
+Hun Batz | 3
+Bastet | 2
+Isis | 2
+Osiris | 2
+Sobek | 2
+Thoth | 1
+Medusa | 3
+Artemis | 3
+Apollo | 3
+Aphrodite | 3
+Hermes | 2
+Arachne | 2
+Bellona | 2
+Mercury | 2
+Vulcan | 2
+Cupid | 2
+Hercules | 2
+Janus | 1
+Nox | 1
+Bacchus | 1
+Guan Yu | 2
+He Bo | 1
+Hou Yi | 1
+Nu Wa | 1
+Zhong Kui | 1
+Agni | 2
+Vamana | 1
+Ganesha | 1
+Rama | 1
+Ravana | 1
+Freya | 2
+Tyr | 1
+Ullr | 1
+Skadi | 1
+Hel | 1
+Ratatoskr | 1
+Chronos | 1
+Scylla | 1
+Thanatos | 1
+Cu Chulainn | 1
+Morrigan | 1
+Susano | 1
+Amaterasu | 1
+Raijin | 1
+Izanami | 1
+Cthulhu | 1
+Baron Samedi | 1
+Achilles | 1
+King Arthur | 1
+Merlin | 1
+Mulan | 1
+Pele | 1
+Cerberus | 1
+Xbalanque | 1
+Ah Muzen Cab | 1
+Ah Puch | 1
+Cabrakan | 1
+Chaac | 1
+Awilix | 1
+Camazotz | 1
+
+## moba-0042 | medium | Name a team that has played in the LCS (North American LoL league)
+notes: NA LCS / LCS 2013–2024 and LTA North 2025
+Team Liquid | Liquid; TL | 14
+Cloud9 | C9 | 14
+TSM | Team SoloMid | 14
+Counter Logic Gaming | CLG | 9
+100 Thieves | 100T | 6
+Evil Geniuses | EG | 4
+FlyQuest | 5
+Dignitas | Team Dignitas | 3
+Golden Guardians | 2
+Immortals | 3
+Echo Fox | 3
+OpTic Gaming | OpTic | 2
+Clutch Gaming | 1
+Team Envy | Team EnVyUs; NV | 1
+NRG | NRG Esports | 1
+Curse Gaming | Curse | 1
+Team Coast | Coast | 1
+Team Impulse | 1
+Team 8 | 1
+Apex Gaming | 1
+Phoenix1 | P1 | 1
+Gravity | 1
+Winterfox | 1
+Renegades | 1
+Team Dragon Knights | TDK | 1
+compLexity | 1
+Shopify Rebellion | 1
+Disguised | 1
+
+## moba-0043 | medium | Name a League of Legends champion first released 2019–2023
+notes: Release date in calendar years 2019 through 2023
+Sylas | 6
+Yuumi | 7
+Qiyana | 4
+Senna | 5
+Aphelios | 6
+Sett | 7
+Lillia | 3
+Yone | 10
+Samira | 6
+Seraphine | 5
+Rell | 3
+Viego | 7
+Gwen | 5
+Akshan | 4
+Vex | 3
+Zeri | 4
+Renata Glasc | Renata | 3
+Bel'Veth | 3
+Nilah | 2
+K'Sante | 4
+Milio | 3
+Naafiri | 2
+Briar | 3
+Hwei | 2
+
+## moba-0044 | hard | Name a StarCraft character who is playable in Heroes of the Storm
+Raynor | Jim Raynor | 14
+Kerrigan | Sarah Kerrigan | 14
+Zeratul | 10
+Tassadar | 7
+Artanis | 6
+Abathur | 6
+Nova | 6
+Tychus | Tychus Findlay | 5
+Zagara | 4
+Alarak | 4
+Stukov | 3
+Lt. Morales | Morales | 3
+Sgt. Hammer | Hammer | 3
+Dehaka | 3
+Fenix | 3
+Probius | 3
+Mengsk | Arcturus Mengsk | 2
+Blaze | 2
+
+## moba-0045 | easy | Name a video game with a major professional esports scene
+League of Legends | LoL; League | 16
+Counter-Strike | CS:GO; CS2; CS 1.6 | 14
+Dota 2 | Dota | 12
+Valorant | 9
+Overwatch | Overwatch 2 | 6
+Rocket League | 6
+Fortnite | 5
+Call of Duty | CoD | 5
+StarCraft II | SC2 | 4
+StarCraft: Brood War | Brood War; StarCraft | 2
+Rainbow Six Siege | R6; Siege | 4
+Apex Legends | Apex | 3
+PUBG | PlayerUnknown's Battlegrounds | 3
+PUBG Mobile | 1
+Street Fighter | Street Fighter 6; Street Fighter V | 4
+Super Smash Bros. Melee | Melee | 3
+Super Smash Bros. Ultimate | Smash Ultimate | 2
+Tekken | Tekken 8; Tekken 7 | 3
+Hearthstone | 2
+Halo | 2
+Mobile Legends: Bang Bang | Mobile Legends; MLBB | 2
+Honor of Kings | 1
+Free Fire | 1
+Brawl Stars | 1
+Clash Royale | 1
+EA Sports FC | FIFA | 2
+Heroes of the Storm | HotS | 1
+Smite | 1
+Arena of Valor | 1
+Teamfight Tactics | TFT | 1
+Warcraft III | WC3 | 1
+Quake | Quake Champions | 1
+Gears of War | 1
+Pokémon VGC | Pokémon | 1
+Mortal Kombat | 1
+Guilty Gear | 1
+World of Warcraft | WoW Arena | 1
+Trackmania | 1
+Age of Empires II | AoE2 | 1
+
+## moba-0046 | medium | Name a kill announcer callout from League of Legends or Dota 2
+notes: Multi-kill, killing-spree and objective callouts voiced by either game's default announcer
+First Blood | 14
+Double Kill | 10
+Triple Kill | 8
+Quadra Kill | 6
+Penta Kill | 12
+Hexakill | 2
+Killing Spree | 5
+Rampage | 7
+Unstoppable | 4
+Dominating | 4
+Godlike | 6
+Legendary | 4
+Shutdown | 3
+Ace | 3
+Executed | 2
+Enemy Slain | An enemy has been slain | 2
+Mega Kill | 2
+Wicked Sick | 2
+Monster Kill | 3
+Beyond Godlike | 3
+Ultra Kill | 2
+
+## moba-0047 | medium | Name an organization that has fielded a pro Dota 2 team
+Team Secret | 10
+OG | 10
+Team Liquid | Liquid | 8
+Evil Geniuses | EG | 8
+Natus Vincere | NaVi | 7
+Virtus.pro | VP | 5
+PSG.LGD | LGD Gaming; LGD | 6
+Team Spirit | Spirit | 6
+Tundra Esports | Tundra | 4
+Gaimin Gladiators | 3
+Alliance | 4
+Fnatic | 3
+Newbee | 3
+Vici Gaming | VG | 3
+Invictus Gaming | iG | 3
+Team Empire | 1
+Mineski | 1
+TNC Predator | TNC | 1
+Wings Gaming | Wings | 2
+Digital Chaos | 1
+Team Falcons | Falcons | 2
+BetBoom Team | BetBoom | 1
+Xtreme Gaming | 1
+Azure Ray | 1
+Talon Esports | 1
+Shopify Rebellion | 1
+Team Nigma | Nigma Galaxy; Nigma | 1
+Quincy Crew | 1
+beastcoast | 1
+Entity | 1
+Execration | 1
+Team DK | DK | 1
+MVP Phoenix | 1
+compLexity Gaming | Complexity | 1
+EHOME | 1
+Team Aster | Aster | 1
+Royal Never Give Up | RNG | 1
+9Pandas | 1
+HellRaisers | 1
+Cloud9 | C9 | 1
+
+## moba-0048 | easy | Name a League of Legends champion played as a support
+notes: Champions commonly played in the support role; released before 2025
+Thresh | 16
+Lulu | 8
+Janna | 7
+Leona | 8
+Soraka | 7
+Nami | 6
+Blitzcrank | 7
+Morgana | 5
+Braum | 4
+Alistar | 4
+Nautilus | 4
+Yuumi | 5
+Karma | 3
+Lux | 3
+Pyke | 3
+Rakan | 3
+Bard | 3
+Senna | 2
+Sona | 3
+Taric | 2
+Zyra | 2
+Rell | 1
+Renata Glasc | Renata | 1
+Milio | 1
+Seraphine | 1
+Zilean | 1
+Brand | 1
+Xerath | 1
+Vel'Koz | 1
+Maokai | 1
+Swain | 1
+Pantheon | 1
+Annie | 1
+Tahm Kench | 1
+Poppy | 1
+
+## moba-0049 | medium | Name a Norse god in Smite
+notes: Gods listed under the Norse pantheon in the original Smite
+Thor | 16
+Loki | 14
+Odin | 12
+Fenrir | 8
+Freya | 6
+Ymir | 6
+Tyr | 5
+Hel | 4
+Ullr | 4
+Skadi | 3
+Ratatoskr | 3
+Sol | 2
+Heimdallr | Heimdall | 3
+Baldr | 2
+Jormungandr | 2
+Surtr | 1
+
+## moba-0050 | hard | Name a professional Dota 2 player
+notes: Players who competed at The International or a Major; use their gamer tag
+Dendi | 16
+Puppey | 8
+N0tail | Notail | 7
+Miracle- | 8
+Arteezy | RTZ | 6
+SumaiL | 5
+Topson | 4
+Ceb | 3
+JerAx | 2
+KuroKy | 3
+ana | 3
+Yatoro | 3
+Collapse | 2
+Mira | 1
+Miposhka | 1
+TORONTOTOKYO | 1
+w33 | 2
+s4 | 2
+AdmiralBulldog | Bulldog | 3
+Loda | 1
+Akke | 1
+EGM | 1
+Fear | 2
+UNiVeRsE | 1
+ppd | 1
+Zai | 1
+Cr1t- | Crit | 1
+Resolut1on | 1
+Solo | 1
+RAMZES666 | Ramzes | 1
+No[o]ne | 1
+9pasha | 1
+Ame | 1
+Maybe | Somnus | 1
+Burning | 1
+Chalice | 1
+Faith_bian | 1
+XinQ | 1
+Mushi | 1
+iceiceice | 1
+MidOne | 1
+Nisha | 1
+33 | 1
+Quinn | 1
+Larl | 1
+Abed | 1
+Kuku | 1
+Gorgc | 1
+XBOCT | 1
+Ferrari_430 | 1
+SingSing | 1
+Matumbaman | 1
+GH | 1
+
+## moba-0051 | medium | Name a Dota 2 hero whose primary attribute was Agility
+notes: Primary attribute as classified before patch 7.33 (April 2023) introduced Universal
+Anti-Mage | AM | 14
+Phantom Assassin | PA | 10
+Juggernaut | Jugg | 9
+Drow Ranger | Drow | 8
+Sniper | 6
+Shadow Fiend | SF | 7
+Razor | 3
+Morphling | 4
+Phantom Lancer | PL | 4
+Vengeful Spirit | VS | 2
+Riki | 4
+Clinkz | 2
+Bounty Hunter | BH | 3
+Ursa | 3
+Gyrocopter | Gyro | 2
+Luna | 3
+Bloodseeker | 2
+Viper | 2
+Venomancer | 1
+Faceless Void | Void | 5
+Slark | 5
+Templar Assassin | TA | 3
+Lone Druid | 1
+Naga Siren | 2
+Terrorblade | TB | 3
+Troll Warlord | Troll | 2
+Weaver | 2
+Spectre | 4
+Medusa | 3
+Mirana | 2
+Nyx Assassin | Nyx | 1
+Broodmother | 1
+Meepo | 3
+Ember Spirit | 2
+Arc Warden | 1
+Monkey King | MK | 2
+Pangolier | 1
+Hoodwink | 1
+
+## moba-0052 | easy | Name a League of Legends champion who is a woman
+notes: Champions released before 2025
+Ahri | 14
+Lux | 12
+Jinx | 12
+Miss Fortune | MF | 8
+Katarina | 7
+Caitlyn | 7
+Vi | 5
+Ashe | 6
+Akali | 6
+Leona | 4
+Diana | 3
+Irelia | 4
+Riven | 4
+Fiora | 3
+Vayne | 4
+Kai'Sa | 4
+Evelynn | 4
+LeBlanc | 2
+Morgana | 3
+Kayle | 2
+Janna | 3
+Lulu | 3
+Soraka | 3
+Sona | 3
+Nami | 2
+Sejuani | 1
+Lissandra | 1
+Anivia | 1
+Annie | 4
+Tristana | 2
+Quinn | 1
+Sivir | 2
+Kalista | 1
+Xayah | 2
+Zoe | 2
+Neeko | 1
+Qiyana | 1
+Senna | 1
+Samira | 2
+Seraphine | 2
+Lillia | 1
+Gwen | 2
+Vex | 1
+Zeri | 1
+Renata Glasc | Renata | 1
+Bel'Veth | 1
+Nilah | 1
+Briar | 1
+Camille | 2
+Syndra | 2
+Cassiopeia | 1
+Elise | 1
+Nidalee | 1
+Poppy | 1
+Shyvana | 1
+Taliyah | 1
+Zyra | 1
+Orianna | 1
+Rell | 1
+Yuumi | 1
+Karma | 1
+Illaoi | 1
+Rek'Sai | 1
+Ambessa | 1
+Aurora | 1
+
+## moba-0053 | hard | Name a League of Legends champion released in 2009
+notes: Champions released during 2009 (alpha, beta and post-launch)
+Annie | 8
+Ashe | 8
+Master Yi | 8
+Teemo | 10
+Twisted Fate | TF | 6
+Alistar | 5
+Fiddlesticks | 4
+Jax | 5
+Kayle | 3
+Morgana | 4
+Nunu | Nunu & Willump | 3
+Ryze | 6
+Sion | 3
+Sivir | 4
+Soraka | 4
+Tristana | 4
+Warwick | 3
+Singed | 3
+Zilean | 2
+Evelynn | 2
+Twitch | 2
+Tryndamere | 3
+Karthus | 2
+Amumu | 3
+Cho'Gath | 2
+Anivia | 2
+Rammus | 2
+Veigar | 2
+Kassadin | 2
+Gangplank | 2
+Taric | 2
+Blitzcrank | 3
+Dr. Mundo | Mundo | 2
+Janna | 2
+Malphite | 2
+Corki | 1
+Katarina | 2
+Nasus | 2
+Heimerdinger | 1
+Shaco | 2
+Udyr | 1
+Nidalee | 1
+
+## moba-0054 | medium | Name a League of Legends champion commonly played in the jungle
+notes: Champions released before 2025
+Lee Sin | 16
+Kha'Zix | 6
+Graves | 5
+Elise | 4
+Rek'Sai | 2
+Nidalee | 4
+Kindred | 3
+Evelynn | 4
+Hecarim | 4
+Sejuani | 3
+Zac | 3
+Amumu | 6
+Warwick | 5
+Master Yi | 8
+Shaco | 4
+Nocturne | 3
+Jarvan IV | J4 | 4
+Xin Zhao | 4
+Vi | 4
+Rammus | 3
+Nunu & Willump | Nunu | 3
+Ekko | 2
+Kayn | 3
+Lillia | 2
+Viego | 3
+Bel'Veth | 1
+Briar | 1
+Ivern | 1
+Fiddlesticks | 2
+Udyr | 2
+Rengar | 3
+Karthus | 1
+Taliyah | 1
+Skarner | 1
+Volibear | 1
+Diana | 1
+Gragas | 1
+Shyvana | 1
+Trundle | 1
+Wukong | 1
+Maokai | 1
+Olaf | 1
+
+## moba-0055 | medium | Name a European esports organization
+notes: Organizations founded or headquartered in Europe
+Fnatic | 16
+G2 Esports | G2 | 14
+Team Vitality | Vitality | 7
+Astralis | 6
+Ninjas in Pyjamas | NiP | 6
+Natus Vincere | NaVi | 7
+Virtus.pro | VP | 4
+Team Heretics | Heretics | 3
+MAD Lions | 3
+Karmine Corp | KCorp | 4
+Team BDS | BDS | 1
+SK Gaming | 3
+MOUZ | mousesports | 3
+Alliance | 2
+OG | 3
+Team Secret | 3
+Excel Esports | Excel | 1
+Misfits Gaming | Misfits | 1
+Origen | 2
+Team Spirit | 2
+Tundra Esports | Tundra | 1
+Gambit Esports | Gambit | 1
+Team Empire | 1
+HellRaisers | 1
+Heroic | 1
+ENCE | 1
+BIG | 1
+Movistar Riders | 1
+Giants Gaming | Giants | 1
+KOI | 1
+FUT Esports | 1
+Eternal Fire | 1
+Copenhagen Flames | 1
+Unicorns of Love | 1
+Schalke 04 Esports | Schalke 04 | 1
+Team Liquid | Liquid | 2
+Gaimin Gladiators | 1
+North | 1
+
+## moba-0056 | easy | Name a mage champion in League of Legends
+notes: Champions in Riot's Mage class, released before 2025
+Lux | 14
+Annie | 10
+Ahri | 8
+Veigar | 8
+Syndra | 6
+Orianna | 5
+Brand | 5
+Xerath | 5
+Vel'Koz | 3
+Ziggs | 3
+Malzahar | 4
+Viktor | 4
+Cassiopeia | 3
+Anivia | 3
+Ryze | 4
+Karthus | 4
+Lissandra | 2
+Swain | 2
+Azir | 2
+Taliyah | 1
+Zoe | 2
+Neeko | 1
+Twisted Fate | TF | 2
+Heimerdinger | 2
+Vex | 1
+Hwei | 1
+Aurelion Sol | 1
+Zyra | 2
+Morgana | 2
+Seraphine | 1
+Vladimir | 2
+Lillia | 1
+LeBlanc | 1
+Fiddlesticks | 1
+Rumble | 1
+Zilean | 1
+Lulu | 1
+Kennen | 1
+Karma | 1
+Aurora | 1
+Sylas | 1
+
+## moba-0057 | hard | Name a Dota 2 hero that has an Arcana item
+notes: Heroes with at least one Arcana released before 2024
+Shadow Fiend | SF | 10
+Lina | 8
+Legion Commander | LC | 7
+Techies | 4
+Phantom Assassin | PA | 8
+Zeus | 6
+Rubick | 5
+Juggernaut | Jugg | 8
+Terrorblade | TB | 5
+Pudge | 8
+Crystal Maiden | CM | 6
+Earthshaker | ES | 4
+Windranger | WR | 3
+Faceless Void | 3
+Ogre Magi | 2
+Queen of Pain | QoP | 3
+Monkey King | 3
+Razor | 2
+
+## moba-0058 | medium | Name a song made for League of Legends or Arcane
+notes: Worlds anthems, virtual band songs, champion and Arcane soundtrack songs
+Warriors | 12
+Legends Never Die | 12
+POP/STARS | 12
+Enemy | 12
+RISE | 8
+Phoenix | 5
+Ignite | 5
+Worlds Collide | 3
+Take Over | 4
+Burn It All Down | 3
+STAR WALKIN' | 6
+GODS | 6
+Heavy Is the Crown | 4
+GIANTS | 4
+MORE | 3
+THE BADDEST | 2
+DRUM GO DUM | 1
+VILLAIN | 2
+I'll Show You | 2
+PARANOIA | 2
+Get Jinxed | 4
+Awaken | 2
+Playground | 3
+Goodbye | 1
+Guns for Hire | 1
+Misfit Toys | 1
+Dynasties and Dystopia | 1
+Snakes | 1
+Paint the Town Blue | 2
+Ma Meilleure Ennemie | 2
+To Ashes and Blood | 1
+Remember Me | 1
+Still Here | 1
+Mortal Reminder | 1
+Lightbringer | 1
+
+## moba-0059 | easy | Name a Dota 2 hero usually played as a carry
+notes: Heroes released before 2024, commonly played in position 1
+Anti-Mage | AM | 14
+Phantom Assassin | PA | 9
+Juggernaut | Jugg | 9
+Spectre | 7
+Faceless Void | Void | 7
+Terrorblade | TB | 6
+Medusa | 5
+Morphling | 5
+Phantom Lancer | PL | 4
+Slark | 5
+Luna | 4
+Drow Ranger | Drow | 4
+Sven | 4
+Troll Warlord | Troll | 3
+Lifestealer | 3
+Wraith King | 3
+Chaos Knight | CK | 3
+Gyrocopter | Gyro | 2
+Naga Siren | 2
+Alchemist | 3
+Ursa | 2
+Lycan | 1
+Monkey King | MK | 2
+Weaver | 2
+Sniper | 2
+Shadow Fiend | SF | 2
+Lone Druid | 1
+Arc Warden | 1
+Meepo | 1
+Muerta | 1
+Razor | 1
+Templar Assassin | TA | 1
+Ember Spirit | 1
+Bloodseeker | 1
+Riki | 1
+Clinkz | 1
+Tiny | 1
+Viper | 1
+
+## moba-0060 | hard | Name a Call of Duty League franchise team
+notes: CDL teams from the 2020 through 2024 seasons
+Atlanta FaZe | FaZe | 14
+OpTic Texas | 10
+Toronto Ultra | Ultra | 7
+New York Subliners | Subliners; NYSL | 7
+Los Angeles Thieves | LA Thieves | 6
+Dallas Empire | 6
+Seattle Surge | Surge | 4
+Minnesota RØKKR | ROKKR | 4
+Florida Mutineers | Mutineers | 4
+Boston Breach | Breach | 4
+London Royal Ravens | 3
+Carolina Royal Ravens | 2
+Los Angeles Guerrillas | LA Guerrillas; Guerrillas | 3
+Chicago Huntsmen | Huntsmen | 3
+OpTic Chicago | 3
+OpTic Gaming Los Angeles | OpTic LA | 2
+Paris Legion | 2
+Las Vegas Legion | 2
+Las Vegas Falcons | Vegas Falcons | 2
+Miami Heretics | 2
+
+## moba-0061 | easy | Name an assassin from League of Legends
+notes: Champions in Riot's Assassin class, released before 2025
+Zed | 16
+Talon | 9
+Katarina | 10
+Akali | 9
+Fizz | 6
+Kha'Zix | 7
+Rengar | 6
+Evelynn | 6
+LeBlanc | 5
+Qiyana | 3
+Shaco | 4
+Pyke | 4
+Ekko | 4
+Kassadin | 3
+Diana | 2
+Nocturne | 2
+Master Yi | 3
+Kayn | 3
+Naafiri | 2
+Akshan | 1
+Yasuo | 1
+Yone | 1
+Nidalee | 1
+Viego | 1
+
+## moba-0062 | medium | Name a professional Counter-Strike player
+notes: Use the player's gamer tag; any era of CS 1.6, CS:GO or CS2
+s1mple | Simple | 18
+ZywOo | 9
+device | dev1ce | 6
+NiKo | 8
+GeT_RiGhT | 5
+f0rest | 4
+olofmeister | Olof | 5
+kennyS | 5
+shox | 3
+coldzera | 4
+FalleN | 4
+fer | 2
+Twistzz | 2
+ropz | 3
+karrigan | 3
+gla1ve | 3
+dupreeh | 2
+Xyp9x | 2
+Magisk | 1
+electronic | 2
+Boombl4 | 1
+B1T | 1
+m0NESY | 3
+donk | 4
+sh1ro | 1
+Ax1Le | 1
+broky | 1
+rain | 2
+Jame | 1
+Perfecto | 1
+flamie | 1
+Edward | 1
+GuardiaN | 2
+Happy | 1
+NBK- | 1
+apEX | 2
+Snax | 1
+pashaBiceps | 2
+TaZ | 1
+NEO | 2
+friberg | 1
+Xizt | 1
+pronax | 1
+flusha | 1
+JW | 1
+KRIMZ | 1
+Stewie2K | 2
+tarik | 2
+autimatic | 1
+Skadoodle | 1
+n0thing | 1
+shroud | 3
+fnx | 1
+TACO | 1
+EliGE | 1
+nitr0 | 1
+NAF | 1
+frozen | 1
+YEKINDAR | 1
+Aleksib | 1
+jL | 1
+HeatoN | 1
+Potti | 1
+SpawN | 1
+markeloff | 1
+Zeus | 1
+
+## moba-0063 | medium | Name a team that has played in the LPL (Chinese LoL league)
+EDward Gaming | EDG | 14
+Royal Never Give Up | RNG | 14
+Invictus Gaming | iG | 12
+FunPlus Phoenix | FPX | 8
+Top Esports | TES | 6
+JD Gaming | JDG | 7
+Bilibili Gaming | BLG | 5
+Weibo Gaming | WBG; Suning | 4
+LNG Esports | LNG | 3
+Team WE | WE | 4
+Oh My God | OMG | 4
+LGD Gaming | LGD | 3
+Victory Five | V5; Ninjas in Pyjamas | 2
+Rogue Warriors | 1
+Anyone's Legend | AL | 1
+Ultra Prime | 1
+ThunderTalk Gaming | TT | 1
+Vici Gaming | VG | 1
+Snake Esports | Snake | 1
+eStar | 1
+Newbee | 1
+Dominus Esports | 1
+Rare Atom | 1
+Positive Energy | 1
+Team King | 1
+Royal Club | 1
+
+## moba-0064 | hard | Name a regional League of Legends league
+notes: Riot-sanctioned top-flight or national leagues, past or present
+LCK | League of Legends Champions Korea; OGN Champions | 14
+LPL | League of Legends Pro League | 12
+LEC | EU LCS; League of Legends EMEA Championship | 12
+LCS | NA LCS; League Championship Series | 12
+PCS | Pacific Championship Series | 3
+LMS | 3
+VCS | 3
+LJL | 3
+CBLOL | 4
+LLA | 3
+LLN | 1
+CLS | 1
+OPL | 2
+LCO | 1
+TCL | 2
+LCL | 1
+LCP | 2
+LTA | League of the Americas | 2
+LFL | La Ligue Française | 2
+Prime League | 1
+Superliga | LVP Superliga | 1
+Ultraliga | 1
+NLC | Northern League of Legends Championship | 1
+Elite Series | 1
+Hitpoint Masters | 1
+Arabian League | 1
+LPLOL | 1
+Greek Legends League | 1
+Esports Balkan League | 1
+LDL | 1
+GPL | Garena Premier League | 1
+
+## moba-0065 | easy | Name a League of Legends champion from Piltover or Zaun
+notes: Official home region per Riot's lore (as of 2025)
+Jinx | 16
+Caitlyn | 12
+Vi | 12
+Ekko | 8
+Jayce | 7
+Viktor | 6
+Heimerdinger | Heimer | 5
+Ezreal | 5
+Camille | 3
+Orianna | 2
+Seraphine | 2
+Zeri | 2
+Renata Glasc | Renata | 2
+Warwick | 3
+Singed | 3
+Twitch | 2
+Dr. Mundo | Mundo | 2
+Urgot | 1
+Janna | 1
+Zac | 1
+Blitzcrank | 2
+Ziggs | 1
+Mel | 1
+
+## moba-0066 | medium | Name a pantheon of gods in Smite
+notes: Pantheons in the original Smite
+Greek | 16
+Norse | 14
+Egyptian | 12
+Roman | 9
+Chinese | 8
+Hindu | 6
+Maya | Mayan | 5
+Japanese | 5
+Celtic | 3
+Voodoo | 2
+Slavic | 2
+Polynesian | 2
+Yoruba | 1
+Arthurian | 2
+Babylonian | 1
+Great Old Ones | Cthulhu | 1
+
+## moba-0067 | medium | Name a League of Legends champion from the Void or the Shadow Isles
+notes: Official home region per Riot's lore (as of 2025)
+Thresh | 14
+Cho'Gath | 10
+Kha'Zix | 9
+Kai'Sa | 8
+Vel'Koz | 5
+Kog'Maw | 6
+Rek'Sai | 4
+Malzahar | 5
+Kassadin | 4
+Bel'Veth | 3
+Hecarim | 5
+Kalista | 4
+Karthus | 5
+Maokai | 3
+Yorick | 4
+Elise | 2
+Gwen | 2
+Viego | 5
+Vex | 2
+
+## moba-0068 | easy | Name a League of Legends tank champion
+notes: Champions in Riot's Tank class, released before 2025
+Malphite | 14
+Alistar | 8
+Leona | 8
+Braum | 6
+Nautilus | 7
+Sion | 6
+Ornn | 5
+Maokai | 4
+Sejuani | 4
+Zac | 4
+Rammus | 6
+Amumu | 5
+Cho'Gath | 4
+Dr. Mundo | Mundo | 4
+Shen | 3
+Tahm Kench | 3
+Poppy | 2
+Galio | 2
+Nunu & Willump | Nunu | 2
+Rell | 1
+K'Sante | 2
+Taric | 1
+Blitzcrank | 2
+Skarner | 1
+Singed | 1
+Thresh | 1
+
+## moba-0069 | medium | Name a Healer hero in Heroes of the Storm
+notes: Heroes in the Healer role (2020 role classification)
+Uther | 12
+Malfurion | 10
+Rehgar | 7
+Li Li | 7
+Brightwing | 6
+Lt. Morales | Morales | 6
+Tyrande | 4
+Kharazim | 3
+Lúcio | 5
+Auriel | 4
+Alexstrasza | 3
+Ana | 4
+Deckard | Deckard Cain | 3
+Stukov | 2
+Whitemane | 2
+Anduin | 2
+
+## moba-0070 | hard | Name a professional StarCraft or StarCraft II player
+notes: Use the player's gamer tag; Brood War or StarCraft II
+Flash | 12
+Jaedong | 8
+Bisu | 6
+Stork | 3
+BoxeR | 8
+NaDa | 3
+Life | 3
+Maru | 6
+Serral | 7
+Rogue | 3
+Mvp | 2
+MC | 3
+MarineKing | 3
+Nestea | 2
+sOs | 2
+Zest | 2
+Dark | 2
+INnoVation | 2
+TaeJa | 2
+Parting | 2
+herO | 2
+Stats | 1
+Clem | 2
+Reynor | 2
+ByuN | 1
+Soulkey | 1
+Rain | 1
+Polt | 1
+Scarlett | 3
+IdrA | 2
+HuK | 2
+Jangbi | 1
+Effort | 1
+Hydra | 1
+Classic | 1
+TY | 1
+Dear | 1
+Neeb | 1
+Harstem | 1
+ShoWTimE | 1
+Elazer | 1
+Cure | 1
+July | 1
+Savior | 1
+Yellow | 1
+iloveoov | 1
+Reach | 1
+Mini | 1
+Sea | 1
+
+## moba-0071 | medium | Name a North American esports organization
+notes: Organizations founded or headquartered in the US or Canada
+Cloud9 | C9 | 14
+TSM | Team SoloMid | 12
+100 Thieves | 100T | 10
+Evil Geniuses | EG | 7
+Counter Logic Gaming | CLG | 6
+FlyQuest | 3
+OpTic Gaming | OpTic | 8
+FaZe Clan | FaZe | 8
+NRG | NRG Esports | 4
+Sentinels | 5
+Dignitas | 2
+Immortals | 2
+Echo Fox | 2
+Golden Guardians | 2
+Complexity | compLexity Gaming | 2
+Team Envy | Envy | 2
+Shopify Rebellion | 1
+Luminosity Gaming | Luminosity | 1
+Spacestation Gaming | 1
+XSET | 1
+Version1 | 1
+Ghost Gaming | 1
+Rise Nation | 1
+Splyce | 1
+Team Liquid | Liquid | 3
+
+## moba-0072 | easy | Name a Dota 2 hero usually played as a support
+notes: Heroes released before 2024, commonly played in position 4 or 5
+Crystal Maiden | CM | 14
+Lion | 10
+Shadow Shaman | Rhasta | 6
+Witch Doctor | WD | 7
+Dazzle | 4
+Lich | 4
+Warlock | 3
+Disruptor | 3
+Jakiro | 3
+Vengeful Spirit | VS | 3
+Ogre Magi | 3
+Oracle | 2
+Treant Protector | Treant | 2
+Io | Wisp | 3
+Bane | 2
+Silencer | 1
+Ancient Apparition | AA | 2
+Chen | 1
+Enchantress | 1
+Keeper of the Light | KotL | 1
+Rubick | 3
+Earth Spirit | 1
+Tusk | 1
+Earthshaker | ES | 2
+Shadow Demon | 1
+Winter Wyvern | 1
+Grimstroke | 1
+Dark Willow | 1
+Snapfire | 1
+Hoodwink | 1
+Mirana | 1
+Pudge | 2
+Undying | 1
+Abaddon | 1
+Elder Titan | 1
+Skywrath Mage | 1
+Nyx Assassin | 1
+Spirit Breaker | 1
+Clockwerk | 1
+Phoenix | 1
+Marci | 1
+Techies | 1
+Omniknight | 1
+Venomancer | 1
+
+## moba-0073 | hard | Name a Heroes of the Storm hero from the Diablo universe
+Diablo | 14
+Tyrael | 10
+Li-Ming | 8
+Valla | 7
+Nazeebo | 5
+Sonya | 5
+Johanna | 5
+Kharazim | 3
+The Butcher | 5
+Leoric | 5
+Auriel | 3
+Xul | 2
+Malthael | 3
+Cassia | 2
+Deckard | Deckard Cain | 4
+Mephisto | 3
+Imperius | 2
+Azmodan | 3
+
+## moba-0074 | medium | Name a League of Legends champion from Bilgewater or Shurima
+notes: Official home region per Riot's lore (as of 2025)
+Gangplank | GP | 10
+Miss Fortune | MF | 10
+Graves | 6
+Twisted Fate | TF | 6
+Pyke | 6
+Nautilus | 4
+Illaoi | 3
+Tahm Kench | 3
+Fizz | 3
+Nilah | 1
+Azir | 6
+Nasus | 8
+Renekton | 7
+Xerath | 4
+Sivir | 5
+Amumu | 4
+Rammus | 4
+Taliyah | 2
+K'Sante | 2
+Akshan | 2
+Naafiri | 1
+
+## moba-0075 | medium | Name a League of Legends item that grants Ability Power
+notes: Summoner's Rift items, any era
+Rabadon's Deathcap | Deathcap; Rabadon's | 14
+Zhonya's Hourglass | Zhonya's | 12
+Void Staff | 7
+Luden's Echo | Luden's; Luden's Tempest | 7
+Liandry's Torment | Liandry's Anguish; Liandry's | 6
+Lich Bane | 5
+Morellonomicon | Morello | 4
+Banshee's Veil | Banshee's | 4
+Nashor's Tooth | Nashor's | 4
+Rylai's Crystal Scepter | Rylai's | 4
+Rod of Ages | RoA | 4
+Archangel's Staff | Seraph's Embrace | 3
+Hextech Gunblade | Gunblade | 2
+Riftmaker | 2
+Cosmic Drive | 2
+Shadowflame | 2
+Horizon Focus | 2
+Mejai's Soulstealer | Mejai's | 3
+Crown of the Shattered Queen | 1
+Everfrost | 1
+Night Harvester | 1
+Hextech Rocketbelt | Rocketbelt | 2
+Malignance | 1
+Stormsurge | 1
+Blackfire Torch | 1
+Cryptbloom | 1
+Amplifying Tome | 1
+Blasting Wand | 1
+Needlessly Large Rod | 1
+Fiendish Codex | 1
+Lost Chapter | 1
+Doran's Ring | 1
+Dark Seal | 1
+Ardent Censer | 1
+Staff of Flowing Water | 1
+Moonstone Renewer | 1
+Deathfire Grasp | 1
+Athene's Unholy Grail | 1
+
+## moba-0076 | easy | Name a League of Legends skin line
+notes: Thematic skin lines released before 2025
+PROJECT | 10
+Star Guardian | 12
+K/DA | 10
+True Damage | 4
+Pulsefire | 4
+Arcade | 6
+Battle Academia | 4
+Blood Moon | 6
+Spirit Blossom | 7
+Elderwood | 3
+Pool Party | 8
+Lunar Revel | 2
+Snowdown | Winter Wonder | 3
+High Noon | 6
+Dark Star | 5
+Cosmic | 3
+Odyssey | 3
+Eternum | 2
+Infernal | 4
+Mecha | 3
+Super Galaxy | 2
+PsyOps | 2
+Coven | 3
+Battlecast | 2
+Arcana | 2
+Program | 1
+Battle Boss | 1
+Space Groove | 2
+Inkshadow | 1
+Crystal Rose | 1
+Faerie Court | 1
+Anima Squad | 2
+Soul Fighter | 2
+Heartsteel | 3
+Pentakill | 3
+Worlds | Championship | 3
+Prestige | 3
+Mecha Kingdoms | 1
+Dawnbringer | 2
+Nightbringer | 2
+Debonair | 1
+Hextech | 2
+Withered Rose | 1
+Porcelain | 1
+Firecracker | 2
+Bewitching | 1
+Sentinel | 1
+Ruined | 1
+Steel Valkyries | 1
+Warring Kingdoms | 1
+Arclight | 1
+Little Devil | 1
+Death Sworn | 1
+Dragonslayer | 1
+Justicar | 1
+Victorious | 2
+Eclipse | 1
+Empyrean | 1
+Broken Covenant | 1
+Shan Hai Scrolls | 1
+Sugar Rush | 1
+Bilgewater | 1
+Astronaut | 1
+
+## moba-0077 | hard | Name a League of Legends champion who doesn't use mana
+notes: Champions that use no resource or a non-mana resource (energy, fury, health, etc.), as of 2025
+Garen | 14
+Katarina | 10
+Riven | 9
+Yasuo | 10
+Yone | 6
+Zed | 8
+Shen | 5
+Akali | 6
+Kennen | 3
+Lee Sin | 6
+Renekton | 3
+Rengar | 3
+Tryndamere | 5
+Shyvana | 2
+Gnar | 2
+Rumble | 2
+Mordekaiser | 3
+Vladimir | 4
+Dr. Mundo | Mundo | 4
+Zac | 2
+Aatrox | 3
+Sett | 3
+Viego | 2
+Briar | 1
+Kled | 2
+Ambessa | 1
+
+## moba-0078 | medium | Name a League of Legends champion whose name starts with S
+notes: Champions released before 2025
+Sett | 10
+Sion | 8
+Sona | 9
+Soraka | 9
+Singed | 7
+Sivir | 7
+Syndra | 7
+Shaco | 7
+Shen | 6
+Samira | 6
+Swain | 5
+Sylas | 6
+Sejuani | 4
+Senna | 4
+Seraphine | 4
+Shyvana | 3
+Skarner | 2
+Smolder | 3
+
+## moba-0079 | easy | Name a professional League of Legends player
+notes: Use the player's gamer tag; any region or era
+Faker | 30
+Uzi | 8
+Doublelift | 8
+Bjergsen | 6
+Caps | 6
+Rekkles | 5
+ShowMaker | 3
+Chovy | 3
+Deft | 3
+Ruler | 3
+Keria | 3
+Gumayusi | 2
+Zeus | 2
+Oner | 2
+Bang | 2
+Wolf | 1
+Bengi | 2
+Impact | 2
+MaRin | 1
+Smeb | 1
+Score | 1
+Peanut | 2
+Canyon | 2
+Ambition | 1
+Crown | 1
+CuVee | 1
+TheShy | 3
+Rookie | 2
+JackeyLove | 2
+Ning | 1
+Doinb | 2
+Tian | 1
+Knight | 1
+Viper | 1
+Meiko | 1
+Scout | 1
+Clearlove | 1
+xPeke | 3
+sOAZ | 1
+YellOwStaR | 1
+Perkz | 3
+Jankos | 2
+Mikyx | 1
+Hylissang | 1
+Wunder | 1
+Broxah | 1
+Sneaky | 2
+Meteos | 1
+Hai | 1
+Dyrus | 1
+Aphromoo | 1
+CoreJJ | 1
+Huni | 1
+Reignover | 1
+Froggen | 1
+Kiin | 1
+Canna | 1
+Bdd | 1
+Lehends | 1
+Jensen | 1
+Svenskeren | 1
+Zven | 1
+Mithy | 1
+Imaqtpie | 1
+Scarra | 1
+Voyboy | 1
+Bwipo | 1
+Humanoid | 1
+Inspired | 1
+Hans Sama | 1
+Upset | 1
+Odoamne | 1
+Kobbe | 1
+Caedrel | 1
+
+## moba-0080 | hard | Name a League of Legends esports caster or host
+notes: Shoutcasters, analysts and broadcast hosts on official Riot broadcasts; use their handle
+Phreak | 10
+Jatt | 6
+Azael | 6
+Kobe | 5
+MonteCristo | 5
+Doa | 4
+CaptainFlowers | 6
+Quickshot | 5
+Vedius | 4
+Drakos | 4
+Medic | 3
+Deficio | 3
+Sjokz | 6
+Atlus | 2
+LS | 4
+Raz | 2
+PapaSmithy | 1
+Joe Miller | 2
+Rivington | 2
+Zirene | 1
+Froskurinn | 2
+Ovilee | 2
+Pastrytime | 1
+Excoundrel | 1
+Kazahana | 1
+Sideshow | 1
+Caedrel | 2
+Dash | 1
+Wolf Schröder | 1
+
+## moba-0081 | easy | Name a female hero in Dota 2
+notes: Heroes released before 2024
+Crystal Maiden | CM | 14
+Lina | 12
+Drow Ranger | Drow | 10
+Windranger | WR | 8
+Mirana | 6
+Luna | 5
+Templar Assassin | TA; Lanaya | 5
+Phantom Assassin | PA; Mortred | 7
+Queen of Pain | QoP | 6
+Vengeful Spirit | VS | 3
+Death Prophet | DP | 3
+Medusa | 3
+Naga Siren | 2
+Legion Commander | LC | 5
+Enchantress | 2
+Broodmother | 2
+Winter Wyvern | 2
+Spectre | 2
+Dark Willow | 2
+Marci | 2
+Snapfire | 2
+Hoodwink | 1
+Dawnbreaker | 1
+Muerta | 1
+
+## moba-0082 | medium | Name a League of Legends champion from the Freljord or Mount Targon
+notes: Official home region per Riot's lore (as of 2025)
+Ashe | 14
+Braum | 8
+Sejuani | 7
+Lissandra | 6
+Anivia | 6
+Tryndamere | 7
+Olaf | 6
+Gragas | 4
+Gnar | 4
+Nunu & Willump | Nunu | 5
+Ornn | 4
+Trundle | 3
+Udyr | 3
+Volibear | 4
+Leona | 6
+Diana | 5
+Pantheon | 5
+Taric | 4
+Aurelion Sol | ASol | 3
+Zoe | 3
+Aphelios | 2
+
+## moba-0083 | medium | Name a game mode or event mode in Dota 2
+notes: Matchmaking modes, lobby modes and limited-time event modes
+All Pick | 14
+Captains Mode | CM | 10
+Turbo | 10
+Ability Draft | 8
+Random Draft | 4
+Single Draft | 3
+All Random | AR | 4
+Captains Draft | 2
+Least Played | 1
+Limited Heroes | 1
+All Random Deathmatch | ARDM | 2
+1v1 Solo Mid | Solo Mid | 3
+Mid Only | 2
+Ranked All Pick | Ranked | 3
+Custom Games | Arcade | 2
+Diretide | 6
+Overthrow | 3
+Greeviling | 1
+Wraith-Night | 1
+Siltbreaker | 1
+Aghanim's Labyrinth | 1
+The Underhollow | 1
+Frostivus | 1
+Nemestice | 1
+Dark Moon | 1
+Battle Cup | 1
+
+## moba-0084 | hard | Name a god from the Chinese pantheon in Smite
+notes: Gods listed under the Chinese pantheon in the original Smite
+Sun Wukong | Wukong | 14
+Ao Kuang | 8
+Chang'e | 6
+Erlang Shen | 4
+Guan Yu | 8
+He Bo | 5
+Hou Yi | 5
+Jing Wei | 4
+Ne Zha | 4
+Nu Wa | 4
+Xing Tian | 3
+Zhong Kui | 4
+Da Ji | 3
+Yu Huang | 2
+Zhu Bajie | 2
+
+## moba-0085 | easy | Name a LoL champion of the Fighter class
+notes: Riot's Fighter class (divers and juggernauts), released before 2025
+Darius | 14
+Garen | 12
+Fiora | 6
+Camille | 5
+Jax | 8
+Riven | 7
+Irelia | 6
+Aatrox | 6
+Renekton | 4
+Sett | 5
+Olaf | 3
+Tryndamere | 4
+Xin Zhao | 3
+Vi | 4
+Wukong | 3
+Jarvan IV | J4 | 3
+Pantheon | 2
+Volibear | 3
+Warwick | 2
+Hecarim | 2
+Lee Sin | 3
+Nasus | 3
+Mordekaiser | 3
+Illaoi | 2
+Gwen | 2
+Trundle | 1
+Udyr | 1
+Rek'Sai | 1
+Kled | 1
+Urgot | 1
+Gnar | 1
+Viego | 1
+Bel'Veth | 1
+Briar | 1
+Shyvana | 1
+Yorick | 1
+Skarner | 1
+Ambessa | 1
+Dr. Mundo | 1
+Yone | 1
+Yasuo | 1
+
+## moba-0086 | medium | Name a Dota 2 hero whose name starts with S or T
+notes: Heroes released before 2024
+Sniper | 12
+Sven | 10
+Slark | 8
+Shadow Fiend | SF | 10
+Storm Spirit | 6
+Spectre | 6
+Sand King | 4
+Shadow Shaman | 4
+Shadow Demon | 3
+Silencer | 4
+Skywrath Mage | 3
+Slardar | 3
+Snapfire | 2
+Spirit Breaker | 3
+Techies | 8
+Tinker | 6
+Tiny | 6
+Templar Assassin | TA | 3
+Terrorblade | TB | 4
+Tidehunter | 4
+Timbersaw | 3
+Treant Protector | Treant | 3
+Troll Warlord | Troll | 3
+Tusk | 2
+
+## moba-0087 | medium | Name a team that won The International or the LoL World Championship
+notes: TI1–TI12 and LoL Worlds 2011–2023
+T1 | SK Telecom T1; SKT | 18
+OG | 12
+Team Spirit | Spirit | 8
+Natus Vincere | NaVi | 9
+Invictus Gaming | iG | 7
+Fnatic | 7
+Team Liquid | Liquid | 6
+Evil Geniuses | EG | 6
+Alliance | 4
+Newbee | 3
+Wings Gaming | Wings | 3
+Tundra Esports | Tundra | 3
+Taipei Assassins | TPA | 2
+Samsung White | 2
+Samsung Galaxy | SSG | 3
+FunPlus Phoenix | FPX | 3
+DAMWON Gaming | DWG; Damwon | 3
+EDward Gaming | EDG | 4
+DRX | 4
+
+## moba-0088 | easy | Name a Demacian champion in League of Legends
+notes: Official home region per Riot's lore (as of 2025)
+Garen | 18
+Lux | 16
+Jarvan IV | J4 | 8
+Galio | 5
+Fiora | 6
+Quinn | 3
+Xin Zhao | 5
+Shyvana | 3
+Lucian | 4
+Poppy | 3
+Vayne | 5
+Sona | 3
+Kayle | 4
+Morgana | 4
+Sylas | 4
+
+## moba-0089 | medium | Name a VCT partner team from the 2023 Valorant Champions Tour
+notes: The 30 franchised partner teams of VCT 2023 (Americas, EMEA, Pacific)
+Sentinels | 12
+Cloud9 | C9 | 7
+100 Thieves | 100T | 6
+NRG | NRG Esports | 6
+Evil Geniuses | EG | 6
+LOUD | 8
+FURIA | 3
+MIBR | 3
+Leviatán | 3
+KRÜ Esports | KRU | 2
+Fnatic | 10
+Team Liquid | Liquid | 5
+Team Vitality | Vitality | 3
+Team Heretics | Heretics | 3
+Karmine Corp | KCorp | 3
+Natus Vincere | NaVi | 3
+FUT Esports | FUT | 2
+BBL Esports | BBL | 1
+Giants Gaming | Giants | 1
+KOI | 1
+Paper Rex | PRX | 6
+DRX | 5
+T1 | 4
+Gen.G | 3
+ZETA DIVISION | ZETA | 3
+DetonatioN FocusMe | DFM | 1
+Global Esports | 1
+Team Secret | 1
+Talon Esports | Talon | 1
+Rex Regum Qeon | RRQ | 1
+
+## moba-0090 | hard | Name a League of Legends champion with a stealth or camouflage ability
+notes: Abilities that grant invisibility or camouflage to the champion, as of 2025
+Twitch | 12
+Evelynn | 10
+Shaco | 10
+Akali | 9
+Rengar | 7
+Kha'Zix | 7
+Talon | 5
+Teemo | 8
+Vayne | 4
+Wukong | 3
+Pyke | 3
+Akshan | 2
+Senna | 2
+Qiyana | 2
+LeBlanc | 2
+
+## moba-0091 | medium | Name a League of Legends item that grants Attack Damage
+notes: Summoner's Rift items, any era
+Infinity Edge | IE | 14
+Bloodthirster | BT | 10
+Black Cleaver | 7
+Youmuu's Ghostblade | Youmuu's | 6
+Duskblade of Draktharr | Duskblade | 5
+Lord Dominik's Regards | LDR | 5
+Last Whisper | 3
+Trinity Force | Triforce | 5
+Blade of the Ruined King | BotRK | 6
+The Collector | 4
+Essence Reaver | 2
+Mercurial Scimitar | 2
+Maw of Malmortius | Maw | 2
+Guardian Angel | GA | 3
+Ravenous Hydra | 3
+Titanic Hydra | 2
+Tiamat | 2
+Sterak's Gage | Sterak's | 2
+Death's Dance | 3
+Edge of Night | 2
+Serylda's Grudge | 2
+Eclipse | 2
+Prowler's Claw | 1
+Galeforce | 2
+Kraken Slayer | 2
+Navori Quickblades | 1
+Spear of Shojin | 1
+Manamune | 2
+Muramana | 1
+Hubris | 1
+Opportunity | 1
+Axiom Arc | 1
+Voltaic Cyclosword | 1
+Profane Hydra | 1
+Sundered Sky | 1
+Stridebreaker | 1
+Goredrinker | 1
+Divine Sunderer | 1
+Umbral Glaive | 1
+Serpent's Fang | 1
+Long Sword | 2
+Pickaxe | 1
+B. F. Sword | 2
+Caulfield's Warhammer | 1
+Serrated Dirk | 1
+Doran's Blade | 1
+
+## moba-0092 | easy | Name a ranged hero in Dota 2
+notes: Heroes with a ranged basic attack (excluding heroes that switch forms), released before 2024
+Drow Ranger | Drow | 12
+Sniper | 12
+Lina | 8
+Crystal Maiden | CM | 7
+Lion | 6
+Zeus | 6
+Invoker | 8
+Windranger | WR | 5
+Mirana | 4
+Luna | 3
+Shadow Fiend | SF | 5
+Queen of Pain | QoP | 3
+Puck | 2
+Storm Spirit | 2
+Lich | 2
+Witch Doctor | WD | 2
+Shadow Shaman | 2
+Rubick | 2
+Skywrath Mage | 1
+Silencer | 1
+Warlock | 1
+Jakiro | 1
+Ancient Apparition | AA | 1
+Chen | 1
+Enchantress | 1
+Keeper of the Light | KotL | 1
+Leshrac | 1
+Death Prophet | DP | 1
+Pugna | 1
+Necrophos | 1
+Outworld Destroyer | OD | 1
+Tinker | 2
+Nature's Prophet | Furion | 1
+Dark Willow | 1
+Grimstroke | 1
+Oracle | 1
+Winter Wyvern | 1
+Shadow Demon | 1
+Bane | 1
+Batrider | 1
+Dazzle | 1
+Enigma | 1
+Visage | 1
+Techies | 1
+Vengeful Spirit | VS | 1
+Razor | 1
+Viper | 1
+Venomancer | 1
+Clinkz | 1
+Gyrocopter | 1
+Medusa | 2
+Templar Assassin | TA | 1
+Weaver | 1
+Morphling | 1
+Huskar | 1
+Hoodwink | 1
+Snapfire | 1
+Muerta | 1
+Disruptor | 1
+Arc Warden | 1
+Phoenix | 1
+Io | 1
+
+## moba-0093 | hard | Name a boots item or boots upgrade in League of Legends
+notes: Any era, including old enchantments and the 2025 tier-3 boots
+Berserker's Greaves | Berserkers | 10
+Sorcerer's Shoes | Sorcs | 10
+Plated Steelcaps | Steelcaps; Ninja Tabi | 10
+Mercury's Treads | Mercs | 10
+Ionian Boots of Lucidity | Ionian Boots; Lucidity Boots | 8
+Boots of Swiftness | Swifties | 6
+Boots of Mobility | Mobility Boots | 6
+Boots | Boots of Speed | 5
+Symbiotic Soles | 2
+Synchronized Souls | 1
+Slightly Magical Boots | Slightly Magical Footwear | 2
+Enchantment: Alacrity | Alacrity | 2
+Enchantment: Furor | Furor | 2
+Enchantment: Homeguard | Homeguard | 2
+Enchantment: Captain | Captain | 1
+Enchantment: Distortion | Distortion | 1
+Gunmetal Greaves | 2
+Spellslinger's Shoes | 2
+Armored Advance | 1
+Chainlaced Crushers | 1
+Crimson Lucidity | 1
+Swiftmarch | 1
+
+## moba-0094 | medium | Name a LoL champion released between 2014 and 2018
+notes: Release date in calendar years 2014 through 2018
+Vel'Koz | 5
+Braum | 7
+Gnar | 6
+Azir | 6
+Kalista | 5
+Rek'Sai | 4
+Bard | 6
+Ekko | 9
+Tahm Kench | 5
+Kindred | 5
+Illaoi | 4
+Jhin | 9
+Aurelion Sol | 4
+Taliyah | 3
+Kled | 3
+Ivern | 3
+Camille | 5
+Xayah | 5
+Rakan | 5
+Kayn | 6
+Ornn | 4
+Zoe | 4
+Kai'Sa | 8
+Pyke | 6
+Neeko | 3
+
+## moba-0095 | medium | Name a Pokémon Unite character that evolves during a match
+notes: Unite licenses released before 2024 that start a match as an earlier evolution
+Charizard | 14
+Greninja | 10
+Venusaur | 6
+Blastoise | 6
+Cinderace | 6
+Decidueye | 4
+Gardevoir | 5
+Dragonite | 5
+Garchomp | 5
+Aegislash | 3
+Trevenant | 2
+Gengar | 6
+Machamp | 4
+Wigglytuff | 2
+Talonflame | 3
+Blissey | 3
+Tsareena | 2
+Mamoswine | 2
+Crustle | 1
+Greedent | 1
+Eldegoss | 1
+Sylveon | 4
+Espeon | 2
+Umbreon | 2
+Glaceon | 2
+Leafeon | 1
+Scizor | 2
+Tyranitar | 3
+Dodrio | 1
+Urshifu | 1
+Inteleon | 1
+Chandelure | 1
+Goodra | 1
+Dragapult | 1
+Delphox | 1
+Alolan Ninetales | Ninetales | 2
+Clefable | 1
+Azumarill | 1
+Zoroark | 1
+Slowbro | 1
+
+## moba-0096 | easy | Name a League of Legends champion commonly played in the top lane
+notes: Champions released before 2025
+Darius | 14
+Garen | 12
+Teemo | 10
+Fiora | 5
+Camille | 4
+Jax | 6
+Malphite | 6
+Ornn | 3
+Renekton | 4
+Riven | 6
+Sion | 3
+Nasus | 4
+Mordekaiser | 4
+Shen | 3
+Aatrox | 5
+Kennen | 2
+Jayce | 2
+Gnar | 2
+Irelia | 3
+Quinn | 1
+Urgot | 1
+Yorick | 1
+Tryndamere | 3
+Kled | 1
+Gwen | 1
+K'Sante | 2
+Volibear | 1
+Sett | 3
+Gangplank | 2
+Illaoi | 2
+Dr. Mundo | Mundo | 2
+Cho'Gath | 1
+Rumble | 1
+Gragas | 1
+Singed | 1
+Wukong | 1
+Yasuo | 1
+Yone | 1
+Pantheon | 1
+Poppy | 1
+Olaf | 1
+Kayle | 1
+Vladimir | 1
+Ambessa | 1
+
+## moba-0097 | hard | Name a support gold-income item or its upgrade in League of Legends
+notes: Support quest items (and their upgrades) and vision stones, any era
+Spellthief's Edge | Spellthief's | 8
+Relic Shield | 8
+Steel Shoulderguards | 4
+Spectral Sickle | 3
+World Atlas | 5
+Runic Compass | 2
+Bounty of Worlds | 2
+Frostfang | 4
+Shard of True Ice | 3
+Targon's Buckler | 3
+Bulwark of the Mountain | 3
+Ancient Coin | 4
+Nomad's Medallion | 3
+Remnant of the Ascended | 2
+Face of the Mountain | 4
+Eye of the Watchers | 1
+Frost Queen's Claim | 3
+Talisman of Ascension | 3
+Black Mist Scythe | 2
+Pauldrons of Whiterock | 2
+Harrowing Crescent | 1
+Celestial Opposition | 2
+Solstice Sleigh | 2
+Bloodsong | 2
+Dream Maker | 2
+Zaz'Zak's Realmspike | 2
+Sightstone | 6
+Ruby Sightstone | 3
+Eye of the Oasis | 1
+Eye of the Equinox | 1
+Eye of the Aspect | 1
+
+## moba-0098 | medium | Name a player who has played for SK Telecom T1 / T1
+notes: Rostered LCK players, 2013–2025
+Faker | 30
+Bengi | 6
+Impact | 4
+Piglet | 4
+PoohManDoo | 2
+Bang | 6
+Wolf | 5
+MaRin | 3
+Easyhoon | 2
+Duke | 3
+Blank | 3
+Peanut | 4
+Huni | 2
+Untara | 2
+Effort | 2
+Teddy | 3
+Mata | 2
+Khan | 2
+Clid | 2
+Cuzz | 2
+Canna | 2
+Gumayusi | 5
+Keria | 6
+Zeus | 6
+Oner | 6
+Ellim | 1
+Doran | 2
+
+## moba-0099 | easy | Name a champion you'd typically see in LoL's mid lane
+notes: Champions released before 2025
+Ahri | 14
+Yasuo | 12
+Zed | 10
+Syndra | 6
+Orianna | 5
+LeBlanc | 5
+Katarina | 6
+Annie | 4
+Lux | 4
+Veigar | 4
+Viktor | 4
+Twisted Fate | TF | 4
+Akali | 5
+Fizz | 4
+Talon | 3
+Kassadin | 3
+Azir | 3
+Ryze | 3
+Cassiopeia | 2
+Anivia | 2
+Malzahar | 3
+Vladimir | 2
+Xerath | 2
+Ziggs | 1
+Diana | 2
+Ekko | 2
+Galio | 1
+Lissandra | 1
+Corki | 1
+Qiyana | 1
+Sylas | 2
+Yone | 3
+Zoe | 1
+Aurelion Sol | 1
+Vex | 1
+Hwei | 1
+Naafiri | 1
+Taliyah | 1
+Neeko | 1
+Kayle | 1
+Akshan | 1
+Irelia | 1
+Swain | 1
+Aurora | 1
+Smolder | 1
+Heimerdinger | 1
+Karma | 1
+
+## moba-0100 | hard | Name a non-keystone rune from League of Legends' Runes Reforged
+notes: Minor (slot) runes from any patch since 2018
+Triumph | 8
+Legend: Alacrity | Alacrity | 6
+Legend: Tenacity | Tenacity | 3
+Legend: Bloodline | Bloodline | 4
+Legend: Haste | 1
+Coup de Grace | 5
+Cut Down | 4
+Last Stand | 3
+Presence of Mind | 4
+Overheal | 2
+Absorb Life | 1
+Cheap Shot | 3
+Taste of Blood | 4
+Sudden Impact | 4
+Zombie Ward | 2
+Ghost Poro | 2
+Eyeball Collection | 3
+Treasure Hunter | 3
+Ingenious Hunter | 2
+Relentless Hunter | 2
+Ultimate Hunter | 3
+Nullifying Orb | 2
+Manaflow Band | 4
+Nimbus Cloak | 2
+Transcendence | 4
+Celerity | 2
+Absolute Focus | 3
+Scorch | 4
+Waterwalking | 2
+Gathering Storm | 3
+Axiom Arcanist | 1
+Demolish | 3
+Font of Life | 3
+Shield Bash | 2
+Conditioning | 3
+Second Wind | 4
+Bone Plating | 4
+Overgrowth | 3
+Revitalize | 3
+Unflinching | 2
+Hextech Flashtraption | 2
+Magical Footwear | 3
+Perfect Timing | 2
+Future's Market | 2
+Minion Dematerializer | 2
+Biscuit Delivery | 4
+Cosmic Insight | 3
+Approach Velocity | 2
+Time Warp Tonic | 1
+Triple Tonic | 1
+Jack of All Trades | 1
+Grisly Mementos | 1
+Deep Ward | 1
+Sixth Sense | 1
+Cash Back | 1

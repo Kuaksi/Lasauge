@@ -1,0 +1,3172 @@
+## ps-0001 | easy | Name a character from the God of War series
+notes: Any God of War game released before 2026, Greek or Norse era
+Kratos | 30
+Atreus | Loki | 18
+Zeus | 12
+Freya | 8
+Mimir | 6
+Thor | 6
+Odin | 6
+Baldur | 5
+Athena | 5
+Ares | 4
+Poseidon | 3
+Hades | 3
+Brok | 3
+Sindri | 3
+Tyr | 2
+Angrboda | 2
+Faye | 2
+Heimdall | 2
+Hermes | 2
+Helios | 2
+Pandora | 2
+Hera | 1
+Hephaestus | 1
+Gaia | 1
+Cronos | Kronos | 1
+Atlas | 1
+Persephone | 1
+Hercules | Heracles | 1
+Aphrodite | 1
+Deimos | 1
+Calliope | 1
+Lysandra | 1
+Magni | 1
+Modi | 1
+Thrud | 1
+Freyr | 1
+Sif | 1
+Jormungandr | World Serpent | 1
+Ratatoskr | 1
+Durlin | 1
+Lunda | 1
+Sigrun | 1
+Typhon | 1
+Prometheus | 1
+Theseus | 1
+Perseus | 1
+Icarus | 1
+Euryale | 1
+
+## ps-0002 | medium | Name a character from the Uncharted series
+notes: Any Uncharted game (including Golden Abyss and The Lost Legacy); not the film
+Nathan Drake | Nate; Drake | 30
+Victor Sullivan | Sully | 18
+Elena Fisher | Elena | 12
+Chloe Frazer | Chloe | 8
+Sam Drake | Samuel Drake | 6
+Nadine Ross | Nadine | 4
+Rafe Adler | Rafe | 4
+Harry Flynn | Flynn | 3
+Zoran Lazarevic | Lazarevic | 2
+Katherine Marlowe | Marlowe | 2
+Talbot | 1
+Eddy Raja | 2
+Gabriel Roman | Roman | 2
+Atoq Navarro | Navarro | 2
+Charlie Cutter | Cutter | 2
+Asav | 1
+Hector Alcazar | Alcazar | 1
+Cassie Drake | Cassie | 1
+Karl Schafer | Schafer | 1
+Jason Dante | Dante | 1
+Marisa Chase | 1
+Roberto Guerro | Guerro | 1
+Salim | 1
+Tenzin | 1
+
+## ps-0003 | medium | Name a weapon or gadget from the Ratchet & Clank series
+notes: Any Ratchet & Clank game released before 2026
+R.Y.N.O. | Rip You a New One | 18
+OmniWrench | Wrench | 6
+Mr. Zurkon | Zurkon | 10
+Groovitron | 10
+Sheepinator | 6
+Morph-o-Ray | 4
+Suck Cannon | 4
+Bomb Glove | 5
+Pyrocitor | 4
+Combuster | 3
+Buzz Blades | 3
+Negotiator | 3
+Devastator | 3
+Topiary Sprinkler | 3
+Fusion Grenade | 3
+Visibomb Gun | 2
+Blaster | 2
+Decimator | 2
+Tornado Launcher | 2
+Predator Launcher | 2
+Lava Gun | 2
+Chopper | 2
+Taunter | 2
+Glove of Doom | 2
+Mine Glove | 2
+Tesla Claw | 2
+Ricochet | 2
+Enforcer | 2
+Pixelizer | 2
+Mr. Fungi | 2
+Warmonger | 1
+Walloper | 1
+Decoy Glove | 1
+Spitting Hydra | 1
+Agents of Doom | 1
+Lancer | 1
+Blitz Gun | 1
+Constructo Pistol | 1
+Dynamo of Doom | 1
+Spiral of Death | 1
+Sonic Eruptor | 1
+Rift Inducer | 1
+
+## ps-0004 | easy | Name a game in the Crash Bandicoot series
+notes: Released before 2026; spin-offs and handheld games count, remasters count separately
+Crash Bandicoot (1996) | Crash 1; Crash Bandicoot 1 | 20
+Crash Bandicoot 2: Cortex Strikes Back | Crash 2; Cortex Strikes Back | 14
+Crash Bandicoot: Warped | Crash 3; Warped; Crash Bandicoot 3 | 14
+Crash Team Racing | CTR | 14
+Crash Bandicoot N. Sane Trilogy | N Sane Trilogy | 12
+Crash Bandicoot 4: It's About Time | Crash 4; It's About Time | 10
+Crash Team Racing Nitro-Fueled | Nitro-Fueled; CTR Nitro-Fueled | 6
+Crash Bash | 5
+Crash Bandicoot: The Wrath of Cortex | Wrath of Cortex | 5
+Crash Twinsanity | Twinsanity | 4
+Crash Nitro Kart | 4
+Crash Tag Team Racing | 3
+Crash of the Titans | 3
+Crash: Mind over Mutant | Mind over Mutant | 2
+Crash Team Rumble | 2
+Crash Bandicoot: The Huge Adventure | The Huge Adventure | 1
+Crash Bandicoot 2: N-Tranced | N-Tranced | 1
+Crash Bandicoot Purple: Ripto's Rampage | Crash Purple | 1
+Crash Boom Bang! | 1
+Crash Bandicoot: On the Run! | On the Run | 1
+
+## ps-0005 | hard | Name a level from Crash Bandicoot 2: Cortex Strikes Back
+notes: Main and secret levels of the 1997 game (also in the N. Sane Trilogy)
+Turtle Woods | 8
+Snow Go | 6
+Crash Dash | 5
+Hang Eight | 5
+The Pits | 4
+Air Crash | 4
+Bear It | 4
+Un-Bearable | 4
+Snow Biz | 3
+Crash Crush | 3
+The Eel Deal | 3
+Plant Food | 3
+Sewer or Later | 3
+Bear Down | 3
+Road to Ruin | 3
+Hangin' Out | 3
+Diggin' It | 3
+Cold Hard Crash | 3
+Bee-Having | 3
+Ruination | 2
+Piston It Away | 2
+Rock It | 2
+Night Fight | 2
+Pack Attack | 2
+Spaced Out | 2
+Totally Bear | 1
+Totally Fly | 1
+
+## ps-0006 | medium | Name a character from The Last of Us Part I or Part II
+notes: Games only (including Left Behind); not the TV series
+Joel | Joel Miller | 30
+Ellie | Ellie Williams | 28
+Abby | Abby Anderson | 12
+Tommy | Tommy Miller | 8
+Tess | 7
+Dina | 6
+Bill | 5
+Marlene | 5
+Sarah | 4
+Riley | Riley Abel | 4
+Henry | 3
+Sam | 3
+David | 3
+Jesse | 3
+Lev | 3
+Yara | 2
+Owen | 2
+Mel | 2
+Manny | 2
+Nora | 2
+Maria | 2
+Isaac | 1
+Frank | 1
+Jerry Anderson | Jerry | 1
+Robert | 1
+Seth | 1
+Eugene | 1
+JJ | 1
+James | 1
+
+## ps-0007 | medium | Name a studio that is or was part of PlayStation Studios
+notes: Studios owned by Sony's first-party group (SCE Worldwide Studios / PlayStation Studios), past or present
+Naughty Dog | 20
+Insomniac Games | Insomniac | 15
+Santa Monica Studio | Sony Santa Monica | 14
+Sucker Punch Productions | Sucker Punch | 10
+Guerrilla Games | Guerrilla | 10
+Polyphony Digital | Polyphony | 8
+Media Molecule | 5
+Bluepoint Games | Bluepoint | 5
+Bend Studio | Sony Bend | 4
+Housemarque | 4
+Team Asobi | Asobi | 4
+Bungie | 4
+Japan Studio | SIE Japan Studio | 3
+Firesprite | 2
+San Diego Studio | Sony San Diego | 2
+London Studio | 2
+Nixxes Software | Nixxes | 2
+Studio Liverpool | Psygnosis | 2
+Haven Studios | Haven | 1
+Valkyrie Entertainment | 1
+Evolution Studios | 1
+Zipper Interactive | 1
+Pixelopus | 1
+Firewalk Studios | 1
+Incognito Entertainment | 1
+Guerrilla Cambridge | 1
+Bigbig Studios | 1
+
+## ps-0008 | easy | Name a game in the Ratchet & Clank series
+notes: Released before 2026; spin-offs and handheld/mobile games count
+Ratchet & Clank (2002) | Ratchet & Clank 1 | 14
+Ratchet & Clank: Rift Apart | Rift Apart | 16
+Ratchet & Clank: Going Commando | Going Commando; Ratchet & Clank 2 | 10
+Ratchet & Clank: Up Your Arsenal | Up Your Arsenal; Ratchet & Clank 3 | 10
+Ratchet & Clank (2016) | Ratchet & Clank PS4 | 10
+Ratchet & Clank Future: A Crack in Time | A Crack in Time | 7
+Ratchet & Clank Future: Tools of Destruction | Tools of Destruction | 7
+Ratchet: Deadlocked | Deadlocked; Ratchet: Gladiator | 6
+Ratchet & Clank: Size Matters | Size Matters | 4
+Ratchet & Clank: All 4 One | All 4 One | 4
+Ratchet & Clank: Into the Nexus | Into the Nexus | 4
+Ratchet & Clank Future: Quest for Booty | Quest for Booty | 3
+Ratchet & Clank: Full Frontal Assault | Full Frontal Assault; QForce | 2
+Secret Agent Clank | 2
+Ratchet & Clank: Before the Nexus | Before the Nexus | 1
+Ratchet & Clank: Going Mobile | Going Mobile | 1
+
+## ps-0009 | medium | Name a game in the Spyro the Dragon series
+notes: Released before 2026; handheld games count; of Skylanders only Spyro's Adventure counts
+Spyro the Dragon (1998) | Spyro 1 | 20
+Spyro 2: Ripto's Rage! | Ripto's Rage; Spyro 2; Gateway to Glimmer | 16
+Spyro: Year of the Dragon | Year of the Dragon; Spyro 3 | 15
+Spyro Reignited Trilogy | Reignited Trilogy | 14
+Spyro: Enter the Dragonfly | Enter the Dragonfly | 5
+Spyro: A Hero's Tail | A Hero's Tail | 5
+The Legend of Spyro: A New Beginning | A New Beginning | 5
+The Legend of Spyro: The Eternal Night | The Eternal Night | 3
+The Legend of Spyro: Dawn of the Dragon | Dawn of the Dragon | 4
+Spyro: Season of Ice | Season of Ice | 2
+Spyro 2: Season of Flame | Season of Flame | 2
+Spyro: Attack of the Rhynocs | Attack of the Rhynocs | 2
+Spyro: Shadow Legacy | Shadow Legacy | 1
+Spyro Orange: The Cortex Conspiracy | Spyro Orange; Spyro Fusion | 1
+Skylanders: Spyro's Adventure | Spyro's Adventure | 3
+
+## ps-0010 | hard | Name a character from the Jak and Daxter series
+notes: Any Jak and Daxter game released before 2026
+Jak | 25
+Daxter | 25
+Keira | 8
+Samos | Samos Hagai; Green Sage | 7
+Baron Praxis | Praxis | 5
+Torn | 5
+Ashelin | Ashelin Praxis | 4
+Sig | 4
+Errol | 4
+Gol Acheron | Gol | 3
+Maia | Maia Acheron | 3
+Kor | 3
+Count Veger | Veger | 3
+Krew | 3
+Tess | 3
+Vin | 2
+Damas | 2
+Seem | 2
+Pecker | 2
+Onin | 2
+Mar | 2
+Klaww | 1
+Jinx | 1
+Razer | 1
+Kleiver | 1
+Rayn | 1
+
+## ps-0011 | medium | Name a weapon or magic ability Kratos uses in God of War
+notes: Weapons, magic and relics Kratos wields in any God of War game released before 2026
+Blades of Chaos | Chaos Blades | 25
+Leviathan Axe | 20
+Blade of Olympus | 8
+Blades of Athena | 6
+Draupnir Spear | Draupnir | 6
+Blades of Exile | 5
+Guardian Shield | 5
+Nemean Cestus | Cestus | 5
+Claws of Hades | 4
+Spartan Rage | 3
+Nemesis Whip | 3
+Blade of Artemis | 3
+Golden Fleece | 3
+Barbarian Hammer | 2
+Spear of Destiny | 2
+Arms of Sparta | 2
+Bow of Apollo | 2
+Head of Helios | 2
+Boots of Hermes | 2
+Icarus Wings | Wings of Icarus | 2
+Medusa's Gaze | 2
+Poseidon's Rage | 2
+Zeus' Fury | 2
+Army of Hades | 2
+Cyclone of Chaos | 1
+Rage of the Gods | 1
+Rage of the Titans | 1
+Rage of Sparta | 1
+Gauntlet of Zeus | 1
+Sun Shield | 1
+Efreet | 1
+Light of Dawn | 1
+Typhon's Bane | 1
+Atlas Quake | 1
+Cronos' Rage | 1
+Thera's Bane | 1
+Eye of Atlantis | 1
+Scourge of Erinys | 1
+Horn of Boreas | 1
+
+## ps-0012 | easy | Name a franchise owned by Sony Interactive Entertainment
+notes: First-party IP owned by Sony as of 2025 (Crash and Spyro do not count; Marvel's Spider-Man is licensed)
+God of War | 20
+Uncharted | 15
+The Last of Us | TLOU | 15
+Gran Turismo | GT | 10
+Ratchet & Clank | 10
+Horizon | 8
+Ghost of Tsushima | Ghost of Yotei | 6
+LittleBigPlanet | LBP | 5
+Killzone | 5
+Jak and Daxter | 5
+Infamous | 4
+Resistance | 4
+Sly Cooper | 4
+Twisted Metal | 4
+Astro Bot | 4
+Bloodborne | 4
+Days Gone | 3
+Ape Escape | 3
+Until Dawn | 2
+MotorStorm | 2
+SOCOM | 2
+Syphon Filter | 2
+Demon's Souls | 2
+Returnal | 2
+Shadow of the Colossus | 2
+Wipeout | 2
+MediEvil | 2
+PaRappa the Rapper | Parappa | 2
+Helldivers | 2
+Destiny | 2
+MLB The Show | 2
+Ico | 1
+The Last Guardian | 1
+Gravity Rush | 1
+Knack | 1
+Patapon | 1
+LocoRoco | 1
+Everybody's Golf | Hot Shots Golf | 1
+Jumping Flash! | 1
+The Legend of Dragoon | 1
+Fat Princess | 1
+Dreams | 1
+Tearaway | 1
+Siren | 1
+Buzz! | 1
+SingStar | 1
+
+## ps-0013 | hard | Name a homeworld or level from Spyro the Dragon (1998)
+notes: The original PS1 game (also in Reignited Trilogy); boss levels and flight levels count
+Artisans | 6
+Stone Hill | 5
+Peace Keepers | 4
+Magic Crafters | 4
+Gnasty's World | 4
+Town Square | 4
+Toasty | 4
+Beast Makers | 3
+Dream Weavers | 3
+Dark Hollow | 3
+Dry Canyon | 3
+Doctor Shemp | 3
+Tree Tops | 3
+Sunny Flight | 2
+Cliff Town | 2
+Ice Cavern | 2
+Night Flight | 2
+Alpine Ridge | 2
+High Caves | 2
+Wizard Peak | 2
+Blowhard | 2
+Terrace Village | 2
+Misty Bog | 2
+Metalhead | 2
+Haunted Towers | 2
+Gnorc Cove | 2
+Twilight Harbor | 2
+Gnasty Gnorc | 2
+Gnasty's Loot | 2
+Crystal Flight | 1
+Wild Flight | 1
+Dark Passage | 1
+Lofty Castle | 1
+Jacques | 1
+Icy Flight | 1
+
+## ps-0014 | medium | Name a character from the Infamous series
+notes: Any Infamous game or standalone expansion released before 2026
+Cole MacGrath | Cole | 20
+Delsin Rowe | Delsin | 15
+Zeke Dunbar | Zeke | 10
+Fetch | Abigail Walker | 8
+Kessler | 6
+Eugene Sims | Eugene | 5
+Trish Dailey | Trish | 5
+Brooke Augustine | Augustine | 5
+Nix | 4
+Lucy Kuo | Kuo | 4
+Reggie Rowe | Reggie | 4
+Moya | 3
+Sasha | 3
+Alden Tate | Alden | 3
+John White | 3
+Joseph Bertrand | Bertrand | 3
+Hank Daughtry | Hank | 2
+Brent Walker | Brent | 1
+Laroche | 1
+
+## ps-0015 | easy | Name a character from the Crash Bandicoot series
+notes: Any Crash Bandicoot game released before 2026
+Crash Bandicoot | Crash | 25
+Dr. Neo Cortex | Cortex; Neo Cortex | 15
+Coco Bandicoot | Coco | 12
+Aku Aku | 12
+Uka Uka | 6
+Dr. N. Gin | N. Gin | 5
+Tiny Tiger | Tiny | 5
+Dingodile | 5
+N. Tropy | Dr. N. Tropy; Nefarious Tropy | 4
+Crunch Bandicoot | Crunch | 4
+Tawna | Tawna Bandicoot | 3
+Ripper Roo | 3
+Nitros Oxide | Oxide | 3
+Polar | 2
+Pura | 2
+Nina Cortex | 2
+Dr. Nitrus Brio | N. Brio; Nitrus Brio | 2
+Koala Kong | 2
+Pinstripe | Pinstripe Potoroo | 2
+Papu Papu | 2
+Fake Crash | 2
+Komodo Joe | 1
+Komodo Moe | 1
+Penta Penguin | 1
+Emperor Velo | Velo | 1
+Baby T | 1
+Rilla Roo | 1
+Chick Gizzard Lava | 1
+Stew | 1
+Dr. N. Trance | N. Trance | 1
+Lani-Loli | 1
+Akano | 1
+Kupuna-Wa | 1
+Ika-Ika | 1
+
+## ps-0016 | medium | Name a character from Heavy Rain
+notes: Characters from the 2010 Quantic Dream game
+Ethan Mars | Ethan | 20
+Scott Shelby | Shelby; Origami Killer | 15
+Madison Paige | Madison | 12
+Norman Jayden | Jayden | 12
+Shaun Mars | Shaun | 8
+Lauren Winter | Lauren | 6
+Jason Mars | Jason | 5
+Carter Blake | Blake | 5
+Grace Mars | Grace | 3
+Gordi Kramer | Gordi | 3
+Captain Perry | Leighton Perry | 2
+Charles Kramer | 2
+Ann Sheppard | 2
+Mad Jack | 2
+Paco Mendes | Paco | 2
+Nathaniel Williams | Nathaniel | 2
+Manfred | 2
+John Sheppard | 1
+Susan Bowles | 1
+Hassan | 1
+
+## ps-0017 | hard | Name a colossus from Shadow of the Colossus
+notes: The 16 colossi, by the names used in the official guides
+Phalanx | 6
+Malus | 5
+Valus | 5
+Argus | 4
+Avion | 4
+Gaius | 4
+Quadratus | 3
+Hydrus | 3
+Kuromori | 3
+Celosia | 3
+Dirge | 3
+Pelagia | 3
+Barba | 3
+Phaedra | 3
+Basaran | 3
+Cenobia | 3
+
+## ps-0018 | easy | Name a game in the Metal Gear series
+notes: Released before 2026; spin-offs, handheld and remakes count
+Metal Gear Solid | MGS; MGS1 | 20
+Metal Gear Solid 3: Snake Eater | MGS3; Snake Eater | 15
+Metal Gear Solid 2: Sons of Liberty | MGS2; Sons of Liberty | 14
+Metal Gear Solid V: The Phantom Pain | MGSV; MGS5; Phantom Pain | 14
+Metal Gear Solid 4: Guns of the Patriots | MGS4; Guns of the Patriots | 12
+Metal Gear Rising: Revengeance | Revengeance; MGR | 8
+Metal Gear Solid V: Ground Zeroes | Ground Zeroes | 6
+Metal Gear Solid: Peace Walker | Peace Walker | 6
+Metal Gear Solid Delta: Snake Eater | MGS Delta | 6
+Metal Gear (1987) | Metal Gear; Metal Gear 1 | 5
+Metal Gear 2: Solid Snake | Metal Gear 2 | 3
+Metal Gear Solid: Portable Ops | Portable Ops | 3
+Metal Gear Solid: The Twin Snakes | Twin Snakes | 3
+Snake's Revenge | 2
+Metal Gear Survive | 2
+Metal Gear Acid | 2
+Metal Gear Acid 2 | 1
+Metal Gear Solid: Ghost Babel | Ghost Babel | 1
+Metal Gear Solid Mobile | 1
+Metal Gear Solid Touch | 1
+
+## ps-0019 | medium | Name a Sony-published game from the PS3 library
+notes: Games Sony published on PS3 in at least one region (originals, not remasters)
+The Last of Us (2013) | The Last of Us; TLOU | 15
+Uncharted 2: Among Thieves | Uncharted 2; Among Thieves | 15
+God of War III | 12
+Uncharted: Drake's Fortune | Uncharted 1; Drake's Fortune | 10
+Uncharted 3: Drake's Deception | Uncharted 3; Drake's Deception | 10
+LittleBigPlanet | LBP | 6
+Gran Turismo 5 | GT5 | 6
+Heavy Rain | 6
+Killzone 2 | 5
+Resistance: Fall of Man | Fall of Man | 5
+Infamous | 5
+Journey | 5
+God of War: Ascension | Ascension | 4
+Killzone 3 | 4
+Infamous 2 | 4
+LittleBigPlanet 2 | LBP2 | 4
+Gran Turismo 6 | GT6 | 4
+Ratchet & Clank Future: Tools of Destruction | Tools of Destruction | 4
+Ratchet & Clank Future: A Crack in Time | A Crack in Time | 4
+Resistance 2 | 3
+Beyond: Two Souls | 3
+MotorStorm | 3
+Heavenly Sword | 3
+PlayStation All-Stars Battle Royale | PlayStation All-Stars | 3
+Demon's Souls (2009) | Demon's Souls | 3
+Resistance 3 | 2
+LittleBigPlanet Karting | 2
+Ratchet & Clank Future: Quest for Booty | Quest for Booty | 2
+Ratchet & Clank: Into the Nexus | Into the Nexus | 2
+Flower | 2
+Warhawk | 2
+ModNation Racers | 2
+Sly Cooper: Thieves in Time | Thieves in Time | 2
+Infamous: Festival of Blood | Festival of Blood | 1
+Ratchet & Clank: All 4 One | All 4 One | 1
+flOw | 1
+MotorStorm: Pacific Rift | Pacific Rift | 1
+MotorStorm: Apocalypse | 1
+Starhawk | 1
+Twisted Metal (2012) | 1
+Puppeteer | 1
+Lair | 1
+Folklore | 1
+Tokyo Jungle | 1
+The Unfinished Swan | 1
+Rain | 1
+SOCOM 4 | 1
+Sorcery | 1
+
+## ps-0020 | easy | Name a character from the Ratchet & Clank series
+notes: Any Ratchet & Clank game released before 2026 (not the film)
+Ratchet | 25
+Clank | 22
+Captain Qwark | Qwark | 15
+Dr. Nefarious | Nefarious | 12
+Rivet | 10
+Chairman Drek | Drek | 5
+Emperor Tachyon | Tachyon | 4
+Kit | 4
+Lawrence | 4
+Talwyn Apogee | Talwyn | 4
+Sasha Phyronix | Sasha | 3
+Alister Azimuth | Azimuth | 3
+Mr. Zurkon | Zurkon | 3
+Skidd McMarx | Skidd | 2
+Big Al | 2
+Helga | 2
+Angela Cross | Angela | 2
+Cronk | 2
+Zephyr | 2
+Vendra Prog | 2
+Orvus | 2
+Gleeman Vox | Vox | 2
+Rusty Pete | 2
+The Plumber | 2
+Neftin Prog | 1
+Sigmund | 1
+Max Apogee | 1
+Courtney Gears | 1
+Victor Von Ion | 1
+Captain Slag | Slag | 1
+Darla Gratch | 1
+Klunk | 1
+Abercrombie Fizzwidget | Fizzwidget | 1
+Emperor Nefarious | 1
+
+## ps-0021 | medium | Name a PS1 game published by Sony Computer Entertainment
+notes: Sony published it in at least one region (Psygnosis-label releases don't count)
+Crash Bandicoot (1996) | Crash Bandicoot; Crash 1 | 12
+Crash Bandicoot 2: Cortex Strikes Back | Crash 2; Cortex Strikes Back | 8
+Crash Bandicoot: Warped | Crash 3; Warped | 8
+Crash Team Racing | CTR | 8
+Spyro the Dragon | Spyro | 8
+Gran Turismo (1997) | Gran Turismo; GT1 | 8
+Gran Turismo 2 | GT2 | 6
+Final Fantasy VII | FF7 | 6
+Spyro 2: Ripto's Rage! | Ripto's Rage; Spyro 2 | 5
+Spyro: Year of the Dragon | Year of the Dragon; Spyro 3 | 5
+Ape Escape | 5
+MediEvil | 5
+PaRappa the Rapper | Parappa | 4
+Twisted Metal | 4
+Syphon Filter | 4
+The Legend of Dragoon | 4
+Jumping Flash! | 3
+Twisted Metal 2 | 3
+Wild Arms | 3
+Crash Bash | 2
+MediEvil 2 | 2
+Um Jammer Lammy | 2
+Syphon Filter 2 | 2
+Cool Boarders | 2
+Everybody's Golf | Hot Shots Golf | 2
+Jumping Flash! 2 | 1
+Twisted Metal III | 1
+Twisted Metal 4 | 1
+Syphon Filter 3 | 1
+Wild Arms 2 | 1
+Intelligent Qube | I.Q.; Kurushi | 1
+Vib-Ribbon | 1
+Legend of Legaia | 1
+Jet Moto | 1
+Rally Cross | 1
+Arc the Lad | 1
+NFL GameDay | 1
+
+## ps-0022 | hard | Name a planet visited in the Ratchet & Clank series
+notes: Planets (not cities or ships) from any Ratchet & Clank game released before 2026
+Veldin | 15
+Kerwan | 8
+Novalis | 6
+Aridia | 4
+Eudora | 3
+Rilgar | 3
+Batalia | 3
+Orxon | 3
+Pokitaru | 3
+Umbris | 2
+Gaspar | 2
+Hoven | 2
+Oltanis | 2
+Quartu | 2
+Kalebo III | 2
+Oozla | 2
+Endako | 2
+Barlow | 2
+Notak | 2
+Tabora | 2
+Aranos | 2
+Florana | 2
+Marcadia | 2
+Aquatos | 2
+Sargasso | 2
+Siberius | 1
+Dobbo | 1
+Joba | 1
+Todano | 1
+Boldan | 1
+Damosel | 1
+Grelbin | 1
+Yeedil | 1
+Smolg | 1
+Tyhrranosis | 1
+Daxx | 1
+Obani Gemini | 1
+Koros | 1
+Mylon | 1
+Cobalia | 1
+Fastoon | 1
+Ardolis | 1
+Jasindu | 1
+Rykan V | 1
+Viceron | 1
+Zordoom | 1
+Reepor | 1
+Torren IV | 1
+Savali | 1
+Blizar Prime | 1
+Cordelion | 1
+
+## ps-0023 | easy | Name a character from the Spyro the Dragon series
+notes: Any Spyro game released before 2026, including The Legend of Spyro trilogy
+Spyro | 25
+Sparx | 15
+Hunter | 10
+Ripto | 10
+Moneybags | 8
+Gnasty Gnorc | 8
+Elora | 6
+Cynder | 6
+Bianca | 5
+The Sorceress | 5
+Sheila | 4
+Sgt. James Byrd | Sgt. Byrd | 4
+Agent 9 | 4
+Bentley | 3
+Crush | 3
+Gulp | 3
+Zoe | 3
+Ignitus | 3
+Malefor | 3
+The Professor | 2
+Nestor | 2
+Red | 2
+Toasty | 2
+Doctor Shemp | 2
+Blowhard | 2
+Metalhead | 2
+Jacques | 2
+Buzz | 2
+Spike | 2
+Scorch | 2
+Volteer | 1
+Cyril | 1
+Terrador | 1
+
+## ps-0024 | hard | Name a character from the Sly Cooper series
+notes: Any Sly Cooper game released before 2026
+Sly Cooper | Sly | 25
+Bentley | 15
+Murray | 12
+Carmelita Fox | Carmelita | 10
+Clockwerk | 8
+Muggshot | 4
+Dimitri | 4
+Sir Raleigh | Raleigh | 3
+Mz. Ruby | 3
+The Panda King | 3
+The Contessa | 3
+Arpeggio | 3
+Neyla | 3
+Penelope | 3
+Rajan | 2
+Jean Bison | 2
+Dr. M | 2
+Octavio | 2
+Cyrille Le Paradox | Le Paradox | 2
+The Guru | 2
+General Tsao | Tsao | 1
+Captain LeFwee | LeFwee | 1
+Rioichi Cooper | Rioichi | 1
+Tennessee Kid Cooper | Tennessee Kid | 1
+Sir Galleth Cooper | Galleth | 1
+Bob Cooper | 1
+
+## ps-0025 | medium | Name a vehicle or driver from the Twisted Metal series
+notes: Any Twisted Metal game (not the TV series) released before 2026
+Sweet Tooth | Needles Kane | 25
+Calypso | 8
+Axel | 8
+Mr. Grimm | 6
+Outlaw | 5
+Roadkill | 5
+Spectre | 5
+Thumper | 4
+Hammerhead | 4
+Darkside | 4
+Warthog | 4
+Minion | 4
+Crimson Fury | 3
+Shadow | 3
+Yellow Jacket | 3
+Pit Viper | 2
+Mr. Slam | 2
+Brimstone | 2
+Twister | 2
+Junkyard Dog | 2
+Meat Wagon | 2
+Reaper | 2
+Talon | 2
+Dollface | 2
+Kamikaze | 1
+Grasshopper | 1
+Manslaughter | 1
+
+## ps-0026 | hard | Name a boss fought in a Greek-era God of War game
+notes: God of War (2005) through Ascension, including Chains of Olympus and Ghost of Sparta
+Ares | 15
+Zeus | 12
+Hydra | 8
+Poseidon | 6
+Hades | 6
+Colossus of Rhodes | 6
+Hercules | Heracles | 5
+Cronos | Kronos | 5
+Helios | 4
+Hermes | 4
+Theseus | 3
+Barbarian King | 3
+Perseus | 3
+Persephone | 3
+Sisters of Fate | 3
+Euryale | 2
+Kraken | 2
+Icarus | 2
+Hephaestus | 2
+Charon | 2
+Thanatos | 2
+Deimos | 2
+Gaia | 2
+Lahkesis | Lachesis | 1
+Atropos | 1
+Clotho | 1
+Scorpion | 1
+Persian King | 1
+Basilisk | 1
+Scylla | 1
+Callisto | 1
+Erinys | 1
+Megaera | 1
+Alecto | 1
+Tisiphone | 1
+Castor and Pollux | 1
+Pandora's Guardian | 1
+
+## ps-0027 | easy | Name a Rockstar-published game released on PS2
+notes: Games published by Rockstar Games on PlayStation 2
+Grand Theft Auto: San Andreas | San Andreas; GTA San Andreas | 20
+Grand Theft Auto: Vice City | Vice City; GTA Vice City | 18
+Grand Theft Auto III | GTA III | 15
+Bully | Canis Canem Edit | 8
+Manhunt | 6
+Red Dead Revolver | 5
+Grand Theft Auto: Liberty City Stories | Liberty City Stories | 4
+Grand Theft Auto: Vice City Stories | Vice City Stories | 4
+Max Payne | 4
+The Warriors | 4
+Manhunt 2 | 3
+Max Payne 2: The Fall of Max Payne | Max Payne 2 | 3
+Midnight Club: Street Racing | Midnight Club | 3
+Midnight Club 3: DUB Edition | Midnight Club 3 | 3
+Midnight Club II | 2
+Smuggler's Run | 2
+State of Emergency | 2
+Smuggler's Run 2: Hostile Territory | Smuggler's Run 2 | 1
+Oni | 1
+Surfing H3O | 1
+
+## ps-0028 | medium | Name a PlayStation 2 title released by Sony as publisher
+notes: Sony published it on PS2 in at least one region
+God of War (2005) | God of War | 12
+Ratchet & Clank (2002) | Ratchet & Clank | 10
+God of War II | 10
+Jak and Daxter: The Precursor Legacy | Jak and Daxter; Precursor Legacy | 10
+Shadow of the Colossus | 8
+Gran Turismo 3: A-Spec | GT3 | 8
+Jak II | 8
+Gran Turismo 4 | GT4 | 7
+Ratchet & Clank: Going Commando | Going Commando | 6
+Ratchet & Clank: Up Your Arsenal | Up Your Arsenal | 6
+Sly Cooper and the Thievius Raccoonus | Sly 1 | 6
+Jak 3 | 6
+Ico | 5
+Sly 2: Band of Thieves | Band of Thieves | 5
+Killzone | 5
+Sly 3: Honor Among Thieves | Honor Among Thieves | 4
+SOCOM: U.S. Navy SEALs | SOCOM | 4
+Twisted Metal: Black | 4
+Ratchet: Deadlocked | Deadlocked; Ratchet: Gladiator | 3
+Ape Escape 2 | 3
+The Getaway | 3
+Dark Cloud | 3
+SingStar | 3
+EyeToy: Play | 3
+Jak X: Combat Racing | Jak X | 2
+Ape Escape 3 | 2
+SOCOM II | 2
+Dark Cloud 2 | Dark Chronicle | 2
+Rogue Galaxy | 2
+War of the Monsters | 2
+ATV Offroad Fury | 2
+Buzz! | 2
+Primal | 1
+Siren | Forbidden Siren | 1
+Genji | 1
+Okage: Shadow King | Okage | 1
+Frequency | 1
+Amplitude | 1
+Wipeout Fusion | 1
+Syphon Filter: The Omega Strain | 1
+The Mark of Kri | 1
+Rise of the Kasai | 1
+Ghosthunter | 1
+Wild Arms 3 | 1
+
+## ps-0029 | hard | Name a character from The Legend of Dragoon
+notes: Characters from Sony's 1999 PS1 RPG
+Dart | Dart Feld | 20
+Shana | 10
+Lavitz | Lavitz Slambert | 8
+Rose | 8
+Albert | King Albert | 6
+Meru | 6
+Haschel | 5
+Kongol | 5
+Lloyd | 5
+Miranda | 4
+Emperor Doel | Doel | 3
+Zieg | Zieg Feld; Emperor Diaz | 3
+Melbu Frahma | 3
+Lenus | 2
+Greham | 2
+Fruegel | 2
+Faust | 2
+Kanzas | 2
+Regole | 1
+Feyrbrand | 1
+Damia | 1
+Syuveil | 1
+Belzac | 1
+Shirley | 1
+
+## ps-0030 | easy | Name a Sony first-party game released on PS4
+notes: Sony published it on PS4 in at least one region, released before 2026 (remasters count)
+God of War (2018) | God of War | 15
+Marvel's Spider-Man | Spider-Man | 12
+The Last of Us Part II | TLOU 2 | 12
+Uncharted 4: A Thief's End | Uncharted 4 | 12
+Horizon Zero Dawn | 12
+Ghost of Tsushima | 12
+Bloodborne | 10
+Days Gone | 6
+Detroit: Become Human | Detroit | 6
+Until Dawn | 5
+Death Stranding | 5
+Marvel's Spider-Man: Miles Morales | Miles Morales | 4
+Uncharted: The Lost Legacy | The Lost Legacy | 4
+The Last of Us Remastered | 3
+Ratchet & Clank (2016) | Ratchet & Clank | 4
+Infamous Second Son | Second Son | 4
+Infamous First Light | First Light | 1
+Killzone Shadow Fall | 3
+Gran Turismo Sport | GT Sport | 3
+The Last Guardian | 3
+Shadow of the Colossus (2018) | 2
+Knack | 2
+Knack II | 1
+Driveclub | 2
+Gravity Rush 2 | 1
+LittleBigPlanet 3 | 2
+Dreams | 2
+Concrete Genie | 1
+Astro Bot Rescue Mission | 1
+MediEvil (2019) | 1
+The Order: 1886 | 2
+Nioh | 2
+Nioh 2 | 1
+Marvel's Iron Man VR | 1
+Blood & Truth | 1
+Tearaway Unfolded | 1
+Everybody's Golf (2017) | 1
+Matterfall | 1
+Wipeout Omega Collection | 1
+Uncharted: The Nathan Drake Collection | Nathan Drake Collection | 2
+God of War III Remastered | 1
+Horizon Forbidden West | 3
+Gran Turismo 7 | 2
+
+## ps-0031 | medium | Name a boss from the Metal Gear Solid series
+notes: Boss fights in Metal Gear Solid 1–V, Peace Walker or Metal Gear Rising
+Psycho Mantis | 15
+The Boss | 12
+Revolver Ocelot | Ocelot | 10
+Sniper Wolf | 10
+Liquid Snake | 10
+The End | 10
+Vulcan Raven | 8
+Gray Fox | Cyborg Ninja | 8
+Metal Gear REX | REX | 8
+The Fury | 6
+Solidus Snake | Solidus | 6
+The Pain | 5
+The Fear | 5
+The Sorrow | 5
+Volgin | Colonel Volgin | 5
+Vamp | 5
+Fortune | 4
+Fatman | 4
+Metal Gear RAY | RAY | 4
+Liquid Ocelot | 4
+Sahelanthropus | 4
+Quiet | 4
+Senator Armstrong | Steven Armstrong; Armstrong | 4
+Olga Gurlukovich | Olga | 3
+Shagohod | 3
+Laughing Octopus | 3
+Raging Raven | 3
+Crying Wolf | 3
+Screaming Mantis | 3
+Jetstream Sam | 3
+Monsoon | 3
+Man on Fire | 2
+Skulls | 2
+Peace Walker | 2
+Mistral | 2
+Sundowner | 2
+Metal Gear Excelsus | Excelsus | 2
+Harrier | 1
+Chrysalis | 1
+Pupa | 1
+Cocoon | 1
+Hind D | 1
+Blade Wolf | 1
+
+## ps-0032 | hard | Name a PSP game that Sony published
+notes: Sony published it on PSP in at least one region
+God of War: Chains of Olympus | Chains of Olympus | 12
+God of War: Ghost of Sparta | Ghost of Sparta | 10
+Patapon | 8
+LocoRoco | 8
+Daxter | 6
+Ratchet & Clank: Size Matters | Size Matters | 5
+Gran Turismo (PSP) | 4
+Secret Agent Clank | 3
+Patapon 2 | 3
+LocoRoco 2 | 3
+Killzone: Liberation | 3
+Resistance: Retribution | 3
+SOCOM: Fireteam Bravo | Fireteam Bravo | 3
+Wipeout Pure | 3
+LittleBigPlanet (PSP) | 3
+MediEvil: Resurrection | 3
+Patapon 3 | 2
+Echochrome | 2
+MotorStorm: Arctic Edge | Arctic Edge | 2
+Syphon Filter: Dark Mirror | Dark Mirror | 2
+Syphon Filter: Logan's Shadow | Logan's Shadow | 2
+Wipeout Pulse | 2
+Jak and Daxter: The Lost Frontier | The Lost Frontier | 2
+Invizimals | 2
+Hot Shots Golf: Open Tee | Open Tee | 1
+Pursuit Force | 1
+Ape Escape: On the Loose | 1
+Ape Academy | 1
+
+## ps-0033 | hard | Name a level from Crash Bandicoot: Warped
+notes: Levels of the 1998 PS1 game (also in the N. Sane Trilogy), secret levels included
+Toad Village | 6
+Under Pressure | 5
+Bone Yard | 5
+Orient Express | 4
+Makin' Waves | 3
+Hang 'em High | 3
+Hog Ride | 3
+Tomb Time | 3
+Dino Might! | 3
+Gee Wiz | 2
+Midnight Run | 2
+Deep Trouble | 2
+High Time | 2
+Road Crash | 2
+Double Header | 2
+Sphynxinator | 2
+Byte Size | 2
+Tell No Tales | 2
+Future Frenzy | 2
+Tomb Wader | 2
+Gone Tomorrow | 2
+Orange Asphalt | 2
+Rings of Power | 2
+Hot Coco | 2
+Eggipus Rex | 2
+Flaming Passion | 1
+Mad Bombers | 1
+Bug Lite | 1
+Ski Crazed | 1
+Area 51? | 1
+Bye Bye Blimps | 1
+
+## ps-0034 | easy | Name a realm or location from God of War (2018) or Ragnarok
+notes: The Nine Realms and named locations in the two Norse-era games
+Midgard | 15
+Asgard | 12
+Helheim | 10
+Jotunheim | 10
+Alfheim | 8
+Muspelheim | 8
+Niflheim | 8
+Vanaheim | 8
+Svartalfheim | 8
+Valhalla | 5
+Lake of Nine | 5
+Tyr's Temple | 3
+Ironwood | Jarnvidr | 3
+The Wildwoods | 3
+The Mountain | 3
+Nidavellir | 2
+Realm Between Realms | Realm Between | 2
+River Pass | 2
+Thamur's Corpse | 2
+Sindri's House | 2
+The Crater | 1
+Aurvangar Wetlands | 1
+The Forbidden Sands | 1
+The Applecore | 1
+Foothills | 1
+
+## ps-0035 | medium | Name a game included on the PlayStation Classic mini console
+notes: The 20 games of the 2018 PlayStation Classic (western lineup)
+Final Fantasy VII | FF7 | 15
+Metal Gear Solid | MGS | 12
+Tekken 3 | 10
+Resident Evil Director's Cut | Resident Evil | 8
+Twisted Metal | 6
+Grand Theft Auto | GTA | 6
+Syphon Filter | 5
+Oddworld: Abe's Oddysee | Abe's Oddysee; Oddworld | 4
+Rayman | 4
+Jumping Flash! | 3
+Ridge Racer Type 4 | R4 | 3
+Destruction Derby | 3
+Wild Arms | 3
+Cool Boarders 2 | 2
+Battle Arena Toshinden | Toshinden | 2
+Intelligent Qube | I.Q. | 2
+Mr. Driller | 2
+Revelations: Persona | Persona | 2
+Super Puzzle Fighter II Turbo | Puzzle Fighter | 2
+Tom Clancy's Rainbow Six | Rainbow Six | 2
+
+## ps-0036 | hard | Name a PS Vita game published by Sony
+notes: Sony published it on PS Vita in at least one region
+Uncharted: Golden Abyss | Golden Abyss | 12
+Gravity Rush | 10
+Tearaway | 8
+Killzone: Mercenary | 7
+LittleBigPlanet PS Vita | LittleBigPlanet Vita | 6
+Wipeout 2048 | 4
+Soul Sacrifice | 4
+Freedom Wars | 4
+Resistance: Burning Skies | Burning Skies | 3
+PlayStation All-Stars Battle Royale | PlayStation All-Stars | 2
+Sly Cooper: Thieves in Time | Thieves in Time | 2
+Ratchet & Clank: Full Frontal Assault | Full Frontal Assault | 2
+MotorStorm RC | 2
+Little Deviants | 2
+Sound Shapes | 2
+Hot Shots Golf: World Invitational | Everybody's Golf 6 | 1
+Escape Plan | 1
+Unit 13 | 1
+Reality Fighters | 1
+Super Stardust Delta | 1
+Murasaki Baby | 1
+Hohokum | 1
+Uncharted: Fight for Fortune | Fight for Fortune | 1
+God of War Collection | 1
+Lemmings Touch | 1
+
+## ps-0037 | easy | Name a PS5 game published by Sony
+notes: Sony published it on PS5, released before 2026 (remakes and remasters count)
+God of War Ragnarok | Ragnarok | 15
+Marvel's Spider-Man 2 | Spider-Man 2 | 12
+Horizon Forbidden West | Forbidden West | 10
+Ratchet & Clank: Rift Apart | Rift Apart | 10
+Astro Bot | 10
+Demon's Souls (2020) | Demon's Souls | 8
+Ghost of Yotei | 8
+Helldivers 2 | 8
+Returnal | 7
+Marvel's Spider-Man: Miles Morales | Miles Morales | 6
+Gran Turismo 7 | GT7 | 6
+Death Stranding 2: On the Beach | Death Stranding 2 | 6
+Astro's Playroom | 5
+Sackboy: A Big Adventure | Sackboy | 5
+Stellar Blade | 5
+The Last of Us Part I | TLOU Part I | 4
+Rise of the Ronin | 2
+Concord | 2
+Horizon Call of the Mountain | 2
+The Last of Us Part II Remastered | 2
+Until Dawn (2024) | 1
+Firewall Ultra | 1
+Horizon Zero Dawn Remastered | 1
+Destruction AllStars | 1
+Lego Horizon Adventures | 1
+MLB The Show 25 | MLB The Show | 1
+
+## ps-0038 | hard | Name a location from the Jak and Daxter series
+notes: Places in The Precursor Legacy, Jak II, Jak 3 or Jak X
+Haven City | 10
+Sandover Village | Sandover | 8
+Spargus City | Spargus | 6
+Geyser Rock | 5
+Forbidden Jungle | 5
+Misty Island | 5
+Sentinel Beach | 4
+Fire Canyon | 4
+Boggy Swamp | 4
+Snowy Mountain | 4
+Kras City | 4
+Rock Village | 3
+Precursor Basin | 3
+Lost Precursor City | 3
+Mountain Pass | 3
+Volcanic Crater | 3
+Spider Cave | 3
+Lava Tube | 3
+Gol and Maia's Citadel | Citadel | 3
+Wasteland | 3
+Dead Town | 2
+Mar's Tomb | 2
+Haven Forest | 2
+Strip Mine | 2
+Drill Platform | 2
+Mountain Temple | 2
+Monk Temple | 2
+Pumping Station | 2
+Fortress | 2
+The Dig | 1
+
+## ps-0039 | medium | Name a location visited in The Last of Us Part I or Part II
+notes: Cities and named places from the games (not the TV series)
+Boston | 15
+Jackson | 15
+Seattle | 15
+Pittsburgh | 10
+Salt Lake City | 8
+Santa Barbara | 8
+Lincoln | Bill's Town | 5
+Austin | 4
+University of Eastern Colorado | UEC | 4
+Tommy's Dam | Hydroelectric Dam | 4
+Seattle Aquarium | Aquarium | 4
+St. Mary's Hospital | 3
+Silver Lake | 3
+Hillcrest | 3
+Capitol Hill | 3
+Lakeside Resort | 3
+Catalina Island | 2
+WLF Stadium | Stadium | 2
+
+## ps-0040 | easy | Name a character from the Metal Gear Solid series
+notes: Any Metal Gear Solid game released before 2026
+Solid Snake | Snake | 25
+Big Boss | Naked Snake | 15
+Revolver Ocelot | Ocelot | 12
+Raiden | 12
+Otacon | Hal Emmerich | 10
+Liquid Snake | 10
+Psycho Mantis | 8
+The Boss | 8
+Meryl Silverburgh | Meryl | 6
+Gray Fox | Cyborg Ninja; Frank Jaeger | 6
+Venom Snake | Punished Snake | 6
+Sniper Wolf | 5
+EVA | 5
+Roy Campbell | Colonel Campbell | 5
+Kazuhira Miller | Kaz; Master Miller | 5
+Quiet | 5
+Mei Ling | 4
+Solidus Snake | Solidus | 4
+Naomi Hunter | 3
+Vulcan Raven | 3
+Skull Face | 3
+Volgin | Colonel Volgin | 3
+The End | 3
+Vamp | 3
+Major Zero | Zero | 3
+Decoy Octopus | 2
+Huey Emmerich | Huey | 2
+Paz Ortega Andrade | Paz | 2
+The Sorrow | 2
+The Fury | 2
+The Pain | 2
+The Fear | 2
+Fortune | 2
+Olga Gurlukovich | Olga | 2
+Rose | Rosemary | 2
+Sunny | 2
+Liquid Ocelot | 2
+Johnny Sasaki | Akiba | 2
+Emma Emmerich | 1
+Drebin | 1
+Fatman | 1
+Nastasha Romanenko | 1
+Sigint | 1
+Para-Medic | 1
+Eli | 1
+Chico | 1
+Sergei Gurlukovich | 1
+Granin | 1
+Sokolov | 1
+
+## ps-0041 | medium | Name a PS2 game published by Konami
+notes: Konami-published PS2 releases; series with yearly entries (PES, DDR) count once
+Metal Gear Solid 2: Sons of Liberty | MGS2; Sons of Liberty | 15
+Metal Gear Solid 3: Snake Eater | MGS3; Snake Eater | 15
+Silent Hill 2 | SH2 | 15
+Silent Hill 3 | SH3 | 8
+Pro Evolution Soccer | PES; Winning Eleven | 6
+Silent Hill 4: The Room | Silent Hill 4; The Room | 5
+Zone of the Enders | ZOE | 5
+Dance Dance Revolution | DDR | 4
+Zone of the Enders: The 2nd Runner | The 2nd Runner | 3
+Suikoden III | 3
+Castlevania: Lament of Innocence | Lament of Innocence | 3
+Silent Hill Origins | 2
+Silent Hill: Shattered Memories | Shattered Memories | 2
+Suikoden IV | 2
+Suikoden V | 2
+Castlevania: Curse of Darkness | Curse of Darkness | 2
+Gradius V | 2
+Contra: Shattered Soldier | Shattered Soldier | 2
+Karaoke Revolution | 2
+Yu-Gi-Oh! The Duelists of the Roses | Duelists of the Roses | 2
+Teenage Mutant Ninja Turtles (2003) | TMNT | 2
+Suikoden Tactics | 1
+Neo Contra | 1
+Frogger: The Great Quest | 1
+Rumble Roses | 1
+Shadow of Memories | Shadow of Destiny | 1
+Ring of Red | 1
+Silent Scope | 1
+
+## ps-0042 | easy | Name a boss from any Crash Bandicoot game
+notes: Boss fights from Crash games released before 2026 (including racing and spin-offs)
+Dr. Neo Cortex | Cortex; Neo Cortex | 20
+Ripper Roo | 10
+Tiny Tiger | Tiny | 10
+Papu Papu | 8
+Dr. N. Gin | N. Gin | 8
+Koala Kong | 6
+Pinstripe | Pinstripe Potoroo | 6
+Dingodile | 6
+N. Tropy | Dr. N. Tropy; Nefarious Tropy | 6
+Nitros Oxide | Oxide | 6
+Dr. Nitrus Brio | N. Brio; Nitrus Brio | 5
+Komodo Brothers | Komodo Joe; Komodo Moe | 5
+Uka Uka | 4
+Crunch Bandicoot | Crunch | 2
+Rok-Ko | 1
+Wa-Wa | 1
+Py-Ro | 1
+Lo-Lo | 1
+Evil Twins | Victor and Moritz | 1
+Mecha-Bandicoot | 1
+Emperor Velo | Velo | 1
+Dr. N. Trance | N. Trance | 1
+
+## ps-0043 | medium | Name an enemy type from God of War (2018) or Ragnarok
+notes: Regular enemy types and families (not named bosses)
+Draugr | 20
+Troll | 10
+Valkyrie | 10
+Revenant | 8
+Dark Elf | 8
+Nightmare | 6
+Wulver | 6
+Ogre | 5
+Traveler | 5
+Light Elf | 4
+Hel-Walker | 4
+Dreki | 4
+Ancient | Stone Ancient | 4
+Berserker | 4
+Wretch | 3
+Einherjar | 3
+Soul Eater | 3
+Tatzelwurm | 2
+Grim | 2
+Lindwyrm | 2
+Raider | 2
+Hel-Reaver | 2
+Wolf | 2
+
+## ps-0044 | hard | Name a character from PaRappa the Rapper or Um Jammer Lammy
+notes: Characters from the PS1 games or PaRappa the Rapper 2
+PaRappa | Parappa the Rapper | 25
+Sunny Funny | 10
+Chop Chop Master Onion | Master Onion | 10
+PJ Berri | 10
+Katy Kat | 8
+Lammy | 8
+Instructor Mooselini | Mooselini | 6
+Prince Fleaswallow | 5
+Cheap Cheap | Cheap Cheap the Cooking Chicken | 5
+Rammy | 3
+Joe Chin | 3
+Guru Ant | 3
+Hairdresser Octopus | 2
+MC King Kong Mushi | 2
+Teriyaki Yoko | 2
+Boxy Boy | 1
+
+## ps-0045 | medium | Name a boss from the Spyro the Dragon series
+notes: Boss fights from any Spyro game released before 2026 (not Skylanders)
+Gnasty Gnorc | 15
+Ripto | 15
+The Sorceress | 10
+Toasty | 6
+Crush | 5
+Gulp | 5
+Doctor Shemp | 4
+Metalhead | 4
+Cynder | 4
+Malefor | 4
+Blowhard | 3
+Jacques | 3
+Buzz | 3
+Spike | 3
+Scorch | 3
+Red | 3
+Gaul | 2
+Ineptune | 1
+
+## ps-0046 | medium | Name a PS2 game published by Capcom
+notes: Capcom-published PS2 releases, including ports
+Resident Evil 4 | RE4 | 12
+Devil May Cry | DMC | 12
+Devil May Cry 3 | DMC3 | 10
+Okami | 10
+Onimusha: Warlords | Onimusha | 8
+Devil May Cry 2 | DMC2 | 5
+Resident Evil Code: Veronica X | Code Veronica | 5
+Onimusha 2: Samurai's Destiny | Onimusha 2 | 4
+Resident Evil Outbreak | Outbreak | 4
+Onimusha 3: Demon Siege | Onimusha 3 | 3
+Viewtiful Joe | 3
+Mega Man X7 | 3
+God Hand | 3
+Capcom vs. SNK 2 | 3
+Monster Hunter (2004) | Monster Hunter | 3
+Onimusha: Dawn of Dreams | Dawn of Dreams | 2
+Resident Evil: Dead Aim | Dead Aim | 2
+Viewtiful Joe 2 | 2
+Mega Man X8 | 2
+Breath of Fire: Dragon Quarter | Dragon Quarter | 2
+Shadow of Rome | 2
+Haunting Ground | 2
+Maximo: Ghosts to Glory | Maximo | 2
+Marvel vs. Capcom 2 | MvC2 | 2
+Resident Evil Outbreak File #2 | Outbreak File 2 | 1
+Mega Man X: Command Mission | Command Mission | 1
+Mega Man Anniversary Collection | 1
+Street Fighter Alpha Anthology | 1
+Street Fighter Anniversary Collection | 1
+Chaos Legion | 1
+Maximo vs. Army of Zin | 1
+Auto Modellista | 1
+Clock Tower 3 | 1
+Under the Skin | 1
+Sengoku Basara | Devil Kings | 1
+Gregory Horror Show | 1
+
+## ps-0047 | easy | Name a weapon from The Last of Us Part I or Part II
+notes: Firearms, melee weapons and throwables usable by the player
+Bow | 15
+Revolver | 12
+Shotgun | Pump Shotgun | 12
+Molotov | Molotov Cocktail | 12
+9mm Pistol | Pistol | 10
+Hunting Rifle | 10
+Flamethrower | 10
+Shiv | 10
+Nail Bomb | 6
+Smoke Bomb | 6
+Trap Mine | 5
+Machete | 5
+Baseball Bat | Bat | 5
+Brick | 5
+Pipe | 4
+Bottle | 4
+El Diablo | 4
+Shorty | 4
+Crossbow | 4
+Switchblade | 4
+Burst Rifle | 3
+Semi-Auto Rifle | 3
+Silenced SMG | SMG | 3
+Hatchet | 3
+Military Pistol | 2
+Hammer | 2
+2x4 | Board | 2
+Pipe Bomb | 2
+Stun Bomb | 2
+
+## ps-0048 | medium | Name a Marvel game released on PS2
+notes: Games based on Marvel Comics characters, released on PlayStation 2
+Spider-Man 2 | 12
+Spider-Man (2002) | Spider-Man | 10
+Ultimate Spider-Man | 8
+Marvel Ultimate Alliance | 8
+X-Men Legends | 6
+X-Men Legends II: Rise of Apocalypse | X-Men Legends II | 5
+The Incredible Hulk: Ultimate Destruction | Ultimate Destruction | 5
+Spider-Man 3 | 4
+X2: Wolverine's Revenge | Wolverine's Revenge | 3
+X-Men Origins: Wolverine | 3
+Marvel vs. Capcom 2 | MvC2 | 3
+The Punisher | 3
+Fantastic Four | 3
+Marvel Nemesis: Rise of the Imperfects | Marvel Nemesis | 2
+Spider-Man: Friend or Foe | Friend or Foe | 2
+Spider-Man: Web of Shadows | Web of Shadows | 2
+Marvel Ultimate Alliance 2 | 2
+X-Men: Next Dimension | 2
+X-Men: The Official Game | 2
+Hulk (2003) | Hulk | 2
+The Incredible Hulk (2008) | 1
+Fantastic Four: Rise of the Silver Surfer | 1
+Ghost Rider | 2
+Iron Man (2008) | Iron Man | 2
+Blade II | 1
+
+## ps-0049 | medium | Name a Squaresoft game released on PS1
+notes: Developed or published by Square on the original PlayStation (1996–2003)
+Final Fantasy VII | FF7 | 20
+Final Fantasy VIII | FF8 | 12
+Final Fantasy IX | FF9 | 10
+Final Fantasy Tactics | FFT | 8
+Chrono Cross | 8
+Xenogears | 6
+Parasite Eve | 6
+Vagrant Story | 5
+Parasite Eve II | 3
+Brave Fencer Musashi | 3
+Bushido Blade | 3
+Legend of Mana | 3
+Ehrgeiz | 2
+Einhander | 2
+Front Mission 3 | 2
+SaGa Frontier | 2
+Chocobo Racing | 2
+Bushido Blade 2 | 1
+SaGa Frontier 2 | 1
+Threads of Fate | Dewprism | 1
+Chocobo's Dungeon 2 | 1
+Tobal No. 1 | 1
+Tobal 2 | 1
+Final Fantasy Anthology | 1
+Final Fantasy Chronicles | 1
+Racing Lagoon | 1
+
+## ps-0050 | medium | Name a Namco game released on PS1 or PS2
+notes: Namco-developed or Namco-published PS1 and PS2 games
+Tekken 3 | 10
+Tekken | 12
+Katamari Damacy | 8
+Tekken 2 | 6
+Tekken Tag Tournament | 5
+Tekken 5 | 5
+Soulcalibur II | 5
+Ridge Racer | 5
+Tekken 4 | 4
+Ace Combat 04: Shattered Skies | Ace Combat 04 | 4
+Klonoa: Door to Phantomile | Klonoa | 4
+Time Crisis | 4
+Soulcalibur III | 3
+Soul Blade | Soul Edge | 3
+Ridge Racer Type 4 | R4 | 3
+Ace Combat 5: The Unsung War | Ace Combat 5 | 3
+We Love Katamari | 3
+Pac-Man World | 3
+Xenosaga Episode I | Xenosaga | 3
+Ridge Racer V | 2
+Ace Combat 2 | 2
+Ace Combat Zero: The Belkan War | Ace Combat Zero | 2
+Klonoa 2: Lunatea's Veil | Klonoa 2 | 2
+Time Crisis II | 2
+Point Blank | 2
+Tales of Destiny | 2
+Tales of the Abyss | 2
+Pac-Man World 2 | 2
+Namco Museum | 2
+Ridge Racer Revolution | 1
+Rage Racer | 1
+R: Racing Evolution | 1
+Ace Combat 3: Electrosphere | 1
+Air Combat | 1
+Tales of Eternia | 1
+Tales of Legendia | 1
+Xenosaga Episode II | 1
+Xenosaga Episode III | 1
+Mr. Driller | 1
+Kill.switch | 1
+Dragon Valor | 1
+Ms. Pac-Man Maze Madness | 1
+Smash Court Tennis | 1
+
+## ps-0051 | easy | Name a PlayStation console exclusive that was later ported to PC
+notes: Launched as a PlayStation console exclusive, then released on PC before 2026 (not simultaneous launches)
+God of War (2018) | God of War | 15
+Horizon Zero Dawn | 12
+Marvel's Spider-Man Remastered | Marvel's Spider-Man; Spider-Man | 10
+Ghost of Tsushima | 10
+Uncharted: Legacy of Thieves Collection | Uncharted 4; Legacy of Thieves | 8
+The Last of Us Part I | TLOU Part I | 8
+God of War Ragnarok | Ragnarok | 8
+Days Gone | 6
+Horizon Forbidden West | Forbidden West | 6
+Marvel's Spider-Man: Miles Morales | Miles Morales | 5
+Marvel's Spider-Man 2 | Spider-Man 2 | 5
+The Last of Us Part II Remastered | TLOU Part II | 5
+Ratchet & Clank: Rift Apart | Rift Apart | 5
+Death Stranding | 5
+Returnal | 4
+Detroit: Become Human | Detroit | 4
+Stellar Blade | 4
+Sackboy: A Big Adventure | Sackboy | 3
+Heavy Rain | 3
+Until Dawn (2024) | Until Dawn | 3
+Beyond: Two Souls | 2
+Journey | 2
+Final Fantasy VII Remake | FF7 Remake | 2
+Final Fantasy XVI | FF16 | 2
+Persona 5 Royal | Persona 5 | 2
+Kingdom Hearts | 2
+Yakuza 0 | 2
+Metal Gear Solid | MGS | 2
+Flower | 1
+Horizon Zero Dawn Remastered | 1
+Rise of the Ronin | 1
+
+## ps-0052 | medium | Name a fighter in PlayStation All-Stars Battle Royale
+notes: The full 2012 roster including DLC characters
+Kratos | 15
+Nathan Drake | Drake; Nate | 12
+Sly Cooper | Sly | 8
+Ratchet & Clank | Ratchet; Clank | 8
+Jak and Daxter | Jak; Daxter | 8
+Sackboy | 8
+Sweet Tooth | Needles Kane | 6
+Cole MacGrath | Cole; Good Cole | 5
+Heihachi | Heihachi Mishima | 5
+Raiden | 5
+Dante | 5
+PaRappa | PaRappa the Rapper | 4
+Big Daddy | 4
+Fat Princess | 3
+Colonel Radec | Radec | 3
+Spike | 3
+Sir Daniel Fortesque | Sir Dan; Daniel Fortesque | 3
+Isaac Clarke | 3
+Zeus | 3
+Evil Cole | 2
+Toro Inoue | Toro | 2
+Nariko | 2
+Kat | 2
+Emmett Graves | 1
+
+## ps-0053 | hard | Name a homeworld or level from Spyro 2: Ripto's Rage!
+notes: Levels of the 1999 PS1 game (Gateway to Glimmer in Europe), including speedways and boss arenas
+Summer Forest | 6
+Autumn Plains | 5
+Winter Tundra | 5
+Glimmer | 5
+Idol Springs | 4
+Colossus | 4
+Hurricos | 4
+Crush's Dungeon | 4
+Aquaria Towers | 3
+Sunny Beach | 3
+Ocean Speedway | 3
+Skelos Badlands | 3
+Crystal Glacier | 3
+Breeze Harbor | 3
+Zephyr | 3
+Metro Speedway | 3
+Scorch | 3
+Shady Oasis | 3
+Magma Cone | 3
+Fracture Hills | 3
+Gulp's Overlook | 3
+Ripto's Arena | 3
+Icy Speedway | 2
+Mystic Marsh | 2
+Cloud Temples | 2
+Canyon Speedway | 2
+Robotica Farms | 2
+Metropolis | 2
+Dragon Shores | 2
+
+## ps-0054 | easy | Name a platformer released on the original PlayStation
+notes: 2D or 3D platform games released on PS1 (including multiplatform ones)
+Crash Bandicoot (1996) | Crash Bandicoot; Crash 1 | 12
+Spyro the Dragon | Spyro | 12
+Crash Bandicoot 2: Cortex Strikes Back | Crash 2; Cortex Strikes Back | 10
+Crash Bandicoot: Warped | Crash 3; Warped | 10
+Spyro 2: Ripto's Rage! | Ripto's Rage; Spyro 2 | 8
+Spyro: Year of the Dragon | Year of the Dragon; Spyro 3 | 8
+Ape Escape | 6
+MediEvil | 6
+Croc: Legend of the Gobbos | Croc | 5
+Rayman | 5
+Castlevania: Symphony of the Night | Symphony of the Night; SotN | 5
+Oddworld: Abe's Oddysee | Abe's Oddysee | 4
+Gex: Enter the Gecko | 3
+Tomba! | Tombi! | 3
+Klonoa: Door to Phantomile | Klonoa | 3
+Jumping Flash! | 3
+Toy Story 2: Buzz Lightyear to the Rescue | Toy Story 2 | 3
+MediEvil 2 | 2
+Croc 2 | 2
+Gex | 2
+Gex 3: Deep Cover Gecko | Gex 3 | 2
+Pandemonium! | 2
+Rayman 2: The Great Escape | Rayman 2 | 2
+Mega Man X4 | 2
+Oddworld: Abe's Exoddus | Abe's Exoddus | 2
+A Bug's Life | 2
+Tarzan | 2
+Pandemonium 2 | 1
+Tomba! 2: The Evil Swine Return | Tomba 2 | 1
+Jersey Devil | 1
+Rascal | 1
+Blasto | 1
+Mega Man 8 | 1
+Heart of Darkness | 1
+Bugs Bunny: Lost in Time | 1
+Hercules | 1
+Earthworm Jim 2 | 1
+Pitfall 3D: Beyond the Jungle | Pitfall 3D | 1
+Bubsy 3D | 1
+Glover | 1
+
+## ps-0055 | medium | Name a game in the Killzone, Resistance or Infamous series
+notes: Released before 2026; handheld entries and standalone expansions count
+Killzone 2 | 10
+Resistance: Fall of Man | Fall of Man | 10
+Infamous (2009) | Infamous | 10
+Infamous Second Son | Second Son | 10
+Killzone (2004) | Killzone | 8
+Infamous 2 | 8
+Killzone 3 | 6
+Killzone Shadow Fall | Shadow Fall | 6
+Resistance 2 | 6
+Resistance 3 | 5
+Infamous First Light | First Light | 4
+Killzone: Liberation | Liberation | 3
+Killzone: Mercenary | Mercenary | 3
+Infamous: Festival of Blood | Festival of Blood | 3
+Resistance: Retribution | Retribution | 2
+Resistance: Burning Skies | Burning Skies | 2
+
+## ps-0056 | easy | Name a rhythm or music game released on a PlayStation console
+notes: Any rhythm/music game released on a PlayStation console before 2026
+Guitar Hero | 15
+PaRappa the Rapper | Parappa | 12
+Rock Band | 10
+Beat Saber | 8
+Dance Dance Revolution | DDR | 8
+SingStar | 6
+Um Jammer Lammy | 5
+Hatsune Miku: Project DIVA | Project DIVA | 4
+Patapon | 4
+Frequency | 3
+Amplitude | 3
+Gitaroo Man | 3
+Bust a Groove | 3
+Vib-Ribbon | 3
+Rez | 3
+Space Channel 5 | 3
+Thumper | 3
+Taiko no Tatsujin | Taiko Drum Master | 3
+Karaoke Revolution | 2
+Beatmania | 2
+Sound Shapes | 2
+Fuser | 2
+DJ Hero | 2
+Persona 4: Dancing All Night | 2
+Crypt of the NecroDancer | 2
+Theatrhythm Final Bar Line | 1
+Lumines | 2
+Persona 5: Dancing in Starlight | 1
+
+## ps-0057 | medium | Name a location from the Greek-era God of War games
+notes: Places from God of War (2005) through Ascension
+Mount Olympus | Olympus | 12
+Athens | 10
+Sparta | 10
+Pandora's Temple | Temple of Pandora | 8
+The Underworld | 8
+Rhodes | 5
+Desert of Lost Souls | 4
+Island of Creation | 4
+Atlantis | 4
+Temple of the Fates | Palace of the Fates | 3
+Tartarus | 3
+The Labyrinth | 3
+Aegean Sea | 3
+Typhon's Lair | 2
+Hephaestus' Forge | 2
+Gardens of Olympus | Hera's Garden | 2
+Delphi | 2
+Delos | 2
+Elysium | Elysian Fields | 2
+Hyperion Gate | 1
+Steeds of Time | 1
+
+## ps-0058 | easy | Name an RPG released on the original PlayStation
+notes: Role-playing games (including tactics RPGs) released on PS1 in any region
+Final Fantasy VII | FF7 | 20
+Final Fantasy VIII | FF8 | 10
+Final Fantasy IX | FF9 | 10
+Final Fantasy Tactics | FFT | 6
+Chrono Cross | 6
+Xenogears | 5
+The Legend of Dragoon | 6
+Suikoden II | 4
+Suikoden | 3
+Vagrant Story | 4
+Parasite Eve | 4
+Wild Arms | 3
+Breath of Fire III | 3
+Breath of Fire IV | 2
+Valkyrie Profile | 3
+Star Ocean: The Second Story | 3
+Lunar: Silver Star Story Complete | Lunar | 3
+Legend of Mana | 3
+Legend of Legaia | 2
+Grandia | 2
+Persona 2 | 2
+Revelations: Persona | 2
+Dragon Warrior VII | Dragon Quest VII | 2
+Digimon World | 2
+Vandal Hearts | 2
+Alundra | 2
+Tales of Destiny | 2
+Wild Arms 2 | 2
+Parasite Eve II | 2
+Lunar 2: Eternal Blue Complete | Lunar 2 | 1
+Tales of Eternia | 1
+Thousand Arms | 1
+Jade Cocoon | 1
+SaGa Frontier | 1
+Azure Dreams | 1
+Koudelka | 1
+Tactics Ogre | 1
+Arc the Lad | 1
+Threads of Fate | 1
+Brave Fencer Musashi | 1
+
+## ps-0059 | medium | Name a game playable with PlayStation VR or PS VR2
+notes: Games with full VR support (or a VR mode) on Sony's VR headsets, released before 2026
+Beat Saber | 10
+Resident Evil 7: Biohazard | Resident Evil 7 | 8
+Astro Bot Rescue Mission | 6
+Horizon Call of the Mountain | 5
+Superhot VR | 4
+Moss | 4
+Blood & Truth | 4
+Batman: Arkham VR | 4
+Until Dawn: Rush of Blood | Rush of Blood | 4
+The Elder Scrolls V: Skyrim VR | Skyrim VR | 4
+Gran Turismo 7 | GT7 | 4
+Job Simulator | 3
+Farpoint | 3
+Marvel's Iron Man VR | Iron Man VR | 3
+Rec Room | 3
+Tetris Effect | 3
+No Man's Sky | 3
+Resident Evil Village | 3
+Firewall Zero Hour | 2
+Doom VFR | 2
+Rez Infinite | 2
+Star Wars: Squadrons | 2
+Gran Turismo Sport | GT Sport | 2
+Ace Combat 7: Skies Unknown | Ace Combat 7 | 2
+Thumper | 2
+Vacation Simulator | 2
+Pistol Whip | 2
+Resident Evil 4 (2023) | 2
+The Walking Dead: Saints & Sinners | Saints & Sinners | 2
+PlayStation VR Worlds | VR Worlds | 2
+Wipeout Omega Collection | 1
+Statik | 1
+The Inpatient | 1
+Borderlands 2 VR | 1
+Dreams | 1
+Hitman 3 | 1
+Synth Riders | 1
+Kayak VR: Mirage | 1
+The Playroom VR | 1
+Firewall Ultra | 1
+RIGS: Mechanized Combat League | RIGS | 1
+
+## ps-0060 | hard | Name a gun mod or Light/Dark Eco power from Jak II or Jak 3
+notes: Morph Gun modes and Dark/Light Jak powers from Jak II and Jak 3
+Scatter Gun | 8
+Blaster | 8
+Vulcan Fury | 6
+Peacemaker | 6
+Dark Bomb | 4
+Dark Blast | 4
+Wave Concussor | 3
+Plasmite RPG | 3
+Beam Reflexor | 3
+Gyro Burster | 3
+Arc Wielder | 3
+Needle Lazer | 3
+Mass Inverter | 3
+Super Nova | 3
+Dark Strike | 3
+Dark Invisibility | 3
+Light Regeneration | 3
+Light Flight | 3
+Flash Freeze | 3
+Light Shield | 3
+
+## ps-0061 | medium | Name a character from Ghost of Tsushima or Ghost of Yotei
+notes: Characters from the two Sucker Punch games (including Iki Island)
+Jin Sakai | Jin | 25
+Atsu | 12
+Lord Shimura | Shimura | 12
+Khotun Khan | 12
+Yuna | 10
+Taka | 6
+Sensei Ishikawa | Ishikawa | 6
+Lady Masako | Masako | 6
+Kenji | 5
+Lord Saito | Saito | 5
+Ryuzo | 4
+Tomoe | 3
+Norio | 3
+Jubei | 3
+Kazumasa Sakai | 2
+Yuriko | 2
+Ankhsar Khatun | The Eagle | 2
+The Snake | 1
+The Oni | 1
+The Kitsune | 1
+The Spider | 1
+The Dragon | 1
+
+## ps-0062 | easy | Name a platformer released on PS2
+notes: 2D or 3D platform games released on PlayStation 2 (including multiplatform ones)
+Jak and Daxter: The Precursor Legacy | Jak and Daxter; Precursor Legacy | 12
+Ratchet & Clank (2002) | Ratchet & Clank | 10
+Jak II | 8
+Sly Cooper and the Thievius Raccoonus | Sly Cooper; Sly 1 | 6
+Ratchet & Clank: Going Commando | Going Commando | 6
+Ratchet & Clank: Up Your Arsenal | Up Your Arsenal | 6
+Jak 3 | 6
+Sly 2: Band of Thieves | Band of Thieves | 5
+Sly 3: Honor Among Thieves | Honor Among Thieves | 4
+Ape Escape 2 | 4
+Crash Bandicoot: The Wrath of Cortex | Wrath of Cortex | 4
+Sonic Heroes | 4
+Prince of Persia: The Sands of Time | Sands of Time | 4
+SpongeBob SquarePants: Battle for Bikini Bottom | Battle for Bikini Bottom | 4
+Crash Twinsanity | Twinsanity | 3
+Psychonauts | 3
+Shadow the Hedgehog | 3
+Rayman 3: Hoodlum Havoc | Rayman 3 | 3
+Ape Escape 3 | 2
+Klonoa 2: Lunatea's Veil | Klonoa 2 | 2
+Spyro: Enter the Dragonfly | Enter the Dragonfly | 2
+Spyro: A Hero's Tail | A Hero's Tail | 2
+Tak and the Power of Juju | 2
+Maximo: Ghosts to Glory | Maximo | 2
+Ty the Tasmanian Tiger | 2
+Ratchet: Deadlocked | Deadlocked | 2
+Kya: Dark Lineage | 1
+Rayman Revolution | 1
+Haven: Call of the King | 1
+Vexx | 1
+Whiplash | 1
+Sonic Unleashed | 1
+
+## ps-0063 | medium | Name a character from Detroit: Become Human
+notes: Characters from the 2018 Quantic Dream game
+Connor | 20
+Kara | 15
+Markus | 15
+Hank Anderson | Hank | 12
+Alice | 8
+North | 5
+Simon | 4
+Josh | 4
+Luther | 4
+Todd Williams | Todd | 4
+Elijah Kamski | Kamski | 4
+Carl Manfred | Carl | 4
+Chloe | 4
+Amanda | 4
+Gavin Reed | Gavin | 4
+Captain Fowler | Fowler; Jeffrey Fowler | 3
+Daniel | 3
+Leo Manfred | Leo | 2
+Ralph | 2
+Rose Chapman | Rose | 2
+Zlatko | 2
+Lucy | 2
+Agent Perkins | Perkins | 2
+Chris Miller | Chris | 2
+Traci | 1
+Rupert | 1
+Jerry | 1
+
+## ps-0064 | hard | Name a level from MediEvil (1998)
+notes: Levels of the original PS1 game (also in the 2019 remake)
+The Graveyard | 6
+Dan's Crypt | 5
+Scarecrow Fields | 5
+Pumpkin Gorge | 5
+Cemetery Hill | 4
+The Hilltop Mausoleum | 4
+Sleeping Village | 4
+Pools of the Ancient Dead | 4
+The Ant Caves | 4
+Ghost Ship | 4
+Return to the Graveyard | 3
+Pumpkin Serpent | 3
+The Asylum Grounds | 3
+Inside the Asylum | 3
+Enchanted Earth | 3
+The Lake | 3
+Crystal Caves | 3
+Gallows Gauntlet | 3
+The Haunted Ruins | 3
+Zarok's Lair | 3
+The Entrance Hall | 2
+The Time Device | 2
+
+## ps-0065 | medium | Name a crate, collectible or power-up from the Crash trilogy
+notes: Items from Crash Bandicoot 1–3 (PS1 or N. Sane Trilogy)
+Wumpa Fruit | Wumpa | 20
+Aku Aku Mask | Aku Aku | 12
+TNT Crate | TNT | 12
+Nitro Crate | Nitro | 10
+Crystal | Power Crystal | 8
+Gem | Clear Gem | 8
+Checkpoint Crate | Checkpoint | 6
+Relic | Sapphire Relic; Gold Relic; Platinum Relic | 5
+Bounce Crate | 4
+Colored Gem | Red Gem; Blue Gem; Green Gem; Yellow Gem; Purple Gem | 3
+Iron Crate | Metal Crate | 3
+Extra Life Crate | Life Crate | 3
+Fruit Bazooka | Wumpa Bazooka | 3
+Double Jump | 3
+Arrow Crate | 2
+Question Mark Crate | 2
+Nitro Switch Crate | Switch Crate | 2
+Time Crate | 2
+Bonus Token | Tawna Token; Cortex Token; Brio Token | 2
+Super Belly Flop | 2
+Death Tornado Spin | 2
+Crash Dash | Speed Shoes | 2
+Slot Crate | 1
+
+## ps-0066 | easy | Name a playable character from a Sony-published platformer
+notes: Playable characters in platform games Sony published (Crash and Spyro PS1 games count)
+Crash Bandicoot | Crash | 20
+Spyro | 18
+Ratchet | 15
+Jak | 12
+Clank | 10
+Daxter | 10
+Sly Cooper | Sly | 10
+Sackboy | 10
+Astro | Astro Bot | 10
+Bentley | 5
+Murray | 5
+Spike | 5
+Sir Daniel Fortesque | Sir Dan | 5
+Rivet | 5
+Coco Bandicoot | Coco | 4
+Knack | 3
+Robbit | 2
+Kutaro | 2
+Hunter | 2
+Sheila | 2
+Sgt. James Byrd | Sgt. Byrd | 2
+Agent 9 | 2
+Sparx | 2
+Iota | 1
+Atoi | 1
+Carmelita Fox | Carmelita | 1
+
+## ps-0067 | medium | Name a boss from God of War (2018) or Ragnarok
+notes: Boss fights in the two Norse-era games, including optional Valkyries
+Baldur | The Stranger | 15
+Thor | 12
+Odin | 10
+Heimdall | 8
+Freya | 6
+Magni | 6
+Modi | 6
+Sigrun | Valkyrie Queen | 6
+Gna | 4
+Hrist and Mist | Hrist; Mist | 3
+Garm | 3
+Hraezlyr | 3
+Gunnr | 2
+Kara | 2
+Geirdriful | 2
+Eir | 2
+Rota | 2
+Olrun | 2
+Gondul | 2
+Hildr | 2
+Grendel of the Frost | 2
+Grendel of the Ember | 2
+Gullveig | 2
+Dreki | 2
+Troll | 2
+
+## ps-0068 | hard | Name a third-party game that was a PS3 console exclusive
+notes: Not published by Sony; on no other console at release (PC or later ports are fine)
+Metal Gear Solid 4: Guns of the Patriots | MGS4 | 15
+Ni no Kuni: Wrath of the White Witch | Ni no Kuni | 10
+Valkyria Chronicles | 8
+Yakuza 3 | 6
+Yakuza 4 | 4
+Yakuza 5 | 3
+Disgaea 3: Absence of Justice | Disgaea 3 | 3
+Disgaea 4: A Promise Unforgotten | Disgaea 4 | 2
+3D Dot Game Heroes | 2
+Ninja Gaiden Sigma | 3
+Ninja Gaiden Sigma 2 | 2
+Atelier Rorona | 2
+Atelier Totori | 1
+Atelier Meruru | 1
+Hyperdimension Neptunia | 2
+Tales of Xillia | 3
+Tales of Xillia 2 | 2
+Tales of Graces f | 2
+Drakengard 3 | 2
+Yakuza: Dead Souls | 1
+Ar tonelico Qoga | 1
+
+## ps-0069 | medium | Name a stratagem from Helldivers 2
+notes: Stratagems available as of 2025 (names with or without the Orbital/Eagle prefix)
+Eagle 500kg Bomb | 500kg Bomb | 10
+Reinforce | 8
+Resupply | 8
+Orbital Precision Strike | 6
+Orbital Laser | 6
+Eagle Airstrike | 6
+Railgun | 6
+Recoilless Rifle | 6
+Expendable Anti-Tank | EAT | 6
+Autocannon | 6
+Orbital 380mm HE Barrage | 380mm Barrage | 5
+Quasar Cannon | 5
+Hellbomb | 4
+Orbital Railcannon Strike | Railcannon Strike | 4
+Eagle Cluster Bomb | 4
+Spear | 4
+Grenade Launcher | 4
+Flamethrower | 4
+Jump Pack | 4
+Shield Generator Pack | Shield Pack | 4
+SOS Beacon | 3
+Orbital 120mm HE Barrage | 120mm Barrage | 3
+Orbital Gatling Barrage | 3
+Orbital Gas Strike | 3
+Orbital EMS Strike | 3
+Eagle Napalm Airstrike | 3
+Eagle Strafing Run | 3
+Eagle 110mm Rocket Pods | 3
+Machine Gun | 3
+Stalwart | 3
+Heavy Machine Gun | 3
+Anti-Materiel Rifle | 3
+Arc Thrower | 3
+Laser Cannon | 3
+Supply Pack | 3
+Guard Dog | 3
+Guard Dog Rover | Rover | 3
+Patriot Exosuit | 3
+Mortar Sentry | 3
+Autocannon Sentry | 3
+Orbital Airburst Strike | 2
+Orbital Napalm Barrage | 2
+Orbital Walking Barrage | 2
+Commando | 2
+Ballistic Shield | 2
+Emancipator Exosuit | 2
+Machine Gun Sentry | 2
+Gatling Sentry | 2
+Rocket Sentry | 2
+EMS Mortar Sentry | 2
+Tesla Tower | 2
+Anti-Personnel Minefield | 2
+Incendiary Mines | 2
+Shield Generator Relay | 2
+HMG Emplacement | 2
+Orbital Smoke Strike | 1
+Eagle Smoke Strike | 1
+Airburst Rocket Launcher | 1
+
+## ps-0070 | easy | Name a Square or Square Enix game released on PS2
+notes: Developed or published by Square, Enix or Square Enix on PlayStation 2
+Final Fantasy X | FFX | 20
+Kingdom Hearts | 15
+Kingdom Hearts II | 12
+Final Fantasy XII | FF12 | 12
+Final Fantasy X-2 | FFX-2 | 8
+Dragon Quest VIII | DQ8 | 8
+Final Fantasy XI | FF11 | 4
+Dirge of Cerberus: Final Fantasy VII | Dirge of Cerberus | 4
+Kingdom Hearts Re:Chain of Memories | Re:Chain of Memories | 2
+Drakengard | 3
+Drakengard 2 | 1
+Star Ocean: Till the End of Time | Star Ocean 3 | 3
+Valkyrie Profile 2: Silmeria | Valkyrie Profile 2 | 2
+Romancing SaGa: Minstrel Song | 1
+Unlimited SaGa | 1
+Radiata Stories | 2
+Front Mission 4 | 1
+Musashi: Samurai Legend | 1
+The Bouncer | 2
+Grandia III | 1
+Fullmetal Alchemist and the Broken Angel | 1
+Code Age Commanders | 1
+
+## ps-0071 | medium | Name an Activision game released on PS1 or PS2
+notes: Games published by Activision on PlayStation or PlayStation 2
+Tony Hawk's Pro Skater | THPS | 12
+Tony Hawk's Pro Skater 2 | THPS2 | 10
+Tony Hawk's Pro Skater 3 | THPS3 | 6
+Tony Hawk's Underground | THUG | 6
+Spider-Man 2 (2004) | 6
+Spider-Man (2000) | 5
+Spider-Man (2002) | 5
+Tony Hawk's Pro Skater 4 | THPS4 | 4
+Tony Hawk's Underground 2 | THUG 2 | 3
+Ultimate Spider-Man | 3
+Call of Duty: Finest Hour | Finest Hour | 3
+True Crime: Streets of LA | 3
+Tenchu: Stealth Assassins | Tenchu | 3
+X-Men Legends | 3
+Guitar Hero III: Legends of Rock | Guitar Hero III | 3
+Tony Hawk's American Wasteland | American Wasteland | 2
+Spider-Man 2: Enter Electro | Enter Electro | 2
+Call of Duty 2: Big Red One | Big Red One | 2
+Call of Duty 3 | 2
+Tenchu: Wrath of Heaven | Wrath of Heaven | 2
+Vigilante 8 | 2
+X-Men: Mutant Academy | 2
+X-Men Legends II: Rise of Apocalypse | X-Men Legends II | 2
+Marvel Ultimate Alliance | 2
+Toy Story 2: Buzz Lightyear to the Rescue | Toy Story 2 | 2
+Mat Hoffman's Pro BMX | 2
+Shrek 2 | 2
+Tony Hawk's Project 8 | Project 8 | 1
+Tony Hawk's Proving Ground | Proving Ground | 1
+True Crime: New York City | 1
+Tenchu 2: Birth of the Stealth Assassins | Tenchu 2 | 1
+Vigilante 8: 2nd Offense | 1
+Quake II | 1
+Pitfall 3D: Beyond the Jungle | Pitfall 3D | 1
+Blast Chamber | 1
+Apocalypse | 1
+Gun | 1
+Kelly Slater's Pro Surfer | 1
+
+## ps-0072 | hard | Name a level from the original Ape Escape (1999)
+notes: Levels of the PS1 game (also in Ape Escape: On the Loose)
+Fossil Field | 6
+Primordial Ooze | 4
+Molten Lava | 4
+Thick Jungle | 4
+Dark Ruins | 4
+Cryptic Relics | 3
+Stadium Attack | 3
+Crabby Beach | 4
+Coral Cave | 3
+Dexter's Island | 3
+Snowy Mammoth | 3
+Frosty Retreat | 3
+Hot Springs | 3
+Gladiator Attack | 2
+Sushi Temple | 3
+Wabi Sabi Wall | 3
+Crumbling Castle | 3
+City Park | 3
+Specter's Factory | 3
+TV Tower | 3
+Monkey Madness | 3
+Peak Point Matrix | 2
+Time Station | 2
+
+## ps-0073 | medium | Name a weapon or tool from Ghost of Tsushima or Ghost of Yotei
+notes: Weapons and ghost tools usable by the player in either game
+Katana | 20
+Half Bow | 8
+Longbow | 8
+Tanto | 8
+Kunai | 6
+Sticky Bomb | 6
+Smoke Bomb | 6
+Odachi | 6
+Black Powder Bomb | 5
+Yari | 5
+Kusarigama | 5
+Dual Katana | Dual Katanas | 5
+Wind Chime | 4
+Firecracker | 4
+Tanegashima | Rifle | 4
+Blowgun | 3
+
+## ps-0074 | easy | Name a weapon or item from the Metal Gear Solid series
+notes: Weapons, gadgets and items usable by the player in any Metal Gear Solid game
+Cardboard Box | Box | 20
+Ration | 8
+Stinger | 6
+SOCOM | 6
+Fulton Recovery Device | Fulton | 6
+Chaff Grenade | 5
+FAMAS | 4
+Nikita | 4
+PSG1 | 4
+Mk22 | Hush Puppy | 4
+Stun Grenade | 4
+Thermal Goggles | 4
+Stealth Camo | Stealth Camouflage | 4
+C4 | 4
+Claymore | 4
+Mosin-Nagant | 3
+Night Vision Goggles | NVG | 3
+Cigarettes | 3
+Codec | 3
+Bandana | Infinite Bandana | 3
+Empty Magazine | Magazine | 3
+M9 | 3
+Patriot | 3
+Soliton Radar | 2
+Coolant | 2
+Diazepam | 2
+EZ Gun | 2
+Survival Knife | 2
+Phantom Cigar | 2
+iDroid | 2
+Bionic Arm | 2
+Fake Death Pill | 2
+Revival Pill | 1
+
+## ps-0075 | hard | Name a PS1 game published by Psygnosis
+notes: Games released on the original PlayStation under the Psygnosis label
+Wipeout | 12
+Destruction Derby | 8
+Wipeout 2097 | Wipeout XL | 8
+Wip3out | 5
+Destruction Derby 2 | 5
+Colony Wars | 5
+G-Police | 5
+Formula 1 | Formula One | 4
+Rollcage | 3
+Colony Wars: Vengeance | 3
+Discworld | 3
+Colony Wars: Red Sun | 2
+Lemmings 3D | 2
+Adidas Power Soccer | 2
+Rollcage Stage II | 1
+Krazy Ivan | 1
+Shadow Master | 1
+Psybadek | 1
+Blast Radius | 1
+O.D.T. | 1
+Global Domination | 1
+Sentient | 1
+Overboard! | 1
+Codename: Tenka | Lifeforce Tenka | 1
+Assault Rigs | 1
+Kingsley's Adventure | 1
+
+## ps-0076 | medium | Name a Capcom game from the PS1 era
+notes: Capcom-published games released on the original PlayStation
+Resident Evil | Resident Evil Director's Cut | 15
+Resident Evil 2 | RE2 | 15
+Resident Evil 3: Nemesis | RE3; Nemesis | 12
+Dino Crisis | 8
+Dino Crisis 2 | 5
+Mega Man X4 | 5
+Mega Man Legends | 5
+Breath of Fire III | 4
+Street Fighter Alpha 3 | 4
+Resident Evil Survivor | 3
+Mega Man X5 | 3
+Mega Man 8 | 3
+Mega Man Legends 2 | 3
+Breath of Fire IV | 3
+Street Fighter Alpha | 3
+Rival Schools: United by Fate | Rival Schools | 3
+Mega Man X6 | 2
+The Misadventures of Tron Bonne | Tron Bonne | 2
+Street Fighter Alpha 2 | 2
+Street Fighter EX Plus Alpha | 2
+Marvel vs. Capcom: Clash of Super Heroes | Marvel vs. Capcom | 2
+Darkstalkers 3 | 2
+Super Puzzle Fighter II Turbo | Puzzle Fighter | 2
+Street Fighter EX2 Plus | 1
+Street Fighter Collection | 1
+Marvel Super Heroes vs. Street Fighter | 1
+X-Men vs. Street Fighter | 1
+Star Gladiator | 1
+Pocket Fighter | 1
+Mega Man Battle & Chase | 1
+Strider 2 | 1
+
+## ps-0077 | easy | Name a racing game published by Sony
+notes: Racing games (including kart racers) that Sony published on a PlayStation console
+Gran Turismo 7 | GT7 | 8
+Gran Turismo (1997) | Gran Turismo; GT1 | 8
+Gran Turismo 3: A-Spec | GT3 | 8
+Crash Team Racing | CTR | 8
+Gran Turismo 2 | GT2 | 6
+Gran Turismo 4 | GT4 | 6
+Gran Turismo 5 | GT5 | 6
+Gran Turismo Sport | GT Sport | 5
+MotorStorm | 5
+Gran Turismo 6 | GT6 | 4
+Driveclub | 4
+ModNation Racers | 3
+LittleBigPlanet Karting | 3
+MotorStorm: Pacific Rift | Pacific Rift | 2
+MotorStorm: Apocalypse | 2
+Wipeout Pure | 2
+Wipeout HD | 2
+Wipeout Omega Collection | 2
+Jet Moto | 2
+ATV Offroad Fury | 2
+Gran Turismo (PSP) | 1
+Gran Turismo 5 Prologue | 1
+MotorStorm: Arctic Edge | 1
+MotorStorm RC | 1
+Wipeout Fusion | 1
+Wipeout 2048 | 1
+Jet Moto 2 | 1
+Rally Cross | 1
+
+## ps-0078 | medium | Name a Ubisoft game released on PS2
+notes: Games published by Ubisoft on PlayStation 2
+Prince of Persia: The Sands of Time | Sands of Time | 12
+Tom Clancy's Splinter Cell | Splinter Cell | 10
+Prince of Persia: Warrior Within | Warrior Within | 8
+Beyond Good & Evil | 8
+Prince of Persia: The Two Thrones | The Two Thrones | 6
+Splinter Cell: Chaos Theory | Chaos Theory | 5
+Rayman 3: Hoodlum Havoc | Rayman 3 | 5
+Rayman Raving Rabbids | 5
+Splinter Cell: Pandora Tomorrow | Pandora Tomorrow | 4
+Splinter Cell: Double Agent | Double Agent | 3
+Rainbow Six 3 | 3
+Tom Clancy's Ghost Recon | Ghost Recon | 3
+Brothers in Arms: Road to Hill 30 | Road to Hill 30 | 3
+Peter Jackson's King Kong | King Kong | 3
+XIII | 3
+Rayman Revolution | 2
+Rayman Arena | Rayman M | 2
+Ghost Recon Advanced Warfighter | 2
+Rainbow Six: Lockdown | Lockdown | 1
+Ghost Recon: Jungle Storm | 1
+Brothers in Arms: Earned in Blood | Earned in Blood | 1
+Myst III: Exile | 1
+Batman: Rise of Sin Tzu | 1
+
+## ps-0079 | hard | Name a downloadable PSN game that Sony published for PS3
+notes: Digital (PSN) releases published by Sony on PlayStation 3
+Journey | 10
+Flower | 8
+flOw | 6
+Super Stardust HD | 5
+Dead Nation | 4
+Fat Princess | 4
+Wipeout HD | 4
+Ratchet & Clank Future: Quest for Booty | Quest for Booty | 4
+Echochrome | 3
+The Unfinished Swan | 3
+Sound Shapes | 3
+Tokyo Jungle | 3
+Pain | 3
+Warhawk | 3
+Everyday Shooter | 2
+Calling All Cars! | 2
+Siren: Blood Curse | 2
+Rain | 2
+Hustle Kings | 1
+LocoRoco Cocoreccho! | 1
+Rag Doll Kung Fu: Fists of Plastic | 1
+Lemmings | 1
+Datura | 1
+Linger in Shadows | 1
+
+## ps-0080 | easy | Name a movie tie-in game released on PS1 or PS2
+notes: Games based on a theatrical film, released on PlayStation or PlayStation 2
+Spider-Man (2002) | 6
+Spider-Man 2 | 6
+Toy Story 2: Buzz Lightyear to the Rescue | Toy Story 2 | 6
+Harry Potter and the Philosopher's Stone | Harry Potter and the Sorcerer's Stone | 6
+The Lord of the Rings: The Two Towers | The Two Towers | 6
+The Lord of the Rings: The Return of the King | The Return of the King | 6
+Harry Potter and the Chamber of Secrets | Chamber of Secrets | 5
+Harry Potter and the Prisoner of Azkaban | Prisoner of Azkaban | 4
+Shrek 2 | 4
+The Incredibles | 4
+Enter the Matrix | 4
+A Bug's Life | 3
+Tarzan | 3
+Harry Potter and the Goblet of Fire | Goblet of Fire | 3
+Finding Nemo | 3
+Cars | 3
+Peter Jackson's King Kong | King Kong | 3
+Star Wars Episode I: The Phantom Menace | The Phantom Menace | 3
+Star Wars Episode III: Revenge of the Sith | Revenge of the Sith | 3
+The Godfather | 3
+Scarface: The World Is Yours | Scarface | 3
+Tomorrow Never Dies | 3
+The World Is Not Enough | 3
+Die Hard Trilogy | 3
+Hercules | 2
+Harry Potter and the Order of the Phoenix | Order of the Phoenix | 2
+Batman Begins | 2
+The Matrix: Path of Neo | Path of Neo | 2
+The Warriors | 2
+From Russia with Love | 2
+Mission: Impossible | 2
+The Lost World: Jurassic Park | The Lost World | 2
+Chicken Run | 2
+Monsters, Inc. Scream Team | Scream Team | 2
+The Emperor's New Groove | 2
+Ratatouille | 2
+Madagascar | 2
+Pirates of the Caribbean: At World's End | At World's End | 2
+Ghostbusters: The Video Game | 2
+Kung Fu Panda | 2
+Reservoir Dogs | 1
+Stuart Little 2 | 1
+Transformers: The Game | 1
+Charlie and the Chocolate Factory | 1
+Space Jam | 1
+The Mummy | 1
+Batman & Robin | 1
+Alien Resurrection | 1
+Terminator 3: Rise of the Machines | 1
+Iron Man | 1
+Over the Hedge | 1
+
+## ps-0081 | medium | Name a stealth game released on PS2
+notes: Games built around stealth, released on PlayStation 2
+Metal Gear Solid 2: Sons of Liberty | MGS2; Metal Gear Solid 2 | 15
+Metal Gear Solid 3: Snake Eater | MGS3; Metal Gear Solid 3 | 15
+Tom Clancy's Splinter Cell | Splinter Cell | 10
+Sly Cooper and the Thievius Raccoonus | Sly Cooper | 6
+Hitman 2: Silent Assassin | Hitman 2 | 6
+Hitman: Blood Money | Blood Money | 6
+Splinter Cell: Chaos Theory | Chaos Theory | 5
+Manhunt | 5
+Splinter Cell: Pandora Tomorrow | Pandora Tomorrow | 4
+Sly 2: Band of Thieves | Sly 2 | 4
+Hitman: Contracts | 4
+Tenchu: Wrath of Heaven | 4
+Splinter Cell: Double Agent | Double Agent | 3
+Sly 3: Honor Among Thieves | Sly 3 | 3
+Manhunt 2 | 2
+Tenchu: Fatal Shadows | 2
+Siren | Forbidden Siren | 2
+Rogue Ops | 1
+Stolen | 1
+Shinobido: Way of the Ninja | Shinobido | 1
+Red Ninja: End of Honor | Red Ninja | 1
+
+## ps-0082 | medium | Name a location from the Metal Gear Solid series
+notes: Named places and regions from Metal Gear Solid 1–V, Portable Ops and Peace Walker
+Shadow Moses | Shadow Moses Island | 20
+Big Shell | 10
+Mother Base | 10
+Outer Heaven | 6
+Tanker | USS Discovery | 6
+Groznyj Grad | 6
+Tselinoyarsk | 5
+Afghanistan | 5
+Arsenal Gear | 5
+Zanzibar Land | 4
+Camp Omega | 4
+Costa Rica | 4
+Angola-Zaire Border | Africa | 4
+Outer Haven | 3
+Graniny Gorki | 3
+Sokrovenno | 3
+Rassvet | 2
+Bolshaya Past | 2
+Krasnogorje | 2
+Svyatogornyj | 2
+Dremuchij | 2
+San Hieronymo Peninsula | San Hieronymo | 2
+
+## ps-0083 | hard | Name a level from the original Crash Bandicoot (1996)
+notes: Levels of the first game (PS1 or N. Sane Trilogy), boss arenas excluded
+N. Sanity Beach | 8
+Jungle Rollers | 5
+The Great Gate | 4
+Boulders | 5
+Upstream | 4
+Rolling Stones | 4
+Hog Wild | 5
+Native Fortress | 3
+Up the Creek | 3
+The Lost City | 3
+Temple Ruins | 3
+Road to Nowhere | 5
+Boulder Dash | 3
+Sunset Vista | 3
+Heavy Machinery | 3
+Cortex Power | 3
+Generator Room | 2
+Toxic Waste | 3
+The High Road | 4
+Slippery Climb | 4
+Lights Out | 3
+Fumbling in the Dark | 2
+Jaws of Darkness | 2
+Castle Machinery | 2
+The Lab | 2
+The Great Hall | 2
+Whole Hog | 2
+Stormy Ascent | 3
+
+## ps-0084 | easy | Name a PS2 game based on a Western cartoon or TV series
+notes: Based on a non-anime TV show (animated or live-action), released on PlayStation 2
+The Simpsons: Hit & Run | Hit & Run | 15
+SpongeBob SquarePants: Battle for Bikini Bottom | Battle for Bikini Bottom | 12
+The Simpsons Road Rage | Road Rage | 6
+The Simpsons Game | 5
+Futurama | 4
+Scooby-Doo! Night of 100 Frights | Night of 100 Frights | 4
+Avatar: The Last Airbender | 4
+Family Guy Video Game! | Family Guy | 3
+Teen Titans | 3
+Teenage Mutant Ninja Turtles (2003) | TMNT | 3
+SpongeBob SquarePants: Lights, Camera, Pants! | Lights, Camera, Pants! | 2
+The Simpsons Skateboarding | 2
+Scooby-Doo! Mystery Mayhem | 2
+Scooby-Doo! Unmasked | 2
+The Fairly OddParents: Breakin' da Rules | 2
+Nicktoons Unite! | 2
+Ed, Edd n Eddy: The Mis-Edventures | 2
+Samurai Jack: The Shadow of Aku | 2
+Codename: Kids Next Door - Operation: V.I.D.E.O.G.A.M.E. | Codename: Kids Next Door | 2
+Ben 10: Protector of Earth | 2
+Tom and Jerry in War of the Whiskers | 2
+The Grim Adventures of Billy & Mandy | 2
+24: The Game | 2
+Rugrats: Royal Ransom | 1
+The Powerpuff Girls: Relish Rampage | 1
+Jackie Chan Adventures | 1
+The Sopranos: Road to Respect | 1
+Buffy the Vampire Slayer: Chaos Bleeds | Chaos Bleeds | 1
+
+## ps-0085 | medium | Name an enemy faction or enemy type from Helldivers 2
+notes: Factions and enemy units as of 2025
+Terminids | Bugs | 12
+Automatons | Bots | 12
+Illuminate | Squids | 8
+Charger | 8
+Bile Titan | 8
+Hulk | 5
+Devastator | 5
+Hunter | 4
+Stalker | 4
+Factory Strider | 4
+Berserker | 4
+Scavenger | 3
+Warrior | 3
+Hive Guard | 3
+Bile Spewer | 3
+Brood Commander | 3
+Shrieker | 3
+Impaler | 3
+Trooper | 3
+Gunship | 3
+Dropship | 3
+Overseer | 3
+Voteless | 3
+Nursing Spewer | 2
+Pouncer | 2
+Raider | 2
+Heavy Devastator | 2
+Rocket Devastator | 2
+Scout Strider | 2
+Annihilator Tank | 2
+Shredder Tank | 2
+Commissar | 2
+Watcher | 2
+Harvester | 2
+Fleshmob | 2
+Leviathan | 2
+
+## ps-0086 | medium | Name a monster type from the Greek-era God of War games
+notes: Regular enemies and creature types from God of War (2005) through Ascension
+Minotaur | 10
+Cyclops | 10
+Gorgon | Medusa | 8
+Harpy | 8
+Cerberus | 8
+Satyr | 6
+Centaur | 6
+Undead Legionnaire | Legionnaire | 6
+Hydra | 6
+Siren | 5
+Wraith | 4
+Chimera | 4
+Undead Archer | Archer | 2
+Juggernaut | 2
+Keres | 2
+Manticore | 2
+Elephantaur | 1
+Cyclops Berserker | 1
+Olympus Sentry | 1
+
+## ps-0087 | easy | Name a Star Wars game released on a PlayStation console
+notes: Any Star Wars game released on a PlayStation console or handheld before 2026 (ports count)
+Star Wars Jedi: Fallen Order | Fallen Order | 12
+Star Wars Battlefront II (2005) | Battlefront II | 10
+Star Wars Battlefront (2004) | Battlefront | 8
+Star Wars Battlefront (2015) | 5
+Star Wars Battlefront II (2017) | 5
+Star Wars Jedi: Survivor | Jedi Survivor | 8
+Star Wars: The Force Unleashed | The Force Unleashed | 8
+Lego Star Wars: The Skywalker Saga | Skywalker Saga | 6
+Lego Star Wars: The Video Game | Lego Star Wars | 6
+Star Wars Outlaws | 4
+Star Wars: Squadrons | Squadrons | 4
+Star Wars: The Force Unleashed II | Force Unleashed II | 3
+Lego Star Wars II: The Original Trilogy | Lego Star Wars II | 3
+Lego Star Wars: The Complete Saga | The Complete Saga | 3
+Lego Star Wars III: The Clone Wars | Lego Star Wars III | 2
+Star Wars: Bounty Hunter | Bounty Hunter | 3
+Star Wars Episode III: Revenge of the Sith | Revenge of the Sith | 3
+Star Wars Episode I: The Phantom Menace | The Phantom Menace | 2
+Star Wars Episode I: Jedi Power Battles | Jedi Power Battles | 3
+Star Wars: Starfighter | Starfighter | 2
+Star Wars: Jedi Starfighter | Jedi Starfighter | 2
+Star Wars: Racer Revenge | Racer Revenge | 2
+Star Wars Episode I: Racer | 2
+Star Wars: The Clone Wars | 2
+Star Wars: Dark Forces | Dark Forces | 2
+Star Wars: Jedi Knight: Jedi Academy | Jedi Academy | 2
+Star Wars: Republic Commando | Republic Commando | 2
+Star Wars: Masters of Teras Kasi | Masters of Teras Kasi | 1
+Star Wars: Demolition | 1
+Star Wars: Rebel Assault II | Rebel Assault II | 1
+Star Wars: Super Bombad Racing | Super Bombad Racing | 1
+Star Wars: Lethal Alliance | 1
+Star Wars Battlefront: Renegade Squadron | Renegade Squadron | 1
+Star Wars Battlefront: Elite Squadron | Elite Squadron | 1
+Star Wars: The Clone Wars - Republic Heroes | Republic Heroes | 1
+
+## ps-0088 | hard | Name a homeworld or level from Spyro: Year of the Dragon
+notes: Levels of the 2000 PS1 game, including speedways, boss levels and sub-character levels
+Sunrise Spring | 5
+Midday Gardens | 4
+Evening Lake | 4
+Midnight Mountain | 4
+Sunny Villa | 4
+Cloud Spires | 3
+Molten Crater | 3
+Seashell Shore | 3
+Mushroom Speedway | 2
+Sheila's Alp | 3
+Buzz's Dungeon | 3
+Crawdad Farm | 2
+Icy Peak | 3
+Enchanted Towers | 3
+Spooky Swamp | 3
+Bamboo Terrace | 3
+Country Speedway | 2
+Sgt. Byrd's Base | 2
+Spike's Arena | 3
+Spider Town | 2
+Frozen Altars | 2
+Lost Fleet | 3
+Fireworks Factory | 3
+Charmed Ridge | 2
+Honey Speedway | 2
+Bentley's Outpost | 2
+Scorch's Pit | 3
+Starfish Reef | 2
+Crystal Islands | 2
+Desert Ruins | 2
+Haunted Tomb | 2
+Dino Mines | 2
+Harbor Speedway | 2
+Agent 9's Lab | 2
+Sorceress's Lair | 3
+Bugbot Factory | 1
+Super Bonus Round | 2
+
+## ps-0089 | medium | Name a character from Death Stranding or Death Stranding 2
+notes: Characters from the two Kojima Productions games (released before 2026)
+Sam Porter Bridges | Sam; Sam Bridges | 20
+Fragile | 12
+Higgs | Higgs Monaghan | 10
+Lou | BB | 10
+Die-Hardman | 8
+Deadman | 8
+Heartman | 8
+Amelie | 8
+Cliff Unger | Cliff | 8
+Mama | 6
+Bridget Strand | Bridget | 5
+Lockne | 4
+Igor | 3
+Tarman | 3
+Neil Vana | Neil | 3
+Tomorrow | 3
+Dollman | 3
+Rainy | 2
+
+## ps-0090 | easy | Name a PS1 or PS2 game based on an anime or manga
+notes: Licensed anime/manga games released on PlayStation or PlayStation 2
+Dragon Ball Z: Budokai | Budokai | 12
+Dragon Ball Z: Budokai 3 | Budokai 3 | 8
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi | 8
+Dragon Ball Z: Budokai Tenkaichi 3 | Budokai Tenkaichi 3 | 8
+Naruto: Ultimate Ninja | Ultimate Ninja | 8
+Dragon Ball Z: Budokai 2 | Budokai 2 | 6
+Dragon Ball Z: Budokai Tenkaichi 2 | Budokai Tenkaichi 2 | 6
+Yu-Gi-Oh! Forbidden Memories | Forbidden Memories | 6
+Digimon World | 6
+Yu-Gi-Oh! The Duelists of the Roses | Duelists of the Roses | 3
+Yu Yu Hakusho: Dark Tournament | Dark Tournament | 3
+Digimon World 2 | 3
+Digimon Rumble Arena | 3
+Dragon Ball GT: Final Bout | Final Bout | 3
+Naruto: Ultimate Ninja 2 | 3
+Naruto: Ultimate Ninja 3 | 2
+Naruto: Uzumaki Chronicles | Uzumaki Chronicles | 2
+Digimon World 3 | 2
+Dragon Ball Z: Ultimate Battle 22 | Ultimate Battle 22 | 2
+One Piece: Grand Battle! Rush | One Piece Grand Battle | 2
+Fullmetal Alchemist and the Broken Angel | 2
+Ghost in the Shell: Stand Alone Complex | 2
+Inuyasha: The Secret of the Cursed Mask | 1
+Inuyasha: Feudal Combat | 1
+Ghost in the Shell | 1
+Mobile Suit Gundam: Journey to Jaburo | 1
+Bleach: Blade Battlers | 1
+Saint Seiya: The Sanctuary | 1
+Super Dragon Ball Z | 1
+Dragon Ball Z: Infinite World | Infinite World | 1
+Dragon Ball Z: Sagas | 1
+
+## ps-0091 | medium | Name a Midway game released on PS2
+notes: Games published by Midway on PlayStation 2
+Mortal Kombat: Deadly Alliance | Deadly Alliance | 10
+Mortal Kombat: Deception | Deception | 8
+Mortal Kombat: Shaolin Monks | Shaolin Monks | 8
+Mortal Kombat: Armageddon | Armageddon | 6
+Spy Hunter | 5
+Psi-Ops: The Mindgate Conspiracy | Psi-Ops | 4
+The Suffering | 4
+Gauntlet: Dark Legacy | 4
+Area 51 (2005) | Area 51 | 3
+Midway Arcade Treasures | 3
+NFL Blitz | 3
+NBA Ballers | 3
+Spy Hunter 2 | 2
+The Suffering: Ties That Bind | 2
+Gauntlet: Seven Sorrows | 2
+MLB Slugfest | 2
+NHL Hitz | 2
+Rampage: Total Destruction | 2
+Ready 2 Rumble Boxing: Round 2 | 2
+Shadow Hearts | 2
+Shadow Hearts: Covenant | 2
+RedCard | 1
+Dr. Muto | 1
+Defender | 1
+Freaky Flyers | 1
+Fireblade | 1
+Spy Hunter: Nowhere to Run | 1
+
+## ps-0092 | hard | Name a weapon from the Resistance series
+notes: Weapons and grenades from Resistance: Fall of Man, Resistance 2 or Resistance 3
+Bullseye | 10
+Carbine | 8
+Auger | 8
+Hailstorm | 5
+Fareye | 5
+Rossmore | 4
+Magnum | 4
+Sapper | 3
+Arc Charger | 3
+Laark | 3
+Marksman | 3
+Hedgehog Grenade | Hedgehog | 3
+Splicer | 2
+Wildfire | 2
+Splitter | 2
+Frag Grenade | 2
+Air Fuel Grenade | 2
+Spike Grenade | 2
+Cryogun | 2
+Deadeye | 2
+Atomizer | 2
+Mutator | 2
+
+## ps-0093 | medium | Name an Eidos-published game on PS1 or PS2
+notes: Games published by Eidos Interactive on PlayStation or PlayStation 2
+Tomb Raider | 12
+Tomb Raider II | 8
+Tomb Raider III | 6
+Legacy of Kain: Soul Reaver | Soul Reaver | 6
+Hitman 2: Silent Assassin | Hitman 2 | 6
+Hitman: Blood Money | Blood Money | 5
+Tomb Raider: The Last Revelation | The Last Revelation | 4
+Tomb Raider: Legend | 4
+Soul Reaver 2 | 4
+Fear Effect | 4
+TimeSplitters | 4
+TimeSplitters 2 | 4
+Tomb Raider: The Angel of Darkness | Angel of Darkness | 3
+Tomb Raider: Anniversary | 3
+Hitman: Contracts | 3
+Lego Star Wars: The Video Game | Lego Star Wars | 3
+Tomb Raider Chronicles | 2
+Tomb Raider: Underworld | 2
+Legacy of Kain: Defiance | Defiance | 2
+Blood Omen 2 | 2
+Fear Effect 2: Retro Helix | Fear Effect 2 | 2
+Deus Ex: The Conspiracy | 2
+Commandos 2: Men of Courage | Commandos 2 | 2
+Fighting Force | 2
+Gex 3: Deep Cover Gecko | Gex 3 | 1
+Just Cause | 1
+Reservoir Dogs | 1
+Urban Chaos | 1
+Shellshock: Nam '67 | 1
+25 to Life | 1
+Whiplash | 1
+
+## ps-0094 | easy | Name a PS2 game with a female protagonist
+notes: PS2 games whose main playable character is a woman or girl
+Silent Hill 3 | 6
+Fatal Frame | Project Zero | 5
+Tomb Raider: Legend | 5
+Final Fantasy X-2 | FFX-2 | 5
+Beyond Good & Evil | 5
+Fatal Frame II: Crimson Butterfly | Fatal Frame 2; Crimson Butterfly | 4
+Tomb Raider: The Angel of Darkness | Angel of Darkness | 4
+Tomb Raider: Anniversary | 4
+BloodRayne | 4
+Primal | 3
+Haunting Ground | 3
+Fatal Frame III: The Tormented | Fatal Frame 3 | 2
+Tomb Raider: Underworld | 2
+BloodRayne 2 | 2
+Rule of Rose | 2
+Kya: Dark Lineage | 1
+Red Ninja: End of Honor | Red Ninja | 1
+Nightshade | Kunoichi | 1
+Wild Arms 3 | 1
+
+## ps-0095 | medium | Name a Sega game released on PS2
+notes: Games published by Sega on PlayStation 2
+Sonic Heroes | 10
+Yakuza | 8
+Shadow the Hedgehog | 6
+Virtua Fighter 4 | VF4 | 5
+Yakuza 2 | 5
+Sonic Riders | 4
+Shinobi | 4
+Sonic Unleashed | 3
+Sonic Mega Collection Plus | 3
+Super Monkey Ball Deluxe | 3
+Virtua Fighter 4: Evolution | 3
+Virtua Tennis 2 | 3
+Rez | 3
+Sonic Riders: Zero Gravity | 2
+Space Channel 5: Part 2 | 2
+Ecco the Dolphin: Defender of the Future | 2
+Sega Superstars | 2
+OutRun 2006: Coast 2 Coast | 2
+Spartan: Total Warrior | 2
+Phantasy Star Universe | 2
+Sega Genesis Collection | 2
+Super Monkey Ball Adventure | 1
+Nightshade | 1
+Headhunter: Redemption | 1
+Shining Tears | 1
+Shining Force Neo | 1
+Ferrari F355 Challenge | 1
+Virtua Cop: Elite Edition | 1
+
+## ps-0096 | hard | Name a PS2 game you could play online
+notes: Games with online play via the PS2 Network Adaptor
+SOCOM: U.S. Navy SEALs | SOCOM | 12
+SOCOM II | 8
+Final Fantasy XI | FF11 | 8
+Star Wars Battlefront | 5
+Star Wars Battlefront II | 5
+SOCOM 3 | 4
+Tony Hawk's Pro Skater 3 | THPS3 | 4
+Ratchet & Clank: Up Your Arsenal | Up Your Arsenal | 4
+Burnout 3: Takedown | Burnout 3 | 4
+Ratchet: Deadlocked | Deadlocked | 3
+Jak X: Combat Racing | Jak X | 3
+Killzone | 3
+Resident Evil Outbreak | 3
+Battlefield 2: Modern Combat | 3
+Monster Hunter | 3
+Madden NFL | Madden | 3
+Need for Speed: Underground 2 | 3
+Phantasy Star Universe | 2
+Twisted Metal: Black Online | 2
+EverQuest Online Adventures | 2
+Champions of Norrath | 2
+Syphon Filter: The Omega Strain | 2
+ESPN NFL 2K5 | NFL 2K5 | 2
+Need for Speed: Most Wanted | 2
+TimeSplitters: Future Perfect | 2
+Frequency | 1
+Amplitude | 1
+Destruction Derby Arenas | 1
+Hardware: Online Arena | 1
+
+## ps-0097 | medium | Name a Koei or Tecmo game released on PS2
+notes: Games published by Koei or Tecmo on PlayStation 2
+Dynasty Warriors 3 | 6
+Dynasty Warriors 4 | 6
+Fatal Frame | Project Zero | 6
+Dynasty Warriors 5 | 5
+Samurai Warriors | 5
+Fatal Frame II: Crimson Butterfly | Fatal Frame 2 | 5
+Dynasty Warriors 2 | 4
+Dead or Alive 2 | DOA2 | 4
+Samurai Warriors 2 | 3
+Warriors Orochi | 3
+Fatal Frame III: The Tormented | Fatal Frame 3 | 3
+Romance of the Three Kingdoms | 3
+Kessen | 2
+Rygar: The Legendary Adventure | Rygar | 2
+Monster Rancher 3 | 2
+Gitaroo Man | 2
+WinBack | 2
+Nobunaga's Ambition | 2
+Warriors Orochi 2 | 1
+Kessen II | 1
+Kessen III | 1
+Monster Rancher 4 | 1
+Monster Rancher EVO | 1
+Trapt | 1
+Dynasty Tactics | 1
+Gallop Racer | 1
+Mystic Heroes | 1
+Crimson Sea 2 | 1
+
+## ps-0098 | easy | Name a game in the Twisted Metal, Syphon Filter or SOCOM series
+notes: Released before 2026; handheld entries count
+Twisted Metal | 10
+Twisted Metal 2 | 10
+Twisted Metal: Black | 8
+Syphon Filter | 8
+SOCOM: U.S. Navy SEALs | 6
+Twisted Metal III | 4
+Twisted Metal (2012) | 4
+Syphon Filter 2 | 4
+SOCOM II | 4
+Twisted Metal 4 | 3
+Twisted Metal: Head-On | Head-On | 3
+Syphon Filter 3 | 3
+SOCOM 3 | 2
+SOCOM 4 | 2
+Syphon Filter: The Omega Strain | The Omega Strain | 2
+Syphon Filter: Dark Mirror | Dark Mirror | 2
+Syphon Filter: Logan's Shadow | Logan's Shadow | 2
+SOCOM: Fireteam Bravo | Fireteam Bravo | 2
+Twisted Metal: Small Brawl | Small Brawl | 1
+Twisted Metal: Lost | 1
+Syphon Filter: Combat Ops | Combat Ops | 1
+SOCOM: Combined Assault | Combined Assault | 1
+SOCOM: Fireteam Bravo 2 | Fireteam Bravo 2 | 1
+SOCOM: Fireteam Bravo 3 | Fireteam Bravo 3 | 1
+SOCOM: Tactical Strike | Tactical Strike | 1
+SOCOM: Confrontation | Confrontation | 1
+
+## ps-0099 | medium | Name a Konami game from the PS1 era
+notes: Konami-published games released on the original PlayStation
+Metal Gear Solid | MGS | 20
+Silent Hill | 15
+Castlevania: Symphony of the Night | Symphony of the Night; SotN | 12
+Suikoden | 5
+Suikoden II | 5
+Dance Dance Revolution | DDR | 4
+Metal Gear Solid: VR Missions | VR Missions; Special Missions | 3
+Vandal Hearts | 3
+International Superstar Soccer Pro | ISS Pro | 3
+Winning Eleven | 3
+Vandal Hearts II | 2
+Azure Dreams | 2
+Contra: Legacy of War | 2
+Beatmania | 2
+C: The Contra Adventure | 1
+Policenauts | 1
+Guitar Freaks | 1
+Poy Poy | 1
+Gradius Gaiden | 1
+Gradius Deluxe Pack | 1
+Tokimeki Memorial | 1
+Castlevania Chronicles | 1
+
+## ps-0100 | hard | Name an Atlus game released on PS2
+notes: Developed or published by Atlus on PlayStation 2 (any region)
+Persona 3 | 15
+Persona 4 | 15
+Shin Megami Tensei III: Nocturne | Nocturne; SMT III | 8
+Digital Devil Saga | 5
+Odin Sphere | 5
+Persona 3 FES | 4
+Digital Devil Saga 2 | 3
+Devil Summoner: Raidou Kuzunoha vs. the Soulless Army | Raidou Kuzunoha | 3
+Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon | 2
+Rule of Rose | 2
+Stella Deus | 1
+Growlanser Generations | 1
+Growlanser: Heritage of War | 1
+Steambot Chronicles | 1
+Dokapon Kingdom | 1
+Tsugunai: Atonement | 1
+Baroque | 1

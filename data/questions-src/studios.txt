@@ -1,0 +1,2734 @@
+## studio-0001 | easy | Name a game developed by Naughty Dog
+notes: Games where Naughty Dog was the lead developer, released before 2026
+Uncharted 4: A Thief's End | Uncharted 4; A Thief's End | 14
+The Last of Us | TLOU | 20
+The Last of Us Part II | TLOU2; Last of Us 2 | 12
+Crash Bandicoot | 12
+Uncharted: Drake's Fortune | Uncharted; Drake's Fortune; Uncharted 1 | 8
+Uncharted 2: Among Thieves | Uncharted 2; Among Thieves | 8
+Uncharted 3: Drake's Deception | Uncharted 3; Drake's Deception | 5
+Jak and Daxter: The Precursor Legacy | Jak and Daxter; Jak 1 | 7
+Jak II | 3
+Jak 3 | 3
+Jak X: Combat Racing | Jak X | 1
+Crash Bandicoot 2: Cortex Strikes Back | Crash 2; Cortex Strikes Back | 3
+Crash Bandicoot: Warped | Crash 3; Warped; Crash Bandicoot 3 | 3
+Crash Team Racing | CTR | 3
+Uncharted: The Lost Legacy | The Lost Legacy | 2
+The Last of Us: Left Behind | Left Behind | 1
+The Last of Us Part I | TLOU Part 1 | 1
+Way of the Warrior | 1
+Rings of Power | 1
+Keef the Thief | 1
+Math Jam | 1
+Dream Zone | 1
+Ski Crazed | 1
+
+## studio-0002 | medium | Name a game developed by FromSoftware
+notes: FromSoftware as lead developer, released before 2026
+Dark Souls | 16
+Elden Ring | 18
+Bloodborne | 12
+Sekiro: Shadows Die Twice | Sekiro | 10
+Demon's Souls | 6
+Dark Souls II | DS2 | 5
+Dark Souls III | DS3 | 6
+Armored Core | 4
+Armored Core VI: Fires of Rubicon | Armored Core 6; Fires of Rubicon | 5
+King's Field | 3
+Elden Ring Nightreign | Nightreign | 4
+Shadow Tower | 1
+Otogi: Myth of Demons | Otogi | 1
+Echo Night | 1
+Evergrace | 1
+Enchanted Arms | 1
+Ninja Blade | 1
+Chromehounds | 1
+Lost Kingdoms | 1
+Steel Battalion: Heavy Armor | 1
+Deracine | 1
+Metal Wolf Chaos | 1
+Armored Core 4 | 1
+Armored Core V | 1
+Kuon | 1
+Murakumo: Renegade Mech Pursuit | Murakumo | 1
+
+## studio-0003 | medium | Name a game developed by Camelot Software Planning
+notes: Camelot (incl. its Sega-era name Sonic! Software Planning) as lead developer, released before 2026
+Golden Sun | 16
+Golden Sun: The Lost Age | The Lost Age | 8
+Golden Sun: Dark Dawn | Dark Dawn | 4
+Mario Golf | Mario Golf 64 | 8
+Mario Golf: Toadstool Tour | Toadstool Tour | 4
+Mario Golf: Advance Tour | Advance Tour | 3
+Mario Golf: World Tour | World Tour | 2
+Mario Golf: Super Rush | Super Rush | 4
+Mario Tennis | Mario Tennis 64 | 8
+Mario Tennis: Power Tour | Power Tour | 2
+Mario Power Tennis | 4
+Mario Tennis Open | 2
+Mario Tennis: Ultra Smash | Ultra Smash | 2
+Mario Tennis Aces | 6
+Shining Force III | 3
+Shining Force II | 2
+Shining Wisdom | 1
+Shining the Holy Ark | 1
+Beyond the Beyond | 1
+Hot Shots Golf | Everybody's Golf | 4
+Hot Shots Golf 2 | Everybody's Golf 2 | 1
+We Love Golf! | 1
+
+## studio-0004 | hard | Name a game developed by Grasshopper Manufacture
+notes: Grasshopper Manufacture as lead or co-developer, released before 2026
+No More Heroes | NMH | 18
+Killer7 | 14
+No More Heroes 2: Desperate Struggle | No More Heroes 2; NMH2 | 8
+No More Heroes III | NMH3 | 7
+Travis Strikes Again: No More Heroes | Travis Strikes Again | 5
+Shadows of the Damned | 9
+Lollipop Chainsaw | 10
+Killer Is Dead | 6
+The Silver Case | 4
+Flower, Sun, and Rain | 2
+The 25th Ward: The Silver Case | The 25th Ward | 2
+Let It Die | 4
+Michigan: Report from Hell | 1
+Contact | 1
+Fatal Frame IV: Mask of the Lunar Eclipse | Fatal Frame 4; Mask of the Lunar Eclipse | 1
+Liberation Maiden | 1
+Black Knight Sword | 1
+Sine Mora | 1
+Diabolical Pitch | 1
+Samurai Champloo: Sidetracked | 1
+
+## studio-0005 | easy | Name a video game publisher headquartered in Japan
+notes: Companies that publish games and are headquartered in Japan
+Nintendo | 22
+Square Enix | 14
+Capcom | 12
+Sega | 10
+Bandai Namco | Bandai Namco Entertainment; Namco; Bandai | 10
+Konami | 9
+Koei Tecmo | Koei; Tecmo | 4
+Atlus | 3
+Level-5 | 2
+SNK | 2
+Nippon Ichi Software | NIS; Nippon Ichi | 2
+Taito | 2
+Hudson Soft | Hudson | 1
+Marvelous | 1
+Spike Chunsoft | Chunsoft | 1
+FromSoftware | 3
+Arc System Works | 1
+Falcom | Nihon Falcom | 1
+Enix | 1
+Irem | 1
+Jaleco | 1
+Kadokawa Games | 1
+D3 Publisher | 1
+Idea Factory | 1
+Compile Heart | 1
+
+## studio-0006 | medium | Name a game developed by Insomniac Games
+notes: Insomniac Games as lead developer, released before 2026
+Marvel's Spider-Man | Spider-Man; Spider-Man PS4 | 18
+Ratchet & Clank | 14
+Spyro the Dragon | Spyro | 12
+Marvel's Spider-Man: Miles Morales | Miles Morales; Spider-Man Miles Morales | 8
+Marvel's Spider-Man 2 | Spider-Man 2 | 8
+Resistance: Fall of Man | Resistance; Resistance 1 | 6
+Resistance 2 | 3
+Resistance 3 | 2
+Sunset Overdrive | 5
+Spyro 2: Ripto's Rage! | Spyro 2; Ripto's Rage; Gateway to Glimmer | 3
+Spyro: Year of the Dragon | Spyro 3; Year of the Dragon | 3
+Ratchet & Clank: Going Commando | Going Commando; Ratchet and Clank 2 | 2
+Ratchet & Clank: Up Your Arsenal | Up Your Arsenal; Ratchet and Clank 3 | 2
+Ratchet: Deadlocked | Deadlocked; Ratchet Gladiator | 1
+Ratchet & Clank Future: Tools of Destruction | Tools of Destruction | 2
+Ratchet & Clank Future: A Crack in Time | A Crack in Time | 2
+Ratchet & Clank: Rift Apart | Rift Apart | 4
+Ratchet & Clank: All 4 One | All 4 One | 1
+Ratchet & Clank: Into the Nexus | Into the Nexus | 1
+Ratchet & Clank Future: Quest for Booty | Quest for Booty | 1
+Fuse | 1
+Disruptor | 1
+Song of the Deep | 1
+Edge of Nowhere | 1
+Stormland | 1
+The Unspoken | 1
+
+## studio-0007 | medium | Name a game developed by Codemasters
+notes: Codemasters (incl. its studios such as Codemasters Birmingham/Cheshire) as lead developer, released before 2026
+Colin McRae Rally | 12
+Colin McRae Rally 2.0 | 4
+Colin McRae: Dirt | Dirt; DiRT 1 | 8
+Dirt 2 | Colin McRae: Dirt 2 | 5
+Dirt 3 | 4
+Dirt Rally | 6
+Dirt Rally 2.0 | Dirt Rally 2 | 5
+Dirt 4 | 2
+Dirt 5 | 2
+Race Driver: Grid | Grid | 8
+Grid 2 | 3
+Grid Autosport | 2
+Grid Legends | 2
+F1 2010 | 3
+F1 2012 | 1
+F1 2016 | 1
+F1 2020 | 2
+F1 22 | 2
+F1 24 | 2
+F1 25 | 1
+EA Sports WRC | WRC | 2
+Micro Machines | 5
+Dizzy | Fantastic Dizzy | 3
+TOCA Touring Car Championship | TOCA | 3
+Operation Flashpoint: Dragon Rising | Dragon Rising | 2
+Brian Lara Cricket | 2
+Bodycount | 1
+Onrush | 1
+Toca Race Driver | Race Driver | 1
+
+## studio-0008 | easy | Name a franchise owned by Ubisoft
+notes: Franchises Ubisoft owns the IP of (licensed IPs like Tom Clancy count, as Ubisoft owns the Clancy game rights)
+Assassin's Creed | AC | 24
+Far Cry | 14
+Rainbow Six | Rainbow Six Siege; R6 | 10
+Just Dance | 6
+Prince of Persia | 6
+Rayman | 7
+Watch Dogs | 6
+Splinter Cell | 5
+Ghost Recon | 4
+The Division | 4
+The Crew | 2
+Raving Rabbids | Rabbids | 3
+For Honor | 2
+Trackmania | 1
+Anno | 1
+Might and Magic | Heroes of Might and Magic | 1
+Driver | 1
+Beyond Good and Evil | BG&E | 2
+Steep | 1
+Skull and Bones | 1
+Child of Light | 1
+Valiant Hearts | 1
+Riders Republic | 1
+Immortals Fenyx Rising | 1
+The Settlers | 1
+Brawlhalla | 1
+
+## studio-0009 | hard | Name a game developed by PlatinumGames
+notes: PlatinumGames as lead developer, released before 2026
+Bayonetta | 18
+Bayonetta 2 | 8
+Bayonetta 3 | 7
+Nier: Automata | 16
+Metal Gear Rising: Revengeance | Metal Gear Rising; Revengeance; MGR | 14
+Vanquish | 8
+MadWorld | 5
+Astral Chain | 8
+The Wonderful 101 | 5
+Infinite Space | 1
+Anarchy Reigns | Max Anarchy | 2
+Transformers: Devastation | 2
+The Legend of Korra | 1
+Teenage Mutant Ninja Turtles: Mutants in Manhattan | Mutants in Manhattan | 1
+Star Fox Zero | 2
+Star Fox Guard | 1
+Sol Cresta | 1
+Babylon's Fall | 2
+Bayonetta Origins: Cereza and the Lost Demon | Bayonetta Origins | 2
+World of Demons | 1
+
+## studio-0010 | medium | Name a game developed by a Rockstar Games studio
+notes: Developed in-house by Rockstar or its studios (North, San Diego, Leeds, Toronto, Vancouver, Lincoln, New England), released before 2026. Ports and remasters by outside studios excluded.
+Grand Theft Auto V | GTA 5 | 20
+Red Dead Redemption 2 | RDR2 | 18
+Red Dead Redemption | RDR | 10
+Grand Theft Auto: San Andreas | GTA San Andreas; San Andreas | 10
+Grand Theft Auto IV | GTA 4 | 7
+Grand Theft Auto: Vice City | GTA Vice City; Vice City | 7
+Grand Theft Auto III | GTA 3 | 5
+Bully | Canis Canem Edit | 5
+Max Payne 3 | 4
+Manhunt | 3
+Manhunt 2 | 1
+Midnight Club | Midnight Club: Street Racing | 2
+Midnight Club II | 1
+Midnight Club 3: DUB Edition | Midnight Club 3 | 1
+Midnight Club: Los Angeles | 1
+The Warriors | 2
+Red Dead Revolver | 2
+Grand Theft Auto: Liberty City Stories | Liberty City Stories; GTA LCS | 2
+Grand Theft Auto: Vice City Stories | Vice City Stories; GTA VCS | 1
+Grand Theft Auto: Chinatown Wars | Chinatown Wars | 1
+Grand Theft Auto: The Lost and Damned | The Lost and Damned | 1
+Grand Theft Auto: The Ballad of Gay Tony | The Ballad of Gay Tony | 1
+Rockstar Games Presents Table Tennis | Table Tennis; Rockstar Table Tennis | 1
+Smuggler's Run | 1
+Grand Theft Auto | GTA 1 | 2
+Grand Theft Auto 2 | GTA 2 | 1
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 1
+
+## studio-0011 | easy | Name a game franchise owned by Capcom
+notes: Series whose IP Capcom owns
+Resident Evil | Biohazard; RE | 22
+Street Fighter | SF | 18
+Mega Man | Rockman | 12
+Monster Hunter | MH | 12
+Devil May Cry | DMC | 10
+Ace Attorney | Phoenix Wright | 6
+Dead Rising | 4
+Okami | 3
+Onimusha | 3
+Ghosts 'n Goblins | Ghosts and Goblins | 2
+Breath of Fire | 2
+Dino Crisis | 2
+Final Fight | 2
+Darkstalkers | Vampire | 1
+Strider | 1
+Lost Planet | 1
+Dragon's Dogma | 2
+Viewtiful Joe | 1
+Sengoku Basara | 1
+Power Stone | 1
+Bionic Commando | 1
+Rival Schools | 1
+1942 | 1
+Exoprimal | 1
+Commando | 1
+Mega Man Battle Network | Battle Network; Rockman EXE | 1
+Captain Commando | 1
+
+## studio-0012 | medium | Name a game developed by BioWare
+notes: BioWare as lead developer, released before 2026
+Mass Effect | ME1 | 16
+Mass Effect 2 | ME2 | 10
+Mass Effect 3 | ME3 | 7
+Mass Effect: Andromeda | Andromeda | 6
+Dragon Age: Origins | Origins | 12
+Dragon Age II | 5
+Dragon Age: Inquisition | Inquisition | 7
+Dragon Age: The Veilguard | Veilguard; Dragon Age: Dreadwolf | 5
+Star Wars: Knights of the Old Republic | KOTOR | 12
+Baldur's Gate | 6
+Baldur's Gate II: Shadows of Amn | Baldur's Gate 2; Shadows of Amn | 3
+Neverwinter Nights | 3
+Jade Empire | 3
+Anthem | 5
+Star Wars: The Old Republic | SWTOR | 3
+MDK2 | 1
+Shattered Steel | 1
+Sonic Chronicles: The Dark Brotherhood | Sonic Chronicles | 1
+Mass Effect Legendary Edition | 1
+Mass Effect Galaxy | 1
+
+## studio-0013 | hard | Name a game developed by Treasure
+notes: The Japanese studio Treasure as lead or co-developer
+Gunstar Heroes | 18
+Ikaruga | 16
+Radiant Silvergun | 10
+Sin and Punishment | 8
+Sin and Punishment: Star Successor | Star Successor | 4
+Guardian Heroes | 6
+Dynamite Headdy | 5
+Alien Soldier | 4
+Light Crusader | 2
+Mischief Makers | 5
+Silhouette Mirage | 2
+Bangai-O | Bakuretsu Muteki Bangai-O | 3
+Bangai-O Spirits | 1
+Gradius V | 3
+Astro Boy: Omega Factor | 2
+Gunstar Super Heroes | 2
+Wario World | 3
+McDonald's Treasure Land Adventure | 2
+Yu Yu Hakusho Makyo Toitsusen | Yu Yu Hakusho: Sunset Fighters | 1
+Rakugaki Showtime | 1
+Stretch Panic | Freak Out | 1
+Bleach: Dark Souls | 1
+Gaist Crusher | 1
+
+## studio-0014 | medium | Name a game developed by Rare (or Rareware)
+notes: Rare (Rareware) as lead developer; Ultimate Play the Game titles excluded
+GoldenEye 007 | GoldenEye | 18
+Banjo-Kazooie | 16
+Donkey Kong Country | DKC | 14
+Conker's Bad Fur Day | Conker | 8
+Perfect Dark | 7
+Banjo-Tooie | 6
+Donkey Kong 64 | DK64 | 6
+Sea of Thieves | 8
+Diddy Kong Racing | 5
+Donkey Kong Country 2: Diddy's Kong Quest | Donkey Kong Country 2; DKC2 | 4
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Donkey Kong Country 3; DKC3 | 2
+Battletoads | 4
+Killer Instinct | 4
+Killer Instinct Gold | 1
+Jet Force Gemini | 2
+Blast Corps | 2
+Star Fox Adventures | 2
+Viva Piñata | 3
+Kameo: Elements of Power | Kameo | 1
+Perfect Dark Zero | 1
+Grabbed by the Ghoulies | 1
+Banjo-Kazooie: Nuts & Bolts | Nuts and Bolts | 1
+Kinect Sports | 1
+R.C. Pro-Am | 1
+Snake Rattle 'n' Roll | 1
+Donkey Kong Land | 1
+Cobra Triangle | 1
+Wizards & Warriors | 1
+
+## studio-0015 | easy | Name a game franchise from Electronic Arts
+notes: Series EA owns or has long published as its own (EA Sports series included); third-party published games like It Takes Two excluded
+FIFA | EA Sports FC; EA FC | 18
+The Sims | 16
+Battlefield | 12
+Need for Speed | NFS | 12
+Madden NFL | Madden | 10
+Mass Effect | 5
+Dragon Age | 4
+Apex Legends | Apex | 6
+Dead Space | 5
+SimCity | 3
+Command & Conquer | C&C | 3
+Medal of Honor | 3
+Titanfall | 3
+Plants vs. Zombies | PvZ | 3
+Burnout | 2
+Mirror's Edge | 2
+NHL | 2
+NBA Live | 1
+Skate | 2
+SSX | 1
+Spore | 1
+Ultima | 1
+Wing Commander | 1
+Fight Night | 1
+Syndicate | 1
+EA Sports UFC | UFC | 1
+PGA Tour | 1
+Bejeweled | 1
+Peggle | 1
+
+## studio-0016 | medium | Name a game developed by Telltale Games
+notes: Original Telltale Games (2004–2018) as lead developer
+The Walking Dead | Walking Dead Season One | 20
+The Wolf Among Us | 14
+Tales from the Borderlands | 8
+Game of Thrones | Game of Thrones: A Telltale Games Series | 6
+Minecraft: Story Mode | 7
+Batman: The Telltale Series | 5
+Batman: The Enemy Within | 2
+The Walking Dead: Season Two | Walking Dead Season 2 | 5
+The Walking Dead: A New Frontier | A New Frontier; Walking Dead Season 3 | 2
+The Walking Dead: Michonne | Michonne | 1
+Guardians of the Galaxy: The Telltale Series | 2
+Sam & Max Save the World | 2
+Sam & Max Beyond Time and Space | 1
+Sam & Max: The Devil's Playhouse | 1
+Tales of Monkey Island | 3
+Strong Bad's Cool Game for Attractive People | 1
+Back to the Future: The Game | 2
+Jurassic Park: The Game | 2
+Wallace & Gromit's Grand Adventures | 1
+Poker Night at the Inventory | 1
+Poker Night 2 | 1
+Law & Order: Legacies | 1
+Bone: Out from Boneville | Bone | 1
+Minecraft: Story Mode – Season Two | 1
+
+## studio-0017 | hard | Name a game developed in-house by Atlus
+notes: Atlus (including its internal studios such as P-Studio and Studio Zero) as lead developer; co-developed spin-offs by other studios excluded
+Persona 5 | P5 | 16
+Persona 4 | P4; Persona 4 Golden | 12
+Persona 3 | P3; Persona 3 FES; Persona 3 Portable | 10
+Persona 5 Royal | P5R | 6
+Persona 3 Reload | P3R | 5
+Metaphor: ReFantazio | Metaphor | 6
+Shin Megami Tensei III: Nocturne | Nocturne; SMT 3 | 6
+Shin Megami Tensei IV | SMT 4 | 3
+Shin Megami Tensei V | SMT 5 | 4
+Shin Megami Tensei | SMT 1 | 2
+Catherine | 5
+Etrian Odyssey | 3
+Devil Survivor | Shin Megami Tensei: Devil Survivor | 2
+Digital Devil Saga | 2
+Trauma Center: Under the Knife | Trauma Center | 2
+Radiant Historia | 2
+Persona Q: Shadow of the Labyrinth | Persona Q | 2
+Soul Hackers 2 | 1
+Devil Summoner: Raidou Kuzunoha vs. the Soulless Army | Raidou Kuzunoha | 1
+Shin Megami Tensei: Strange Journey | Strange Journey | 1
+Revelations: Persona | Persona 1; Megami Ibunroku Persona | 1
+Persona 2: Innocent Sin | Innocent Sin | 1
+Persona 2: Eternal Punishment | Eternal Punishment | 1
+
+## studio-0018 | easy | Name a game franchise owned by Sega
+notes: IP owned by Sega or its subsidiaries (Atlus, Creative Assembly, Sports Interactive, Rovio, etc.) as of 2025
+Sonic the Hedgehog | Sonic | 26
+Yakuza | Like a Dragon | 12
+Persona | 6
+Total War | 5
+Football Manager | 4
+Virtua Fighter | 5
+Shenmue | 4
+Jet Set Radio | 4
+Crazy Taxi | 4
+Phantasy Star | 3
+Streets of Rage | Bare Knuckle | 4
+Golden Axe | 3
+Super Monkey Ball | Monkey Ball | 3
+The House of the Dead | 3
+Shinobi | 2
+Altered Beast | 2
+Space Channel 5 | 1
+Valkyria Chronicles | 2
+Sakura Wars | 1
+Puyo Puyo | 2
+Ecco the Dolphin | 1
+Alex Kidd | 1
+Nights into Dreams | NiGHTS | 1
+Panzer Dragoon | 1
+OutRun | 2
+Daytona USA | 1
+Shin Megami Tensei | 2
+Angry Birds | 2
+Two Point Hospital | Two Point | 1
+Judgment | 1
+Samba de Amigo | 1
+Virtua Cop | 1
+
+## studio-0019 | medium | Name a company acquired by Embracer Group or THQ Nordic
+notes: Acquisitions completed by Embracer Group / THQ Nordic AB (including via Koch Media/Deep Silver) before 2024, whether or not later sold or closed
+Gearbox Software | Gearbox | 16
+Crystal Dynamics | 12
+Eidos-Montréal | Eidos | 10
+Saber Interactive | Saber | 8
+Koch Media | Deep Silver; Plaion | 8
+Coffee Stain Studios | Coffee Stain | 6
+4A Games | 5
+Asmodee | 4
+Dark Horse Media | Dark Horse Comics; Dark Horse | 3
+Tripwire Interactive | Tripwire | 3
+Aspyr | Aspyr Media | 3
+Volition | Deep Silver Volition | 4
+Warhorse Studios | Warhorse | 4
+Piranha Bytes | 3
+Gunfire Games | 2
+Tarsier Studios | Tarsier | 2
+Bugbear Entertainment | Bugbear | 1
+Free Radical Design | Free Radical | 2
+Dambuster Studios | Dambuster | 1
+Fishlabs | Deep Silver Fishlabs | 1
+Lost Boys Interactive | 1
+Shiver Entertainment | 1
+Easybrain | 1
+Experiment 101 | 1
+Pieces Interactive | 1
+Purple Lamp Studios | Purple Lamp | 1
+Middle-earth Enterprises | 2
+Mad Head Games | 1
+DigixArt | 1
+Square Enix Montréal | Onoma | 1
+
+## studio-0020 | hard | Name a game developed by Obsidian Entertainment
+notes: Obsidian as lead developer, released before 2026 (expansions excluded)
+Fallout: New Vegas | New Vegas; FNV | 22
+The Outer Worlds | 14
+Pillars of Eternity | 10
+Pillars of Eternity II: Deadfire | Deadfire; Pillars of Eternity 2 | 5
+Star Wars Knights of the Old Republic II: The Sith Lords | KOTOR 2; The Sith Lords | 10
+Neverwinter Nights 2 | NWN2 | 5
+Grounded | 6
+Pentiment | 5
+Avowed | 7
+Tyranny | 4
+Alpha Protocol | 4
+South Park: The Stick of Truth | The Stick of Truth | 5
+Dungeon Siege III | 2
+The Outer Worlds 2 | 3
+Grounded 2 | 2
+Armored Warfare | 1
+
+## studio-0021 | easy | Name a game developed by Blizzard Entertainment
+notes: Blizzard as lead or co-developer (including as Silicon & Synapse), released before 2026; expansions excluded
+World of Warcraft | WoW | 20
+Overwatch | 14
+Diablo | Diablo 1 | 8
+Diablo II | 7
+Diablo III | 5
+Diablo IV | 7
+StarCraft | 10
+StarCraft II: Wings of Liberty | StarCraft 2 | 6
+Warcraft III: Reign of Chaos | Warcraft 3 | 7
+Warcraft II: Tides of Darkness | Warcraft 2 | 3
+Warcraft: Orcs & Humans | Warcraft 1 | 3
+Hearthstone | 8
+Heroes of the Storm | HotS | 4
+Overwatch 2 | 4
+Diablo Immortal | 2
+Warcraft Rumble | 1
+The Lost Vikings | 2
+Rock n' Roll Racing | Rock and Roll Racing | 1
+Blackthorne | 1
+
+## studio-0022 | medium | Name a game developed by Epic Games
+notes: Epic (incl. Epic MegaGames era) as lead or co-developer, released before 2026; games made by acquired studios before Epic bought them excluded
+Fortnite | 24
+Gears of War | 14
+Gears of War 2 | 4
+Gears of War 3 | 4
+Gears of War: Judgment | Judgment | 1
+Unreal | 6
+Unreal Tournament | UT | 10
+Unreal Tournament 2004 | UT2004 | 3
+Unreal Tournament 3 | UT3 | 2
+Unreal Tournament 2003 | UT2003 | 1
+Unreal Championship | 1
+Jazz Jackrabbit | 4
+Jazz Jackrabbit 2 | 1
+Jill of the Jungle | 2
+Epic Pinball | 2
+Infinity Blade | 4
+Shadow Complex | 2
+Paragon | 2
+Robo Recall | 1
+Bulletstorm | 2
+Battle Breakers | 1
+
+## studio-0023 | medium | Name a game developed by Square before its 2003 merger with Enix
+notes: Games developed by Square Co. (released up to March 2003); Enix-made titles like Dragon Quest excluded
+Final Fantasy VII | FF7 | 18
+Chrono Trigger | 14
+Final Fantasy VI | FF6 | 7
+Final Fantasy X | FFX | 8
+Final Fantasy IX | FF9 | 5
+Final Fantasy VIII | FF8 | 6
+Final Fantasy IV | FF4 | 3
+Final Fantasy II | FF2 | 1
+Final Fantasy III | FF3 | 2
+Final Fantasy | Final Fantasy I; FF1 | 3
+Final Fantasy V | FF5 | 2
+Final Fantasy Tactics | FFT | 4
+Kingdom Hearts | KH | 7
+Secret of Mana | Seiken Densetsu 2 | 4
+Trials of Mana | Seiken Densetsu 3 | 2
+Super Mario RPG: Legend of the Seven Stars | Super Mario RPG | 4
+Xenogears | 4
+Chrono Cross | 4
+Vagrant Story | 3
+Parasite Eve | 3
+Parasite Eve II | 1
+Final Fantasy X-2 | FFX-2 | 1
+Final Fantasy XI | FFXI | 1
+Final Fantasy Adventure | 1
+Final Fantasy Mystic Quest | Mystic Quest | 1
+Legend of Mana | 2
+Brave Fencer Musashi | Musashi | 1
+Einhänder | 1
+SaGa Frontier | 1
+Romancing SaGa | 1
+Live A Live | 1
+Threads of Fate | 1
+Rad Racer | 1
+
+## studio-0024 | hard | Name a game developed by Monolith Soft
+notes: Monolith Soft as lead or co-developer, released before 2026; DLC and remasters excluded
+Xenoblade Chronicles | Xenoblade | 20
+Xenoblade Chronicles 2 | Xenoblade 2 | 12
+Xenoblade Chronicles 3 | Xenoblade 3 | 10
+Xenoblade Chronicles X | Xenoblade X | 8
+Xenosaga Episode I: Der Wille zur Macht | Xenosaga; Xenosaga Episode 1 | 8
+Xenosaga Episode II: Jenseits von Gut und Böse | Xenosaga Episode 2 | 3
+Xenosaga Episode III: Also sprach Zarathustra | Xenosaga Episode 3 | 3
+Baten Kaitos: Eternal Wings and the Lost Ocean | Baten Kaitos | 6
+Baten Kaitos Origins | 3
+Namco x Capcom | 2
+Project X Zone | 2
+Project X Zone 2 | 1
+Soma Bringer | 1
+Disaster: Day of Crisis | 2
+Super Robot Taisen OG Saga: Endless Frontier | Endless Frontier | 1
+Super Robot Taisen OG Saga: Endless Frontier Exceed | Endless Frontier Exceed | 1
+Dragon Ball Z: Attack of the Saiyans | 1
+Xenosaga I & II | 1
+
+## studio-0025 | easy | Name a video game publisher headquartered in the United States
+notes: Current or former publishers whose headquarters is (or was) in the US
+Electronic Arts | EA | 20
+Activision | Activision Blizzard | 14
+Take-Two Interactive | Take-Two | 6
+Rockstar Games | Rockstar | 6
+2K | 2K Games | 5
+Microsoft | Xbox Game Studios; Xbox | 8
+Bethesda Softworks | Bethesda | 8
+Blizzard Entertainment | Blizzard | 6
+Valve | 6
+Epic Games | Epic | 6
+Sony Interactive Entertainment | Sony; SIE | 4
+Riot Games | Riot | 3
+Warner Bros. Games | Warner Bros. Interactive Entertainment; WB Games | 3
+Devolver Digital | Devolver | 2
+Annapurna Interactive | Annapurna | 2
+THQ | 2
+Midway Games | Midway | 2
+Acclaim Entertainment | Acclaim | 1
+Majesco Entertainment | Majesco | 1
+Interplay Entertainment | Interplay | 1
+Sierra On-Line | Sierra | 1
+The 3DO Company | 3DO | 1
+Zynga | 1
+Bungie | 1
+Aspyr | 1
+Limited Run Games | 1
+Humble Games | 1
+Accolade | 1
+
+## studio-0026 | medium | Name a game series created by Konami
+notes: Series that originated at Konami (licensed series like TMNT excluded)
+Metal Gear | MGS; Metal Gear Solid | 22
+Silent Hill | 18
+Castlevania | Akumajo Dracula | 14
+Contra | Probotector | 8
+Gradius | 6
+Frogger | 5
+Dance Dance Revolution | DDR | 6
+Pro Evolution Soccer | PES; eFootball; Winning Eleven | 7
+Suikoden | Genso Suikoden | 4
+Zone of the Enders | ZOE | 2
+Track & Field | Hyper Olympic | 2
+TwinBee | 1
+Ganbare Goemon | Mystical Ninja; Goemon | 2
+Rocket Knight Adventures | Rocket Knight; Sparkster | 1
+Beatmania | 2
+Guitar Freaks | 1
+Parodius | 1
+Salamander | Life Force | 1
+Boktai | 1
+Pop'n Music | 1
+Gyruss | 1
+Scramble | 1
+Time Pilot | 1
+Snatcher | 1
+Policenauts | 1
+Jikkyou Powerful Pro Yakyuu | Power Pros | 1
+Lethal Enforcers | 1
+Vandal Hearts | 1
+Azure Dreams | 1
+
+## studio-0027 | medium | Name a game developed by Ubisoft Montreal
+notes: Ubisoft Montreal as lead studio, released before 2026
+Assassin's Creed | AC1 | 10
+Assassin's Creed II | AC2 | 14
+Assassin's Creed: Brotherhood | Brotherhood | 7
+Assassin's Creed: Revelations | Revelations | 4
+Assassin's Creed III | AC3 | 5
+Assassin's Creed IV: Black Flag | Black Flag; AC4 | 8
+Assassin's Creed Unity | Unity | 3
+Assassin's Creed Origins | Origins | 3
+Assassin's Creed Valhalla | Valhalla | 4
+Far Cry 3 | 8
+Far Cry 2 | 3
+Far Cry 4 | 4
+Far Cry 5 | 4
+Far Cry Primal | Primal | 2
+Far Cry New Dawn | New Dawn | 1
+Prince of Persia: The Sands of Time | Sands of Time | 5
+Prince of Persia: Warrior Within | Warrior Within | 2
+Prince of Persia: The Two Thrones | The Two Thrones | 1
+Prince of Persia (2008) | 1
+Prince of Persia: The Forgotten Sands | The Forgotten Sands | 1
+Tom Clancy's Splinter Cell | Splinter Cell | 3
+Splinter Cell: Chaos Theory | Chaos Theory | 2
+Splinter Cell: Conviction | Conviction | 1
+Watch Dogs | 4
+Watch Dogs 2 | 2
+Tom Clancy's Rainbow Six Siege | Rainbow Six Siege; R6 Siege | 6
+Rainbow Six Vegas | 1
+Rainbow Six Extraction | 1
+For Honor | 3
+Child of Light | 1
+Hyper Scape | 1
+Far Cry Instincts | 1
+
+## studio-0028 | easy | Name a game series published by Bandai Namco
+notes: Series published by Bandai Namco (or Namco/Bandai before their 2005 merger) in at least one region
+Pac-Man | 18
+Tekken | 16
+Dark Souls | 8
+Elden Ring | 8
+Soulcalibur | 8
+Tales of | Tales | 6
+Dragon Ball | Dragon Ball Z; DBZ | 7
+Naruto: Ultimate Ninja Storm | Naruto | 4
+Ace Combat | 4
+Galaga | 3
+Dig Dug | 2
+Katamari Damacy | Katamari | 4
+Ridge Racer | 3
+Little Nightmares | 3
+Code Vein | 2
+Sword Art Online | SAO | 2
+One Piece | 2
+Digimon | 2
+Mobile Suit Gundam | Gundam | 2
+Taiko no Tatsujin | Taiko Drum Master | 1
+God Eater | 1
+Armored Core | 1
+Ni no Kuni | 1
+Jump Force | 1
+Scarlet Nexus | 1
+Xevious | 1
+Mappy | 1
+Time Crisis | 1
+Mr. Driller | 1
+Klonoa | 1
+The Idolmaster | 1
+Tamagotchi | 1
+
+## studio-0029 | hard | Name a game developed by Double Fine Productions
+notes: Double Fine as lead developer (remasters included), released before 2026
+Psychonauts | 20
+Psychonauts 2 | 14
+Brütal Legend | 12
+Broken Age | 8
+Costume Quest | 6
+Costume Quest 2 | 2
+Stacking | 4
+Iron Brigade | Trenched | 3
+Massive Chalice | 3
+Headlander | 2
+Rad | 2
+The Cave | 4
+Keeper | 2
+Grim Fandango Remastered | 3
+Day of the Tentacle Remastered | 3
+Full Throttle Remastered | 2
+Hack 'n' Slash | 1
+Spacebase DF-9 | 1
+Middle Manager of Justice | 1
+Sesame Street: Once Upon a Monster | Once Upon a Monster | 1
+Kinect Party | 1
+Happy Action Theater | 1
+Psychonauts in the Rhombus of Ruin | Rhombus of Ruin | 1
+Kiln | 1
+
+## studio-0030 | medium | Name a game developed by Firaxis Games
+notes: Firaxis as lead developer, released before 2026; expansions excluded
+Sid Meier's Civilization VI | Civilization VI; Civ 6 | 16
+XCOM: Enemy Unknown | XCOM | 12
+XCOM 2 | 12
+Sid Meier's Civilization V | Civilization V; Civ 5 | 12
+Sid Meier's Civilization IV | Civilization IV; Civ 4 | 8
+Sid Meier's Civilization III | Civilization III; Civ 3 | 4
+Sid Meier's Civilization VII | Civilization VII; Civ 7 | 7
+Marvel's Midnight Suns | Midnight Suns | 5
+Sid Meier's Alpha Centauri | Alpha Centauri | 4
+Civilization: Beyond Earth | Beyond Earth | 3
+Civilization Revolution | Civ Rev | 3
+Civilization Revolution 2 | 1
+Sid Meier's Pirates! | Pirates! | 3
+Sid Meier's Railroads! | Railroads! | 1
+Sid Meier's Gettysburg! | Gettysburg! | 1
+Sid Meier's Antietam! | Antietam! | 1
+Sid Meier's Starships | Starships | 1
+Sid Meier's Ace Patrol | Ace Patrol | 1
+Civilization IV: Colonization | Colonization | 1
+Haunted Hollow | 1
+
+## studio-0031 | easy | Name a game developed by Valve
+notes: Valve as lead developer, fully released before 2026 (Steam playtests excluded)
+Half-Life | HL1 | 14
+Half-Life 2 | HL2 | 16
+Portal | 12
+Portal 2 | 12
+Team Fortress 2 | TF2 | 10
+Counter-Strike | CS | 6
+Counter-Strike: Global Offensive | CS:GO | 8
+Counter-Strike 2 | CS2 | 6
+Left 4 Dead | L4D | 6
+Left 4 Dead 2 | L4D2 | 5
+Dota 2 | 7
+Half-Life: Alyx | Alyx | 6
+Half-Life 2: Episode One | Episode One | 1
+Half-Life 2: Episode Two | Episode Two | 2
+Artifact | 1
+Team Fortress Classic | 1
+Day of Defeat | 1
+Ricochet | 1
+Deathmatch Classic | 1
+Alien Swarm | 1
+The Lab | 1
+Dota Underlords | Underlords | 1
+Aperture Desk Job | 1
+Counter-Strike: Source | CS Source | 1
+
+## studio-0032 | medium | Name a video game studio based in Poland
+notes: Developers headquartered in Poland
+CD Projekt Red | CD Projekt; CDPR | 30
+Techland | 12
+11 bit studios | 6
+People Can Fly | 5
+Bloober Team | 5
+CI Games | City Interactive | 3
+Flying Wild Hog | 3
+The Farm 51 | 2
+Reality Pump | 1
+Destructive Creations | 1
+Anshar Studios | 1
+Ten Square Games | 1
+Artifex Mundi | 1
+Fool's Theory | 1
+Vile Monarch | 1
+Movie Games | 1
+PlayWay | 1
+Huuuge Games | 1
+
+## studio-0033 | medium | Name a video game studio based in Canada
+notes: Studios located in Canada (current or past), including Canadian offices of larger publishers
+BioWare | 18
+Ubisoft Montreal | 14
+EA Vancouver | EA Canada | 6
+Relic Entertainment | Relic | 5
+Eidos-Montréal | 5
+Ubisoft Quebec | 3
+Ubisoft Toronto | 3
+Behaviour Interactive | Behaviour | 4
+Klei Entertainment | Klei | 4
+The Coalition | 3
+Rockstar Toronto | 1
+Rockstar Vancouver | 1
+Kitfox Games | 1
+DrinkBox Studios | DrinkBox | 2
+Capybara Games | Capy | 2
+Compulsion Games | 1
+Red Barrels | 2
+Hothead Games | 1
+Extremely OK Games | Maddy Makes Games; Matt Makes Games | 2
+Beenox | 1
+Radical Entertainment | Radical | 2
+Next Level Games | 2
+Digital Extremes | 3
+Phoenix Labs | 1
+Blackbird Interactive | 1
+Hinterland Studio | 1
+Typhoon Studios | 1
+Black Box Games | 1
+Motive Studio | Motive | 2
+Warner Bros. Games Montréal | WB Games Montreal | 2
+
+## studio-0034 | hard | Name a shoot 'em up developed by Cave
+notes: Games developed by Cave Co., Ltd. (Japan)
+DoDonPachi | 18
+Mushihimesama | 12
+Espgaluda | 8
+Ketsui: Kizuna Jigoku Tachi | Ketsui | 7
+Deathsmiles | 10
+Progear | Progear no Arashi | 4
+Guwange | 4
+DonPachi | 8
+DoDonPachi Daioujou | Dodonpachi 2 | 6
+DoDonPachi Daifukkatsu | DoDonPachi Resurrection | 4
+DoDonPachi SaiDaiOuJou | SaiDaiOuJou | 2
+Mushihimesama Futari | Futari | 3
+Espgaluda II | 2
+Akai Katana | 3
+Ibara | 2
+Pink Sweets: Ibara Sorekara | Pink Sweets | 1
+Dangun Feveron | 1
+ESP Ra.De. | 2
+Muchi Muchi Pork! | 1
+Deathsmiles II | 2
+
+## studio-0035 | easy | Name a game developed by Game Freak
+notes: Game Freak as lead developer, released before 2026; Pokémon spin-offs by other studios excluded
+Pokémon Red and Blue | Pokemon Red; Pokemon Blue; Red and Blue | 18
+Pokémon Gold and Silver | Pokemon Gold; Pokemon Silver; Gold and Silver | 10
+Pokémon Ruby and Sapphire | Pokemon Ruby; Pokemon Sapphire | 7
+Pokémon Diamond and Pearl | Pokemon Diamond; Pokemon Pearl | 6
+Pokémon Black and White | Pokemon Black; Pokemon White | 5
+Pokémon X and Y | Pokemon X; Pokemon Y | 5
+Pokémon Sun and Moon | Pokemon Sun; Pokemon Moon | 4
+Pokémon Sword and Shield | Pokemon Sword; Pokemon Shield | 6
+Pokémon Scarlet and Violet | Pokemon Scarlet; Pokemon Violet | 6
+Pokémon Legends: Arceus | Legends Arceus | 5
+Pokémon Legends: Z-A | Legends Z-A | 4
+Pokémon Yellow | 3
+Pokémon Crystal | 2
+Pokémon Emerald | 3
+Pokémon Platinum | 2
+Pokémon HeartGold and SoulSilver | HeartGold; SoulSilver | 3
+Pokémon FireRed and LeafGreen | FireRed; LeafGreen | 3
+Pokémon Black 2 and White 2 | Black 2; White 2 | 1
+Pokémon Omega Ruby and Alpha Sapphire | Omega Ruby; Alpha Sapphire | 1
+Pokémon Ultra Sun and Ultra Moon | Ultra Sun; Ultra Moon | 1
+Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! | Let's Go Pikachu; Let's Go Eevee | 2
+Drill Dozer | 1
+Pulseman | 1
+HarmoKnight | 1
+Tembo the Badass Elephant | 1
+Little Town Hero | 1
+Giga Wrecker | 1
+Pocket Card Jockey | 1
+Mendel Palace | Quinty | 1
+Jerry Boy | Smart Ball | 1
+Yoshi | Mario and Yoshi | 1
+
+## studio-0036 | medium | Name a game developed by Crystal Dynamics
+notes: Crystal Dynamics as lead developer, released before 2026
+Tomb Raider (2013) | Tomb Raider | 20
+Rise of the Tomb Raider | 14
+Marvel's Avengers | Avengers | 8
+Tomb Raider: Legend | 6
+Tomb Raider: Anniversary | 4
+Tomb Raider: Underworld | 4
+Lara Croft and the Guardian of Light | Guardian of Light | 3
+Lara Croft and the Temple of Osiris | Temple of Osiris | 2
+Gex | 6
+Gex: Enter the Gecko | Enter the Gecko; Gex 2 | 3
+Gex 3: Deep Cover Gecko | Gex 3; Deep Cover Gecko | 2
+Legacy of Kain: Soul Reaver | Soul Reaver | 6
+Soul Reaver 2 | 3
+Blood Omen 2 | 2
+Legacy of Kain: Defiance | Defiance | 2
+Pandemonium! | 2
+Pandemonium 2 | 1
+Crash 'n Burn | 1
+Total Eclipse | 1
+Akuji the Heartless | 1
+Mad Dash Racing | 1
+
+## studio-0037 | medium | Name a game developed by Sega's Sonic Team
+notes: Sonic Team as lead developer (incl. co-development), released before 2026; Sonic games by Sega Technical Institute or outside studios excluded
+Sonic the Hedgehog (1991) | Sonic the Hedgehog; Sonic 1 | 14
+Sonic Adventure | 12
+Sonic Adventure 2 | SA2 | 10
+Sonic Frontiers | 8
+Sonic Generations | 7
+Sonic Colors | Sonic Colours | 6
+Sonic Unleashed | 5
+Sonic Heroes | 6
+Shadow the Hedgehog | 5
+Sonic the Hedgehog (2006) | Sonic 06; Sonic 2006 | 5
+Sonic Forces | 4
+Sonic Lost World | 2
+Sonic Superstars | 2
+Nights into Dreams | NiGHTS | 4
+Phantasy Star Online | PSO | 4
+Phantasy Star Online 2 | PSO2 | 2
+Phantasy Star Universe | PSU | 1
+ChuChu Rocket! | 2
+Samba de Amigo | 2
+Billy Hatcher and the Giant Egg | Billy Hatcher | 2
+Burning Rangers | 2
+Puyo Puyo Fever | 1
+Sonic X Shadow Generations | Shadow Generations | 2
+
+## studio-0038 | easy | Name a game developed by Bungie
+notes: Bungie as lead developer, released before 2026
+Halo: Combat Evolved | Halo; Halo CE; Halo 1 | 20
+Halo 2 | 12
+Halo 3 | 14
+Halo 3: ODST | ODST | 6
+Halo: Reach | Reach | 9
+Destiny | Destiny 1 | 10
+Destiny 2 | 12
+Marathon | 4
+Marathon 2: Durandal | Marathon 2; Durandal | 2
+Marathon Infinity | 1
+Myth: The Fallen Lords | Myth | 3
+Myth II: Soulblighter | Myth 2; Soulblighter | 1
+Oni | 2
+Pathways into Darkness | 1
+Minotaur: The Labyrinths of Crete | Minotaur | 1
+Gnop! | 1
+Operation: Desert Storm | 1
+
+## studio-0039 | hard | Name a game developed by Westwood Studios
+notes: Westwood Studios / Westwood Associates (1985–2003); expansions excluded
+Command & Conquer | C&C; Tiberian Dawn | 20
+Command & Conquer: Red Alert | Red Alert | 16
+Command & Conquer: Red Alert 2 | Red Alert 2 | 10
+Command & Conquer: Tiberian Sun | Tiberian Sun | 7
+Dune II | Dune II: The Building of a Dynasty | 8
+Dune 2000 | 3
+Emperor: Battle for Dune | 3
+Command & Conquer: Renegade | Renegade | 3
+Blade Runner | 4
+Lands of Lore: The Throne of Chaos | Lands of Lore | 3
+Lands of Lore: Guardians of Destiny | Lands of Lore 2 | 1
+Lands of Lore III | 1
+Eye of the Beholder | 4
+Eye of the Beholder II: The Legend of Darkmoon | Eye of the Beholder 2 | 2
+The Legend of Kyrandia | Kyrandia | 3
+The Legend of Kyrandia: Hand of Fate | Hand of Fate | 1
+The Legend of Kyrandia: Malcolm's Revenge | Malcolm's Revenge | 1
+Nox | 2
+Earth & Beyond | 1
+Command & Conquer: Sole Survivor | Sole Survivor | 1
+BattleTech: The Crescent Hawk's Inception | 1
+Hillsfar | 1
+DragonStrike | 1
+Mars Saga | 1
+
+## studio-0040 | medium | Name a game developed by HAL Laboratory
+notes: HAL Laboratory as lead or co-developer, released before 2026
+Kirby's Dream Land | 10
+Super Smash Bros. | Smash 64; Super Smash Bros 64 | 14
+Super Smash Bros. Melee | Melee | 10
+EarthBound | Mother 2 | 8
+Kirby Super Star | Kirby Super Star Ultra | 6
+Kirby's Adventure | 6
+Kirby and the Forgotten Land | Forgotten Land | 8
+Kirby 64: The Crystal Shards | Kirby 64; Crystal Shards | 4
+Kirby Air Ride | 3
+Kirby Star Allies | 3
+Kirby: Planet Robobot | Planet Robobot | 2
+Kirby: Triple Deluxe | Triple Deluxe | 2
+Kirby's Return to Dream Land | Return to Dream Land | 3
+Kirby's Dream Land 2 | 2
+Kirby's Dream Land 3 | 1
+Kirby's Dream Course | 1
+Pokémon Snap | 3
+BoxBoy! | 2
+Adventures of Lolo | Lolo | 2
+Mother 3 | 2
+Picross 3D | 1
+Kirby: Canvas Curse | Canvas Curse | 1
+
+## studio-0041 | easy | Name a studio that has developed a Marvel video game
+notes: Lead developer of at least one released game based on Marvel Comics characters (ports excluded)
+Insomniac Games | Insomniac | 22
+Capcom | 12
+NetEase Games | NetEase | 10
+Crystal Dynamics | 5
+Eidos-Montréal | 5
+Firaxis Games | Firaxis | 4
+Raven Software | Raven | 5
+Treyarch | 4
+Beenox | 3
+Team Ninja | 3
+Neversoft | 3
+Radical Entertainment | Radical | 2
+Traveller's Tales | TT Games | 4
+Telltale Games | Telltale | 3
+Kabam | 2
+Second Dinner | 3
+Netmarble | 1
+Vicarious Visions | 1
+Konami | 2
+Gazillion Entertainment | Gazillion | 1
+Sega | 1
+Gameloft | 1
+
+## studio-0042 | medium | Name a game developed by Ryu Ga Gotoku Studio
+notes: RGG Studio, including Sega's Yakuza team before it took the RGG name; released before 2026; remasters count only if listed
+Yakuza 0 | 18
+Yakuza: Like a Dragon | Like a Dragon; Yakuza 7 | 12
+Like a Dragon: Infinite Wealth | Infinite Wealth; Yakuza 8 | 8
+Yakuza | Yakuza 1 | 6
+Yakuza Kiwami | Kiwami | 6
+Yakuza Kiwami 2 | Kiwami 2 | 4
+Yakuza 2 | 2
+Yakuza 3 | 2
+Yakuza 4 | 2
+Yakuza 5 | 2
+Yakuza 6: The Song of Life | Yakuza 6 | 3
+Judgment | 6
+Lost Judgment | 4
+Like a Dragon Gaiden: The Man Who Erased His Name | Like a Dragon Gaiden; Yakuza Gaiden | 3
+Like a Dragon: Pirate Yakuza in Hawaii | Pirate Yakuza in Hawaii; Pirate Yakuza | 3
+Like a Dragon: Ishin! | Ishin; Yakuza Ishin | 3
+Ryu ga Gotoku Kenzan! | Kenzan | 1
+Yakuza: Dead Souls | Dead Souls | 1
+Fist of the North Star: Lost Paradise | Lost Paradise | 2
+Binary Domain | 2
+Super Monkey Ball: Banana Mania | Banana Mania | 1
+
+## studio-0043 | medium | Name a video game studio based in France
+notes: Developers headquartered in France (current or past), including French studios of larger publishers
+Ubisoft | Ubisoft Paris; Ubisoft Montpellier | 18
+Quantic Dream | 12
+Don't Nod | Dontnod Entertainment | 8
+Arkane Lyon | Arkane Studios; Arkane | 8
+Sandfall Interactive | Sandfall | 8
+Asobo Studio | Asobo | 6
+Spiders | 3
+Cyanide | 2
+Ankama | 3
+Amplitude Studios | Amplitude | 3
+Motion Twin | 4
+Evil Empire | 2
+Sloclap | 3
+Shiro Games | 2
+Kylotonn | KT Racing | 1
+Eugen Systems | 1
+Gameloft | 3
+Infogrames | 2
+Cryo Interactive | Cryo | 1
+Delphine Software International | Delphine Software | 1
+Dotemu | 2
+The Game Bakers | 1
+Ubisoft Bordeaux | 1
+Ivory Tower | 1
+Microids | 1
+Pastagames | 1
+DigixArt | 1
+Lizardcube | 1
+
+## studio-0044 | hard | Name a game developed by Sega AM2
+notes: Sega AM2 (incl. earlier AM R&D Dept. #2 / Yu Suzuki's team) as lead developer
+Virtua Fighter | VF | 16
+Virtua Fighter 2 | VF2 | 6
+Virtua Fighter 3 | VF3 | 3
+Virtua Fighter 4 | VF4 | 4
+Virtua Fighter 5 | VF5 | 4
+Shenmue | 14
+Shenmue II | 6
+OutRun | 10
+Hang-On | 5
+Space Harrier | 6
+After Burner | 6
+Daytona USA | 6
+Daytona USA 2 | 1
+Virtua Cop | 3
+Virtua Cop 2 | 1
+Fighting Vipers | 2
+Super Hang-On | 1
+Power Drift | 1
+Virtua Racing | 2
+Fighters Megamix | 1
+Sonic the Fighters | 1
+Ferrari F355 Challenge | 1
+OutRun 2 | 2
+Ghost Squad | 1
+
+## studio-0045 | easy | Name a game series published by Activision
+notes: Series Activision has published (any era, including the Atari 2600 days)
+Call of Duty | CoD | 26
+Tony Hawk's Pro Skater | Tony Hawk; THPS | 12
+Guitar Hero | 10
+Crash Bandicoot | Crash | 7
+Spyro | Spyro the Dragon | 6
+Skylanders | 6
+Destiny | 4
+Pitfall! | 3
+Prototype | 2
+Sekiro: Shadows Die Twice | Sekiro | 3
+Marvel: Ultimate Alliance | Ultimate Alliance | 2
+X-Men Legends | 1
+Spider-Man | 3
+Transformers | 1
+Wolfenstein | 1
+Quake | 1
+Doom 3 | 1
+DJ Hero | 1
+True Crime | 1
+Blur | 1
+Gun | 1
+MechWarrior | 1
+Interstate '76 | 1
+Battlezone | 1
+Kaboom! | 1
+River Raid | 1
+Singularity | 1
+Hexen | 1
+Heretic | 1
+Shrek | 1
+Band Hero | 1
+
+## studio-0046 | medium | Name a video game studio based in the United Kingdom
+notes: Developers located in the UK (current or past), including UK studios of larger publishers
+Rockstar North | DMA Design | 14
+Rare | 12
+Rocksteady Studios | Rocksteady | 8
+Codemasters | 7
+Creative Assembly | 6
+Playground Games | 6
+Media Molecule | 4
+Ninja Theory | 4
+Team17 | 5
+Frontier Developments | Frontier | 4
+Sumo Digital | 3
+Rebellion Developments | Rebellion | 4
+Traveller's Tales | TT Games | 5
+Lionhead Studios | Lionhead | 5
+Bizarre Creations | 2
+Criterion Games | Criterion | 3
+Jagex | 3
+Splash Damage | 2
+Psygnosis | 3
+Evolution Studios | 1
+Free Radical Design | 2
+Hello Games | 4
+Supermassive Games | Supermassive | 3
+Firesprite | 1
+Two Point Studios | 1
+Mediatonic | 2
+Sports Interactive | 2
+Climax Studios | 1
+Rockstar Leeds | 1
+Facepunch Studios | Facepunch | 2
+The Chinese Room | 1
+Roll7 | 1
+Ubisoft Reflections | Reflections | 1
+Bullfrog Productions | Bullfrog | 2
+Introversion Software | Introversion | 1
+Ustwo Games | 1
+
+## studio-0047 | medium | Name a studio that developed a Star Wars video game
+notes: Lead developer of at least one released Star Wars game (ports excluded)
+LucasArts | 18
+BioWare | 12
+Respawn Entertainment | Respawn | 10
+EA DICE | DICE | 10
+Obsidian Entertainment | Obsidian | 6
+Pandemic Studios | Pandemic | 7
+Factor 5 | 5
+Traveller's Tales | TT Games | 6
+Raven Software | Raven | 4
+Totally Games | 2
+Massive Entertainment | Massive | 4
+Motive Studio | Motive | 2
+Aspyr | 2
+Krome Studios | Krome | 1
+Rebellion Developments | Rebellion | 1
+Sony Online Entertainment | SOE | 2
+n-Space | 1
+Capital Games | EA Capital Games | 1
+NaturalMotion | 1
+NimbleBit | 1
+Kabam | 1
+
+## studio-0048 | easy | Name a well-known game studio that has shut down
+notes: Studios closed or shut down before 2025 (even if the name was later revived)
+Westwood Studios | Westwood | 12
+Lionhead Studios | Lionhead | 10
+Visceral Games | Visceral | 8
+Telltale Games | Telltale | 8
+Midway Games | Midway | 8
+LucasArts | 8
+THQ | 6
+Tango Gameworks | Tango | 6
+Arkane Austin | 4
+Pandemic Studios | Pandemic | 4
+Bullfrog Productions | Bullfrog | 4
+Origin Systems | Origin | 2
+Looking Glass Studios | Looking Glass | 3
+Ensemble Studios | Ensemble | 3
+Clover Studio | Clover | 3
+Bizarre Creations | Bizarre | 2
+Free Radical Design | Free Radical | 2
+Black Isle Studios | Black Isle | 2
+Ion Storm | 2
+38 Studios | 2
+Junction Point Studios | Junction Point | 1
+Factor 5 | 1
+Evolution Studios | 1
+Volition | 2
+Ready at Dawn | 1
+Firewalk Studios | Firewalk | 2
+Sierra Entertainment | Sierra | 1
+Hudson Soft | Hudson | 1
+Rockstar Vancouver | 1
+Studio Liverpool | Psygnosis | 1
+Silicon Knights | 1
+Japan Studio | 1
+
+## studio-0049 | hard | Name a game developed by Spike Chunsoft, Chunsoft or Spike
+notes: Developed by Spike Chunsoft or either of its predecessor companies, released before 2026
+Danganronpa: Trigger Happy Havoc | Danganronpa | 16
+Danganronpa 2: Goodbye Despair | Danganronpa 2 | 8
+Danganronpa V3: Killing Harmony | Danganronpa V3 | 6
+Danganronpa Another Episode: Ultra Despair Girls | Ultra Despair Girls | 2
+Nine Hours, Nine Persons, Nine Doors | 999 | 8
+Zero Escape: Virtue's Last Reward | Virtue's Last Reward | 5
+Zero Escape: Zero Time Dilemma | Zero Time Dilemma | 3
+AI: The Somnium Files | AI Somnium Files | 6
+AI: The Somnium Files – Nirvana Initiative | Nirvana Initiative | 2
+Dragon Quest | Dragon Warrior; Dragon Quest I | 6
+Dragon Quest II | Dragon Warrior II | 2
+Dragon Quest III | Dragon Warrior III | 3
+Dragon Quest IV | Dragon Warrior IV | 2
+Dragon Quest V | 2
+Pokémon Mystery Dungeon | PMD | 6
+Mystery Dungeon: Shiren the Wanderer | Shiren the Wanderer; Shiren | 4
+Torneko no Daibōken | Torneko's Great Adventure | 1
+Kamaitachi no Yoru | 1
+Otogirisō | 1
+428: Shibuya Scramble | 428 | 2
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi | 4
+Fire Pro Wrestling World | 1
+Dragon Ball: Sparking! Zero | Sparking Zero | 3
+
+## studio-0050 | medium | Name a game developed by Intelligent Systems
+notes: Intelligent Systems as lead or co-developer, released before 2026; remakes count as separate games
+Fire Emblem: Three Houses | Three Houses | 12
+Fire Emblem: Awakening | Awakening | 10
+Paper Mario | 14
+Paper Mario: The Thousand-Year Door | Thousand-Year Door; TTYD | 10
+Advance Wars | 8
+Fire Emblem: Engage | Engage | 5
+Fire Emblem Fates | Fates | 4
+Fire Emblem Echoes: Shadows of Valentia | Shadows of Valentia | 2
+Fire Emblem: The Blazing Blade | Blazing Blade; Fire Emblem (GBA) | 4
+Fire Emblem: The Sacred Stones | Sacred Stones | 3
+Fire Emblem: Path of Radiance | Path of Radiance | 3
+Fire Emblem: Radiant Dawn | Radiant Dawn | 2
+Fire Emblem: Genealogy of the Holy War | Genealogy of the Holy War | 1
+Fire Emblem: Shadow Dragon and the Blade of Light | Shadow Dragon and the Blade of Light | 1
+Fire Emblem: The Binding Blade | Binding Blade | 1
+Fire Emblem: Thracia 776 | Thracia 776 | 1
+Fire Emblem Heroes | 2
+Advance Wars 2: Black Hole Rising | Advance Wars 2 | 2
+Advance Wars: Dual Strike | Dual Strike | 1
+Advance Wars: Days of Ruin | Days of Ruin | 1
+Super Paper Mario | 3
+Paper Mario: Sticker Star | Sticker Star | 2
+Paper Mario: Color Splash | Color Splash | 1
+Paper Mario: The Origami King | Origami King | 2
+Tetris Attack | Panel de Pon | 1
+Code Name: S.T.E.A.M. | 1
+Pushmo | 1
+WarioWare: Twisted! | 1
+Famicom Wars | 1
+
+## studio-0051 | easy | Name a game franchise owned by Square Enix
+notes: IP owned by Square Enix (incl. Taito) as of January 2025; series sold to Embracer in 2022 (Tomb Raider, Deus Ex, Thief, Legacy of Kain) excluded
+Final Fantasy | FF | 26
+Dragon Quest | Dragon Warrior; DQ | 14
+Kingdom Hearts | KH | 12
+Nier | 6
+Chrono Trigger | Chrono; Chrono Cross | 5
+Life Is Strange | 5
+Mana | Secret of Mana; Seiken Densetsu | 3
+Octopath Traveler | 3
+Star Ocean | 3
+SaGa | Romancing SaGa | 2
+Bravely Default | 2
+Space Invaders | 3
+Valkyrie Profile | 2
+Front Mission | 1
+Dissidia Final Fantasy | Dissidia | 2
+The World Ends with You | TWEWY | 1
+Triangle Strategy | 1
+Parasite Eve | 1
+Xenogears | 1
+Vagrant Story | 1
+Bubble Bobble | 1
+Puzzle Bobble | Bust-a-Move | 1
+Arkanoid | 1
+Drakengard | 1
+Theatrhythm | 1
+Live A Live | 1
+
+## studio-0052 | medium | Name a video game studio based in Sweden
+notes: Developers headquartered in Sweden (current or past)
+EA DICE | DICE | 18
+Mojang Studios | Mojang | 16
+Massive Entertainment | Massive | 8
+MachineGames | 5
+Avalanche Studios | Avalanche | 6
+Paradox Interactive | Paradox | 8
+Starbreeze Studios | Starbreeze | 4
+Hazelight Studios | Hazelight | 6
+Sharkmob | 2
+Fatshark | 3
+Arrowhead Game Studios | Arrowhead | 5
+Coffee Stain Studios | Coffee Stain | 4
+Tarsier Studios | Tarsier | 2
+Frictional Games | Frictional | 3
+Image & Form | 1
+Embark Studios | Embark | 3
+King | 3
+Grin | 1
+Simogo | 1
+Ghost Games | 1
+Pieces Interactive | 1
+Liquid Swords | 1
+Neon Giant | 1
+Toadman Interactive | 1
+Overkill Software | Overkill | 2
+Thunderful | 1
+
+## studio-0053 | medium | Name a game company that was acquired by Activision
+notes: Studios and companies bought by Activision or Activision Blizzard (before Microsoft's 2023 takeover), incl. via the 2008 Vivendi Games merger
+Infinity Ward | 16
+Treyarch | 12
+Blizzard Entertainment | Blizzard | 12
+King | King Digital Entertainment | 8
+Raven Software | Raven | 6
+Neversoft | 6
+Toys for Bob | 5
+Vicarious Visions | 5
+Beenox | 3
+High Moon Studios | High Moon | 2
+Bizarre Creations | 3
+RedOctane | 3
+Radical Entertainment | Radical | 2
+Sierra Entertainment | Sierra | 2
+FreeStyleGames | 2
+Demonware | 1
+Gray Matter Interactive | Gray Matter | 1
+Luxoflux | 1
+Shaba Games | 1
+Budcat Creations | 1
+Z-Axis | 1
+Proletariat | 1
+Digital Legends | 1
+
+## studio-0054 | hard | Name a game developed by Nihon Falcom
+notes: Falcom as lead developer; remakes count as separate games; released before 2026
+Ys I: Ancient Ys Vanished | Ys I; Ancient Ys Vanished | 6
+Ys VIII: Lacrimosa of Dana | Ys VIII; Lacrimosa of Dana | 12
+Ys IX: Monstrum Nox | Ys IX; Monstrum Nox | 6
+Ys Origin | 5
+Ys: The Oath in Felghana | Oath in Felghana | 5
+Ys Seven | Ys 7 | 3
+Ys X: Nordics | Ys X; Nordics | 4
+Ys: Memories of Celceta | Memories of Celceta | 3
+Ys II | 2
+Ys III: Wanderers from Ys | Wanderers from Ys | 1
+The Legend of Heroes: Trails in the Sky | Trails in the Sky | 12
+Trails in the Sky SC | Trails in the Sky Second Chapter | 3
+Trails in the Sky the 3rd | 2
+The Legend of Heroes: Trails of Cold Steel | Trails of Cold Steel; Cold Steel | 10
+Trails of Cold Steel II | Cold Steel II | 4
+Trails of Cold Steel III | Cold Steel III | 3
+Trails of Cold Steel IV | Cold Steel IV | 3
+The Legend of Heroes: Trails from Zero | Trails from Zero; Zero no Kiseki | 3
+The Legend of Heroes: Trails to Azure | Trails to Azure; Ao no Kiseki | 2
+Trails into Reverie | 2
+Trails through Daybreak | Kuro no Kiseki | 4
+Trails through Daybreak II | 2
+Trails in the Sky 1st Chapter | 2
+Dragon Slayer | 2
+Xanadu | 2
+Sorcerian | 1
+Brandish | 1
+Gurumin: A Monstrous Adventure | Gurumin | 1
+Zwei!! | 1
+Tokyo Xanadu | 2
+
+## studio-0055 | easy | Name a game franchise owned by Take-Two Interactive
+notes: IP owned by Take-Two or its labels (Rockstar, 2K, Zynga, Gearbox) as of 2025; licensed series like WWE 2K count
+Grand Theft Auto | GTA | 26
+Red Dead | Red Dead Redemption | 14
+BioShock | 8
+NBA 2K | 8
+Borderlands | 8
+Civilization | Civ | 6
+XCOM | 4
+Mafia | 4
+Max Payne | 4
+Bully | 3
+WWE 2K | 2
+Manhunt | 1
+Midnight Club | 1
+L.A. Noire | 2
+Kerbal Space Program | 1
+Duke Nukem | 1
+Brothers in Arms | 1
+Homeworld | 1
+Tiny Tina's Wonderlands | 1
+Battleborn | 1
+Spec Ops | 1
+Evolve | 1
+Top Spin | 1
+PGA Tour 2K | 1
+FarmVille | 1
+Words with Friends | 1
+
+## studio-0056 | medium | Name a game developed by Team Ninja
+notes: Koei Tecmo's Team Ninja as lead or co-developer, released before 2026; enhanced editions count separately only if listed
+Ninja Gaiden | Ninja Gaiden 2004 | 14
+Ninja Gaiden Black | 3
+Ninja Gaiden Sigma | 3
+Ninja Gaiden II | 6
+Ninja Gaiden 3 | 3
+Ninja Gaiden 4 | 4
+Ninja Gaiden 2 Black | 1
+Nioh | 14
+Nioh 2 | 8
+Wo Long: Fallen Dynasty | Wo Long | 6
+Rise of the Ronin | 6
+Stranger of Paradise: Final Fantasy Origin | Stranger of Paradise; FF Origin | 4
+Dead or Alive | DOA | 8
+Dead or Alive 2 | DOA2 | 3
+Dead or Alive 3 | DOA3 | 2
+Dead or Alive 4 | DOA4 | 2
+Dead or Alive 5 | DOA5 | 3
+Dead or Alive 6 | DOA6 | 2
+Dead or Alive Xtreme Beach Volleyball | DOAX; DOA Xtreme | 2
+Metroid: Other M | Other M | 4
+Dissidia Final Fantasy NT | Dissidia NT | 1
+Marvel Ultimate Alliance 3: The Black Order | Ultimate Alliance 3; MUA3 | 2
+
+## studio-0057 | medium | Name a game developed by LucasArts
+notes: LucasArts (incl. Lucasfilm Games era, 1982–2013) as lead developer
+The Secret of Monkey Island | Monkey Island | 16
+Grim Fandango | 12
+Day of the Tentacle | 8
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 6
+The Curse of Monkey Island | 4
+Escape from Monkey Island | 2
+Full Throttle | 6
+Maniac Mansion | 6
+Sam & Max Hit the Road | 4
+Loom | 3
+Indiana Jones and the Fate of Atlantis | Fate of Atlantis | 4
+Indiana Jones and the Infernal Machine | Infernal Machine | 1
+The Dig | 2
+Zak McKracken and the Alien Mindbenders | Zak McKracken | 2
+Star Wars: Dark Forces | Dark Forces | 5
+Star Wars Jedi Knight: Dark Forces II | Jedi Knight; Dark Forces II | 4
+Star Wars: Republic Commando | Republic Commando | 4
+Star Wars: The Force Unleashed | The Force Unleashed | 6
+Star Wars: The Force Unleashed II | Force Unleashed II | 2
+Star Wars Episode I: Racer | Episode I Racer; Star Wars Racer | 3
+Star Wars: Shadows of the Empire | Shadows of the Empire | 2
+Star Wars: Rebel Assault | Rebel Assault | 2
+Outlaws | 1
+Ballblazer | 1
+Rescue on Fractalus! | 1
+Habitat | 1
+
+## studio-0058 | easy | Name a game developed by Traveller's Tales or TT Games
+notes: Traveller's Tales / TT Games (incl. TT Fusion) as lead developer, released before 2026
+Lego Star Wars: The Video Game | Lego Star Wars | 18
+Lego Star Wars: The Complete Saga | Complete Saga | 6
+Lego Star Wars: The Skywalker Saga | Skywalker Saga | 10
+Lego Star Wars II: The Original Trilogy | Lego Star Wars 2; Original Trilogy | 4
+Lego Batman: The Videogame | Lego Batman | 8
+Lego Batman 2: DC Super Heroes | Lego Batman 2 | 4
+Lego Batman 3: Beyond Gotham | Lego Batman 3; Beyond Gotham | 2
+Lego Indiana Jones: The Original Adventures | Lego Indiana Jones | 5
+Lego Harry Potter: Years 1–4 | Lego Harry Potter | 7
+Lego Harry Potter: Years 5–7 | 2
+Lego Marvel Super Heroes | Lego Marvel | 7
+Lego Marvel Super Heroes 2 | Lego Marvel 2 | 2
+Lego Marvel's Avengers | Lego Avengers | 2
+Lego The Lord of the Rings | Lego Lord of the Rings | 3
+Lego The Hobbit | 1
+Lego Jurassic World | 3
+Lego Dimensions | 3
+Lego City Undercover | 3
+Lego DC Super-Villains | 1
+Lego The Incredibles | 1
+Lego Pirates of the Caribbean: The Video Game | Lego Pirates of the Caribbean | 1
+The Lego Movie Videogame | Lego Movie | 2
+Lego Worlds | 1
+Sonic 3D Blast | Sonic 3D | 2
+Sonic R | 2
+Crash Bandicoot: The Wrath of Cortex | Wrath of Cortex | 2
+Crash Twinsanity | Twinsanity | 1
+Toy Story | 1
+Mickey Mania | 1
+A Bug's Life | 1
+Haven: Call of the King | 1
+Puggsy | 1
+Lego Star Wars III: The Clone Wars | Lego Star Wars 3; Lego Clone Wars | 2
+
+## studio-0059 | hard | Name a game company that was acquired by Take-Two Interactive
+notes: Companies bought by Take-Two or its Rockstar and 2K labels before 2025, incl. studios later renamed
+Zynga | 14
+Gearbox Software | Gearbox | 14
+DMA Design | Rockstar North | 12
+Firaxis Games | Firaxis | 10
+Irrational Games | Ghost Story Games; 2K Boston | 8
+Visual Concepts | 6
+Angel Studios | Rockstar San Diego | 6
+Mad Doc Software | Rockstar New England | 2
+Gathering of Developers | GodGames | 2
+Kush Games | 1
+Nordeus | 2
+Playdots | 1
+Socialpoint | 1
+Dynamixyz | 1
+PopTop Software | PopTop | 2
+Frog City Software | 1
+Indie Built | Access Software | 1
+Cat Daddy Games | 1
+Barking Dog Studios | Rockstar Vancouver | 1
+TalonSoft | 1
+
+## studio-0060 | medium | Name a game developed by Level-5
+notes: Level-5 as lead developer, released before 2026
+Professor Layton and the Curious Village | Curious Village; Professor Layton | 14
+Professor Layton and the Diabolical Box | Diabolical Box; Pandora's Box | 4
+Professor Layton and the Unwound Future | Unwound Future | 3
+Professor Layton and the Last Specter | Last Specter | 2
+Professor Layton and the Miracle Mask | Miracle Mask | 2
+Professor Layton and the Azran Legacy | Azran Legacy | 1
+Layton's Mystery Journey | 1
+Professor Layton vs. Phoenix Wright: Ace Attorney | Layton vs Wright | 2
+Ni no Kuni: Wrath of the White Witch | Ni no Kuni | 10
+Ni no Kuni II: Revenant Kingdom | Ni no Kuni 2; Revenant Kingdom | 6
+Dark Cloud | 8
+Dark Cloud 2 | Dark Chronicle | 5
+Rogue Galaxy | 5
+Dragon Quest VIII: Journey of the Cursed King | Dragon Quest VIII | 8
+Dragon Quest IX: Sentinels of the Starry Skies | Dragon Quest IX | 4
+Inazuma Eleven | 4
+Yo-kai Watch | 6
+Yo-kai Watch 2 | 1
+Jeanne d'Arc | 2
+White Knight Chronicles | 3
+Fantasy Life | 3
+Fantasy Life i: The Girl Who Steals Time | Fantasy Life i | 2
+Snack World | 1
+Little Battlers eXperience | LBX | 1
+Inazuma Eleven: Victory Road | 1
+
+## studio-0061 | easy | Name a game developed by EA DICE
+notes: DICE (incl. Digital Illusions era) as lead developer, released before 2026; expansions excluded
+Battlefield 1942 | 8
+Battlefield 2 | BF2 | 6
+Battlefield 3 | BF3 | 10
+Battlefield 4 | BF4 | 10
+Battlefield 1 | BF1 | 10
+Battlefield V | BF5 | 6
+Battlefield 2042 | BF2042 | 6
+Battlefield 6 | BF6 | 6
+Battlefield: Bad Company | Bad Company | 4
+Battlefield: Bad Company 2 | Bad Company 2; BFBC2 | 6
+Battlefield Vietnam | 2
+Battlefield 2142 | 2
+Battlefield 1943 | 1
+Battlefield Heroes | 1
+Mirror's Edge | 8
+Mirror's Edge Catalyst | 3
+Star Wars Battlefront (2015) | Star Wars Battlefront; Battlefront | 8
+Star Wars Battlefront II (2017) | Battlefront II | 6
+RalliSport Challenge | 1
+RalliSport Challenge 2 | 1
+Pinball Dreams | 1
+Pinball Fantasies | 1
+Motorhead | 1
+
+## studio-0062 | medium | Name a game studio owned by Ubisoft
+notes: Ubisoft-owned studios as of January 2025 (closed studios excluded)
+Ubisoft Montreal | 20
+Ubisoft Quebec | 8
+Ubisoft Toronto | 6
+Ubisoft Paris | 6
+Ubisoft Montpellier | 4
+Massive Entertainment | Massive | 8
+Red Storm Entertainment | Red Storm | 4
+Ubisoft Reflections | Reflections | 3
+Blue Byte | 3
+Ivory Tower | 2
+Ubisoft Annecy | 2
+Ubisoft Bordeaux | 2
+Ubisoft Sofia | 2
+Ubisoft Kyiv | 1
+Ubisoft Shanghai | 2
+Ubisoft Chengdu | 1
+Ubisoft Pune | 1
+Ubisoft Singapore | 2
+Ubisoft Barcelona | 1
+Ubisoft Milan | 2
+Ubisoft Halifax | 1
+RedLynx | 2
+Nadeo | 2
+Ketchapp | 1
+Blue Mammoth Games | Blue Mammoth | 1
+Kolibri Games | 1
+Ubisoft Berlin | 1
+Ubisoft Belgrade | 1
+Ubisoft Philippines | 1
+Ubisoft Abu Dhabi | 1
+
+## studio-0063 | hard | Name a game developed by Bullfrog Productions
+notes: Bullfrog (1987–2001) as lead developer; expansions excluded
+Theme Hospital | 16
+Dungeon Keeper | 16
+Populous | 14
+Theme Park | 12
+Dungeon Keeper 2 | 8
+Syndicate | 8
+Populous II: Trials of the Olympian Gods | Populous II | 4
+Populous: The Beginning | Populous 3 | 4
+Magic Carpet | 5
+Magic Carpet 2 | 2
+Syndicate Wars | 4
+Powermonger | 3
+Hi-Octane | 1
+Flood | 1
+Fusion | 1
+Gene Wars | 1
+Theme Park World | Sim Theme Park | 2
+
+## studio-0064 | medium | Name a game developed by Harmonix
+notes: Harmonix as lead developer, released before 2026
+Rock Band | 16
+Rock Band 2 | 6
+Rock Band 3 | 5
+Rock Band 4 | 5
+The Beatles: Rock Band | 5
+Green Day: Rock Band | 1
+Guitar Hero | 14
+Guitar Hero II | 6
+Guitar Hero Encore: Rocks the 80s | Rocks the 80s | 1
+Dance Central | 8
+Dance Central 2 | 2
+Dance Central 3 | 2
+Dance Central Spotlight | 1
+Frequency | 3
+Amplitude | 4
+Fantasia: Music Evolved | 1
+Fuser | 3
+Karaoke Revolution | 2
+Rock Band VR | 1
+Chroma | 1
+DropMix | 1
+Fortnite Festival | 4
+EyeToy: AntiGrav | AntiGrav | 1
+Phase | 1
+Rock Band Blitz | 1
+
+## studio-0065 | easy | Name a game developed by Maxis
+notes: Maxis (incl. EA's Maxis-branded studios) as lead developer, released before 2026; expansions and stuff packs excluded
+The Sims | Sims 1 | 18
+The Sims 2 | 10
+The Sims 3 | 10
+The Sims 4 | 14
+SimCity | SimCity Classic | 10
+SimCity 2000 | 8
+SimCity 3000 | 5
+SimCity 4 | 5
+SimCity (2013) | 4
+Spore | 8
+SimEarth | 2
+SimAnt | 2
+SimLife | 1
+SimCopter | 2
+Streets of SimCity | 1
+SimFarm | 1
+The Sims Online | 1
+The Sims Medieval | 1
+Darkspore | 1
+
+## studio-0066 | medium | Name a Square Enix-published game made by an outside developer
+notes: Published by Square Enix but developed or co-developed by a studio Square Enix did not own at the time, released before 2026
+Nier: Automata | Automata | 12
+Life Is Strange | 12
+Octopath Traveler | 6
+Bravely Default | 5
+Triangle Strategy | 3
+Life Is Strange: True Colors | True Colors | 3
+Life Is Strange: Double Exposure | Double Exposure | 2
+Life Is Strange: Before the Storm | Before the Storm | 3
+Outriders | 4
+Sleeping Dogs | 6
+Murdered: Soul Suspect | 1
+Valkyrie Elysium | 1
+Harvestella | 1
+The DioField Chronicle | 1
+Visions of Mana | 2
+Nier Replicant ver.1.22 | Nier Replicant | 3
+Just Cause 2 | 6
+Life Is Strange 2 | 3
+Stranger of Paradise: Final Fantasy Origin | Stranger of Paradise | 2
+Dissidia Final Fantasy NT | Dissidia NT | 1
+Theatrhythm Final Bar Line | 1
+Just Cause 3 | 3
+Just Cause 4 | 2
+Babylon's Fall | 2
+Drakengard 3 | 1
+Star Ocean: The Divine Force | 2
+Octopath Traveler II | 2
+Bravely Second: End Layer | Bravely Second | 1
+Dragon Quest Heroes | 1
+
+## studio-0067 | hard | Name a game developed by Origin Systems
+notes: Origin Systems (1983–2004) as lead developer; expansions excluded
+Ultima Online | UO | 14
+Ultima IV: Quest of the Avatar | Ultima IV | 8
+Ultima VII: The Black Gate | Ultima VII | 8
+Ultima III: Exodus | Ultima III | 3
+Ultima V: Warriors of Destiny | Ultima V | 3
+Ultima VI: The False Prophet | Ultima VI | 3
+Ultima VIII: Pagan | Ultima VIII | 2
+Ultima IX: Ascension | Ultima IX | 2
+Ultima VII Part Two: Serpent Isle | Serpent Isle | 1
+Wing Commander | 12
+Wing Commander II | 4
+Wing Commander III: Heart of the Tiger | Wing Commander III | 5
+Wing Commander IV: The Price of Freedom | Wing Commander IV | 3
+Wing Commander: Privateer | Privateer | 4
+Wing Commander Armada | 1
+Strike Commander | 2
+Pacific Strike | 1
+Crusader: No Remorse | 3
+Crusader: No Regret | 1
+Worlds of Ultima: The Savage Empire | Savage Empire | 1
+Worlds of Ultima: Martian Dreams | Martian Dreams | 1
+Autoduel | 1
+Moebius | 1
+2400 A.D. | 1
+Times of Lore | 1
+Bad Blood | 1
+Jane's AH-64D Longbow | 1
+
+## studio-0068 | easy | Name a game developed by Treyarch
+notes: Treyarch as lead developer, released before 2026
+Call of Duty: Black Ops | Black Ops | 18
+Call of Duty: Black Ops II | Black Ops 2 | 12
+Call of Duty: Black Ops III | Black Ops 3 | 8
+Call of Duty: Black Ops 4 | 5
+Call of Duty: Black Ops Cold War | Cold War | 6
+Call of Duty: Black Ops 6 | Black Ops 6 | 8
+Call of Duty: Black Ops 7 | Black Ops 7 | 4
+Call of Duty: World at War | World at War; WaW | 10
+Call of Duty 3 | 4
+Call of Duty 2: Big Red One | Big Red One | 2
+Spider-Man (2002) | Spider-Man: The Movie | 3
+Spider-Man 2 (2004) | Spider-Man 2 | 6
+Spider-Man 3 (2007) | Spider-Man 3 | 2
+Ultimate Spider-Man | 3
+Quantum of Solace | 007: Quantum of Solace | 2
+Minority Report: Everybody Runs | Minority Report | 1
+Kelly Slater's Pro Surfer | 1
+Die by the Sword | 1
+
+## studio-0069 | medium | Name a game developed by Neversoft
+notes: Neversoft (1994–2014) as lead developer
+Tony Hawk's Pro Skater | THPS | 18
+Tony Hawk's Pro Skater 2 | THPS2 | 12
+Tony Hawk's Pro Skater 3 | THPS3 | 6
+Tony Hawk's Pro Skater 4 | THPS4 | 4
+Tony Hawk's Underground | THUG | 8
+Tony Hawk's Underground 2 | THUG 2 | 4
+Tony Hawk's American Wasteland | American Wasteland | 3
+Tony Hawk's Project 8 | Project 8 | 2
+Tony Hawk's Proving Ground | Proving Ground | 2
+Guitar Hero III: Legends of Rock | Guitar Hero III | 10
+Guitar Hero World Tour | 5
+Guitar Hero: Metallica | 2
+Guitar Hero 5 | 3
+Guitar Hero: Warriors of Rock | Warriors of Rock | 2
+Guitar Hero: Aerosmith | 1
+Band Hero | 1
+Spider-Man (2000) | Spider-Man | 6
+Apocalypse | 2
+Skeleton Warriors | 1
+Gun | 3
+
+## studio-0070 | hard | Name a game developed by Gust
+notes: Gust (Koei Tecmo) as lead developer, released before 2026
+Atelier Ryza: Ever Darkness & the Secret Hideout | Atelier Ryza | 16
+Atelier Ryza 2: Lost Legends & the Secret Fairy | Atelier Ryza 2 | 5
+Atelier Ryza 3: Alchemist of the End & the Secret Key | Atelier Ryza 3 | 4
+Atelier Sophie: The Alchemist of the Mysterious Book | Atelier Sophie | 5
+Atelier Sophie 2: The Alchemist of the Mysterious Dream | Atelier Sophie 2 | 2
+Atelier Rorona: The Alchemist of Arland | Atelier Rorona | 5
+Atelier Totori: The Adventurer of Arland | Atelier Totori | 3
+Atelier Meruru: The Apprentice of Arland | Atelier Meruru | 3
+Atelier Ayesha: The Alchemist of Dusk | Atelier Ayesha | 2
+Atelier Escha & Logy: Alchemists of the Dusk Sky | Atelier Escha and Logy | 2
+Atelier Shallie: Alchemists of the Dusk Sea | Atelier Shallie | 1
+Atelier Firis: The Alchemist and the Mysterious Journey | Atelier Firis | 2
+Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings | Atelier Lydie and Suelle | 1
+Atelier Lulua: The Scion of Arland | Atelier Lulua | 1
+Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Atelier Yumia | 3
+Atelier Marie: The Alchemist of Salburg | Atelier Marie | 2
+Atelier Iris: Eternal Mana | Atelier Iris | 3
+Atelier Annie: Alchemists of Sera Island | Atelier Annie | 1
+Mana Khemia: Alchemists of Al-Revis | Mana Khemia | 2
+Ar tonelico: Melody of Elemia | Ar tonelico | 4
+Ar tonelico II: Melody of Metafalica | Ar tonelico 2 | 1
+Ar Nosurge: Ode to an Unborn Star | Ar Nosurge | 1
+Blue Reflection | 3
+Blue Reflection: Second Light | 1
+Nights of Azure | 2
+Nights of Azure 2: Bride of the New Moon | Nights of Azure 2 | 1
+
+## studio-0071 | easy | Name a game developed by Bethesda Game Studios or Bethesda Softworks
+notes: Developed in-house by Bethesda Softworks (before 2001) or Bethesda Game Studios, released before 2026; expansions and remasters by others excluded
+The Elder Scrolls V: Skyrim | Skyrim | 24
+The Elder Scrolls IV: Oblivion | Oblivion | 12
+The Elder Scrolls III: Morrowind | Morrowind | 8
+Fallout 3 | 10
+Fallout 4 | 12
+Fallout 76 | 6
+Starfield | 10
+Fallout Shelter | 3
+The Elder Scrolls: Blades | Blades | 1
+The Elder Scrolls: Arena | Arena | 2
+The Elder Scrolls II: Daggerfall | Daggerfall | 3
+An Elder Scrolls Legend: Battlespire | Battlespire | 1
+The Elder Scrolls Adventures: Redguard | Redguard | 1
+The Terminator: Future Shock | Future Shock | 1
+SkyNET | 1
+The Terminator | 1
+Wayne Gretzky Hockey | 1
+Gridiron! | 1
+
+## studio-0072 | medium | Name a game developed by Koei Tecmo's Omega Force
+notes: Omega Force as lead or co-developer, released before 2026; expansions/enhanced editions excluded
+Dynasty Warriors | Shin Sangokumusou | 18
+Samurai Warriors | 8
+Hyrule Warriors | 10
+Hyrule Warriors: Age of Calamity | Age of Calamity | 6
+Fire Emblem Warriors | 4
+Fire Emblem Warriors: Three Hopes | Three Hopes | 2
+Persona 5 Strikers | 4
+Warriors Orochi | 3
+One Piece: Pirate Warriors | Pirate Warriors | 3
+Dragon Quest Heroes | 2
+Attack on Titan | Attack on Titan: Wings of Freedom | 2
+Berserk and the Band of the Hawk | 1
+Toukiden | 1
+Wild Hearts | 3
+Fist of the North Star: Ken's Rage | Ken's Rage | 1
+Bladestorm: The Hundred Years' War | Bladestorm | 1
+Dynasty Warriors: Origins | 3
+Dynasty Warriors: Gundam | 1
+Warriors All-Stars | 1
+Arslan: The Warriors of Legend | 1
+Dynasty Warriors 9 | 1
+Samurai Warriors 5 | 1
+
+## studio-0073 | medium | Name a game company headquartered in South Korea
+notes: Developers or publishers headquartered in South Korea
+Nexon | 16
+NCSoft | 14
+Krafton | Bluehole; PUBG Corporation | 14
+Netmarble | 8
+Pearl Abyss | 8
+Smilegate | 6
+Shift Up | 7
+Com2uS | 3
+Gravity | 3
+Webzen | 2
+Kakao Games | 3
+Neowiz | 3
+Devsisters | 2
+Gamevil | 1
+Wemade | 2
+Neople | 2
+Round8 Studio | 1
+Joycity | 1
+NHN | 1
+Actoz Soft | 1
+Nat Games | 1
+Line Games | 1
+
+## studio-0074 | hard | Name a game studio with an animal in its name
+notes: Real game developers or publishers whose name contains an animal (incl. birds, fish, insects; mythical creatures excluded)
+Naughty Dog | 22
+Raven Software | Raven | 10
+Bullfrog Productions | Bullfrog | 8
+Lionhead Studios | Lionhead | 8
+Fatshark | 4
+Flying Wild Hog | 3
+Sharkmob | 2
+Owlcat Games | Owlcat | 3
+Kitfox Games | Kitfox | 2
+Turtle Rock Studios | Turtle Rock | 4
+Chucklefish | 3
+Lizardcube | 1
+Big Fish Games | Big Fish | 2
+Firefly Studios | Firefly | 2
+Frogwares | 2
+Hipster Whale | 1
+Eagle Dynamics | 1
+Red Fly Studio | 1
+Spiders | 1
+Crows Crows Crows | 1
+WolfEye Studios | WolfEye | 1
+Blue Mammoth Games | Blue Mammoth | 1
+RedLynx | 1
+Grasshopper Manufacture | Grasshopper | 3
+Cat Daddy Games | 1
+Barking Dog Studios | 1
+Blackbird Interactive | 1
+Wolfire Games | 1
+Ape Inc. | 1
+
+## studio-0075 | easy | Name a game franchise owned by Warner Bros. Games
+notes: Series whose game rights Warner Bros. owns (incl. DC, Wizarding World and ex-Midway IP), as of 2025
+Mortal Kombat | MK | 24
+Batman: Arkham | Batman; Arkham | 18
+Hogwarts Legacy | Harry Potter | 12
+Middle-earth: Shadow of Mordor | Shadow of Mordor; Shadow of War | 8
+Injustice | 8
+MultiVersus | 4
+F.E.A.R. | 3
+Condemned | 2
+Gauntlet | 2
+Spy Hunter | 1
+Rampage | 2
+Joust | 1
+Defender | 1
+Robotron: 2084 | Robotron | 1
+Suicide Squad: Kill the Justice League | Suicide Squad | 3
+Gotham Knights | 2
+Mad Max | 1
+Scribblenauts | 2
+Looney Tunes | 1
+NARC | 1
+
+## studio-0076 | medium | Name a game company with a number in its name
+notes: Real developers or publishers whose name contains a numeral or number word
+343 Industries | 343 | 14
+2K | 2K Games | 14
+4A Games | 8
+11 bit studios | 11 bit | 6
+3D Realms | 5
+The 3DO Company | 3DO | 4
+Team17 | 6
+Level-5 | 6
+Turn 10 Studios | Turn 10 | 4
+Factor 5 | 2
+5th Cell | 2
+4J Studios | 1
+38 Studios | 1
+989 Studios | 1
+1-Up Studio | 1
+22cans | 1
+2D Boy | 1
+17-Bit | 1
+10 Chambers | 1
+1047 Games | 1
+Sega AM2 | AM2 | 1
+31st Union | 1
+8-4 | 1
+
+## studio-0077 | medium | Name a game developed by Raven Software
+notes: Raven Software as lead developer (co-developed Call of Duty titles excluded), released before 2026
+Heretic | 10
+Hexen: Beyond Heretic | Hexen | 10
+Hexen II | 4
+Heretic II | 4
+Soldier of Fortune | 8
+Soldier of Fortune II: Double Helix | Soldier of Fortune 2 | 3
+Star Trek: Voyager – Elite Force | Elite Force | 4
+Star Wars Jedi Knight II: Jedi Outcast | Jedi Outcast | 10
+Star Wars Jedi Knight: Jedi Academy | Jedi Academy | 10
+Quake 4 | 6
+X-Men Legends | 5
+X-Men Legends II: Rise of Apocalypse | X-Men Legends 2 | 3
+Marvel: Ultimate Alliance | 6
+Wolfenstein (2009) | Wolfenstein | 4
+Singularity | 5
+X-Men Origins: Wolverine | 3
+Black Crypt | 1
+ShadowCaster | 1
+CyClones | 1
+Necrodome | 1
+Mageslayer | 1
+Take No Prisoners | 1
+
+## studio-0078 | easy | Name a video game publisher headquartered in Europe
+notes: Publishers whose headquarters is in a European country (current or past)
+Ubisoft | 22
+CD Projekt | CD Projekt Red | 14
+Paradox Interactive | Paradox | 8
+Embracer Group | Embracer; THQ Nordic | 7
+Focus Entertainment | Focus Home Interactive | 4
+Team17 | 4
+Codemasters | 3
+Frontier Developments | Frontier | 3
+Rovio | 2
+Supercell | 3
+Remedy Entertainment | Remedy | 2
+505 Games | 3
+Kalypso Media | Kalypso | 2
+Daedalic Entertainment | Daedalic | 2
+Nacon | Bigben Interactive | 2
+Atari SA | Infogrames | 2
+Koch Media | Plaion; Deep Silver | 3
+Thunderful | 1
+Raw Fury | 1
+Microids | 1
+Bohemia Interactive | 1
+Techland | 2
+11 bit studios | 1
+Funcom | 1
+Starbreeze | 1
+Ocean Software | 1
+Psygnosis | 1
+Eidos Interactive | Eidos | 2
+Rebellion | 1
+Curve Games | 1
+Kwalee | 1
+Sold Out | 1
+
+## studio-0079 | hard | Name a game developer headquartered in Finland
+notes: Developers headquartered in Finland (current or past)
+Remedy Entertainment | Remedy | 22
+Supercell | 18
+Rovio Entertainment | Rovio | 14
+Housemarque | 10
+Frozenbyte | 5
+Bugbear Entertainment | Bugbear | 4
+Colossal Order | 6
+RedLynx | 3
+Seriously Digital Entertainment | Seriously | 1
+Next Games | 1
+Small Giant Games | 1
+Frogmind | 1
+Metacore | 1
+10tons | 1
+Sulake | 1
+Mountain Sheep | 1
+Fingersoft | 2
+Futuremark | 1
+
+## studio-0080 | hard | Name a video game studio based in Germany
+notes: Developers headquartered in Germany (current or past)
+Crytek | 18
+Piranha Bytes | 10
+Yager Development | Yager | 5
+Blue Byte | 6
+Daedalic Entertainment | Daedalic | 6
+Deck13 Interactive | Deck13 | 5
+Mimimi Games | Mimimi | 4
+King Art Games | King Art | 3
+Related Designs | 1
+Spellbound Entertainment | Spellbound | 1
+Ascaron Entertainment | Ascaron | 2
+Bigpoint | 1
+InnoGames | 2
+Goodgame Studios | 1
+Black Forest Games | 2
+Keen Games | 1
+Egosoft | 2
+Wooga | 1
+Funatics | 1
+Radon Labs | 1
+Factor 5 | 1
+Rainbow Arts | 1
+Thalion Software | 1
+
+## studio-0081 | easy | Name a game studio that is or was owned by Electronic Arts
+notes: Studios owned by EA at any point (incl. those later closed or renamed)
+EA DICE | DICE | 16
+BioWare | 14
+Respawn Entertainment | Respawn | 12
+Maxis | 10
+Criterion Games | Criterion | 6
+Visceral Games | Visceral; EA Redwood Shores | 6
+Westwood Studios | Westwood | 5
+Codemasters | 4
+Motive Studio | Motive | 3
+PopCap Games | PopCap | 4
+EA Vancouver | EA Canada | 3
+EA Tiburon | Tiburon; EA Orlando | 2
+Bullfrog Productions | Bullfrog | 3
+Origin Systems | Origin | 2
+Pandemic Studios | Pandemic | 2
+Mythic Entertainment | Mythic | 1
+Black Box Games | EA Black Box | 1
+Danger Close Games | Danger Close; DreamWorks Interactive | 1
+Ghost Games | 1
+Glu Mobile | Glu | 1
+Playdemic | 1
+Capital Games | 1
+Ripple Effect Studios | Ripple Effect | 1
+Full Circle | 1
+Phenomic | 1
+Playfish | 1
+Chillingo | 1
+JAMDAT Mobile | JAMDAT | 1
+
+## studio-0082 | medium | Name a game franchise owned by Embracer Group
+notes: IP owned by Embracer Group or its subsidiaries as of January 2025 (Gearbox and Saber IP sold in 2024 excluded)
+Tomb Raider | 18
+Deus Ex | 8
+Saints Row | 8
+Metro | Metro 2033 | 8
+Dead Island | 8
+Kingdom Come: Deliverance | Kingdom Come | 7
+Darksiders | 5
+Red Faction | 3
+Destroy All Humans! | 3
+Satisfactory | 3
+Goat Simulator | 4
+Deep Rock Galactic | 3
+Killing Floor | 3
+Gothic | 2
+Risen | 1
+ELEX | 1
+TimeSplitters | 2
+Thief | 3
+Legacy of Kain | 3
+MX vs ATV | 1
+Biomutant | 1
+SpellForce | 1
+Titan Quest | 1
+Alone in the Dark | 1
+Outcast | 1
+Wreckfest | 1
+Homefront | 1
+Jagged Alliance | 1
+Sacred | 1
+The Lord of the Rings | Middle-earth | 2
+
+## studio-0083 | hard | Name a game developed by CyberConnect2
+notes: CyberConnect2 as lead developer, released before 2026
+Naruto Shippuden: Ultimate Ninja Storm 4 | Ultimate Ninja Storm 4; Storm 4 | 10
+Naruto: Ultimate Ninja Storm | Ultimate Ninja Storm | 10
+Naruto Shippuden: Ultimate Ninja Storm 2 | Ultimate Ninja Storm 2; Storm 2 | 5
+Naruto Shippuden: Ultimate Ninja Storm 3 | Ultimate Ninja Storm 3; Storm 3 | 4
+Naruto Shippuden: Ultimate Ninja Storm Generations | Storm Generations | 2
+Naruto Shippuden: Ultimate Ninja Storm Revolution | Storm Revolution | 2
+Naruto x Boruto: Ultimate Ninja Storm Connections | Storm Connections | 2
+Naruto: Ultimate Ninja | 4
+Dragon Ball Z: Kakarot | Kakarot | 12
+Asura's Wrath | 10
+JoJo's Bizarre Adventure: All Star Battle | All Star Battle | 5
+JoJo's Bizarre Adventure: Eyes of Heaven | Eyes of Heaven | 2
+Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles | Hinokami Chronicles | 6
+.hack//Infection | .hack | 6
+.hack//G.U. | 3
+Tail Concerto | 1
+Solatorobo: Red the Hunter | Solatorobo | 2
+Fuga: Melodies of Steel | Fuga | 2
+Silent Bomber | 1
+
+## studio-0084 | medium | Name a game franchise owned by Koei Tecmo
+notes: IP owned by Koei Tecmo (incl. Gust, Omega Force, Team Ninja and pre-merger Koei/Tecmo)
+Dynasty Warriors | 18
+Ninja Gaiden | 14
+Dead or Alive | DOA | 12
+Nioh | 10
+Samurai Warriors | 6
+Romance of the Three Kingdoms | 5
+Nobunaga's Ambition | 4
+Atelier | 5
+Fatal Frame | Project Zero | 5
+Warriors Orochi | 3
+Rygar | 2
+Tecmo Bowl | 2
+Monster Rancher | 2
+Deception | Kagero | 1
+Uncharted Waters | 1
+Winning Post | 1
+Solomon's Key | 1
+Toukiden | 1
+Wo Long | 1
+Blue Reflection | 1
+Ar tonelico | 1
+
+## studio-0085 | easy | Name a video game studio based in California
+notes: Game companies headquartered in California (current or past)
+Blizzard Entertainment | Blizzard | 16
+Naughty Dog | 14
+Insomniac Games | Insomniac | 8
+Santa Monica Studio | Sony Santa Monica | 7
+Riot Games | Riot | 8
+Respawn Entertainment | Respawn | 6
+Electronic Arts | EA | 8
+Activision | 5
+Treyarch | 4
+Infinity Ward | 5
+Sledgehammer Games | Sledgehammer | 2
+Maxis | 3
+Double Fine Productions | Double Fine | 3
+Telltale Games | Telltale | 2
+2K | 2
+Visual Concepts | 1
+Crystal Dynamics | 2
+Rockstar San Diego | 2
+High Moon Studios | 1
+Toys for Bob | 1
+LucasArts | 3
+Sony Interactive Entertainment | Sony; SIE | 3
+Zynga | 1
+Supergiant Games | Supergiant | 2
+Psyonix | 1
+Cloud Imperium Games | Cloud Imperium | 1
+Neversoft | 1
+Thatgamecompany | 2
+Annapurna Interactive | Annapurna | 1
+Ready at Dawn | 1
+Sierra On-Line | Sierra | 1
+Atari | 2
+
+## studio-0086 | medium | Name a PlayStation-published game made by a third-party studio
+notes: Published by Sony Interactive Entertainment but developed by a studio Sony did not own at release, released before 2026
+Death Stranding | 14
+Bloodborne | 12
+Detroit: Become Human | Detroit | 8
+Heavy Rain | 6
+Beyond: Two Souls | 3
+Until Dawn | 6
+Stellar Blade | 8
+Helldivers 2 | 10
+Helldivers | 2
+Rise of the Ronin | 4
+Journey | 6
+Flower | 2
+flOw | 1
+Marvel's Spider-Man | Spider-Man | 6
+Shadow of the Colossus (2018) | 3
+The Order: 1886 | 3
+Demon's Souls | 4
+Déraciné | 1
+Patapon | 1
+Tokyo Jungle | 1
+Fat Princess | 1
+Sly Cooper: Thieves in Time | Thieves in Time | 1
+Death Stranding 2: On the Beach | Death Stranding 2 | 6
+
+## studio-0087 | hard | Name a game developed by Interplay or its Black Isle Studios division
+notes: Developed in-house by Interplay Productions or Black Isle Studios (games only published by Interplay excluded)
+Fallout | Fallout 1 | 20
+Fallout 2 | 14
+Planescape: Torment | Planescape | 12
+Icewind Dale | 8
+Icewind Dale II | 4
+Wasteland | 6
+The Bard's Tale | 5
+The Bard's Tale II: The Destiny Knight | Bard's Tale II | 1
+The Bard's Tale III: Thief of Fate | Bard's Tale III | 1
+Battle Chess | 4
+Dragon Wars | 1
+Neuromancer | 1
+Star Trek: 25th Anniversary | 2
+Star Trek: Judgment Rites | 1
+Stonekeep | 1
+Lord of the Rings, Vol. I | 1
+Descent to Undermountain | 1
+Mindshadow | 1
+Tass Times in Tonetown | 1
+
+## studio-0088 | easy | Name a video game developer based in Japan
+notes: Development studios headquartered in Japan (current or past)
+Nintendo | 18
+FromSoftware | 12
+Capcom | 10
+Square Enix | 10
+Sega | 6
+Konami | 5
+Bandai Namco Studios | Bandai Namco; Namco | 5
+PlatinumGames | Platinum | 5
+Game Freak | 5
+Atlus | 4
+Kojima Productions | 5
+Polyphony Digital | Polyphony | 3
+HAL Laboratory | HAL | 3
+Intelligent Systems | 2
+Monolith Soft | 2
+Koei Tecmo | Koei; Tecmo | 3
+Level-5 | 2
+Team Ninja | 2
+Ryu Ga Gotoku Studio | RGG Studio | 2
+Sonic Team | 2
+Grasshopper Manufacture | 1
+Treasure | 1
+Arc System Works | 1
+Vanillaware | 1
+Spike Chunsoft | 1
+Nippon Ichi Software | NIS | 1
+Cygames | 1
+Nihon Falcom | Falcom | 1
+tri-Ace | 1
+Clover Studio | 1
+SNK | 1
+Taito | 1
+Camelot Software Planning | Camelot | 1
+Good-Feel | 1
+Gust | 1
+Omega Force | 1
+Tango Gameworks | 1
+
+## studio-0089 | medium | Name a game company headquartered in China
+notes: Developers or publishers headquartered in mainland China, Hong Kong excluded
+Tencent | Tencent Games | 22
+NetEase | NetEase Games | 16
+miHoYo | HoYoverse | 18
+Game Science | 8
+Perfect World | 4
+Lilith Games | Lilith | 3
+Hypergryph | 3
+Kuro Games | Kuro | 3
+Papergames | 2
+Seasun Games | Kingsoft; Seasun | 2
+Shanda Games | Shanda | 1
+Giant Network | 1
+Snail Games | Snail | 1
+XD Network | XD | 1
+37 Interactive Entertainment | 37 Games | 1
+TiMi Studio Group | TiMi | 2
+Lightspeed Studios | Lightspeed | 1
+Leiting Games | 1
+Ultizero Games | 1
+
+## studio-0090 | hard | Name a game company with a color in its name
+notes: Real developers or publishers whose name contains a color word (red, blue, black, white, green, etc.)
+Bluepoint Games | Bluepoint | 12
+Blue Byte | 6
+Black Isle Studios | Black Isle | 8
+Red Barrels | 6
+Red Storm Entertainment | Red Storm | 4
+Blackbird Interactive | Blackbird | 2
+Black Box Games | 2
+Bluehole | 4
+Red Thread Games | 1
+Red Hook Studios | 2
+Black Forest Games | 1
+RedLynx | 2
+Blue Mammoth Games | Blue Mammoth | 1
+Blue Tongue Entertainment | 1
+Red Fly Studio | 1
+Blackrock Studio | 1
+Gray Matter Interactive | 1
+Purple Lamp Studios | 1
+Red Entertainment | 1
+Red Kite Games | 1
+CD Projekt Red | CDPR | 10
+White Owls | 1
+Blue Sky Productions | 1
+Greenheart Games | 1
+
+## studio-0091 | easy | Name a game company with "Soft" in its name
+notes: Real developers or publishers whose name contains "soft" (incl. "Software" and names like Ubisoft)
+Microsoft | 18
+FromSoftware | 16
+Ubisoft | 16
+id Software | 6
+Squaresoft | 6
+Hudson Soft | 4
+Monolith Soft | 4
+Bethesda Softworks | 5
+Raven Software | 3
+Neversoft | 3
+Sunsoft | 3
+Nippon Ichi Software | 2
+NCSoft | 3
+Brøderbund Software | Broderbund | 1
+MicroProse Software | MicroProse | 2
+Sir-Tech Software | Sir-Tech | 1
+Ocean Software | 1
+Imagine Software | 1
+Sculptured Software | 1
+Nixxes Software | Nixxes | 1
+Camelot Software Planning | 1
+Actoz Soft | 1
+SegaSoft | 1
+Introversion Software | 1
+Overkill Software | 1
+
+## studio-0092 | medium | Name a game engine developed by a game studio or publisher
+notes: Engines created by game companies, whether proprietary or licensed out (Unreal, CryEngine and Unity count)
+Unreal Engine | Unreal | 22
+Source | Source Engine | 10
+Frostbite | 10
+id Tech | 6
+RE Engine | 8
+CryEngine | 6
+Unity | 8
+Creation Engine | 6
+RAGE | Rockstar Advanced Game Engine | 5
+Decima | 6
+Anvil | AnvilNext | 4
+Snowdrop | 3
+REDengine | 3
+Fox Engine | 3
+Luminous Engine | 2
+Northlight | 2
+Glacier | 2
+GoldSrc | 2
+Slipspace Engine | Slipspace | 1
+Tiger Engine | 1
+Dunia | 1
+IW Engine | 1
+Source 2 | 2
+Apex | 1
+4A Engine | 1
+LithTech | 1
+Infinity Engine | 2
+Aurora Engine | 1
+Clausewitz Engine | Clausewitz | 1
+Build Engine | Build | 2
+
+## studio-0093 | medium | Name a game studio founded by a famous game creator
+notes: Studios co-founded by a well-known game designer or director (public record)
+Kojima Productions | 18
+PlatinumGames | Platinum | 6
+Grasshopper Manufacture | Grasshopper | 5
+Tango Gameworks | Tango | 4
+Mistwalker | 4
+Lionhead Studios | Lionhead | 5
+22cans | 2
+Double Fine Productions | Double Fine | 6
+Irrational Games | Irrational; Ghost Story Games | 4
+Firaxis Games | Firaxis | 4
+Hazelight Studios | Hazelight | 5
+Ion Storm | 3
+Romero Games | 2
+id Software | 6
+Maxis | 3
+Origin Systems | Origin | 2
+Arkane Studios | Arkane | 2
+WolfEye Studios | 1
+Ys Net | 1
+genDESIGN | 1
+Comcept | 1
+Sora Ltd. | Sora | 2
+Monolith Soft | 1
+Spicy Horse | 1
+Otherside Entertainment | 1
+Big Huge Games | 1
+Thatgamecompany | 1
+
+## studio-0094 | hard | Name a video game studio based in Australia
+notes: Developers headquartered in Australia (current or past)
+Team Cherry | 18
+Halfbrick Studios | Halfbrick | 12
+Krome Studios | Krome | 6
+Firemonkeys Studios | Firemonkeys | 4
+League of Geeks | 3
+Big Ant Studios | Big Ant | 4
+Torus Games | 2
+2K Australia | 2K Marin Australia; Irrational Australia | 2
+Pandemic Studios Brisbane | 1
+Beam Software | Melbourne House | 4
+Infinite Interactive | 1
+House House | 4
+Witch Beam | 2
+Hipster Whale | 3
+Massive Monster | 4
+Ratbag Games | 1
+Blue Tongue Entertainment | Blue Tongue | 2
+Team Bondi | 3
+Mighty Kingdom | 1
+Wicked Witch Software | 1
+Defiant Development | 1
+Uppercut Games | 1
+
+## studio-0095 | easy | Name a game company Tencent owns or has a stake in
+notes: Companies Tencent fully owns, controls or holds a publicly reported stake in, as of January 2025
+Riot Games | Riot | 26
+Epic Games | Epic | 16
+Supercell | 12
+Ubisoft | 6
+Funcom | 2
+Sumo Digital | Sumo Group | 2
+Grinding Gear Games | 2
+Klei Entertainment | Klei | 2
+Fatshark | 1
+Techland | 2
+Paradox Interactive | Paradox | 2
+Remedy Entertainment | Remedy | 2
+Frontier Developments | Frontier | 1
+Krafton | 3
+Netmarble | 1
+FromSoftware | 3
+Larian Studios | Larian | 3
+Arrowhead Game Studios | Arrowhead | 2
+Don't Nod | 1
+Digital Extremes | 1
+Sharkmob | 1
+Miniclip | 1
+Turtle Rock Studios | Turtle Rock | 1
+PlatinumGames | Platinum | 2
+Bloober Team | 1
+
+## studio-0096 | medium | Name a company that has developed an official LEGO video game
+notes: Lead developer of at least one released LEGO-licensed game, before 2026
+Traveller's Tales | TT Games; TT Fusion | 30
+Visual Concepts | 4
+Epic Games | 6
+Mindscape | 2
+High Voltage Software | 2
+Gameloft | 2
+Light Brick Studio | 2
+ClockStone | 1
+NetDevil | 2
+Guerrilla Games | 3
+Studio Gobo | 1
+SMG Studio | 1
+Attention to Detail | 1
+Silicon Dreams | 1
+Intelligent Games | 1
+Krisalis Software | 1
+Data Design Interactive | 1
+Superscape | 1
+
+## studio-0097 | hard | Name a game series developed by Sierra On-Line
+notes: Series developed in-house by Sierra On-Line teams (studios it acquired, like Dynamix or Valve, excluded)
+King's Quest | 20
+Space Quest | 14
+Leisure Suit Larry | Larry | 12
+Police Quest | 8
+Quest for Glory | Hero's Quest | 8
+Gabriel Knight | 6
+Phantasmagoria | 5
+Laura Bow | The Colonel's Bequest | 2
+Conquests of Camelot | 1
+EcoQuest | 1
+Mystery House | 2
+The Black Cauldron | 1
+Torin's Passage | 1
+Shivers | 1
+Lighthouse: The Dark Being | Lighthouse | 1
+Hoyle | Hoyle's Official Book of Games | 1
+Mixed-Up Mother Goose | 1
+Pepper's Adventures in Time | 1
+
+## studio-0098 | easy | Name a studio that has developed a DC Comics video game
+notes: Lead developer of at least one released game based on DC Comics characters (ports excluded)
+Rocksteady Studios | Rocksteady | 24
+NetherRealm Studios | NetherRealm | 14
+WB Games Montréal | 8
+Traveller's Tales | TT Games | 8
+Telltale Games | Telltale | 5
+Player First Games | 3
+Sunsoft | 3
+Konami | 2
+Ocean Software | Ocean | 1
+Ubisoft | 1
+Eurocom | 1
+Titus Interactive | Titus | 2
+Midway Games | Midway | 2
+Daybreak Game Company | Sony Online Entertainment; Dimensional Ink | 2
+5th Cell | 1
+WayForward | 1
+Turbine | 1
+
+## studio-0099 | hard | Name a game developed by tri-Ace
+notes: tri-Ace as lead developer, released before 2026; remasters excluded
+Star Ocean | 10
+Star Ocean: The Second Story | Star Ocean 2 | 10
+Star Ocean: Till the End of Time | Star Ocean 3; Till the End of Time | 8
+Star Ocean: The Last Hope | Star Ocean 4; The Last Hope | 6
+Star Ocean: Integrity and Faithlessness | Star Ocean 5; Integrity and Faithlessness | 3
+Star Ocean: The Divine Force | The Divine Force | 3
+Valkyrie Profile | Valkyrie Profile: Lenneth | 14
+Valkyrie Profile 2: Silmeria | Valkyrie Profile 2; Silmeria | 6
+Valkyrie Profile: Covenant of the Plume | Covenant of the Plume | 2
+Radiata Stories | 4
+Infinite Undiscovery | 3
+Resonance of Fate | End of Eternity | 5
+Frontier Gate | 1
+Beyond the Labyrinth | 1
+Exist Archive: The Other Side of the Sky | Exist Archive | 1
+Star Ocean: Blue Sphere | Blue Sphere | 1
+
+## studio-0100 | medium | Name a game developed by Ubisoft Paris
+notes: Ubisoft Paris as lead or co-lead studio, released before 2026
+Tom Clancy's Ghost Recon Wildlands | Ghost Recon Wildlands; Wildlands | 14
+Tom Clancy's Ghost Recon Breakpoint | Ghost Recon Breakpoint; Breakpoint | 8
+Tom Clancy's Ghost Recon Advanced Warfighter | Ghost Recon Advanced Warfighter; GRAW | 6
+Ghost Recon Advanced Warfighter 2 | GRAW 2 | 2
+Tom Clancy's Ghost Recon: Future Soldier | Future Soldier | 4
+Mario + Rabbids Kingdom Battle | Kingdom Battle | 12
+Mario + Rabbids Sparks of Hope | Sparks of Hope | 6
+Just Dance | 10
+Just Dance 2 | 2
+Just Dance 3 | 2
+Just Dance 4 | 2
+Red Steel | 4
+Red Steel 2 | 2
+XIII | 4
+Rayman 3: Hoodlum Havoc | Rayman 3 | 4
+Rayman Raving Rabbids: TV Party | TV Party | 1

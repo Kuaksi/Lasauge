@@ -1,0 +1,3755 @@
+## fps-0001 | easy | Name a Call of Duty game
+notes: Released before 2026. Remakes/reboots sharing a title (Modern Warfare, MW2, MW3) count as one answer each.
+Call of Duty: Modern Warfare | Modern Warfare; Call of Duty 4; CoD 4; MW | 14
+Call of Duty: Modern Warfare 2 | Modern Warfare 2; MW2 | 13
+Call of Duty: Black Ops | Black Ops; BO1 | 12
+Call of Duty: Black Ops II | Black Ops II; BO2 | 9
+Call of Duty: World at War | World at War; WaW | 7
+Call of Duty: Modern Warfare 3 | Modern Warfare 3; MW3 | 6
+Call of Duty: Black Ops III | Black Ops III; BO3 | 6
+Call of Duty: Black Ops 6 | Black Ops 6; BO6 | 5
+Call of Duty | Call of Duty 1; CoD 1 | 4
+Call of Duty 2 | CoD 2 | 4
+Call of Duty: Ghosts | Ghosts | 4
+Call of Duty: WWII | WWII | 4
+Call of Duty: Black Ops Cold War | Black Ops Cold War; Cold War; BOCW | 4
+Call of Duty: Black Ops 4 | Black Ops 4; BO4 | 3
+Call of Duty: Advanced Warfare | Advanced Warfare | 3
+Call of Duty: Warzone | Warzone | 3
+Call of Duty: Black Ops 7 | Black Ops 7; BO7 | 3
+Call of Duty 3 | CoD 3 | 2
+Call of Duty: Infinite Warfare | Infinite Warfare | 2
+Call of Duty: Vanguard | Vanguard | 2
+Call of Duty: Mobile | CoD Mobile | 2
+Call of Duty: Modern Warfare Remastered | Modern Warfare Remastered; MW Remastered | 1
+Call of Duty: United Offensive | United Offensive | 1
+Call of Duty: Finest Hour | Finest Hour | 1
+Call of Duty 2: Big Red One | Big Red One | 1
+Call of Duty: Roads to Victory | Roads to Victory | 1
+Call of Duty: World at War – Final Fronts | Final Fronts | 1
+Call of Duty: Black Ops – Declassified | Declassified | 1
+Call of Duty: Modern Warfare – Mobilized | Mobilized | 1
+Call of Duty: Strike Team | Strike Team | 1
+
+## fps-0002 | medium | Name a Valorant map
+notes: Any official map (standard, Team Deathmatch or Skirmish) released before 2025.
+Ascent | 16
+Bind | 14
+Haven | 14
+Split | 11
+Icebox | 10
+Breeze | 7
+Lotus | 6
+Pearl | 5
+Fracture | 5
+Sunset | 5
+Abyss | 3
+District | 1
+Kasbah | 1
+Piazza | 1
+Drift | 1
+Glitch | 1
+
+## fps-0003 | medium | Name a multiplayer map from any Halo game
+notes: Official maps from any Halo shooter, including remakes and DLC.
+Blood Gulch | 16
+Lockout | 9
+Valhalla | 8
+The Pit | 6
+Zanzibar | 5
+Guardian | 5
+Midship | 4
+Sandtrap | 3
+Foundry | 3
+Hang 'Em High | 3
+Sidewinder | 3
+Ascension | 3
+Last Resort | 3
+Narrows | 3
+Headlong | 2
+Coagulation | 2
+Beaver Creek | 2
+Damnation | 2
+Prisoner | 2
+Chill Out | 2
+Derelict | 1
+Battle Creek | 1
+Wizard | 1
+Ivory Tower | 1
+Burial Mounds | 1
+Construct | 1
+High Ground | 1
+Standoff | 1
+Isolation | 1
+Epitaph | 1
+Snowbound | 1
+Cold Storage | 1
+Avalanche | 1
+Blackout | 1
+Ghost Town | 1
+Orbital | 1
+Heretic | 1
+Citadel | 1
+Rat's Nest | 1
+Sandbox | 1
+Countdown | 1
+Powerhouse | 1
+Sword Base | 1
+Boardwalk | 1
+Reflection | 1
+Zealot | 1
+The Cage | 1
+Spire | 1
+Haven | 1
+Ragnarok | 1
+Adrift | 1
+Abandon | 1
+Complex | 1
+Exile | 1
+Solace | 1
+Empire | 1
+Fathom | 1
+Truth | 1
+Eden | 1
+Plaza | 1
+Coliseum | 1
+Regret | 1
+Recharge | 1
+Streets | 1
+Live Fire | 1
+Bazaar | 1
+Behemoth | 1
+Launch Site | 1
+Aquarius | 1
+Catalyst | 1
+Deadlock | 1
+Riptide | 1
+
+## fps-0004 | hard | Name a weapon from Team Fortress 2
+notes: Any stock or unlockable weapon (not cosmetics or reskins).
+Rocket Launcher | 6
+Minigun | 6
+Sandvich | 6
+Medi Gun | 6
+Flamethrower | 5
+Sniper Rifle | 5
+Scattergun | 5
+Wrench | 4
+Huntsman | 4
+Direct Hit | 4
+Backburner | 4
+Kritzkrieg | 4
+Gunslinger | 3
+Force-A-Nature | 3
+Stickybomb Launcher | 3
+Grenade Launcher | 3
+Revolver | 3
+Knife | 3
+Bonk! Atomic Punch | Bonk | 3
+Natascha | 3
+Eyelander | 3
+Ubersaw | 3
+Frontier Justice | 2
+Jarate | 2
+Sandman | 2
+Black Box | 2
+Equalizer | 2
+Axtinguisher | 2
+Flare Gun | 2
+Chargin' Targe | 2
+Gloves of Running Urgently | GRU | 2
+Killing Gloves of Boxing | KGB | 1
+Dead Ringer | 2
+Cloak and Dagger | 1
+Ambassador | 2
+Rescue Ranger | 1
+Wrangler | 2
+Vaccinator | 1
+Quick-Fix | 1
+Crusader's Crossbow | 1
+Blutsauger | 1
+Razorback | 1
+Bushwacka | 1
+Machina | 1
+Sydney Sleeper | 1
+Shotgun | 2
+Bat | 1
+Pistol | 1
+Syringe Gun | 1
+Bonesaw | 1
+Fists | 1
+Fire Axe | 1
+Bottle | 1
+Shovel | 1
+Kukri | 1
+Sapper | 1
+Holiday Punch | 1
+Brass Beast | 1
+Tomislav | 1
+Degreaser | 1
+Phlogistinator | 1
+Loch-n-Load | 1
+Loose Cannon | 1
+Scottish Resistance | 1
+Beggar's Bazooka | 1
+Cow Mangler 5000 | Cow Mangler | 1
+Air Strike | 1
+Rocket Jumper | 1
+Sticky Jumper | 1
+Market Gardener | 1
+Escape Plan | 1
+Half-Zatoichi | 1
+Pain Train | 1
+Southern Hospitality | 1
+Short Circuit | 1
+Pomson 6000 | Pomson | 1
+Baby Face's Blaster | 1
+Soda Popper | 1
+Shortstop | 1
+Wrap Assassin | 1
+Candy Cane | 1
+Holy Mackerel | 1
+Your Eternal Reward | YER | 1
+
+## fps-0005 | easy | Name a playable hero in Overwatch
+notes: Overwatch or Overwatch 2 heroes released before 2025.
+Tracer | 14
+Mercy | 12
+Genji | 10
+Reinhardt | 9
+D.Va | 9
+Widowmaker | 8
+Hanzo | 7
+Reaper | 6
+Soldier: 76 | Soldier | 6
+Lúcio | 5
+Winston | 5
+Junkrat | 5
+Mei | 5
+Pharah | 4
+Ana | 4
+Cassidy | McCree | 4
+Roadhog | 4
+Zarya | 3
+Zenyatta | 3
+Bastion | 3
+Moira | 3
+Kiriko | 3
+Sombra | 3
+Symmetra | 2
+Torbjörn | 2
+Doomfist | 2
+Brigitte | 2
+Ashe | 2
+Sigma | 2
+Orisa | 2
+Wrecking Ball | Hammond | 2
+Baptiste | 1
+Echo | 1
+Sojourn | 1
+Junker Queen | 1
+Ramattra | 1
+Lifeweaver | 1
+Illari | 1
+Mauga | 1
+Venture | 1
+Juno | 1
+Hazard | 1
+
+## fps-0006 | medium | Name a multiplayer perk from any Call of Duty game
+notes: Create-a-class perks (not Zombies Perk-a-Colas). Pro versions count as the base perk.
+Juggernaut | 8
+Stopping Power | 8
+Sleight of Hand | 7
+Ghost | 7
+Lightweight | 6
+Marathon | 5
+Scavenger | 5
+Cold-Blooded | 5
+Hardline | 5
+Dead Silence | 5
+Last Stand | 4
+Martyrdom | 4
+Double Tap | 3
+Deep Impact | 3
+Steady Aim | 3
+UAV Jammer | 2
+Extreme Conditioning | 2
+Bomb Squad | 2
+Iron Lungs | 2
+Eavesdrop | 1
+Overkill | 3
+Bandolier | 1
+Ninja | 3
+Danger Close | 2
+One Man Army | OMA | 3
+Commando | 2
+Scrambler | 1
+Hardened | 1
+Flak Jacket | 2
+Blind Eye | 2
+Assassin | 1
+Quickdraw | 2
+Recon | 1
+Blast Shield | 1
+Tracker | 1
+Amplify | 1
+High Alert | 1
+Restock | 1
+Tactical Mask | 1
+Toughness | 1
+Hard Wired | 1
+Engineer | 1
+Shrapnel | 1
+Kill Chain | 1
+Amped | 1
+Spotter | 1
+Tac Resist | 1
+Sitrep | 1
+Fast Hands | 1
+
+## fps-0007 | medium | Name an enemy or creature from Half-Life or Half-Life 2
+notes: Includes the episodes, expansions and Half-Life: Alyx.
+Headcrab | 20
+Combine Soldier | Combine | 9
+Zombie | Headcrab Zombie | 7
+Vortigaunt | 6
+Barnacle | 6
+Strider | 5
+Antlion | 5
+Houndeye | 4
+Bullsquid | 4
+Manhack | 4
+Metrocop | Civil Protection; Metro Police | 4
+Antlion Guard | 3
+Hunter | 3
+Gunship | Combine Gunship | 3
+Fast Zombie | 3
+Poison Headcrab | 2
+Alien Grunt | 2
+Gargantua | 2
+HECU Marine | HECU; Marines; Grunts | 2
+Nihilanth | 2
+Gonarch | 1
+Alien Controller | 1
+Ichthyosaur | 1
+Tentacle | 1
+Snark | 1
+Scanner | City Scanner | 1
+Rollermine | 1
+Advisor | Combine Advisor | 1
+Zombine | 1
+Poison Zombie | 1
+Dropship | Combine Dropship | 1
+Black Ops Assassin | Female Assassin | 1
+Shock Trooper | 1
+Pit Drone | 1
+Voltigore | 1
+Gene Worm | 1
+Pit Worm | 1
+Chumtoad | 1
+Leech | 1
+Combine Elite | 1
+Antlion Worker | Acid Antlion | 1
+Jeff | 1
+Reviver | 1
+Sentry Gun | Turret | 1
+
+## fps-0008 | hard | Name a campaign mission from any Halo game
+notes: Mainline FPS campaigns (CE through Infinite, incl. ODST and Reach). Shared names count once.
+The Pillar of Autumn | 7
+The Silent Cartographer | 7
+Halo | 6
+343 Guilty Spark | 5
+Truth and Reconciliation | 4
+The Library | 4
+Assault on the Control Room | 3
+Two Betrayals | 2
+Keyes | 2
+The Maw | 4
+Cairo Station | 3
+Outskirts | 2
+Metropolis | 3
+The Arbiter | 2
+The Oracle | 1
+Delta Halo | 2
+Regret | 1
+Sacred Icon | 1
+Quarantine Zone | 1
+Gravemind | 2
+Uprising | 1
+High Charity | 2
+The Great Journey | 1
+Sierra 117 | 4
+Crow's Nest | 2
+Tsavo Highway | 2
+The Storm | 2
+Floodgate | 2
+The Ark | 2
+The Covenant | 2
+Cortana | 1
+Winter Contingency | 2
+ONI: Sword Base | Sword Base | 1
+Nightfall | 1
+Tip of the Spear | 2
+Long Night of Solace | 3
+Exodus | 1
+New Alexandria | 2
+The Package | 1
+Lone Wolf | 3
+Prepare to Drop | 1
+Tayari Plaza | 1
+Uplift Reserve | 1
+Kizingo Boulevard | 1
+ONI Alpha Site | 1
+NMPD HQ | 1
+Kikowani Station | 1
+Data Hive | 1
+Coastal Highway | 1
+Mombasa Streets | 1
+Dawn | 1
+Requiem | 1
+Forerunner | 1
+Infinity | 1
+Reclaimer | 1
+Shutdown | 1
+Composer | 1
+Midnight | 1
+Osiris | 1
+Blue Team | 1
+Glassed | 1
+Meridian Station | 1
+Unconfirmed | 1
+Swords of Sanghelios | 1
+Argent Moon | 1
+Genesis | 1
+Guardians | 1
+Warship Gbraakon | 1
+Foundation | 1
+The Tower | 1
+Excavation Site | 1
+The Sequence | 1
+Nexus | 1
+The Command Spire | 1
+Repository | 1
+House of Reckoning | 1
+Silent Auditorium | 1
+
+## fps-0009 | easy | Name a weapon you can buy in Counter-Strike (CS:GO or CS2)
+AK-47 | AK | 20
+AWP | 18
+M4A4 | M4 | 10
+Desert Eagle | Deagle | 10
+M4A1-S | 6
+Glock-18 | Glock | 5
+USP-S | USP | 5
+P90 | 4
+Galil AR | Galil | 3
+FAMAS | 3
+SSG 08 | Scout | 3
+MAC-10 | 3
+MP9 | 2
+UMP-45 | UMP | 3
+P250 | 2
+Five-SeveN | 2
+Tec-9 | 2
+CZ75-Auto | CZ75 | 2
+Negev | 2
+M249 | 1
+Nova | 1
+XM1014 | 1
+Sawed-Off | 1
+MAG-7 | 1
+SG 553 | Krieg | 1
+AUG | 2
+SCAR-20 | 1
+G3SG1 | 1
+MP7 | 1
+MP5-SD | MP5 | 1
+PP-Bizon | Bizon | 1
+Dual Berettas | Dualies | 1
+P2000 | 1
+R8 Revolver | Revolver | 1
+Zeus x27 | Zeus; Taser | 1
+
+## fps-0010 | medium | Name a first-person shooter originally released in the 1990s
+notes: FPS games first released between 1990 and 1999.
+Doom | 18
+Half-Life | 12
+GoldenEye 007 | GoldenEye | 10
+Quake | 8
+Wolfenstein 3D | 8
+Doom II | 6
+Duke Nukem 3D | 6
+Quake II | 4
+Unreal Tournament | 4
+Unreal | 3
+Quake III Arena | Quake 3 | 3
+Counter-Strike | 3
+Medal of Honor | 2
+Heretic | 2
+Hexen | 2
+System Shock | 1
+System Shock 2 | 1
+Turok: Dinosaur Hunter | Turok | 2
+Blood | 1
+Shadow Warrior | 1
+Star Wars: Dark Forces | Dark Forces | 1
+Star Wars Jedi Knight: Dark Forces II | Jedi Knight | 1
+Rainbow Six | Tom Clancy's Rainbow Six | 1
+Team Fortress Classic | 1
+Half-Life: Opposing Force | Opposing Force | 1
+Marathon | 1
+Rise of the Triad | 1
+Descent | 1
+Final Doom | 1
+Doom 64 | 1
+Hexen II | 1
+Strife | 1
+Chex Quest | 1
+Redneck Rampage | 1
+Powerslave | Exhumed | 1
+Outlaws | 1
+Blake Stone | 1
+Catacomb 3-D | 1
+Spear of Destiny | 1
+SiN | 1
+Kingpin: Life of Crime | Kingpin | 1
+Starsiege: Tribes | Tribes | 1
+Aliens versus Predator | 1
+Shogo: Mobile Armor Division | Shogo | 1
+Delta Force | 1
+Turok 2: Seeds of Evil | Turok 2 | 1
+
+## fps-0011 | easy | Name a game in the Halo series
+notes: Any Halo game released before 2026, including spin-offs and remasters.
+Halo: Combat Evolved | Halo CE; Halo 1; Combat Evolved | 16
+Halo 2 | 12
+Halo 3 | 16
+Halo: Reach | Reach | 12
+Halo 3: ODST | ODST | 7
+Halo 4 | 7
+Halo 5: Guardians | Halo 5 | 6
+Halo Infinite | Infinite | 8
+Halo Wars | 4
+Halo Wars 2 | 3
+Halo: The Master Chief Collection | Master Chief Collection; MCC | 4
+Halo: Combat Evolved Anniversary | Halo CE Anniversary | 1
+Halo 2: Anniversary | 1
+Halo: Spartan Assault | Spartan Assault | 1
+Halo: Spartan Strike | Spartan Strike | 1
+Halo: Fireteam Raven | Fireteam Raven | 1
+Halo Online | 1
+
+## fps-0012 | medium | Name a Plasmid or Vigor from the BioShock series
+Electro Bolt | 14
+Incinerate! | 12
+Telekinesis | 9
+Winter Blast | 7
+Possession | 7
+Insect Swarm | 6
+Devil's Kiss | 6
+Murder of Crows | 6
+Shock Jockey | 5
+Bucking Bronco | 4
+Cyclone Trap | 3
+Enrage | 2
+Hypnotize | Hypnotize Big Daddy | 3
+Charge | 2
+Undertow | 2
+Return to Sender | 2
+Security Bullseye | 1
+Sonic Boom | 1
+Target Dummy | 1
+Scout | 1
+Decoy | 1
+Security Command | 1
+Old Man Winter | 1
+Peeping Tom | 1
+
+## fps-0013 | easy | Name an enemy or demon from any Doom game
+Imp | 16
+Cacodemon | 14
+Cyberdemon | 10
+Baron of Hell | 8
+Pinky | Demon; Pinky Demon | 6
+Revenant | 6
+Lost Soul | 5
+Mancubus | 5
+Spider Mastermind | 5
+Arch-vile | 5
+Hell Knight | 4
+Icon of Sin | 4
+Marauder | 4
+Pain Elemental | 3
+Arachnotron | 3
+Zombieman | Former Human | 3
+Shotgun Guy | Shotgunner; Former Sergeant | 2
+Heavy Weapon Dude | Chaingunner; Chaingun Guy | 2
+Spectre | 2
+Wolfenstein SS | SS Guard | 1
+Prowler | 1
+Summoner | 1
+Whiplash | 1
+Carcass | 1
+Gargoyle | 1
+Tyrant | 1
+Doom Hunter | 1
+Dread Knight | 1
+Armored Baron | 1
+Possessed Soldier | 1
+Hell Razer | 1
+Mecha Zombie | 1
+Maykr Drone | 1
+Gladiator | 1
+Khan Maykr | 1
+Trite | 1
+Maggot | 1
+Cherub | 1
+Vagary | 1
+Unwilling | 1
+Hell Guard | 1
+Hell Priest | 1
+Blood Maykr | 1
+Spirit | 1
+
+## fps-0014 | hard | Name a chapter from Half-Life, Half-Life 2 or its Episodes
+notes: Official chapter names from Half-Life (1998), Half-Life 2, Episode One and Episode Two.
+Black Mesa Inbound | 6
+Anomalous Materials | 5
+Unforeseen Consequences | 5
+Office Complex | 2
+We've Got Hostiles | 3
+Blast Pit | 3
+Power Up | 2
+On a Rail | 3
+Apprehension | 2
+Residue Processing | 2
+Questionable Ethics | 2
+Surface Tension | 4
+Forget About Freeman! | 2
+Lambda Core | 3
+Xen | 4
+Gonarch's Lair | 2
+Interloper | 1
+Nihilanth | 2
+Endgame | 1
+Point Insertion | 4
+A Red Letter Day | Red Letter Day | 3
+Route Kanal | 3
+Water Hazard | 3
+Black Mesa East | 3
+We Don't Go to Ravenholm... | Ravenholm | 7
+Highway 17 | 4
+Sandtraps | 3
+Nova Prospekt | 4
+Entanglement | 2
+Anticitizen One | 3
+Follow Freeman! | 2
+Our Benefactors | 2
+Dark Energy | 2
+Undue Alarm | 1
+Direct Intervention | 1
+Lowlife | 1
+Urban Flight | 1
+Exit 17 | 1
+To the White Forest | 1
+This Vortal Coil | 1
+Freeman Pontifex | 1
+Riding Shotgun | 1
+Under the Radar | 1
+Our Mutual Fiend | 1
+T-Minus One | 1
+
+## fps-0015 | medium | Name a hero's ultimate ability in Overwatch
+notes: Current or former ultimate names, for heroes released before 2025.
+Dragonblade | 10
+Nano Boost | 8
+Self-Destruct | 7
+Death Blossom | 7
+Earthshatter | 6
+Valkyrie | 5
+Resurrect | 4
+Graviton Surge | 6
+Pulse Bomb | 6
+Deadeye | 6
+Dragonstrike | 5
+Barrage | 4
+Tactical Visor | 4
+Sound Barrier | 4
+Blizzard | 4
+Transcendence | 3
+Primal Rage | 3
+RIP-Tire | 4
+Whole Hog | 3
+Molten Core | 2
+EMP | 3
+Infra-Sight | 2
+Coalescence | 2
+Rally | 2
+Meteor Strike | 2
+B.O.B. | 2
+Minefield | 1
+Amplification Matrix | 1
+Gravitic Flux | 1
+Duplicate | 1
+Photon Barrier | 1
+Teleporter | 1
+Supercharger | 1
+Terra Surge | 1
+Configuration: Artillery | Artillery | 1
+Configuration: Tank | Tank | 1
+Overclock | 1
+Kitsune Rush | 1
+Rampage | 1
+Annihilation | 1
+Tree of Life | 1
+Captive Sun | 1
+Cage Fight | 1
+Tectonic Shock | 1
+Orbital Ray | 1
+Downpour | 1
+
+## fps-0016 | easy | Name a playable Vault Hunter from any Borderlands game
+notes: Base-game and DLC playable characters in Borderlands 1, 2, The Pre-Sequel, 3 and 4 (before 2026).
+Lilith | 12
+Zer0 | 11
+Maya | 9
+Roland | 9
+Mordecai | 8
+Brick | 7
+Salvador | 7
+Axton | 6
+Krieg | 5
+Gaige | 4
+Moze | 4
+Zane | 4
+Amara | 4
+FL4K | 4
+Claptrap | 4
+Athena | 2
+Wilhelm | 2
+Nisha | 2
+Jack | Timothy Lawrence; Handsome Jack Doppelganger | 1
+Aurelia | 1
+Vex | 2
+Rafa | 1
+Amon | 1
+Harlowe | 1
+
+## fps-0017 | medium | Name a wonder weapon from Call of Duty Zombies
+Ray Gun | 20
+Thundergun | 9
+Ray Gun Mark II | Ray Gun Mk 2 | 7
+Wunderwaffe DG-2 | Wunderwaffe | 7
+Blundergat | 4
+Staff of Fire | Fire Staff | 3
+Staff of Ice | Ice Staff | 3
+Staff of Wind | Wind Staff | 3
+Staff of Lightning | Lightning Staff | 3
+Winter's Howl | 2
+Scavenger | 2
+Wave Gun | 2
+Zap Gun | 1
+V-R11 | 2
+Gersch Device | 2
+31-79 JGb215 | Baby Gun | 2
+Jet Gun | 2
+Sliquifier | 2
+Paralyzer | 1
+Acid Gat | 1
+Apothicon Servant | 1
+KT-4 | 1
+Wrath of the Ancients | 1
+Ragnarok DG-4 | 1
+Hell's Retriever | 1
+Kraken | 1
+Alistair's Folly | 1
+D.I.E. Shockwave | 1
+CRBR-S | 1
+Beamsmasher | DRI-11 Beamsmasher | 1
+
+## fps-0018 | easy | Name a character from any Call of Duty campaign
+notes: Named campaign characters (not multiplayer-only operators or Zombies crews).
+Captain Price | Price; John Price | 18
+Soap MacTavish | Soap; John MacTavish | 12
+Ghost | Simon Riley | 12
+Viktor Reznov | Reznov | 8
+Alex Mason | 7
+Frank Woods | Woods | 6
+Makarov | Vladimir Makarov | 6
+Gaz | Kyle Garrick | 5
+Raul Menendez | Menendez | 4
+Zakhaev | Imran Zakhaev | 3
+Roach | Gary Sanderson | 3
+General Shepherd | Shepherd | 3
+Dimitri Petrenko | Petrenko | 2
+David Mason | Section | 2
+Jason Hudson | Hudson | 2
+Nikita Dragovich | Dragovich | 2
+Yuri | 2
+Nikolai | 2
+Russell Adler | Adler | 2
+Farah Karim | Farah | 2
+Alejandro Vargas | Alejandro | 1
+Valeria Garza | Valeria | 1
+Kate Laswell | Laswell | 1
+Hadir Karim | Hadir | 1
+Phillip Graves | Graves | 1
+Frost | Derek Westbrook | 1
+Sandman | 1
+Griggs | 1
+Foley | Sgt. Foley | 1
+Dunn | Cpl. Dunn | 1
+Ramirez | Pvt. Ramirez | 1
+Logan Walker | Logan | 1
+Hesh | 1
+Riley | 1
+Gabriel Rorke | Rorke | 1
+Jonathan Irons | Irons | 1
+Jack Mitchell | 1
+Gideon | 1
+Ilona | 1
+Nick Reyes | Reyes | 1
+Salen Kotch | Kotch | 1
+Ethan | 1
+Red Daniels | 1
+Robert Zussman | Zussman | 1
+Bell | 1
+Perseus | 1
+Khaled Al-Asad | Al-Asad | 1
+Kamarov | 1
+Roebuck | 1
+Polonsky | 1
+Sullivan | 1
+Troy Marshall | Marshall | 1
+Lazar | 1
+Park | Helen Park | 1
+
+## fps-0019 | hard | Name an agent's ultimate ability in Valorant
+notes: Ultimates of agents released before 2025.
+Blade Storm | 10
+Showstopper | 8
+Hunter's Fury | 8
+Resurrection | 8
+Orbital Strike | 6
+Viper's Pit | 5
+Run It Back | 5
+Empress | 4
+Lockdown | 4
+Neural Theft | 4
+Rolling Thunder | 4
+From the Shadows | 4
+Seekers | 3
+Dimensional Drift | 2
+Cosmic Divide | 2
+NULL/cmd | 3
+Tour de Force | 2
+Overdrive | 2
+Nightfall | 2
+Reckoning | 1
+Thrash | 1
+Annihilation | 1
+Kill Contract | 1
+Not Dead Yet | 1
+Steel Garden | 1
+
+## fps-0020 | medium | Name a hero shooter
+notes: Team shooters built around characters with unique abilities.
+Overwatch | 25
+Valorant | 12
+Team Fortress 2 | TF2 | 12
+Apex Legends | Apex | 10
+Marvel Rivals | 10
+Overwatch 2 | 6
+Paladins | 6
+Rainbow Six Siege | Siege; R6 Siege | 5
+Battleborn | 3
+LawBreakers | 2
+Deadlock | 2
+Concord | 2
+Team Fortress Classic | 1
+Gigantic | 1
+Rogue Company | 1
+Dirty Bomb | 1
+Quake Champions | 1
+Strinova | 1
+FragPunk | 1
+
+## fps-0021 | easy | Name a weapon from any Halo shooter
+Assault Rifle | MA5 | 12
+Battle Rifle | BR | 10
+Energy Sword | Sword | 10
+Needler | 10
+Magnum | Pistol | 6
+Sniper Rifle | 6
+Rocket Launcher | Rockets | 6
+Shotgun | 5
+Spartan Laser | Splaser | 5
+Gravity Hammer | Hammer | 5
+Plasma Pistol | 5
+Plasma Rifle | 5
+DMR | 4
+SMG | 3
+Covenant Carbine | Carbine | 3
+Beam Rifle | 3
+Fuel Rod Gun | Fuel Rod Cannon | 3
+Brute Shot | 3
+Plasma Grenade | Sticky | 3
+Frag Grenade | 2
+Spiker | 2
+Mauler | 1
+Spike Grenade | 1
+Focus Rifle | 1
+Concussion Rifle | 1
+Needle Rifle | 1
+Plasma Launcher | 1
+Grenade Launcher | 1
+Railgun | 1
+Light Rifle | 1
+Boltshot | 1
+Suppressor | 1
+Scattershot | 1
+Binary Rifle | 1
+Incineration Cannon | 1
+Sentinel Beam | 1
+Flamethrower | 1
+Bulldog | 1
+Commando | 1
+Mangler | 1
+Stalker Rifle | 1
+Shock Rifle | 1
+Ravager | 1
+Skewer | 1
+Cindershot | 1
+Disruptor | 1
+Pulse Carbine | 1
+Heatwave | 1
+Hydra | 1
+Sidekick | 1
+Storm Rifle | 1
+Plasma Caster | 1
+
+## fps-0022 | medium | Name a weapon you can buy in Valorant
+notes: Weapons available before 2025.
+Vandal | 22
+Phantom | 18
+Operator | 14
+Sheriff | 10
+Spectre | 8
+Classic | 6
+Ghost | 6
+Judge | 4
+Marshal | 4
+Bulldog | 3
+Guardian | 3
+Odin | 3
+Shorty | 3
+Stinger | 2
+Bucky | 2
+Frenzy | 2
+Ares | 2
+Outlaw | 1
+
+## fps-0023 | hard | Name a level from the original Doom or Doom II
+notes: Official map names from Doom (incl. Thy Flesh Consumed) and Doom II: Hell on Earth.
+Hangar | 14
+Nuclear Plant | 6
+Toxin Refinery | 6
+Command Control | 3
+Phobos Lab | 3
+Central Processing | 3
+Computer Station | 3
+Phobos Anomaly | 4
+Military Base | 2
+Deimos Anomaly | 3
+Containment Area | 2
+Refinery | 2
+Deimos Lab | 2
+Command Center | 2
+Halls of the Damned | 2
+Spawning Vats | 2
+Tower of Babel | 4
+Fortress of Mystery | 1
+Hell Keep | 2
+Slough of Despair | 1
+Pandemonium | 1
+House of Pain | 1
+Unholy Cathedral | 1
+Mt. Erebus | Mount Erebus | 1
+Limbo | 1
+Dis | 2
+Warrens | 1
+Hell Beneath | 1
+Perfect Hatred | 1
+Sever the Wicked | 1
+Unruly Evil | 1
+They Will Repent | 1
+Against Thee Wickedly | 1
+And Hell Followed | 1
+Unto the Cruel | 1
+Fear | 1
+Entryway | 6
+Underhalls | 3
+The Gantlet | 2
+The Focus | 2
+The Waste Tunnels | 2
+The Crusher | 2
+Dead Simple | 3
+Tricks and Traps | 2
+The Pit | 1
+Refueling Base | 1
+Circle of Death | 'O' of Destruction! | 1
+The Factory | 1
+Downtown | 1
+The Inmost Dens | 1
+Industrial Zone | 1
+Suburbs | 1
+Tenements | 1
+The Courtyard | 1
+The Citadel | 1
+Gotcha! | 1
+Nirvana | 1
+The Catacombs | 1
+Barrels o' Fun | 1
+The Chasm | 1
+Bloodfalls | 1
+The Abandoned Mines | 1
+Monster Condo | 1
+The Spirit World | 1
+The Living End | 1
+Icon of Sin | 3
+Wolfenstein | 1
+Grosse | 1
+
+## fps-0024 | medium | Name a Locust, Lambent or Swarm enemy type from Gears of War
+Drone | Locust Drone | 12
+Boomer | 12
+Wretch | 8
+Berserker | 7
+Brumak | 7
+Ticker | 6
+Kantus | 5
+Grenadier | 5
+Theron Guard | Theron | 5
+Butcher | 3
+Mauler | 3
+Reaver | 4
+Corpser | 4
+Bloodmount | 2
+Seeder | 2
+Nemacyst | 2
+Kryll | 3
+Juvie | 3
+Scion | 3
+Snatcher | 3
+Pouncer | 2
+Carrier | 2
+Warden | 2
+Hunter | 2
+Leviathan | 1
+Riftworm | 1
+Drudge | 1
+Polyp | Lambent Polyp | 1
+Gunker | 1
+Serapede | 1
+Palace Guard | 1
+Flock | 1
+Swarmak | 1
+Matriarch | 1
+
+## fps-0025 | easy | Name a Counter-Strike map
+notes: Official maps from any Counter-Strike game.
+Dust II | 30
+Mirage | 12
+Inferno | 12
+Nuke | 8
+Train | 5
+Overpass | 4
+Cache | 4
+Dust | 4
+Office | 4
+Italy | 3
+Vertigo | 3
+Cobblestone | Cobble | 3
+Ancient | 2
+Anubis | 2
+Aztec | 2
+Assault | 2
+Militia | 1
+Tuscan | 1
+Piranesi | 1
+Prodigy | 1
+Havana | 1
+Chateau | 1
+Estate | 1
+Siege | 1
+Backalley | 1
+Agency | 1
+Lake | 1
+Safehouse | 1
+Shortdust | 1
+Canals | 1
+Season | 1
+Thera | 1
+Mills | 1
+Bank | 1
+St. Marc | 1
+Sugarcane | 1
+Baggage | 1
+Shoots | 1
+Monastery | 1
+Zoo | 1
+Abbey | 1
+
+## fps-0026 | medium | Name a mission from GoldenEye 007 on the N64
+Facility | 18
+Dam | 16
+Frigate | 6
+Bunker | 6
+Archives | 6
+Surface | 5
+Runway | 4
+Silo | 4
+Streets | 5
+Statue | 3
+Depot | 3
+Train | 4
+Jungle | 3
+Control | 3
+Caverns | 2
+Cradle | 3
+Aztec | 2
+Egyptian | 2
+Surface 2 | 1
+Bunker 2 | 1
+
+## fps-0027 | medium | Name a non-playable character from any Borderlands game
+notes: NPCs, bosses and villains. Characters playable in another game (e.g. Lilith, Claptrap) still count.
+Handsome Jack | Jack | 20
+Claptrap | 12
+Tiny Tina | Tina | 10
+Mad Moxxi | Moxxi | 7
+Mr. Torgue | Torgue | 5
+Marcus Kincaid | Marcus | 5
+Scooter | 5
+Lilith | 4
+Roland | 4
+Tyreen Calypso | Tyreen | 3
+Troy Calypso | Troy | 3
+Angel | 3
+Patricia Tannis | Tannis | 3
+Sir Hammerlock | Hammerlock | 3
+Ellie | 2
+Dr. Zed | Zed | 2
+Crazy Earl | 1
+Butt Stallion | 1
+Bloodwing | 1
+Brick | 1
+Mordecai | 1
+Rhys | 1
+Vaughn | 1
+Ava | 1
+Lorelei | 1
+Wainwright Jakobs | 1
+Typhon DeLeon | Typhon | 1
+General Knoxx | Knoxx | 1
+Commandant Steele | Steele | 1
+Dr. Ned | 1
+Sledge | 1
+Baron Flynt | 1
+Captain Flynt | 1
+Terramorphous | 1
+The Warrior | 1
+The Destroyer | 1
+Nine-Toes | 1
+Wilhelm | 1
+Maurice | 1
+The Timekeeper | 1
+
+## fps-0028 | hard | Name a weapon from any Quake game
+notes: Weapons from Quake I–4, Quake III Arena, Team Arena, Quake Champions and official mission packs.
+Rocket Launcher | 18
+Railgun | 14
+Lightning Gun | 8
+Shotgun | 6
+Super Shotgun | Double-Barrelled Shotgun; Double-Barreled Shotgun | 6
+Nailgun | 6
+Super Nailgun | 4
+Grenade Launcher | 5
+BFG10K | BFG | 4
+Plasma Gun | 4
+Machinegun | 4
+Gauntlet | 3
+Axe | 3
+Thunderbolt | 3
+HyperBlaster | 3
+Chaingun | 2
+Blaster | 2
+Hand Grenade | Grenades | 1
+Dark Matter Gun | 1
+Proximity Mine Launcher | Prox Launcher | 1
+Ion Ripper | 1
+Phalanx Particle Cannon | Phalanx | 1
+ETF Rifle | 1
+Plasma Beam | 1
+Laser Cannon | 1
+Mjolnir | 1
+Tribolt | 1
+
+## fps-0029 | easy | Name a Call of Duty Zombies map
+notes: Official round-based or story Zombies maps released before 2026 (incl. Infinite Warfare and WWII modes).
+Nacht der Untoten | 8
+Kino der Toten | 10
+Der Riese | 8
+Origins | 9
+Mob of the Dead | 8
+Moon | 6
+Shi No Numa | 5
+Verrückt | 5
+Five | 5
+Ascension | 4
+Call of the Dead | 3
+Shangri-La | 3
+TranZit | 4
+Die Rise | 3
+Buried | 4
+Nuketown Zombies | Nuketown | 3
+Shadows of Evil | 4
+The Giant | 3
+Der Eisendrache | 4
+Zetsubou No Shima | 2
+Gorod Krovi | 2
+Revelations | 2
+Blood of the Dead | 2
+Classified | 1
+Voyage of Despair | 1
+IX | 1
+Dead of the Night | 1
+Ancient Evil | 1
+Alpha Omega | 1
+Tag der Toten | 1
+Die Maschine | 3
+Firebase Z | 1
+Mauer der Toten | 1
+Forsaken | 1
+Outbreak | 1
+Liberty Falls | 2
+Terminus | 2
+Citadelle des Morts | 1
+The Tomb | 1
+Shattered Veil | 1
+Reckoning | 1
+Zombies in Spaceland | Spaceland | 1
+Rave in the Redwoods | 1
+Shaolin Shuffle | 1
+Attack of the Radioactive Thing | 1
+The Beast from Beyond | 1
+The Final Reich | 1
+The Darkest Shore | 1
+The Shadowed Throne | 1
+The Tortured Path | 1
+Groesten Haus | 1
+
+## fps-0030 | medium | Name a game with "Tom Clancy's" in its title
+Rainbow Six Siege | Tom Clancy's Rainbow Six Siege; Siege | 18
+The Division | Tom Clancy's The Division | 10
+Ghost Recon Wildlands | Wildlands | 8
+Splinter Cell | Tom Clancy's Splinter Cell | 8
+The Division 2 | 6
+Ghost Recon Breakpoint | Breakpoint | 5
+Rainbow Six Vegas | Vegas | 5
+Rainbow Six | Tom Clancy's Rainbow Six | 4
+Splinter Cell: Blacklist | Blacklist | 3
+Splinter Cell: Chaos Theory | Chaos Theory | 3
+Splinter Cell: Conviction | Conviction | 3
+Ghost Recon | Tom Clancy's Ghost Recon | 3
+Ghost Recon: Future Soldier | Future Soldier | 2
+Ghost Recon Advanced Warfighter | GRAW | 2
+Rainbow Six Vegas 2 | Vegas 2 | 2
+Rainbow Six Extraction | Extraction | 2
+Splinter Cell: Pandora Tomorrow | Pandora Tomorrow | 1
+Splinter Cell: Double Agent | Double Agent | 1
+Rainbow Six: Rogue Spear | Rogue Spear | 1
+Rainbow Six 3: Raven Shield | Raven Shield | 1
+Rainbow Six: Lockdown | Lockdown | 1
+Rainbow Six 3: Black Arrow | Black Arrow | 1
+H.A.W.X. | HAWX | 1
+EndWar | 1
+Ghost Recon Phantoms | 1
+Ghost Recon Advanced Warfighter 2 | GRAW 2 | 1
+Splinter Cell: Essentials | 1
+Ghost Recon: Shadow Wars | Shadow Wars | 1
+Ruthless.com | 1
+Politika | 1
+
+## fps-0031 | medium | Name a knife type in CS:GO or CS2
+notes: Knife models (not skins). The default knife counts.
+Karambit | 22
+Butterfly Knife | Butterfly | 16
+M9 Bayonet | M9 | 12
+Bayonet | 6
+Flip Knife | Flip | 6
+Gut Knife | Gut | 5
+Huntsman Knife | Huntsman | 4
+Falchion Knife | Falchion | 3
+Bowie Knife | Bowie | 3
+Shadow Daggers | Daggers | 4
+Talon Knife | Talon | 3
+Stiletto Knife | Stiletto | 2
+Navaja Knife | Navaja | 2
+Ursus Knife | Ursus | 2
+Classic Knife | 2
+Skeleton Knife | Skeleton | 3
+Nomad Knife | Nomad | 1
+Survival Knife | 1
+Paracord Knife | Paracord | 1
+Kukri Knife | Kukri | 1
+Default Knife | Default | 1
+
+## fps-0032 | easy | Name a character from the Gears of War series
+Marcus Fenix | Marcus | 25
+Dom Santiago | Dom; Dominic Santiago | 14
+Augustus Cole | Cole; Cole Train | 10
+Damon Baird | Baird | 8
+Kait Diaz | Kait | 6
+JD Fenix | JD; James Dominic Fenix | 6
+General RAAM | RAAM | 5
+Anya Stroud | Anya | 4
+Queen Myrrah | Myrrah | 4
+Del Walker | Del | 3
+Victor Hoffman | Hoffman | 3
+Adam Fenix | 3
+Carmine | 3
+Skorge | 2
+Sam Byrne | Sam | 1
+Jace Stratton | Jace | 1
+Dizzy Wallin | Dizzy | 1
+Tai Kaliso | Tai | 1
+Chairman Prescott | Prescott | 1
+Bernadette Mataki | Bernie | 1
+Garron Paduk | Paduk | 1
+Oscar Diaz | Oscar | 1
+Reyna Diaz | Reyna | 1
+Fahz Chutani | Fahz | 1
+Karn | 1
+Jinn | First Minister Jinn | 1
+Lizzie Carmine | 1
+Kim | Lieutenant Kim | 1
+
+## fps-0033 | hard | Name the full real name of an Overwatch hero
+notes: Full names from official Overwatch lore (heroes released before 2025).
+Jack Morrison | Morrison | 10
+Gabriel Reyes | Reyes | 8
+Lena Oxton | Oxton | 9
+Hana Song | 9
+Angela Ziegler | Ziegler | 8
+Genji Shimada | 7
+Hanzo Shimada | 7
+Cole Cassidy | Jesse McCree | 5
+Amélie Lacroix | Lacroix | 4
+Fareeha Amari | 4
+Ana Amari | 4
+Mei-Ling Zhou | Zhou | 3
+Lúcio Correia dos Santos | Correia dos Santos | 2
+Satya Vaswani | Vaswani | 2
+Torbjörn Lindholm | 2
+Brigitte Lindholm | 2
+Reinhardt Wilhelm | 3
+Aleksandra Zaryanova | Zaryanova | 2
+Jamison Fawkes | Fawkes | 3
+Mako Rutledge | Rutledge | 2
+Moira O'Deorain | O'Deorain | 1
+Akande Ogundimu | Ogundimu | 1
+Elizabeth Caledonia Ashe | Elizabeth Ashe | 1
+Jean-Baptiste Augustin | Augustin | 1
+Siebren de Kuiper | de Kuiper | 1
+Olivia Colomar | Colomar | 2
+Vivian Chase | 1
+Kiriko Kamori | Kamori | 1
+Odessa Stone | 1
+Niran Pruksamanee | Pruksamanee | 1
+Illari Quispe | Quispe | 1
+
+## fps-0034 | medium | Name an armor ability, equipment or Spartan ability from Halo
+notes: Halo 3 equipment, Reach/4 armor abilities, Halo 5 Spartan abilities, Infinite equipment.
+Sprint | 12
+Jetpack | 12
+Armor Lock | 10
+Active Camouflage | Active Camo; Camo | 10
+Bubble Shield | 8
+Grappleshot | Grapple | 6
+Hologram | 6
+Overshield | 5
+Thruster Pack | Thruster; Thrust | 5
+Drop Shield | 3
+Evade | 3
+Hardlight Shield | 2
+Promethean Vision | 2
+Regeneration Field | 2
+Autosentry | 2
+Repulsor | 2
+Threat Sensor | 2
+Drop Wall | 2
+Spartan Charge | 2
+Ground Pound | 2
+Power Drain | 2
+Radar Jammer | 1
+Trip Mine | 1
+Flare | 1
+Regenerator | 1
+Deployable Cover | 1
+Grav Lift | 1
+Invincibility | 1
+Clamber | 1
+
+## fps-0035 | easy | Name a vehicle from any Halo game
+Warthog | 25
+Banshee | 12
+Ghost | 12
+Scorpion | 10
+Pelican | 8
+Wraith | 7
+Mongoose | 5
+Phantom | 4
+Hornet | 3
+Scarab | 4
+Spectre | 2
+Chopper | 2
+Prowler | 1
+Elephant | 1
+Mantis | 2
+Revenant | 1
+Falcon | 1
+Mammoth | 1
+Gungoose | 1
+Razorback | 1
+Shadow | 1
+Spirit | 1
+Longsword | 1
+Seraph | 1
+Wasp | 1
+Locust | 1
+Vampire | 1
+Grizzly | 1
+Cyclops | 1
+Rockethog | 1
+Gauss Hog | Gauss Warthog | 1
+
+## fps-0036 | medium | Name a game in the Medal of Honor series
+notes: Any Medal of Honor game or expansion released before 2026.
+Medal of Honor: Allied Assault | Allied Assault | 16
+Medal of Honor: Frontline | Frontline | 12
+Medal of Honor | 10
+Medal of Honor: Airborne | Airborne | 8
+Medal of Honor: Warfighter | Warfighter | 7
+Medal of Honor: Rising Sun | Rising Sun | 6
+Medal of Honor: Underground | Underground | 4
+Medal of Honor: Pacific Assault | Pacific Assault | 5
+Medal of Honor: European Assault | European Assault | 4
+Medal of Honor: Vanguard | Vanguard | 3
+Medal of Honor: Heroes | Heroes | 2
+Medal of Honor: Heroes 2 | Heroes 2 | 1
+Medal of Honor: Above and Beyond | Above and Beyond | 3
+Medal of Honor: Infiltrator | Infiltrator | 1
+Medal of Honor: Allied Assault – Spearhead | Spearhead | 1
+Medal of Honor: Allied Assault – Breakthrough | Breakthrough | 1
+
+## fps-0037 | hard | Name a location from any Borderlands game
+notes: Planets, towns and zones from the main Borderlands games (incl. The Pre-Sequel and DLC).
+Pandora | 18
+Sanctuary | 12
+Fyrestone | 5
+Elpis | 5
+Helios | 4
+Promethea | 4
+Eden-6 | 3
+Athenas | 2
+Nekrotafeyo | 2
+Lynchwood | 3
+Opportunity | 3
+Three Horns | 2
+Frostburn Canyon | 2
+Thousand Cuts | 1
+The Dust | 2
+Bloodshot Stronghold | 2
+Tundra Express | 2
+Wildlife Exploitation Preserve | 1
+Caustic Caverns | 2
+Eridium Blight | 1
+Hero's Pass | 1
+Southern Shelf | 2
+Windshear Waste | 2
+Arid Nexus | 1
+Overlook | 1
+Friendship Gulag | 1
+Sawtooth Cauldron | 1
+Concordia | 2
+New Haven | 2
+T-Bone Junction | 1
+Arid Badlands | 2
+Dahl Headlands | 1
+Rust Commons | 1
+Skag Gully | 1
+Headstone Mine | 1
+Old Haven | 1
+Treacher's Landing | 1
+Meridian Metroplex | 1
+Lectra City | 1
+Skywell-27 | 1
+Jakobs Estate | 1
+Floodmoor Basin | 1
+The Droughts | 1
+Devil's Razor | 1
+Splinterlands | 1
+Konrad's Hold | 1
+Ascension Bluff | 1
+Desolation's Edge | 1
+Carnivora | 1
+Kairos | 2
+Vault of the Warrior | 1
+
+## fps-0038 | medium | Name a playable heister from the Payday series
+notes: Payday: The Heist, Payday 2 or Payday 3.
+Dallas | 18
+Hoxton | Old Hoxton | 14
+Wolf | 12
+Chains | 12
+Houston | 7
+John Wick | Wick | 6
+Clover | 3
+Dragan | 3
+Jacket | 4
+Bonnie | 2
+Sokol | 2
+Jiro | 2
+Bodhi | 2
+Jimmy | 2
+Sydney | 2
+Rust | 2
+Scarface | Tony Montana | 2
+Sangres | 1
+Duke | 1
+Joy | 2
+Ethan | 1
+Hila | 1
+Pearl | 1
+
+## fps-0039 | easy | Name a hero from Marvel Rivals
+notes: Heroes available by the end of Season 1 (February 2025).
+Spider-Man | 12
+Iron Man | 9
+Hulk | 7
+Wolverine | 7
+Captain America | 6
+Thor | 6
+Magneto | 5
+Doctor Strange | 5
+Loki | 5
+Venom | 5
+Black Panther | 4
+Star-Lord | 4
+Scarlet Witch | 4
+Psylocke | 3
+Groot | 3
+Rocket Raccoon | Rocket | 3
+Jeff the Land Shark | Jeff | 4
+Storm | 3
+Mantis | 3
+Hela | 3
+Moon Knight | 3
+Luna Snow | 3
+Magik | 2
+Namor | 2
+Hawkeye | 2
+Black Widow | 2
+The Punisher | 2
+Peni Parker | 2
+Winter Soldier | 2
+Squirrel Girl | 2
+Cloak & Dagger | Cloak; Dagger | 2
+Iron Fist | 2
+Adam Warlock | 2
+Mister Fantastic | Mr. Fantastic | 2
+Invisible Woman | 2
+Human Torch | 1
+The Thing | 1
+
+## fps-0040 | medium | Name a multiplayer map from any Battlefield game
+notes: Official maps from Battlefield 1942 through Battlefield 6 (released before 2026).
+Operation Metro | Metro | 14
+Wake Island | 10
+Caspian Border | 6
+Siege of Shanghai | 6
+Strike at Karkand | Karkand | 5
+Grand Bazaar | 4
+Operation Locker | Locker | 5
+Golmud Railway | 3
+Sinai Desert | 3
+Arica Harbor | 3
+Damavand Peak | 2
+Kharg Island | 2
+Noshahr Canals | 2
+Seine Crossing | 2
+Tehran Highway | 1
+Operation Firestorm | Firestorm | 2
+Zavod 311 | 2
+Paracel Storm | 1
+Hainan Resort | 1
+Lancang Dam | 1
+Flood Zone | 1
+Rogue Transmission | 1
+Dawnbreaker | 1
+Gulf of Oman | 2
+Sharqi Peninsula | 1
+Dragon Valley | 1
+Mashtuur City | 1
+Kubra Dam | 1
+Ballroom Blitz | 1
+Argonne Forest | 1
+St. Quentin Scar | 1
+Amiens | 1
+Suez | 1
+Fao Fortress | 1
+Monte Grappa | 1
+Empire's Edge | 1
+Fort de Vaux | 1
+Rotterdam | 2
+Narvik | 1
+Arras | 1
+Devastation | 1
+Twisted Steel | 1
+Hamada | 1
+Aerodrome | 1
+Panzerstorm | 1
+Iwo Jima | 1
+Pacific Storm | 1
+Kaleidoscope | 1
+Orbital | 1
+Hourglass | 1
+Breakaway | 1
+Manifest | 1
+Renewal | 1
+Discarded | 1
+Valparaiso | 1
+Port Valdez | 1
+Isla Innocentes | 1
+Atacama Desert | 1
+Laguna Alta | 1
+Nelson Bay | 1
+Heavy Metal | 1
+Panama Canal | 1
+El Alamein | 1
+Omaha Beach | 1
+Berlin | 1
+Stalingrad | 1
+Market Garden | 1
+Guadalcanal | 1
+Midway | 1
+Kursk | 1
+Battle of the Bulge | Bulge | 1
+Siege of Cairo | 1
+Liberation Peak | 1
+Manhattan Bridge | 1
+
+## fps-0041 | hard | Name a playable character from Quake III Arena
+notes: Base game and Team Arena characters.
+Ranger | 12
+Sarge | 10
+Visor | 8
+Doom | Doomguy | 8
+Xaero | 6
+Klesk | 5
+Anarki | 6
+Bitterman | 3
+Bones | 3
+Crash | 4
+Daemia | 3
+Grunt | 3
+Hossman | 2
+Hunter | 3
+Keel | 2
+Lucy | 2
+Major | 3
+Mynx | 2
+Orbb | 3
+Phobos | 2
+Razor | 2
+Slash | 3
+Sorlag | 3
+Stripe | 2
+Tank Jr. | 2
+Uriel | 3
+Biker | 1
+Angel | 1
+
+## fps-0042 | easy | Name a weapon from any Doom game
+BFG 9000 | BFG | 22
+Super Shotgun | Double-Barreled Shotgun; Double Barrel | 14
+Chainsaw | 12
+Shotgun | 10
+Rocket Launcher | 8
+Plasma Rifle | Plasma Gun | 8
+Chaingun | 6
+Pistol | 4
+Fist | Berserk | 3
+Crucible | Argent Blade | 4
+Unmaker | 3
+Gauss Cannon | 3
+Ballista | 2
+Heavy Assault Rifle | Heavy Rifle | 2
+Combat Shotgun | 3
+Machine Gun | 1
+Soul Cube | 2
+Grabber | 1
+Static Rifle | 1
+Shield Saw | 1
+Sentinel Hammer | 1
+Vortex Rifle | 1
+Hellshot | 1
+Lightning Gun | 1
+Burst Rifle | 1
+
+## fps-0043 | medium | Name a shooter based on a movie or film franchise
+notes: FPS or TPS games adapted from films (not original IPs or comics).
+GoldenEye 007 | GoldenEye | 22
+Star Wars Battlefront | Battlefront | 10
+Star Wars Battlefront II | Battlefront II | 6
+Aliens: Colonial Marines | Colonial Marines | 6
+RoboCop: Rogue City | Rogue City | 5
+Aliens versus Predator | AvP | 5
+The Chronicles of Riddick: Escape from Butcher Bay | Escape from Butcher Bay; Riddick | 4
+Terminator: Resistance | 3
+Predator: Hunting Grounds | Hunting Grounds | 3
+Aliens: Fireteam Elite | Fireteam Elite | 2
+Quantum of Solace | 2
+Rambo: The Video Game | Rambo | 2
+Ghostbusters: The Video Game | Ghostbusters | 2
+Avatar: Frontiers of Pandora | Frontiers of Pandora | 2
+Peter Jackson's King Kong | King Kong | 1
+Die Hard: Nakatomi Plaza | Nakatomi Plaza | 1
+Starship Troopers: Extermination | 1
+The Thing | 1
+Wanted: Weapons of Fate | Wanted | 1
+Terminator Salvation | 1
+Tron 2.0 | 1
+Alien Resurrection | 1
+Trespasser | Jurassic Park: Trespasser | 1
+The World Is Not Enough | 1
+007 Legends | 1
+GoldenEye 007: Reloaded | GoldenEye Reloaded | 1
+Enter the Matrix | 1
+RoboCop | 1
+Starship Troopers | 1
+Alien: Rogue Incursion | 1
+
+## fps-0044 | medium | Name a lethal or tactical equipment item from Call of Duty multiplayer
+Frag Grenade | Frag | 12
+Semtex | 12
+Flashbang | Flash Grenade | 10
+Claymore | 8
+Throwing Knife | 8
+C4 | 7
+Smoke Grenade | Smoke | 6
+Stun Grenade | 6
+Concussion Grenade | Concussion | 4
+Molotov | Molotov Cocktail | 4
+Tomahawk | 4
+Trophy System | 4
+Tactical Insertion | 3
+Thermite | 2
+Bouncing Betty | 2
+Heartbeat Sensor | 2
+Combat Axe | 2
+Stim | 2
+Snapshot Grenade | 1
+Gas Grenade | 1
+Decoy Grenade | Decoy | 1
+Proximity Mine | 1
+Shock Charge | 1
+Black Hat | 1
+EMP Grenade | 1
+Trip Mine | Tripwire | 1
+Willy Pete | 1
+Nova Gas | 1
+Camera Spike | 1
+Sensor Grenade | 1
+Portable Radar | 1
+Scrambler | 1
+Drill Charge | 1
+
+## fps-0045 | hard | Name an official Team Fortress 2 map
+2Fort | 22
+Dustbowl | 10
+Badwater Basin | Badwater | 8
+Well | 5
+Granary | 5
+Gravel Pit | 5
+Hydro | 4
+Gold Rush | 4
+Upward | 4
+Harvest | 3
+Hightower | 4
+Thunder Mountain | 2
+Barnblitz | 2
+Frontier | 2
+Viaduct | 3
+Lumberyard | 2
+Turbine | 3
+Sawmill | 2
+Nucleus | 2
+Badlands | 3
+Gorge | 1
+Mountain Lab | 1
+Mann Manor | 1
+Coldfront | 1
+Freight | 1
+Fastlane | 1
+Yukon | 1
+Steel | 1
+Junction | 1
+Egypt | 1
+DeGroot Keep | 1
+Doublecross | 1
+Hoodoo | 1
+Pipeline | 1
+Swiftwater | 1
+Borneo | 1
+Mannhattan | 1
+Coal Town | 1
+Decoy | 1
+Process | 1
+Snakewater | 1
+Foundry | 1
+Gullywash | 1
+Sunshine | 1
+Metalworks | 1
+Standin | 1
+Hellstone | 1
+
+## fps-0046 | easy | Name a character from the Half-Life series
+notes: Includes the expansions, episodes and Half-Life: Alyx.
+Gordon Freeman | Gordon; Freeman | 25
+Alyx Vance | Alyx | 14
+G-Man | 14
+Barney Calhoun | Barney | 8
+Isaac Kleiner | Kleiner; Dr. Kleiner | 6
+Eli Vance | Eli | 5
+Wallace Breen | Breen; Dr. Breen | 5
+Dog | 4
+Judith Mossman | Mossman | 3
+Father Grigori | Grigori | 3
+Lamarr | 2
+Vortigaunt | Vort | 2
+Adrian Shephard | Shephard | 2
+Arne Magnusson | Magnusson | 1
+Odessa Cubbage | Colonel Odessa Cubbage | 1
+Nihilanth | 1
+Gina Cross | 1
+Colette Green | 1
+Richard Keller | 1
+Dr. Rosenberg | Rosenberg | 1
+Otis | 1
+Russell | 1
+
+## fps-0047 | medium | Name a multiplayer gametype from any Halo game
+Slayer | 20
+Capture the Flag | CTF | 12
+Oddball | 8
+King of the Hill | 6
+Big Team Battle | BTB | 6
+Infection | 6
+Juggernaut | 4
+Firefight | 4
+SWAT | 4
+Grifball | 3
+Assault | 3
+Territories | 2
+Strongholds | 2
+Fiesta | 2
+VIP | 1
+Race | 1
+Headhunter | 1
+Stockpile | 1
+Invasion | 1
+Extraction | 1
+Dominion | 1
+Breakout | 1
+Ricochet | 1
+Regicide | 1
+Warzone | 2
+Snipers | 1
+Attrition | 1
+Last Spartan Standing | 1
+Total Control | 1
+Land Grab | 1
+Flood | 1
+Shotty Snipers | 1
+
+## fps-0048 | hard | Name a playable character from Call of Duty Zombies
+notes: Characters you play as in Zombies modes (World at War through Black Ops 6).
+Tank Dempsey | Dempsey | 14
+Nikolai Belinski | Nikolai | 12
+Edward Richtofen | Richtofen | 14
+Takeo Masaki | Takeo | 10
+Samantha Maxis | Samantha | 4
+Abigail Briarton | Misty | 3
+Marlton Johnson | Marlton | 3
+Samuel Stuhlinger | Stuhlinger | 3
+Russman | 3
+Albert Arlington | Weasel | 3
+Finn O'Leary | Finn | 2
+Salvatore DeLuca | Sal | 2
+Billy Handsome | Billy | 2
+Nero Blackstone | Nero | 1
+Jessica Rose | Jessica | 1
+Jack Vincent | 1
+Floyd Campbell | Floyd | 1
+Scarlett Rhodes | Scarlett | 1
+Diego Necalli | Diego | 1
+Bruno Delacroix | Bruno | 1
+Stanton Shaw | Shaw | 1
+George A. Romero | George Romero | 1
+Sarah Michelle Gellar | 1
+Robert Englund | 1
+Danny Trejo | 1
+Michael Rooker | 1
+Grigori Weaver | Weaver | 1
+Elizabeth Grey | Grey | 1
+Poindexter | 1
+A.J. | 1
+Sally | 1
+Andre | 1
+Marie Fischer | 1
+Olivia Durant | 1
+Drostan Hynd | 1
+
+## fps-0049 | hard | Name a heist from Payday 2
+Bank Heist | 8
+Jewelry Store | 6
+Four Stores | 5
+Mallcrasher | 4
+Nightclub | 3
+Ukrainian Job | 3
+Rats | 5
+Firestarter | 4
+Framing Frame | 4
+Big Oil | 4
+Election Day | 4
+Watchdogs | 4
+Hotline Miami | 4
+Hoxton Breakout | 6
+Golden Grin Casino | Golden Grin | 4
+The Big Bank | 6
+Shadow Raid | 4
+Meltdown | 2
+The Diamond | 4
+Car Shop | 2
+GO Bank | 4
+Transport | 2
+Train Heist | 2
+Cook Off | 6
+Aftershock | 1
+Slaughterhouse | 2
+First World Bank | 3
+Panic Room | 1
+Counterfeit | 1
+Undercover | 1
+Birth of Sky | 1
+Heat Street | 1
+Green Bridge | 1
+Diamond Heist | 1
+Brooklyn 10-10 | 1
+The Alesso Heist | 2
+Goat Simulator | 1
+Murky Station | 1
+Henry's Rock | 1
+Scarface Mansion | 1
+White House | 1
+Beneath the Mountain | 1
+Biker Heist | 1
+White Xmas | 1
+Boiling Point | 1
+Lab Rats | 1
+Hell's Island | 1
+Border Crossing | 1
+Breakin' Feds | 1
+Santa's Workshop | 1
+Prison Nightmare | 1
+Safehouse Nightmare | 1
+Black Cat | 1
+The Bomb: Dockyard | Dockyard | 1
+The Bomb: Forest | 1
+
+## fps-0050 | medium | Name an enemy type from the BioShock series
+notes: Splicers, Big Daddy/Sister variants, machines and Columbia enemies.
+Big Daddy | 20
+Splicer | 10
+Bouncer | 6
+Rosie | 4
+Big Sister | 6
+Songbird | 6
+Handyman | 6
+Motorized Patriot | Patriot | 5
+Spider Splicer | 4
+Houdini Splicer | 3
+Thuggish Splicer | 2
+Leadhead Splicer | 2
+Nitro Splicer | 2
+Brute Splicer | 2
+Rumbler | 2
+Alpha Series | 1
+Security Bot | 2
+Turret | 2
+Fireman | 1
+Zealot of the Lady | 1
+Boy of Silence | 1
+Siren | 1
+Mosquito | 1
+
+## fps-0051 | easy | Name a multiplayer map from any Call of Duty game
+notes: Core multiplayer maps (not Warzone or Zombies). Remakes count as the same map.
+Nuketown | 22
+Shipment | 10
+Rust | 8
+Terminal | 6
+Highrise | 5
+Favela | 4
+Crash | 4
+Crossfire | 3
+Backlot | 3
+Firing Range | 3
+Raid | 3
+Hijacked | 3
+Summit | 2
+Scrapyard | 2
+Estate | 2
+Karachi | 2
+Skidrow | 2
+Underpass | 1
+Sub Base | 1
+Wasteland | 1
+Quarry | 1
+Derail | 1
+Invasion | 1
+Afghan | 2
+Rundown | 1
+Array | 1
+Jungle | 1
+Launch | 1
+Radiation | 1
+WMD | 1
+Havana | 1
+Cracked | 1
+Grid | 1
+Hanoi | 1
+Villa | 1
+Standoff | 2
+Slums | 1
+Express | 1
+Carrier | 1
+Plaza | 1
+Yemen | 1
+Meltdown | 1
+Aftermath | 1
+Turbine | 1
+Dome | 1
+Seatown | 1
+Arkaden | 1
+Resistance | 1
+Lockdown | 1
+Bootleg | 1
+Hardhat | 1
+Mission | 1
+Interchange | 1
+Fringe | 1
+Combine | 1
+Breach | 1
+Stronghold | 1
+Hunted | 1
+Evac | 1
+Infection | 1
+Gauntlet | 1
+Hacienda | 1
+Piccadilly | 1
+Gun Runner | 1
+Hackney Yard | 1
+Shoot House | 2
+Vacant | 2
+Overgrown | 1
+Strike | 1
+Ambush | 1
+Pipeline | 1
+Bog | 1
+Wetwork | 1
+Killhouse | 1
+
+## fps-0052 | medium | Name a weapon skin finish from CS:GO or CS2
+notes: Skin finish names (e.g. "Asiimov"), not cases or stickers.
+Asiimov | 14
+Dragon Lore | 14
+Howl | 8
+Fade | 8
+Doppler | 5
+Case Hardened | 5
+Redline | 5
+Vulcan | 4
+Fire Serpent | 4
+Hyper Beast | 4
+Neo-Noir | 3
+Medusa | 3
+Gungnir | 3
+Printstream | 4
+Crimson Web | 3
+Marble Fade | 3
+Tiger Tooth | 3
+Slaughter | 2
+Lore | 2
+Autotronic | 1
+Gamma Doppler | 2
+Blaze | 2
+Hot Rod | 1
+Cyrex | 2
+Aquamarine Revenge | 2
+Neon Rider | 2
+Safari Mesh | 1
+Boreal Forest | 1
+Urban Masked | 1
+Forest DDPAT | 1
+The Empress | 1
+Neon Revolution | 2
+Wasteland Rebel | 1
+Jaguar | 1
+Point Disarray | 1
+Frontside Misty | 1
+Bloodsport | 1
+Fuel Injector | 1
+Kill Confirmed | 1
+Emerald | 1
+Sapphire | 1
+Ruby | 1
+Black Pearl | 1
+Ultraviolet | 1
+Damascus Steel | 1
+Rust Coat | 1
+Blue Steel | 1
+Golden Coil | 1
+Chantico's Fire | 1
+Decimator | 1
+Cyber Security | 1
+Mecha Industries | 1
+Dark Water | 1
+Dragon King | 1
+Graphite | 1
+Electric Hive | 1
+Pit Viper | 1
+Lightning Strike | 1
+Wild Lotus | 1
+Gold Arabesque | 1
+Hydroponic | 1
+Fever Dream | 1
+
+## fps-0053 | hard | Name a campaign skull from any Halo game
+Iron | 10
+Black Eye | 8
+Grunt Birthday Party | 10
+IWHBYD | I Would Have Been Your Daddy | 6
+Famine | 6
+Catch | 5
+Thunderstorm | 5
+Mythic | 5
+Blind | 5
+Tough Luck | 5
+Fog | 4
+Tilt | 4
+Envy | 3
+Sputnik | 4
+Cowbell | 4
+Assassin | 2
+Bandana | 3
+Boom | 2
+Piñata | 1
+Cloud | 1
+Malfunction | 1
+Recession | 1
+Feather | 1
+Eye Patch | 1
+Grunt Funeral | 2
+Ghost | 2
+
+## fps-0054 | medium | Name a character from the Wolfenstein series
+notes: Any Wolfenstein game (Wolfenstein 3D through Youngblood).
+B.J. Blazkowicz | BJ; Blazkowicz; William Blazkowicz | 25
+Deathshead | Wilhelm Strasse | 12
+Frau Engel | Irene Engel; Engel | 8
+Anya Oliwa | Anya | 6
+Fergus Reid | Fergus | 4
+Probst Wyatt III | Wyatt | 4
+Set Roth | 3
+Caroline Becker | 3
+Max Hass | 2
+Hans Grosse | 2
+Grace Walker | 2
+Super Spesh | 2
+Sigrun Engel | Sigrun | 2
+Jessica Blazkowicz | Jess | 1
+Sophia Blazkowicz | Soph | 1
+Bombate | 1
+Rip Blazkowicz | 1
+Horton Boone | 1
+Tekla | 1
+
+## fps-0055 | easy | Name an agent from Valorant
+notes: Agents released before 2025.
+Jett | 20
+Reyna | 12
+Sage | 10
+Phoenix | 8
+Sova | 8
+Omen | 7
+Raze | 6
+Killjoy | 5
+Cypher | 4
+Brimstone | 4
+Viper | 4
+Skye | 3
+Chamber | 3
+Neon | 3
+Breach | 2
+Yoru | 2
+Astra | 2
+KAY/O | 2
+Fade | 2
+Gekko | 2
+Harbor | 1
+Deadlock | 1
+Iso | 1
+Clove | 1
+Vyse | 1
+
+## fps-0056 | medium | Name a multiplayer game mode found in shooters
+notes: Common FPS/TPS competitive or co-op modes (any game).
+Team Deathmatch | TDM | 20
+Capture the Flag | CTF | 12
+Free-for-All | FFA; Deathmatch | 10
+Search and Destroy | S&D; SnD | 8
+Domination | 7
+King of the Hill | 4
+Battle Royale | 5
+Hardpoint | 4
+Kill Confirmed | 4
+Zombies | 3
+Gun Game | Arms Race | 3
+Conquest | 3
+Infected | Infection | 3
+Payload | 3
+Headquarters | 2
+Demolition | 2
+Rush | 2
+Oddball | 2
+Juggernaut | 2
+Escort | 1
+Control | 1
+Horde | 2
+Firefight | 1
+Sabotage | 1
+Ground War | 1
+Gunfight | 1
+Prop Hunt | 1
+One in the Chamber | 1
+Sticks and Stones | 1
+Grind | 1
+Uplink | 1
+Hostage Rescue | 1
+Wingman | 1
+Breakthrough | 1
+Flashpoint | 1
+Mann vs. Machine | 1
+Spike Rush | 1
+Survival | 1
+Extraction | 1
+Slayer | 1
+
+## fps-0057 | hard | Name a mission from Doom (2016) or Doom Eternal
+notes: Base-game campaign missions only.
+The UAC | 6
+Resource Operations | 3
+Foundry | 4
+Argent Facility | 3
+Argent Energy Tower | 3
+Kadingir Sanctum | 4
+Argent Facility (Destroyed) | 1
+Advanced Research Complex | 2
+Lazarus Labs | 3
+Titan's Realm | 3
+The Necropolis | 2
+VEGA Central Processing | VEGA | 2
+Argent D'Nur | 4
+Hell on Earth | 6
+Exultia | 4
+Cultist Base | 3
+Doom Hunter Base | 3
+Super Gore Nest | 4
+ARC Complex | 2
+Mars Core | 3
+Sentinel Prime | 3
+Taras Nabad | 3
+Nekravol | 3
+Nekravol – Part II | 1
+Urdak | 3
+Final Sin | 3
+Fortress of Doom | 3
+
+## fps-0058 | easy | Name a killstreak or scorestreak from Call of Duty
+notes: Multiplayer streak rewards from any Call of Duty game.
+UAV | 18
+Care Package | 10
+AC-130 | 9
+Tactical Nuke | Nuke; M.O.A.B. | 9
+Predator Missile | 8
+Chopper Gunner | 7
+Counter-UAV | 6
+Sentry Gun | 5
+Attack Helicopter | 5
+Harrier Strike | Harrier | 4
+Pave Low | 3
+Stealth Bomber | 3
+EMP | 3
+Attack Dogs | Dogs | 3
+RC-XD | 3
+Juggernaut | 3
+Emergency Airdrop | 2
+Precision Airstrike | Airstrike | 2
+Napalm Strike | 1
+Hunter Killer Drone | 1
+Lightning Strike | 1
+Cluster Strike | 1
+VTOL Escort | 2
+Dragonfire | 1
+Lodestar | 1
+Swarm | 1
+Hellstorm Missile | 1
+Gunship | 2
+Wheelson | 1
+White Phosphorus | 1
+Cruise Missile | 1
+Advanced UAV | 2
+Orbital VSAT | 1
+Blackbird | 1
+Valkyrie Rocket | 1
+Stealth Chopper | 1
+Strafe Run | 1
+I.M.S. | 1
+Ballistic Vests | 1
+Osprey Gunner | 1
+Recon Drone | 1
+Death Machine | 1
+War Machine | 1
+Mortar Team | 1
+Artillery | 1
+Spy Plane | 1
+Mosquito Drone | 1
+
+## fps-0059 | medium | Name a weapon from any BioShock game
+Wrench | 18
+Shotgun | 8
+Pistol | 6
+Machine Gun | Tommy Gun | 8
+Grenade Launcher | 5
+Chemical Thrower | 4
+Crossbow | 4
+Research Camera | Camera | 4
+Drill | 8
+Rivet Gun | 4
+Sky-Hook | 7
+Spear Gun | 2
+Hack Tool | 2
+Launcher | 1
+Broadsider Pistol | Broadsider | 2
+Huntsman Carbine | Carbine | 2
+Hand Cannon | 3
+Repeater | 1
+China Broom Shotgun | China Broom | 2
+Heater | 2
+Sniper Rifle | 2
+Burstgun | 1
+Volley Gun | 1
+Hail Fire | 1
+RPG | 1
+Peppermill | Crank Gun | 1
+Barnstormer RPG | Barnstormer | 1
+Triple R Machine Gun | Triple R | 1
+
+## fps-0060 | hard | Name a shooter set during the Vietnam War
+notes: FPS/TPS games set mainly or partly in the Vietnam War.
+Battlefield Vietnam | 14
+Call of Duty: Black Ops | Black Ops | 14
+Rising Storm 2: Vietnam | Rising Storm 2 | 10
+Battlefield: Bad Company 2 – Vietnam | Bad Company 2 Vietnam; BC2 Vietnam | 6
+Vietcong | 7
+Vietcong 2 | 3
+Men of Valor | 5
+Shellshock: Nam '67 | Shellshock | 5
+Shellshock 2: Blood Trails | Shellshock 2 | 2
+Conflict: Vietnam | 4
+Call of Duty: Black Ops Cold War | Black Ops Cold War | 4
+Elite Warriors: Vietnam | 1
+Line of Sight: Vietnam | 1
+'Nam | 1
+Vietnam: Black Ops | 1
+
+## fps-0061 | easy | Name a game in the Battlefield series
+notes: Main games, spin-offs and expansions released before 2026.
+Battlefield 4 | BF4 | 16
+Battlefield 3 | BF3 | 14
+Battlefield 1 | BF1 | 12
+Battlefield: Bad Company 2 | Bad Company 2; BC2 | 10
+Battlefield V | BFV | 7
+Battlefield 2042 | 2042 | 8
+Battlefield 6 | BF6 | 8
+Battlefield 2 | BF2 | 7
+Battlefield 1942 | 1942 | 6
+Battlefield: Bad Company | Bad Company | 4
+Battlefield Hardline | Hardline | 4
+Battlefield 2142 | 2142 | 2
+Battlefield Vietnam | 2
+Battlefield Heroes | 1
+Battlefield Play4Free | 1
+Battlefield 1943 | 1
+Battlefield 2: Modern Combat | Modern Combat | 1
+Battlefield Online | 1
+
+## fps-0062 | medium | Name a weapon attachment from Call of Duty
+notes: Optics, barrels, magazines, underbarrels and similar (any CoD game).
+Red Dot Sight | Red Dot | 14
+ACOG Scope | ACOG | 12
+Suppressor | Silencer | 12
+Extended Mags | Extended Magazine | 10
+Foregrip | Grip | 8
+Holographic Sight | Holo | 6
+Laser Sight | Laser | 5
+Grenade Launcher | Noob Tube; Grenadier | 6
+Thermal Scope | Thermal | 5
+Masterkey | 3
+Heartbeat Sensor | 2
+FMJ | Full Metal Jacket | 3
+Rapid Fire | 3
+Dual Mag | 2
+Quickdraw | Quickdraw Grip | 2
+Stock | 2
+Compensator | 2
+Muzzle Brake | 2
+Flash Hider | Flash Guard | 2
+Bipod | 1
+Long Barrel | 2
+Fast Mag | 2
+Select Fire | 1
+Variable Zoom | 1
+Reflex Sight | Reflex | 2
+Hybrid Sight | 1
+Infrared Scope | IR Scope | 1
+Akimbo | Dual Wield | 2
+Tactical Knife | 1
+Flamethrower | 1
+Underbarrel Shotgun | 1
+Hollow Point | 1
+Target Finder | 1
+Ballistic CPU | 1
+Monolithic Suppressor | 2
+
+## fps-0063 | medium | Name a character from Team Fortress 2
+notes: The nine classes plus named characters from the game, its updates and official comics.
+Heavy | Mikhail | 14
+Spy | 12
+Scout | 10
+Pyro | 10
+Medic | 9
+Engineer | Dell Conagher | 9
+Soldier | Jane Doe | 8
+Demoman | Tavish DeGroot | 8
+Sniper | Mundy | 7
+Miss Pauling | Pauling | 4
+Administrator | 3
+Saxton Hale | 3
+Merasmus | 3
+Horseless Headless Horsemann | HHH | 3
+Monoculus | 2
+Gray Mann | 2
+Redmond Mann | 1
+Blutarch Mann | 1
+Zepheniah Mann | 1
+Radigan Conagher | 1
+Zhanna | 1
+
+## fps-0064 | easy | Name a gun that appears in any Call of Duty game
+notes: Firearms and launchers by their in-game name (real or fictional).
+AK-47 | AK | 14
+M4A1 | M4 | 10
+MP5 | 9
+Intervention | 6
+Desert Eagle | Deagle | 6
+Barrett .50 Cal | Barrett | 5
+SPAS-12 | 4
+AK-74u | 6
+UMP45 | UMP | 5
+ACR | 3
+Vector | 3
+FAL | 3
+FAMAS | 3
+M16 | 4
+Thompson | 3
+MP40 | 3
+STG-44 | 3
+Kar98k | 3
+PPSh-41 | 3
+M1 Garand | 3
+Python | 2
+Dragunov | 2
+RPG-7 | RPG | 3
+AA-12 | 2
+Ranger | 1
+Model 1887 | 1887 | 2
+M1014 | 1
+Striker | 1
+L86 LSW | 1
+MG4 | 1
+RPD | 1
+M249 SAW | M249 | 1
+M60 | 1
+Skorpion | 1
+P90 | 2
+MP7 | 1
+Commando | 1
+Galil | 1
+AUG | 1
+Uzi | 1
+Mini-Uzi | 1
+Stoner 63 | 1
+Olympia | 1
+Crossbow | 1
+Ballistic Knife | 1
+DSR 50 | 1
+MSMC | 1
+Peacekeeper | 1
+KAP-40 | 1
+Man-O-War | 1
+Grau 5.56 | Grau | 1
+Kilo 141 | 1
+M13 | 1
+Oden | 1
+Krig 6 | 1
+MAC-10 | 1
+PP-Bizon | 1
+Javelin | 1
+Stinger | 1
+AT4 | 1
+Thumper | 1
+Ray Gun | 2
+Riot Shield | 1
+SCAR-H | 1
+TAR-21 | 1
+G36C | 1
+M14 EBR | 1
+ICR-1 | 1
+
+## fps-0065 | hard | Name a legendary or unique weapon from Borderlands 2
+notes: Named guns and launchers from the base game and its DLC (not shields, grenades or relics).
+Conference Call | 10
+Unkempt Harold | Harold | 10
+Infinity | 8
+Sandhawk | 7
+Norfleet | 6
+Lady Fist | 5
+Hellfire | 5
+Fibber | 5
+Grog Nozzle | 4
+Pimpernel | 4
+Bitch | 4
+Slagga | 3
+Gub | 3
+Maggie | 3
+Lyuda | 3
+Volcano | 2
+Skullmasher | 3
+Hammer Buster | 2
+Flakker | 3
+Interfacer | 2
+Nukem | 2
+Mongol | 2
+Pitchfork | 2
+Thunderball Fists | 2
+Butcher | 2
+Ogre | 2
+Gwen's Other Head | 2
+Bane | 2
+Baby Maker | 2
+Veruc | 1
+Hornet | 1
+Emperor | 1
+Shredifier | 1
+Bekah | 1
+Rubi | 1
+Deliverance | 1
+KerBlaster | 1
+
+## fps-0066 | medium | Name a weapon manufacturer from the Borderlands series
+Jakobs | 16
+Maliwan | 14
+Torgue | 14
+Hyperion | 12
+Tediore | 10
+Vladof | 10
+Dahl | 8
+Atlas | 6
+Bandit | 4
+Eridian | 3
+S&S Munitions | S&S | 2
+COV | Children of the Vault | 3
+Anshin | 1
+Pangolin | 1
+Gearbox | 1
+Scav | 1
+Ripper | 1
+Daedalus | 1
+Order | 1
+
+## fps-0067 | easy | Name a first-person shooter franchise
+notes: Series whose main games are first-person shooters.
+Call of Duty | CoD | 22
+Halo | 14
+Battlefield | 10
+Doom | 8
+Counter-Strike | CS | 7
+Half-Life | 6
+BioShock | 4
+Far Cry | 4
+Borderlands | 4
+Wolfenstein | 3
+Quake | 3
+Destiny | 3
+Overwatch | 3
+Medal of Honor | 2
+Crysis | 2
+Titanfall | 2
+Killzone | 2
+Resistance | 1
+Metro | 1
+Unreal Tournament | Unreal | 1
+Rainbow Six | 1
+S.T.A.L.K.E.R. | 1
+Serious Sam | 1
+Duke Nukem | 1
+F.E.A.R. | 1
+Prey | 1
+TimeSplitters | 1
+Perfect Dark | 1
+Team Fortress | 1
+Left 4 Dead | 1
+Turok | 1
+Painkiller | 1
+Rage | 1
+Shadow Warrior | 1
+Metroid Prime | 1
+Valorant | 1
+Call of Juarez | 1
+Battlefront | Star Wars Battlefront | 1
+Splitgate | 1
+
+## fps-0068 | medium | Name a co-op shooter about surviving hordes of enemies
+notes: Games built around team co-op against waves or hordes (zombies, aliens, bugs, etc.).
+Left 4 Dead 2 | L4D2 | 16
+Left 4 Dead | L4D | 12
+Helldivers 2 | 10
+Deep Rock Galactic | DRG | 8
+World War Z | 6
+Back 4 Blood | 6
+Killing Floor 2 | 5
+Killing Floor | 3
+Warhammer 40,000: Darktide | Darktide | 3
+Warhammer: Vermintide 2 | Vermintide 2 | 3
+Earth Defense Force 5 | EDF 5 | 2
+GTFO | 2
+Aliens: Fireteam Elite | 2
+Zombie Army 4: Dead War | Zombie Army 4 | 2
+Payday 2 | 1
+Remnant: From the Ashes | 1
+Earth Defense Force 2017 | EDF 2017 | 1
+Contagion | 1
+No More Room in Hell | 1
+Strange Brigade | 1
+Gears of War | 1
+Earth Defense Force 6 | 1
+Space Marine 2 | Warhammer 40,000: Space Marine 2 | 2
+Helldivers | 1
+
+## fps-0069 | hard | Name a location from the BioShock series
+notes: Cities, levels and districts from BioShock 1, 2, Infinite and their DLC.
+Rapture | 25
+Columbia | 18
+Welcome to Rapture | 2
+Medical Pavilion | 4
+Neptune's Bounty | 3
+Smuggler's Hideout | 1
+Arcadia | 3
+Farmer's Market | 2
+Fort Frolic | 4
+Hephaestus | 3
+Rapture Central Control | 1
+Olympus Heights | 1
+Apollo Square | 2
+Point Prometheus | 2
+Proving Grounds | 1
+Adonis Luxury Resort | 1
+Atlantic Express | 1
+Ryan Amusements | 2
+Pauper's Drop | 2
+Siren Alley | 2
+Dionysus Park | 2
+Fontaine Futuristics | 1
+Persephone | 1
+Minerva's Den | 1
+Monument Island | 2
+Battleship Bay | 2
+Soldier's Field | 1
+Hall of Heroes | 2
+Finkton | 2
+Shantytown | 1
+Emporia | 2
+Comstock House | 2
+Hand of the Prophet | 1
+Sea of Doors | 1
+The Lighthouse | 1
+
+## fps-0070 | easy | Name a Halo character who appears in any Halo game
+Master Chief | John-117; Chief | 28
+Cortana | 18
+The Arbiter | Thel 'Vadam | 8
+Sergeant Johnson | Johnson; Avery Johnson | 7
+Captain Keyes | Jacob Keyes | 5
+343 Guilty Spark | Guilty Spark | 5
+Noble Six | 4
+Gravemind | 3
+Miranda Keyes | 3
+Dr. Halsey | Halsey; Catherine Halsey | 3
+Jameson Locke | Locke | 3
+Kat | Catherine-B320 | 2
+Carter | 2
+Jorge | 2
+Emile | 2
+Jun | 1
+Buck | 2
+The Rookie | 2
+Prophet of Truth | Truth | 2
+Prophet of Mercy | Mercy | 1
+Prophet of Regret | Regret | 1
+Tartarus | 2
+Atriox | 2
+Escharum | 1
+The Didact | 2
+The Librarian | 1
+The Weapon | 1
+The Pilot | Fernando Esparza; Echo-216 | 1
+Lasky | Thomas Lasky | 1
+Sarah Palmer | Palmer | 1
+Rtas 'Vadum | Half-Jaw | 1
+Linda-058 | Linda | 1
+Kelly-087 | Kelly | 1
+Fred-104 | Fred | 1
+Lord Hood | 1
+Dare | Veronica Dare | 1
+Romeo | 1
+Mickey | 1
+Dutch | 1
+
+## fps-0071 | medium | Name a realistic tactical or military-sim shooter
+notes: Shooters focused on realism and tactics (any era).
+Arma 3 | Arma | 14
+Escape from Tarkov | Tarkov | 12
+Ready or Not | 10
+Squad | 8
+Insurgency: Sandstorm | Sandstorm; Insurgency | 8
+Hell Let Loose | 7
+Rainbow Six Siege | Siege | 6
+SWAT 4 | 5
+Operation Flashpoint | 4
+Ground Branch | 2
+Ghost Recon | 3
+Red Orchestra 2 | Red Orchestra | 3
+Rising Storm 2: Vietnam | Rising Storm 2 | 2
+America's Army | 2
+Delta Force | 2
+Gray Zone Warfare | 2
+Six Days in Fallujah | 1
+Arma Reforger | 1
+DayZ | 1
+Post Scriptum | 1
+Zero Hour | 1
+Onward | 1
+Rainbow Six: Rogue Spear | Rogue Spear | 1
+Arma 2 | 1
+Rainbow Six Vegas | 1
+Counter-Strike | 1
+
+## fps-0072 | hard | Name a mod of Half-Life or Half-Life 2 (incl. ones that went standalone)
+Counter-Strike | 20
+Garry's Mod | GMod | 10
+Team Fortress Classic | 6
+Day of Defeat | 6
+Black Mesa | 6
+The Stanley Parable | 5
+Dear Esther | 3
+Natural Selection | 3
+Insurgency | 3
+Sven Co-op | 3
+The Ship | 2
+Synergy | 2
+Zombie Panic! Source | Zombie Panic | 2
+Cry of Fear | 2
+Action Half-Life | 1
+Science and Industry | 1
+Firearms | 1
+The Specialists | 1
+Front Line Force | 1
+Gunman Chronicles | 1
+Nuclear Dawn | 1
+Dystopia | 1
+Minerva | 1
+Entropy: Zero | 1
+NeoTokyo | 1
+Age of Chivalry | 1
+Pirates, Vikings and Knights II | 1
+Fistful of Frags | 1
+They Hunger | 1
+Afraid of Monsters | 1
+Poke646 | 1
+
+## fps-0073 | medium | Name a shooter made for virtual reality headsets
+Half-Life: Alyx | 22
+Superhot VR | 10
+Pavlov | Pavlov VR | 8
+Boneworks | 5
+Bonelab | 5
+Arizona Sunshine | 5
+Onward | 4
+Contractors | 3
+Hot Dogs, Horseshoes & Hand Grenades | H3VR | 3
+Medal of Honor: Above and Beyond | 2
+Robo Recall | 3
+Doom VFR | 2
+Pistol Whip | 3
+Population: One | 2
+Into the Radius | 1
+Sniper Elite VR | 1
+Serious Sam VR | 1
+Farpoint | 1
+Firewall Zero Hour | 1
+Blood & Truth | 1
+Space Pirate Trainer | 2
+Raw Data | 1
+Zero Caliber | 1
+Crisis VRigade | 1
+Arizona Sunshine 2 | 1
+
+## fps-0074 | easy | Name an enemy species or Flood form from Halo
+Grunt | Unggoy | 20
+Elite | Sangheili | 16
+Brute | Jiralhanae | 10
+Jackal | Kig-Yar | 8
+Hunter | Mgalekgolo | 8
+Flood | 6
+Drone | Yanme'e | 4
+Sentinel | 3
+Infection Form | 3
+Combat Form | 2
+Carrier Form | 1
+Prophet | San'Shyuum | 2
+Engineer | Huragok | 2
+Skirmisher | 1
+Promethean Knight | Knight | 2
+Crawler | 1
+Watcher | 1
+Promethean Soldier | 1
+Pure Form | 1
+Juggernaut | 1
+Enforcer | 1
+
+## fps-0075 | medium | Name a country where a Call of Duty campaign mission takes place
+notes: Real-world countries visited in any CoD campaign (fictional nations like Urzikstan don't count).
+Russia | 16
+United States | USA; America | 14
+Afghanistan | 8
+Germany | 8
+United Kingdom | UK; England; Britain | 7
+Vietnam | 6
+Brazil | 5
+France | 5
+Cuba | 4
+Ukraine | 4
+Kazakhstan | 3
+Czech Republic | Czechia | 2
+Somalia | 2
+Japan | 3
+Mexico | 3
+Iraq | 3
+Pakistan | 2
+Panama | 2
+Angola | 2
+Laos | 1
+China | Hong Kong | 2
+Egypt | 2
+Yemen | 1
+Myanmar | Burma | 1
+Singapore | 1
+Switzerland | 1
+Netherlands | 1
+Nicaragua | 1
+Sierra Leone | 1
+Libya | 1
+Tunisia | 1
+Belgium | 1
+Venezuela | 1
+Nigeria | 1
+South Korea | 1
+Greece | 1
+Haiti | 1
+
+## fps-0076 | hard | Name a retro-style "boomer shooter" released in 2018 or later
+notes: Retro-inspired FPS games (first released 2018+).
+Ultrakill | 16
+Dusk | 14
+Ion Fury | 8
+Amid Evil | 7
+Prodeus | 5
+Cultic | 4
+Turbo Overkill | 4
+Warhammer 40,000: Boltgun | Boltgun | 4
+Wrath: Aeon of Ruin | Wrath | 3
+Project Warlock | 2
+Hedon | 1
+Viscerafest | 1
+Forgive Me Father | 2
+Nightmare Reaper | 2
+HROT | 1
+Selaco | 2
+Graven | 1
+Hellbound | 1
+Postal: Brain Damaged | 1
+Phantom Fury | 1
+Dread Templar | 1
+
+## fps-0077 | easy | Name a map from Overwatch
+notes: Official PvP maps released before 2025.
+King's Row | 14
+Hanamura | 12
+Ilios | 8
+Dorado | 6
+Numbani | 6
+Eichenwalde | 5
+Hollywood | 5
+Route 66 | 5
+Watchpoint: Gibraltar | Gibraltar | 5
+Lijiang Tower | Lijiang | 5
+Nepal | 4
+Temple of Anubis | Anubis | 5
+Volskaya Industries | Volskaya | 4
+Oasis | 3
+Busan | 3
+Junkertown | 3
+Blizzard World | 2
+Rialto | 2
+Havana | 2
+Paris | 2
+Horizon Lunar Colony | Lunar Colony | 2
+Circuit Royal | 2
+Colosseo | 2
+Midtown | 2
+Paraíso | 1
+Shambali Monastery | Shambali | 1
+New Queen Street | 1
+Esperança | 1
+Antarctic Peninsula | 1
+Suravasa | 1
+Samoa | 1
+New Junk City | 1
+Runasapi | 1
+Hanaoka | 1
+Throne of Anubis | 1
+Kanezaka | 1
+Château Guillard | 1
+Petra | 1
+Ecopoint: Antarctica | 1
+Black Forest | 1
+Castillo | 1
+Necropolis | 1
+Ayutthaya | 1
+
+## fps-0078 | medium | Name a type of vehicle you can use in a Battlefield game
+notes: Vehicle types across the series (generic names).
+Tank | 24
+Helicopter | Chopper | 16
+Jet | Fighter Jet | 14
+Jeep | Humvee | 8
+Boat | Patrol Boat | 6
+Quad Bike | ATV | 5
+Horse | 5
+Biplane | 3
+Zeppelin | Airship | 3
+APC | IFV | 4
+Armored Train | 2
+Dreadnought | Battleship | 3
+Motorcycle | Dirt Bike | 3
+Hovercraft | 2
+Jet Ski | 2
+Mobile Anti-Air | Anti-Air | 2
+Bomber | 2
+Battle Walker | Mech | 1
+Submarine | 1
+Gunship | AC-130 | 1
+Landing Craft | 1
+Artillery Truck | 1
+Destroyer | 1
+
+## fps-0079 | easy | Name a weapon from any Gears of War game
+Lancer | 25
+Gnasher | Gnasher Shotgun | 14
+Hammerburst | 8
+Longshot | 8
+Torque Bow | 7
+Boomshot | 7
+Hammer of Dawn | 6
+Retro Lancer | 5
+Snub Pistol | Snub | 4
+Boltok | 4
+Mulcher | 3
+Mortar | 3
+Scorcher | 3
+Sawed-Off Shotgun | Sawed-Off | 3
+Frag Grenade | Bolo Grenade | 2
+Digger Launcher | Digger | 2
+Gorgon Pistol | Gorgon | 2
+Vulcan Cannon | Vulcan | 1
+Oneshot | 2
+Breechshot | 1
+Markza | 2
+Tripwire Crossbow | 1
+Booshka | 1
+Dropshot | 1
+Buzzkill | 1
+Embar | 1
+Overkill | 1
+Enforcer | 1
+Claw | 1
+Talon | 1
+Ink Grenade | 1
+Smoke Grenade | 1
+Incendiary Grenade | 1
+
+## fps-0080 | medium | Name a weapon from Titanfall 2
+notes: Pilot weapons (anti-Titan weapons count).
+Kraber | Kraber-AP Sniper | 14
+Wingman | 10
+EVA-8 | EVA-8 Auto | 8
+Mastiff | 7
+R-201 | R-201 Carbine | 8
+Flatline | 6
+Alternator | 6
+Spitfire | 5
+Smart Pistol | 6
+Devotion | 4
+L-STAR | 4
+Hemlok | 3
+G2A5 | G2 | 3
+CAR | CAR SMG | 3
+R-97 | 3
+Volt | 3
+Double Take | 2
+Longbow DMR | DMR | 2
+Charge Rifle | 3
+Wingman Elite | 1
+Mozambique | 2
+P2016 | 1
+RE-45 Auto | RE-45 | 2
+Softball | 1
+EPG-1 | EPG | 1
+Cold War | 1
+Sidewinder SMR | Sidewinder | 1
+Thunderbolt | 1
+Archer | 1
+MGL | 1
+
+## fps-0081 | hard | Name a story DLC from any Borderlands game
+notes: Campaign/story add-ons and headhunter packs from Borderlands 1, 2, The Pre-Sequel and 3.
+Tiny Tina's Assault on Dragon Keep | Assault on Dragon Keep | 14
+The Zombie Island of Dr. Ned | Zombie Island | 8
+Captain Scarlett and Her Pirate's Booty | Pirate's Booty | 7
+Mr. Torgue's Campaign of Carnage | Campaign of Carnage | 6
+Sir Hammerlock's Big Game Hunt | Big Game Hunt | 5
+Commander Lilith & the Fight for Sanctuary | Fight for Sanctuary | 5
+The Secret Armory of General Knoxx | Secret Armory | 5
+Mad Moxxi's Underdome Riot | Underdome Riot | 4
+Claptrap's New Robot Revolution | Robot Revolution | 3
+Moxxi's Heist of the Handsome Jackpot | Handsome Jackpot | 5
+Guns, Love, and Tentacles | 4
+Bounty of Blood | 3
+Psycho Krieg and the Fantastic Fustercluck | Fantastic Fustercluck | 3
+Designer's Cut | 2
+Director's Cut | 2
+Claptastic Voyage | 3
+T.K. Baha's Bloody Harvest | Bloody Harvest | 2
+The Horrible Hunger of the Ravenous Wattle Gobbler | Wattle Gobbler | 1
+How Marcus Saved Mercenary Day | Mercenary Day | 1
+Mad Moxxi and the Wedding Day Massacre | Wedding Day Massacre | 1
+Sir Hammerlock vs. the Son of Crawmerax | Son of Crawmerax | 1
+
+## fps-0082 | easy | Name a weapon from Half-Life or Half-Life 2
+notes: Includes the expansions and episodes.
+Crowbar | 30
+Gravity Gun | Zero Point Energy Field Manipulator | 22
+Shotgun | 6
+Crossbow | 6
+RPG | Rocket Launcher | 6
+.357 Magnum | Magnum; Revolver; Colt Python | 5
+Pulse Rifle | AR2; Overwatch Standard Issue Pulse Rifle | 5
+SMG | MP7 | 3
+Pistol | 9mm Pistol; Glock; USP Match | 3
+Grenade | Hand Grenade | 2
+Gauss Gun | Tau Cannon | 2
+Gluon Gun | Egon | 2
+Bugbait | Pheropod | 2
+Snark | 1
+Hivehand | Hornet Gun | 1
+Satchel Charge | 1
+Tripmine | Laser Tripmine | 1
+MP5 | 9mm AR | 1
+Displacer Cannon | 1
+Barnacle | 1
+Shock Roach | 1
+Spore Launcher | 1
+Pipe Wrench | 1
+Desert Eagle | 1
+M249 | 1
+M40A1 Sniper Rifle | 1
+Knife | 1
+Stunstick | 1
+Russell's Glove | Gravity Gloves | 1
+
+## fps-0083 | medium | Name a planet, ring or location from the Halo games
+notes: Worlds, Halo installations, cities and ships visited or featured in Halo games.
+Reach | 18
+Earth | 10
+Installation 04 | Halo; Alpha Halo | 10
+The Ark | Installation 00 | 8
+Delta Halo | Installation 05 | 5
+High Charity | 6
+New Mombasa | Mombasa | 5
+Zeta Halo | Installation 07 | 4
+Harvest | 3
+Requiem | 4
+Sanghelios | 4
+Onyx | 2
+Genesis | 2
+Meridian | 2
+Arcadia | 2
+Voi | 2
+Installation 08 | 1
+Pillar of Autumn | 4
+Infinity | UNSC Infinity | 3
+Mars | 1
+Doisac | 1
+Balaho | 1
+Eayn | 1
+Charum Hakkor | 1
+Cairo Station | 1
+Sigma Octanus IV | 1
+Jericho VII | 1
+Draetheus V | 1
+
+## fps-0084 | hard | Name a champion from Paladins
+notes: Champions released before 2025.
+Androxus | 8
+Barik | 6
+Bomb King | 6
+Buck | 5
+Cassie | 6
+Drogoz | 5
+Evie | 4
+Fernando | 6
+Grohk | 4
+Grover | 4
+Inara | 3
+Kinessa | 4
+Makoa | 4
+Mal'Damba | 3
+Pip | 4
+Ruckus | 4
+Skye | 3
+Viktor | 4
+Ying | 3
+Lex | 2
+Maeve | 3
+Seris | 3
+Torvald | 2
+Willo | 2
+Zhin | 2
+Sha Lin | 2
+Strix | 2
+Terminus | 2
+Tyra | 2
+Lian | 1
+Moji | 2
+Koga | 2
+Talus | 1
+Imani | 1
+Ash | 1
+Khan | 1
+Furia | 1
+Atlas | 1
+Dredge | 1
+Io | 1
+Raum | 1
+Tiberius | 1
+Vivian | 1
+Jenos | 1
+Corvus | 1
+Octavia | 1
+Vora | 1
+Yagorath | 1
+Rei | 1
+Lillith | 1
+Saati | 1
+Azaan | 1
+Vatu | 1
+Nyx | 1
+
+## fps-0085 | easy | Name a first-person shooter set in World War II
+notes: Games set mainly in WWII (not alternate-history 1960s settings).
+Call of Duty: World at War | World at War | 14
+Call of Duty: WWII | WWII | 12
+Battlefield V | BFV | 10
+Battlefield 1942 | 9
+Medal of Honor: Allied Assault | Allied Assault | 7
+Call of Duty | Call of Duty 1 | 5
+Call of Duty 2 | 6
+Call of Duty: Vanguard | Vanguard | 5
+Medal of Honor: Frontline | Frontline | 4
+Hell Let Loose | 5
+Return to Castle Wolfenstein | RTCW | 4
+Day of Defeat | 3
+Call of Duty 3 | 2
+Brothers in Arms: Road to Hill 30 | Road to Hill 30 | 3
+Brothers in Arms: Hell's Highway | Hell's Highway | 2
+Brothers in Arms: Earned in Blood | Earned in Blood | 1
+Medal of Honor: Airborne | Airborne | 2
+Medal of Honor: Rising Sun | Rising Sun | 1
+Medal of Honor: Pacific Assault | Pacific Assault | 1
+Red Orchestra: Ostfront 41–45 | Ostfront | 1
+Red Orchestra 2: Heroes of Stalingrad | Heroes of Stalingrad | 1
+Rising Storm | 1
+Enlisted | 2
+Post Scriptum | 1
+Wolfenstein: Enemy Territory | Enemy Territory | 1
+Day of Infamy | 1
+Battalion 1944 | 1
+Medal of Honor: Above and Beyond | Above and Beyond | 1
+Call of Duty: Finest Hour | Finest Hour | 1
+Call of Duty 2: Big Red One | Big Red One | 1
+Medal of Honor: European Assault | European Assault | 1
+
+## fps-0086 | medium | Name a real-world country an Overwatch hero comes from
+notes: Countries of origin per official hero bios (heroes released before 2025).
+United States | USA; America | 18
+Japan | 12
+United Kingdom | UK; England; Britain | 10
+South Korea | Korea | 10
+China | 6
+Germany | 6
+Switzerland | 6
+Russia | 6
+Australia | 6
+Egypt | 6
+Sweden | 4
+Brazil | 4
+Mexico | 4
+France | 4
+Canada | 2
+India | 3
+Ireland | 2
+Nigeria | 2
+Haiti | 1
+Netherlands | 1
+Peru | 1
+Samoa | 1
+Thailand | 1
+Scotland | 1
+
+## fps-0087 | medium | Name an enemy creature or faction type from Borderlands
+notes: Wildlife, bandit and robot enemy types from any Borderlands game.
+Skag | 20
+Psycho | 14
+Bullymong | 8
+Rakk | 7
+Spiderant | 6
+Varkid | 5
+Thresher | 5
+Loader | 6
+Goliath | 4
+Bandit | 5
+Stalker | 3
+Crystalisk | 2
+Nomad | 2
+Marauder | 3
+Badass | 3
+Surveyor | 2
+Constructor | 2
+Buzzard | 1
+Ratch | 2
+Saurian | 2
+Tink | 2
+Enforcer | 1
+Nog | 1
+Jabber | 2
+Guardian | 2
+Kraggon | 1
+Skrakk | 1
+Scythid | 1
+Crimson Lance | Lance | 1
+Torks | 1
+Drifter | 1
+
+## fps-0088 | hard | Name a composer who scored a major shooter
+notes: Credited composers of FPS/TPS games or their famous theme music.
+Mick Gordon | 22
+Marty O'Donnell | 14
+Michael Salvatori | 4
+Bobby Prince | 5
+Kelly Bailey | 4
+Mike Morasky | 3
+Garry Schyman | 3
+Michael Giacchino | 5
+Trent Reznor | 4
+Andrew Hulshult | 3
+Jack Wall | 2
+Sean Murray | 1
+Hans Zimmer | 3
+Brian Tyler | 2
+Jesper Kyd | 2
+Cris Velasco | 1
+Stephen Barton | 2
+Neil Davidge | 1
+Kazuma Jinnouchi | 1
+Gareth Coker | 2
+Joel Corelitz | 1
+Curtis Schweitzer | 1
+Hildur Guðnadóttir | 1
+Johan Söderqvist | 1
+Ramin Djawadi | 1
+
+## fps-0089 | easy | Name a Perk-a-Cola from Call of Duty Zombies
+Juggernog | 22
+Quick Revive | 16
+Speed Cola | 12
+Double Tap Root Beer | Double Tap | 10
+Stamin-Up | 7
+PhD Flopper | 5
+Mule Kick | 6
+Deadshot Daiquiri | Deadshot | 5
+Electric Cherry | 4
+Widow's Wine | 3
+Who's Who | 2
+Tombstone Soda | Tombstone | 2
+Vulture Aid | 2
+Elemental Pop | 2
+Death Perception | 1
+Melee Macchiato | 1
+Victorious Tortoise | 1
+Winter's Wail | 1
+Bandolier Bandit | 1
+Timeslip | 1
+Dying Wish | 1
+Stone Cold Stronghold | 1
+Blaze Phase | 1
+Secret Sauce | 1
+Ethereal Razor | 1
+Zombshell | 1
+
+## fps-0090 | medium | Name a competitive skill group (rank) from CS:GO
+notes: The 18 classic CS:GO Competitive ranks.
+Global Elite | 22
+Silver Elite Master | SEM | 8
+Silver Elite | 6
+Silver I | 6
+Gold Nova Master | 6
+Master Guardian Elite | MGE | 6
+Legendary Eagle | 5
+Supreme Master First Class | Supreme; SMFC | 6
+Distinguished Master Guardian | DMG | 5
+Legendary Eagle Master | LEM | 5
+Master Guardian I | MG1 | 4
+Master Guardian II | MG2 | 3
+Gold Nova I | 4
+Gold Nova II | 2
+Gold Nova III | 2
+Silver II | 2
+Silver III | 2
+Silver IV | 2
+
+## fps-0091 | hard | Name a weapon from any Unreal Tournament game
+Flak Cannon | 18
+Redeemer | 14
+Shock Rifle | 14
+Rocket Launcher | 8
+Sniper Rifle | 5
+Minigun | 6
+Link Gun | 5
+Bio Rifle | GES Bio Rifle | 5
+Impact Hammer | 4
+Enforcer | 4
+Translocator | 4
+Ripper | 3
+Pulse Gun | 3
+Lightning Gun | 2
+Assault Rifle | 2
+Shield Gun | 2
+Chainsaw | 1
+Ion Painter | 1
+AVRiL | 1
+Mine Layer | 1
+Grenade Launcher | 1
+Stinger | 1
+Target Painter | 1
+
+## fps-0092 | easy | Name a third-person shooter
+notes: Games where third-person gunplay is the core gameplay.
+Gears of War | 25
+Max Payne | 10
+The Division | Tom Clancy's The Division | 6
+Uncharted | 6
+Fortnite | 6
+Splatoon | 5
+Spec Ops: The Line | 3
+Vanquish | 3
+Mass Effect | 3
+Ghost Recon Wildlands | Wildlands | 3
+Helldivers 2 | 4
+Warframe | 3
+Remnant: From the Ashes | Remnant | 2
+Returnal | 2
+Outriders | 2
+Sniper Elite | 2
+Dead Space | 3
+Resident Evil 4 | 3
+Kane & Lynch: Dead Men | Kane & Lynch | 1
+Binary Domain | 1
+Quantum Break | 1
+Lost Planet | 1
+Army of Two | 1
+Freedom Fighters | 1
+Kill.switch | 1
+Warhammer 40,000: Space Marine | Space Marine | 2
+Stranglehold | 1
+Total Overdose | 1
+Wanted: Weapons of Fate | 1
+Fuse | 1
+Inversion | 1
+Dark Sector | 1
+Max Payne 3 | 2
+The Division 2 | 1
+Gears 5 | 1
+Splatoon 3 | 1
+
+## fps-0093 | medium | Name a shooter released in 2007
+notes: FPS or TPS games first released (in any region) in 2007.
+Halo 3 | 18
+Call of Duty 4: Modern Warfare | Modern Warfare; CoD 4 | 18
+BioShock | 14
+Crysis | 10
+Team Fortress 2 | TF2 | 8
+S.T.A.L.K.E.R.: Shadow of Chernobyl | Shadow of Chernobyl | 4
+Unreal Tournament 3 | UT3 | 3
+Uncharted: Drake's Fortune | Uncharted | 3
+Medal of Honor: Airborne | 2
+TimeShift | 1
+Enemy Territory: Quake Wars | Quake Wars | 1
+Clive Barker's Jericho | Jericho | 1
+BlackSite: Area 51 | BlackSite | 1
+Shadowrun | 1
+Kane & Lynch: Dead Men | Kane & Lynch | 1
+Stranglehold | 1
+Ghost Recon Advanced Warfighter 2 | GRAW 2 | 1
+Hellgate: London | 1
+F.E.A.R. Perseus Mandate | Perseus Mandate | 1
+Metroid Prime 3: Corruption | Metroid Prime 3 | 1
+Medal of Honor: Vanguard | 1
+The Darkness | 2
+Call of Duty: Roads to Victory | 1
+Soldier of Fortune: Payback | 1
+Hour of Victory | 1
+
+## fps-0094 | hard | Name a shooter first released in 2023
+notes: FPS/TPS games whose first release (incl. early access) was in 2023.
+Call of Duty: Modern Warfare III | Modern Warfare III; MW3 | 14
+Counter-Strike 2 | CS2 | 14
+The Finals | 10
+Atomic Heart | 8
+Payday 3 | 7
+Remnant II | 6
+RoboCop: Rogue City | Rogue City | 6
+Warhammer 40,000: Boltgun | Boltgun | 5
+Immortals of Aveum | 5
+Armored Core VI: Fires of Rubicon | Armored Core VI | 5
+Redfall | 5
+Exoprimal | 3
+Trepang2 | 3
+Witchfire | 2
+Crime Boss: Rockay City | Crime Boss | 1
+Wanted: Dead | 1
+
+## fps-0095 | easy | Name a character from the BioShock series
+Andrew Ryan | Ryan | 18
+Elizabeth | 16
+Booker DeWitt | Booker | 12
+Atlas | 8
+Big Daddy | 7
+Little Sister | 6
+Frank Fontaine | Fontaine | 6
+Jack | 5
+Zachary Hale Comstock | Comstock | 5
+Brigid Tenenbaum | Tenenbaum | 5
+Songbird | 4
+Sander Cohen | Cohen | 4
+Rosalind Lutece | 3
+Robert Lutece | 3
+Subject Delta | Delta | 3
+Eleanor Lamb | Eleanor | 2
+Sofia Lamb | 2
+Daisy Fitzroy | 2
+Yi Suchong | Suchong | 2
+Dr. Steinman | Steinman | 2
+Augustus Sinclair | Sinclair | 1
+Cornelius Slate | Slate | 1
+Jeremiah Fink | Fink | 1
+Peach Wilkins | 1
+Bill McDonagh | 1
+Diane McClintock | 1
+Julie Langford | 1
+Grace Holloway | 1
+Stanley Poole | 1
+Gil Alexander | 1
+Mr. Bubbles | 1
+
+## fps-0096 | medium | Name a free-to-play shooter
+notes: FPS/TPS games that are (or became) free-to-play, released before 2026.
+Fortnite | 14
+Valorant | 12
+Apex Legends | Apex | 12
+Call of Duty: Warzone | Warzone | 10
+Counter-Strike 2 | CS2; CS:GO | 7
+Team Fortress 2 | TF2 | 6
+Overwatch 2 | 6
+Marvel Rivals | 5
+Halo Infinite | 4
+Warframe | 3
+Destiny 2 | 3
+Paladins | 3
+PUBG: Battlegrounds | PUBG | 3
+Splitgate | 2
+The Finals | 2
+XDefiant | 1
+PlanetSide 2 | 1
+CrossFire | 1
+Combat Arms | 1
+Point Blank | 1
+Blacklight: Retribution | 1
+Hawken | 1
+Dirty Bomb | 1
+Battlefield Play4Free | 1
+Rogue Company | 1
+Delta Force | 1
+Free Fire | 1
+Spellbreak | 1
+Strinova | 1
+Arena Breakout: Infinite | 1
+
+## fps-0097 | medium | Name an FPS or TPS first released in 2004
+Half-Life 2 | 20
+Halo 2 | 18
+Doom 3 | 12
+Far Cry | 8
+Counter-Strike: Source | CS Source | 6
+Unreal Tournament 2004 | UT2004 | 5
+Painkiller | 4
+Star Wars Battlefront | Battlefront | 4
+Killzone | 4
+The Chronicles of Riddick: Escape from Butcher Bay | Escape from Butcher Bay | 3
+Call of Duty: United Offensive | United Offensive | 2
+Call of Duty: Finest Hour | Finest Hour | 2
+Medal of Honor: Pacific Assault | Pacific Assault | 2
+Battlefield Vietnam | 2
+Metroid Prime 2: Echoes | Metroid Prime 2 | 2
+Counter-Strike: Condition Zero | Condition Zero | 1
+Men of Valor | 1
+Joint Operations: Typhoon Rising | Joint Operations | 1
+Shellshock: Nam '67 | 1
+GoldenEye: Rogue Agent | Rogue Agent | 1
+Red Dead Revolver | 1
+Tribes: Vengeance | 1
+Syphon Filter: The Omega Strain | 1
+Psi-Ops: The Mindgate Conspiracy | Psi-Ops | 1
+Breed | 1
+
+## fps-0098 | hard | Name a campaign mission from any Call of Duty game
+notes: Official mission titles from any CoD campaign.
+No Russian | 18
+All Ghillied Up | 14
+Death from Above | 6
+Crew Expendable | 5
+Charlie Don't Surf | 4
+The Bog | 2
+Shock and Awe | 4
+One Shot, One Kill | 4
+F.N.G. | 3
+The Coup | 3
+Blackout | 2
+Hunted | 1
+War Pig | 1
+Heat | 1
+The Sins of the Father | 1
+Ultimatum | 1
+All In | 1
+No Fighting in the War Room | 1
+Game Over | 2
+Mile High Club | 3
+S.S.D.D. | 1
+Team Player | 1
+Cliffhanger | 3
+Takedown | 1
+Wolverines! | 2
+Hornet's Nest | 1
+Exodus | 1
+The Only Easy Day...Was Yesterday | 1
+The Gulag | 3
+Of Their Own Accord | 1
+Contingency | 2
+Second Sun | 1
+Whiskey Hotel | 1
+Loose Ends | 2
+The Enemy of My Enemy | 1
+Just Like Old Times | 1
+Endgame | 1
+Operation 40 | 2
+Vorkuta | 3
+Executive Order | 1
+SOG | 1
+The Defector | 1
+Numbers | 2
+Project Nova | 1
+Victor Charlie | 1
+Crash Site | 1
+WMD | 1
+Payback | 1
+Rebirth | 1
+Revelations | 1
+Redemption | 1
+Semper Fi | 1
+Vendetta | 2
+Ring of Steel | 1
+Blood and Iron | 1
+Black Cats | 1
+Heart of the Reich | 1
+Downfall | 1
+Black Tuesday | 1
+Hunter Killer | 1
+Turbulence | 1
+Mind the Gap | 1
+Goalpost | 1
+Return to Sender | 1
+Bag and Drag | 1
+Iron Lady | 1
+Blood Brothers | 1
+Dust to Dust | 1
+Down the Rabbit Hole | 1
+Pyrrhic Victory | 1
+Celerium | 1
+Old Wounds | 1
+Time and Fate | 1
+Fallen Angel | 1
+Karma | 1
+Suffer With Me | 1
+Achilles' Veil | 1
+Odysseus | 1
+Cordis Die | 1
+Judgment Day | 1
+Piccadilly | 1
+Clean House | 3
+Hometown | 1
+Highway of Death | 1
+Going Dark | 1
+Proxy War | 1
+Embedded | 1
+Fog of War | 1
+The Wolf's Den | 1
+Wetwork | 1
+Kill or Capture | 1
+Alone | 1
+Recon by Fire | 1
+Violence and Timing | 1
+El Sin Nombre | 1
+Prison Break | 1
+Borderline | 1
+
+## fps-0099 | medium | Name a multiplayer or co-op mode from the Gears of War series
+Horde | 25
+Team Deathmatch | TDM | 10
+Beast | 6
+Escape | 5
+King of the Hill | KOTH | 6
+Execution | 5
+Warzone | 4
+Guardian | 3
+Wingman | 3
+Annex | 3
+Submission | 2
+Assassination | 2
+Capture the Leader | 2
+Arms Race | 2
+Dodgeball | 2
+Blitz | 1
+Escalation | 1
+Arcade | 1
+Gridiron | 1
+Overrun | 1
+Survival | 1
+Free-for-All | FFA | 1
+
+## fps-0100 | medium | Name the protagonist of a first-person shooter
+notes: Player characters of FPS games (by name).
+Master Chief | John-117 | 20
+Gordon Freeman | 18
+Doom Slayer | Doomguy; Doom Marine | 14
+B.J. Blazkowicz | Blazkowicz | 6
+Duke Nukem | 5
+Soap MacTavish | Soap | 4
+Booker DeWitt | Booker | 4
+Jack | 2
+Alyx Vance | 2
+Alex Mason | 2
+Sam Stone | Serious Sam | 2
+Lo Wang | 2
+Artyom | 2
+Joanna Dark | 2
+Jack Cooper | 2
+Noble Six | 2
+Samus Aran | Samus | 2
+Jack Carver | 1
+Nomad | 1
+Alcatraz | 1
+Point Man | 1
+Morgan Yu | 1
+Colt Vahn | Colt | 1
+Tommy Tawodi | 1
+Caleb | 1
+Kyle Katarn | 1
+The Rookie | 1
+Adrian Shephard | 1
+Barney Calhoun | 1
+Ranger | 1

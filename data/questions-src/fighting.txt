@@ -1,0 +1,3498 @@
+## fgt-0001 | easy | Name a playable character in any version of Street Fighter II
+notes: Any SF2 release from World Warrior (1991) through Ultra Street Fighter II (2017). Western names are canonical (Balrog = boxer, Vega = claw, M. Bison = dictator).
+Ryu | 18
+Ken | Ken Masters | 14
+Chun-Li | 14
+Guile | 9
+Blanka | 7
+E. Honda | Honda; Edmond Honda | 6
+Zangief | 7
+Dhalsim | 6
+Balrog | Boxer | 3
+Vega | Claw | 3
+Sagat | 4
+M. Bison | Bison; Dictator | 6
+Cammy | Cammy White | 3
+Fei Long | 2
+Dee Jay | 1
+T. Hawk | Thunder Hawk | 1
+Akuma | Gouki | 3
+Evil Ryu | 1
+Violent Ken | 1
+
+## fgt-0002 | medium | Name a Mortal Kombat character who debuted in MK1, MK2 or MK3
+notes: Characters whose first appearance was Mortal Kombat (1992), Mortal Kombat II (1993), Mortal Kombat 3 (1995) or Ultimate MK3 arcade (1995).
+Scorpion | 18
+Sub-Zero | 18
+Liu Kang | 9
+Raiden | Rayden | 7
+Johnny Cage | 6
+Sonya Blade | Sonya | 5
+Kano | 4
+Goro | 4
+Shang Tsung | 4
+Reptile | 4
+Kitana | 6
+Mileena | 4
+Jax | Jax Briggs | 3
+Kung Lao | 3
+Baraka | 3
+Shao Kahn | 4
+Kintaro | 1
+Jade | 2
+Smoke | 2
+Noob Saibot | Noob | 2
+Sektor | 1
+Cyrax | 2
+Kabal | 1
+Stryker | Kurtis Stryker | 1
+Nightwolf | 1
+Sindel | 2
+Sheeva | 1
+Motaro | 1
+Ermac | 2
+
+## fgt-0003 | easy | Name a playable character from any Tekken game
+notes: Any mainline Tekken or Tekken Tag game through Tekken 8 (including DLC through 2025). Guests count.
+Kazuya Mishima | Kazuya | 12
+Jin Kazama | Jin | 12
+Heihachi Mishima | Heihachi | 10
+Paul Phoenix | Paul | 6
+King | 5
+Nina Williams | Nina | 6
+Anna Williams | Anna | 2
+Yoshimitsu | 5
+Marshall Law | Law | 4
+Forest Law | 1
+Lei Wulong | Lei | 2
+Hwoarang | 4
+Ling Xiaoyu | Xiaoyu | 3
+Eddy Gordo | Eddy | 4
+Christie Monteiro | Christie | 2
+Bryan Fury | Bryan | 2
+Jack | Jack-8; Jack-7 | 2
+Kuma | 2
+Panda | 1
+Lars Alexandersson | Lars | 1
+Alisa Bosconovitch | Alisa | 1
+Asuka Kazama | Asuka | 1
+Lili | Emilie De Rochefort | 1
+Steve Fox | Steve | 1
+Julia Chang | Julia | 1
+Michelle Chang | 1
+Armor King | 1
+Ganryu | 1
+Lee Chaolan | Lee | 1
+Kunimitsu | 1
+Bruce Irvin | 1
+Baek Doo San | Baek | 1
+Craig Marduk | Marduk | 1
+Feng Wei | Feng | 1
+Sergei Dragunov | Dragunov | 1
+Leo Kliesen | Leo | 1
+Bob | 1
+Miguel Caballero Rojo | Miguel | 1
+Zafina | 1
+Raven | 1
+Devil Jin | 2
+Jun Kazama | Jun | 1
+Kazumi Mishima | Kazumi | 1
+Claudio Serafino | Claudio | 1
+Josie Rizal | Josie | 1
+Katarina Alves | Katarina | 1
+Gigas | 1
+Shaheen | 1
+Lucky Chloe | 1
+Leroy Smith | Leroy | 1
+Master Raven | 1
+Akuma | 1
+Geese Howard | 1
+Noctis | Noctis Lucis Caelum | 1
+Negan | 1
+Fahkumram | 1
+Lidia Sobieska | Lidia | 1
+Azucena | 1
+Victor Chevalier | Victor | 1
+Reina | 1
+Ogre | 1
+Mokujin | 1
+Wang Jinrei | Wang | 1
+Jinpachi Mishima | Jinpachi | 1
+Roger Jr. | 1
+Eliza | 1
+Clive Rosfield | Clive | 1
+
+## fgt-0004 | medium | Name a Street Fighter 6 fighter from the base roster or Year 1–2 DLC
+notes: 18 launch fighters plus Year 1 (Rashid, A.K.I., Ed, Akuma) and Year 2 (M. Bison, Terry, Mai, Elena) DLC.
+Ryu | 14
+Ken | 11
+Chun-Li | 10
+Luke | 8
+Jamie | 6
+Guile | 5
+Cammy | 5
+Zangief | 4
+Juri | 5
+Dhalsim | 3
+E. Honda | Honda | 3
+Blanka | 3
+Dee Jay | 2
+Kimberly | 3
+Manon | 3
+Marisa | 3
+Lily | 2
+JP | 3
+Rashid | 2
+A.K.I. | 2
+Ed | 1
+Akuma | 3
+M. Bison | Bison | 3
+Terry Bogard | Terry | 3
+Mai Shiranui | Mai | 3
+Elena | 2
+
+## fgt-0005 | easy | Name a third-party fighter in Super Smash Bros. Ultimate
+notes: Fighters whose franchise is not owned by Nintendo (base game plus all DLC). Pyra/Mythra are Nintendo-owned and do not count.
+Sonic | Sonic the Hedgehog | 18
+Mega Man | Rockman | 10
+Pac-Man | 8
+Ryu | 6
+Ken | 4
+Cloud | Cloud Strife | 9
+Bayonetta | 4
+Snake | Solid Snake | 6
+Simon | Simon Belmont | 3
+Richter | Richter Belmont | 2
+Joker | 4
+Hero | 2
+Banjo & Kazooie | Banjo; Banjo-Kazooie | 5
+Terry | Terry Bogard | 3
+Steve | 6
+Sephiroth | 5
+Kazuya | Kazuya Mishima | 3
+Sora | 7
+
+## fgt-0006 | medium | Name a playable character from any Guilty Gear game
+notes: Any Guilty Gear title through Guilty Gear -Strive- (including DLC through 2025).
+Sol Badguy | Sol | 18
+Ky Kiske | Ky | 12
+May | 6
+Millia Rage | Millia | 4
+Potemkin | 4
+Chipp Zanuff | Chipp | 4
+Faust | Dr. Baldhead | 5
+Axl Low | Axl | 4
+I-No | 4
+Zato-1 | Zato; Eddie | 2
+Baiken | 4
+Jam Kuradoberi | Jam | 2
+Johnny | 2
+Venom | 2
+Testament | 2
+Dizzy | 3
+Anji Mito | Anji | 2
+Bridget | 4
+Slayer | 2
+Jack-O' | 2
+Ramlethal Valentine | Ramlethal | 3
+Elphelt Valentine | Elphelt | 2
+Leo Whitefang | Leo | 2
+Sin Kiske | Sin | 2
+Answer | 1
+Raven | 1
+Haehyun | Kum Haehyun | 1
+Bedman | 1
+Nagoriyuki | 2
+Giovanna | 2
+Goldlewis Dickinson | Goldlewis | 2
+Happy Chaos | 2
+Asuka R. Kreutz | Asuka; That Man | 1
+Justice | 1
+Kliff Undersn | Kliff | 1
+Robo-Ky | 1
+Order-Sol | 1
+A.B.A | 1
+
+## fgt-0007 | hard | Name a playable character from Capcom's Darkstalkers series
+notes: Darkstalkers / Vampire series (1994–1997) only. Japanese names accepted as aliases.
+Morrigan Aensland | Morrigan | 20
+Felicia | 14
+Demitri Maximoff | Demitri | 10
+Lilith | Lilith Aensland | 6
+Jon Talbain | Talbain; Gallon | 5
+Bishamon | 3
+Anakaris | 4
+Victor von Gerdenheim | Victor | 3
+Lord Raptor | Zabel | 3
+Rikuo | Aulbath | 3
+Sasquatch | 3
+Hsien-Ko | Lei-Lei | 5
+Donovan Baine | Donovan | 3
+Huitzil | Phobos | 2
+Pyron | 2
+B.B. Hood | Bulleta | 5
+Q-Bee | 3
+Jedah Dohma | Jedah | 3
+
+## fgt-0008 | medium | Name a playable character from any Soulcalibur game
+notes: Soul Edge/Soul Blade through Soulcalibur VI (including DLC). Guests count.
+Mitsurugi | Heishiro Mitsurugi | 12
+Nightmare | 12
+Sophitia | Sophitia Alexandra | 9
+Ivy | Isabella Valentine | 10
+Taki | 8
+Voldo | 8
+Siegfried | Siegfried Schtauffen | 7
+Cervantes | Cervantes de Leon | 5
+Astaroth | 5
+Kilik | 6
+Xianghua | Chai Xianghua | 4
+Maxi | 4
+Yoshimitsu | 3
+Talim | 3
+Raphael | Raphael Sorel | 3
+Cassandra | Cassandra Alexandra | 3
+Seong Mi-na | Mi-na | 3
+Hwang | Hwang Seong-gyeong | 1
+Rock | 1
+Lizardman | Aeon Calcos | 2
+Yun-seong | 1
+Tira | 3
+Zasalamel | 1
+Setsuka | 1
+Amy | Amy Sorel | 1
+Hilde | 1
+Algol | 1
+Natsu | 1
+Patroklos | 1
+Pyrrha | 1
+Z.W.E.I. | ZWEI | 1
+Viola | 1
+Leixia | 1
+Xiba | 1
+Grøh | Groh | 1
+Azwel | 1
+Inferno | 1
+Edge Master | 1
+Li Long | 1
+Link | 2
+Spawn | 1
+Heihachi | Heihachi Mishima | 1
+Darth Vader | 1
+Yoda | 1
+Kratos | 1
+Ezio | Ezio Auditore | 1
+Geralt | Geralt of Rivia | 2
+2B | 1
+Haohmaru | 1
+
+## fgt-0009 | hard | Name a playable character in The King of Fighters '98
+notes: Original KOF '98 (1998) arcade/console roster, including bosses and EX/alternate versions as their base character.
+Kyo Kusanagi | Kyo | 16
+Iori Yagami | Iori | 14
+Terry Bogard | Terry | 10
+Andy Bogard | Andy | 4
+Joe Higashi | Joe | 3
+Ryo Sakazaki | Ryo | 5
+Robert Garcia | Robert | 3
+Yuri Sakazaki | Yuri | 2
+Takuma Sakazaki | Takuma | 1
+Athena Asamiya | Athena | 4
+Sie Kensou | Kensou | 2
+Chin Gentsai | Chin | 1
+Benimaru Nikaido | Benimaru | 3
+Goro Daimon | Daimon | 2
+Mai Shiranui | Mai | 6
+King | 2
+Leona | Leona Heidern | 4
+Ralf Jones | Ralf | 2
+Clark Still | Clark | 2
+Kim Kaphwan | Kim | 2
+Chang Koehan | Chang | 1
+Choi Bounge | Choi | 1
+Chizuru Kagura | Chizuru | 1
+Mature | 1
+Vice | 1
+Yashiro Nanakase | Yashiro | 1
+Shermie | 1
+Chris | 1
+Heavy D! | 1
+Lucky Glauber | Lucky | 1
+Brian Battler | Brian | 1
+Ryuji Yamazaki | Yamazaki | 1
+Billy Kane | Billy | 1
+Blue Mary | Mary | 1
+Shingo Yabuki | Shingo | 1
+Saisyu Kusanagi | Saisyu | 1
+Rugal Bernstein | Rugal; Omega Rugal | 3
+
+## fgt-0010 | medium | Name a fighting game published by Capcom
+notes: Capcom-published titles only (co-developed is fine). Separate entries in a series each count.
+Street Fighter II | SF2 | 16
+Street Fighter Alpha | SF Alpha; Street Fighter Zero | 4
+Street Fighter III | SF3; Street Fighter III: 3rd Strike; 3rd Strike | 6
+Street Fighter IV | SF4 | 8
+Street Fighter V | SF5 | 8
+Street Fighter 6 | SF6 | 10
+Marvel vs. Capcom | MvC | 5
+Marvel vs. Capcom 2 | MvC2 | 6
+Marvel vs. Capcom 3 | MvC3; Ultimate Marvel vs. Capcom 3; UMvC3 | 6
+Marvel vs. Capcom: Infinite | MvC Infinite | 2
+X-Men: Children of the Atom | 1
+Marvel Super Heroes | 1
+X-Men vs. Street Fighter | 1
+Marvel Super Heroes vs. Street Fighter | 1
+Darkstalkers | Vampire | 4
+Night Warriors: Darkstalkers' Revenge | Night Warriors | 1
+Vampire Savior | Darkstalkers 3 | 1
+Rival Schools | Rival Schools: United by Fate | 2
+Power Stone | 3
+Power Stone 2 | 1
+Capcom vs. SNK | 1
+Capcom vs. SNK 2 | CvS2 | 2
+Tatsunoko vs. Capcom | 1
+Street Fighter X Tekken | SFxT | 2
+Pocket Fighter | Super Gem Fighter | 1
+Cyberbots | 1
+Star Gladiator | 1
+Project Justice | 1
+Tech Romancer | 1
+Red Earth | Warzard | 1
+Street Fighter EX | 1
+Street Fighter: The Movie | 1
+Marvel vs. Capcom Fighting Collection | 1
+
+## fgt-0011 | easy | Name a fighting game series
+notes: Franchises whose games are primarily one-on-one or platform fighting games.
+Street Fighter | 20
+Mortal Kombat | 18
+Tekken | 15
+Super Smash Bros. | Smash Bros; Smash | 12
+Soulcalibur | 5
+The King of Fighters | KOF | 4
+Guilty Gear | 4
+Dead or Alive | DOA | 3
+Marvel vs. Capcom | MvC | 4
+Virtua Fighter | 2
+Killer Instinct | KI | 3
+BlazBlue | 2
+Injustice | 3
+Darkstalkers | 1
+Fatal Fury | 1
+Samurai Shodown | 1
+Art of Fighting | 1
+Bloody Roar | 1
+Power Stone | 1
+Rival Schools | 1
+Primal Rage | 1
+ClayFighter | 1
+Skullgirls | 1
+Under Night In-Birth | 1
+Melty Blood | 1
+Granblue Fantasy Versus | 1
+Dragon Ball FighterZ | 1
+Dragon Ball Budokai | 1
+Battle Arena Toshinden | Toshinden | 1
+Persona 4 Arena | 1
+Brawlhalla | 1
+MultiVersus | 1
+Eternal Champions | 1
+Def Jam | Def Jam: Fight for NY | 1
+Fighting EX Layer | 1
+The Last Blade | 1
+World Heroes | 1
+Arcana Heart | 1
+Naruto: Ultimate Ninja Storm | Ultimate Ninja Storm | 1
+Capcom vs. SNK | 1
+Rumble Roses | 1
+Tobal | 1
+Fighting Vipers | 1
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi; Sparking | 1
+
+## fgt-0012 | hard | Name a Mortal Kombat character who debuted in MK4 through MK: Armageddon
+notes: First appearance in Mortal Kombat 4 (1997), Deadly Alliance (2002), Deception (2004) or Armageddon (2006).
+Quan Chi | 16
+Shinnok | 10
+Fujin | 6
+Reiko | 4
+Tanya | 6
+Jarek | 3
+Kai | 3
+Meat | 1
+Bo' Rai Cho | 5
+Drahmin | 2
+Frost | 7
+Hsu Hao | 2
+Kenshi | 8
+Li Mei | 5
+Mavado | 2
+Nitara | 3
+Moloch | 1
+Ashrah | 3
+Dairou | 2
+Darrius | 2
+Havik | 4
+Hotaru | 2
+Kira | 2
+Kobra | 2
+Shujinko | 3
+Onaga | 3
+Daegon | 2
+Taven | 2
+
+## fgt-0013 | hard | Name a playable character in Street Fighter III: 3rd Strike
+notes: Full 3rd Strike roster (1999), including Gill as playable in console versions.
+Ryu | 14
+Ken | 12
+Chun-Li | 10
+Akuma | Gouki | 6
+Alex | 8
+Dudley | 5
+Elena | 5
+Hugo | 4
+Ibuki | 5
+Makoto | 5
+Necro | 3
+Oro | 3
+Q | 3
+Remy | 3
+Sean | 3
+Twelve | 2
+Urien | 3
+Yang | 3
+Yun | 4
+Gill | 4
+
+## fgt-0014 | medium | Name a usable battle item from the Super Smash Bros. series
+notes: Usable items from any mainline Smash game (not Assist Trophy or Poké Ball contents).
+Smash Ball | Final Smash Ball | 12
+Home-Run Bat | Bat | 10
+Beam Sword | 7
+Hammer | 10
+Golden Hammer | 4
+Poké Ball | 8
+Assist Trophy | 5
+Bob-omb | 7
+Heart Container | 4
+Maxim Tomato | 4
+Fan | 3
+Star Rod | 3
+Ray Gun | 3
+Super Mushroom | Mushroom | 4
+Poison Mushroom | 2
+Super Star | Starman; Star | 4
+Lip's Stick | 1
+Franklin Badge | 2
+Bunny Hood | Bunny Ears | 2
+Screw Attack | 1
+Metal Box | 2
+Fire Flower | 3
+Freezie | 1
+Green Shell | Koopa Shell; Shell | 3
+Banana Peel | Banana | 2
+Smart Bomb | 1
+Motion-Sensor Bomb | 2
+Parasol | 1
+Barrel Cannon | 1
+Crate | 1
+Barrel | 1
+Capsule | 1
+Party Ball | 1
+Super Scope | 2
+Deku Nut | 1
+Cracker Launcher | 1
+Bumper | 1
+Gooey Bomb | 1
+Dragoon | 1
+Daybreak | 1
+Soccer Ball | 1
+Black Hole | 1
+Bullet Bill | 1
+Rocket Belt | 1
+Super Leaf | 1
+Bombchu | 1
+Beehive | 1
+Blast Box | 1
+Boomerang | 1
+Fire Bar | 1
+Death's Scythe | 1
+Cucco | 1
+Killing Edge | 1
+Super Launch Star | 1
+Unira | 1
+Mr. Saturn | 1
+Food | 1
+Hothead | 1
+Steel Diver | 1
+Ore Club | 1
+Back Shield | 1
+
+## fgt-0015 | medium | Name a playable character from any Dead or Alive fighting game
+notes: Mainline Dead or Alive fighting games (DOA1–DOA6, including DLC and guests). Not Xtreme spin-offs only.
+Kasumi | 18
+Ayane | 12
+Hitomi | 6
+Tina Armstrong | Tina | 6
+Bass Armstrong | Bass | 3
+Ryu Hayabusa | Hayabusa | 9
+Hayate | 4
+Jann Lee | 3
+Lei Fang | 3
+Zack | 4
+Helena Douglas | Helena | 4
+Christie | 4
+Brad Wong | 2
+Bayman | 2
+Leon | 1
+Gen Fu | 2
+Eliot | 1
+Kokoro | 2
+Lisa Hamilton | Lisa; La Mariposa | 2
+Mila | 1
+Rig | 1
+Marie Rose | 3
+Honoka | 2
+Momiji | 2
+Nyotengu | 1
+Rachel | 1
+Phase 4 | 1
+Alpha-152 | 1
+Raidou | 1
+Tengu | 1
+Diego | 1
+NiCO | 1
+Akira Yuki | Akira | 1
+Sarah Bryant | Sarah | 1
+Pai Chan | Pai | 1
+Jacky Bryant | Jacky | 1
+Mai Shiranui | Mai | 1
+Kula Diamond | Kula | 1
+Naotora Ii | 1
+
+## fgt-0016 | easy | Name a special or super move from a Street Fighter game
+notes: Named special moves, Super Arts and Ultras from mainline Street Fighter games.
+Hadoken | Hadouken; Fireball | 22
+Shoryuken | Dragon Punch | 18
+Tatsumaki Senpukyaku | Hurricane Kick; Tatsu | 10
+Sonic Boom | 8
+Flash Kick | Somersault Kick | 5
+Spinning Bird Kick | 6
+Hyakuretsukyaku | Lightning Legs; Hundred Lightning Kicks | 5
+Kikoken | 2
+Yoga Fire | 5
+Yoga Flame | 2
+Yoga Teleport | 1
+Hundred Hand Slap | Hyakuretsu Harite | 3
+Sumo Headbutt | 2
+Electric Thunder | 2
+Rolling Attack | 1
+Spinning Piledriver | 3
+Banishing Flat | 1
+Double Lariat | 1
+Psycho Crusher | 4
+Tiger Shot | 2
+Tiger Uppercut | 2
+Tiger Knee | 1
+Scissor Kick | 1
+Head Press | 1
+Cannon Spike | 2
+Spiral Arrow | 2
+Dash Straight | Dash Punch | 1
+Turn Punch | 1
+Rekkaken | Rekka | 1
+Rolling Crystal Flash | 1
+Raging Demon | Shun Goku Satsu | 5
+Shinku Hadoken | 2
+Shoryureppa | 1
+Shinryuken | 1
+Kikosho | 1
+Gohadoken | 1
+Metsu Hadoken | 1
+Denjin Hadoken | 1
+Shinku Tatsumaki Senpukyaku | 1
+Hashogeki | 1
+Joudan Sokutou Geri | Joudan | 1
+Shippu Jinraikyaku | 1
+Senretsukyaku | 1
+Hoyokusen | 1
+Cannon Drill | 1
+Killer Bee Assault | 1
+Final Atomic Buster | 1
+Aerial Russian Slam | 1
+Knee Press Nightmare | 1
+Messiah Kick | 1
+Tenmakujinkyaku | Demon Flip | 1
+
+## fgt-0017 | hard | Name a playable character from any BlazBlue fighting game
+notes: Mainline BlazBlue fighting games (Calamity Trigger through Central Fiction); not Cross Tag Battle guests.
+Ragna the Bloodedge | Ragna | 18
+Jin Kisaragi | Jin | 10
+Noel Vermillion | Noel | 8
+Rachel Alucard | Rachel | 6
+Taokaka | Tao | 5
+Iron Tager | Tager | 4
+Litchi Faye-Ling | Litchi | 3
+Arakune | 3
+Bang Shishigami | Bang | 3
+Carl Clover | Carl | 3
+Hakumen | 4
+Nu-13 | Nu | 3
+Lambda-11 | Lambda | 1
+Mu-12 | Mu | 2
+Hazama | 4
+Yuuki Terumi | Terumi | 3
+Tsubaki Yayoi | Tsubaki | 2
+Makoto Nanaya | Makoto | 2
+Valkenhayn | Valkenhayn R. Hellsing | 1
+Platinum the Trinity | Platinum | 1
+Relius Clover | Relius | 1
+Amane Nishiki | Amane | 1
+Bullet | 1
+Azrael | 1
+Izayoi | 1
+Kagura Mutsuki | Kagura | 1
+Kokonoe | 2
+Celica A. Mercury | Celica | 1
+Hibiki Kohaku | Hibiki | 1
+Naoto Kurogane | Naoto | 1
+Nine | 1
+Izanami | 1
+Es | 1
+Mai Natsume | 1
+Susano'o | 1
+Jubei | 1
+
+## fgt-0018 | medium | Name a Marvel character playable in any Marvel vs. Capcom game
+notes: Marvel-side fighters from MvC1, MvC2, MvC3/UMvC3 and MvC: Infinite (plus X-Men vs. SF and Marvel Super Heroes vs. SF).
+Wolverine | 16
+Spider-Man | 12
+Captain America | 8
+Hulk | 7
+Iron Man | 7
+Magneto | 6
+Deadpool | 7
+Venom | 4
+Storm | 4
+Cyclops | 4
+Gambit | 3
+Rogue | 3
+Psylocke | 2
+Juggernaut | 2
+Sentinel | 4
+Colossus | 1
+Iceman | 1
+Omega Red | 1
+Silver Samurai | 1
+Spiral | 1
+Cable | 2
+Marrow | 1
+Sabretooth | 1
+Thanos | 3
+Doctor Doom | Dr. Doom; Doom | 4
+Shuma-Gorath | 2
+Blackheart | 1
+War Machine | 1
+Dormammu | 2
+Phoenix | Jean Grey | 3
+She-Hulk | 1
+Taskmaster | 1
+Thor | 2
+Super-Skrull | 1
+X-23 | 1
+M.O.D.O.K. | 1
+Doctor Strange | Dr. Strange | 2
+Ghost Rider | 1
+Hawkeye | 1
+Iron Fist | 1
+Nova | 1
+Rocket Raccoon | Rocket | 1
+Black Panther | 1
+Black Widow | 1
+Captain Marvel | 1
+Gamora | 1
+Ultron | 1
+Winter Soldier | 1
+U.S. Agent | 1
+
+## fgt-0019 | medium | Name a playable character from any Killer Instinct game
+notes: Killer Instinct (1994), Killer Instinct 2 / Gold, and Killer Instinct (2013) including guests.
+Jago | 18
+Fulgore | 10
+Spinal | 8
+Orchid | B. Orchid; Black Orchid | 8
+Sabrewulf | 7
+Glacius | 6
+Cinder | 4
+Chief Thunder | Thunder | 5
+Riptor | 3
+T.J. Combo | 5
+Eyedol | 2
+Kim Wu | 2
+Tusk | 2
+Maya | 2
+Gargos | 2
+Sadira | 2
+Aganos | 1
+Hisako | 2
+Omen | 1
+Shadow Jago | 1
+Aria | 1
+Kan-Ra | 1
+Mira | 1
+Rash | 1
+Arbiter | 1
+General RAAM | RAAM | 1
+Eagle | 1
+Kilgore | 1
+Shin Hisako | 1
+
+## fgt-0020 | hard | Name a playable character from any Virtua Fighter game
+notes: Mainline Virtua Fighter 1–5 (including Final Showdown / Ultimate Showdown).
+Akira Yuki | Akira | 18
+Pai Chan | Pai | 9
+Lau Chan | Lau | 6
+Wolf Hawkfield | Wolf | 6
+Jeffry McWild | Jeffry | 5
+Kage-Maru | Kage | 6
+Sarah Bryant | Sarah | 7
+Jacky Bryant | Jacky | 7
+Dural | 4
+Lion Rafale | Lion | 3
+Shun Di | Shun | 3
+Lei-Fei | 2
+Aoi Umenokoji | Aoi | 3
+Vanessa Lewis | Vanessa | 2
+Brad Burns | Brad | 2
+Goh Hinogami | Goh | 2
+Eileen | 2
+El Blaze | 2
+Jean Kujo | Jean | 2
+Taka-Arashi | Taka | 2
+
+## fgt-0021 | easy | Name a female character who originated in a fighting game series
+notes: Must debut in a fighting game franchise (no Smash guests like Zelda or Samus).
+Chun-Li | 22
+Cammy | Cammy White | 10
+Sonya Blade | Sonya | 6
+Kitana | 8
+Mileena | 6
+Jade | 2
+Sindel | 2
+Sheeva | 1
+Frost | 1
+Tanya | 1
+Li Mei | 1
+Cassie Cage | Cassie | 2
+Jacqui Briggs | Jacqui | 1
+Skarlet | 1
+D'Vorah | 1
+Nina Williams | Nina | 5
+Anna Williams | Anna | 1
+Ling Xiaoyu | Xiaoyu | 2
+Christie | Christie Monteiro | 2
+Julia Chang | 1
+Asuka Kazama | Asuka | 1
+Lili | 1
+Alisa Bosconovitch | Alisa | 1
+Jun Kazama | Jun | 1
+Zafina | 1
+Reina | 1
+Azucena | 1
+Sakura | Sakura Kasugano | 4
+Karin | Karin Kanzuki | 1
+Rose | 1
+Juri | Juri Han | 3
+Ibuki | 1
+Elena | 1
+Makoto | 1
+Menat | 1
+Laura | Laura Matsuda | 1
+Kolin | 1
+R. Mika | Rainbow Mika | 1
+Kasumi | 4
+Ayane | 2
+Hitomi | 1
+Tina Armstrong | Tina | 1
+Helena Douglas | Helena | 1
+Lei Fang | 1
+Marie Rose | 1
+Honoka | 1
+Mai Shiranui | Mai | 5
+Athena Asamiya | Athena | 1
+King | 1
+Leona Heidern | Leona | 1
+Yuri Sakazaki | Yuri | 1
+Blue Mary | 1
+Kula Diamond | Kula | 1
+Ivy | Isabella Valentine | 3
+Sophitia | 2
+Taki | 2
+Talim | 1
+Xianghua | 1
+Seong Mi-na | 1
+Cassandra | 1
+Tira | 1
+May | 1
+Millia Rage | Millia | 1
+I-No | 1
+Baiken | 1
+Dizzy | 1
+Ramlethal Valentine | Ramlethal | 1
+Noel Vermillion | Noel | 1
+Rachel Alucard | 1
+Taokaka | 1
+Morrigan Aensland | Morrigan | 4
+Felicia | 2
+Hsien-Ko | 1
+Pai Chan | 1
+Sarah Bryant | 1
+Aoi Umenokoji | Aoi | 1
+Orchid | 1
+Kim Wu | 1
+Nakoruru | 1
+Filia | 1
+Cerebella | 1
+
+## fgt-0022 | medium | Name a guest character from outside MK who appeared in a Mortal Kombat game
+notes: Guest fighters in MK (2011), MKX, MK11 and MK1 (through 2025). DC characters from MK vs. DC Universe do not count.
+Freddy Krueger | Freddy | 12
+Kratos | 9
+Jason Voorhees | Jason | 12
+Predator | 10
+Alien | Xenomorph | 8
+Leatherface | 7
+Terminator | T-800 | 9
+Joker | 9
+Spawn | 7
+RoboCop | 6
+Rambo | John Rambo | 6
+Omni-Man | 5
+Peacemaker | 3
+Homelander | 6
+Ghostface | 5
+T-1000 | 4
+Conan the Barbarian | Conan | 3
+
+## fgt-0023 | medium | Name a fighter first playable in Street Fighter IV or Street Fighter V
+notes: Characters whose first playable appearance in any game was SF4 (incl. Super/Ultra) or SFV (incl. all seasons).
+Abel | 8
+C. Viper | Crimson Viper; Viper | 9
+El Fuerte | 6
+Rufus | 7
+Seth | 7
+Gouken | 6
+Juri | 12
+Hakan | 4
+Oni | 2
+Decapre | 3
+Rashid | 6
+Laura | Laura Matsuda | 5
+Necalli | 3
+F.A.N.G | 4
+Ed | 3
+Abigail | 3
+Kolin | 3
+Menat | 3
+Zeku | 2
+G | 2
+Falke | 2
+Kage | 3
+
+## fgt-0024 | medium | Name a fighting game developed by SNK
+notes: Games developed by SNK / SNK Playmore. Series names count (e.g. The King of Fighters); individual entries count separately.
+The King of Fighters | KOF | 16
+The King of Fighters '94 | KOF 94 | 2
+The King of Fighters '95 | KOF 95 | 1
+The King of Fighters '96 | KOF 96 | 1
+The King of Fighters '97 | KOF 97 | 2
+The King of Fighters '98 | KOF 98 | 5
+The King of Fighters '99 | KOF 99 | 1
+The King of Fighters 2000 | KOF 2000 | 1
+The King of Fighters 2003 | KOF 2003 | 1
+The King of Fighters XI | KOF XI | 1
+The King of Fighters XII | KOF XII | 1
+The King of Fighters XIII | KOF XIII | 2
+The King of Fighters XIV | KOF XIV | 2
+The King of Fighters XV | KOF XV | 3
+Fatal Fury | 8
+Fatal Fury 2 | 1
+Fatal Fury Special | 1
+Fatal Fury 3 | 1
+Real Bout Fatal Fury | 1
+Garou: Mark of the Wolves | Garou; Mark of the Wolves | 4
+Fatal Fury: City of the Wolves | City of the Wolves | 2
+Art of Fighting | 4
+Samurai Shodown | Samurai Spirits | 7
+The Last Blade | 2
+The Last Blade 2 | 1
+SNK vs. Capcom: SVC Chaos | SVC Chaos | 2
+NeoGeo Battle Coliseum | 1
+Savage Reign | 1
+Kizuna Encounter | 1
+Buriki One | 1
+The King of Fighters: Maximum Impact | Maximum Impact | 1
+
+## fgt-0025 | hard | Name a playable character from any Samurai Shodown game
+notes: Any Samurai Shodown / Samurai Spirits fighting game through the 2019 reboot and its DLC.
+Haohmaru | 18
+Nakoruru | 14
+Ukyo Tachibana | Ukyo | 8
+Galford | 6
+Charlotte | 5
+Hanzo Hattori | Hanzo | 6
+Genjuro Kibagami | Genjuro | 5
+Kyoshiro Senryo | Kyoshiro | 3
+Earthquake | 4
+Tam Tam | 2
+Wan-Fu | 2
+Jubei Yagyu | Jubei | 3
+Gen-an Shiranui | Gen-an | 2
+Amakusa Shiro Tokisada | Amakusa | 3
+Rimururu | 3
+Shizumaru Hisame | Shizumaru | 1
+Basara Kubikiri | Basara | 1
+Kazuki Kazama | Kazuki | 1
+Sogetsu Kazama | Sogetsu | 1
+Mina Majikina | Mina | 1
+Cham Cham | 1
+Neinhalt Sieger | Sieger | 1
+Gaira Kafuin | Gaira | 1
+Yoshitora Tokugawa | Yoshitora | 1
+Darli Dagger | Darli | 1
+Wu-Ruixiang | 1
+Yashamaru Kurama | Yashamaru | 1
+Shiki | 1
+Mizuki Rashojin | Mizuki | 1
+Rera | 1
+Iroha | 1
+Kuroko | 1
+
+## fgt-0026 | easy | Name a fighting game character who is a ninja or kunoichi
+notes: Characters canonically described as ninja/kunoichi (Lin Kuei and Shirai Ryu count).
+Scorpion | 20
+Sub-Zero | 18
+Ryu Hayabusa | 6
+Kasumi | 6
+Ayane | 3
+Hayate | 2
+Momiji | 1
+Ibuki | 4
+Guy | 2
+Zeku | 1
+Kage-Maru | 2
+Taki | 3
+Natsu | 1
+Yoshimitsu | 5
+Kunimitsu | 2
+Raven | 1
+Master Raven | 1
+Chipp Zanuff | Chipp | 2
+Mai Shiranui | Mai | 4
+Hanzo Hattori | Hanzo | 2
+Galford | 2
+Smoke | 3
+Noob Saibot | Noob | 2
+Reptile | 3
+Rain | 1
+Frost | 1
+Sheik | 3
+Greninja | 2
+
+## fgt-0027 | medium | Name a playable character in Street Fighter Alpha 3
+notes: Any version of Alpha 3 (Zero 3), including Upper, MAX and console-exclusive additions.
+Ryu | 14
+Ken | 11
+Chun-Li | 10
+Akuma | Gouki | 5
+Charlie Nash | Charlie; Nash | 6
+Sakura | Sakura Kasugano | 7
+Guile | 4
+Cammy | 4
+M. Bison | Bison | 5
+Sagat | 4
+Rose | 3
+Dan | Dan Hibiki | 4
+Guy | 3
+Sodom | 2
+Rolento | 2
+Adon | 2
+Birdie | 2
+Gen | 1
+Karin | Karin Kanzuki | 3
+Cody | 2
+R. Mika | Rainbow Mika | 3
+Zangief | 3
+Dhalsim | 2
+Blanka | 2
+E. Honda | Honda | 2
+Balrog | Boxer | 2
+Vega | Claw | 2
+T. Hawk | 1
+Fei Long | 1
+Dee Jay | 1
+Juni | 1
+Juli | 1
+Evil Ryu | 1
+Shin Akuma | Shin Gouki | 1
+Ingrid | 1
+Eagle | 1
+Maki | 1
+
+## fgt-0028 | hard | Name a playable character from Fatal Fury or Garou: Mark of the Wolves
+notes: Any Fatal Fury / Real Bout / Garou game (1991–2025, including City of the Wolves).
+Terry Bogard | Terry | 20
+Andy Bogard | Andy | 8
+Joe Higashi | Joe | 6
+Geese Howard | Geese | 10
+Mai Shiranui | Mai | 8
+Billy Kane | Billy | 3
+Kim Kaphwan | Kim | 3
+Blue Mary | Mary | 3
+Tung Fu Rue | Tung | 1
+Raiden | Big Bear | 1
+Michael Max | 1
+Duck King | 2
+Richard Meyer | 1
+Hwa Jai | 1
+Wolfgang Krauser | Krauser | 3
+Laurence Blood | 1
+Axel Hawk | 1
+Cheng Sinzan | 1
+Jubei Yamada | 1
+Bob Wilson | 1
+Franco Bash | 1
+Hon-Fu | 1
+Sokaku Mochizuki | Sokaku | 1
+Ryuji Yamazaki | Yamazaki | 2
+Li Xiangfei | 1
+Rick Strowd | 1
+Alfred | 1
+Rock Howard | Rock | 5
+Hotaru Futaba | Hotaru | 2
+Gato | 1
+B. Jenet | Jenet | 2
+Marco Rodrigues | Khushnood Butt | 1
+Kevin Rian | 1
+Freeman | 1
+Tizoc | Griffon Mask | 1
+Kim Dong Hwan | 1
+Kim Jae Hoon | 1
+Grant | 1
+Kain R. Heinlein | Kain | 1
+Preecha | 1
+Vox Reaper | 1
+Hokutomaru | 1
+
+## fgt-0029 | medium | Name a fighting game based on an anime or manga
+notes: Licensed anime/manga fighting and arena-fighting games.
+Dragon Ball FighterZ | DBFZ; FighterZ | 18
+Dragon Ball Z: Budokai | Budokai | 6
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi; Tenkaichi | 8
+Dragon Ball: Sparking! Zero | Sparking Zero | 8
+Dragon Ball Z: Super Butoden | Super Butoden | 1
+Naruto: Ultimate Ninja Storm | Ultimate Ninja Storm | 8
+Naruto: Clash of Ninja | Clash of Ninja | 2
+One Piece: Burning Blood | Burning Blood | 1
+Jump Force | 4
+J-Stars Victory VS | 1
+JoJo's Bizarre Adventure: All-Star Battle | All-Star Battle | 3
+JoJo's Bizarre Adventure: Heritage for the Future | Heritage for the Future | 1
+Demon Slayer: The Hinokami Chronicles | Hinokami Chronicles | 3
+My Hero One's Justice | 2
+Jujutsu Kaisen Cursed Clash | Cursed Clash | 1
+Fist of the North Star | Hokuto no Ken | 1
+Bleach: Rebirth of Souls | 1
+Kill la Kill: IF | 1
+Hunter x Hunter Nen x Impact | 1
+Sailor Moon S | 1
+Yu Yu Hakusho Final | 1
+Dragon Ball Z: Extreme Butoden | 1
+
+## fgt-0030 | medium | Name a playable character from Injustice or Injustice 2
+notes: Base rosters plus DLC of Injustice: Gods Among Us and Injustice 2, guests included.
+Superman | 16
+Batman | 16
+Wonder Woman | 8
+The Flash | 7
+Green Lantern | 5
+Aquaman | 4
+Cyborg | 3
+Harley Quinn | Harley | 7
+Joker | 6
+Lex Luthor | Lex | 3
+Bane | 3
+Black Adam | 2
+Catwoman | 2
+Deathstroke | 2
+Doomsday | 2
+Green Arrow | 2
+Hawkgirl | 1
+Killer Frost | 1
+Nightwing | 1
+Raven | 1
+Shazam | 1
+Sinestro | 1
+Solomon Grundy | 1
+Ares | 1
+Zatanna | 1
+Lobo | 1
+Batgirl | 1
+Martian Manhunter | 1
+Scorpion | 2
+General Zod | Zod | 1
+Supergirl | 1
+Atrocitus | 1
+Black Canary | 1
+Blue Beetle | 1
+Brainiac | 1
+Captain Cold | 1
+Cheetah | 1
+Darkseid | 1
+Doctor Fate | 1
+Firestorm | 1
+Gorilla Grodd | Grodd | 1
+Poison Ivy | 1
+Robin | 1
+Swamp Thing | 1
+Deadshot | 1
+Black Manta | 1
+Red Hood | 1
+Starfire | 1
+Sub-Zero | 1
+Raiden | 1
+Hellboy | 1
+Teenage Mutant Ninja Turtles | TMNT; Ninja Turtles | 1
+Enchantress | 1
+Atom | 1
+
+## fgt-0031 | easy | Name a fighting game character who fights mainly with a sword
+notes: Any fighting game, Smash included. Blade must be their primary weapon (katana, ninjato, longsword, rapier, etc.).
+Mitsurugi | 10
+Siegfried | 5
+Nightmare | 6
+Sophitia | 2
+Cassandra | 1
+Raphael | 2
+Cervantes | 2
+Patroklos | 1
+Pyrrha | 1
+Setsuka | 1
+Haohmaru | 4
+Ukyo Tachibana | Ukyo | 2
+Genjuro Kibagami | Genjuro | 1
+Ragna the Bloodedge | Ragna | 3
+Jin Kisaragi | 1
+Hakumen | 1
+Ky Kiske | Ky | 3
+Sol Badguy | Sol | 3
+Baiken | 2
+Nagoriyuki | 1
+Leo Whitefang | 1
+Kenshi | 3
+Yoshimitsu | 5
+Hanzo Hattori | 1
+Galford | 1
+Hayate | 1
+Ryu Hayabusa | 2
+Jago | 2
+Strider Hiryu | Strider | 2
+Edge Master | 1
+Link | 12
+Toon Link | 2
+Young Link | 1
+Marth | 7
+Lucina | 3
+Roy | 3
+Ike | 4
+Chrom | 2
+Corrin | 1
+Cloud | Cloud Strife | 8
+Sephiroth | 5
+Shulk | 2
+Meta Knight | 4
+Hero | 1
+Byleth | 1
+Pyra | 1
+Mythra | 1
+Mii Swordfighter | 1
+
+## fgt-0032 | hard | Name a fighting game developed by Arc System Works
+notes: Arc System Works as (co-)developer. Series names count; individual entries count separately.
+Guilty Gear | 14
+Guilty Gear X | 2
+Guilty Gear XX | Accent Core | 4
+Guilty Gear Xrd | Xrd; Revelator | 5
+Guilty Gear -Strive- | Strive; GG Strive | 12
+Guilty Gear Isuka | Isuka | 1
+BlazBlue | 10
+BlazBlue: Calamity Trigger | Calamity Trigger | 2
+BlazBlue: Continuum Shift | Continuum Shift | 2
+BlazBlue: Chrono Phantasma | Chrono Phantasma | 1
+BlazBlue: Central Fiction | Central Fiction | 2
+BlazBlue: Cross Tag Battle | Cross Tag Battle; BBTAG | 3
+Persona 4 Arena | P4A | 4
+Persona 4 Arena Ultimax | P4AU; Ultimax | 2
+Dragon Ball FighterZ | DBFZ; FighterZ | 14
+Dragon Ball Z: Extreme Butoden | Extreme Butoden | 1
+Granblue Fantasy Versus | GBVS | 5
+Granblue Fantasy Versus: Rising | GBVS Rising | 3
+DNF Duel | 2
+Fist of the North Star | Hokuto no Ken | 2
+Battle Fantasia | 1
+Sengoku Basara X | 1
+
+## fgt-0033 | easy | Name a boss character from a fighting game
+notes: Final bosses or sub-bosses (fought by the CPU) in any fighting game; may also be playable elsewhere.
+Shao Kahn | 16
+M. Bison | Bison | 14
+Akuma | Gouki | 8
+Gill | 3
+Seth | 3
+Goro | 6
+Kintaro | 2
+Motaro | 2
+Shang Tsung | 4
+Onaga | 2
+Shinnok | 3
+Blaze | 1
+Kronika | 2
+Rugal Bernstein | Rugal; Omega Rugal | 5
+Orochi | 2
+Goenitz | 1
+Krizalid | 1
+Igniz | 1
+Verse | 1
+Geese Howard | Geese | 4
+Wolfgang Krauser | Krauser | 1
+Heihachi Mishima | Heihachi | 5
+Ogre | True Ogre | 2
+Jinpachi Mishima | Jinpachi | 1
+Azazel | 2
+Inferno | 1
+Night Terror | 1
+Abyss | 2
+Tengu | 1
+Alpha-152 | 1
+Master Hand | 7
+Crazy Hand | 2
+Tabuu | 2
+Giga Bowser | 2
+Galeem | 2
+Dharkon | 1
+Pyron | 1
+Jedah | 1
+Eyedol | 1
+Gargos | 1
+Dural | 1
+Onslaught | 1
+Galactus | 1
+Justice | 1
+
+## fgt-0034 | hard | Name a playable character from Skullgirls
+notes: Skullgirls / Skullgirls 2nd Encore, including DLC through 2025.
+Filia | 16
+Cerebella | 12
+Peacock | 10
+Parasoul | 7
+Ms. Fortune | Miss Fortune | 6
+Painwheel | 6
+Valentine | 5
+Double | 4
+Squigly | 5
+Big Band | 4
+Fukua | 3
+Eliza | 3
+Beowulf | 3
+Robo-Fortune | 2
+Annie | 2
+Umbrella | 2
+Black Dahlia | 1
+
+## fgt-0035 | medium | Name a fighting game term or technique (like "footsies")
+notes: Common FGC terminology, general or game-specific mechanics.
+Combo | 16
+Juggle | 4
+Cancel | 3
+Parry | 8
+Cross-up | 4
+Frame trap | 2
+Footsies | 3
+Zoning | 5
+Rushdown | 4
+Mix-up | 4
+Meaty | 2
+Link | 1
+Plinking | Plink | 1
+Kara cancel | 1
+Option select | OS | 1
+Shimmy | 1
+Whiff punish | 2
+Anti-air | 3
+Chip damage | Chip | 3
+Throw tech | Tech | 2
+Tick throw | 1
+Okizeme | Oki | 2
+Vortex | 1
+Reversal | 2
+Frame data | 3
+Hitbox | 2
+Hitstun | 1
+Blockstun | 1
+Negative edge | 1
+Input buffer | Buffer | 1
+Wavedash | Wavedashing | 2
+L-cancel | 1
+Short hop | 1
+Directional influence | DI | 1
+Overhead | 1
+Sweep | 1
+EX move | 1
+Roman Cancel | 1
+Burst | 1
+Drive Rush | 1
+Drive Impact | 1
+V-Trigger | 1
+Focus Attack | 1
+FADC | 1
+Instant air dash | IAD | 1
+Air dash | 1
+Super jump | 1
+Tiger Knee | TK | 1
+Command grab | Command throw | 2
+Counter hit | 1
+Guard break | Guard crush | 1
+Turtling | Turtle | 1
+Poke | 1
+Spacing | 1
+Safe jump | 1
+Just Defend | 1
+OTG | 1
+Happy Birthday | 1
+
+## fgt-0036 | easy | Name a Mortal Kombat character from any game
+notes: Playable or boss characters from any Mortal Kombat fighting game through 2025, excluding guests.
+Scorpion | 20
+Sub-Zero | 18
+Liu Kang | 8
+Raiden | 7
+Johnny Cage | 6
+Sonya Blade | Sonya | 5
+Kitana | 6
+Mileena | 5
+Kano | 3
+Goro | 3
+Shang Tsung | 3
+Shao Kahn | 4
+Reptile | 3
+Jax | Jax Briggs | 3
+Kung Lao | 3
+Baraka | 2
+Jade | 2
+Smoke | 2
+Noob Saibot | Noob | 2
+Ermac | 2
+Rain | 1
+Sektor | 1
+Cyrax | 1
+Kabal | 1
+Stryker | 1
+Nightwolf | 1
+Sindel | 1
+Sheeva | 1
+Kintaro | 1
+Motaro | 1
+Quan Chi | 2
+Shinnok | 1
+Fujin | 1
+Tanya | 1
+Reiko | 1
+Kenshi | 1
+Frost | 1
+Li Mei | 1
+Bo' Rai Cho | 1
+Havik | 1
+Ashrah | 1
+Nitara | 1
+Kai | 1
+Jarek | 1
+Onaga | 1
+Taven | 1
+Skarlet | 1
+Cassie Cage | Cassie | 2
+Jacqui Briggs | Jacqui | 1
+Takeda | Takeda Takahashi | 1
+Kung Jin | 1
+D'Vorah | 1
+Kotal Kahn | Kotal | 1
+Erron Black | 1
+Ferra/Torr | Ferra; Torr | 1
+Triborg | 1
+Tremor | 1
+Geras | 1
+Cetrion | 1
+Kollector | 1
+Kronika | 1
+General Shao | 1
+
+## fgt-0037 | medium | Name a playable character from any King of Fighters game
+notes: Any mainline The King of Fighters game ('94 through XV, including DLC).
+Kyo Kusanagi | Kyo | 16
+Iori Yagami | Iori | 14
+Terry Bogard | Terry | 10
+Mai Shiranui | Mai | 7
+Athena Asamiya | Athena | 4
+Ryo Sakazaki | Ryo | 3
+Andy Bogard | Andy | 2
+Joe Higashi | Joe | 2
+Robert Garcia | Robert | 1
+Yuri Sakazaki | Yuri | 1
+King | 2
+Leona Heidern | Leona | 3
+Ralf Jones | Ralf | 2
+Clark Still | Clark | 2
+Benimaru Nikaido | Benimaru | 2
+Goro Daimon | Daimon | 1
+Sie Kensou | Kensou | 1
+Chin Gentsai | Chin | 1
+Kim Kaphwan | Kim | 1
+Chang Koehan | Chang | 1
+Choi Bounge | Choi | 1
+Chizuru Kagura | Chizuru | 1
+Shingo Yabuki | Shingo | 1
+Rugal Bernstein | Rugal | 3
+K' | K Dash | 3
+Maxima | 1
+Kula Diamond | Kula | 3
+Whip | 1
+Vanessa | 1
+Ramon | 1
+Angel | 1
+Ash Crimson | Ash | 2
+Shen Woo | Shen | 1
+Duo Lon | 1
+Elisabeth Blanctorche | Elisabeth | 1
+Oswald | 1
+Billy Kane | Billy | 1
+Ryuji Yamazaki | Yamazaki | 1
+Blue Mary | 1
+Geese Howard | 1
+Rock Howard | 1
+Mature | 1
+Vice | 1
+Yashiro Nanakase | Yashiro | 1
+Shermie | 1
+Chris | 1
+Shun'ei | 1
+Isla | 1
+Dolores | 1
+Krohnen | 1
+Orochi | 1
+
+## fgt-0038 | easy | Name a fighting game character who is a robot, android or cyborg
+notes: Mechanical or cybernetic beings from any fighting game (Smash and Marvel vs. Capcom count).
+Cyrax | 10
+Sektor | 9
+Cyber Sub-Zero | 4
+Triborg | 2
+Smoke | Cyber Smoke | 3
+Jax | Jax Briggs | 1
+Fulgore | 8
+Kilgore | 1
+Aria | 1
+Jack | Jack-8; Jack-7 | 8
+Combot | 2
+Alisa Bosconovitch | Alisa | 5
+Robo-Ky | 2
+Iron Tager | Tager | 2
+Sentinel | 4
+Ultron | 3
+Cyborg | 5
+Mega Man | Rockman | 7
+Roll | 1
+Zero | 1
+R.O.B. | 4
+Dural | 2
+Big Band | 1
+Robo-Fortune | 1
+Terminator | T-800 | 4
+T-1000 | 2
+RoboCop | 3
+Mecha Zangief | 1
+
+## fgt-0039 | medium | Name a playable fighter in Mortal Kombat 11
+notes: Base roster plus all Kombat Pack and Aftermath DLC.
+Scorpion | 16
+Sub-Zero | 14
+Raiden | 7
+Liu Kang | 6
+Johnny Cage | 5
+Sonya Blade | Sonya | 4
+Kitana | 5
+Cassie Cage | Cassie | 4
+Jacqui Briggs | Jacqui | 2
+Jax | Jax Briggs | 3
+Baraka | 2
+Cetrion | 2
+D'Vorah | 1
+Erron Black | 2
+Frost | 2
+Geras | 3
+Jade | 2
+Kabal | 1
+Kano | 2
+Kollector | 1
+Kotal Kahn | Kotal | 2
+Kung Lao | 3
+Noob Saibot | Noob | 2
+Skarlet | 2
+Shao Kahn | 3
+Shang Tsung | 3
+Nightwolf | 1
+Terminator | T-800 | 3
+Sindel | 2
+Joker | 4
+Spawn | 4
+Fujin | 1
+Sheeva | 1
+RoboCop | 3
+Mileena | 3
+Rain | 1
+Rambo | 3
+
+## fgt-0040 | easy | Name a fighting game character known as a wrestler or grappler
+notes: Pro wrestlers, sumo, judoka, oil wrestlers and grab-focused fighters.
+Zangief | 22
+E. Honda | Honda | 10
+King | 8
+Armor King | 3
+R. Mika | Rainbow Mika | 6
+T. Hawk | Thunder Hawk | 3
+Hugo | 3
+Alex | 3
+Abigail | 1
+Potemkin | 4
+Tizoc | Griffon Mask | 2
+Goro Daimon | Daimon | 1
+Clark Still | Clark | 1
+Wolf Hawkfield | Wolf | 2
+Taka-Arashi | 1
+El Fuerte | 2
+Haggar | Mike Haggar | 3
+Craig Marduk | Marduk | 1
+Lisa Hamilton | La Mariposa | 1
+Tina Armstrong | Tina | 2
+Bass Armstrong | Bass | 1
+Incineroar | 3
+Hakan | 2
+Manon | 2
+Birdie | 1
+Cerebella | 1
+Astaroth | 1
+
+## fgt-0041 | medium | Name a fighting game with "vs." in its title
+notes: Crossover fighting games whose title contains "vs." (Street Fighter X Tekken does not count).
+Marvel vs. Capcom | MvC | 14
+Marvel vs. Capcom 2 | MvC2 | 12
+Marvel vs. Capcom 3 | MvC3; Ultimate Marvel vs. Capcom 3; UMvC3 | 12
+Marvel vs. Capcom: Infinite | MvC Infinite | 5
+X-Men vs. Street Fighter | XvSF | 4
+Marvel Super Heroes vs. Street Fighter | MSHvSF | 3
+Capcom vs. SNK | CvS | 6
+Capcom vs. SNK 2 | CvS2 | 5
+SNK vs. Capcom: SVC Chaos | SVC Chaos | 3
+SNK vs. Capcom: The Match of the Millennium | Match of the Millennium | 1
+Tatsunoko vs. Capcom | TvC | 4
+Mortal Kombat vs. DC Universe | MK vs DC | 8
+J-Stars Victory VS | J-Stars | 1
+Gundam Extreme Vs. | Extreme Vs | 1
+Mobile Suit Gundam: Gundam vs. Gundam | Gundam vs. Gundam | 1
+Marvel vs. Capcom Fighting Collection | 1
+
+## fgt-0042 | hard | Name a playable character in the original Tekken (1994)
+notes: Arcade and PlayStation versions of Tekken 1, including sub-bosses unlocked on console.
+Kazuya Mishima | Kazuya | 18
+Heihachi Mishima | Heihachi | 14
+Paul Phoenix | Paul | 10
+Marshall Law | Law | 8
+Nina Williams | Nina | 9
+Yoshimitsu | 7
+King | 7
+Jack | 5
+Michelle Chang | Michelle | 3
+Lee Chaolan | Lee | 3
+Wang Jinrei | Wang | 2
+Armor King | 3
+Kuma | 3
+Ganryu | 2
+Anna Williams | Anna | 3
+Kunimitsu | 2
+Prototype Jack | P. Jack | 1
+
+## fgt-0043 | easy | Name a Street Fighter character from any game
+notes: Playable characters from any mainline Street Fighter game (SF1 through SF6 and its DLC through 2025), guests in SF6 included.
+Ryu | 18
+Ken | Ken Masters | 14
+Chun-Li | 14
+Guile | 6
+Blanka | 4
+E. Honda | Honda | 3
+Zangief | 5
+Dhalsim | 4
+Balrog | Boxer | 2
+Vega | Claw | 2
+Sagat | 3
+M. Bison | Bison; Dictator | 5
+Cammy | 4
+Fei Long | 1
+Dee Jay | 1
+T. Hawk | 1
+Akuma | Gouki | 5
+Sakura | Sakura Kasugano | 3
+Dan | Dan Hibiki | 2
+Rose | 1
+Charlie Nash | Charlie; Nash | 1
+Guy | 1
+Cody | 1
+Adon | 1
+Birdie | 1
+Gen | 1
+Rolento | 1
+Sodom | 1
+Karin | 1
+R. Mika | Rainbow Mika | 1
+Alex | 1
+Dudley | 1
+Elena | 1
+Ibuki | 1
+Makoto | 1
+Necro | 1
+Oro | 1
+Q | 1
+Remy | 1
+Sean | 1
+Twelve | 1
+Urien | 1
+Yun | 1
+Yang | 1
+Gill | 1
+Hugo | 1
+Abel | 1
+C. Viper | Crimson Viper | 1
+El Fuerte | 1
+Rufus | 1
+Seth | 1
+Gouken | 1
+Juri | 3
+Hakan | 1
+Decapre | 1
+Poison | 1
+Rashid | 1
+Laura | 1
+Necalli | 1
+F.A.N.G | 1
+Ed | 1
+Abigail | 1
+Kolin | 1
+Menat | 1
+Zeku | 1
+Falke | 1
+Kage | 1
+Luke | 2
+Jamie | 1
+Kimberly | 1
+Manon | 1
+Marisa | 1
+Lily | 1
+JP | 1
+A.K.I. | 1
+Terry Bogard | Terry | 1
+Mai Shiranui | 1
+
+## fgt-0044 | medium | Name a fighting game published by Bandai Namco (or Namco)
+notes: Published by Namco, Namco Bandai or Bandai Namco. Series names and individual entries both count.
+Tekken | 18
+Tekken 2 | 2
+Tekken 3 | 5
+Tekken 4 | 1
+Tekken 5 | 2
+Tekken 6 | 1
+Tekken 7 | 5
+Tekken 8 | 7
+Tekken Tag Tournament | 3
+Tekken Tag Tournament 2 | 2
+Soulcalibur | 10
+Soul Edge | Soul Blade | 2
+Soulcalibur II | 3
+Soulcalibur VI | 3
+Dragon Ball FighterZ | DBFZ | 8
+Dragon Ball: Sparking! Zero | Sparking Zero | 5
+Naruto Shippuden: Ultimate Ninja Storm | Ultimate Ninja Storm | 4
+Jump Force | 3
+J-Stars Victory VS | 1
+One Piece: Burning Blood | Burning Blood | 1
+JoJo's Bizarre Adventure: All-Star Battle | All-Star Battle | 2
+My Hero One's Justice | 1
+Jujutsu Kaisen Cursed Clash | 1
+Bleach: Rebirth of Souls | 1
+
+## fgt-0045 | medium | Name a fighting game character whose sibling is also playable in their series
+notes: Brothers/sisters (half-siblings and clone-sisters count) both playable in the same fighting series. Smash does not count.
+Terry Bogard | Terry | 12
+Andy Bogard | Andy | 10
+Nina Williams | Nina | 10
+Anna Williams | Anna | 9
+Yun | 6
+Yang | 6
+Ryo Sakazaki | Ryo | 4
+Yuri Sakazaki | Yuri | 3
+Sophitia | 4
+Cassandra | 3
+Sarah Bryant | Sarah | 2
+Jacky Bryant | Jacky | 2
+Kasumi | 5
+Ayane | 3
+Hayate | 3
+Nakoruru | 2
+Rimururu | 1
+Kitana | 4
+Mileena | 4
+Sub-Zero | 4
+Noob Saibot | Noob | 2
+Elphelt Valentine | Elphelt | 1
+Ramlethal Valentine | Ramlethal | 1
+Ragna the Bloodedge | Ragna | 2
+Jin Kisaragi | 2
+Kim Dong Hwan | 1
+Kim Jae Hoon | 1
+Kazuya Mishima | Kazuya | 2
+Lars Alexandersson | Lars | 1
+Jago | 2
+Orchid | 1
+
+## fgt-0046 | hard | Name a stage or arena from any Mortal Kombat game
+notes: Fighting stages from mainline Mortal Kombat games through MK1 (2023).
+The Pit | 16
+Dead Pool | 6
+Living Forest | 6
+Goro's Lair | 6
+Courtyard | Shang Tsung's Courtyard | 4
+Palace Gates | 3
+Warrior Shrine | 3
+Throne Room | 2
+Wasteland | 2
+Kombat Tomb | 2
+Armory | 2
+Portal | 2
+Kahn's Arena | 4
+The Tower | 1
+Subway | 4
+The Street | 2
+The Bank | 2
+Balcony | 1
+Soul Chamber | 3
+Bell Tower | 3
+The Bridge | 1
+Temple | 1
+Graveyard | 2
+Scorpion's Lair | 2
+Jade's Desert | 1
+River Kombat | 1
+Kahn's Kave | 1
+Sky Temple | 2
+Jinsei Chamber | 2
+Lin Kuei Temple | 1
+Kove | 1
+Outworld Marketplace | 1
+Kuatan Jungle | 1
+Refugee Kamp | 1
+Kytinn Hive | 1
+Quan Chi's Fortress | 1
+Krossroads | 1
+Kronika's Keep | 1
+Sea of Blood | 1
+Shang Tsung's Island | 1
+Kharon's Ship | 1
+Kotal's Koliseum | 1
+Black Dragon Fight Club | 1
+
+## fgt-0047 | medium | Name a fighting game first released between 2015 and 2024
+notes: Initial release (any platform, arcade included) from 2015 to 2024 inclusive. Collections and re-releases do not count.
+Street Fighter V | SFV | 10
+Street Fighter 6 | SF6 | 12
+Mortal Kombat X | MKX | 6
+Mortal Kombat 11 | MK11 | 9
+Mortal Kombat 1 | MK1 | 7
+Tekken 7 | 8
+Tekken 8 | 9
+Super Smash Bros. Ultimate | Smash Ultimate | 12
+Injustice 2 | 5
+Dragon Ball FighterZ | DBFZ | 6
+Guilty Gear -Strive- | GG Strive | 5
+Soulcalibur VI | 3
+BlazBlue: Central Fiction | 1
+BlazBlue: Cross Tag Battle | BBTAG | 1
+The King of Fighters XIV | KOF XIV | 1
+The King of Fighters XV | KOF XV | 2
+Dead or Alive 6 | DOA6 | 2
+Samurai Shodown | Samurai Shodown (2019) | 1
+Granblue Fantasy Versus | GBVS | 2
+Granblue Fantasy Versus: Rising | GBVS Rising | 1
+Marvel vs. Capcom: Infinite | MvC Infinite | 2
+ARMS | 2
+Pokkén Tournament | Pokken | 2
+DNF Duel | 1
+Melty Blood: Type Lumina | Type Lumina | 1
+MultiVersus | 2
+Nickelodeon All-Star Brawl | 1
+Brawlhalla | 1
+Jump Force | 1
+Dragon Ball: Sparking! Zero | Sparking Zero | 2
+Under Night In-Birth II | 1
+Rivals of Aether | 1
+Fighting EX Layer | 1
+Power Rangers: Battle for the Grid | 1
+Them's Fightin' Herds | 1
+
+## fgt-0048 | easy | Name a fighting game character who is a soldier, cop or special agent
+notes: Military, police, Interpol or government-agent characters from any fighting game.
+Guile | 18
+Cammy | Cammy White | 8
+Charlie Nash | Charlie; Nash | 4
+Chun-Li | 10
+Sonya Blade | Sonya | 10
+Jax | Jax Briggs | 7
+Kurtis Stryker | Stryker | 3
+Jacqui Briggs | Jacqui | 2
+Cassie Cage | Cassie | 4
+Lei Wulong | Lei | 3
+Ralf Jones | Ralf | 2
+Clark Still | Clark | 2
+Leona Heidern | Leona | 3
+Heidern | 1
+Whip | 1
+Bayman | 1
+Leon | 1
+Solid Snake | Snake | 4
+Lars Alexandersson | Lars | 1
+Rolento | 1
+Decapre | 1
+Luke | 3
+Sergei Dragunov | Dragunov | 2
+Raven | 1
+
+## fgt-0049 | medium | Name a fighting game starring comic book superheroes
+notes: Fighting games built around Marvel, DC or other comic-book characters (individual entries count).
+Marvel vs. Capcom | MvC | 10
+Marvel vs. Capcom 2 | MvC2 | 8
+Marvel vs. Capcom 3 | MvC3; Ultimate Marvel vs. Capcom 3; UMvC3 | 9
+Marvel vs. Capcom: Infinite | MvC Infinite | 4
+Injustice: Gods Among Us | Injustice | 16
+Injustice 2 | 12
+Mortal Kombat vs. DC Universe | MK vs DC | 6
+X-Men: Children of the Atom | Children of the Atom | 2
+Marvel Super Heroes | 2
+X-Men vs. Street Fighter | XvSF | 3
+Marvel Super Heroes vs. Street Fighter | MSHvSF | 2
+Justice League Task Force | 1
+X-Men: Mutant Academy | Mutant Academy | 2
+X-Men: Mutant Academy 2 | Mutant Academy 2 | 1
+X-Men: Next Dimension | Next Dimension | 1
+Marvel Nemesis: Rise of the Imperfects | Marvel Nemesis | 1
+Teenage Mutant Ninja Turtles: Tournament Fighters | Tournament Fighters | 1
+Spawn: In the Demon's Hand | 1
+
+## fgt-0050 | easy | Name a fighting game character known for fire-based attacks
+notes: Characters whose signature specials use fire or flame (purple/green/blue flames count).
+Kyo Kusanagi | Kyo | 12
+Iori Yagami | Iori | 8
+Dhalsim | 12
+Ken | Ken Masters | 10
+Scorpion | 14
+Liu Kang | 8
+Sol Badguy | Sol | 5
+Blaze | 2
+Cinder | 3
+Pyron | 1
+Mai Shiranui | Mai | 4
+Charizard | 5
+Incineroar | 2
+Ash Crimson | Ash | 2
+K' | K Dash | 2
+Saisyu Kusanagi | Saisyu | 1
+Bowser | 3
+Akuma | 2
+
+## fgt-0051 | easy | Name a playable character in Dragon Ball FighterZ
+notes: Base roster plus all DLC. Different forms of the same character (e.g. SSB Goku, UI Goku) count as that character, but Goku Black, Kid Buu and the fusions count separately.
+Goku | Son Goku | 22
+Vegeta | 16
+Gohan | 8
+Trunks | 5
+Frieza | Freeza | 8
+Cell | 6
+Majin Buu | Buu; Fat Buu | 4
+Kid Buu | 2
+Piccolo | 6
+Krillin | 3
+Yamcha | 2
+Tien | Tien Shinhan; Tenshinhan | 2
+Android 16 | 2
+Android 17 | 2
+Android 18 | 3
+Android 21 | 4
+Beerus | 3
+Hit | 2
+Goku Black | 4
+Zamasu | Fused Zamasu | 1
+Cooler | 1
+Broly | 5
+Bardock | 2
+Nappa | 1
+Captain Ginyu | Ginyu | 1
+Gotenks | 2
+Videl | 1
+Jiren | 3
+Gogeta | 3
+Vegito | Vegito Blue | 2
+Janemba | 1
+Kefla | 1
+Master Roshi | Roshi | 1
+Super Baby 2 | Baby | 1
+
+## fgt-0052 | medium | Name a Pokémon that is a playable fighter in Pokkén Tournament
+notes: Pokkén Tournament and Pokkén Tournament DX fighters (support Pokémon do not count).
+Pikachu | 18
+Lucario | 14
+Charizard | 8
+Mewtwo | 7
+Machamp | 5
+Gardevoir | 5
+Weavile | 3
+Suicune | 3
+Blaziken | 5
+Gengar | 5
+Sceptile | 3
+Shadow Mewtwo | 3
+Braixen | 3
+Chandelure | 2
+Pikachu Libre | 3
+Garchomp | 3
+Empoleon | 2
+Darkrai | 2
+Scizor | 2
+Croagunk | 1
+Aegislash | 1
+Decidueye | 2
+Blastoise | 2
+
+## fgt-0053 | hard | Name a playable character in Persona 4 Arena or Persona 4 Arena Ultimax
+notes: Persona 4 Arena (2012) and Ultimax (2014), including DLC and Shadow versions as their base character.
+Yu Narukami | Yu | 16
+Yosuke Hanamura | Yosuke | 10
+Chie Satonaka | Chie | 9
+Yukiko Amagi | Yukiko | 7
+Kanji Tatsumi | Kanji | 7
+Teddie | 6
+Naoto Shirogane | Naoto | 5
+Aigis | 6
+Mitsuru Kirijo | Mitsuru | 4
+Akihiko Sanada | Akihiko | 4
+Elizabeth | 3
+Labrys | 4
+Shadow Labrys | 2
+Rise Kujikawa | Rise | 3
+Junpei Iori | Junpei | 2
+Yukari Takeba | Yukari | 2
+Ken Amada | Ken; Koromaru | 1
+Sho Minazuki | Sho | 2
+Marie | 1
+Tohru Adachi | Adachi | 2
+Margaret | 1
+
+## fgt-0054 | medium | Name a Dragon Ball fighting game
+notes: Dragon Ball / DBZ / Super fighting and arena-fighting games (series names count).
+Dragon Ball FighterZ | DBFZ; FighterZ | 18
+Dragon Ball Z: Budokai | Budokai | 7
+Dragon Ball Z: Budokai 2 | Budokai 2 | 2
+Dragon Ball Z: Budokai 3 | Budokai 3 | 5
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi; Tenkaichi | 6
+Dragon Ball Z: Budokai Tenkaichi 2 | Tenkaichi 2 | 3
+Dragon Ball Z: Budokai Tenkaichi 3 | Tenkaichi 3 | 6
+Dragon Ball: Sparking! Zero | Sparking Zero | 10
+Dragon Ball Z: Super Butoden | Super Butoden | 2
+Dragon Ball Z: Hyper Dimension | Hyper Dimension | 1
+Dragon Ball Z: Ultimate Battle 22 | Ultimate Battle 22 | 1
+Dragon Ball GT: Final Bout | Final Bout | 1
+Dragon Ball Z: Burst Limit | Burst Limit | 1
+Dragon Ball: Raging Blast | Raging Blast | 2
+Dragon Ball Z: Raging Blast 2 | Raging Blast 2 | 1
+Dragon Ball Z: Ultimate Tenkaichi | Ultimate Tenkaichi | 1
+Dragon Ball Z: Infinite World | Infinite World | 1
+Dragon Ball Z: Shin Budokai | Shin Budokai | 1
+Dragon Ball Z: Tenkaichi Tag Team | Tenkaichi Tag Team | 1
+Dragon Ball Z: Supersonic Warriors | Supersonic Warriors | 1
+Dragon Ball Z: Extreme Butoden | Extreme Butoden | 1
+Dragon Ball Z: Taiketsu | Taiketsu | 1
+Super Dragon Ball Z | 1
+
+## fgt-0055 | easy | Name a fighting game character known for wearing a mask or helmet
+notes: Masked, hooded-face or helmeted in their default/iconic look.
+Scorpion | 14
+Sub-Zero | 12
+Smoke | 2
+Reptile | 3
+Noob Saibot | Noob | 2
+Rain | 1
+Ermac | 2
+Mileena | 5
+Kitana | 3
+Jade | 1
+Kabal | 3
+Sektor | 1
+Cyrax | 1
+Vega | Claw | 10
+El Fuerte | 3
+King | 6
+Armor King | 3
+Yoshimitsu | 5
+Kunimitsu | 1
+R. Mika | Rainbow Mika | 2
+Tizoc | 1
+Hakumen | 1
+Potemkin | 1
+Captain Falcon | 4
+Samus | 4
+Meta Knight | 4
+Sheik | 2
+Kage-Maru | 1
+Hanzo Hattori | 1
+Deathstroke | 2
+Batman | 4
+Bane | 2
+Spider-Man | 3
+Deadpool | 2
+Doctor Doom | 2
+Doctor Fate | 1
+
+## fgt-0056 | medium | Name a fighting game made by Midway or NetherRealm Studios
+notes: Fighting games developed or published by Midway or NetherRealm. "Mortal Kombat" alone = the 1992 original.
+Mortal Kombat (1992) | Mortal Kombat | 12
+Mortal Kombat II | MK2 | 7
+Mortal Kombat 3 | MK3 | 5
+Ultimate Mortal Kombat 3 | UMK3 | 4
+Mortal Kombat Trilogy | MK Trilogy | 3
+Mortal Kombat 4 | MK4 | 3
+Mortal Kombat Gold | MK Gold | 1
+Mortal Kombat: Deadly Alliance | Deadly Alliance | 3
+Mortal Kombat: Deception | Deception | 3
+Mortal Kombat: Armageddon | Armageddon | 3
+Mortal Kombat vs. DC Universe | MK vs DC | 2
+Mortal Kombat (2011) | MK9; Mortal Kombat 9 | 6
+Mortal Kombat X | MKX | 8
+Mortal Kombat XL | MKXL | 1
+Mortal Kombat 11 | MK11 | 9
+Mortal Kombat 1 | Mortal Kombat 1 (2023) | 7
+Injustice: Gods Among Us | Injustice | 8
+Injustice 2 | 6
+War Gods | 1
+
+## fgt-0057 | hard | Name a Final Smash from any Super Smash Bros. game
+notes: Final Smash names from Brawl, Smash 4 or Ultimate.
+Landmaster | 10
+Giga Bowser | 8
+Super Sonic | 8
+Omnislash | 6
+PK Starstorm | 5
+Triforce Slash | 6
+Critical Hit | 5
+Volt Tackle | 5
+Zero Laser | 4
+Beast Ganon | 4
+Super Pac-Man | 3
+Mega Legends | 2
+Blue Falcon | 3
+Wario-Man | 3
+Giga Mac | 3
+Dream Home | 1
+Great Aether | 2
+Galaxia Darkness | 1
+Psystrike | 1
+Aura Storm | 1
+Puff Up | 2
+Ultra Sword | 1
+Peach Blossom | 1
+Mario Finale | 3
+Konga Beat | 1
+Jungle Rush | 1
+Super Dragon | 1
+End of Day | 1
+Infernal Climax | 1
+Chain Attack | 1
+Shin Shoryuken | 1
+Shinku Hadoken | 1
+Light Arrow | 1
+Triforce of Wisdom | 1
+Grenade Launcher | 1
+Covering Fire | 1
+Palutena's Army | 1
+Lightning Chariot | 1
+Iceberg | 1
+Rocketbarrel Barrage | 1
+Team Star Fox | 1
+Ancient Bow and Arrow | 1
+All-Out Attack | 1
+Gigaslash | 1
+Triple Wolf | 1
+House of Boom | 1
+Supernova | 1
+Grand Cross | 1
+Killer Wail | 1
+Plasma Scream | 1
+Blast-O-Matic | 1
+Petey Piranha | 1
+ARMS Rush | 1
+Power Star | 1
+Black Hole Laser | 1
+Secret Ninja Attack | 1
+Max Malicious Moonsault | 1
+Torrential Roar | 1
+Pair Up | 1
+Negative Zone | 1
+Wii Fit | 1
+NES Zapper Posse | 1
+Shadow Mario Paint | 1
+
+## fgt-0058 | easy | Name a playable character in Tekken 7
+notes: Tekken 7 and Fated Retribution, including all DLC through Season 4 (2021).
+Jin Kazama | Jin | 14
+Kazuya Mishima | Kazuya | 14
+Heihachi Mishima | Heihachi | 10
+Akuma | 6
+Paul Phoenix | Paul | 5
+King | 5
+Nina Williams | Nina | 5
+Yoshimitsu | 4
+Bryan Fury | Bryan | 3
+Hwoarang | 3
+Ling Xiaoyu | Xiaoyu | 3
+Lars Alexandersson | Lars | 2
+Alisa Bosconovitch | Alisa | 2
+Asuka Kazama | Asuka | 2
+Lili | 2
+Steve Fox | Steve | 2
+Eddy Gordo | Eddy | 3
+Marshall Law | Law | 2
+Lee Chaolan | Lee | 1
+Lei Wulong | Lei | 1
+Jack-7 | Jack | 2
+Kuma | 1
+Panda | 1
+Leo Kliesen | Leo | 1
+Bob | 1
+Miguel | 1
+Claudio Serafino | Claudio | 1
+Josie Rizal | Josie | 1
+Katarina Alves | Katarina | 1
+Gigas | 1
+Shaheen | 1
+Lucky Chloe | 1
+Master Raven | 1
+Devil Jin | 2
+Kazumi Mishima | Kazumi | 1
+Sergei Dragunov | Dragunov | 1
+Feng Wei | Feng | 1
+Eliza | 1
+Geese Howard | Geese | 2
+Noctis | Noctis Lucis Caelum | 2
+Negan | 2
+Anna Williams | Anna | 1
+Armor King | 1
+Julia Chang | Julia | 1
+Craig Marduk | Marduk | 1
+Zafina | 1
+Leroy Smith | Leroy | 1
+Ganryu | 1
+Fahkumram | 1
+Kunimitsu | 1
+Lidia Sobieska | Lidia | 1
+
+## fgt-0059 | medium | Name a Capcom-side fighter from the Marvel vs. Capcom series
+notes: Capcom-side fighters from MvC1, MvC2, MvC3/UMvC3 and MvC: Infinite.
+Ryu | 16
+Ken | 4
+Chun-Li | 10
+Akuma | 4
+Zangief | 2
+Dhalsim | 1
+Guile | 2
+M. Bison | Bison | 2
+Cammy | 2
+Sakura | 2
+Dan | 1
+Charlie | Charlie Nash | 1
+Morrigan | Morrigan Aensland | 8
+Felicia | 3
+Hsien-Ko | 1
+Anakaris | 1
+B.B. Hood | 1
+Jill Valentine | Jill | 4
+Chris Redfield | Chris | 3
+Albert Wesker | Wesker | 4
+Nemesis | 3
+Dante | 7
+Vergil | 3
+Trish | 1
+Viewtiful Joe | 2
+Amaterasu | 3
+Phoenix Wright | 3
+Frank West | 2
+Mike Haggar | Haggar | 2
+Strider Hiryu | Strider; Hiryu | 3
+Arthur | 2
+Mega Man | Rockman | 6
+Roll | 1
+Zero | 2
+Mega Man X | 2
+Sigma | 1
+Tron Bonne | Tron | 2
+Servbot | Kobun | 1
+Captain Commando | 1
+Jin Saotome | 1
+Ruby Heart | 1
+Amingo | 1
+SonSon | 1
+Hayato | 1
+Nathan Spencer | Spencer | 1
+Firebrand | 1
+Jedah | 1
+Monster Hunter | 1
+C. Viper | 1
+
+## fgt-0060 | medium | Name a guest from another franchise in a Tekken or Soulcalibur game
+notes: Guest fighters from outside the series (Heihachi counts for Soulcalibur II). Original characters do not count.
+Akuma | 12
+Geese Howard | Geese | 6
+Noctis | Noctis Lucis Caelum | 8
+Negan | 8
+Clive Rosfield | Clive | 6
+Gon | 2
+Link | 12
+Heihachi Mishima | Heihachi | 5
+Spawn | 6
+Yoda | 6
+Darth Vader | Vader | 7
+The Apprentice | Starkiller | 3
+Kratos | 4
+Ezio Auditore | Ezio | 5
+Geralt of Rivia | Geralt | 6
+2B | 6
+Haohmaru | 2
+
+## fgt-0061 | easy | Name a playable character in Street Fighter V
+notes: Street Fighter V through Champion Edition, including all five seasons of DLC.
+Ryu | 16
+Ken | 12
+Chun-Li | 12
+Cammy | 6
+Birdie | 2
+Nash | Charlie Nash; Charlie | 3
+Vega | Claw | 3
+M. Bison | Bison | 6
+Dhalsim | 3
+Zangief | 5
+R. Mika | Rainbow Mika | 3
+Karin | 3
+Laura | 3
+Rashid | 3
+F.A.N.G | 2
+Necalli | 2
+Alex | 1
+Guile | 4
+Ibuki | 2
+Balrog | Boxer | 2
+Juri | 4
+Urien | 1
+Akuma | 5
+Kolin | 1
+Ed | 1
+Abigail | 1
+Menat | 1
+Zeku | 1
+Sakura | 3
+Blanka | 2
+Falke | 1
+Cody | 1
+G | 1
+Sagat | 2
+Kage | 1
+E. Honda | Honda | 2
+Lucia | 1
+Poison | 1
+Gill | 1
+Seth | 1
+Dan | 2
+Rose | 1
+Oro | 1
+Akira Kazama | Akira | 1
+Luke | 2
+Eleven | 1
+
+## fgt-0062 | hard | Name a playable character from Rival Schools or Project Justice
+notes: Rival Schools: United by Fate (1997) and Project Justice / Rival Schools 2 (2000).
+Batsu Ichimonji | Batsu | 18
+Hinata Wakaba | Hinata | 10
+Kyosuke Kagami | Kyosuke | 8
+Akira Kazama | Akira | 8
+Sakura Kasugano | Sakura | 6
+Hyo Imawano | Hyo | 4
+Edge | 3
+Gan Isurugi | Gan | 3
+Roy Bromwell | Roy | 3
+Tiffany Lords | Tiffany | 3
+Boman Delgado | Boman | 2
+Shoma Sawamura | Shoma | 2
+Natsu Ayuhara | Natsu | 2
+Roberto Miura | Roberto | 2
+Daigo Kazama | Daigo | 2
+Raizo Imawano | Raizo | 2
+Hideo Shimazu | Hideo | 2
+Kyoko Minazuki | Kyoko | 2
+Yurika Kirishima | Yurika | 1
+Momo Kashima | Momo | 1
+Nagare Namikawa | Nagare | 1
+Zaki | 1
+Ran Hibiki | Ran | 1
+Akari Ichijou | Akari | 1
+Kurow Kirishima | Kurow | 1
+Ai Ebihara | Ai | 1
+
+## fgt-0063 | medium | Name a fighting game character whose parent is also playable in their series
+notes: Child (biological) of another playable fighter from the same fighting series.
+Jin Kazama | Jin | 18
+Kazuya Mishima | Kazuya | 12
+Lars Alexandersson | Lars | 4
+Heihachi Mishima | Heihachi | 3
+Reina | 2
+Forest Law | 3
+Steve Fox | Steve | 3
+Cassie Cage | Cassie | 10
+Jacqui Briggs | Jacqui | 5
+Takeda Takahashi | Takeda | 3
+Kitana | 4
+Sin Kiske | Sin | 3
+Rock Howard | Rock | 4
+Kim Dong Hwan | 1
+Kim Jae Hoon | 1
+Ryo Sakazaki | Ryo | 3
+Yuri Sakazaki | Yuri | 2
+Kyo Kusanagi | Kyo | 2
+Pai Chan | Pai | 2
+Tina Armstrong | Tina | 2
+Patroklos | 2
+Pyrrha | 2
+
+## fgt-0064 | easy | Name a fighting game originally released in the 1990s
+notes: First release between 1990 and 1999 (arcade or home). Individual entries count separately.
+Street Fighter II | SF2 | 18
+Mortal Kombat | 12
+Mortal Kombat II | MK2 | 7
+Mortal Kombat 3 | MK3 | 5
+Mortal Kombat 4 | MK4 | 3
+Ultimate Mortal Kombat 3 | UMK3 | 2
+Tekken | 6
+Tekken 2 | 3
+Tekken 3 | 8
+Killer Instinct | 5
+Killer Instinct 2 | 1
+Virtua Fighter | 3
+Virtua Fighter 2 | 2
+Virtua Fighter 3 | 1
+Soul Edge | Soul Blade | 2
+Soulcalibur | 4
+Super Smash Bros. | Smash 64 | 6
+Darkstalkers | Vampire | 2
+X-Men: Children of the Atom | 1
+Marvel Super Heroes | 1
+X-Men vs. Street Fighter | 1
+Marvel vs. Capcom | MvC | 3
+Street Fighter Alpha | Street Fighter Zero | 3
+Street Fighter Alpha 2 | 1
+Street Fighter Alpha 3 | 2
+Street Fighter III | SF3; 3rd Strike | 3
+The King of Fighters '94 | KOF 94 | 1
+The King of Fighters '98 | KOF 98 | 2
+Fatal Fury | 2
+Samurai Shodown | 2
+Art of Fighting | 1
+Primal Rage | 2
+ClayFighter | 1
+Eternal Champions | 1
+Battle Arena Toshinden | Toshinden | 1
+Bloody Roar | 1
+Bushido Blade | 1
+Dead or Alive | 2
+Power Stone | 1
+Rival Schools | 1
+Tobal No. 1 | 1
+Ehrgeiz | 1
+Fighting Vipers | 1
+The Last Blade | 1
+World Heroes | 1
+Guilty Gear | 1
+Street Fighter EX | 1
+Pocket Fighter | 1
+Garou: Mark of the Wolves | Garou | 1
+Mortal Kombat Trilogy | 1
+War Gods | 1
+Weaponlord | 1
+
+## fgt-0065 | medium | Name a fighting game released on the Super Nintendo (SNES)
+notes: Official SNES / Super Famicom releases.
+Street Fighter II | SF2 | 18
+Street Fighter II Turbo | 4
+Super Street Fighter II | 3
+Street Fighter Alpha 2 | 2
+Mortal Kombat | 10
+Mortal Kombat II | MK2 | 8
+Mortal Kombat 3 | MK3 | 4
+Ultimate Mortal Kombat 3 | UMK3 | 2
+Killer Instinct | 10
+Fatal Fury | 2
+Fatal Fury 2 | 1
+Fatal Fury Special | 1
+Art of Fighting | 1
+Samurai Shodown | 1
+World Heroes | 1
+World Heroes 2 | 1
+ClayFighter | 3
+ClayFighter 2: Judgment Clay | ClayFighter 2 | 1
+Primal Rage | 2
+Weaponlord | 1
+Teenage Mutant Ninja Turtles: Tournament Fighters | Tournament Fighters | 2
+Justice League Task Force | 1
+Dragon Ball Z: Super Butoden | Super Butoden | 2
+Ranma ½: Hard Battle | Hard Battle | 1
+Fighter's History | 1
+Brutal: Paws of Fury | 1
+Shaq Fu | 2
+Rise of the Robots | 1
+Pit-Fighter | 1
+Power Rangers: The Fighting Edition | 1
+Yu Yu Hakusho Final | 1
+
+## fgt-0066 | hard | Name a fighting game published by Sega
+notes: Sega-published fighting games (arcade or home). Series entries count separately.
+Virtua Fighter | 16
+Virtua Fighter 2 | 6
+Virtua Fighter 3 | 4
+Virtua Fighter 4 | 4
+Virtua Fighter 5 | 5
+Virtua Fighter 5: Ultimate Showdown | 3
+Virtua Fighter Kids | 1
+Fighting Vipers | 4
+Fighting Vipers 2 | 1
+Last Bronx | 2
+Sonic the Fighters | 3
+Fighters Megamix | 2
+Eternal Champions | 5
+Golden Axe: The Duel | 1
+Dark Edge | 1
+Burning Rival | 1
+Dengeki Bunko: Fighting Climax | Fighting Climax | 1
+
+## fgt-0067 | easy | Name a villain or antagonist who is a playable fighter in Smash Ultimate
+notes: Fighters who are primarily antagonists in their home series. Koopalings count as one answer.
+Bowser | 20
+Ganondorf | Ganon | 16
+King Dedede | Dedede | 8
+Wario | 5
+Mewtwo | 5
+Ridley | 7
+King K. Rool | K. Rool | 6
+Bowser Jr. | 3
+Wolf | 3
+Dark Samus | 3
+Sephiroth | 8
+Kazuya | Kazuya Mishima | 3
+Meta Knight | 2
+Dark Pit | 2
+Piranha Plant | 2
+Koopalings | 1
+
+## fgt-0068 | medium | Name a studio or company that has developed a fighting game
+notes: Credited developer of at least one fighting game.
+Capcom | 18
+SNK | 8
+Namco | Bandai Namco | 10
+NetherRealm Studios | NetherRealm | 10
+Midway | 6
+Arc System Works | Arc Sys | 6
+Sega | AM2; Sega AM2 | 4
+Rare | 3
+Iron Galaxy | 2
+Team Ninja | Tecmo; Koei Tecmo | 3
+HAL Laboratory | HAL | 2
+Sora Ltd. | Sora | 2
+French-Bread | 1
+Examu | 1
+Lab Zero Games | Lab Zero | 1
+Hidden Variable Studios | 1
+Eighting | 1
+Dimps | 1
+Arika | 1
+Spike Chunsoft | Spike | 1
+CyberConnect2 | 1
+Tamsoft | 1
+Atari Games | 1
+Data East | 1
+ADK | 1
+Player First Games | 1
+Blue Mammoth Games | 1
+Riot Games | 1
+nWay | 1
+Mane6 | 1
+Eurocom | 1
+Taito | 1
+Konami | 1
+Treasure | 1
+Visual Concepts | 1
+Raizing | 1
+
+## fgt-0069 | medium | Name a playable character in Mortal Kombat X
+notes: Mortal Kombat X / XL, base roster plus all DLC.
+Scorpion | 16
+Sub-Zero | 14
+Raiden | 6
+Liu Kang | 5
+Kung Lao | 4
+Johnny Cage | 5
+Sonya Blade | Sonya | 4
+Cassie Cage | Cassie | 7
+Jacqui Briggs | Jacqui | 3
+Takeda | Takeda Takahashi | 2
+Kung Jin | 2
+D'Vorah | 3
+Kotal Kahn | Kotal | 4
+Erron Black | 3
+Ferra/Torr | Ferra; Torr | 2
+Kano | 2
+Kitana | 3
+Mileena | 3
+Jax | Jax Briggs | 2
+Quan Chi | 3
+Shinnok | 2
+Ermac | 2
+Reptile | 2
+Kenshi | 2
+Goro | 2
+Tanya | 1
+Tremor | 1
+Jason Voorhees | Jason | 4
+Predator | 4
+Triborg | 1
+Bo' Rai Cho | 1
+Leatherface | 3
+Alien | Xenomorph | 3
+
+## fgt-0070 | easy | Name a famous fighting game announcer call or catchphrase
+notes: Iconic voice lines/announcer calls from fighting games (MK, SF, KI, Smash, GG, etc.).
+Finish Him | 20
+Finish Her | 4
+Fatality | 12
+Flawless Victory | 8
+Get Over Here | 12
+Toasty | 6
+Test Your Might | 3
+Excellent | 1
+Outstanding | 1
+Brutality | 2
+Animality | 1
+Babality | 1
+Friendship | 1
+Here Comes a New Challenger | 6
+Combo Breaker | C-C-C-Combo Breaker | 4
+Ultra Combo | 2
+King Combo | 1
+Killer Combo | 1
+K.O. | 4
+Perfect | 2
+Round 1, Fight | Round One Fight | 4
+Choose Your Destiny | 2
+Hadoken | Hadouken | 8
+Shoryuken | 4
+Yoga Fire | 2
+Sonic Boom | 2
+Heaven or Hell | Heaven or Hell, Let's Rock | 2
+Game! | 1
+You Win | 1
+It's Official, You Suck | 1
+Don't Make Me Laugh | 1
+You Weak, Pathetic Fool | 1
+
+## fgt-0071 | hard | Name a playable character in Granblue Fantasy Versus or Versus: Rising
+notes: GBVS (2020) and GBVS: Rising (2023), including DLC released through 2024.
+Gran | 16
+Djeeta | 10
+Katalina | 8
+Charlotta | 6
+Lancelot | 6
+Ferry | 6
+Lowain | 4
+Ladiva | 4
+Percival | 5
+Metera | 3
+Zeta | 4
+Vaseraga | 3
+Beelzebub | 4
+Narmaya | 4
+Soriz | 2
+Zooey | 3
+Belial | 3
+Cagliostro | 3
+Yuel | 2
+Anre | 2
+Eustace | 2
+Seox | 2
+Vira | 2
+Anila | 2
+Siegfried | 2
+Grimnir | 2
+Nier | 2
+Lucilius | 2
+Beatrix | 2
+Vikala | 2
+Sandalphon | 2
+Galleon | 1
+
+## fgt-0072 | medium | Name a playable character in Soulcalibur II
+notes: Any version of Soulcalibur II (2002), including platform-exclusive guests.
+Mitsurugi | 12
+Nightmare | 10
+Ivy | 9
+Taki | 7
+Voldo | 7
+Sophitia | 6
+Kilik | 6
+Xianghua | 5
+Maxi | 4
+Astaroth | 5
+Cervantes | 4
+Yoshimitsu | 3
+Raphael | 3
+Talim | 3
+Cassandra | 3
+Yunsung | Yun-seong | 2
+Seong Mi-na | Mi-na | 2
+Necrid | 3
+Charade | 1
+Inferno | 1
+Lizardman | 2
+Berserker | 1
+Assassin | 1
+Siegfried | 3
+Link | 12
+Heihachi | Heihachi Mishima | 6
+Spawn | 7
+
+## fgt-0073 | easy | Name a female Street Fighter character
+notes: Playable women from any mainline Street Fighter game (SF1 through SF6 DLC through 2025).
+Chun-Li | 24
+Cammy | Cammy White | 14
+Sakura | Sakura Kasugano | 8
+Juri | Juri Han | 6
+Karin | Karin Kanzuki | 3
+Rose | 2
+Ibuki | 2
+Elena | 2
+Makoto | 2
+Menat | 1
+Laura | Laura Matsuda | 2
+Kolin | 1
+R. Mika | Rainbow Mika | 3
+Poison | 2
+Decapre | 1
+Lily | 2
+Kimberly | 2
+Manon | 2
+Marisa | 2
+A.K.I. | 1
+C. Viper | Crimson Viper | 2
+Falke | 1
+Juni | 1
+Juli | 1
+Ingrid | 1
+Maki | 1
+Lucia | 1
+Mai Shiranui | Mai | 2
+
+## fgt-0074 | medium | Name a playable character in Tekken 8 (base roster or Season 1 DLC)
+notes: The 32 launch fighters plus Season 1 DLC (Eddy, Lidia, Heihachi, Clive).
+Jin Kazama | Jin | 16
+Kazuya Mishima | Kazuya | 14
+Jun Kazama | Jun | 6
+Paul Phoenix | Paul | 4
+King | 4
+Jack-8 | Jack | 2
+Marshall Law | Law | 2
+Nina Williams | Nina | 4
+Lars Alexandersson | Lars | 2
+Leroy Smith | Leroy | 1
+Ling Xiaoyu | Xiaoyu | 2
+Asuka Kazama | Asuka | 2
+Lili | 2
+Hwoarang | 3
+Bryan Fury | Bryan | 2
+Claudio Serafino | Claudio | 1
+Azucena | 3
+Raven | 1
+Steve Fox | Steve | 1
+Kuma | 1
+Panda | 1
+Zafina | 1
+Leo Kliesen | Leo | 1
+Shaheen | 1
+Sergei Dragunov | Dragunov | 1
+Feng Wei | Feng | 1
+Yoshimitsu | 3
+Devil Jin | 2
+Victor Chevalier | Victor | 2
+Reina | 3
+Alisa Bosconovitch | Alisa | 1
+Lee Chaolan | Lee | 1
+Eddy Gordo | Eddy | 3
+Lidia Sobieska | Lidia | 1
+Heihachi Mishima | Heihachi | 4
+Clive Rosfield | Clive | 2
+
+## fgt-0075 | hard | Name a playable character in Marvel vs. Capcom 2
+notes: The full 56-character roster of MvC2 (2000).
+Wolverine | 14
+Spider-Man | 8
+Captain America | 6
+Hulk | 5
+Iron Man | 6
+War Machine | 2
+Venom | 3
+Cyclops | 4
+Storm | 5
+Rogue | 3
+Gambit | 3
+Psylocke | 2
+Magneto | 6
+Juggernaut | 2
+Sentinel | 5
+Colossus | 1
+Iceman | 1
+Omega Red | 1
+Silver Samurai | 1
+Spiral | 1
+Cable | 4
+Marrow | 1
+Sabretooth | 1
+Thanos | 1
+Doctor Doom | Dr. Doom | 2
+Shuma-Gorath | 1
+Blackheart | 1
+Ryu | 8
+Ken | 3
+Chun-Li | 3
+Akuma | 2
+Guile | 1
+Zangief | 1
+Dhalsim | 1
+M. Bison | Bison | 1
+Cammy | 1
+Sakura | 1
+Dan | 1
+Charlie | Charlie Nash | 1
+Morrigan | 3
+Felicia | 1
+Anakaris | 1
+Hsien-Ko | 1
+B.B. Hood | 1
+Jill Valentine | Jill | 1
+Strider Hiryu | Strider | 2
+Captain Commando | 1
+Mega Man | 2
+Roll | 1
+Tron Bonne | Tron | 1
+Servbot | 1
+Jin Saotome | 1
+Hayato | 1
+Ruby Heart | 1
+Amingo | 1
+SonSon | 1
+
+## fgt-0076 | easy | Name a Tekken 3 fighter (hidden characters included)
+notes: Arcade and PlayStation versions of Tekken 3 (1997), including hidden characters.
+Jin Kazama | Jin | 14
+Eddy Gordo | Eddy | 12
+Paul Phoenix | Paul | 8
+Hwoarang | 7
+Ling Xiaoyu | Xiaoyu | 7
+Yoshimitsu | 7
+Nina Williams | Nina | 6
+King | 5
+Heihachi Mishima | Heihachi | 6
+Forest Law | Law | 4
+Lei Wulong | Lei | 4
+Bryan Fury | Bryan | 4
+Julia Chang | Julia | 3
+Gun Jack | Jack | 2
+Kuma | 2
+Panda | 1
+Mokujin | 2
+Ogre | 3
+True Ogre | 2
+Gon | 2
+Dr. Bosconovitch | Doctor B | 1
+Tiger Jackson | Tiger | 1
+Anna Williams | Anna | 1
+
+## fgt-0077 | medium | Name a platform fighter (Smash-style fighting game)
+notes: Commercial platform fighters where you knock opponents off a stage. Fan games/mods do not count.
+Super Smash Bros. | Smash Bros; Smash | 20
+Brawlhalla | 12
+MultiVersus | 10
+Rivals of Aether | 6
+Rivals of Aether II | Rivals 2 | 2
+Nickelodeon All-Star Brawl | 4
+Nickelodeon All-Star Brawl 2 | 1
+PlayStation All-Stars Battle Royale | PlayStation All-Stars | 6
+Slap City | 1
+Brawlout | 1
+Icons: Combat Arena | 1
+Teenage Mutant Ninja Turtles: Smash-Up | TMNT Smash-Up | 1
+Digimon Rumble Arena | 1
+Cartoon Network: Punch Time Explosion | Punch Time Explosion | 1
+Fraymakers | 1
+Jump Super Stars | 1
+
+## fgt-0078 | hard | Name a Tekken character who debuted in Tekken 4, 5 or 6
+notes: First appearance in Tekken 4, Tekken 5 (incl. Dark Resurrection) or Tekken 6 (incl. Bloodline Rebellion).
+Christie Monteiro | Christie | 10
+Craig Marduk | Marduk | 6
+Steve Fox | Steve | 10
+Combot | 2
+Asuka Kazama | Asuka | 9
+Feng Wei | Feng | 4
+Raven | 6
+Jinpachi Mishima | Jinpachi | 4
+Devil Jin | 8
+Roger Jr. | 1
+Lili | 8
+Sergei Dragunov | Dragunov | 6
+Bob | 5
+Leo Kliesen | Leo | 4
+Miguel Caballero Rojo | Miguel | 3
+Zafina | 3
+Lars Alexandersson | Lars | 6
+Alisa Bosconovitch | Alisa | 6
+Azazel | 3
+
+## fgt-0079 | easy | Name a fighter from the 2011 Mortal Kombat reboot (MK9)
+notes: Mortal Kombat (2011) / Komplete Edition playable roster including DLC; boss-only characters (Goro, Kintaro, Shao Kahn) excluded.
+Scorpion | 18
+Sub-Zero | 16
+Liu Kang | 6
+Kung Lao | 5
+Johnny Cage | 6
+Sonya Blade | Sonya | 4
+Jax | Jax Briggs | 3
+Raiden | 6
+Kano | 3
+Kitana | 5
+Mileena | 4
+Jade | 2
+Reptile | 3
+Baraka | 2
+Shang Tsung | 2
+Sindel | 2
+Sheeva | 1
+Kabal | 1
+Stryker | Kurtis Stryker | 1
+Nightwolf | 1
+Sektor | 1
+Cyrax | 2
+Smoke | 2
+Ermac | 2
+Noob Saibot | Noob | 2
+Quan Chi | 2
+Cyber Sub-Zero | 2
+Kratos | 4
+Skarlet | 2
+Kenshi | 2
+Rain | 1
+Freddy Krueger | Freddy | 4
+
+## fgt-0080 | medium | Name a fighter in the original 2008 release of Street Fighter IV
+notes: Vanilla Street Fighter IV console roster (25 fighters). Super/Arcade/Ultra additions do not count.
+Ryu | 16
+Ken | 12
+Chun-Li | 10
+Guile | 5
+Blanka | 3
+E. Honda | Honda | 2
+Zangief | 4
+Dhalsim | 3
+Balrog | Boxer | 2
+Vega | Claw | 2
+Sagat | 4
+M. Bison | Bison | 5
+Abel | 3
+C. Viper | Crimson Viper | 4
+El Fuerte | 2
+Rufus | 3
+Seth | 3
+Akuma | Gouki | 5
+Gouken | 3
+Cammy | 3
+Fei Long | 1
+Sakura | 2
+Rose | 1
+Dan | 2
+Gen | 1
+
+## fgt-0081 | medium | Name a fighting game built around tag-team battles
+notes: Games whose core mode has teams of 2+ fighters swapping in and out during a match (not KOF-style elimination).
+Marvel vs. Capcom 2 | MvC2 | 14
+Marvel vs. Capcom 3 | MvC3; UMvC3 | 12
+Marvel vs. Capcom | MvC | 8
+Marvel vs. Capcom: Infinite | MvC Infinite | 4
+X-Men vs. Street Fighter | XvSF | 2
+Marvel Super Heroes vs. Street Fighter | MSHvSF | 1
+Tatsunoko vs. Capcom | TvC | 3
+Tekken Tag Tournament | TTT | 8
+Tekken Tag Tournament 2 | TTT2 | 6
+Dragon Ball FighterZ | DBFZ | 12
+BlazBlue: Cross Tag Battle | BBTAG | 4
+Street Fighter X Tekken | SFxT | 4
+Skullgirls | 3
+Power Rangers: Battle for the Grid | 1
+Jump Force | 1
+The King of Fighters 2003 | KOF 2003 | 1
+2XKO | 3
+
+## fgt-0082 | hard | Name a playable character from any Art of Fighting game
+notes: Art of Fighting 1–3 (1992–1996), including bosses.
+Ryo Sakazaki | Ryo | 20
+Robert Garcia | Robert | 14
+Takuma Sakazaki | Takuma; Mr. Karate | 8
+Yuri Sakazaki | Yuri | 8
+King | 6
+Lee Pai Long | 2
+Jack Turner | 2
+John Crawley | 2
+Mickey Rogers | 2
+Ryuhaku Todoh | Todoh | 3
+Mr. Big | 3
+Geese Howard | Geese | 4
+Eiji Kisaragi | Eiji | 2
+Temjin | 1
+Kasumi Todoh | Kasumi | 2
+Karman Cole | 1
+Wyler | 1
+Jin Fu-Ha | 1
+Rody Birts | 1
+Lenny Creston | 1
+Sinclair | 1
+
+## fgt-0083 | easy | Name a fighting game in which Ryu is playable
+notes: Any fighting game with Ryu (Street Fighter) on the roster. Series entries count separately.
+Street Fighter II | SF2 | 16
+Street Fighter | Street Fighter 1 | 3
+Street Fighter Alpha | 3
+Street Fighter III | SF3; 3rd Strike | 3
+Street Fighter IV | SF4 | 6
+Street Fighter V | SFV | 6
+Street Fighter 6 | SF6 | 8
+Street Fighter EX | 1
+Super Smash Bros. Ultimate | Smash Ultimate | 12
+Super Smash Bros. for Nintendo 3DS and Wii U | Smash 4 | 3
+Marvel vs. Capcom | MvC | 5
+Marvel vs. Capcom 2 | MvC2 | 4
+Marvel vs. Capcom 3 | MvC3; UMvC3 | 4
+Marvel vs. Capcom: Infinite | MvC Infinite | 2
+X-Men vs. Street Fighter | 1
+Marvel Super Heroes vs. Street Fighter | 1
+Capcom vs. SNK | 2
+Capcom vs. SNK 2 | CvS2 | 2
+SNK vs. Capcom: SVC Chaos | SVC Chaos | 1
+Capcom Fighting Evolution | 1
+Tatsunoko vs. Capcom | 2
+Street Fighter X Tekken | SFxT | 4
+Pocket Fighter | Super Gem Fighter | 1
+Power Rangers: Battle for the Grid | 1
+
+## fgt-0084 | medium | Name a country that a Street Fighter fighter is from
+notes: Real-world home countries of playable mainline Street Fighter characters (Hong Kong accepted).
+Japan | 20
+United States | USA; America | 16
+China | 10
+Brazil | 6
+India | 6
+Russia | Soviet Union; USSR | 7
+Thailand | 4
+Spain | 3
+Mexico | 3
+United Kingdom | UK; England; Britain | 5
+Jamaica | 2
+Hong Kong | 2
+Italy | 2
+France | 2
+Germany | 1
+Turkey | 1
+Kenya | 1
+Egypt | 1
+South Korea | Korea | 2
+
+## fgt-0085 | hard | Name a playable character from Under Night In-Birth
+notes: Any Under Night In-Birth release through Under Night In-Birth II Sys:Celes (2024).
+Hyde | Hyde Kido | 18
+Linne | 12
+Waldstein | 6
+Carmine | 5
+Orie | 6
+Gordeau | 5
+Merkava | 4
+Vatista | 5
+Seth | 4
+Yuzuriha | 5
+Hilda | 4
+Chaos | 3
+Nanase | 3
+Byakuya | 3
+Phonon | 3
+Mika | 3
+Wagner | 2
+Enkidu | 2
+Akatsuki | 3
+Eltnum | 2
+Londrekia | 2
+
+## fgt-0086 | easy | Name a franchise that has a fighter in Super Smash Bros. Ultimate
+notes: Home series of any Ultimate fighter (base or DLC).
+Super Mario | Mario | 20
+The Legend of Zelda | Zelda | 12
+Pokémon | 14
+Donkey Kong | 6
+Metroid | 6
+Kirby | 6
+Star Fox | 4
+Yoshi | 2
+Fire Emblem | 5
+EarthBound | Mother | 2
+F-Zero | 2
+Ice Climber | 1
+Kid Icarus | 2
+Wario | WarioWare | 1
+Pikmin | 1
+Animal Crossing | 2
+Wii Fit | 1
+Punch-Out!! | 1
+Xenoblade Chronicles | Xenoblade | 1
+Duck Hunt | 1
+Splatoon | 2
+ARMS | 1
+Game & Watch | 1
+Sonic the Hedgehog | Sonic | 6
+Mega Man | Rockman | 3
+Pac-Man | 3
+Street Fighter | 4
+Final Fantasy | 4
+Bayonetta | 1
+Metal Gear | Metal Gear Solid | 2
+Castlevania | 1
+Persona | 2
+Dragon Quest | 1
+Banjo-Kazooie | 2
+Fatal Fury | 1
+Minecraft | 4
+Tekken | 2
+Kingdom Hearts | 3
+
+## fgt-0087 | medium | Name a fighter who made their Smash series debut in Ultimate
+notes: Newcomers in Super Smash Bros. Ultimate (base roster and DLC), echo fighters included.
+Inkling | 14
+Ridley | 10
+Simon | Simon Belmont | 6
+Richter | Richter Belmont | 3
+King K. Rool | K. Rool | 8
+Isabelle | 6
+Incineroar | 5
+Daisy | 4
+Chrom | 3
+Dark Samus | 3
+Ken | 4
+Piranha Plant | 4
+Joker | 5
+Hero | 3
+Banjo & Kazooie | Banjo | 5
+Terry | Terry Bogard | 3
+Byleth | 2
+Min Min | 2
+Steve | 6
+Sephiroth | 4
+Pyra | 2
+Mythra | 2
+Kazuya | 3
+Sora | 6
+
+## fgt-0088 | medium | Name a game mode from any Super Smash Bros. game
+notes: Named single-player or multiplayer modes from Smash 64 through Ultimate.
+Classic Mode | Classic | 16
+All-Star Mode | All-Star | 6
+Adventure Mode | 4
+The Subspace Emissary | 10
+World of Light | 10
+Home-Run Contest | 6
+Break the Targets | Target Smash; Target Test | 6
+Board the Platforms | 2
+Race to the Finish | 1
+Multi-Man Smash | 3
+Event Match | Events | 4
+Spirit Board | 2
+Smash Run | 2
+Smash Tour | 2
+Squad Strike | 2
+Smashdown | 1
+Training Mode | Training | 3
+Stamina | Stamina Mode | 2
+Coin Battle | Coin Mode | 2
+Special Smash | Custom Smash | 2
+Tourney | Tournament | 2
+Century Smash | 1
+Cruel Smash | 1
+Endless Smash | 1
+Trophy Rush | 1
+Battle Arenas | 1
+Stage Builder | 1
+
+## fgt-0089 | hard | Name a playable character from any Melty Blood game
+notes: Melty Blood (2002) through Melty Blood: Type Lumina, including DLC. Alternate versions count as their own answer.
+Shiki Tohno | Shiki | 16
+Arcueid Brunestud | Arcueid | 14
+Ciel | 8
+Akiha Tohno | Akiha | 8
+Hisui | 5
+Kohaku | 5
+Sion Eltnam Atlasia | Sion | 5
+Satsuki Yumizuka | Satsuki | 3
+Nrvnqsr Chaos | Nero Chaos; Chaos | 2
+Michael Roa Valdamjong | Roa | 2
+Len | 3
+White Len | 1
+Riesbyfe Stridberg | Riesbyfe | 1
+Aoko Aozaki | Aoko | 2
+Mech-Hisui | 1
+Neco-Arc | 4
+Neco-Arc Chaos | 1
+Kouma Kishima | Kouma | 1
+Miyako Arima | Miyako | 1
+Red Arcueid | 1
+Shiki Nanaya | Nanaya | 1
+Shiki Ryougi | Ryougi | 1
+Noel | 1
+Vlov | 1
+
+## fgt-0090 | easy | Name a female Mortal Kombat character
+notes: Playable women from any Mortal Kombat fighting game through 2025 (guests excluded).
+Kitana | 18
+Sonya Blade | Sonya | 16
+Mileena | 14
+Jade | 8
+Sindel | 5
+Sheeva | 3
+Frost | 3
+Tanya | 2
+Li Mei | 2
+Cassie Cage | Cassie | 6
+Jacqui Briggs | Jacqui | 3
+Skarlet | 3
+D'Vorah | 2
+Cetrion | 2
+Nitara | 1
+Ashrah | 1
+Kira | 1
+Khameleon | 1
+Ferra | 1
+
+## fgt-0091 | medium | Name a game in the Tekken series
+notes: Tekken-branded games (mainline, Tag, spin-offs and updated editions with distinct names).
+Tekken | Tekken 1 | 10
+Tekken 2 | 6
+Tekken 3 | 12
+Tekken 4 | 4
+Tekken 5 | 5
+Tekken 6 | 4
+Tekken 7 | 10
+Tekken 8 | 10
+Tekken Tag Tournament | TTT | 6
+Tekken Tag Tournament 2 | TTT2 | 4
+Tekken 5: Dark Resurrection | Dark Resurrection | 2
+Tekken 6: Bloodline Rebellion | Bloodline Rebellion | 1
+Tekken Revolution | 1
+Tekken Advance | 1
+Tekken Card Challenge | 1
+Tekken 3D: Prime Edition | Prime Edition | 1
+Tekken Mobile | 1
+Death by Degrees | 1
+Tekken Hybrid | 1
+Tekken 7: Fated Retribution | Fated Retribution | 1
+
+## fgt-0092 | hard | Name a stage commonly legal in competitive Super Smash Bros.
+notes: Starter or counterpick stages in widely used tournament rulesets for Melee, Brawl, Smash 4 or Ultimate.
+Final Destination | FD | 16
+Battlefield | BF | 16
+Smashville | 10
+Town and City | 6
+Pokémon Stadium | 8
+Pokémon Stadium 2 | PS2 | 5
+Yoshi's Story | 6
+Fountain of Dreams | FoD | 5
+Dream Land | 6
+Kalos Pokémon League | Kalos | 3
+Lylat Cruise | Lylat | 4
+Small Battlefield | 3
+Hollow Bastion | 2
+Northern Cave | 1
+Yoshi's Island | 2
+Delfino Plaza | 2
+Halberd | 2
+Castle Siege | 2
+Frigate Orpheon | 2
+Rainbow Cruise | 1
+Kongo Jungle | 1
+Brinstar | 1
+Duck Hunt | 1
+Corneria | 1
+
+## fgt-0093 | medium | Name a fighting game character who is royalty (king, queen, prince, princess, etc.)
+notes: Holds a royal or imperial title in canon (emperor/empress counts). Smash fighters count.
+Kitana | 12
+Shao Kahn | 10
+Sindel | 6
+Kotal Kahn | 3
+Mileena | 3
+Peach | Princess Peach | 14
+Daisy | Princess Daisy | 4
+Zelda | Princess Zelda | 10
+King Dedede | Dedede | 6
+King K. Rool | K. Rool | 4
+Bowser | 6
+Ganondorf | 2
+Marth | 4
+Chrom | 2
+Lucina | 2
+Corrin | 1
+Parasoul | 1
+Anakaris | 1
+
+## fgt-0094 | easy | Name a game in the Mortal Kombat series
+notes: Any Mortal Kombat-branded game, fighting or spin-off. "Mortal Kombat" alone = the 1992 original.
+Mortal Kombat (1992) | Mortal Kombat | 14
+Mortal Kombat II | MK2 | 10
+Mortal Kombat 3 | MK3 | 8
+Ultimate Mortal Kombat 3 | UMK3 | 5
+Mortal Kombat Trilogy | MK Trilogy | 3
+Mortal Kombat 4 | MK4 | 5
+Mortal Kombat Gold | 1
+Mortal Kombat Mythologies: Sub-Zero | Mythologies | 2
+Mortal Kombat: Special Forces | Special Forces | 1
+Mortal Kombat: Deadly Alliance | Deadly Alliance | 4
+Mortal Kombat: Deception | Deception | 4
+Mortal Kombat: Shaolin Monks | Shaolin Monks | 4
+Mortal Kombat: Armageddon | Armageddon | 4
+Mortal Kombat: Unchained | Unchained | 1
+Mortal Kombat: Tournament Edition | Tournament Edition | 1
+Mortal Kombat vs. DC Universe | MK vs DC | 4
+Mortal Kombat (2011) | MK9; Mortal Kombat 9 | 7
+Mortal Kombat X | MKX | 9
+Mortal Kombat XL | MKXL | 1
+Mortal Kombat 11 | MK11 | 10
+Mortal Kombat 1 | Mortal Kombat 1 (2023) | 8
+Mortal Kombat Mobile | 1
+Mortal Kombat: Onslaught | Onslaught | 1
+Mortal Kombat: Legacy Kollection | Legacy Kollection | 1
+Mortal Kombat Arcade Kollection | Arcade Kollection | 1
+
+## fgt-0095 | medium | Name a playable character in Street Fighter X Tekken
+notes: All versions of SFxT (2012), including DLC and console-exclusive guests.
+Ryu | 14
+Ken | 8
+Chun-Li | 8
+Kazuya Mishima | Kazuya | 10
+Nina Williams | Nina | 5
+Guile | 3
+Abel | 1
+Cammy | 3
+Dhalsim | 1
+M. Bison | Bison | 3
+Akuma | 3
+Sagat | 2
+Zangief | 2
+Rufus | 1
+Juri | 2
+Rolento | 1
+Hugo | 1
+Poison | 1
+Ibuki | 1
+Balrog | 1
+Vega | 1
+Dudley | 1
+Guy | 1
+Cody | 1
+Sakura | 1
+Blanka | 1
+Elena | 1
+King | 3
+Craig Marduk | Marduk | 1
+Hwoarang | 2
+Julia Chang | Julia | 1
+Steve Fox | Steve | 1
+Yoshimitsu | 2
+Raven | 1
+Heihachi Mishima | Heihachi | 3
+Kuma | 1
+Asuka Kazama | Asuka | 1
+Lili | 1
+Bob | 1
+Paul Phoenix | Paul | 2
+Marshall Law | Law | 1
+Ogre | 1
+Jin Kazama | Jin | 3
+Ling Xiaoyu | Xiaoyu | 1
+Christie Monteiro | Christie | 1
+Lars Alexandersson | Lars | 1
+Alisa Bosconovitch | Alisa | 1
+Jack-X | Jack | 1
+Bryan Fury | Bryan | 1
+Lei Wulong | Lei | 1
+Mega Man | 2
+Pac-Man | 2
+Cole MacGrath | Cole | 1
+Toro | 1
+Kuro | 1
+
+## fgt-0096 | hard | Name an advanced technique from competitive Super Smash Bros. Melee
+notes: Named tech/movement options used in competitive Melee.
+Wavedash | Wavedashing | 18
+L-cancel | L-canceling | 12
+Dash dance | 6
+Shine | 5
+Waveshine | 4
+Multishine | 2
+SHFFL | 4
+Short hop | 3
+Fast fall | 3
+Moonwalk | 2
+Wavelanding | Waveland | 2
+Directional influence | DI | 4
+Smash DI | SDI | 2
+Crouch cancel | 2
+Chain grab | 2
+Edgeguard | Edgeguarding | 2
+Ledge dash | 1
+Ledge hog | Edgehog | 1
+Shield drop | 1
+Wobbling | 2
+Desync | 1
+Tech chase | 1
+Pivot | 1
+Jab reset | 1
+Amsah tech | 1
+Pillar | Pillaring | 1
+Dash back | 1
+
+## fgt-0097 | medium | Name a 3D fighting game (with full 3D movement or sidestep)
+notes: Fighting games where characters can move in 3D space (sidestep/8-way run). Series names count.
+Tekken | 20
+Soulcalibur | 12
+Virtua Fighter | 8
+Dead or Alive | DOA | 8
+Bloody Roar | 3
+Battle Arena Toshinden | Toshinden | 3
+Tobal No. 1 | Tobal | 1
+Ehrgeiz | 1
+Fighting Vipers | 2
+Bushido Blade | 2
+Last Bronx | 1
+Star Gladiator | 1
+Mortal Kombat 4 | MK4 | 2
+Mortal Kombat: Deadly Alliance | Deadly Alliance | 2
+Mortal Kombat: Deception | Deception | 1
+Mortal Kombat: Armageddon | Armageddon | 1
+Power Stone | 2
+Soul Edge | Soul Blade | 2
+Def Jam: Fight for NY | Fight for NY | 2
+Rumble Roses | 1
+Dragon Ball Z: Budokai Tenkaichi | Budokai Tenkaichi | 2
+Naruto: Ultimate Ninja Storm | Ultimate Ninja Storm | 1
+Kakuto Chojin | 1
+Fighters Megamix | 1
+
+## fgt-0098 | easy | Name a fighting game character who is a vampire, werewolf, zombie or demon
+notes: Canonically one of these creature types (succubi and hellspawn count as demons).
+Morrigan Aensland | Morrigan | 16
+Demitri Maximoff | Demitri | 10
+Lilith | 3
+Jedah Dohma | Jedah | 2
+Lord Raptor | Zabel | 2
+Hsien-Ko | Lei-Lei | 2
+Jon Talbain | Talbain | 4
+Nitara | 4
+Rachel Alucard | Rachel | 3
+Valkenhayn | 1
+Sabrewulf | 6
+Devil Jin | 8
+Devil Kazuya | Devil | 4
+Spawn | 5
+Scorpion | 6
+Blackheart | 1
+Slayer | 2
+Yugo | 1
+
+## fgt-0099 | medium | Name a fighting game character who is elderly
+notes: Playable characters canonically old (roughly 60+) or depicted as an old master.
+Gen | 8
+Gouken | 6
+Oro | 6
+Chin Gentsai | Chin | 6
+Tung Fu Rue | 4
+Wang Jinrei | Wang | 6
+Jinpachi Mishima | Jinpachi | 4
+Heihachi Mishima | Heihachi | 14
+Gen Fu | 4
+Bo' Rai Cho | 6
+Dr. Bosconovitch | Doctor B | 3
+Shun Di | 4
+Edge Master | 2
+Slayer | 2
+Valkenhayn | 2
+Zeku | 2
+JP | 3
+Master Roshi | Roshi | 6
+Shang Tsung | 3
+
+## fgt-0100 | hard | Name a playable character from any Bloody Roar game
+notes: Bloody Roar 1–4 (including Primal Fury / Extreme).
+Yugo | Yugo Ogami | 18
+Alice | Alice Tsukagami | 12
+Long | Long Shin | 8
+Uriko | Uriko Nonomura | 8
+Bakuryu | 5
+Gado | 5
+Mitsuko | 3
+Shina | 4
+Busuzima | 4
+Jenny | 3
+Stun | 3
+Shenlong | 3
+Uranus | 2
+Xion | 3
+Kohryu | 2
+Ganesha | 2
+Cronos | 2
+Nagi | 2
+Reiji | 1
+Ryoho | 1

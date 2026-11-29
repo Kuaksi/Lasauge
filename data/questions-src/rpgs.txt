@@ -1,0 +1,4498 @@
+## rpg-0001 | easy | Name a Final Fantasy game
+notes: Any game with "Final Fantasy" in its title, mainline or spin-off, released before 2026. Films do not count.
+Final Fantasy VII | FF7 | 22
+Final Fantasy X | FFX | 12
+Final Fantasy VI | FF6 | 6
+Final Fantasy XV | FF15 | 6
+Final Fantasy XVI | FF16 | 5
+Final Fantasy IX | FF9 | 5
+Final Fantasy VIII | FF8 | 5
+Final Fantasy XIV | FF14 | 5
+Final Fantasy XII | FF12 | 4
+Final Fantasy | Final Fantasy I; FF1 | 4
+Final Fantasy XIII | FF13 | 4
+Final Fantasy IV | FF4 | 4
+Final Fantasy Tactics | FFT | 3
+Final Fantasy VII Remake | FF7 Remake; FF7R | 3
+Final Fantasy VII Rebirth | FF7 Rebirth | 2
+Final Fantasy V | FF5 | 2
+Final Fantasy II | FF2 | 1
+Final Fantasy III | FF3 | 1
+Final Fantasy XI | FF11 | 2
+Final Fantasy X-2 | FFX-2 | 2
+Final Fantasy XIII-2 | FF13-2 | 1
+Lightning Returns: Final Fantasy XIII | Lightning Returns | 1
+Crisis Core: Final Fantasy VII | Crisis Core | 2
+Dirge of Cerberus: Final Fantasy VII | Dirge of Cerberus | 1
+Final Fantasy Type-0 | Type-0 | 1
+Final Fantasy Tactics Advance | FFTA | 1
+Final Fantasy Tactics A2: Grimoire of the Rift | Tactics A2 | 1
+Final Fantasy XII: Revenant Wings | Revenant Wings | 1
+Final Fantasy Crystal Chronicles | Crystal Chronicles | 1
+Final Fantasy Mystic Quest | Mystic Quest | 1
+Dissidia Final Fantasy | Dissidia | 1
+Dissidia 012 Final Fantasy | Dissidia 012; Duodecim | 1
+Theatrhythm Final Fantasy | Theatrhythm | 1
+World of Final Fantasy | WoFF | 1
+Stranger of Paradise: Final Fantasy Origin | Stranger of Paradise | 1
+Final Fantasy: The 4 Heroes of Light | 4 Heroes of Light | 1
+Final Fantasy Dimensions | 1
+Final Fantasy Record Keeper | Record Keeper | 1
+Final Fantasy Brave Exvius | Brave Exvius | 1
+Final Fantasy Explorers | 1
+Final Fantasy VII: Ever Crisis | Ever Crisis | 1
+Final Fantasy IV: The After Years | The After Years | 1
+Final Fantasy Fables: Chocobo's Dungeon | Chocobo's Dungeon | 1
+Final Fantasy Crystal Chronicles: Ring of Fates | Ring of Fates | 1
+Final Fantasy Crystal Chronicles: Echoes of Time | Echoes of Time | 1
+Final Fantasy Crystal Chronicles: My Life as a King | My Life as a King | 1
+Pictlogica Final Fantasy | 1
+Final Fantasy Tactics: The War of the Lions | War of the Lions | 1
+
+## rpg-0002 | medium | Name a Pokémon ability
+notes: Abilities (the passive trait), not moves. Any generation.
+Intimidate | 10
+Levitate | 9
+Blaze | 7
+Overgrow | 6
+Torrent | 6
+Static | 5
+Sturdy | 4
+Speed Boost | 3
+Wonder Guard | 3
+Huge Power | 3
+Pressure | 3
+Drought | 3
+Drizzle | 3
+Swift Swim | 2
+Synchronize | 2
+Shadow Tag | 2
+Protean | 2
+Multiscale | 2
+Magic Guard | 2
+Sand Stream | 2
+Snow Warning | 1
+Chlorophyll | 2
+Flash Fire | 2
+Water Absorb | 1
+Volt Absorb | 1
+Lightning Rod | 1
+Storm Drain | 1
+Thick Fat | 1
+Adaptability | 2
+Technician | 2
+Sheer Force | 1
+Regenerator | 2
+Prankster | 2
+Moxie | 1
+Magic Bounce | 1
+Mold Breaker | 1
+Unaware | 1
+Guts | 1
+Run Away | 1
+Keen Eye | 1
+Pickup | 1
+Cute Charm | 1
+Compound Eyes | 1
+Shield Dust | 1
+Shed Skin | 1
+Poison Point | 1
+Inner Focus | 1
+Swarm | 1
+Serene Grace | 1
+Natural Cure | 1
+Clear Body | 1
+Rough Skin | 1
+Iron Fist | 1
+Truant | 2
+Slow Start | 1
+Disguise | 1
+Libero | 1
+Beast Boost | 1
+Contrary | 1
+Simple | 1
+Hustle | 1
+Rock Head | 1
+Insomnia | 1
+Oblivious | 1
+Own Tempo | 1
+Cloud Nine | 1
+Trace | 1
+Download | 1
+Imposter | 1
+Battle Bond | 1
+Stance Change | 1
+Intrepid Sword | 1
+Sand Veil | 1
+Sniper | 1
+Skill Link | 1
+Tough Claws | 1
+Pixilate | 1
+Refrigerate | 1
+Aerilate | 1
+Gale Wings | 1
+Parental Bond | 1
+Fur Coat | 1
+Arena Trap | 1
+Air Lock | 1
+Flame Body | 1
+Effect Spore | 1
+Poison Heal | 1
+Solar Power | 1
+Rain Dish | 1
+Hydration | 1
+Ice Body | 1
+Sap Sipper | 1
+Justified | 1
+Defiant | 1
+Competitive | 1
+Analytic | 1
+Infiltrator | 1
+Frisk | 1
+Sticky Hold | 1
+Suction Cups | 1
+Steadfast | 1
+Super Luck | 1
+Unburden | 1
+Zen Mode | 1
+Schooling | 1
+Shields Down | 1
+Gulp Missile | 1
+Hunger Switch | 1
+Neutralizing Gas | 1
+Good as Gold | 1
+Orichalcum Pulse | 1
+Hadron Engine | 1
+Protosynthesis | 1
+Quark Drive | 1
+Zero to Hero | 1
+Sword of Ruin | 1
+Tera Shift | 1
+
+## rpg-0003 | medium | Name a Phantom Thief or other character from Persona 5
+notes: Persona 5, Persona 5 Royal. Common names, codenames and full names all count.
+Joker | Ren Amamiya; Akira Kurusu | 18
+Morgana | Mona | 12
+Ryuji Sakamoto | Ryuji; Skull | 10
+Ann Takamaki | Ann; Panther | 8
+Makoto Niijima | Makoto; Queen | 7
+Futaba Sakura | Futaba; Oracle | 7
+Yusuke Kitagawa | Yusuke; Fox | 6
+Haru Okumura | Haru; Noir | 5
+Goro Akechi | Akechi; Crow | 6
+Kasumi Yoshizawa | Kasumi; Violet; Sumire Yoshizawa | 3
+Sojiro Sakura | Sojiro; Boss | 3
+Igor | 2
+Caroline | 1
+Justine | 1
+Lavenza | 2
+Takuto Maruki | Maruki | 2
+Masayoshi Shido | Shido | 1
+Suguru Kamoshida | Kamoshida | 2
+Ichiryusai Madarame | Madarame | 1
+Junya Kaneshiro | Kaneshiro | 1
+Kunikazu Okumura | 1
+Sae Niijima | Sae | 1
+Tae Takemi | Takemi | 1
+Sadayo Kawakami | Kawakami | 1
+Munehisa Iwai | Iwai | 1
+Chihaya Mifune | Chihaya | 1
+Ichiko Ohya | Ohya | 1
+Hifumi Togo | Hifumi | 1
+Yuuki Mishima | Mishima | 1
+Toranosuke Yoshida | Yoshida | 1
+Shinya Oda | Shinya | 1
+Hiruko Kobayakawa | Kobayakawa | 1
+Wakaba Isshiki | 1
+Yaldabaoth | 1
+
+## rpg-0004 | hard | Name a skill from Disco Elysium
+notes: The 24 skills (not the four attributes).
+Inland Empire | 12
+Electrochemistry | 10
+Shivers | 8
+Encyclopedia | 8
+Half Light | 7
+Logic | 6
+Rhetoric | 5
+Volition | 5
+Empathy | 4
+Authority | 4
+Drama | 4
+Physical Instrument | 4
+Conceptualization | 3
+Visual Calculus | 3
+Esprit de Corps | 3
+Suggestion | 2
+Endurance | 2
+Pain Threshold | 2
+Hand/Eye Coordination | 2
+Perception | 2
+Reaction Speed | 1
+Savoir Faire | 2
+Interfacing | 1
+Composure | 2
+
+## rpg-0005 | easy | Name a Pokémon type
+notes: The 18 elemental types, plus the Stellar Tera type.
+Fire | 16
+Water | 14
+Grass | 12
+Electric | 10
+Psychic | 6
+Dragon | 6
+Ghost | 5
+Normal | 4
+Fighting | 3
+Flying | 3
+Poison | 3
+Ground | 3
+Rock | 3
+Bug | 3
+Ice | 3
+Dark | 3
+Steel | 2
+Fairy | 3
+Stellar | 1
+
+## rpg-0006 | medium | Name a Daedric Prince from The Elder Scrolls
+Sheogorath | 18
+Molag Bal | 10
+Mehrunes Dagon | 10
+Azura | 8
+Hermaeus Mora | 8
+Hircine | 6
+Boethiah | 5
+Nocturnal | 5
+Malacath | 4
+Clavicus Vile | 4
+Sanguine | 4
+Meridia | 4
+Mephala | 3
+Namira | 3
+Vaermina | 3
+Peryite | 2
+Jyggalag | 2
+
+## rpg-0007 | easy | Name a squadmate from the Mass Effect series
+notes: Recruitable squad members in Mass Effect 1–3 (including DLC) and Andromeda.
+Garrus Vakarian | Garrus | 18
+Tali'Zorah | Tali | 14
+Liara T'Soni | Liara | 11
+Urdnot Wrex | Wrex | 8
+Mordin Solus | Mordin | 6
+Legion | 5
+Ashley Williams | Ashley; Ash | 5
+Kaidan Alenko | Kaidan | 5
+Jack | Subject Zero | 4
+Thane Krios | Thane | 4
+Miranda Lawson | Miranda | 4
+Grunt | Urdnot Grunt | 3
+Samara | 2
+Morinth | 1
+Jacob Taylor | Jacob | 2
+Zaeed Massani | Zaeed | 2
+Kasumi Goto | Kasumi | 2
+EDI | 3
+James Vega | Vega | 2
+Javik | 3
+Cora Harper | Cora | 1
+Liam Kosta | Liam | 1
+Peebee | 1
+Vetra Nyx | Vetra | 1
+Nakmor Drack | Drack | 1
+Jaal Ama Darav | Jaal | 1
+
+## rpg-0008 | medium | Name a world from the Kingdom Hearts series
+notes: Disney and original worlds from any Kingdom Hearts game.
+Traverse Town | 10
+Agrabah | 9
+Halloween Town | 8
+Destiny Islands | 8
+Hollow Bastion | 6
+Olympus Coliseum | Olympus | 6
+Twilight Town | 6
+Wonderland | 4
+Atlantica | 4
+Neverland | 3
+Deep Jungle | 3
+Pride Lands | 3
+Port Royal | 3
+Beast's Castle | 3
+The Land of Dragons | 2
+Space Paranoids | 2
+The World That Never Was | 2
+Hundred Acre Wood | 100 Acre Wood | 2
+Radiant Garden | 2
+Castle Oblivion | 2
+Timeless River | 1
+End of the World | 1
+Monstro | 1
+Toy Box | 2
+Kingdom of Corona | 1
+Arendelle | 2
+San Fransokyo | 1
+Monstropolis | 1
+The Caribbean | 1
+Keyblade Graveyard | 1
+Scala ad Caelum | 1
+Land of Departure | 1
+Disney Town | 1
+Mysterious Tower | 1
+Enchanted Dominion | 1
+Castle of Dreams | 1
+Dwarf Woodlands | 1
+Deep Space | 1
+Quadratum | 1
+Symphony of Sorcery | 1
+La Cité des Cloches | 1
+Prankster's Paradise | 1
+Country of the Musketeers | 1
+The Grid | 1
+Daybreak Town | 1
+
+## rpg-0009 | hard | Name a character from Chrono Trigger
+Crono | 14
+Lucca | 10
+Marle | Nadia | 10
+Frog | Glenn | 9
+Robo | Prometheus | 8
+Ayla | 8
+Magus | Janus | 9
+Lavos | 7
+Schala | 4
+Queen Zeal | 3
+Dalton | 2
+Ozzie | 2
+Slash | 1
+Flea | 1
+Gaspar | 1
+Spekkio | 1
+Melchior | 1
+Balthasar | Belthasar | 1
+Toma | 1
+Kino | 1
+Azala | 1
+Tata | 1
+Cyrus | 1
+King Guardia | 1
+Queen Leene | Leene | 1
+Johnny | 1
+Taban | 1
+Fritz | 1
+Yakra | 1
+Masa and Mune | Masa; Mune | 1
+Gato | 1
+Mother Brain | 1
+Atropos XR | Atropos | 1
+
+## rpg-0010 | medium | Name a large monster from the Monster Hunter series
+notes: Large monsters from any main Monster Hunter game. Subspecies and variants count under their own names.
+Rathalos | 18
+Tigrex | 7
+Nargacuga | 6
+Zinogre | 6
+Rathian | 6
+Nergigante | 5
+Diablos | 4
+Rajang | 4
+Fatalis | 3
+Kushala Daora | 3
+Teostra | 3
+Brachydios | 3
+Gore Magala | 3
+Deviljho | 3
+Velkhana | 2
+Lagiacrus | 2
+Kirin | 2
+Anjanath | 2
+Great Jagras | 2
+Kulu-Ya-Ku | 1
+Pukei-Pukei | 1
+Tobi-Kadachi | 1
+Jyuratodus | 1
+Barroth | 1
+Paolumu | 1
+Legiana | 1
+Odogaron | 1
+Radobaan | 1
+Bazelgeuse | 1
+Vaal Hazak | 1
+Xeno'jiiva | 1
+Zorah Magdaros | 1
+Kulve Taroth | 1
+Lunastra | 1
+Safi'jiiva | 1
+Alatreon | 1
+Shagaru Magala | 1
+Mizutsune | 2
+Magnamalo | 2
+Malzeno | 1
+Gaismagorm | 1
+Yian Kut-Ku | 1
+Yian Garuga | 1
+Gypceros | 1
+Khezu | 1
+Basarios | 1
+Gravios | 1
+Plesioth | 1
+Congalala | 1
+Blangonga | 1
+Lao-Shan Lung | 1
+Akantor | 1
+Ukanlos | 1
+Glavenus | 1
+Astalos | 1
+Gammoth | 1
+Seregios | 1
+Amatsu | Amatsumagatsuchi | 1
+Narwa the Allmother | Narwa | 1
+Ibushi | Wind Serpent Ibushi | 1
+Goss Harag | 1
+Behemoth | 1
+Rey Dau | 1
+Arkveld | Guardian Arkveld | 1
+Chatacabra | 1
+Doshaguma | 1
+Uth Duna | 1
+Nu Udra | 1
+Jin Dahaad | 1
+Zoh Shia | 1
+
+## rpg-0011 | easy | Name a Fallout game or DLC
+notes: Games in the Fallout series and their official DLC/expansions, released before 2026.
+Fallout 4 | FO4 | 16
+Fallout: New Vegas | New Vegas; FNV | 15
+Fallout 3 | FO3 | 14
+Fallout 76 | FO76 | 9
+Fallout | Fallout 1 | 6
+Fallout 2 | FO2 | 6
+Fallout Shelter | 5
+Fallout Tactics: Brotherhood of Steel | Fallout Tactics | 3
+Fallout: Brotherhood of Steel | 2
+Far Harbor | 3
+Nuka-World | 3
+Automatron | 2
+Wasteland Workshop | 1
+Contraptions Workshop | 1
+Vault-Tec Workshop | 1
+Point Lookout | 2
+Operation: Anchorage | 2
+The Pitt | 2
+Broken Steel | 2
+Mothership Zeta | 2
+Dead Money | 2
+Honest Hearts | 1
+Old World Blues | 2
+Lonesome Road | 2
+Wastelanders | 1
+Steel Dawn | 1
+Steel Reign | 1
+Skyline Valley | 1
+
+## rpg-0012 | medium | Name a job or class from a Final Fantasy game
+notes: Named jobs/classes from any Final Fantasy game with a job or class system (e.g. I, III, V, XI, XIV, Tactics, Tactics Advance).
+White Mage | 12
+Black Mage | 12
+Red Mage | 8
+Dragoon | 8
+Summoner | 6
+Knight | 5
+Monk | 5
+Thief | 5
+Warrior | 4
+Ninja | 4
+Samurai | 4
+Blue Mage | 4
+Dark Knight | 4
+Paladin | 3
+Time Mage | 3
+Dancer | 3
+Bard | 3
+Ranger | 2
+Berserker | 2
+Geomancer | 2
+Chemist | 2
+Mime | 1
+Beastmaster | 1
+Mystic Knight | 1
+Freelancer | 1
+Onion Knight | 2
+Scholar | 2
+Sage | 2
+Arithmetician | Calculator | 1
+Oracle | Mystic | 1
+Lancer | 1
+Squire | 1
+Mediator | Orator | 1
+Viking | 1
+Magus | 1
+Evoker | 1
+Devout | 1
+Gladiator | 1
+Necromancer | 1
+Cannoneer | 1
+Astrologian | 1
+Machinist | 1
+Reaper | 1
+Viper | 1
+Pictomancer | 1
+Gunbreaker | 1
+Puppetmaster | 1
+Assassin | 1
+Fencer | 1
+Fighter | 1
+Illusionist | 1
+Gunner | 1
+Sniper | 1
+Alchemist | 1
+Juggler | 1
+
+## rpg-0013 | easy | Name a character from The Witcher 3: Wild Hunt
+notes: Base game and the Hearts of Stone / Blood and Wine expansions.
+Geralt of Rivia | Geralt | 20
+Ciri | Cirilla | 14
+Yennefer | Yen | 12
+Triss Merigold | Triss | 10
+Dandelion | Jaskier | 7
+Vesemir | 5
+Zoltan Chivay | Zoltan | 4
+Lambert | 3
+Eskel | 3
+Emhyr var Emreis | Emhyr | 3
+Eredin | 3
+Imlerith | 1
+Caranthir | 1
+Avallac'h | 1
+Bloody Baron | Phillip Strenger | 3
+Keira Metz | Keira | 2
+Radovid | 1
+Sigismund Dijkstra | Dijkstra | 2
+Vernon Roche | Roche | 1
+Ves | 1
+Priscilla | 1
+Gaunter O'Dimm | Man of Glass | 3
+Olgierd von Everec | Olgierd | 2
+Shani | 1
+Regis | Emiel Regis | 2
+Dettlaff | 1
+Syanna | 1
+Anna Henrietta | 1
+Crach an Craite | 1
+Hjalmar | 1
+Cerys | 1
+Uma | 1
+Philippa Eilhart | Philippa | 1
+Fringilla Vigo | 1
+Letho | 1
+Ermion | Mousesack | 1
+Johnny | 1
+Whoreson Junior | 1
+Francis Bedlam | King of Beggars | 1
+Roach | 2
+Margarita Laux-Antille | Margarita | 1
+Tamara Strenger | 1
+
+## rpg-0014 | hard | Name a game in the Tales of series
+notes: Any game titled "Tales of ...", including spin-offs and mobile titles, released before 2026.
+Tales of Symphonia | Symphonia | 14
+Tales of Vesperia | Vesperia | 12
+Tales of Berseria | Berseria | 9
+Tales of Arise | Arise | 9
+Tales of the Abyss | Abyss | 8
+Tales of Zestiria | Zestiria | 6
+Tales of Xillia | Xillia | 6
+Tales of Graces | Graces; Tales of Graces f | 6
+Tales of Phantasia | Phantasia | 5
+Tales of Xillia 2 | Xillia 2 | 3
+Tales of Destiny | 3
+Tales of Eternia | Eternia | 2
+Tales of Legendia | Legendia | 2
+Tales of Symphonia: Dawn of the New World | Dawn of the New World | 2
+Tales of Destiny 2 | 1
+Tales of Rebirth | Rebirth | 1
+Tales of the Tempest | Tempest | 1
+Tales of Innocence | Innocence | 1
+Tales of Hearts | Hearts | 1
+Tales of the World: Radiant Mythology | Radiant Mythology | 1
+Tales of the Rays | 1
+Tales of Crestoria | Crestoria | 1
+Tales of Link | 1
+Tales of Asteria | 1
+Tales of VS. | Tales of Versus | 1
+Tales of the Heroes: Twin Brave | Twin Brave | 1
+Tales of Luminaria | Luminaria | 1
+Tales of Phantasia: Narikiri Dungeon | Narikiri Dungeon | 1
+Tales of the World: Summoner's Lineage | 1
+
+## rpg-0015 | medium | Name a boss from Elden Ring
+notes: Base game or Shadow of the Erdtree. Field bosses count.
+Malenia, Blade of Miquella | Malenia | 18
+Margit, the Fell Omen | Margit | 10
+Starscourge Radahn | Radahn | 10
+Godrick the Grafted | Godrick | 8
+Rennala, Queen of the Full Moon | Rennala | 5
+Morgott, the Omen King | Morgott | 5
+Mohg, Lord of Blood | Mohg | 5
+Rykard, Lord of Blasphemy | Rykard | 4
+Maliketh, the Black Blade | Maliketh | 4
+Radagon of the Golden Order | Radagon | 4
+Elden Beast | 3
+Godfrey, First Elden Lord | Godfrey; Hoarah Loux | 3
+Fire Giant | 3
+Dragonlord Placidusax | Placidusax | 2
+Astel, Naturalborn of the Void | Astel | 2
+Mimic Tear | 2
+Godskin Apostle | 1
+Godskin Noble | 1
+Godskin Duo | 1
+Lichdragon Fortissax | Fortissax | 1
+Regal Ancestor Spirit | 1
+Royal Knight Loretta | Loretta | 1
+Red Wolf of Radagon | 1
+Leonine Misbegotten | 1
+Tree Sentinel | 3
+Night's Cavalry | 1
+Crucible Knight | 1
+Commander Niall | 1
+Commander O'Neil | 1
+Magma Wyrm Makar | 1
+Valiant Gargoyles | 1
+Draconic Tree Sentinel | 1
+Erdtree Avatar | 1
+Ulcerated Tree Spirit | 1
+Grafted Scion | 1
+Flying Dragon Agheel | Agheel | 1
+Dragonkin Soldier | 1
+Messmer the Impaler | Messmer | 4
+Rellana, Twin Moon Knight | Rellana | 2
+Bayle the Dread | Bayle | 2
+Promised Consort Radahn | Consort Radahn | 2
+Midra, Lord of Frenzied Flame | Midra | 1
+Romina, Saint of the Bud | Romina | 1
+Metyr, Mother of Fingers | Metyr | 1
+Putrescent Knight | 1
+Commander Gaius | 1
+Scadutree Avatar | 1
+Divine Beast Dancing Lion | Dancing Lion | 2
+Golden Hippopotamus | 1
+Rakshasa | 1
+Death Knight | 1
+Black Knife Assassin | 1
+Mohg, the Omen | 1
+Borealis the Freezing Fog | Borealis | 1
+Loretta, Knight of the Haligtree | 1
+
+## rpg-0016 | easy | Name a Final Fantasy VII character
+notes: Original game, Remake/Rebirth, Crisis Core and Advent Children-era compilation all count.
+Cloud Strife | Cloud | 20
+Sephiroth | 16
+Tifa Lockhart | Tifa | 12
+Aerith Gainsborough | Aerith; Aeris | 12
+Barret Wallace | Barret | 7
+Red XIII | Nanaki | 4
+Yuffie Kisaragi | Yuffie | 4
+Vincent Valentine | Vincent | 4
+Cid Highwind | Cid | 3
+Cait Sith | 3
+Zack Fair | Zack | 4
+Rufus Shinra | Rufus | 1
+Reno | 2
+Rude | 1
+Elena | 1
+Tseng | 1
+Professor Hojo | Hojo | 2
+Heidegger | 1
+Scarlet | 1
+President Shinra | 1
+Palmer | 1
+Jenova | 1
+Biggs | 1
+Wedge | 1
+Jessie | 1
+Marlene | 1
+Don Corneo | Corneo | 1
+Dyne | 1
+Bugenhagen | 1
+Shera | 1
+Kadaj | 1
+Genesis Rhapsodos | Genesis | 1
+Angeal Hewley | Angeal | 1
+Lazard | 1
+Elmyra Gainsborough | Elmyra | 1
+Dio | 1
+Andrea Rhodea | Andrea | 1
+Madam M | 1
+Chadley | 1
+Roche | 1
+Denzel | 1
+Lucrecia Crescent | Lucrecia | 1
+Gast | Professor Gast | 1
+Kyrie Canaan | 1
+Johnny | 1
+
+## rpg-0017 | medium | Name a companion from the Dragon Age series
+notes: Recruitable party members in Origins, Awakening, Dragon Age II, Inquisition and The Veilguard (DLC included).
+Morrigan | 12
+Alistair | 12
+Varric Tethras | Varric | 10
+Leliana | 7
+Solas | 6
+Iron Bull | 5
+Cassandra Pentaghast | Cassandra | 5
+Dorian Pavus | Dorian | 5
+Fenris | 4
+Merrill | 3
+Isabela | 3
+Anders | 3
+Sera | 3
+Cole | 2
+Vivienne | 2
+Blackwall | 2
+Sten | 3
+Zevran Arainai | Zevran | 3
+Oghren | 2
+Wynne | 2
+Shale | 1
+Dog | Mabari | 2
+Loghain | 1
+Aveline Vallen | Aveline | 2
+Carver Hawke | Carver | 1
+Bethany Hawke | Bethany | 1
+Sebastian Vael | Sebastian | 1
+Nathaniel Howe | Nathaniel | 1
+Justice | 1
+Velanna | 1
+Sigrun | 1
+Lace Harding | Harding | 1
+Neve Gallus | Neve | 1
+Bellara Lutare | Bellara | 1
+Davrin | 1
+Taash | 1
+Lucanis Dellamorte | Lucanis | 1
+Emmrich Volkarin | Emmrich | 1
+Tallis | 1
+
+## rpg-0018 | hard | Name a joinable companion from Baldur's Gate or Baldur's Gate II
+notes: The original Infinity Engine games, expansions and Enhanced Edition additions. Not Baldur's Gate 3.
+Minsc | 14
+Imoen | 12
+Jaheira | 10
+Edwin Odesseiron | Edwin | 6
+Viconia DeVir | Viconia | 6
+Khalid | 4
+Aerie | 4
+Anomen Delryn | Anomen | 3
+Keldorn Firecam | Keldorn | 3
+Jan Jansen | Jan | 3
+Korgan | 2
+Mazzy Fentan | Mazzy | 2
+Nalia de'Arnise | Nalia | 2
+Valygar Corthala | Valygar | 1
+Yoshimo | 3
+Haer'Dalis | 2
+Cernd | 1
+Sarevok | 3
+Xzar | 2
+Montaron | 2
+Dynaheir | 2
+Kivan | 1
+Coran | 1
+Ajantis | 1
+Branwen | 1
+Garrick | 1
+Safana | 1
+Shar-Teel | 1
+Kagain | 1
+Yeslick | 1
+Faldorn | 1
+Alora | 1
+Eldoth | 1
+Skie | 1
+Tiax | 1
+Quayle | 1
+Xan | 1
+Neera | 1
+Dorn Il-Khan | Dorn | 1
+Rasaad yn Bashir | Rasaad | 1
+Baeloth | 1
+Hexxat | 1
+Wilson | 1
+
+## rpg-0019 | easy | Name a city, town or village in Skyrim
+notes: Settlements in The Elder Scrolls V: Skyrim, including the Dragonborn DLC.
+Whiterun | 22
+Riverwood | 12
+Solitude | 10
+Windhelm | 10
+Riften | 10
+Markarth | 8
+Falkreath | 4
+Winterhold | 4
+Morthal | 3
+Dawnstar | 3
+Helgen | 4
+Rorikstead | 2
+Ivarstead | 2
+Dragon Bridge | 1
+Karthwasten | 1
+Kynesgrove | 1
+Shor's Stone | 1
+Darkwater Crossing | 1
+Raven Rock | 1
+Skaal Village | 1
+Old Hroldan | 1
+Soljund's Sinkhole | 1
+Stonehills | 1
+Heartwood Mill | 1
+Anga's Mill | 1
+Half-Moon Mill | 1
+Mixwater Mill | 1
+
+## rpg-0020 | medium | Name a faction from Fallout: New Vegas
+notes: Base game and DLC factions, gangs and families.
+NCR | New California Republic | 18
+Caesar's Legion | The Legion | 16
+Mr. House | House; Securitrons | 10
+Brotherhood of Steel | BoS | 8
+Boomers | 6
+Great Khans | Khans | 5
+Powder Gangers | 5
+Followers of the Apocalypse | Followers | 4
+The Kings | 4
+Omertas | 3
+Chairmen | 2
+White Glove Society | 2
+Fiends | 3
+Enclave Remnants | Enclave | 2
+Van Graffs | 2
+Crimson Caravan | 2
+Gun Runners | 1
+Bright Brotherhood | 1
+Jackals | 1
+Vipers | 1
+Dead Horses | 1
+Sorrows | 1
+White Legs | 1
+Mojave Express | 1
+
+## rpg-0021 | easy | Name an Elder Scrolls game or expansion
+notes: Single-player games, spin-offs and their expansions/DLC. Elder Scrolls Online counts as a game; its chapters do not.
+The Elder Scrolls V: Skyrim | Skyrim | 24
+The Elder Scrolls IV: Oblivion | Oblivion | 16
+The Elder Scrolls III: Morrowind | Morrowind | 12
+The Elder Scrolls Online | ESO | 8
+The Elder Scrolls II: Daggerfall | Daggerfall | 5
+The Elder Scrolls: Arena | Arena | 4
+The Elder Scrolls Legends | Legends | 2
+The Elder Scrolls: Blades | Blades | 2
+The Elder Scrolls: Castles | Castles | 1
+An Elder Scrolls Legend: Battlespire | Battlespire | 1
+The Elder Scrolls Adventures: Redguard | Redguard | 1
+The Elder Scrolls Travels: Stormhold | Stormhold | 1
+The Elder Scrolls Travels: Dawnstar | 1
+The Elder Scrolls Travels: Shadowkey | Shadowkey | 1
+The Elder Scrolls IV: Oblivion Remastered | Oblivion Remastered | 2
+Dawnguard | 3
+Dragonborn | 3
+Hearthfire | 2
+Shivering Isles | 3
+Knights of the Nine | 1
+Tribunal | 1
+Bloodmoon | 1
+
+## rpg-0022 | medium | Name a Dragon Quest game
+notes: Games with "Dragon Quest" or "Dragon Warrior" in the title, released before 2026.
+Dragon Quest XI: Echoes of an Elusive Age | Dragon Quest XI; DQ11; DQXI S | 14
+Dragon Quest VIII: Journey of the Cursed King | Dragon Quest VIII; DQ8 | 10
+Dragon Quest | Dragon Warrior; DQ1 | 7
+Dragon Quest III | Dragon Warrior III; DQ3 | 6
+Dragon Quest V: Hand of the Heavenly Bride | Dragon Quest V; DQ5 | 6
+Dragon Quest IX: Sentinels of the Starry Skies | Dragon Quest IX; DQ9 | 5
+Dragon Quest Builders | 4
+Dragon Quest Builders 2 | 4
+Dragon Quest II | Dragon Warrior II; DQ2 | 3
+Dragon Quest IV: Chapters of the Chosen | Dragon Quest IV; DQ4 | 3
+Dragon Quest VI: Realms of Revelation | Dragon Quest VI; DQ6 | 2
+Dragon Quest VII: Fragments of the Forgotten Past | Dragon Quest VII; DQ7 | 2
+Dragon Quest X | DQ10 | 1
+Dragon Quest Heroes: The World Tree's Woe and the Blight Below | Dragon Quest Heroes | 2
+Dragon Quest Heroes II | 1
+Dragon Quest Monsters | Dragon Warrior Monsters | 3
+Dragon Quest Monsters: Joker | 1
+Dragon Quest Monsters: Joker 2 | 1
+Dragon Quest Monsters: The Dark Prince | The Dark Prince | 1
+Dragon Quest Treasures | 1
+Dragon Quest Swords | 1
+Dragon Quest Heroes: Rocket Slime | Rocket Slime | 1
+Dragon Quest III HD-2D Remake | 2
+Dragon Quest I and II HD-2D Remake | 1
+Dragon Quest Walk | 1
+Dragon Quest Tact | 1
+Dragon Quest Rivals | 1
+
+## rpg-0023 | hard | Name a character from Xenogears
+Fei Fong Wong | Fei | 16
+Elly | Elhaym Van Houten | 10
+Citan Uzuki | Citan | 8
+Bart Fatima | Bart; Bartholomew Fatima | 7
+Rico Banderas | Rico | 4
+Billy Lee Black | Billy | 4
+Maria Balthasar | Maria | 4
+Chu-Chu | 3
+Emeralda | 3
+Id | 4
+Grahf | 4
+Krelian | 4
+Ramsus | Kahran Ramsus | 3
+Miang | 3
+Margie | 1
+Sigurd Harcourt | Sigurd | 2
+Dominia | 1
+Kelvena | 1
+Tolone | 1
+Seraphita | 1
+Hammer | 1
+Dan | 1
+Alice | 1
+Timothy | 1
+Wiseman | 1
+Shakhan | 1
+Deus | 2
+Jessiah Black | Jessie | 1
+Yui Uzuki | Yui | 1
+Midori Uzuki | Midori | 1
+
+## rpg-0024 | medium | Name a boss from Bloodborne
+notes: Base game and The Old Hunters, including Chalice Dungeon bosses.
+Father Gascoigne | Gascoigne | 16
+Ludwig | Ludwig the Holy Blade; Ludwig the Accursed | 8
+Lady Maria | Maria | 8
+Orphan of Kos | 8
+Gehrman, the First Hunter | Gehrman | 8
+Vicar Amelia | Amelia | 7
+Cleric Beast | 7
+Moon Presence | 5
+Rom, the Vacuous Spider | Rom | 5
+Ebrietas, Daughter of the Cosmos | Ebrietas | 4
+Martyr Logarius | Logarius | 4
+Blood-Starved Beast | 4
+Darkbeast Paarl | Paarl | 3
+Shadow of Yharnam | 3
+Amygdala | 3
+Micolash, Host of the Nightmare | Micolash | 3
+Mergo's Wet Nurse | Wet Nurse | 2
+Witch of Hemwick | 2
+The One Reborn | 2
+Celestial Emissary | 2
+Laurence, the First Vicar | Laurence | 2
+Living Failures | 1
+Undead Giant | 1
+Keeper of the Old Lords | 1
+Abhorrent Beast | 1
+Loran Darkbeast | 1
+Pthumerian Descendant | 1
+Yharnam, Pthumerian Queen | Yharnam; Queen Yharnam | 1
+Watchdog of the Old Lords | 1
+Bloodletting Beast | 1
+Brain of Mensis | 1
+Forgotten Madman | 1
+Merciless Watchers | 1
+Pthumerian Elder | 1
+Headless Bloodletting Beast | 1
+
+## rpg-0025 | easy | Name a Fire-type Pokémon move
+notes: Moves whose type is Fire in any main-series game (Z-Moves and Max Moves excluded).
+Flamethrower | 22
+Ember | 16
+Fire Blast | 12
+Fire Spin | 5
+Fire Punch | 5
+Flare Blitz | 5
+Overheat | 4
+Heat Wave | 3
+Blast Burn | 3
+Flame Wheel | 3
+Will-O-Wisp | 3
+Fire Fang | 3
+Sacred Fire | 2
+Eruption | 2
+Sunny Day | 2
+Flame Charge | 2
+Inferno | 1
+Incinerate | 1
+Lava Plume | 1
+Heat Crash | 1
+Fiery Dance | 1
+Searing Shot | 1
+Blue Flare | 1
+V-create | 1
+Fusion Flare | 1
+Mystical Fire | 1
+Fire Pledge | 1
+Flame Burst | 1
+Burn Up | 1
+Shell Trap | 1
+Mind Blown | 1
+Pyro Ball | 1
+Fire Lash | 1
+Burning Jealousy | 1
+Temper Flare | 1
+Torch Song | 1
+Armor Cannon | 1
+Bitter Blade | 1
+Raging Fury | 1
+Magma Storm | 1
+Blaze Kick | 2
+Burning Bulwark | 1
+Sizzly Slide | 1
+
+## rpg-0026 | medium | Name a type of monster from The Witcher 3
+notes: Monster types (bestiary entries) from the base game and expansions.
+Griffin | 12
+Leshen | 9
+Drowner | 9
+Nekker | 6
+Ghoul | 5
+Werewolf | 5
+Noonwraith | 4
+Nightwraith | 3
+Wyvern | 4
+Botchling | 3
+Fiend | 2
+Chort | 2
+Foglet | 2
+Water Hag | 2
+Grave Hag | 2
+Rock Troll | Troll | 3
+Ice Giant | 2
+Golem | 1
+Wraith | 2
+Bruxa | 3
+Katakan | 1
+Ekimmara | 1
+Higher Vampire | 2
+Arachas | 1
+Endrega | 1
+Basilisk | 1
+Cockatrice | 1
+Forktail | 1
+Siren | 2
+Harpy | 2
+Archespore | 1
+Wight | 1
+Godling | 1
+Kikimore | 1
+Barghest | 1
+Doppler | 1
+Succubus | 1
+Shaelmaar | 1
+Spriggan | 1
+Alp | 1
+Garkain | 1
+Fleder | 1
+Gargoyle | 1
+Pesta | 1
+Alghoul | 1
+Drowned Dead | 1
+Wild Hunt Hound | Hound of the Wild Hunt | 1
+Crone | Crones; Ladies of the Wood | 1
+Bear | 1
+Wolf | 1
+
+## rpg-0027 | easy | Name a companion from any Fallout game
+notes: Recruitable companions or followers in Fallout 1, 2, 3, New Vegas, 4 and 76.
+Dogmeat | 20
+Nick Valentine | Nick | 8
+Piper Wright | Piper | 6
+Preston Garvey | Preston | 7
+Codsworth | 6
+Craig Boone | Boone | 6
+Paladin Danse | Danse | 5
+Cait | 3
+Curie | 3
+Deacon | 2
+Hancock | John Hancock | 3
+MacCready | Robert MacCready | 3
+Strong | 2
+X6-88 | 1
+Ada | 1
+Old Longfellow | Longfellow | 1
+Porter Gage | Gage | 1
+Arcade Gannon | Arcade | 2
+Cass | Rose of Sharon Cassidy | 2
+Veronica | Veronica Santangelo | 2
+Raul Tejada | Raul | 2
+Lily Bowen | Lily | 1
+ED-E | 3
+Rex | 1
+Fawkes | 2
+Charon | 2
+Jericho | 1
+Clover | 1
+Butch DeLoria | Butch | 1
+Star Paladin Cross | Cross | 1
+Sergeant RL-3 | RL-3 | 1
+Ian | 1
+Tycho | 1
+Katja | 1
+Tandi | 1
+Sulik | 1
+Vic | 1
+Marcus | 1
+Myron | 1
+Lenny | 1
+Goris | 1
+Cassidy | John Cassidy | 1
+K-9 | 1
+Cyberdog | 1
+Sofia Daguerre | 1
+Beckett | 1
+
+## rpg-0028 | hard | Name a playable traveler from Octopath Traveler or Octopath Traveler II
+Olberic | Olberic Eisenberg | 10
+Primrose | Primrose Azelhart | 10
+Cyrus | Cyrus Albright | 8
+Therion | 8
+H'aanit | 6
+Ophilia | Ophilia Clement | 6
+Tressa | Tressa Colzione | 6
+Alfyn | Alfyn Greengrass | 6
+Hikari | 6
+Throné | Throne Anguis | 5
+Agnea | Agnea Bristarni | 5
+Osvald | Osvald V. Vanstein | 5
+Temenos | Temenos Mistral | 5
+Partitio | Partitio Yellowil | 4
+Castti | Castti Florenz | 4
+Ochette | 4
+
+## rpg-0029 | medium | Name a Dragon Shout from Skyrim
+notes: Shouts (Thu'um) from the base game, Dawnguard and Dragonborn.
+Unrelenting Force | Fus Ro Dah | 28
+Fire Breath | Yol Toor Shul | 9
+Whirlwind Sprint | 7
+Become Ethereal | 6
+Dragonrend | 6
+Frost Breath | 4
+Slow Time | 4
+Call Dragon | 3
+Clear Skies | 2
+Marked for Death | 3
+Storm Call | 3
+Disarm | 2
+Ice Form | 2
+Elemental Fury | 2
+Animal Allegiance | 1
+Aura Whisper | 1
+Kyne's Peace | 1
+Throw Voice | 1
+Dismay | 1
+Call of Valor | 2
+Soul Tear | 1
+Drain Vitality | 1
+Summon Durnehviir | 1
+Bend Will | 1
+Dragon Aspect | 2
+Cyclone | 1
+Battle Fury | 1
+
+## rpg-0030 | easy | Name a Water-type Pokémon move
+notes: Moves whose type is Water in any main-series game (Z-Moves and Max Moves excluded).
+Water Gun | 18
+Surf | 16
+Hydro Pump | 14
+Bubble | 6
+Bubble Beam | 5
+Waterfall | 5
+Aqua Jet | 4
+Water Pulse | 3
+Aqua Tail | 3
+Scald | 3
+Rain Dance | 3
+Hydro Cannon | 2
+Whirlpool | 2
+Dive | 2
+Crabhammer | 2
+Clamp | 1
+Withdraw | 1
+Brine | 1
+Muddy Water | 1
+Water Spout | 1
+Octazooka | 1
+Razor Shell | 1
+Liquidation | 2
+Water Shuriken | 1
+Steam Eruption | 1
+Origin Pulse | 1
+Sparkling Aria | 1
+Fishious Rend | 1
+Snipe Shot | 1
+Flip Turn | 1
+Wave Crash | 1
+Jet Punch | 1
+Aqua Step | 1
+Chilling Water | 1
+Hydro Steam | 1
+Surging Strikes | 1
+Water Pledge | 1
+Aqua Ring | 1
+Soak | 1
+Water Sport | 1
+Life Dew | 1
+Triple Dive | 1
+Aqua Cutter | 1
+Splishy Splash | 1
+Bouncy Bubble | 1
+
+## rpg-0031 | medium | Name a held item from the Pokémon games
+notes: Items designed to be held by a Pokémon in battle (Berries and Mega Stones excluded).
+Leftovers | 16
+Choice Scarf | 8
+Choice Band | 7
+Choice Specs | 6
+Life Orb | 7
+Focus Sash | 6
+Lucky Egg | 6
+Exp. Share | 4
+Assault Vest | 4
+Eviolite | 3
+Rocky Helmet | 3
+King's Rock | 3
+Quick Claw | 3
+Everstone | 3
+Amulet Coin | 2
+Soothe Bell | 2
+Light Ball | 2
+Black Sludge | 2
+Metal Coat | 2
+Dragon Scale | 1
+Up-Grade | 1
+Mystic Water | 1
+Charcoal | 1
+Miracle Seed | 1
+Magnet | 1
+Never-Melt Ice | 1
+Black Belt | 1
+Poison Barb | 1
+Soft Sand | 1
+Sharp Beak | 1
+Twisted Spoon | 1
+Silver Powder | 1
+Hard Stone | 1
+Spell Tag | 1
+Dragon Fang | 1
+Black Glasses | 1
+Silk Scarf | 1
+Light Clay | 1
+Shell Bell | 1
+Expert Belt | 1
+Muscle Band | 1
+Wise Glasses | 1
+Scope Lens | 1
+Razor Claw | 1
+Razor Fang | 1
+Toxic Orb | 1
+Flame Orb | 1
+White Herb | 1
+Mental Herb | 1
+Power Herb | 1
+Air Balloon | 1
+Red Card | 1
+Eject Button | 1
+Weakness Policy | 1
+Heavy-Duty Boots | 1
+Booster Energy | 1
+Covert Cloak | 1
+Clear Amulet | 1
+Loaded Dice | 1
+Mirror Herb | 1
+Heat Rock | 1
+Damp Rock | 1
+Smooth Rock | 1
+Icy Rock | 1
+Big Root | 1
+Iron Ball | 1
+Lagging Tail | 1
+Sticky Barb | 1
+Grip Claw | 1
+Binding Band | 1
+Bright Powder | 1
+Focus Band | 1
+Zoom Lens | 1
+Wide Lens | 1
+Metronome | 1
+Destiny Knot | 1
+Thick Club | 1
+Leek | Stick | 1
+Deep Sea Tooth | 1
+Deep Sea Scale | 1
+Protective Pads | 1
+Terrain Extender | 1
+Throat Spray | 1
+Blunder Policy | 1
+Room Service | 1
+Utility Umbrella | 1
+Ability Shield | 1
+Punching Glove | 1
+
+## rpg-0032 | hard | Name a Shin Megami Tensei game that is not a Persona game
+notes: Mainline Shin Megami Tensei games and spin-offs (Devil Summoner, Digital Devil Saga, Devil Survivor, etc.), released before 2026. Persona games do not count.
+Shin Megami Tensei III: Nocturne | Nocturne; SMT3 | 14
+Shin Megami Tensei V | SMT5 | 12
+Shin Megami Tensei IV | SMT4 | 8
+Shin Megami Tensei V: Vengeance | SMT5 Vengeance; Vengeance | 6
+Shin Megami Tensei | SMT1 | 5
+Shin Megami Tensei II | SMT2 | 3
+Shin Megami Tensei IV: Apocalypse | SMT4 Apocalypse; Apocalypse | 3
+Shin Megami Tensei: Strange Journey | Strange Journey | 4
+Strange Journey Redux | 1
+Shin Megami Tensei If... | SMT If | 1
+Devil Summoner | 2
+Devil Summoner: Soul Hackers | Soul Hackers | 3
+Soul Hackers 2 | 4
+Devil Summoner: Raidou Kuzunoha vs. the Soulless Army | Raidou Kuzunoha vs. the Soulless Army; Raidou | 3
+Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon | Raidou vs King Abaddon | 1
+Raidou Remastered: The Mystery of the Soulless Army | Raidou Remastered | 1
+Digital Devil Saga | DDS | 4
+Digital Devil Saga 2 | DDS2 | 2
+Devil Survivor | 4
+Devil Survivor 2 | 2
+Devil Survivor Overclocked | 1
+Devil Survivor 2: Record Breaker | Record Breaker | 1
+Devil Children | 1
+Shin Megami Tensei: Imagine | SMT Imagine | 1
+Shin Megami Tensei: Liberation Dx2 | Dx2 | 1
+Tokyo Mirage Sessions #FE | Tokyo Mirage Sessions | 2
+Digital Devil Story: Megami Tensei | Megami Tensei | 1
+Majin Tensei | 1
+Last Bible | 1
+Shin Megami Tensei: Synchronicity Prologue | Synchronicity Prologue | 1
+
+## rpg-0033 | easy | Name a summon from any Final Fantasy game
+notes: Summons, Espers, Aeons, Guardian Forces, Eidolons and Primals all count.
+Ifrit | 16
+Shiva | 15
+Bahamut | 15
+Odin | 8
+Ramuh | 6
+Leviathan | 6
+Titan | 5
+Phoenix | 5
+Alexander | 4
+Knights of the Round | KotR | 4
+Carbuncle | 4
+Diabolos | 3
+Garuda | 3
+Siren | 3
+Quezacotl | 2
+Cerberus | 2
+Doomtrain | 2
+Eden | 2
+Cactuar | 2
+Tonberry | 2
+Valefor | 2
+Ixion | 2
+Yojimbo | 2
+Anima | 2
+Magus Sisters | 1
+Atomos | 1
+Kujata | 1
+Hades | 1
+Typhon | 1
+Chocobo | 2
+Golem | 1
+Sylph | 1
+Fenrir | 1
+Madeen | 1
+Ark | 1
+Brothers | 1
+Pandemona | 1
+Catoblepas | 1
+Belias | 1
+Zalera | 1
+Mateus | 1
+Ultima | 1
+Lakshmi | 1
+Sephirot | 1
+Neo Bahamut | 1
+Bahamut ZERO | 1
+Choco/Mog | 1
+Hashmal | 1
+Zodiark | 1
+Asura | 1
+Mist Dragon | 1
+Gilgamesh | 1
+Hecatoncheir | 1
+Kirin | 1
+Unicorn | 1
+Shemhazai | 1
+Ravana | 1
+Sleipnir | 1
+
+## rpg-0034 | medium | Name a boss from Dark Souls, Dark Souls II or Dark Souls III
+notes: Base games and DLC.
+Ornstein and Smough | O&S; Ornstein; Smough | 14
+Artorias the Abysswalker | Artorias | 8
+Nameless King | King of the Storm | 6
+Slave Knight Gael | Gael | 6
+Gwyn, Lord of Cinder | Gwyn | 6
+Soul of Cinder | 4
+Pontiff Sulyvahn | Pontiff | 4
+Abyss Watchers | 4
+Sif | Great Grey Wolf Sif | 5
+Capra Demon | 3
+Asylum Demon | 3
+Taurus Demon | 2
+Bell Gargoyles | 2
+Gaping Dragon | 2
+Moonlight Butterfly | 1
+Chaos Witch Quelaag | Quelaag | 2
+Iron Golem | 1
+Dark Sun Gwyndolin | Gwyndolin | 1
+Four Kings | 2
+Seath the Scaleless | Seath | 2
+Pinwheel | 2
+Gravelord Nito | Nito | 1
+Bed of Chaos | 2
+Ceaseless Discharge | 1
+Demon Firesage | 1
+Centipede Demon | 1
+Crossbreed Priscilla | Priscilla | 1
+Stray Demon | 1
+Sanctuary Guardian | 1
+Manus, Father of the Abyss | Manus | 2
+Black Dragon Kalameet | Kalameet | 1
+The Last Giant | 1
+The Pursuer | 2
+Dragonrider | 1
+Old Dragonslayer | 1
+Flexile Sentry | 1
+Ruin Sentinels | 1
+The Lost Sinner | 1
+Belfry Gargoyles | 1
+Executioner's Chariot | 1
+Skeleton Lords | 1
+Covetous Demon | 1
+Mytha, the Baneful Queen | Mytha | 1
+Smelter Demon | 1
+Old Iron King | 1
+Royal Rat Vanguard | 1
+Royal Rat Authority | 1
+Scorpioness Najka | 1
+The Duke's Dear Freja | Freja | 1
+Prowling Magus and Congregation | 1
+Demon of Song | 1
+Velstadt, the Royal Aegis | Velstadt | 1
+Vendrick | King Vendrick | 1
+Guardian Dragon | 1
+Ancient Dragon | 1
+Giant Lord | 1
+Throne Watcher and Defender | 1
+Nashandra | 1
+Aldia, Scholar of the First Sin | Aldia | 1
+Darklurker | 1
+Fume Knight | 1
+Sir Alonne | 1
+Sinh, the Slumbering Dragon | Sinh | 1
+Burnt Ivory King | 1
+Lud and Zallen | 1
+Elana, the Squalid Queen | Elana | 1
+Iudex Gundyr | 2
+Vordt of the Boreal Valley | Vordt | 1
+Curse-Rotted Greatwood | 1
+Crystal Sage | 1
+Deacons of the Deep | 1
+High Lord Wolnir | Wolnir | 1
+Old Demon King | 1
+Yhorm the Giant | Yhorm | 1
+Aldrich, Devourer of Gods | Aldrich | 1
+Dancer of the Boreal Valley | Dancer | 2
+Dragonslayer Armour | 1
+Oceiros, the Consumed King | Oceiros | 1
+Champion Gundyr | 1
+Ancient Wyvern | 1
+Lorian and Lothric | Twin Princes | 2
+Sister Friede | Friede | 2
+Champion's Gravetender | 1
+Demon Prince | 1
+Darkeater Midir | Midir | 2
+Halflight, Spear of the Church | Halflight | 1
+
+## rpg-0035 | hard | Name a companion from Pillars of Eternity or its sequel
+notes: Companions and sidekicks from Pillars of Eternity (incl. The White March) and Pillars of Eternity II: Deadfire.
+Edér | Eder Tecerny | 16
+Aloth | Aloth Corfiser | 14
+Durance | 8
+Pallegina | 8
+Xoti | 7
+Kana Rua | Kana | 6
+Sagani | 5
+Grieving Mother | 5
+Hiravias | 4
+Tekēhu | 4
+Serafen | 4
+Maia Rua | Maia | 4
+Zahua | 2
+Maneha | 2
+The Devil of Caroc | 2
+Konstanten | 1
+Ydwin | 1
+Vatnir | 1
+Rekke | 1
+Fassina | 1
+Mirke | 1
+
+## rpg-0036 | easy | Name a game in the Persona series
+notes: Mainline and spin-off Persona games released before 2026.
+Persona 5 | P5 | 22
+Persona 4 | P4 | 14
+Persona 3 | P3 | 12
+Persona 5 Royal | P5R | 10
+Persona 4 Golden | P4G | 7
+Persona 3 Reload | P3R | 6
+Persona 3 FES | 2
+Persona 3 Portable | P3P | 3
+Persona 5 Strikers | 3
+Persona 5 Tactica | 2
+Persona Q: Shadow of the Labyrinth | Persona Q | 2
+Persona Q2: New Cinema Labyrinth | Persona Q2 | 1
+Persona 4 Arena | P4A | 2
+Persona 4 Arena Ultimax | 1
+Persona 4: Dancing All Night | 1
+Persona 3: Dancing in Moonlight | 1
+Persona 5: Dancing in Starlight | 1
+Revelations: Persona | Persona 1; Persona | 3
+Persona 2: Innocent Sin | Innocent Sin | 2
+Persona 2: Eternal Punishment | Eternal Punishment | 1
+Persona 5: The Phantom X | The Phantom X | 1
+
+## rpg-0037 | medium | Name a race from The Elder Scrolls lore
+notes: Playable races plus lore races of Tamriel and beyond.
+Khajiit | 16
+Argonian | 12
+Nord | 12
+Dunmer | Dark Elf | 8
+Altmer | High Elf | 6
+Bosmer | Wood Elf | 5
+Orsimer | Orc | 6
+Imperial | 5
+Breton | 4
+Redguard | 4
+Dwemer | Dwarves | 5
+Falmer | Snow Elf | 4
+Ayleid | 2
+Maormer | Sea Elf | 2
+Sload | 1
+Kothringi | 1
+Tsaesci | 1
+Ka Po' Tun | 1
+Imga | 1
+Lilmothiit | 1
+Chimer | 1
+Aldmer | 1
+Giants | 1
+Dreugh | 1
+Riekling | 1
+
+## rpg-0038 | easy | Name a creature or enemy from Skyrim
+notes: Creatures and monsters from the base game and DLC (generic types, not named individuals).
+Dragon | 18
+Draugr | 12
+Mudcrab | 7
+Skeever | 6
+Giant | 6
+Mammoth | 4
+Sabre Cat | 4
+Frost Troll | Troll | 4
+Spriggan | 3
+Falmer | 3
+Chaurus | 2
+Frostbite Spider | Spider | 3
+Dwarven Spider | 1
+Dwarven Centurion | 1
+Dwarven Sphere | 1
+Hagraven | 2
+Wispmother | 1
+Ice Wraith | 1
+Horker | 2
+Slaughterfish | 2
+Wolf | 2
+Bear | 2
+Elk | 1
+Werewolf | 2
+Vampire | 2
+Flame Atronach | Atronach | 1
+Frost Atronach | 1
+Storm Atronach | 1
+Dremora | 1
+Dragon Priest | 1
+Ash Spawn | 1
+Netch | 1
+Riekling | 1
+Lurker | 1
+Seeker | 1
+Gargoyle | 1
+Death Hound | 1
+Bandit | 2
+Forsworn | 1
+Necromancer | 1
+Skeleton | 1
+Wisp | 1
+Bristleback | 1
+Ash Hopper | 1
+Chaurus Hunter | 1
+Vampire Lord | 1
+Werebear | 1
+Goat | 1
+Fox | 1
+Hare | Rabbit | 1
+Deer | 1
+Horse | 1
+Chicken | 1
+Cow | 1
+Dog | 1
+
+## rpg-0039 | medium | Name an alien species from the Mass Effect series
+Asari | 14
+Krogan | 12
+Turian | 12
+Quarian | 10
+Salarian | 9
+Geth | 8
+Reapers | Reaper | 6
+Protheans | Prothean | 5
+Batarian | 3
+Drell | 3
+Hanar | 2
+Elcor | 2
+Volus | 2
+Vorcha | 2
+Rachni | 2
+Collectors | 1
+Keepers | 1
+Yahg | 1
+Leviathans | Leviathan | 1
+Raloi | 1
+Angara | 1
+Kett | 1
+Remnant | 1
+Jardaan | 1
+Varren | 1
+Thresher Maw | 1
+Pyjak | 1
+Humans | Human | 1
+
+## rpg-0040 | hard | Name a game in the Trails (Legend of Heroes: Kiseki) series
+notes: Kiseki/Trails games released in English or Japanese before 2026, including the remake.
+Trails in the Sky | Trails in the Sky FC; Sora no Kiseki | 12
+Trails of Cold Steel | Cold Steel | 12
+Trails in the Sky SC | Trails in the Sky Second Chapter | 6
+Trails in the Sky the 3rd | Trails in the Sky 3rd | 4
+Trails from Zero | Zero no Kiseki | 6
+Trails to Azure | Ao no Kiseki | 5
+Trails of Cold Steel II | Cold Steel II | 5
+Trails of Cold Steel III | Cold Steel III | 4
+Trails of Cold Steel IV | Cold Steel IV | 4
+Trails into Reverie | Hajimari no Kiseki | 4
+Trails through Daybreak | Kuro no Kiseki | 6
+Trails through Daybreak II | Kuro no Kiseki II | 3
+Trails beyond the Horizon | Kai no Kiseki | 3
+Trails in the Sky 1st Chapter | 2
+Nayuta no Kiseki | Legend of Nayuta; Boundless Trails | 1
+Akatsuki no Kiseki | 1
+
+## rpg-0041 | medium | Name a character from Final Fantasy X or X-2
+Tidus | 18
+Yuna | 16
+Auron | 10
+Rikku | 9
+Wakka | 8
+Lulu | 7
+Kimahri Ronso | Kimahri | 6
+Seymour Guado | Seymour | 5
+Jecht | 5
+Braska | 2
+Yu Yevon | 1
+Cid | 1
+Brother | 1
+Paine | 3
+Maester Kinoc | Kinoc | 1
+Maester Mika | Mika | 1
+Kelk Ronso | 1
+Dona | 1
+Barthello | 1
+Isaaru | 1
+Belgemine | 1
+O'aka XXIII | O'aka | 1
+Rin | 1
+Shelinda | 1
+Lucil | 1
+Yunalesca | Lady Yunalesca | 2
+Zaon | 1
+Datto | 1
+Letty | 1
+Keepa | 1
+Jassu | 1
+Botta | 1
+Biran Ronso | Biran | 1
+Yenke Ronso | Yenke | 1
+Gatta | 1
+Luzzu | 1
+Lenne | 1
+Shuyin | 1
+Nooj | 1
+Baralai | 1
+Gippal | 1
+Leblanc | 1
+Shinra | 1
+Buddy | 1
+Jyscal Guado | 1
+Tromell Guado | Tromell | 1
+Clasko | 1
+Elma | 1
+
+## rpg-0042 | easy | Name a guild or faction from The Elder Scrolls series
+notes: Joinable guilds and notable factions from any single-player Elder Scrolls game.
+Dark Brotherhood | 18
+Thieves Guild | 16
+Companions | 8
+College of Winterhold | 6
+Mages Guild | 6
+Fighters Guild | 5
+Stormcloaks | 6
+Imperial Legion | 5
+Thalmor | 5
+Dawnguard | 4
+Volkihar | Volkihar Clan | 3
+Blades | 3
+Greybeards | 3
+Silver Hand | 2
+Forsworn | 2
+Psijic Order | Psijics | 2
+Morag Tong | 2
+Vigilants of Stendarr | Vigil of Stendarr | 1
+Penitus Oculatus | 1
+Bards College | 1
+House Hlaalu | Hlaalu | 1
+House Redoran | Redoran | 1
+House Telvanni | Telvanni | 2
+Tribunal Temple | 1
+Imperial Cult | 1
+East Empire Company | 1
+Camonna Tong | 1
+Mythic Dawn | 2
+Blackwood Company | 1
+Knights of the Nine | 1
+Order of the Black Worm | 1
+Six House | Sixth House; House Dagoth | 1
+
+## rpg-0043 | medium | Name a consumable item from the Fallout series
+notes: Chems, aid items, food and drink from any Fallout game.
+Stimpak | 18
+Nuka-Cola | 12
+RadAway | 10
+Rad-X | 6
+Nuka-Cola Quantum | 5
+Jet | 5
+Psycho | 4
+Mentats | 5
+Buffout | 3
+Med-X | 3
+Fixer | 1
+Addictol | 1
+Super Stimpak | 1
+Stealth Boy | 1
+Sunset Sarsaparilla | 2
+Purified Water | 1
+Dirty Water | 1
+Mutfruit | 1
+Iguana on a Stick | 1
+Sugar Bombs | 1
+Fancy Lads Snack Cakes | 1
+Cram | 1
+BlamCo Mac and Cheese | 1
+Day Tripper | 1
+X-Cell | 1
+Ultrajet | 1
+Cateye | 1
+Turbo | 1
+Hydra | 1
+Buffjet | 1
+Radroach Meat | 1
+Brahmin Milk | 1
+Salisbury Steak | 1
+Healing Powder | 1
+Doctor's Bag | 1
+Antidote | 1
+Whiskey | 1
+Beer | 1
+Vodka | 1
+Rum and Nuka | 1
+Yao Guai Meat | 1
+Deathclaw Steak | 1
+Gecko Kebab | 1
+Ant Nectar | 1
+Nuka-Cola Cherry | 1
+
+## rpg-0044 | hard | Name a character from Chrono Cross
+notes: Playable characters plus major story characters.
+Serge | 16
+Kid | 14
+Lynx | 8
+Harle | 6
+Glenn | 4
+Leena | 4
+Guile | 3
+Nikki | 3
+Riddel | 2
+Karsh | 2
+Zoah | 1
+Marcy | 1
+Viper | 1
+Korcha | 2
+Macha | 1
+Razzly | 1
+Poshul | 2
+Pierre | 1
+Sneff | 1
+Starky | 1
+Orlha | 1
+Luccia | 1
+Fargo | 1
+Norris | 1
+Radius | 1
+Mojo | 1
+Sprigg | 1
+Turnip | 1
+Funguy | 1
+Grobyc | 1
+Irenes | 1
+Steena | 1
+Van | 1
+Doc | 1
+Miki | 1
+Zappa | 1
+Draggy | 1
+Mel | 1
+Leah | 1
+Skelly | 1
+NeoFio | 1
+Janice | 1
+Orcha | 1
+Pip | 1
+Greco | 1
+FATE | 1
+Belthasar | 1
+Schala | 1
+Solt | 1
+Peppor | 1
+
+## rpg-0045 | medium | Name a Persona used by a party member in Persona 3, 4 or 5
+notes: Initial, evolved and ultimate Personas of playable party members (including the protagonists' starting Personas).
+Arsene | 16
+Izanagi | 10
+Orpheus | 10
+Thanatos | 5
+Jiraiya | 4
+Captain Kidd | 4
+Carmen | 4
+Johanna | 3
+Zorro | 4
+Goemon | 3
+Necronomicon | 3
+Milady | 2
+Robin Hood | 3
+Loki | 3
+Satanael | 3
+Raoul | 1
+Seiten Taisei | 1
+William | 1
+Hecate | 1
+Celestine | 1
+Kamu Susano-o | 1
+Gorokichi | 1
+Anat | 1
+Agnes | 1
+Prometheus | 1
+Al Azif | 1
+Astarte | 1
+Lucy | 1
+Mercurius | 1
+Cendrillon | 1
+Vanadis | 1
+Ella | 1
+Hereward | 1
+Izanagi-no-Okami | 2
+Magatsu-Izanagi | 1
+Susano-o | 1
+Takehaya Susano-o | 1
+Tomoe | 2
+Suzuka Gongen | 1
+Haraedo-no-Okami | 1
+Konohana Sakuya | 1
+Amaterasu | 1
+Sumeo-Okami | 1
+Take-Mikazuchi | 2
+Rokuten Maoh | 1
+Takeji Zaiten | 1
+Kintoki-Douji | 1
+Kamui | 1
+Kamui-Moshiri | 1
+Sukuna-Hikona | 1
+Yamato-Takeru | 1
+Yamato-Sumeragi | 1
+Himiko | 1
+Kanzeon | 1
+Kouzeon | 1
+Hermes | 2
+Trismegistus | 1
+Io | 1
+Isis | 1
+Polydeuces | 1
+Caesar | 1
+Penthesilea | 1
+Artemisia | 1
+Palladion | 1
+Athena | 1
+Pallas Athena | 1
+Nemesis | 1
+Kala-Nemi | 1
+Cerberus | 1
+Lucia | 1
+Juno | 1
+Castor | 1
+Psyche | 1
+Messiah | 1
+
+## rpg-0046 | medium | Name a weapon from Elden Ring
+notes: Weapons, staves and seals from the base game or Shadow of the Erdtree. Shields excluded.
+Moonveil | 12
+Rivers of Blood | 12
+Blasphemous Blade | 6
+Sword of Night and Flame | 6
+Dark Moon Greatsword | 6
+Bloodhound's Fang | 5
+Uchigatana | 6
+Nagakiba | 3
+Zweihander | 4
+Claymore | 2
+Greatsword | 2
+Lordsworn's Greatsword | 1
+Starscourge Greatsword | 2
+Ruins Greatsword | 1
+Godslayer's Greatsword | 1
+Grafted Blade Greatsword | 1
+Giant-Crusher | 1
+Great Stars | 1
+Mohgwyn's Sacred Spear | 1
+Siluria's Tree | 1
+Rotten Crystal Sword | 1
+Hand of Malenia | 2
+Eleonora's Poleblade | 1
+Golden Order Greatsword | 1
+Marais Executioner's Sword | 1
+Wing of Astel | 1
+Morgott's Cursed Sword | 1
+Bolt of Gransax | 1
+Dragon King's Cragblade | 1
+Sacred Relic Sword | 1
+Meteoric Ore Blade | 1
+Reduvia | 1
+Black Knife | 1
+Dagger | 1
+Misericorde | 1
+Sword of Milos | 1
+Bloodhound Claws | 1
+Ghiza's Wheel | 1
+Winged Scythe | 1
+Halo Scythe | 1
+Grave Scythe | 1
+Treespear | 1
+Dragon Halberd | 1
+Loretta's War Sickle | 1
+Commander's Standard | 1
+Golden Halberd | 1
+Nightrider Glaive | 1
+Ordovis's Greatsword | 1
+Carian Regal Scepter | 1
+Lusat's Glintstone Staff | 1
+Azur's Glintstone Staff | 1
+Meteorite Staff | 1
+Erdtree Seal | 1
+Golden Order Seal | 1
+Frenzied Flame Seal | 1
+Sword of St. Trina | 1
+Antspur Rapier | 1
+Rogier's Rapier | 1
+Cleanrot Knight's Sword | 1
+Coded Sword | 1
+Envoy's Horn | 1
+Death's Poker | 1
+Ornamental Straight Sword | 1
+Golden Epitaph | 1
+Bastard Sword | 1
+Club | 1
+Longsword | 1
+Broadsword | 1
+Estoc | 1
+Rapier | 1
+Scimitar | 1
+Milady | 1
+Rellana's Twin Blades | 1
+Leda's Sword | 1
+Euporia | 1
+Star-Lined Sword | 1
+Messmer Soldier's Spear | 1
+Spear of the Impaler | 1
+Greatsword of Radahn (Light) | Greatsword of Radahn | 1
+Bloodfiend's Arm | 1
+Anvil Hammer | 1
+Shadow Sunflower Blossom | 1
+
+## rpg-0047 | hard | Name a settlement or major location in Morrowind
+notes: The Elder Scrolls III: Morrowind, including Tribunal and Bloodmoon.
+Balmora | 16
+Vivec | Vivec City | 14
+Seyda Neen | 12
+Ald'ruhn | 7
+Sadrith Mora | 5
+Caldera | 4
+Pelagiad | 4
+Suran | 3
+Ebonheart | 3
+Gnisis | 3
+Maar Gan | 2
+Molag Mar | 2
+Red Mountain | 5
+Ghostgate | 2
+Mournhold | 4
+Raven Rock | 2
+Skaal Village | 1
+Tel Branora | 1
+Tel Aruhn | 1
+Tel Mora | 1
+Tel Vos | 1
+Tel Fyr | 1
+Dagon Fel | 1
+Khuul | 1
+Ald Velothi | 1
+Gnaar Mok | 1
+Hla Oad | 1
+Vos | 1
+Buckmoth Legion Fort | 1
+Fort Moonmoth | 1
+Fort Frostmoth | 1
+Holamayan | 1
+Urshilaku Camp | 1
+Ahemmusa Camp | 1
+Erabenimsun Camp | 1
+Zainab Camp | 1
+Mount Kand | 1
+Dagoth Ur | 2
+Tel Uvirith | 1
+
+## rpg-0048 | medium | Name a main villain from a Final Fantasy game
+notes: Primary antagonists or final bosses of any mainline or spin-off Final Fantasy game.
+Sephiroth | 22
+Kefka Palazzo | Kefka | 14
+Kuja | 6
+Ultimecia | 5
+Seymour Guado | Seymour | 4
+Ardyn Izunia | Ardyn | 5
+Golbez | 3
+Zeromus | 2
+Exdeath | 3
+Garland | 3
+Chaos | 2
+Emperor Mateus | The Emperor; Emperor Palamecia | 2
+Cloud of Darkness | 2
+Xande | 1
+Necron | 1
+Sin | 2
+Yu Yevon | 1
+Vayne Solidor | Vayne | 2
+Barthandelus | 1
+Orphan | 1
+Bhunivelze | 1
+Ultima | 1
+Edea | 1
+Jenova | 1
+Emperor Gestahl | Gestahl | 1
+Zemus | 1
+Zenos yae Galvus | Zenos | 1
+Emet-Selch | 1
+Meteion | 1
+Shuyin | 1
+Feolthanos | 1
+Genesis Rhapsodos | Genesis | 1
+
+## rpg-0049 | medium | Name a skill from The Elder Scrolls V: Skyrim
+notes: The 18 character skills.
+Archery | 14
+One-Handed | 10
+Two-Handed | 8
+Destruction | 9
+Sneak | 8
+Smithing | 8
+Lockpicking | 5
+Restoration | 4
+Alchemy | 5
+Enchanting | 5
+Speech | 4
+Pickpocket | 4
+Illusion | 3
+Conjuration | 3
+Alteration | 3
+Heavy Armor | 3
+Light Armor | 3
+Block | 2
+
+## rpg-0050 | hard | Name a subclass available in Baldur's Gate 3
+notes: As of Patch 8 (2025), including the subclasses it added.
+Oath of Vengeance | Vengeance | 7
+Oath of Devotion | Devotion | 5
+Oath of the Ancients | Ancients | 4
+Oathbreaker | 6
+Oath of the Crown | Crown | 1
+Battle Master | 6
+Eldritch Knight | 6
+Champion | 4
+Arcane Archer | 2
+Thief | 5
+Assassin | 5
+Arcane Trickster | 5
+Swashbuckler | 2
+Berserker | 4
+Wildheart | 3
+Wild Magic | 4
+Path of Giants | Giants | 1
+College of Lore | Lore | 4
+College of Valour | Valour; Valor | 3
+College of Swords | Swords | 3
+College of Glamour | Glamour | 1
+Life Domain | Life | 4
+Light Domain | Light | 2
+Trickery Domain | Trickery | 2
+Knowledge Domain | Knowledge | 1
+Nature Domain | Nature | 1
+Tempest Domain | Tempest | 3
+War Domain | War | 1
+Death Domain | Death | 1
+Circle of the Land | Land | 2
+Circle of the Moon | Moon | 4
+Circle of Spores | Spores | 2
+Circle of Stars | Stars | 1
+Way of the Open Hand | Open Hand | 3
+Way of Shadow | Shadow | 2
+Way of the Four Elements | Four Elements | 2
+Way of the Drunken Master | Drunken Master | 1
+Beast Master | 2
+Hunter | 2
+Gloom Stalker | 4
+Swarmkeeper | 1
+Draconic Bloodline | Draconic | 3
+Storm Sorcery | Storm | 2
+Shadow Magic | 1
+The Archfey | 2
+The Fiend | 2
+The Great Old One | 3
+The Hexblade | 2
+Abjuration | Abjuration School | 1
+Conjuration | Conjuration School | 1
+Divination | Divination School | 1
+Enchantment | Enchantment School | 1
+Evocation | Evocation School | 3
+Illusion | Illusion School | 1
+Necromancy | Necromancy School | 3
+Transmutation | Transmutation School | 1
+Bladesinging | Bladesinger | 2
+
+## rpg-0051 | easy | Name an Electric-type Pokémon move
+notes: Moves whose type is Electric in any main-series game (Z-Moves and Max Moves excluded).
+Thunderbolt | 28
+Thunder | 14
+Thunder Shock | 10
+Thunder Wave | 8
+Thunder Punch | 5
+Volt Tackle | 5
+Spark | 3
+Discharge | 3
+Wild Charge | 3
+Zap Cannon | 2
+Shock Wave | 2
+Charge Beam | 1
+Electro Ball | 2
+Volt Switch | 2
+Thunder Fang | 2
+Nuzzle | 1
+Electroweb | 1
+Charge | 1
+Magnet Rise | 1
+Electric Terrain | 1
+Eerie Impulse | 1
+Parabolic Charge | 1
+Fusion Bolt | 1
+Bolt Strike | 1
+Plasma Fists | 1
+Zing Zap | 1
+Rising Voltage | 1
+Overdrive | 1
+Bolt Beak | 1
+Aura Wheel | 1
+Thunder Cage | 1
+Wildbolt Storm | 1
+Electro Drift | 1
+Double Shock | 1
+Supercell Slam | 1
+Ion Deluge | 1
+Electrify | 1
+Thunderclap | 1
+Zippy Zap | 1
+Buzzy Buzz | 1
+Magnetic Flux | 1
+
+## rpg-0052 | medium | Name a member of Organization XIII from Kingdom Hearts
+notes: The original Organization XIII and the "real" Organization XIII of Kingdom Hearts III.
+Axel | Lea | 16
+Roxas | 12
+Xemnas | 10
+Saïx | Isa | 7
+Xigbar | Braig | 7
+Demyx | 6
+Larxene | 5
+Marluxia | 5
+Luxord | 5
+Xion | 6
+Xaldin | 4
+Vexen | 4
+Zexion | 4
+Lexaeus | 3
+Master Xehanort | Xehanort | 5
+Young Xehanort | 2
+Ansem, Seeker of Darkness | 2
+Terra-Xehanort | 1
+Vanitas | 2
+Dark Riku | Riku Replica | 1
+
+## rpg-0053 | hard | Name a character from Final Fantasy Tactics
+Ramza Beoulve | Ramza | 16
+Delita Heiral | Delita | 12
+Agrias Oaks | Agrias | 8
+Cidolfus Orlandeau | Orlandeau; T.G. Cid; Thunder God Cid | 7
+Mustadio Bunanza | Mustadio | 5
+Alma Beoulve | Alma | 4
+Ovelia Atkascha | Ovelia | 4
+Gaffgarion | Goffard Gaffgarion | 3
+Wiegraf Folles | Wiegraf | 4
+Argath Thadalfus | Argath; Algus | 3
+Rapha Galthena | Rapha; Rafa | 2
+Marach Galthena | Marach; Malak | 1
+Meliadoul Tengille | Meliadoul | 1
+Beowulf Cadmus | Beowulf | 1
+Reis Duelar | Reis | 1
+Cloud Strife | Cloud | 3
+Balthier | 2
+Luso Clemens | Luso | 1
+Construct 8 | Worker 8 | 1
+Zalbaag Beoulve | Zalbaag | 1
+Dycedarg Beoulve | Dycedarg | 1
+Folmarv Tengille | Folmarv; Vormav | 2
+Barrington | Barinten | 1
+Duke Goltanna | Goltanna | 1
+Duke Larg | Larg | 1
+Zalmour Lucianada | Zalmour; Zalmo | 1
+Elmdore | Marquis Elmdore | 1
+Izlude Tengille | Izlude | 1
+Saint Ajora | Ajora | 1
+Ultima | 1
+Boco | 1
+Tietra Heiral | Tietra; Teta | 1
+Milleuda Folles | Milleuda | 1
+Celia | 1
+Lettie | Lede | 1
+
+## rpg-0054 | easy | Name a character from Skyrim
+notes: Named NPCs from The Elder Scrolls V: Skyrim and its DLC.
+Lydia | 18
+Alduin | 10
+Paarthurnax | 9
+Serana | 8
+Ulfric Stormcloak | Ulfric | 8
+Nazeem | 6
+Jarl Balgruuf | Balgruuf | 5
+Belethor | 3
+General Tullius | Tullius | 3
+Delphine | 3
+Esbern | 2
+Brynjolf | 3
+Mercer Frey | Mercer | 2
+Karliah | 1
+Astrid | 2
+Cicero | 3
+Nazir | 1
+Babette | 1
+Festus Krex | 1
+Arnbjorn | 1
+Farkas | 2
+Vilkas | 1
+Aela the Huntress | Aela | 2
+Kodlak Whitemane | Kodlak | 1
+Skjor | 1
+Mjoll the Lioness | Mjoll | 2
+Maven Black-Briar | Maven | 2
+Sven | 1
+Camilla Valerius | Camilla | 1
+Faendal | 1
+Hadvar | 2
+Ralof | 2
+Lucan Valerius | 1
+Gerdur | 1
+Alvor | 1
+Tolfdir | 1
+Ancano | 1
+Savos Aren | 1
+J'zargo | 2
+Brelyna Maryon | Brelyna | 1
+Onmund | 1
+Urag gro-Shub | Urag | 1
+Arngeir | 1
+Miraak | 2
+Harkon | 1
+Isran | 1
+Dexion Evicus | Dexion | 1
+Valerica | 1
+M'aiq the Liar | M'aiq | 2
+Elisif the Fair | Elisif | 1
+Galmar Stone-Fist | Galmar | 1
+Legate Rikke | Rikke | 1
+Elenwen | 1
+Ondolemar | 1
+Calcelmo | 1
+Eorlund Gray-Mane | Eorlund | 1
+Adrianne Avenicci | Adrianne | 1
+Ysolda | 1
+Uthgerd the Unbroken | Uthgerd | 1
+Barbas | 1
+Meeko | 1
+Erik the Slayer | Erik | 1
+Heimskr | 1
+Odahviing | 1
+Durnehviir | 1
+Sheogorath | 1
+Hermaeus Mora | 1
+Frea | 1
+Neloth | 1
+Teldryn Sero | Teldryn | 1
+Marcurio | 1
+Aventus Aretino | Aventus | 1
+Amaund Motierre | 1
+Vex | 1
+Delvin Mallory | Delvin | 1
+Ri'saad | 1
+Gabriella | 1
+Veezara | 1
+
+## rpg-0055 | medium | Name a Pokémon Nature
+notes: The 25 Natures.
+Adamant | 14
+Modest | 12
+Jolly | 12
+Timid | 10
+Bold | 6
+Calm | 5
+Careful | 4
+Impish | 4
+Brave | 4
+Quiet | 3
+Relaxed | 3
+Sassy | 3
+Lonely | 2
+Mild | 2
+Hasty | 3
+Naive | 3
+Rash | 2
+Gentle | 2
+Lax | 2
+Naughty | 2
+Hardy | 2
+Docile | 2
+Serious | 2
+Bashful | 2
+Quirky | 2
+
+## rpg-0056 | medium | Name a region or location from Elden Ring
+notes: Regions, legacy dungeons and major landmarks from the base game or Shadow of the Erdtree.
+Limgrave | 16
+Liurnia of the Lakes | Liurnia | 10
+Caelid | 10
+Stormveil Castle | Stormveil | 8
+Leyndell, Royal Capital | Leyndell | 6
+Altus Plateau | 5
+Raya Lucaria Academy | Raya Lucaria | 5
+Roundtable Hold | 4
+Mt. Gelmir | 3
+Volcano Manor | 3
+Mountaintops of the Giants | 3
+Consecrated Snowfield | 2
+Weeping Peninsula | 3
+Dragonbarrow | 2
+Siofra River | 2
+Ainsel River | 1
+Nokron, Eternal City | Nokron | 2
+Nokstella, Eternal City | Nokstella | 1
+Deeprot Depths | 1
+Lake of Rot | 2
+Mohgwyn Palace | 2
+Crumbling Farum Azula | Farum Azula | 3
+Miquella's Haligtree | Haligtree | 3
+Elphael, Brace of the Haligtree | Elphael | 1
+Stranded Graveyard | 1
+Chapel of Anticipation | 1
+Leyndell, Ashen Capital | Ashen Capital | 1
+Subterranean Shunning-Grounds | 1
+Caria Manor | 1
+Castle Morne | 1
+Redmane Castle | 1
+Sellia, Town of Sorcery | Sellia | 1
+Fort Haight | 1
+Church of Elleh | 1
+Land of Shadow | Realm of Shadow | 2
+Gravesite Plain | 1
+Scadu Altus | 1
+Shadow Keep | 1
+Belurat, Tower Settlement | Belurat | 1
+Enir-Ilim | 1
+Cerulean Coast | 1
+Jagged Peak | 1
+Abyssal Woods | 1
+Ancient Ruins of Rauh | 1
+Charo's Hidden Grave | 1
+Rauh Base | 1
+Stone Coffin Fissure | 1
+Castle Ensis | 1
+Shaman Village | 1
+
+## rpg-0057 | hard | Name a location from Fallout or Fallout 2
+notes: Towns and major locations from the original Fallout (1997) and Fallout 2 (1998).
+Vault 13 | 12
+Arroyo | 8
+Shady Sands | 7
+Junktown | 6
+The Hub | 7
+Necropolis | 5
+The Boneyard | Los Angeles | 5
+Lost Hills | Brotherhood of Steel bunker | 3
+Mariposa Military Base | Mariposa | 5
+The Glow | 4
+The Cathedral | 3
+Adytum | 2
+Klamath | 4
+The Den | 4
+Modoc | 3
+Vault City | 5
+Gecko | 3
+Broken Hills | 2
+New Reno | 6
+Redding | 2
+Sierra Army Depot | 1
+New California Republic | NCR | 4
+Vault 15 | 2
+San Francisco | 2
+Navarro | 3
+Enclave Oil Rig | Poseidon Oil Rig; Oil Rig | 3
+Toxic Caves | 1
+Golgotha | 1
+
+## rpg-0058 | easy | Name a game in the Kingdom Hearts series
+notes: Any Kingdom Hearts game, remake or collection released before 2026.
+Kingdom Hearts | KH1 | 18
+Kingdom Hearts II | KH2 | 16
+Kingdom Hearts III | KH3 | 14
+Kingdom Hearts: Chain of Memories | Chain of Memories | 7
+Kingdom Hearts Birth by Sleep | Birth by Sleep; BBS | 9
+Kingdom Hearts 358/2 Days | 358/2 Days; Days | 6
+Kingdom Hearts Dream Drop Distance | Dream Drop Distance; DDD | 5
+Kingdom Hearts Re:coded | Re:coded | 3
+Kingdom Hearts coded | 1
+Kingdom Hearts Re:Chain of Memories | Re:Chain of Memories | 2
+Kingdom Hearts 0.2: Birth by Sleep – A Fragmentary Passage | A Fragmentary Passage; 0.2 | 2
+Kingdom Hearts χ | Kingdom Hearts Chi; Kingdom Hearts Unchained χ; Union χ | 2
+Kingdom Hearts Melody of Memory | Melody of Memory | 3
+Kingdom Hearts Dark Road | Dark Road | 1
+Kingdom Hearts HD 1.5 ReMIX | 1.5 ReMIX | 2
+Kingdom Hearts HD 2.5 ReMIX | 2.5 ReMIX | 1
+Kingdom Hearts HD 2.8 Final Chapter Prologue | 2.8 Final Chapter Prologue | 1
+Kingdom Hearts III Re Mind | Re Mind | 2
+Kingdom Hearts V CAST | 1
+Kingdom Hearts Final Mix | 1
+Kingdom Hearts II Final Mix | 1
+Kingdom Hearts Birth by Sleep Final Mix | 1
+Kingdom Hearts All-in-One Package | 1
+
+## rpg-0059 | medium | Name a Persona 4 character
+notes: Persona 4 and Persona 4 Golden.
+Yu Narukami | Yu; Souji Seta | 14
+Teddie | Kuma | 12
+Yosuke Hanamura | Yosuke | 11
+Chie Satonaka | Chie | 10
+Yukiko Amagi | Yukiko | 9
+Kanji Tatsumi | Kanji | 9
+Rise Kujikawa | Rise | 8
+Naoto Shirogane | Naoto | 8
+Nanako Dojima | Nanako | 6
+Ryotaro Dojima | Dojima | 4
+Tohru Adachi | Adachi | 6
+Marie | 3
+Margaret | 2
+Igor | 2
+Izanami | 2
+Ameno-sagiri | 1
+Taro Namatame | Namatame | 1
+Mitsuo Kubo | Mitsuo | 1
+Yumi Ozawa | Yumi | 1
+Ai Ebihara | Ai | 1
+Kou Ichijo | Kou | 1
+Daisuke Nagase | Daisuke | 1
+Naoki Konishi | Naoki | 1
+Saki Konishi | Saki | 1
+Mayumi Yamano | 1
+Hisano Kuroda | Hisano | 1
+Shu Nakajima | Shu | 1
+Ayane Matsunaga | Ayane | 1
+Sayoko Uehara | Sayoko | 1
+Kinshiro Morooka | Morooka; King Moron | 2
+Noriko Kashiwagi | Kashiwagi | 1
+Fox | 1
+
+## rpg-0060 | hard | Name a Standing Stone from Skyrim
+notes: The 13 Standing Stones of Skyrim plus the six All-Maker Stones of Solstheim (Dragonborn).
+The Warrior Stone | Warrior | 12
+The Mage Stone | Mage | 12
+The Thief Stone | Thief | 12
+The Lover Stone | Lover | 8
+The Lord Stone | Lord | 6
+The Lady Stone | Lady | 5
+The Steed Stone | Steed | 6
+The Atronach Stone | Atronach | 6
+The Apprentice Stone | Apprentice | 4
+The Ritual Stone | Ritual | 4
+The Shadow Stone | Shadow | 5
+The Tower Stone | Tower | 4
+The Serpent Stone | Serpent | 4
+Beast Stone | 1
+Earth Stone | 1
+Sun Stone | 1
+Tree Stone | 1
+Water Stone | 1
+Wind Stone | 1
+
+## rpg-0061 | easy | Name a creature or enemy type from the Fallout series
+notes: Creatures, mutants and robots from any Fallout game (generic types, not named individuals).
+Deathclaw | 22
+Radroach | 10
+Super Mutant | 10
+Feral Ghoul | Ghoul | 10
+Mole Rat | 6
+Bloatfly | 4
+Radscorpion | 5
+Yao Guai | 4
+Mirelurk | 5
+Brahmin | 4
+Cazador | 3
+Gecko | 3
+Nightstalker | 2
+Centaur | 2
+Behemoth | 2
+Protectron | 2
+Sentry Bot | 2
+Assaultron | 2
+Eyebot | 1
+Robobrain | 1
+Mister Gutsy | Mr. Gutsy | 2
+Mister Handy | Mr. Handy | 2
+Synth | 2
+Gulper | 1
+Fog Crawler | 1
+Bloodbug | 1
+Stingwing | 1
+Mirelurk Queen | 1
+Mirelurk King | 1
+Radstag | 1
+Mutant Hound | 1
+Scorchbeast | 2
+Wendigo | 1
+Mothman | 2
+Grafton Monster | 1
+Snallygaster | 1
+Flatwoods Monster | 1
+Glowing One | 1
+Spore Carrier | 1
+Floater | 1
+Wanamingo | 1
+Golden Gecko | 1
+Fire Gecko | 1
+Lakelurk | 1
+Spore Plant | 1
+Tunneler | 1
+Giant Ant | Ant | 1
+Fire Ant | 1
+Bighorner | 1
+Radrat | 1
+Mongrel | 1
+Albino Radscorpion | 1
+Legendary Deathclaw | 1
+Mantis | 1
+
+## rpg-0062 | medium | Name a Daedric artifact from Skyrim
+notes: Artifacts given by Daedric Princes in Skyrim and its DLC.
+Wabbajack | 16
+Azura's Star | 10
+Mehrunes' Razor | 9
+Dawnbreaker | 8
+Ebony Blade | 7
+Mace of Molag Bal | 6
+Masque of Clavicus Vile | 4
+Ring of Hircine | 4
+Savior's Hide | 3
+Ring of Namira | 3
+Sanguine Rose | 3
+Skull of Corruption | 3
+Spellbreaker | 2
+Volendrung | 4
+Oghma Infinium | 5
+Ebony Mail | 3
+Skeleton Key | 4
+Rueful Axe | 2
+Black Star | 3
+
+## rpg-0063 | medium | Name a playable or major character in Final Fantasy VI
+Terra Branford | Terra; Tina | 14
+Kefka Palazzo | Kefka | 14
+Locke Cole | Locke | 10
+Celes Chere | Celes | 9
+Edgar Roni Figaro | Edgar | 6
+Sabin Rene Figaro | Sabin; Mash | 6
+Cyan Garamonde | Cyan | 5
+Shadow | 6
+Setzer Gabbiani | Setzer | 4
+Gau | 4
+Strago Magus | Strago | 2
+Relm Arrowny | Relm | 3
+Mog | 2
+Umaro | 2
+Gogo | 2
+Emperor Gestahl | Gestahl | 2
+General Leo | Leo | 2
+Ultros | 3
+Banon | 1
+Biggs | 1
+Wedge | 1
+Maduin | 1
+Madeline | 1
+Interceptor | 1
+Duncan | 1
+Daryl | 1
+Typhon | Chupon | 1
+Siegfried | 1
+Rachel | 1
+Cid Del Norte Marquez | Cid | 1
+Arvis | 1
+Owzer | 1
+Lone Wolf | 1
+Ramuh | 1
+
+## rpg-0064 | hard | Name a game in the Atelier series
+notes: Mainline and spin-off Atelier games released before 2026.
+Atelier Ryza: Ever Darkness and the Secret Hideout | Atelier Ryza; Ryza | 14
+Atelier Ryza 2: Lost Legends and the Secret Fairy | Atelier Ryza 2; Ryza 2 | 6
+Atelier Ryza 3: Alchemist of the End and the Secret Key | Atelier Ryza 3; Ryza 3 | 4
+Atelier Sophie: The Alchemist of the Mysterious Book | Atelier Sophie; Sophie | 6
+Atelier Sophie 2: The Alchemist of the Mysterious Dream | Atelier Sophie 2; Sophie 2 | 3
+Atelier Rorona | Rorona | 6
+Atelier Totori | Totori | 5
+Atelier Meruru | Meruru | 5
+Atelier Ayesha | Ayesha | 4
+Atelier Escha and Logy | Escha and Logy | 3
+Atelier Shallie | Shallie | 3
+Atelier Firis | Firis | 3
+Atelier Lydie and Suelle | Lydie and Suelle | 3
+Atelier Lulua | Lulua | 2
+Atelier Marie | Marie | 3
+Atelier Elie | Elie | 2
+Atelier Lilie | Lilie | 1
+Atelier Judie | Judie | 1
+Atelier Viorate | Viorate | 1
+Atelier Iris: Eternal Mana | Atelier Iris | 3
+Atelier Iris 2: The Azoth of Destiny | Atelier Iris 2 | 1
+Atelier Iris 3: Grand Phantasm | Atelier Iris 3 | 1
+Atelier Annie | Annie | 1
+Atelier Lina | 1
+Atelier Resleriana | Resleriana | 1
+Atelier Yumia | Yumia | 2
+Atelier Elkrone | 1
+Mana Khemia: Alchemists of Al-Revis | Mana Khemia | 1
+Mana Khemia 2 | 1
+
+## rpg-0065 | easy | Name a JRPG series or franchise
+notes: Japanese role-playing game series (turn-based, action or tactical) with at least two games.
+Final Fantasy | FF | 24
+Dragon Quest | Dragon Warrior | 12
+Pokémon | 10
+Persona | 10
+Kingdom Hearts | 8
+Tales of | Tales | 5
+Xenoblade Chronicles | Xenoblade | 4
+Fire Emblem | 4
+Shin Megami Tensei | SMT; Megami Tensei | 4
+Chrono | Chrono Trigger; Chrono Cross | 3
+Star Ocean | 2
+Suikoden | 2
+Ys | 1
+The Legend of Heroes | Trails; Kiseki | 2
+Atelier | 1
+Octopath Traveler | 3
+Bravely Default | 2
+SaGa | Romancing SaGa | 1
+Mana | Secret of Mana; Seiken Densetsu | 2
+Breath of Fire | 2
+Lufia | 1
+Phantasy Star | 1
+Grandia | 1
+Wild Arms | 1
+Shining | Shining Force | 1
+Mother | EarthBound | 2
+Mario and Luigi | 1
+Paper Mario | 1
+Disgaea | 2
+Valkyria Chronicles | 1
+Like a Dragon | Yakuza | 2
+Digimon Story | 1
+Ni no Kuni | 2
+Lunar | 1
+Golden Sun | 2
+NieR | 2
+Drakengard | 1
+Etrian Odyssey | 1
+Hyperdimension Neptunia | Neptunia | 1
+Arc the Lad | 1
+Xenosaga | 1
+Monster Hunter | 2
+Dragon's Dogma | 1
+Granblue Fantasy | 1
+Rune Factory | 1
+Ar tonelico | 1
+Langrisser | 1
+Tactics Ogre | 1
+
+## rpg-0066 | medium | Name a game in the Monster Hunter series
+notes: Main and spin-off Monster Hunter games (including expansions), released before 2026.
+Monster Hunter: World | MH World; MHW | 18
+Monster Hunter Rise | MH Rise; MHR | 12
+Monster Hunter Wilds | MH Wilds | 10
+Monster Hunter World: Iceborne | Iceborne | 6
+Monster Hunter Rise: Sunbreak | Sunbreak | 4
+Monster Hunter Generations Ultimate | MHGU; Monster Hunter XX | 5
+Monster Hunter Generations | Monster Hunter X; MHGen | 3
+Monster Hunter 4 Ultimate | MH4U | 5
+Monster Hunter 4 | MH4 | 2
+Monster Hunter 3 Ultimate | MH3U | 3
+Monster Hunter Tri | MH3 | 3
+Monster Hunter Freedom Unite | MHFU | 4
+Monster Hunter Freedom | 2
+Monster Hunter Freedom 2 | 1
+Monster Hunter Portable 3rd | MHP3rd | 1
+Monster Hunter | Monster Hunter 1 | 4
+Monster Hunter 2 | Monster Hunter Dos | 1
+Monster Hunter G | 1
+Monster Hunter Frontier | 1
+Monster Hunter Stories | 2
+Monster Hunter Stories 2: Wings of Ruin | Monster Hunter Stories 2 | 2
+Monster Hunter Now | 2
+Monster Hunter Explore | 1
+Monster Hunter Online | 1
+
+## rpg-0067 | hard | Name a Blue Magic spell from any Final Fantasy game
+notes: Enemy skills learned by Blue Mages (or FFVII's Enemy Skill / FFVIII's Quistis) count.
+White Wind | 10
+Mighty Guard | 10
+1000 Needles | Thousand Needles; Needles | 10
+Bad Breath | 9
+Self-Destruct | 5
+Aqua Breath | 4
+Level 5 Death | L5 Death; Lv.5 Death | 5
+Goblin Punch | 4
+Matra Magic | 2
+Frog Song | 3
+Magic Hammer | 3
+Angel Whisper | 2
+Big Guard | 2
+Dragon Force | 2
+Laser | 1
+Beta | 2
+Roulette | 2
+Death Force | 1
+Trine | 2
+Shadow Flare | 2
+Pond's Chorus | 1
+Flamethrower | 1
+Missile | 2
+Acid | 1
+Mind Blast | 1
+Vampire | 1
+Exploder | 1
+Level 3 Flare | L3 Flare | 1
+L4 Suicide | Level 4 Suicide | 1
+Ray Bomb | 1
+Electrocute | 1
+Degenerator | 1
+Ultra Waves | 1
+Quasar | 1
+
+## rpg-0068 | easy | Name a Grass-type Pokémon move
+notes: Moves whose type is Grass in any main-series game (Z-Moves and Max Moves excluded).
+Vine Whip | 22
+Razor Leaf | 16
+Solar Beam | 14
+Giga Drain | 5
+Leaf Blade | 4
+Leech Seed | 5
+Absorb | 3
+Mega Drain | 3
+Sleep Powder | 3
+Stun Spore | 2
+Petal Dance | 2
+Leaf Storm | 3
+Energy Ball | 3
+Seed Bomb | 2
+Wood Hammer | 2
+Frenzy Plant | 2
+Bullet Seed | 2
+Magical Leaf | 1
+Grass Knot | 1
+Power Whip | 1
+Horn Leech | 1
+Spore | 2
+Cotton Spore | 1
+Synthesis | 1
+Ingrain | 1
+Aromatherapy | 1
+Grass Whistle | 1
+Needle Arm | 1
+Leafage | 1
+Seed Flare | 1
+Petal Blizzard | 1
+Grassy Terrain | 1
+Trop Kick | 1
+Spiky Shield | 1
+Forest's Curse | 1
+Solar Blade | 1
+Leaf Tornado | 1
+Grass Pledge | 1
+Strength Sap | 1
+Apple Acid | 1
+Grav Apple | 1
+Drum Beating | 1
+Branch Poke | 1
+Snap Trap | 1
+Jungle Healing | 1
+Grassy Glide | 1
+Flower Trick | 1
+Trailblaze | 1
+Chloroblast | 1
+Ivy Cudgel | 1
+Matcha Gotcha | 1
+Syrup Bomb | 1
+Cotton Guard | 1
+Worry Seed | 1
+Sappy Seed | 1
+
+## rpg-0069 | medium | Name a black or white magic spell from Final Fantasy
+notes: Standard offensive, healing and support spells from any Final Fantasy game (tiers like Fira/Firaga count separately).
+Fire | 14
+Blizzard | 8
+Thunder | 8
+Cure | 12
+Firaga | 5
+Fira | 4
+Blizzaga | 2
+Blizzara | 1
+Thundaga | 2
+Thundara | 1
+Curaga | 4
+Cura | 3
+Haste | 3
+Slow | 2
+Stop | 2
+Protect | 2
+Shell | 2
+Reflect | 2
+Raise | 4
+Life | 2
+Arise | 2
+Esuna | 3
+Dispel | 1
+Flare | 4
+Holy | 5
+Ultima | 5
+Meteor | 5
+Quake | 2
+Bio | 2
+Drain | 1
+Osmose | 1
+Gravity | Graviga | 2
+Demi | 1
+Doom | 1
+Death | 1
+Berserk | 1
+Confuse | 1
+Sleep | 1
+Silence | 1
+Blind | 1
+Poison | 1
+Regen | 2
+Float | 1
+Teleport | 1
+Warp | 1
+Scan | Libra | 1
+Aero | 2
+Aeroga | 1
+Water | 1
+Waterga | 1
+Comet | 1
+Dia | 1
+Banish | 1
+Break | 1
+Tornado | 1
+Freeze | 1
+Full-Life | 1
+
+## rpg-0070 | medium | Name a character from Fallout: New Vegas
+notes: Named NPCs and companions from the base game and DLC.
+Benny | Benny Gecko | 14
+Mr. House | Robert House | 10
+Yes Man | 10
+Caesar | Edward Sallow | 8
+Craig Boone | Boone | 6
+Legate Lanius | Lanius | 6
+Vulpes Inculta | Vulpes | 4
+Cass | Rose of Sharon Cassidy | 3
+Veronica Santangelo | Veronica | 3
+Arcade Gannon | Arcade | 3
+Raul Tejada | Raul | 2
+Lily Bowen | Lily | 2
+Rex | 1
+ED-E | 2
+Doc Mitchell | 3
+Sunny Smiles | 2
+Victor | 3
+Ulysses | 3
+Father Elijah | Elijah | 2
+Joshua Graham | Burned Man | 3
+Dean Domino | 1
+Christine Royce | Christine | 1
+Dog | God | 1
+President Kimball | Kimball | 1
+General Lee Oliver | General Oliver | 1
+Colonel Cassandra Moore | Colonel Moore | 1
+Chief Hanlon | Hanlon | 1
+Ringo | 1
+Trudy | 1
+Joe Cobb | 1
+Easy Pete | 1
+Swank | 1
+Big Sal | 1
+Nero | 1
+Cachino | 1
+Marjorie | 1
+Mr. New Vegas | 1
+Emily Ortal | 1
+Primm Slim | 1
+Dr. Mobius | 1
+Dr. Klein | 1
+Dr. Dala | 1
+Dr. Borous | 1
+Muggy | 1
+Daniel | 1
+Follows-Chalk | 1
+Waking Cloud | 1
+Salt-Upon-Wounds | 1
+Pacer | 1
+Jessup | 1
+No-Bark Noonan | 1
+Chet | 1
+Manny Vargas | 1
+Ruby Nash | 1
+Papa Khan | 1
+Elder McNamara | McNamara | 1
+Paladin Ramos | 1
+Mr. Fantastic | 1
+Aurelius of Phoenix | 1
+The Courier | Courier Six | 2
+Loyal | 1
+Keely | 1
+Cook-Cook | 1
+Crocker | 1
+Major Knight | 1
+Captain Curtis | 1
+Hsu | Colonel Hsu | 1
+Corporal Betsy | 1
+Julie Farkas | 1
+Gloria Van Graff | 1
+Jean-Baptiste | 1
+Silus | 1
+Lucius | 1
+
+## rpg-0071 | hard | Name a SaGa or Romancing SaGa game
+notes: Including games released in the West as Final Fantasy Legend, remakes and mobile titles, before 2026.
+Romancing SaGa 2 | 8
+SaGa Frontier | 10
+Romancing SaGa | 6
+Romancing SaGa 3 | 6
+The Final Fantasy Legend | Makai Toushi SaGa; SaGa 1 | 8
+Final Fantasy Legend II | SaGa 2 | 5
+Final Fantasy Legend III | SaGa 3 | 3
+SaGa Frontier 2 | 4
+Unlimited SaGa | 3
+Romancing SaGa: Minstrel Song | Minstrel Song | 3
+SaGa 2: Goddess of Destiny | 1
+SaGa 3: Shadow or Light | 1
+SaGa: Scarlet Grace | Scarlet Grace | 3
+Romancing SaGa Re;univerSe | Re; univerSe | 2
+Imperial SaGa | 1
+Imperial SaGa Eclipse | 1
+SaGa: Emerald Beyond | Emerald Beyond | 2
+Romancing SaGa 2: Revenge of the Seven | Revenge of the Seven | 3
+SaGa Frontier Remastered | 1
+Collection of SaGa: Final Fantasy Legend | Collection of SaGa | 1
+
+## rpg-0072 | easy | Name a character from Baldur's Gate 3
+notes: Companions, NPCs, villains and gods who appear in Baldur's Gate 3.
+Astarion | 18
+Shadowheart | 16
+Karlach | 12
+Lae'zel | 10
+Gale | Gale of Waterdeep | 10
+Wyll | Wyll Ravengard | 6
+Halsin | 4
+Minthara | 4
+Jaheira | 4
+Minsc | 3
+The Dark Urge | Durge | 4
+Withers | Jergal | 4
+Raphael | 3
+Orin the Red | Orin | 2
+Enver Gortash | Gortash | 3
+Ketheric Thorm | Ketheric | 2
+Myrkul | 1
+Bane | 1
+Bhaal | 1
+The Emperor | 3
+Ansur | 1
+Mizora | 1
+Volo | 2
+Alfira | 1
+Scratch | 2
+Owlbear cub | Owlbear | 1
+Mol | 1
+Zevlor | 1
+Kagha | 1
+Nettie | 1
+Dame Aylin | Aylin; Nightsong | 2
+Isobel Thorm | Isobel | 1
+Lorroakan | 1
+Vlaakith | 1
+Duke Ravengard | Ulder Ravengard | 1
+Florrick | 1
+Rolan | 1
+Dammon | 1
+Arabella | 1
+Sceleritas Fel | 1
+Balthazar | 1
+Elminster | 1
+Mystra | 1
+Tav | 1
+Auntie Ethel | Ethel | 2
+Nere | 1
+Gandrel | 1
+Yenna | 1
+Lakrissa | 1
+Wulbren | 1
+Shar | 1
+Selûne | 1
+Viconia DeVir | Viconia | 1
+Mayrina | 1
+Barcus Wroot | Barcus | 1
+Abdirak | 1
+Haarlep | 1
+Korrilla | 1
+
+## rpg-0073 | medium | Name a planet or location from the Mass Effect series
+Citadel | 16
+Earth | 8
+Tuchanka | 8
+Omega | 7
+Palaven | 6
+Thessia | 6
+Rannoch | 5
+Illium | 4
+Noveria | 4
+Virmire | 5
+Eden Prime | 5
+Feros | 3
+Ilos | 3
+Horizon | 3
+Therum | 2
+Sur'Kesh | 2
+Haestrom | 1
+Purgatory | 1
+Korlus | 1
+Pragia | 1
+Aite | 1
+Menae | 1
+Mars | 2
+The Moon | Luna | 1
+Grissom Academy | 1
+Cronos Station | 1
+Sanctuary | 1
+Lesuss | 1
+Kahje | 1
+Dekuuna | 1
+Khar'shan | 1
+Irune | 1
+Benning | 1
+Freedom's Progress | 1
+Bekenstein | 1
+Collector Base | 2
+Mindoir | 1
+Elysium | 1
+Torfan | 1
+Akuze | 1
+Eos | 2
+Havarl | 1
+Voeld | 1
+Kadara | 1
+Elaaden | 1
+Aya | 1
+Meridian | 1
+The Nexus | 1
+H-047c | 1
+Arcturus Station | 1
+Anhur | 1
+
+## rpg-0074 | medium | Name someone from the cast of Final Fantasy IX
+Zidane Tribal | Zidane | 16
+Vivi Ornitier | Vivi | 14
+Garnet Til Alexandros XVII | Garnet; Dagger | 10
+Adelbert Steiner | Steiner | 8
+Kuja | 8
+Freya Crescent | Freya | 5
+Quina Quen | Quina | 5
+Eiko Carol | Eiko | 5
+Amarant Coral | Amarant | 4
+Beatrix | 3
+Necron | 2
+Garland | 2
+Queen Brahne | Brahne | 2
+Regent Cid | Cid Fabool | 2
+Mikoto | 1
+Blank | 2
+Marcus | 1
+Cinna | 1
+Baku | 1
+Ruby | 1
+Lani | 1
+Zorn | 1
+Thorn | 1
+Hilda | 1
+Doctor Tot | Dr. Tot | 1
+Puck | 1
+Fratley | 1
+Stiltzkin | 1
+Mog | 1
+Black Waltz | 1
+Quale | 1
+Lowell | 1
+Choco | 1
+Gilgamesh | 1
+Ozma | 1
+Hades | 1
+
+## rpg-0075 | hard | Name a named character from any mainline Dragon Quest game
+notes: Heroes, party members, villains and major NPCs from Dragon Quest I–XI. Generic hero names do not count.
+Dragonlord | 10
+Yangus | 8
+Jessica Albert | Jessica | 6
+Angelo | 6
+Erdrick | Loto; Roto | 6
+Torneko Taloon | Torneko | 6
+Bianca | 5
+Nera | Flora | 3
+Debora | 2
+Zoma | 4
+Hargon | 2
+Sidoh | Malroth | 2
+Psaro | Psaro the Manslayer | 4
+Alena | 3
+Kiryl | Cristo | 2
+Borya | Brey | 2
+Meena | 2
+Maya | 2
+Ragnar McRyan | Ragnar | 2
+Pankraz | Papas | 2
+King Trode | Trode | 4
+Princess Medea | Medea | 2
+Red | 1
+Dhoulmagus | 2
+Rhapthorne | 2
+Morrie | 1
+Marcello | 2
+Erik | Camus | 3
+Veronica | 3
+Serena | 2
+Sylvando | 3
+Rab | 1
+Jade | Martina | 2
+Hendrik | 1
+Mordegon | 1
+Calasmos | 1
+Ortega | 1
+Kiefer | 1
+Maribel | 1
+Gabo | 1
+Aishe | Aira | 1
+Melvin | 1
+Hassan | Carver | 1
+Milly | Mireille | 1
+Nevan | 1
+Ashlynn | 1
+Murdaw | 1
+Mortamor | 1
+Orgodemir | 1
+Baramos | 1
+Estark | 1
+Grandmaster Nimzo | Nimzo | 1
+Corvus | 1
+Stella | 1
+Sanguini | 1
+
+## rpg-0076 | easy | Name a Western RPG series or franchise
+notes: RPG series developed outside Japan (at least two games in the series).
+The Elder Scrolls | Skyrim | 20
+Fallout | 18
+Mass Effect | 12
+The Witcher | 12
+Dragon Age | 8
+Baldur's Gate | 8
+Diablo | 6
+Divinity | Divinity: Original Sin | 4
+Pillars of Eternity | 3
+Wasteland | 2
+Ultima | 2
+Might and Magic | 1
+Wizardry | 1
+Icewind Dale | 1
+Neverwinter Nights | 2
+Gothic | 1
+Risen | 1
+Kingdom Come: Deliverance | Kingdom Come | 2
+Deus Ex | 1
+Fable | 3
+Star Wars: Knights of the Old Republic | KOTOR | 3
+Dungeon Siege | 1
+Torchlight | 1
+Path of Exile | 2
+Pathfinder | 1
+Shadowrun | 1
+The Outer Worlds | 2
+Vampire: The Masquerade – Bloodlines | Bloodlines | 1
+Elex | 1
+The Bard's Tale | 1
+Eye of the Beholder | 1
+Quest for Glory | 1
+Two Worlds | 1
+Pool of Radiance | 1
+Titan Quest | 1
+Realms of Arkania | 1
+The Banner Saga | 1
+
+## rpg-0077 | medium | Name a boss from Sekiro: Shadows Die Twice
+notes: Bosses and mini-bosses.
+Genichiro Ashina | Genichiro | 16
+Isshin, the Sword Saint | Sword Saint Isshin; Isshin | 12
+Lady Butterfly | 10
+Guardian Ape | 10
+Headless Ape | 4
+Great Shinobi Owl | Owl | 8
+Divine Dragon | 4
+Corrupted Monk | 5
+Demon of Hatred | 6
+Folding Screen Monkeys | 3
+Gyoubu Masataka Oniwa | Gyoubu Oniwa; Gyoubu | 4
+Juzou the Drunkard | Juzou | 3
+Shichimen Warrior | 2
+O'Rin of the Water | O'Rin | 1
+Snake Eyes Shirafuji | 1
+Snake Eyes Shirahagi | 1
+Armored Warrior | 2
+Long-arm Centipede Giraffe | Centipede Giraffe | 1
+Lone Shadow Longswordsman | 1
+Lone Shadow Masanaga the Spear-bearer | Masanaga | 1
+Lone Shadow Vilehand | 1
+Seven Ashina Spears | 1
+General Naomori Kawarada | Naomori Kawarada | 1
+General Tenzen Yamauchi | Tenzen Yamauchi | 1
+Ashina Elite Jinsuke Saze | Jinsuke Saze | 1
+Chained Ogre | 2
+Blazing Bull | 2
+Sakura Bull of the Palace | Sakura Bull | 1
+Great Serpent | 1
+Headless | 1
+Mist Noble | 1
+Okami Leader Shizu | 1
+Tokujiro the Glutton | 1
+Ashina Elite Ujinari Mizou | Ujinari Mizou | 1
+Shigekichi of the Red Guard | 1
+Owl (Father) | 2
+True Monk | 1
+Shinobi Hunter Enshin of Misen | Enshin | 1
+Isshin Ashina | 1
+General Kuranosuke Matsumoto | 1
+
+## rpg-0078 | easy | Name a type of Poké Ball
+notes: Ball items for catching Pokémon in any main-series game (including Legends: Arceus balls).
+Poké Ball | 18
+Great Ball | 14
+Ultra Ball | 14
+Master Ball | 16
+Premier Ball | 4
+Safari Ball | 4
+Net Ball | 3
+Dive Ball | 2
+Nest Ball | 2
+Repeat Ball | 2
+Timer Ball | 2
+Luxury Ball | 3
+Dusk Ball | 3
+Heal Ball | 2
+Quick Ball | 3
+Cherish Ball | 1
+Fast Ball | 1
+Level Ball | 1
+Lure Ball | 1
+Heavy Ball | 1
+Love Ball | 1
+Friend Ball | 2
+Moon Ball | 1
+Sport Ball | 1
+Park Ball | 1
+Dream Ball | 1
+Beast Ball | 1
+Strange Ball | 1
+Feather Ball | 1
+Wing Ball | 1
+Jet Ball | 1
+Leaden Ball | 1
+Gigaton Ball | 1
+Origin Ball | 1
+GS Ball | 1
+
+## rpg-0079 | hard | Name an Ultima game (mainline or spin-off)
+notes: Mainline Ultima games and official spin-offs (Underworld, Worlds of Ultima, Online, etc.).
+Ultima Online | UO | 14
+Ultima IV: Quest of the Avatar | Ultima IV | 10
+Ultima VII: The Black Gate | Ultima VII; The Black Gate | 8
+Ultima Underworld: The Stygian Abyss | Ultima Underworld | 8
+Ultima I: The First Age of Darkness | Ultima I; Ultima | 6
+Ultima II: The Revenge of the Enchantress | Ultima II | 3
+Ultima III: Exodus | Ultima III | 4
+Ultima V: Warriors of Destiny | Ultima V | 4
+Ultima VI: The False Prophet | Ultima VI | 4
+Ultima VII Part Two: Serpent Isle | Serpent Isle | 3
+Ultima VIII: Pagan | Ultima VIII | 3
+Ultima IX: Ascension | Ultima IX | 3
+Ultima Underworld II: Labyrinth of Worlds | Ultima Underworld II | 2
+Akalabeth: World of Doom | Akalabeth | 3
+Worlds of Ultima: The Savage Empire | The Savage Empire | 1
+Worlds of Ultima: Martian Dreams | Martian Dreams | 1
+Ultima: Runes of Virtue | Runes of Virtue | 1
+Ultima: Runes of Virtue II | 1
+Ultima: Escape from Mt. Drash | Escape from Mt. Drash | 1
+Ultima Forever: Quest for the Avatar | Ultima Forever | 1
+
+## rpg-0080 | medium | Name a location in The Witcher 3: Wild Hunt
+notes: Regions, cities and villages from the base game and expansions.
+Novigrad | 16
+Velen | 12
+Skellige | 10
+Kaer Morhen | 10
+White Orchard | 8
+Toussaint | 6
+Oxenfurt | 5
+Beauclair | 4
+Crow's Perch | 3
+Vizima | 3
+Kaer Trolde | 2
+Ard Skellig | 2
+An Skellig | 1
+Undvik | 1
+Hindarsfjall | 1
+Spikeroog | 1
+Faroe | 1
+Lindenvale | 1
+Blackbough | 1
+Midcopse | 1
+Crookback Bog | 2
+Fyke Isle | 1
+Bald Mountain | 1
+Isle of Mists | 1
+Corvo Bianco | 2
+Fox Hollow | 1
+Oreton | 1
+Tesham Mutna | 1
+Fayrlund | 1
+Arinbjorn | 1
+Larvik | 1
+Hov | 1
+Land of a Thousand Fables | 1
+Hierarch Square | 1
+Temple Isle | 1
+The Bits | 1
+Harborside | 1
+Gildorf | 1
+Kingfisher Inn | The Kingfisher | 1
+Rosemary and Thyme | 1
+Passiflora | 1
+Upper Mill | 1
+Downwarren | 1
+Heatherton | 1
+Claywitch | 1
+
+## rpg-0081 | easy | Name a Normal-type Pokémon move
+notes: Moves whose type is Normal in any main-series game (Z-Moves and Max Moves excluded).
+Tackle | 22
+Quick Attack | 12
+Hyper Beam | 10
+Scratch | 6
+Body Slam | 5
+Splash | 5
+Pound | 3
+Return | 3
+Facade | 2
+Explosion | 4
+Self-Destruct | 3
+Swords Dance | 4
+Growl | 3
+Tail Whip | 3
+Leer | 2
+Double Team | 3
+Protect | 4
+Substitute | 2
+Sleep Talk | 1
+Hyper Fang | 2
+Headbutt | 2
+Take Down | 2
+Double-Edge | 2
+Slam | 1
+Wrap | 1
+Bind | 1
+Stomp | 1
+Mega Punch | 1
+Mega Kick | 1
+Pay Day | 1
+Cut | 2
+Strength | 2
+Fury Attack | 1
+Horn Attack | 1
+Horn Drill | 1
+Guillotine | 1
+Supersonic | 1
+Sing | 1
+Screech | 1
+Harden | 1
+Minimize | 1
+Recover | 1
+Soft-Boiled | 1
+Metronome | 2
+Mimic | 1
+Transform | 1
+Conversion | 1
+Tri Attack | 1
+Super Fang | 1
+Slash | 1
+Hyper Voice | 1
+Boomburst | 1
+Extreme Speed | 2
+Fake Out | 1
+Giga Impact | 1
+Last Resort | 1
+Judgment | 1
+Belly Drum | 1
+Encore | 1
+Attract | 1
+Wish | 1
+Yawn | 1
+Secret Power | 1
+Covet | 1
+Endure | 1
+Rapid Spin | 1
+Glare | 1
+Scary Face | 1
+Swagger | 1
+Foresight | 1
+False Swipe | 1
+Thrash | 1
+Skull Bash | 1
+Egg Bomb | 1
+Spike Cannon | 1
+Barrage | 1
+Comet Punch | 1
+Dizzy Punch | 1
+Double Slap | 1
+Constrict | 1
+Sonic Boom | 1
+Smokescreen | 1
+Flash | 1
+Lock-On | 1
+Mind Reader | 1
+Mean Look | 1
+Pain Split | 1
+Present | 1
+Frustration | 1
+Morning Sun | 1
+Safeguard | 1
+Weather Ball | 1
+Shell Smash | 1
+Rock Climb | 1
+Hidden Power | 1
+Retaliate | 1
+Crush Claw | 1
+Crush Grip | 1
+Population Bomb | 1
+Tera Blast | 1
+Rage | 1
+Teeter Dance | 1
+
+## rpg-0082 | medium | Name a character from Persona 3 or Persona 3 Reload
+notes: Persona 3, FES, Portable and Reload.
+Makoto Yuki | Makoto; Minato Arisato | 12
+Aigis | Aegis | 12
+Mitsuru Kirijo | Mitsuru | 10
+Junpei Iori | Junpei | 10
+Yukari Takeba | Yukari | 9
+Akihiko Sanada | Akihiko | 9
+Fuuka Yamagishi | Fuuka | 6
+Ken Amada | Ken | 5
+Koromaru | 6
+Shinjiro Aragaki | Shinjiro | 6
+Ryoji Mochizuki | Ryoji | 5
+Elizabeth | 5
+Theodore | 2
+Igor | 2
+Shuji Ikutsuki | Ikutsuki | 3
+Takaya Sakaki | Takaya | 2
+Jin Shirato | Jin | 1
+Chidori Yoshino | Chidori | 2
+Kotone Shiomi | Kotone; Minako Arisato; FeMC | 3
+Metis | 1
+Nyx | 2
+Pharos | 2
+Bebe | 1
+Kazushi Miyamoto | Kazushi | 1
+Yuko Nishiwaki | Yuko | 1
+Kenji Tomochika | Kenji | 1
+Hidetoshi Odagiri | Hidetoshi | 1
+Chihiro Fushimi | Chihiro | 1
+Maiko Oohashi | Maiko | 1
+Mutatsu | 1
+President Tanaka | Tanaka | 1
+Akinari Kamiki | Akinari | 1
+Mamoru Hayase | Mamoru | 1
+Takeharu Kirijo | 1
+Natsuki Moriyama | Natsuki | 1
+Keisuke Hiraga | Keisuke | 1
+Bunkichi and Mitsuko | Bunkichi | 1
+Toriumi | Ms. Toriumi | 1
+Mr. Edogawa | Edogawa | 1
+
+## rpg-0083 | hard | Name a named dragon from The Elder Scrolls
+notes: Individually named dragons from Skyrim (incl. DLC) and The Elder Scrolls Online, plus Akatosh.
+Alduin | 22
+Paarthurnax | 16
+Odahviing | 10
+Durnehviir | 7
+Mirmulnir | 5
+Sahloknir | 4
+Akatosh | 4
+Vulthuryol | 2
+Viinturuth | 2
+Nahagliiv | 2
+Voslaarum | 1
+Krosulhah | 1
+Nahfahlaar | 1
+Sahrotaar | 2
+Kaalgrontiid | 2
+Nahviintaas | 1
+
+## rpg-0084 | easy | Name a Disney character who appears in Kingdom Hearts
+notes: Disney and Pixar characters appearing in any Kingdom Hearts game.
+Donald Duck | Donald | 18
+Goofy | 18
+Mickey Mouse | Mickey; King Mickey | 16
+Jack Skellington | Jack | 6
+Maleficent | 6
+Hades | 5
+Aladdin | 4
+Genie | 4
+Hercules | 4
+Simba | 4
+Pete | 4
+Minnie Mouse | Minnie; Queen Minnie | 3
+Daisy Duck | Daisy | 1
+Pluto | 2
+Chip | 1
+Dale | 1
+Phil | Philoctetes | 2
+Megara | Meg | 1
+Jasmine | 2
+Jafar | 3
+Iago | 1
+Abu | 1
+Nala | 1
+Timon | 1
+Pumbaa | 1
+Scar | 2
+Rafiki | 1
+Ariel | 3
+Sebastian | 1
+Flounder | 1
+Ursula | 2
+King Triton | Triton | 1
+Peter Pan | 2
+Tinker Bell | 2
+Captain Hook | Hook | 2
+Mr. Smee | Smee | 1
+Wendy | 1
+Jack Sparrow | 2
+Will Turner | 1
+Elizabeth Swann | 1
+Barbossa | 1
+Davy Jones | 1
+Sally | 1
+Oogie Boogie | 3
+Zero | 1
+Lock, Shock and Barrel | Lock; Shock; Barrel | 1
+Dr. Finkelstein | 1
+Santa Claus | 1
+Mulan | 2
+Mushu | 2
+Shan Yu | 1
+Li Shang | Shang | 1
+Beast | 3
+Belle | 2
+Lumière | 1
+Cogsworth | 1
+Mrs. Potts | 1
+Tarzan | 2
+Jane Porter | Jane | 1
+Kerchak | 1
+Clayton | 1
+Sabor | 1
+Alice | 2
+Cheshire Cat | 2
+Queen of Hearts | 1
+White Rabbit | 1
+Pinocchio | 1
+Geppetto | 1
+Jiminy Cricket | Jiminy | 2
+Monstro | 1
+Winnie the Pooh | Pooh | 2
+Piglet | 1
+Tigger | 1
+Eeyore | 1
+Rabbit | 1
+Kanga | 1
+Roo | 1
+Woody | 2
+Buzz Lightyear | Buzz | 2
+Rapunzel | 2
+Flynn Rider | Eugene | 1
+Mother Gothel | 1
+Elsa | 2
+Anna | 1
+Olaf | 1
+Kristoff | 1
+Marshmallow | 1
+Hans | 1
+Sulley | 1
+Mike Wazowski | Mike | 1
+Boo | 1
+Randall | 1
+Baymax | 2
+Hiro Hamada | Hiro | 1
+Remy | 1
+Tron | 1
+Sark | 1
+Master Control Program | MCP | 1
+Stitch | 2
+Dumbo | 1
+Bambi | 1
+Cinderella | 1
+Fairy Godmother | 1
+Snow White | 1
+Aurora | 1
+Prince Phillip | 1
+Merlin | 1
+Yen Sid | 2
+Scrooge McDuck | Scrooge | 1
+Huey | 1
+Dewey | 1
+Louie | 1
+Chicken Little | 1
+Wreck-It Ralph | Ralph | 1
+
+## rpg-0085 | medium | Name a perk from the Fallout series
+notes: Perks from Fallout 1, 2, 3, New Vegas, 4 or 76.
+Bloody Mess | 12
+Lady Killer | Black Widow | 4
+Cannibal | 5
+Toughness | 4
+Lifegiver | 3
+Gun Nut | 5
+Locksmith | 5
+Hacker | 4
+Science! | 3
+Strong Back | 5
+Lone Wanderer | 4
+Idiot Savant | 3
+Mysterious Stranger | 6
+Better Criticals | 3
+Grim Reaper's Sprint | 3
+Commando | 2
+Rifleman | 2
+Gunslinger | 2
+Iron Fist | 2
+Big Leagues | 2
+Armorer | 3
+Blacksmith | 2
+Medic | 2
+Chem Resistant | 1
+Aquaboy | Aquagirl | 1
+Rad Resistance | 1
+Adamantium Skeleton | 2
+Cap Collector | 1
+Local Leader | 3
+Inspirational | 1
+Wasteland Whisperer | 1
+Animal Friend | 2
+Intimidation | 1
+Party Boy | Party Girl | 1
+Scrounger | 2
+Fortune Finder | 1
+Ninja | 2
+Sneak | 1
+Pickpocket | 1
+Mister Sandman | 2
+Action Boy | Action Girl | 1
+Moving Target | 1
+Quick Hands | 1
+Nerd Rage! | 2
+Penetrator | 1
+Concentrated Fire | 1
+Sniper | 1
+Ghoulish | 1
+Solar Powered | 1
+Four Leaf Clover | 1
+Ricochet | 1
+Critical Banker | 1
+Lead Belly | 1
+Night Person | 1
+Educated | 1
+Comprehension | 1
+Swift Learner | 1
+Finesse | 1
+Tag! | 1
+Explorer | 1
+Here and Now | 1
+Child at Heart | 1
+Cherchez la Femme | 1
+Confirmed Bachelor | 1
+Jury Rigging | 1
+Cowboy | 1
+Laser Commander | 1
+Terrifying Presence | 1
+Animal Control | 1
+Basher | 1
+Heavy Gunner | 1
+Demolition Expert | 1
+Nuclear Physicist | 1
+Robotics Expert | 1
+Pain Train | 1
+Rooted | 1
+Steady Aim | 1
+Awareness | 1
+Refractor | 1
+Attack Dog | 1
+Chemist | 1
+Shotgun Surgeon | 1
+The Professional | 1
+Wild Wasteland | 3
+Logan's Loophole | 1
+Built to Destroy | 1
+Kamikaze | 1
+Good Natured | 1
+Fast Shot | 1
+
+## rpg-0086 | medium | Name a Final Fantasy VIII character, hero or villain
+Squall Leonhart | Squall | 18
+Rinoa Heartilly | Rinoa | 12
+Seifer Almasy | Seifer | 9
+Zell Dincht | Zell | 8
+Quistis Trepe | Quistis | 7
+Selphie Tilmitt | Selphie | 7
+Irvine Kinneas | Irvine | 6
+Laguna Loire | Laguna | 6
+Ultimecia | 6
+Edea Kramer | Edea; Matron | 5
+Kiros Seagill | Kiros | 2
+Ward Zabac | Ward | 2
+Cid Kramer | Headmaster Cid | 2
+Raijin | 2
+Fujin | 2
+Ellone | Sis | 2
+Adel | 1
+Vinzer Deling | President Deling | 1
+Martine | 1
+Xu | 1
+Nida | 1
+Dr. Odine | Odine | 1
+Biggs | 1
+Wedge | 1
+Julia Heartilly | Julia | 1
+Raine | 1
+General Caraway | Caraway | 1
+Zone | 1
+Watts | 1
+Ma Dincht | 1
+Angelo | 1
+Norg | 1
+Mayor Dobe | 1
+Piet | 1
+Moomba | 1
+Griever | 1
+
+## rpg-0087 | hard | Name a covenant from the Dark Souls series
+notes: Covenants from Dark Souls, Dark Souls II and Dark Souls III.
+Warriors of Sunlight | Warrior of Sunlight; Sunbros | 16
+Darkwraith | Darkwraiths | 6
+Way of White | 4
+Princess's Guard | Princess Guard | 2
+Path of the Dragon | 2
+Gravelord Servant | 3
+Forest Hunter | 3
+Blade of the Darkmoon | Darkmoon Blade | 4
+Chaos Servant | 2
+Heirs of the Sun | 2
+Blue Sentinels | 4
+Brotherhood of Blood | 3
+Way of Blue | 4
+Rat King | Covenant of the Rat King | 2
+Bell Keepers | 2
+Dragon Remnants | 2
+Company of Champions | 2
+Pilgrims of Dark | 1
+Mound-makers | 3
+Rosaria's Fingers | 4
+Watchdogs of Farron | 3
+Aldrich Faithful | 2
+Spears of the Church | 1
+
+## rpg-0088 | easy | Name a consumable item from the Final Fantasy series
+notes: Healing, status and battle items from any Final Fantasy game.
+Potion | 22
+Phoenix Down | 20
+Elixir | 12
+Ether | 10
+Hi-Potion | 7
+Megalixir | 5
+X-Potion | 4
+Mega-Potion | 2
+Hi-Ether | 2
+Turbo Ether | 2
+Dry Ether | 1
+Remedy | 4
+Antidote | 4
+Echo Screen | 2
+Eye Drops | 2
+Gold Needle | 2
+Soft | 1
+Maiden's Kiss | 2
+Tent | 3
+Cottage | 2
+Holy Water | 2
+Hero Drink | 1
+Mega-Phoenix | 1
+Phoenix Pinion | 1
+Antarctic Wind | 1
+Bomb Fragment | 1
+Gysahl Greens | 2
+Smelling Salts | 1
+Lunar Curtain | 1
+Hourglass | 1
+Echo Herbs | 1
+Vaccine | 1
+Handkerchief | 1
+Tranquilizer | 1
+Speed Drink | 1
+Al Bhed Potion | 1
+
+## rpg-0089 | medium | Name a character from NieR or NieR: Automata
+notes: NieR (Gestalt/Replicant) and NieR: Automata.
+2B | YoRHa No.2 Type B | 20
+9S | YoRHa No.9 Type S | 14
+A2 | 10
+Pascal | 6
+Adam | 5
+Eve | 5
+Emil | 6
+Kainé | 6
+Nier | 6
+Yonah | 4
+Grimoire Weiss | Weiss | 4
+Devola | 3
+Popola | 3
+The Commander | Commander White | 2
+Jackass | 2
+Operator 6O | 6O | 2
+Operator 21O | 21O | 1
+Pod 042 | 2
+Pod 153 | 1
+Lily | 1
+Anemone | 2
+Simone | Beauvoir | 1
+The Shadowlord | 2
+Grimoire Noir | 1
+Fyra | 1
+Kalil | 1
+Engels | 1
+Grün | 1
+Kierkegaard | 1
+Ko-shi and Ro-shi | 1
+So-shi and Bo-shi | 1
+Hegel | 1
+Red Girl | 1
+
+## rpg-0090 | medium | Name a weapon type from Monster Hunter
+notes: Weapon classes from any Monster Hunter game (including Frontier's Tonfa and Magnet Spike).
+Great Sword | 16
+Long Sword | Katana | 12
+Sword and Shield | SnS | 8
+Dual Blades | 8
+Hammer | 8
+Hunting Horn | 6
+Lance | 6
+Gunlance | 6
+Switch Axe | 5
+Charge Blade | 5
+Insect Glaive | 5
+Light Bowgun | 4
+Heavy Bowgun | 4
+Bow | 5
+Tonfa | 1
+Magnet Spike | 1
+
+## rpg-0091 | hard | Name a vampire clan from Vampire: The Masquerade
+notes: Clans and bloodlines as they appear in the World of Darkness and the Bloodlines games.
+Brujah | 14
+Malkavian | 14
+Nosferatu | 12
+Toreador | 10
+Ventrue | 10
+Tremere | 9
+Gangrel | 9
+Lasombra | 5
+Tzimisce | 5
+Banu Haqim | Assamite | 3
+Hecata | Giovanni | 3
+Ravnos | 3
+The Ministry | Followers of Set; Setites | 3
+Salubri | 2
+Caitiff | 2
+Thin-Blood | Thin-Bloods | 2
+Baali | 1
+Cappadocian | 1
+Kiasyd | 1
+
+## rpg-0092 | easy | Name a recurring enemy or monster from Final Fantasy
+notes: Enemy types that appear in several Final Fantasy games.
+Cactuar | 18
+Tonberry | 16
+Malboro | Morbol; Marlboro | 10
+Bomb | 8
+Behemoth | 8
+Flan | 5
+Coeurl | 3
+Goblin | 4
+Ahriman | 3
+Adamantoise | 3
+Mindflayer | 2
+Iron Giant | 3
+Ochu | 2
+Zu | 2
+Cockatrice | 2
+Sahagin | 2
+Magic Pot | 2
+Gigas | 1
+Chimera | 2
+Lamia | 1
+Mimic | 2
+Imp | 1
+Bandersnatch | 1
+Gigantuar | 1
+Jabberwock | 1
+Abaddon | 1
+Hecteyes | 1
+Ghast | 1
+Mu | 1
+Killer Bee | 1
+Ogre | 1
+Ultima Weapon | 2
+Omega Weapon | Omega | 2
+Shinryu | 1
+Floating Eye | 1
+Basilisk | 1
+Wyvern | 1
+Skeleton | 1
+Ghoul | 1
+Zombie | 1
+Red Dragon | 1
+Grenade | 1
+
+## rpg-0093 | medium | Name a character who appears in Final Fantasy XV
+notes: Base game, DLC episodes and the Kingsglaive / Brotherhood tie-ins.
+Noctis Lucis Caelum | Noctis; Noct | 18
+Prompto Argentum | Prompto | 12
+Gladiolus Amicitia | Gladiolus; Gladio | 10
+Ignis Scientia | Ignis | 10
+Lunafreya Nox Fleuret | Lunafreya; Luna | 8
+Ardyn Izunia | Ardyn | 8
+King Regis | Regis | 4
+Cor Leonis | Cor | 2
+Cindy Aurum | Cindy | 4
+Cid Sophiar | Cid | 2
+Iris Amicitia | Iris | 2
+Aranea Highwind | Aranea | 3
+Ravus Nox Fleuret | Ravus | 2
+Gentiana | Shiva | 1
+Umbra | 1
+Pryna | 1
+Talcott | 1
+Jared | 1
+Clarus Amicitia | Clarus | 1
+Nyx Ulric | Nyx | 1
+Libertus | 1
+Crowe | 1
+Titus Drautos | Drautos; Glauca | 1
+Verstael Besithia | Verstael | 1
+Loqi Tummelt | Loqi | 1
+Caligo Ulldor | Caligo | 1
+Emperor Iedolas Aldercapt | Iedolas; Aldercapt | 1
+Weskham Armaugh | Weskham | 1
+Sania Yeagre | Sania | 1
+Dave Auburnbrie | Dave | 1
+Monica Elshett | Monica | 1
+Dustin Ackers | Dustin | 1
+Vyv | 1
+Dino Ghiranze | Dino | 1
+Carbuncle | 1
+Somnus Lucis Caelum | Somnus | 1
+Gilgamesh | 1
+Bahamut | 1
+
+## rpg-0094 | medium | Name a monster from the Dragon Quest series
+notes: Monster species from any Dragon Quest game (bosses excluded).
+Slime | 24
+Metal Slime | 12
+King Slime | 8
+Liquid Metal Slime | 6
+She-slime | 4
+Metal King Slime | 3
+Healslime | 3
+Bubble Slime | 3
+Slime Knight | 4
+Dracky | Drakee | 5
+Killing Machine | Killer Machine | 3
+Golem | 3
+Gold Golem | 2
+Mummy Boy | 1
+Skeleton | 1
+Platypunk | 1
+Chimaera | 1
+Rockbomb | 1
+Hammerhood | 1
+Mimic | 2
+Cannibox | 1
+Great Sabrecat | 1
+Sabrecub | 1
+Spiked Hare | 1
+Lips | 1
+Mischievous Mole | 1
+Goodybag | 1
+Restless Armour | 1
+Funghoul | 1
+Gigantes | 1
+Boss Troll | 1
+Cyclops | 1
+Brownie | 1
+Jailcat | 1
+Dancing Devil | 1
+Robbin' Hood | 1
+Tentacular | 1
+Cureslime | 1
+Metal Babble | 1
+Ghost | 1
+
+## rpg-0095 | hard | Name a Mana series (Seiken Densetsu) game
+notes: Seiken Densetsu / World of Mana games, remakes and collections, before 2026.
+Secret of Mana | Seiken Densetsu 2 | 20
+Trials of Mana | Seiken Densetsu 3 | 12
+Legend of Mana | 10
+Visions of Mana | 6
+Final Fantasy Adventure | Mystic Quest; Seiken Densetsu | 6
+Sword of Mana | 4
+Children of Mana | 3
+Dawn of Mana | 3
+Heroes of Mana | 2
+Friends of Mana | 1
+Rise of Mana | 1
+Echoes of Mana | 1
+Circle of Mana | 1
+Adventures of Mana | 2
+Collection of Mana | 2
+
+## rpg-0096 | easy | Name a weapon from the Fallout series
+notes: Standard and unique weapons from any Fallout game.
+Fat Man | 16
+Laser Rifle | 6
+Plasma Rifle | 6
+Hunting Rifle | 4
+10mm Pistol | 5
+Combat Shotgun | 4
+Minigun | 5
+Gatling Laser | 3
+Missile Launcher | 3
+Flamer | 3
+Super Sledge | 4
+Power Fist | 3
+Ripper | 2
+Shishkebab | 3
+Railway Rifle | 3
+Rock-It Launcher | 2
+Dart Gun | 1
+Gauss Rifle | 4
+Pipe Pistol | Pipe Gun | 3
+Pipe Rifle | 1
+Laser Musket | 4
+Junk Jet | 2
+Cryolator | 2
+Alien Blaster | 3
+Big Boy | 1
+Experimental MIRV | 1
+Broadsider | 1
+Kneecapper | 1
+Righteous Authority | 1
+Overseer's Guardian | 1
+Deliverer | 1
+Lucky | 1
+Ratslayer | 1
+Anti-Materiel Rifle | 2
+Sniper Rifle | 2
+Brush Gun | 1
+Cowboy Repeater | 1
+Varmint Rifle | 1
+Service Rifle | 1
+Marksman Carbine | 1
+Assault Rifle | 2
+Chinese Assault Rifle | 1
+Infiltrator | 1
+Combat Knife | 1
+Baseball Bat | 2
+Lead Pipe | 1
+Tire Iron | 1
+Pool Cue | 1
+Machete | 1
+Auto Axe | 1
+Ballistic Fist | 1
+Holorifle | 1
+Tesla Cannon | 1
+YCS/186 | 1
+Q-35 Matter Modulator | 1
+Plasma Caster | 1
+That Gun | 1
+Ranger Sequoia | 1
+Maria | 1
+Mysterious Magnum | 1
+Hunting Shotgun | 1
+Double-Barrel Shotgun | 1
+Sawed-Off Shotgun | 1
+Riot Shotgun | 1
+Grenade Rifle | 1
+Thump-Thump | 1
+Gamma Gun | 1
+Syringer | 1
+Deathclaw Gauntlet | 1
+Grognak's Axe | 1
+Kremvh's Tooth | 1
+Ashmaker | 1
+Rockville Slugger | 1
+Lincoln's Repeater | 2
+Laser Pistol | 2
+Plasma Pistol | 1
+Chainsaw | 1
+Plasma Grenade | 1
+Frag Grenade | 1
+Nuka Grenade | 1
+Bottlecap Mine | 1
+
+## rpg-0097 | medium | Name a sorcery or incantation from Elden Ring
+notes: Spells from the base game or Shadow of the Erdtree.
+Comet Azur | 12
+Glintstone Pebble | 10
+Rock Sling | 6
+Carian Slicer | 4
+Loretta's Greatbow | 3
+Adula's Moonblade | 3
+Ranni's Dark Moon | 3
+Stars of Ruin | 2
+Night Comet | 2
+Terra Magica | 2
+Meteorite of Astel | 2
+Comet | 2
+Great Glintstone Shard | 2
+Glintblade Phalanx | 2
+Carian Greatsword | 1
+Rennala's Full Moon | 3
+Ancient Death Rancor | 2
+Founding Rain of Stars | 1
+Collapsing Stars | 1
+Magma Shot | 1
+Gelmir's Fury | 1
+Crystal Barrage | 1
+Shattering Crystal | 1
+Swift Glintstone Shard | 1
+Flame, Grant Me Strength | 5
+Golden Vow | 5
+Blessing's Boon | 1
+Erdtree Heal | 1
+Heal | 2
+Lord's Heal | 1
+Black Flame | 3
+Bestial Sling | 1
+Dragonfire | 2
+Agheel's Flame | 1
+Rotten Breath | 1
+Ekzykes's Decay | 1
+Borealis's Mist | 1
+Placidusax's Ruin | 1
+Dragonclaw | 1
+Lightning Spear | 3
+Ancient Dragons' Lightning Spear | 2
+Frozen Lightning Spear | 1
+Honed Bolt | 1
+Elden Stars | 1
+Flame of the Fell God | 1
+Burn, O Flame! | 1
+Frenzied Burst | 1
+Inescapable Frenzy | 1
+Howl of Shabriri | 1
+Bloodflame Blade | 1
+Swarm of Flies | 1
+Catch Flame | 2
+Litany of Proper Death | 1
+Order's Blade | 1
+Triple Rings of Light | 1
+Radagon's Rings of Light | 1
+Law of Regression | 1
+Rykard's Rancor | 1
+Briars of Punishment | 1
+
+## rpg-0098 | hard | Name an airship from any Final Fantasy game
+notes: Named airships and flying vessels.
+Highwind | 18
+Ragnarok | 12
+Falcon | 8
+Blackjack | 8
+Invincible | 6
+Enterprise | 6
+Celsius | 6
+Fahrenheit | 4
+Lunar Whale | 5
+Hilda Garde | 4
+Red Wings | 3
+Prima Vista | 3
+Strahl | 4
+Red Rose | 1
+Nautilus | 2
+Lindblum | 1
+Palamecia | 1
+Dreadnought | 2
+Regalia Type-F | Regalia | 2
+Shera | 1
+Tiny Bronco | 2
+
+## rpg-0099 | medium | Name a Materia from Final Fantasy VII
+notes: Materia from the original Final Fantasy VII.
+Knights of the Round | KotR | 10
+Fire | 8
+Ice | 6
+Lightning | 6
+Restore | 6
+Revive | 4
+Heal | 2
+Earth | 2
+Poison | 1
+Seal | 1
+Mystify | 1
+Transform | 1
+Exit | 1
+Time | 2
+Barrier | 2
+Destruct | 1
+Gravity | 2
+Comet | 2
+Contain | 1
+Ultima | 2
+Full Cure | 2
+Shield | 1
+Master Magic | 1
+Master Command | 1
+Master Summon | 1
+Bahamut ZERO | 1
+Neo Bahamut | 1
+Hades | 1
+Phoenix | 2
+Choco/Mog | 1
+Shiva | 2
+Ifrit | 2
+Ramuh | 1
+Titan | 1
+Odin | 1
+Leviathan | 1
+Alexander | 1
+Kujata | 1
+Typhon | 1
+Bahamut | 2
+All | 3
+Counter Attack | 1
+Cover | 2
+Steal | 2
+Sense | 1
+Throw | 1
+Morph | 1
+Deathblow | 1
+Manipulate | 1
+Mime | 2
+Enemy Skill | 6
+W-Item | 2
+W-Magic | 2
+W-Summon | 1
+Slash-All | 2
+Double Cut | 1
+HP Plus | 2
+MP Plus | 1
+Speed Plus | 1
+Magic Plus | 1
+Luck Plus | 1
+Exp Plus | 1
+Gil Plus | 1
+Long Range | 1
+Pre-Emptive | 1
+Underwater | 1
+Chocobo Lure | 1
+Enemy Away | 1
+Enemy Lure | 1
+Elemental | 2
+Added Effect | 1
+Quadra Magic | 1
+MP Turbo | 1
+MP Absorb | 1
+HP Absorb | 1
+Final Attack | 2
+Steal as well | 1
+Sneak Attack | 1
+Counter | 1
+Magic Counter | 1
+Mega All | 1
+Added Cut | 1
+HP<->MP | 1
+Black Materia | 2
+White Materia | Holy | 2
+
+## rpg-0100 | easy | Name a Psychic-type Pokémon move
+notes: Moves whose type is Psychic in any main-series game (Z-Moves and Max Moves excluded).
+Psychic | 22
+Confusion | 14
+Psybeam | 6
+Psyshock | 4
+Psystrike | 3
+Hypnosis | 6
+Rest | 5
+Teleport | 5
+Light Screen | 3
+Reflect | 3
+Calm Mind | 4
+Agility | 3
+Amnesia | 3
+Barrier | 2
+Kinesis | 2
+Meditate | 1
+Dream Eater | 4
+Future Sight | 3
+Zen Headbutt | 3
+Psycho Cut | 2
+Extrasensory | 2
+Trick | 1
+Trick Room | 2
+Skill Swap | 1
+Psych Up | 1
+Cosmic Power | 1
+Gravity | 1
+Imprison | 1
+Miracle Eye | 1
+Heal Pulse | 1
+Lunar Dance | 1
+Healing Wish | 1
+Magic Room | 1
+Wonder Room | 1
+Power Swap | 1
+Guard Swap | 1
+Power Split | 1
+Guard Split | 1
+Stored Power | 1
+Synchronoise | 1
+Psywave | 1
+Mirror Coat | 1
+Luster Purge | 1
+Mist Ball | 1
+Psycho Boost | 1
+Heart Stamp | 1
+Psychic Fangs | 1
+Psychic Terrain | 1
+Expanding Force | 1
+Prismatic Laser | 1
+Photon Geyser | 1
+Eerie Spell | 1
+Esper Wing | 1
+Lumina Crash | 1
+Twin Beam | 1
+Psyblade | 1
+Psychic Noise | 1
+Glitzy Glow | 1
+Speed Swap | 1
+Telekinesis | 1
+Ally Switch | 1
+Instruct | 1
+Magic Coat | 1
+Role Play | 1
+Heart Swap | 1
+Psycho Shift | 1

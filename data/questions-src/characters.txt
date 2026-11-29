@@ -1,0 +1,2947 @@
+## char-0001 | easy | Name a video game character who is a dog
+notes: Canine characters (wolves don't count). Companions, protagonists and NPCs all count.
+Dogmeat | 16
+Duck Hunt Dog | Duck Hunt | 10
+Rush | 6
+D-Dog | DD | 6
+Isabelle | 5
+K.K. Slider | K.K. | 4
+Digby | 2
+Goofy | 6
+Pluto | 3
+Repede | 1
+Interceptor | 2
+Angelo | 2
+Koromaru | 2
+Riley | 2
+Chop | 3
+Mabari | Mabari War Hound | 2
+Dog | 4
+Annoying Dog | 3
+Lesser Dog | 1
+Greater Dog | 1
+Doggo | 1
+Hewie | 1
+Sam | Sam and Max | 2
+Gromit | 2
+Scooby-Doo | Scooby | 3
+Snoopy | 2
+Bluey | 2
+
+## char-0002 | medium | Name a video game character who is a detective or police investigator
+notes: Detectives, police investigators and private eyes (lawyers/prosecutors alone don't count).
+Sherlock Holmes | Sherlock | 8
+Cole Phelps | 8
+Harry Du Bois | Harry; Harrier Du Bois | 6
+Kim Kitsuragi | 4
+Detective Pikachu | 10
+Norman Jayden | 3
+Scott Shelby | 2
+Dick Gumshoe | Gumshoe | 4
+Kyoko Kirigiri | Kirigiri | 3
+Naoto Shirogane | Naoto | 4
+Goro Akechi | Akechi | 3
+Batman | 6
+Max | 1
+Tex Murphy | 1
+Herlock Sholmes | 1
+Ryotaro Dojima | Dojima | 2
+Tohru Adachi | Adachi | 2
+Saga Anderson | Saga | 3
+Alex Casey | 1
+Ronan O'Connor | 1
+Takayuki Yagami | Yagami | 3
+Max Payne | 5
+Jake Marshall | 1
+Inspector Chelmey | Chelmey | 1
+Connor | 4
+Hank Anderson | Hank | 2
+Gabriel Knight | 1
+Nancy Drew | 2
+
+## char-0003 | easy | Name a female video game protagonist
+notes: The main playable character of at least one game (party members and optional character-creator choices don't count).
+Lara Croft | Lara | 18
+Samus Aran | Samus | 14
+Aloy | 10
+Ellie | 8
+Bayonetta | 6
+Jill Valentine | Jill | 5
+Claire Redfield | Claire | 3
+Chell | 4
+Faith Connors | Faith | 3
+Senua | 3
+Madeline | 3
+Kassandra | 3
+Evie Frye | Evie | 2
+Aveline de Grandpré | Aveline | 1
+Lightning | 3
+Jade | 1
+Alice | 1
+Cate Archer | 1
+Nilin | 1
+Max Caulfield | Max | 3
+Clementine | 3
+Abby | Abby Anderson | 2
+Aya Brea | 1
+Heather Mason | 1
+Joanna Dark | 2
+Rayne | 1
+Princess Peach | Peach | 3
+Princess Zelda | Zelda | 2
+Shantae | 2
+Momohime | 1
+Kat | 1
+Amicia de Rune | Amicia | 2
+Emily Kaldwin | Emily | 1
+Billie Lurk | 1
+Jodie Holmes | Jodie | 1
+Amanda Ripley | 1
+Ms. Pac-Man | 2
+Hornet | 2
+Yuna | 1
+Kara | 1
+
+## char-0004 | easy | Name a video game character who is a monkey or ape
+notes: Monkeys, apes and gorillas (Kongs, Monkey Ball monkeys, monkey kings, etc.).
+Donkey Kong | DK | 22
+Diddy Kong | Diddy | 14
+Dixie Kong | Dixie | 6
+Funky Kong | Funky | 6
+Cranky Kong | Cranky | 6
+Candy Kong | Candy | 2
+Kiddy Kong | Kiddy | 2
+Chunky Kong | Chunky | 3
+Lanky Kong | Lanky | 3
+Tiny Kong | Tiny | 3
+Wrinkly Kong | Wrinkly | 1
+Swanky Kong | Swanky | 1
+Donkey Kong Jr. | DK Jr. | 3
+AiAi | 4
+MeeMee | 1
+Baby | 1
+GonGon | 1
+Specter | 3
+Pipo Monkey | Pipo | 2
+Destined One | Sun Wukong; Wukong | 5
+Monkey | 1
+Winston | 5
+Monkey King | 1
+Abu | 1
+Rafiki | 1
+Terk | 1
+Gorilla Grodd | Grodd | 1
+Chaos | 1
+Blizzard | 1
+Dart Monkey | 2
+
+## char-0005 | hard | Name a character from the Danganronpa series
+notes: Danganronpa 1, 2, V3 and Ultra Despair Girls (students, mascots and masterminds).
+Monokuma | 16
+Makoto Naegi | Makoto | 8
+Kyoko Kirigiri | Kyoko | 6
+Junko Enoshima | Junko | 8
+Byakuya Togami | Byakuya; Togami | 4
+Aoi Asahina | Hina | 2
+Yasuhiro Hagakure | Hagakure | 1
+Toko Fukawa | Toko | 2
+Genocide Jack | Genocide Jill; Syo | 2
+Chihiro Fujisaki | Chihiro | 3
+Sakura Ogami | Sakura | 2
+Mondo Owada | Mondo | 2
+Kiyotaka Ishimaru | Taka | 2
+Leon Kuwata | Leon | 1
+Sayaka Maizono | Sayaka | 2
+Mukuro Ikusaba | Mukuro | 2
+Hifumi Yamada | Hifumi | 1
+Celestia Ludenberg | Celeste | 2
+Hajime Hinata | Hajime | 4
+Nagito Komaeda | Komaeda | 6
+Chiaki Nanami | Chiaki | 3
+Kazuichi Soda | Soda | 1
+Sonia Nevermind | Sonia | 1
+Gundham Tanaka | Gundham | 2
+Fuyuhiko Kuzuryu | Fuyuhiko | 1
+Peko Pekoyama | Peko | 1
+Akane Owari | Akane | 1
+Nekomaru Nidai | Nekomaru | 1
+Mikan Tsumiki | Mikan | 1
+Ibuki Mioda | Ibuki | 1
+Hiyoko Saionji | Hiyoko | 1
+Mahiru Koizumi | Mahiru | 1
+Teruteru Hanamura | Teruteru | 1
+Usami | Monomi | 1
+Kaede Akamatsu | Kaede | 2
+Shuichi Saihara | Shuichi | 3
+Kokichi Oma | Kokichi | 4
+Kaito Momota | Kaito | 1
+Maki Harukawa | Maki | 1
+Rantaro Amami | Rantaro | 1
+Miu Iruma | Miu | 1
+K1-B0 | Keebo | 1
+Gonta Gokuhara | Gonta | 1
+Kirumi Tojo | Kirumi | 1
+Korekiyo Shinguji | Korekiyo | 1
+Angie Yonaga | Angie | 1
+Tenko Chabashira | Tenko | 1
+Himiko Yumeno | Himiko | 1
+Ryoma Hoshi | Ryoma | 1
+Tsumugi Shirogane | Tsumugi | 1
+Komaru Naegi | Komaru | 1
+
+## char-0006 | medium | Name a video game character who has a twin
+notes: Canonical twins (both characters count). Clones count only when the game calls them twins (e.g. Solid and Liquid).
+Mario | 10
+Luigi | 10
+Lucas | 3
+Claus | 2
+Yun | 2
+Yang | 2
+Solid Snake | Snake | 6
+Liquid Snake | Liquid | 5
+Edgar | Edgar Figaro | 4
+Sabin | Sabin Figaro | 4
+Palom | 2
+Porom | 2
+Jacob Frye | Jacob | 5
+Evie Frye | Evie | 5
+Alphinaud | 3
+Alisaie | 3
+Tate | 2
+Liza | 2
+Billy Lee | 3
+Jimmy Lee | 2
+Junko Enoshima | Junko | 2
+Mukuro Ikusaba | Mukuro | 1
+Iris | 1
+Dahlia Hawthorne | Dahlia | 1
+
+## char-0007 | medium | Name a Sonic the Hedgehog character introduced in 2000 or later
+notes: Characters whose first game appearance was in 2000 or later (Sonic Adventure 2 onward).
+Shadow | Shadow the Hedgehog | 20
+Rouge | Rouge the Bat | 10
+Cream | Cream the Rabbit | 8
+Cheese | 3
+Vanilla | 1
+E-123 Omega | Omega | 5
+Silver | Silver the Hedgehog | 10
+Blaze | Blaze the Cat | 7
+Marine | Marine the Raccoon | 2
+Jet | Jet the Hawk | 3
+Wave | Wave the Swallow | 2
+Storm | Storm the Albatross | 2
+Elise | Princess Elise | 2
+Mephiles | 3
+Iblis | 1
+Solaris | 1
+Black Doom | 2
+Gemerl | Emerl | 2
+Eggman Nega | 1
+Infinite | 3
+Sticks | Sticks the Badger | 2
+Zavok | 1
+Zazz | 1
+Zeena | 1
+Zor | 1
+Zomom | 1
+Master Zik | 1
+Orbot | 1
+Cubot | 1
+Chip | Light Gaia | 1
+Dark Gaia | 1
+Sage | 1
+Trip | 1
+Shahra | 1
+Erazor Djinn | 1
+Merlina | 1
+Caliburn | 1
+Shade | 1
+
+## char-0008 | medium | Name a video game character with the title "Professor"
+notes: Characters commonly called Professor in-game (Pokémon professors count).
+Professor Oak | Oak | 18
+Professor Elm | Elm | 5
+Professor Birch | Birch | 4
+Professor Rowan | Rowan | 3
+Professor Juniper | Juniper | 3
+Professor Sycamore | Sycamore | 3
+Professor Kukui | Kukui | 3
+Professor Magnolia | Magnolia | 2
+Professor Sada | Sada | 1
+Professor Turo | Turo | 1
+Professor Laventon | Laventon | 1
+Professor Willow | Willow | 2
+Professor Burnet | Burnet | 1
+Professor Sonia | Sonia | 1
+Professor Layton | Layton; Hershel Layton | 10
+Professor E. Gadd | E. Gadd; Elvin Gadd | 6
+Professor Hojo | Hojo | 4
+Professor Pac-Man | 1
+Professor X | Charles Xavier | 2
+Professor Gerald Robotnik | Gerald Robotnik; Gerald | 2
+Professor Frink | Frink | 1
+Professor Pickle | 1
+
+## char-0009 | hard | Name a video game character voiced by Troy Baker
+notes: English voice roles by Troy Baker in released games.
+Joel | Joel Miller | 18
+Booker DeWitt | Booker | 10
+Higgs | Higgs Monaghan | 6
+Pagan Min | 5
+Delsin Rowe | Delsin | 4
+Talion | 3
+Snow Villiers | Snow | 3
+Yuri Lowell | Yuri | 2
+Revolver Ocelot | Ocelot | 3
+Rhys | 2
+Vincent Brooks | Vincent | 2
+Bruce Wayne | Batman | 3
+Sam Drake | Samuel Drake | 4
+The Joker | 4
+Two-Face | Harvey Dent | 1
+Samuel Rodrigues | Jetstream Sam | 2
+Kanji Tatsumi | Kanji | 2
+Indiana Jones | Indy | 4
+
+## char-0010 | medium | Name a vampire from a video game (excluding fighting games)
+notes: Canonical vampires (dhampirs count) from non-fighting games.
+Alucard | 16
+Dracula | Count Dracula; Vlad Tepes | 14
+Serana | 6
+Lord Harkon | Harkon | 2
+Kain | 6
+Raziel | 4
+Rayne | 3
+Astarion | 8
+Jonathan Reid | 2
+Carmilla | 2
+Olrox | 1
+Morbius | 1
+Vorador | 1
+Janos Audron | 1
+Umah | 1
+Turel | 1
+Dumah | 1
+Rahab | 1
+Zephon | 1
+Melchiah | 1
+Smiling Jack | 1
+Beckett | 1
+Sebastian LaCroix | LaCroix | 2
+Jeanette Voerman | Jeanette | 1
+Therese Voerman | Therese | 1
+Ming Xiao | 1
+Strauss | 1
+
+## char-0011 | easy | Name a character who served as a mascot for a game company or console
+notes: Characters used as the official mascot/face of a publisher, developer, console or platform.
+Mario | 20
+Sonic | Sonic the Hedgehog | 18
+Crash Bandicoot | Crash | 10
+Pac-Man | 8
+Master Chief | 4
+Bonk | 2
+Bomberman | 2
+Alex Kidd | 3
+Opa-Opa | 1
+Spyro | 3
+Mega Man | Rockman | 3
+Bub | Bubble Bobble | 1
+Frogger | 1
+Rayman | 3
+Lara Croft | 2
+Sackboy | 2
+Astro Bot | Astro | 3
+Toro | 1
+Gex | 1
+Croc | 1
+Bubsy | 1
+Zool | 1
+James Pond | 1
+Aero the Acro-Bat | Aero | 1
+Sparkster | 1
+NiGHTS | 1
+Klonoa | 1
+Ecco the Dolphin | Ecco | 1
+Kirby | 2
+Pikachu | 3
+Steve | 1
+Dizzy | 1
+Q*bert | 1
+
+## char-0012 | medium | Name a Kingdom Hearts original character (not from Disney or Final Fantasy)
+notes: Characters created for Kingdom Hearts, including Nobodies, Heartless forms and Organization XIII.
+Sora | 18
+Riku | 12
+Kairi | 8
+Roxas | 8
+Xion | 4
+Naminé | 3
+Axel | Lea | 7
+Terra | 4
+Aqua | 6
+Ventus | Ven | 4
+Vanitas | 3
+Xehanort | Master Xehanort | 6
+Ansem | Ansem Seeker of Darkness | 3
+Xemnas | 4
+Xigbar | Braig | 2
+Xaldin | Dilan | 1
+Vexen | Even | 1
+Lexaeus | Aeleus | 1
+Zexion | Ienzo | 1
+Saïx | Isa | 2
+Demyx | 2
+Luxord | 1
+Marluxia | 1
+Larxene | 1
+Hayner | 1
+Pence | 1
+Olette | 1
+DiZ | Ansem the Wise | 1
+Chirithy | 1
+Ephemer | 1
+Skuld | 1
+Strelitzia | 1
+Master of Masters | 1
+Luxu | 1
+Yozora | 1
+
+## char-0013 | hard | Name a character from the Professor Layton series
+notes: Named characters from the mainline Professor Layton games and Layton's Mystery Journey.
+Hershel Layton | Professor Layton; Layton | 20
+Luke Triton | Luke | 14
+Flora Reinhold | Flora | 6
+Emmy Altava | Emmy | 6
+Don Paolo | 5
+Inspector Chelmey | Chelmey | 4
+Clive Dove | Clive | 4
+Jean Descole | Descole | 4
+Randall Ascot | Randall | 2
+Katrielle Layton | Katrielle; Kat | 4
+Andrew Schrader | Dr. Schrader; Schrader | 3
+Barton | 2
+Bill Hawks | 1
+Claire Foley | Claire | 2
+Granny Riddleton | 2
+Dimitri Allen | Dimitri | 1
+Sherl | 1
+Leon Bronev | Bronev | 1
+Aurora | 1
+Raymond | 1
+
+## char-0014 | medium | Name a character from the Devil May Cry series
+notes: Named characters from Devil May Cry 1–5 and DmC: Devil May Cry.
+Dante | 20
+Vergil | 14
+Nero | 10
+Trish | 6
+Lady | 5
+Kyrie | 3
+Nico | 3
+V | 3
+Sparda | 4
+Mundus | 3
+Arkham | 2
+Agni and Rudra | Agni; Rudra | 1
+Credo | 1
+Sanctus | 1
+Gloria | 1
+Urizen | 2
+Griffon | 1
+Shadow | 1
+Nightmare | 1
+Eva | 1
+Morrison | 1
+Cerberus | 1
+Berial | 1
+Echidna | 1
+Nevan | 1
+Beowulf | 1
+Jester | 1
+Lucia | 1
+Arius | 1
+Goliath | 1
+Malphas | 1
+Artemis | 1
+Cavaliere Angelo | 1
+Nelo Angelo | 2
+Bael | 1
+Dagon | 1
+Phantom | 1
+
+## char-0015 | easy | Name a silent protagonist from a video game
+notes: Main playable characters who never (or essentially never) speak in their own story.
+Link | 20
+Gordon Freeman | Gordon | 14
+Chell | 8
+Doom Slayer | Doomguy | 6
+Crono | 4
+Isaac Clarke | 1
+Red | 3
+Hero | 2
+Joker | 3
+Makoto Yuki | 2
+Yu Narukami | 2
+Ness | 2
+Lucas | 1
+Serge | 1
+Jak | 1
+Crash Bandicoot | Crash | 3
+Sackboy | 1
+The Knight | 3
+Frisk | 2
+Kris | 1
+Corvo Attano | Corvo | 2
+Jack | 2
+Samus Aran | Samus | 2
+Kirby | 1
+
+## char-0016 | medium | Name a video game character who is a bird (not a Pokémon)
+notes: Birds of any kind, including ducks, owls and penguins. Pokémon species don't count.
+Kazooie | 14
+Falco Lombardi | Falco | 10
+Kaepora Gaebora | 4
+Revali | 4
+Teba | 2
+Medli | 2
+Komali | 1
+Chocobo | 6
+Red | 8
+Chuck | 2
+Bomb | 2
+Terence | 1
+Matilda | 1
+Stella | 1
+Donald Duck | Donald | 6
+Scrooge McDuck | Scrooge | 3
+Daffy Duck | 1
+Tweety | 1
+Woody Woodpecker | 1
+Flappy Bird | Faby | 2
+The Goose | Untitled Goose | 4
+Prinny | 2
+Jet the Hawk | 1
+Wave the Swallow | 1
+Storm the Albatross | 1
+Flicky | 1
+Iago | 1
+Zazu | 1
+King Dedede | Dedede | 3
+Huey | 1
+Dewey | 1
+Louie | 1
+Launchpad McQuack | Launchpad | 1
+Darkwing Duck | 1
+Duck Hunt Duck | 1
+
+## char-0017 | medium | Name a video game character who is a bounty hunter
+notes: Characters whose profession is bounty hunting.
+Samus Aran | Samus | 20
+Boba Fett | 14
+Jango Fett | 6
+Bossk | 3
+IG-88 | 2
+Cad Bane | 3
+Din Djarin | The Mandalorian; Mando | 3
+Zam Wesell | 1
+Aurra Sing | 1
+Dengar | 1
+Greedo | 1
+Sylux | 2
+Rundas | 1
+Ghor | 1
+Gandrayda | 1
+Noxus | 1
+Spire | 1
+Kanden | 1
+Trace | 1
+Weavel | 1
+Spike Spiegel | 1
+Embo | 1
+
+## char-0018 | hard | Name a character from the Shenmue series
+notes: Named characters from Shenmue I, II and III.
+Ryo Hazuki | Ryo | 20
+Lan Di | 10
+Shenhua Ling | Shenhua | 8
+Nozomi Harasaki | Nozomi | 5
+Ine Hayata | Ine-san | 2
+Fuku-san | Masayuki Fukuhara | 5
+Iwao Hazuki | Iwao | 3
+Ren Wuying | Ren | 4
+Xiuying Hong | Xiuying | 3
+Joy | 2
+Guizhang Chen | Guizhang | 2
+Master Chen | 2
+Chai | 1
+Dou Niu | 1
+Goro Mizuki | Goro | 2
+Tom Johnson | Tom | 2
+Lishao Tao | 1
+Wong | 1
+Zhu Yuanda | 1
+Yuan | 1
+Niaowu | 1
+
+## char-0019 | easy | Name a video game princess
+notes: Characters who are princesses by birth or title in at least one game.
+Princess Peach | Peach | 22
+Princess Zelda | Zelda | 18
+Princess Daisy | Daisy | 10
+Garnet | Dagger; Princess Garnet | 3
+Ashe | Ashelia | 2
+Elise | Princess Elise | 1
+Marle | Nadia | 3
+Kitana | 2
+Lucina | 2
+Hilda | 1
+Lenna | 1
+Sarah | Princess Sarah | 1
+Alena | 1
+Gwaelin | Princess Gwaelin | 1
+Eirika | 1
+Celica | 1
+Elincia | 1
+Jasmine | 1
+Aurora | Sleeping Beauty | 1
+Snow White | 1
+Ariel | 1
+Cinderella | 1
+Parasoul | 1
+Princess Shokora | 1
+Edelgard | 1
+Corrin | 1
+
+## char-0020 | medium | Name a video game character known for fighting with a bow
+notes: Bow or crossbow is their main weapon (in their main game).
+Link | 10
+Pit | 6
+Aloy | 14
+Hanzo | 8
+Ashe | 5
+Legolas | 4
+Lyn | 2
+Takumi | 1
+Virion | 1
+Leon | 1
+Ellie | 3
+Lara Croft | Lara | 5
+Connor | Ratonhnhaké:ton | 2
+Kassandra | 2
+Bayek | 1
+Hawkeye | 4
+Green Arrow | 3
+Varus | 1
+Vayne | 1
+Kindred | 1
+Drow Ranger | 2
+Windranger | 1
+Mirana | 1
+Sylvanas Windrunner | Sylvanas | 4
+Dark Pit | 1
+Toon Link | 1
+Robin Hood | 2
+Daryl Dixon | 1
+
+## char-0021 | easy | Name a video game character with "Dr." or "Doctor" in their name
+notes: Characters commonly called Dr./Doc/Doctor in-game.
+Dr. Eggman | Eggman; Dr. Robotnik; Robotnik | 18
+Dr. Wily | Wily; Dr. Albert Wily | 10
+Dr. Light | Dr. Thomas Light | 5
+Dr. Neo Cortex | Neo Cortex; Cortex | 8
+Dr. N. Brio | N. Brio | 1
+Dr. Nefarious | Nefarious | 4
+Dr. Mario | 10
+Dr. Breen | Wallace Breen | 3
+Dr. Kleiner | Isaac Kleiner; Kleiner | 3
+Dr. Gordon Freeman | Gordon Freeman; Dr. Freeman | 3
+Dr. Eli Vance | Eli Vance | 1
+Dr. Andonuts | 2
+Dr. Tenenbaum | Brigid Tenenbaum | 2
+Dr. Suchong | Yi Suchong | 1
+Dr. Steinman | 1
+Dr. Fred Edison | 1
+Dr. Zomboss | Zomboss | 3
+Dr. Fetus | 2
+Dr. Strangelove | 1
+Doctor Doom | Dr. Doom | 3
+Doctor Octopus | Doc Ock; Dr. Octopus | 3
+Dr. Weil | 1
+Dr. Cossack | 1
+Doctor Strange | Dr. Strange | 1
+Doc Louis | 2
+Doc Mitchell | 2
+Dr. Bosconovitch | 1
+Dr. Gero | 1
+Dr. Stewart | 1
+Dr. Chakwas | 1
+Dr. Mundo | 1
+Dr. Sophia Lamb | 1
+
+## char-0022 | medium | Name a video game character with "King" in their name or title
+notes: "King" must be part of how the character is usually named (e.g. King Dedede, Lich King).
+King Dedede | 16
+King K. Rool | K. Rool | 10
+King Boo | 10
+King Bob-omb | 5
+King Hippo | 5
+King Harkinian | 4
+King of Red Lions | 3
+King Zora | 2
+King Dodongo | 2
+King Rhoam | 1
+King Mickey | 2
+King Graham | 1
+King of All Cosmos | 4
+King Olly | 2
+King Slime | 3
+King Vendrick | 1
+King Allant | 1
+Lich King | Arthas | 5
+Skeleton King | Leoric; King Leoric | 2
+King Knight | 2
+King Kong | 2
+King Koopa | Bowser | 2
+King Whomp | 1
+Burger King | The King | 1
+King Kaliente | 1
+King Bulblin | 1
+
+## char-0023 | hard | Name a video game villain or antagonist who runs a corporation
+notes: Antagonists who own, lead or are top executives of a company in-universe.
+Handsome Jack | 18
+Andrew Ryan | 8
+President Shinra | 8
+Rufus Shinra | 5
+Heidegger | 2
+Scarlet | 2
+Palmer | 1
+Saburo Arasaka | 4
+Yorinobu Arasaka | 3
+Mr. House | Robert House | 4
+Ozwell Spencer | Spencer | 4
+Heihachi Mishima | Heihachi | 3
+Chairman Drek | Drek | 3
+Frank Fontaine | Fontaine | 2
+Jonathan Irons | Irons | 3
+Alan Rikkin | 1
+Warren Vidic | Vidic | 2
+Hugo Vasquez | Vasquez | 1
+Dušan Nemec | 1
+Bob Page | 2
+
+## char-0024 | medium | Name a video game character with white or silver hair
+notes: White, silver or platinum hair in their main/iconic appearance.
+Geralt | Geralt of Rivia | 16
+Ciri | 4
+Sephiroth | 14
+Dante | 8
+Vergil | 5
+Nero | 3
+Raiden | 3
+Kuja | 2
+Riku | 6
+2B | 6
+9S | 2
+A2 | 2
+Kaine | 1
+Setzer | 1
+Alucard | 3
+Ashe | 1
+Edelgard | 2
+Lysithea | 1
+Robin | 1
+Corrin | 1
+Micaiah | 1
+Alphinaud | 1
+Alisaie | 1
+Estinien | 1
+Ravus | 1
+Ghirahim | 2
+Soma Cruz | 1
+Xemnas | 1
+Ansem | 1
+Lady Maria | 1
+Heihachi Mishima | Heihachi | 2
+Dr. Wily | 1
+
+## char-0025 | easy | Name a video game character who is a cat (not a Pokémon)
+notes: Cats of any kind (including catfolk like Khajiit and Felynes). Pokémon species don't count.
+Felicia | 6
+Cait Sith | 8
+Morgana | 10
+Bubsy | 4
+Blinx | 2
+Big the Cat | Big | 6
+Blaze the Cat | Blaze | 5
+Felyne | Palico | 4
+M'aiq the Liar | M'aiq | 2
+J'zargo | 1
+The Cat | Stray cat | 5
+Taokaka | 1
+Neco-Arc | 1
+Garfield | 3
+Felix the Cat | 2
+Sylvester | 1
+Puss in Boots | 2
+Cheshire Cat | 2
+Tom | 2
+Doraemon | 1
+Hello Kitty | 2
+Raymond | 2
+Rosie | 1
+Tangy | 1
+Punchy | 1
+Ankha | 2
+Kid Cat | 1
+
+## char-0026 | medium | Name a video game character who is a skeleton
+notes: Skeletal characters (living skeletons, skeleton souls, bone monsters). Generic enemy types count if named.
+Sans | 18
+Papyrus | 12
+Dry Bones | 8
+Dry Bowser | 3
+Manny Calavera | Manny | 5
+Sir Daniel Fortesque | Sir Dan; Daniel Fortesque | 4
+Stalfos | 5
+Murray | 2
+Skeleton King | Leoric; Wraith King | 2
+Jack Skellington | 4
+Skeletron | 2
+Clinkz | 1
+Skeleton | 4
+Wither Skeleton | 2
+Mr. Bones | 1
+Mercedes Colomar | Meche | 1
+Domino Hurley | 1
+Salvador Limones | 1
+Bony Beetle | 1
+Stalchild | 1
+Stalkoblin | 1
+
+## char-0027 | hard | Name a video game character who suffers from amnesia
+notes: Characters with significant memory loss as a plot point in their game.
+Link | 12
+Revan | 6
+The Nameless One | 5
+Robin | 4
+Cloud Strife | Cloud | 6
+Sora | 4
+Ventus | 2
+Kat | 2
+Daniel | 3
+Alan Wake | 3
+Makoto Naegi | 2
+Hajime Hinata | 1
+Kyoko Kirigiri | 1
+Alex Mercer | 3
+Jason Bourne | 2
+Quote | 2
+Curly Brace | 1
+Fang | 1
+
+## char-0028 | medium | Name a video game character who is an artificial intelligence
+notes: AI characters (computers, digital minds, AI constructs). Physical androids count only if they are primarily an AI.
+GLaDOS | 18
+Cortana | 16
+EDI | 6
+SHODAN | 5
+AM | 1
+Wheatley | 4
+Legion | 2
+ADA | 1
+Durandal | 1
+Leela | 1
+Delamain | 2
+343 Guilty Spark | Guilty Spark | 3
+Mendicant Bias | 1
+Weapon | 1
+The Colonel | 1
+The Patriots | 1
+Sovereign | 1
+Vigil | 1
+Daedalus | 1
+Icarus | 1
+Helios | 1
+Rasputin | 1
+Roland | 1
+APOLLO | 1
+Ultron | 2
+
+## char-0029 | easy | Name a bald video game character
+notes: Bald (or clearly bald on top) in their main/iconic appearance.
+Kratos | 22
+Agent 47 | 47 | 16
+Dr. Eggman | Eggman; Robotnik | 8
+Dr. Wily | 2
+Krillin | 4
+Tien | 2
+Nappa | 1
+Piccolo | 2
+Saitama | 3
+Dhalsim | 3
+Sagat | 3
+Seth | 1
+Lex Luthor | 2
+Baldi | 3
+Heavy | 3
+Coach | 2
+Professor X | 1
+Master Xehanort | Xehanort | 2
+Eli Vance | 1
+Isaac Kleiner | Kleiner | 1
+Mr. Freeze | 1
+Aang | 1
+Mr. X | Tyrant | 2
+Nemesis | 2
+
+## char-0030 | medium | Name a video game character who is a demon (excluding fighting games)
+notes: Demons, devils and half-demons from non-fighting games.
+Diablo | 16
+Baal | 3
+Mephisto | 3
+Azmodan | 1
+Belial | 1
+Lilith | 4
+Andariel | 1
+Duriel | 1
+Dante | 8
+Vergil | 4
+Nero | 2
+Trish | 2
+Mundus | 2
+Sparda | 2
+Cyberdemon | 3
+Icon of Sin | 2
+Cacodemon | 2
+Baron of Hell | 1
+Archimonde | 2
+Kil'jaeden | 1
+Sargeras | 1
+Mannoroth | 1
+Laharl | 2
+Etna | 2
+Prinny | 2
+Demise | 2
+Ghirahim | 2
+Jack Frost | 2
+Lucifer | 2
+Beelzebub | 1
+Chernabog | 1
+Hellboy | 1
+
+## char-0031 | easy | Name a video game character who is a thief or burglar
+notes: Professional thieves, phantom thieves, sky pirates and treasure-stealing rogues.
+Sly Cooper | Sly | 16
+Garrett | 6
+Locke Cole | Locke | 6
+Zidane Tribal | Zidane | 6
+Yuffie Kisaragi | Yuffie | 5
+Joker | Ren Amamiya | 8
+Morgana | 2
+Carmen Sandiego | 4
+Lupin III | Lupin | 1
+Nathan Drake | 3
+Bentley | 2
+Murray | 1
+Vaan | 2
+Balthier | 2
+Rikku | 2
+Matthew | 1
+Gaius | 1
+Daroach | 1
+Grovyle | 1
+Gambit | 1
+Catwoman | 3
+Kasumi Goto | 2
+Skull Kid | 1
+Robin Hood | 1
+Wario | 1
+Ezio | 1
+Ann Takamaki | Ann | 1
+Ryuji Sakamoto | Ryuji | 1
+Futaba Sakura | Futaba | 1
+
+## char-0032 | hard | Name a character from the Bayonetta series
+notes: Named characters from Bayonetta 1–3 and Bayonetta Origins.
+Bayonetta | Cereza | 20
+Jeanne | 12
+Luka | Luka Redgrave | 8
+Rodin | 8
+Enzo | 5
+Balder | Father Balder; Masked Lumen | 5
+Loki | 3
+Prophet | Loptr | 2
+Viola | 5
+Rosa | 2
+Jubileus | 3
+Aesir | 1
+Fortitudo | 1
+Temperantia | 1
+Sapientia | 1
+Iustitia | 1
+Gomorrah | 3
+Madama Butterfly | 3
+Madama Styx | 1
+Phantasmaraneae | 1
+Singularity | 2
+Cheshire | 2
+Alraune | 1
+
+## char-0033 | medium | Name a video game character who is a father
+notes: Fathers of other characters in their story (biological or explicitly adoptive).
+Kratos | 18
+Joel | Joel Miller | 14
+John Marston | 5
+Ethan Winters | Ethan | 5
+Big Boss | 3
+Bowser | 6
+Heihachi Mishima | Heihachi | 2
+Kazuya Mishima | Kazuya | 2
+Haytham Kenway | Haytham | 1
+Edward Kenway | 1
+Nathan Drake | 2
+Odin | 2
+Zeus | 3
+Hades | 2
+Ethan Mars | 1
+Sparda | 2
+Vergil | 2
+Jecht | 3
+Booker DeWitt | Booker | 3
+Cliff Unger | Cliff | 1
+Mr. Incredible | 1
+Homer Simpson | 1
+Adam Fenix | 1
+Geralt of Rivia | Geralt | 3
+Lee Everett | Lee | 2
+Iwao Hazuki | 1
+
+## char-0034 | medium | Name a video game character who is an elf
+notes: Canonical elves (high, wood, dark, night, half-elves). Hylians don't count.
+Legolas | 6
+Tyrande Whisperwind | Tyrande | 3
+Malfurion Stormrage | Malfurion | 3
+Illidan Stormrage | Illidan | 8
+Sylvanas Windrunner | Sylvanas | 6
+Kael'thas Sunstrider | Kael'thas | 2
+Valeera Sanguinar | Valeera | 1
+Astarion | 6
+Shadowheart | 4
+Halsin | 2
+Jaheira | 2
+Minthara | 1
+Merrill | 3
+Fenris | 3
+Solas | 4
+Sera | 2
+Velanna | 1
+Zevran | 3
+Drizzt Do'Urden | Drizzt | 3
+Celebrimbor | 2
+Iorveth | 2
+Francesca Findabair | 1
+Avallac'h | 1
+Eredin | 2
+Alleria Windrunner | Alleria | 1
+Ancano | 1
+Galadriel | 1
+
+## char-0035 | easy | Name a video game character who is a turtle or tortoise
+notes: Turtle-like characters including Koopas and turtle Pokémon.
+Bowser | 14
+Koopa Troopa | Koopa | 12
+Bowser Jr. | 4
+Leonardo | 6
+Raphael | 5
+Donatello | 5
+Michelangelo | 5
+Squirtle | 10
+Wartortle | 2
+Blastoise | 5
+Turtwig | 2
+Torterra | 2
+Bentley | 4
+Kooper | 2
+Koops | 1
+Tiptup | 1
+Tortimer | 2
+Lakitu | 2
+Hammer Bro | 2
+Dry Bones | 2
+Kamek | 1
+Paratroopa | 1
+Torkoal | 1
+Shuckle | 1
+Turtonator | 1
+Drednaw | 1
+Carracosta | 1
+Grotle | 1
+
+## char-0036 | hard | Name a video game character who is a journalist or reporter
+notes: Reporters, journalists and photojournalists by profession.
+Frank West | 18
+Ulala | 10
+Jade | 8
+Elena Fisher | Elena | 8
+April O'Neil | 5
+Lois Lane | 3
+Miles Upshur | 4
+Rebecca Chang | 2
+J. Jonah Jameson | Jonah Jameson | 3
+Vicki Vale | 2
+Peter Parker | 3
+Jennifer Mui | 1
+Mary Jane Watson | Mary Jane; MJ | 3
+Jack Ryan | 1
+Laura Bow | 1
+Pudding | 1
+Max Caulfield | 1
+
+## char-0037 | medium | Name a video game character who is a knight
+notes: Knights, paladins and knightly orders by title or role.
+Shovel Knight | 12
+Solaire | Solaire of Astora | 10
+Siegmeyer | Siegmeyer of Catarina | 4
+Siegward | 2
+Artorias | Knight Artorias | 6
+The Knight | Hollow Knight | 6
+Meta Knight | 8
+Sir Daniel Fortesque | Sir Dan | 2
+Arthur | Sir Arthur | 4
+Cecil Harvey | Cecil | 3
+Adelbert Steiner | Steiner | 3
+Beatrix | 2
+Ornstein | 3
+Oscar | Oscar of Astora | 1
+Lautrec | 1
+Tarkus | 1
+Kirk | 1
+Agrias Oaks | Agrias | 1
+Basch | 1
+Frederick | 1
+Seth | 1
+King Knight | 2
+Specter Knight | 2
+Plague Knight | 2
+Galacta Knight | 1
+Sir Lancelot | Lancelot | 2
+Sir Gawain | Gawain | 1
+Sir Percival | Percival | 1
+Sir Galahad | Galahad | 1
+Reinhardt | 3
+Uther the Lightbringer | Uther | 2
+Arthas | 2
+Garen | 2
+Saber | Artoria Pendragon | 1
+
+## char-0038 | easy | Name a video game character who is a child
+notes: Major characters who are children (roughly under 13) in their main game.
+Ness | 10
+Lucas | 3
+Paula | 1
+Jeff | 1
+Ninten | 1
+Clementine | 10
+Atreus | 10
+Isaac | 6
+Luke Triton | 2
+Raz | Razputin Aquato | 3
+Sarah | 2
+Sam | 1
+Frisk | 4
+Six | 3
+Mono | 1
+The Boy | 2
+Ico | 2
+Hugo de Rune | Hugo | 2
+Nanako Dojima | Nanako | 2
+Ken Amada | 1
+AJ | Alvin Jr. | 2
+Young Link | 3
+Toon Link | 2
+Ellie | 2
+Sunny | 1
+Pit | 1
+Villager | 1
+
+## char-0039 | medium | Name a fairy (or fairy companion) from a video game
+notes: Characters who are fairies/sprites by species, including Disney fairies in Kingdom Hearts.
+Navi | 20
+Tatl | 8
+Tael | 3
+Ciela | 3
+Great Fairy | 6
+Ly the Fairy | Ly | 2
+Betilla | 1
+Pixie | 3
+Tinker Bell | 5
+Fairy Godmother | 3
+Flora | 1
+Fauna | 1
+Merryweather | 1
+Sprixie | 1
+Oberon | 1
+Titania | 1
+Ribbon | 2
+
+## char-0040 | hard | Name a character from the Life is Strange series
+notes: Named characters from any Life is Strange game (including Before the Storm, True Colors and Double Exposure).
+Max Caulfield | Max | 18
+Chloe Price | Chloe | 16
+Rachel Amber | Rachel | 6
+Kate Marsh | Kate | 4
+Warren Graham | Warren | 3
+Victoria Chase | Victoria | 3
+Nathan Prescott | Nathan | 3
+Mark Jefferson | Jefferson | 4
+David Madsen | David | 2
+Joyce Price | Joyce | 2
+Frank Bowers | Frank | 2
+Sean Diaz | Sean | 4
+Daniel Diaz | Daniel | 3
+Alex Chen | Alex | 4
+Steph Gingrich | Steph | 2
+Ryan Lee | Ryan | 1
+Gabe Chen | Gabe | 1
+Jed Linden | 1
+Charlotte | 1
+Mikey North | 1
+Safi Ahmed | Safi | 1
+Moses Murphy | Moses | 1
+
+## char-0041 | easy | Name a Star Wars character who is playable in a Star Wars video game
+notes: Any Star Wars game (Battlefront, Jedi, KOTOR, LEGO Star Wars, etc.).
+Luke Skywalker | Luke | 16
+Darth Vader | Vader; Anakin Skywalker; Anakin | 16
+Han Solo | Han | 8
+Princess Leia | Leia | 6
+Chewbacca | Chewie | 5
+Obi-Wan Kenobi | Obi-Wan | 6
+Yoda | 6
+Boba Fett | 5
+Rey | 3
+Kylo Ren | 3
+Finn | 1
+Poe Dameron | Poe | 1
+Lando Calrissian | Lando | 2
+Emperor Palpatine | Palpatine; Darth Sidious | 3
+Darth Maul | Maul | 4
+Mace Windu | 2
+Count Dooku | Dooku | 1
+General Grievous | Grievous | 2
+Ahsoka Tano | Ahsoka | 2
+Jango Fett | 1
+Bossk | 1
+Greedo | 1
+R2-D2 | 2
+C-3PO | 2
+BB-8 | 1
+Cal Kestis | Cal | 5
+Starkiller | Galen Marek | 4
+Revan | 3
+Darth Malak | Malak | 1
+Bastila Shan | Bastila | 1
+HK-47 | 2
+Kyle Katarn | 2
+Iden Versio | 1
+Captain Phasma | Phasma | 1
+Din Djarin | The Mandalorian; Mando | 2
+Qui-Gon Jinn | Qui-Gon | 1
+Jar Jar Binks | Jar Jar | 1
+Kit Fisto | 1
+Plo Koon | 1
+Aayla Secura | 1
+Asajj Ventress | Ventress | 1
+Cad Bane | 1
+Kay Vess | 1
+Mara Jade | 1
+Dash Rendar | 1
+
+## char-0042 | medium | Name a video game character who is a pilot
+notes: Pilots of aircraft, spacecraft or mechs by role (racing drivers don't count).
+Fox McCloud | Fox | 14
+Falco Lombardi | Falco | 6
+Slippy Toad | Slippy | 3
+Peppy Hare | Peppy | 3
+Wolf O'Donnell | Wolf | 2
+Cid Highwind | Cid | 6
+Trigger | 1
+Mobius 1 | 1
+Luke Skywalker | Luke | 4
+Han Solo | 4
+Poe Dameron | 2
+Wedge Antilles | Wedge | 1
+Joker | Jeff Moreau | 4
+Steve Cortez | Cortez | 1
+Jack Cooper | 3
+Tracer | 5
+D.Va | 5
+Captain Olimar | Olimar | 3
+Tails | 4
+Setzer Gabbiani | Setzer | 2
+Balthier | 1
+Vyse | 1
+Samus Aran | Samus | 2
+Iden Versio | 1
+
+## char-0043 | medium | Name a mom from a video game story
+notes: Mothers of other characters in their story (biological or explicitly adoptive). Eva covers both DMC's Eva and MGS's EVA.
+Toriel | 10
+Mia Winters | Mia | 4
+Jun Kazama | Jun | 4
+Kazumi Mishima | Kazumi | 2
+Sophitia | 2
+Mama | Cooking Mama | 6
+Mother Miranda | Miranda | 3
+Callisto | 1
+Faye | Laufey | 4
+Freya | 6
+Rosa | 1
+Eva | 1
+Ifalna | 2
+Lucrecia Crescent | Lucrecia | 2
+Jenova | 3
+Hinawa | 2
+Ms. Pac-Man | 1
+Rosalina | 4
+The Boss | 2
+Alma Wade | Alma | 2
+Joyce Price | 1
+Martha Kent | 1
+
+## char-0044 | hard | Name a character from Telltale's The Walking Dead games
+notes: Telltale's The Walking Dead Seasons 1–4, 400 Days and Michonne.
+Lee Everett | Lee | 18
+Clementine | Clem | 18
+Kenny | 10
+Lilly | 4
+Larry | 3
+Carley | 3
+Doug | 2
+Ben | Ben Paul | 3
+Duck | 3
+Katjaa | 2
+Omid | 2
+Christa | 2
+Chuck | 1
+Molly | 2
+Vernon | 1
+Javier García | Javi | 2
+Kate | 1
+David García | 1
+Gabe | 1
+AJ | Alvin Jr. | 4
+Violet | 2
+Louis | 3
+Tenn | 1
+Marlon | 1
+Minerva | 1
+Luke | 2
+Nick | 1
+Pete | 1
+Carlos | 1
+Sarah | 2
+Rebecca | 1
+Alvin | 1
+Jane | 2
+William Carver | Carver | 3
+Bonnie | 1
+Mike | 1
+Arvo | 1
+Glenn | 2
+Michonne | 2
+
+## char-0045 | easy | Name a video game wizard, witch or sorcerer
+notes: Magic users identified as wizards, witches, sorcerers or mages by name or role.
+Merlin | 6
+Gandalf | 6
+Harry Potter | Harry | 6
+Hermione Granger | Hermione | 2
+Bayonetta | 6
+Jeanne | 1
+Vivi | Vivi Ornitier | 6
+Lulu | 2
+Kamek | 4
+Gruntilda | Grunty | 4
+Mumbo Jumbo | Mumbo | 3
+Wizzrobe | 2
+Magolor | 1
+Yen Sid | 2
+Medivh | 2
+Jaina Proudmoore | Jaina | 3
+Khadgar | 1
+Kael'thas | 1
+Rubick | 1
+Invoker | 1
+Ryze | 1
+Veigar | 1
+Black Mage | 2
+Ganondorf | 2
+Agahnim | 2
+Vaati | 1
+Twinrova | 1
+Ultimecia | 2
+Edea | 1
+Matoya | 1
+Rennala | 1
+Sellen | 1
+Ranni | 2
+Big Hat Logan | Logan | 1
+Witch of Izalith | 1
+Magus | 3
+Shang Tsung | 2
+Quan Chi | 1
+Maleficent | 2
+Jafar | 1
+Ursula | 1
+Shantae | 1
+Dumbledore | 2
+
+## char-0046 | medium | Name a character from the Ace Attorney series
+notes: Named characters from any Ace Attorney game (including Investigations and Great Ace Attorney).
+Phoenix Wright | Phoenix | 18
+Miles Edgeworth | Edgeworth | 12
+Maya Fey | Maya | 8
+Mia Fey | Mia | 4
+Dick Gumshoe | Gumshoe | 4
+Franziska von Karma | Franziska | 3
+Manfred von Karma | 3
+Godot | Diego Armando | 3
+Pearl Fey | Pearl | 2
+Larry Butz | Larry | 2
+Apollo Justice | Apollo | 5
+Trucy Wright | Trucy | 2
+Klavier Gavin | Klavier | 2
+Kristoph Gavin | Kristoph | 2
+Ema Skye | Ema | 2
+Athena Cykes | Athena | 2
+Simon Blackquill | Blackquill | 2
+Bobby Fulbright | Fulbright | 1
+Winston Payne | Payne | 2
+The Judge | 2
+Lana Skye | 1
+Damon Gant | 1
+Frank Sahwit | 1
+Redd White | 1
+Matt Engarde | 1
+Shelly de Killer | 1
+Dahlia Hawthorne | Dahlia | 2
+Iris | 1
+Morgan Fey | 1
+Wendy Oldbag | Oldbag | 1
+Ryunosuke Naruhodo | Ryunosuke | 1
+Herlock Sholmes | 1
+Kazuma Asogi | 1
+Susato Mikotoba | 1
+Barok van Zieks | 1
+Nahyuta Sahdmadhi | Nahyuta | 1
+Rayfa Padma Khura'in | Rayfa | 1
+Jake Marshall | 1
+Lotta Hart | 1
+Adrian Andrews | 1
+
+## char-0047 | hard | Name a playable character from any Castlevania game
+notes: Characters you can control in at least one Castlevania game (alternate modes count).
+Simon Belmont | Simon | 16
+Alucard | 14
+Richter Belmont | Richter | 8
+Trevor Belmont | Trevor; Ralph Belmont | 5
+Soma Cruz | Soma | 5
+Christopher Belmont | Christopher | 2
+Juste Belmont | Juste | 2
+Shanoa | 2
+Julius Belmont | Julius | 2
+Leon Belmont | Leon | 2
+Maria Renard | Maria | 2
+Sypha Belnades | Sypha | 3
+Grant DaNasty | Grant | 2
+John Morris | 1
+Jonathan Morris | Jonathan | 2
+Charlotte Aulin | Charlotte | 2
+Eric Lecarde | Eric | 1
+Nathan Graves | Nathan | 1
+Hector | 1
+Reinhardt Schneider | Reinhardt | 1
+Carrie Fernandez | Carrie | 1
+Cornell | 1
+Henry Oldrey | Henry | 1
+Yoko Belnades | Yoko | 1
+Gabriel Belmont | Gabriel | 3
+Albus | 1
+Maxim Kischine | Maxim | 1
+Getsu Fuma | 1
+
+## char-0048 | easy | Name a video game cowboy, outlaw or gunslinger
+notes: Western-style cowboys, outlaws, sheriffs and gunslingers.
+Arthur Morgan | Arthur | 18
+John Marston | 14
+Dutch van der Linde | Dutch | 6
+Sadie Adler | Sadie | 3
+Charles Smith | 1
+Micah Bell | Micah | 2
+Javier Escuella | Javier | 1
+Bill Williamson | 1
+Landon Ricketts | 1
+Hosea Matthews | Hosea | 1
+Jack Marston | 2
+Cole Cassidy | McCree; Cassidy | 6
+Revolver Ocelot | Ocelot | 2
+Ray McCall | 1
+Silas Greaves | 1
+Red Harlow | 1
+Graves | 1
+Twisted Fate | 1
+Lucky Luke | 1
+Woody | Sheriff Woody | 3
+Jessie | 1
+Cormano | 1
+Steve | 1
+Billy | 1
+Vincent | 1
+Boot Hill | 1
+
+## char-0049 | medium | Name a video game character who fights with a whip
+notes: Whip (or whip-like weapon) is a main weapon.
+Simon Belmont | Simon | 18
+Richter Belmont | Richter | 8
+Trevor Belmont | Trevor | 4
+Juste Belmont | Juste | 1
+Christopher Belmont | 1
+Julius Belmont | 1
+Leon Belmont | 1
+Gabriel Belmont | Gabriel | 2
+Sonia Belmont | 1
+John Morris | 1
+Jonathan Morris | 1
+Indiana Jones | Indy | 10
+Ivy | Isabella Valentine | 6
+Zero Suit Samus | 4
+Whip | 2
+Catwoman | 4
+Nathan Graves | 1
+
+## char-0050 | hard | Name a character from the Zero Escape series
+notes: 999, Virtue's Last Reward and Zero Time Dilemma.
+Junpei | 16
+Akane Kurashiki | June; Akane | 12
+Aoi Kurashiki | Santa; Aoi | 6
+Clover Field | Clover | 5
+Lotus | 3
+Seven | 3
+Ace | Gentaro Hongo | 4
+Snake | Light Field | 3
+9th Man | 1
+Sigma Klim | Sigma | 8
+Phi | 6
+Luna | 3
+Alice | 2
+Tenmyouji | 2
+Quark | 1
+Dio | 3
+K | 2
+Zero III | 1
+Carlos | 2
+Diana | 1
+Mira | 1
+Eric | 1
+Sean | 1
+Q | 1
+Delta | 2
+Zero Sr. | Brother | 1
+
+## char-0051 | easy | Name a video game treasure hunter or archaeologist
+notes: Characters who hunt treasure, relics or ruins as their main pursuit.
+Lara Croft | Lara | 22
+Nathan Drake | Nate | 18
+Indiana Jones | Indy | 8
+Sully | Victor Sullivan | 4
+Chloe Frazer | Chloe | 3
+Sam Drake | 2
+Rafe Adler | Rafe | 1
+Nadine Ross | Nadine | 1
+Harry Flynn | 1
+Pitfall Harry | 3
+Captain Toad | 4
+Wario | 5
+Scrooge McDuck | Scrooge | 3
+Rick Dangerous | 1
+Spelunky Guy | 2
+Ana Spelunky | 1
+Locke Cole | Locke | 2
+Mega Man Volnutt | Volnutt | 1
+Roll Caskett | 1
+Professor Layton | Layton | 1
+
+## char-0052 | medium | Name a video game character who is an assassin
+notes: Assassins by profession or order (Assassin Brotherhood members count).
+Ezio Auditore | Ezio | 18
+Altaïr | 10
+Connor | Ratonhnhaké:ton | 4
+Edward Kenway | Edward | 4
+Arno Dorian | Arno | 2
+Jacob Frye | Jacob | 2
+Evie Frye | Evie | 2
+Bayek | 3
+Aveline de Grandpré | Aveline | 1
+Basim | 2
+Naoe | 2
+Desmond Miles | Desmond | 3
+Shao Jun | 1
+Arbaaz Mir | 1
+Nikolai Orelov | 1
+Agent 47 | 47 | 14
+Daud | 2
+Billie Lurk | 1
+Thane Krios | Thane | 2
+Shadow | 1
+Nina Williams | Nina | 2
+Widowmaker | 2
+Talon | 1
+Zed | 1
+Riki | 1
+Phantom Assassin | 1
+Templar Assassin | 1
+
+## char-0053 | hard | Name a character from Grim Fandango
+notes: Named characters from Grim Fandango (1998) / Remastered.
+Manny Calavera | Manny | 22
+Glottis | 14
+Mercedes Colomar | Meche | 8
+Domino Hurley | Domino | 5
+Hector LeMans | Hector | 5
+Salvador Limones | Sal | 4
+Olivia Ofrenda | Olivia | 3
+Lupe | 2
+Velasco | 2
+Chepito | 2
+Celso Flores | Celso | 1
+Membrillo | 1
+Don Copal | 1
+Eva | 1
+Carla | 1
+Nick Virago | 1
+Max | 1
+Chowchilla Charlie | Charlie | 1
+Raoul | 1
+Toto Santos | 1
+
+## char-0054 | medium | Name a character from a game developed by Rare
+notes: Characters from any Rare-developed game (DKC trilogy, Banjo, Conker, Perfect Dark, Killer Instinct, Sea of Thieves, etc.).
+Banjo | 14
+Kazooie | 10
+Gruntilda | Grunty | 6
+Mumbo Jumbo | Mumbo | 4
+Bottles | 3
+Jamjars | 1
+Tooty | 1
+Klungo | 2
+Humba Wumba | 1
+Conker | 8
+Berri | 1
+Joanna Dark | 5
+Diddy Kong | 5
+Dixie Kong | 3
+King K. Rool | K. Rool | 5
+Cranky Kong | 2
+Funky Kong | 2
+Kiddy Kong | 1
+Sabreman | 2
+Rash | 2
+Zitz | 2
+Pimple | 2
+Dark Queen | 1
+Jago | 2
+Orchid | 1
+Fulgore | 1
+Kameo | 1
+Krystal | 2
+Tricky | 1
+General Scales | 1
+Jinjo | 2
+Brentilda | 1
+Captain Blubber | 1
+Boggy | 1
+Cheato | 1
+Gregg the Grim Reaper | Gregg | 1
+Panther King | 1
+Captain Flameheart | Flameheart | 1
+Lupus | 1
+Juno | 1
+Vela | 1
+
+## char-0055 | easy | Name a superhero who is playable in a video game
+notes: Comic-book or original superheroes who are playable characters.
+Spider-Man | Peter Parker | 18
+Batman | 18
+Superman | 8
+Miles Morales | 6
+Iron Man | 5
+Captain America | 4
+Wolverine | 5
+Deadpool | 4
+Wonder Woman | 4
+The Flash | 3
+Hulk | 3
+Thor | 2
+Black Panther | 2
+Captain Marvel | 1
+Star-Lord | 3
+Rocket Raccoon | Rocket | 1
+Groot | 1
+Gamora | 1
+Ms. Marvel | Kamala Khan | 2
+Black Widow | 2
+Hawkeye | 1
+Robin | 2
+Nightwing | 2
+Batgirl | 1
+Green Lantern | 2
+Aquaman | 1
+Cyborg | 1
+Cole MacGrath | Cole | 3
+Delsin Rowe | Delsin | 2
+Viewtiful Joe | 2
+Mr. Incredible | 2
+Elastigirl | 1
+Wonder Red | 1
+Captain Qwark | 1
+Doctor Strange | 1
+Daredevil | 1
+Venom | 1
+
+## char-0056 | medium | Name a video game character who is a wolf or werewolf
+notes: Wolves, wolf-gods and werewolves (dogs don't count).
+Wolf O'Donnell | Wolf | 10
+Amaterasu | 12
+Chibiterasu | 1
+Sif | Great Grey Wolf Sif | 8
+Wolf Link | 8
+Fenrir | 4
+Sköll | 1
+Hati | 1
+Blaidd | 4
+Warwick | 3
+Bigby Wolf | Bigby | 5
+Mightyena | 2
+Lycanroc | 3
+Zacian | 2
+Zamazenta | 1
+Sabrewulf | 3
+Jon Talbain | Talbain | 2
+Yugo | 1
+Valkenhayn | 1
+Poochyena | 1
+
+## char-0057 | hard | Name a video game character who is a queen
+notes: Queens and empresses by title in at least one game (including future/alternate titles shown in-game).
+Queen Sindel | Sindel | 4
+Queen Brahne | Brahne | 3
+Queen Zeal | 4
+Queen of Hearts | 5
+Elsa | Queen Elsa | 4
+Queen Azshara | Azshara | 3
+Queen Marika | Marika | 5
+Kerrigan | Queen of Blades; Sarah Kerrigan | 12
+Queen Myrrah | Myrrah | 4
+Queen Sectonia | Sectonia | 2
+Queen Gwynevere | Gwynevere | 2
+Freya | 3
+Ashe | 2
+Garnet | 3
+Queen Elincia | Elincia | 1
+Alien Queen | Xenomorph Queen | 4
+Mileena | 2
+
+## char-0058 | medium | Name a video game character who is a lizard, snake or other reptile
+notes: Reptiles and reptilian humanoids (crocodiles, chameleons, geckos, etc.). Turtles and dragons have their own questions, so they don't count.
+Gex | 10
+Croc | 8
+Yooka | 6
+Reptile | 6
+Lizard | 3
+Killer Croc | 4
+Vector the Crocodile | Vector | 4
+Espio the Chameleon | Espio | 4
+King K. Rool | K. Rool | 6
+Kritter | 2
+Klump | 1
+Krusha | 1
+Komodo Joe | 1
+Komodo Moe | 1
+Dingodile | 2
+Leatherhead | 2
+Mondo Gecko | 1
+Chameleon | 1
+Khameleon | 1
+Lizardman | 2
+Argonian | 2
+
+## char-0059 | easy | Name a video game character known for wearing a mask or helmet
+notes: Masked or helmeted in their main/iconic appearance (not fighting-game-only characters).
+Master Chief | 18
+Doom Slayer | Doomguy | 8
+Samus Aran | Samus | 8
+Boba Fett | 3
+Darth Vader | 5
+Genji | 2
+Reaper | 2
+Soldier: 76 | 1
+Bane | 2
+Batman | 3
+Spider-Man | 3
+Deadpool | 2
+Shy Guy | 3
+Skull Kid | 3
+Meta Knight | 3
+Pyramid Head | 3
+Pyro | 2
+Ghost | Simon Riley | 4
+Jacket | 2
+Kylo Ren | 1
+Din Djarin | Mando | 1
+Iron Man | 1
+Sub-Zero | 2
+Scorpion | 2
+Big Daddy | 2
+Mr. Game & Watch | 1
+
+## char-0060 | medium | Name a video game character who is an angel
+notes: Angels, archangels and fallen angels by species or canon.
+Pit | 14
+Dark Pit | 4
+Tyrael | 10
+Imperius | 3
+Auriel | 2
+Malthael | 3
+Inarius | 3
+Flonne | 3
+Kayle | 4
+Morgana | 2
+Angel | 2
+Rodin | 2
+Fortitudo | 1
+Temperantia | 1
+Sapientia | 1
+Iustitia | 1
+Metatron | 2
+Lucifel | 1
+Lucifer | 2
+
+## char-0061 | hard | Name a character from Okami or Okamiden
+notes: Named characters from Okami (2006) and Okamiden (2010), including the brush gods.
+Amaterasu | Ammy | 20
+Issun | 14
+Waka | Ushiwaka | 8
+Orochi | 6
+Yami | 4
+Kaguya | 2
+Susano | 4
+Kushi | 3
+Mr. Orange | 2
+Sakuya | 4
+Rao | 2
+Oki | 2
+Kai | 1
+Queen Himiko | Himiko | 2
+Ninetails | 2
+Blight | 1
+Lechku | 1
+Nechku | 1
+Spider Queen | 1
+Crimson Helm | 1
+Otohime | 1
+Chibiterasu | Chibi | 3
+Kurow | 1
+Akuro | 1
+Yomigami | 1
+Tachigami | 1
+Hasugami | 1
+
+## char-0062 | medium | Name a character from a rhythm game
+notes: Named characters from rhythm/music games (PaRappa, Space Channel 5, Hi-Fi Rush, Guitar Hero, Vocaloid games, etc.).
+PaRappa | PaRappa the Rapper | 14
+Lammy | 3
+Chop Chop Master Onion | Master Onion | 3
+Ulala | 6
+Hatsune Miku | Miku | 12
+Kagamine Rin | Rin | 2
+Kagamine Len | Len | 2
+Megurine Luka | Luka | 1
+Cadence | 2
+Don-chan | 2
+Chai | 5
+Peppermint | 2
+Macaron | 1
+Korsica | 1
+808 | 1
+Kale Vandelay | Kale | 1
+Axel Steel | 1
+Judy Nails | 1
+Johnny Napalm | 1
+Lars Ümlaut | 1
+Izzy Sparks | 1
+Casey Lynch | 1
+U-1 | 1
+CommanderVideo | 1
+Raphael | 1
+
+## char-0063 | easy | Name a video game character who is a bear
+notes: Bears of any kind, including teddy bears and bear animatronics.
+Banjo | 20
+Freddy Fazbear | Freddy | 12
+Kuma | 6
+Panda | 2
+Monokuma | 6
+Teddie | 5
+Winnie the Pooh | Pooh | 4
+Golden Freddy | 2
+Glamrock Freddy | 2
+Volibear | 2
+Tibbers | 2
+Ursaring | 2
+Teddiursa | 2
+Bewear | 2
+Misha | 1
+Lotso | 1
+Kuma II | 1
+
+## char-0064 | medium | Name a video game character who is an inventor or engineer
+notes: Characters known for building machines or gadgets.
+Tails | 12
+Bentley | 4
+Cid | 6
+Dr. Light | 4
+Dr. Wily | 4
+Dr. Eggman | Eggman | 6
+Torbjörn | 4
+Engineer | 4
+Heimerdinger | 2
+Ekko | 1
+Viktor | 1
+Edgar Figaro | Edgar | 2
+Leonardo da Vinci | Leonardo | 3
+Purah | 2
+Robbie | 1
+Professor E. Gadd | E. Gadd | 4
+Gyro Gearloose | 1
+Gadget Hackwrench | 1
+Doc Brown | 1
+Otacon | 2
+Huey Emmerich | Huey | 1
+Tony Stark | 2
+Gaige | 1
+Rocket Raccoon | Rocket | 1
+Rivet | 1
+
+## char-0065 | hard | Name a character from the Metal Slug series
+notes: Playable and major characters from any Metal Slug game.
+Marco Rossi | Marco | 18
+Tarma Roving | Tarma | 12
+Eri Kasamoto | Eri | 10
+Fio Germi | Fio | 10
+General Morden | Morden | 10
+Allen O'Neil | Allen | 5
+Trevor Spacey | Trevor | 2
+Nadia Cassel | Nadia | 2
+Ralf Jones | Ralf | 2
+Clark Still | Clark | 2
+Leona Heidern | Leona | 1
+Rumi Aikawa | Rumi | 2
+Abul Abbas | 1
+Hyakutaro Ichimonji | Hyakutaro | 1
+Rootmars | 2
+Amadeus | 1
+Hilde Garn | 1
+
+## char-0066 | medium | Name a video game character who hunts monsters, demons or vampires
+notes: Hunters by profession or calling (witchers, vampire hunters, demon slayers, Hunters, etc.).
+Geralt of Rivia | Geralt | 18
+Dante | 8
+Doom Slayer | Doomguy | 6
+Simon Belmont | Simon | 6
+Richter Belmont | Richter | 2
+Trevor Belmont | Trevor | 2
+Ciri | 3
+Vesemir | 2
+Lambert | 1
+Eskel | 1
+Illidan Stormrage | Illidan | 2
+Van Helsing | 2
+Tanjiro Kamado | Tanjiro | 3
+Zenitsu | 1
+Inosuke | 1
+Rengoku | 1
+Eileen the Crow | Eileen | 2
+Lady Maria | 1
+Gehrman | 2
+Djura | 1
+Nero | 2
+Lady | 1
+Rayne | 1
+D | 1
+Alucard | 2
+Ryu Hayabusa | 1
+
+## char-0067 | easy | Name a video game character who is a rabbit or bunny
+notes: Rabbits, hares and bunnies (Pokémon count).
+Rabbids | Raving Rabbids; Rabbid | 10
+Cream the Rabbit | Cream | 8
+Vanilla | 1
+Peppy Hare | Peppy | 8
+Bugs Bunny | 6
+Roger Rabbit | 1
+Jazz Jackrabbit | Jazz | 4
+Bucky O'Hare | 1
+Usagi Yojimbo | Miyamoto Usagi | 1
+White Rabbit | 2
+Rabbit | 1
+Bonnie | 6
+Springtrap | 6
+Toy Bonnie | 1
+Glitchtrap | 1
+Reisen | 1
+Tewi | 1
+Max | 2
+Judy Hopps | 1
+Bunnelby | 1
+Buneary | 1
+Lopunny | 2
+Scorbunny | 3
+Raboot | 1
+Cinderace | 2
+Azumarill | 1
+
+## char-0068 | medium | Name a video game character who is a prince
+notes: Princes by birth or title in at least one game.
+The Prince | Prince of Persia | 12
+Prince Sidon | Sidon | 8
+Prince Komali | Komali | 1
+Prince Ralis | Ralis | 1
+Noctis | Noctis Lucis Caelum | 10
+Marth | 5
+Chrom | 4
+Ephraim | 2
+Xander | 1
+Leo | 1
+Takumi | 1
+Ryoma | 1
+Dimitri | 4
+Claude | 2
+Laharl | 2
+Katamari Prince | 3
+Prince Peasley | Peasley | 1
+Prince Dreambert | Dreambert | 1
+Prince Fluff | Fluff | 1
+Arthas Menethil | Arthas | 3
+Kael'thas Sunstrider | Kael'thas | 1
+Anduin Wrynn | Anduin | 1
+Vegeta | 4
+Prince Phillip | Phillip | 1
+Prince Eric | Eric | 1
+
+## char-0069 | hard | Name a character from the Max Payne series
+notes: Named characters from Max Payne 1, 2 and 3.
+Max Payne | Max | 20
+Mona Sax | Mona | 12
+Vladimir Lem | Vlad | 6
+Nicole Horne | Horne | 5
+Alfred Woden | Woden | 4
+Jim Bravura | Bravura | 3
+Vinnie Gognitti | Vinnie | 4
+Jack Lupino | Lupino | 3
+Frankie Niagara | 1
+Michelle Payne | Michelle | 2
+Alex Balder | Balder | 2
+B.B. Hensley | B.B. | 1
+Raul Passos | Passos | 3
+Rodrigo Branco | Rodrigo | 2
+Fabiana Branco | Fabiana | 1
+Victor Branco | Victor | 1
+Marcelo Branco | Marcelo | 1
+Valerie Winterson | Winterson | 1
+Angelo Punchinello | Punchinello | 2
+Boris Dime | 1
+Captain Baseball Bat Boy | 2
+
+## char-0070 | medium | Name a video game character who works as a mercenary
+notes: Soldiers or fighters for hire by profession at some point in their story.
+Cloud Strife | Cloud | 12
+Squall Leonhart | Squall | 4
+Deadpool | 4
+Ike | 6
+Greil | 1
+Titania | 1
+Boyd | 1
+Ogma | 1
+Navarre | 1
+Shadow | 2
+Jack Krauser | Krauser | 3
+Mattias Nilsson | 1
+Roland | 2
+Zaeed Massani | Zaeed | 2
+Wrex | 3
+Big Boss | 4
+Venom Snake | 2
+Kazuhira Miller | Kaz | 1
+
+## char-0071 | easy | Name a Disney or Pixar character who is playable in a non-Kingdom Hearts game
+notes: Playable in any licensed game other than Kingdom Hearts (Disney Dreamlight Valley, Epic Mickey, DuckTales, Disney Infinity, movie tie-ins, etc.).
+Mickey Mouse | Mickey | 18
+Donald Duck | Donald | 8
+Goofy | 5
+Aladdin | 6
+Simba | 6
+Buzz Lightyear | Buzz | 6
+Woody | 4
+Lightning McQueen | McQueen | 5
+Mater | 1
+Mr. Incredible | 4
+Elastigirl | 1
+Dash | 1
+Violet | 1
+Sulley | 2
+Mike Wazowski | Mike | 2
+Nemo | 2
+Wreck-It Ralph | Ralph | 3
+Vanellope | 1
+Fix-It Felix Jr. | Felix | 1
+Stitch | 3
+Ariel | 1
+Hercules | 2
+Tarzan | 1
+Mulan | 1
+Remy | 1
+WALL-E | 2
+Scrooge McDuck | Scrooge | 3
+Darkwing Duck | 1
+Chip | 1
+Dale | 1
+Oswald the Lucky Rabbit | Oswald | 2
+Elsa | 2
+Moana | 1
+Jack Sparrow | 2
+Minnie Mouse | Minnie | 2
+
+## char-0072 | medium | Name a video game character who fights with a hammer
+notes: A hammer or mallet is a signature weapon.
+King Dedede | Dedede | 14
+Amy Rose | Amy | 10
+Reinhardt | 10
+Thor | 6
+Torbjörn | 3
+Hammer Bro | 4
+Ice Climbers | Popo; Nana | 3
+Fix-It Felix Jr. | Felix | 2
+Thrall | 3
+Harley Quinn | Harley | 4
+Shao Kahn | 2
+Mario | 3
+Sledge Bro | 1
+Kirby | 1
+Jayce | 1
+Poppy | 1
+Ornn | 1
+
+## char-0073 | hard | Name a character from Cyberpunk 2077
+notes: Named characters from Cyberpunk 2077, including Phantom Liberty.
+V | 16
+Johnny Silverhand | Johnny | 16
+Jackie Welles | Jackie | 10
+Judy Alvarez | Judy | 8
+Panam Palmer | Panam | 8
+Kerry Eurodyne | Kerry | 3
+River Ward | River | 3
+Goro Takemura | Takemura | 5
+Viktor Vektor | Viktor | 4
+Misty | 2
+Evelyn Parker | Evelyn | 2
+Dexter DeShawn | Dex | 3
+T-Bug | 2
+Rogue | 3
+Alt Cunningham | Alt | 2
+Adam Smasher | Smasher | 5
+Yorinobu Arasaka | Yorinobu | 2
+Saburo Arasaka | Saburo | 2
+Hanako Arasaka | Hanako | 1
+Songbird | 2
+Solomon Reed | Reed | 2
+Rosalind Myers | Myers | 1
+Claire Russell | Claire | 1
+Delamain | 2
+Placide | 1
+Brigitte | 1
+Mr. Blue Eyes | 1
+Meredith Stout | 1
+Dum Dum | 1
+Royce | 1
+Lizzy Wizzy | 1
+Padre | 1
+Wakako Okada | 1
+Kurt Hansen | 1
+
+## char-0074 | medium | Name a video game character known for wearing glasses
+notes: Glasses (not sunglasses or goggles only) in their main/iconic appearance.
+Gordon Freeman | Gordon | 16
+Otacon | Hal Emmerich | 8
+Ignis Scientia | Ignis | 6
+Alphys | 5
+Futaba Sakura | Futaba | 4
+Dr. Kleiner | Isaac Kleiner | 3
+Professor E. Gadd | E. Gadd | 4
+Fawful | 3
+Bentley | 4
+Jeff Andonuts | Jeff | 2
+Dr. Andonuts | 1
+Kristoph Gavin | 1
+Professor Hojo | Hojo | 2
+Huey Emmerich | 1
+Masato Arakawa | 1
+Harry Potter | 3
+Dr. Eggman | Eggman | 3
+Byakuya Togami | 1
+
+## char-0075 | easy | Name a Teenage Mutant Ninja Turtles character from a TMNT video game
+notes: Allies and villains appearing in any TMNT video game.
+Leonardo | Leo | 14
+Raphael | Raph | 12
+Donatello | Donnie | 12
+Michelangelo | Mikey | 12
+Splinter | 8
+April O'Neil | April | 6
+Shredder | 10
+Krang | 5
+Bebop | 4
+Rocksteady | 4
+Casey Jones | 3
+Baxter Stockman | 2
+Leatherhead | 1
+Metalhead | 1
+Rat King | 1
+Karai | 1
+Slash | 1
+Tokka | 1
+Rahzar | 1
+Mondo Gecko | 1
+Wingnut | 1
+Usagi Yojimbo | 1
+Super Shredder | 1
+Tatsu | 1
+Groundchuck | 1
+Dirtbag | 1
+Genghis Frog | 1
+
+## char-0076 | medium | Name a video game character who is a clown or jester
+notes: Clowns, jesters and harlequins by appearance or role.
+Kefka | Kefka Palazzo | 12
+Dimentio | 6
+Marx | 6
+Jevil | 6
+The Joker | 12
+Harley Quinn | Harley | 6
+Sweet Tooth | Needles Kane | 6
+Ennard | 1
+Mr. Mime | 1
+Krusty the Clown | Krusty | 1
+Clown Man | 1
+The Clown | 2
+Jester | 2
+Circus Baby | 3
+Shaco | 3
+
+## char-0077 | hard | Name a Final Fantasy character who appears in Kingdom Hearts
+notes: FF characters (heroes or villains) appearing in any Kingdom Hearts game.
+Cloud | Cloud Strife | 16
+Sephiroth | 12
+Leon | Squall Leonhart; Squall | 10
+Yuffie | 6
+Aerith | 6
+Cid | 4
+Tifa | 4
+Selphie | 2
+Tidus | 3
+Wakka | 3
+Rikku | 2
+Yuna | 3
+Paine | 1
+Auron | 3
+Setzer | 1
+Vivi | 2
+Seifer | 3
+Fuu | Fujin | 1
+Rai | Raijin | 1
+Zack | Zack Fair | 2
+Moogle | 2
+
+## char-0078 | medium | Name a plant, flower or tree character from a video game
+notes: Plant, flower or tree characters (PvZ plants and plant Pokémon count; mushrooms don't).
+Piranha Plant | 14
+Petey Piranha | 6
+Peashooter | 10
+Sunflower | 6
+Wall-nut | 4
+Chomper | 3
+Cherry Bomb | 2
+Snow Pea | 2
+Repeater | 1
+Potato Mine | 1
+Deku Tree | 5
+Deku Scrub | 3
+Groot | 6
+Poison Ivy | 3
+Plantera | 2
+Zyra | 1
+Maokai | 1
+Ivern | 1
+Bulbasaur | 4
+Venusaur | 1
+Oddish | 1
+Bellossom | 1
+Sudowoodo | 1
+Flowey | 6
+Yggdrasil | 1
+Treebeard | 1
+
+## char-0079 | easy | Name an extraterrestrial (alien) video game character
+notes: Extraterrestrials and alien species members (from another planet).
+Kirby | 8
+Captain Olimar | Olimar | 8
+Louie | 1
+Alph | 1
+Ratchet | 6
+Garrus Vakarian | Garrus | 6
+Tali'Zorah | Tali | 6
+Liara T'Soni | Liara | 4
+Urdnot Wrex | Wrex | 3
+Mordin Solus | Mordin | 2
+Grunt | 1
+Thane Krios | Thane | 1
+Javik | 1
+Legion | 1
+The Arbiter | Thel 'Vadam | 4
+Ridley | 4
+Kraid | 1
+Mother Brain | 1
+Stitch | 3
+Crypto | 3
+ToeJam | 3
+Earl | 2
+Zim | 1
+Andross | 1
+Meta Knight | 1
+Ristar | 1
+Frieza | 2
+Goku | 3
+Vegeta | 2
+Superman | 4
+Martian Manhunter | 1
+Sarah Kerrigan | 1
+Zeratul | 2
+Tassadar | 1
+Artanis | 1
+
+## char-0080 | medium | Name a video game character who fights with a spear or polearm
+notes: Spears, lances, halberds, glaives and similar polearms as a main weapon.
+Kain Highwind | Kain | 10
+Freya Crescent | Freya | 6
+Kimahri | 4
+Cid Highwind | Cid | 4
+Estinien | 3
+Lu Bu | 8
+Zhao Yun | 6
+Guan Yu | 4
+Zhang Fei | 2
+Ma Chao | 2
+Aloy | 6
+Pantheon | 3
+Xin Zhao | 2
+Jarvan IV | 1
+Hecarim | 1
+Kalista | 1
+Nidalee | 1
+Seong Mi-na | 2
+Hilde | 1
+Ricard Highwind | 1
+
+## char-0081 | hard | Name a character from the Rayman series
+notes: Named characters from mainline Rayman games (Rabbids spin-offs excluded except the Rabbids themselves).
+Rayman | 20
+Globox | 12
+Murfy | 6
+Teensies | Teensy | 5
+Barbara | 3
+Admiral Razorbeard | Razorbeard | 5
+Mr. Dark | 4
+André | 3
+Ly the Fairy | Ly | 3
+Betilla | 2
+Polokus | 2
+Clark | 2
+Carmen the Whale | Carmen | 1
+Grolgoth | 1
+Reflux | 2
+Rabbids | Rabbid | 3
+Uglette | 1
+Bzzit | 1
+The Magician | 1
+Mr. Sax | 1
+Mr. Skops | 1
+Mr. Stone | 1
+Space Mama | 1
+Moskito | 1
+Electoons | 1
+Grand Minimus | 1
+Bubble Dreamer | 1
+Joe | 1
+
+## char-0082 | medium | Name a video game character who fights with a shield
+notes: A shield is a signature part of their combat style.
+Captain America | Cap | 16
+Link | 10
+Reinhardt | 10
+Brigitte | 4
+Kratos | 3
+Leona | 2
+Braum | 3
+Pantheon | 2
+Poppy | 1
+Wonder Woman | 3
+Havel the Rock | Havel | 2
+Sophitia | 2
+Cassandra | 1
+Patroklos | 1
+Zarya | 1
+Sigma | 1
+Mauga | 1
+Ramattra | 1
+
+## char-0083 | easy | Name a video game character who is a ghost or spirit of the dead
+notes: Ghosts, phantoms, poltergeists and spirits of the dead (Pokémon ghosts count).
+King Boo | 14
+Boo | 12
+Blinky | 6
+Pinky | 3
+Inky | 3
+Clyde | 3
+Napstablook | 5
+LeChuck | 4
+Polterpup | 2
+Sissel | 2
+Mettaton | 1
+Dampé | 1
+Poe | 2
+Gengar | 6
+Duskull | 1
+Misdreavus | 1
+Mimikyu | 2
+Alma Wade | Alma | 2
+The Onryō | Sadako | 2
+Casper | 2
+Jibanyan | 2
+Whisper | 1
+Sylvanas Windrunner | Sylvanas | 1
+Moaning Myrtle | 1
+Nearly Headless Nick | 1
+Danny Phantom | 1
+Slimer | 2
+Gastly | 2
+Haunter | 1
+
+## char-0084 | medium | Name a video game character who fights with two pistols
+notes: Dual-wielding handguns is their signature style.
+Dante | 14
+Lara Croft | Lara | 12
+Bayonetta | 8
+Jeanne | 2
+Max Payne | 6
+Tracer | 8
+Agent 47 | 47 | 4
+Deadpool | 3
+Miss Fortune | 4
+Lucian | 3
+Rico Rodriguez | Rico | 2
+Sombra | 1
+Revolver Ocelot | Ocelot | 2
+Reaper | 2
+Jhin | 1
+
+## char-0085 | hard | Name a video game character whose name includes a number
+notes: The number (digits or spelled out) is part of their usual name or designation.
+Agent 47 | 47 | 16
+2B | 12
+9S | 6
+A2 | 4
+343 Guilty Spark | 3
+John-117 | Master Chief | 6
+Noble Six | 2
+Soldier: 76 | 76 | 6
+E-102 Gamma | Gamma | 1
+E-123 Omega | Omega | 2
+R2-D2 | 6
+C-3PO | 4
+BB-8 | 2
+BD-1 | 2
+K-2SO | 1
+HK-47 | 2
+T3-M4 | 1
+IG-88 | 1
+Jack-7 | 1
+Android 18 | 3
+Android 17 | 2
+Android 16 | 1
+Android 21 | 2
+Nu-13 | 1
+Lambda-11 | 1
+Mu-12 | 1
+Six | 3
+BT-7274 | BT | 3
+Zato-1 | 1
+K1-B0 | 1
+Twelve | 1
+Eleven | 1
+Pod 042 | 1
+Subject 16 | 1
+ED-209 | 1
+
+## char-0086 | medium | Name a dwarf (the fantasy race) from a video game
+notes: Dwarves as a fantasy race (not human characters of short stature).
+Varric Tethras | Varric | 10
+Oghren | 6
+Sigrun | 1
+Dagna | 1
+Brokk | 8
+Sindri | 8
+Muradin Bronzebeard | Muradin | 6
+Magni Bronzebeard | Magni | 4
+Brann Bronzebeard | Brann | 3
+Moira Thaurissan | Moira | 1
+Gotrek | 3
+Bruenor Battlehammer | Bruenor | 2
+Gimli | 5
+Thorin | 2
+Durin | 1
+Grumpy | 1
+Dopey | 1
+Doc | 1
+Happy | 1
+Sleepy | 1
+Bashful | 1
+Sneezy | 1
+Driller | 1
+Scout | 1
+Gunner | 1
+
+## char-0087 | easy | Name a pirate from any video game (sea, sky or space)
+notes: Pirates, sky pirates and space pirates by trade.
+Guybrush Threepwood | Guybrush | 14
+LeChuck | 8
+Elaine Marley | Elaine | 2
+Captain Syrup | 4
+Kaptain K. Rool | K. Rool | 4
+Edward Kenway | Edward | 10
+Blackbeard | Edward Thatch | 3
+Tetra | 5
+Linebeck | 3
+Vyse | 2
+Aika | 1
+Balthier | 4
+Fran | 1
+Faris | 2
+Admiral Razorbeard | Razorbeard | 1
+Captain Hook | 3
+Jack Sparrow | 4
+Captain Slag | 1
+Ridley | 2
+Captain Flameheart | Flameheart | 1
+Risky Boots | 2
+Gangplank | 2
+
+## char-0088 | medium | Name a video game character who is a squirrel, raccoon or tanuki
+notes: Squirrels, raccoons and tanuki (Pokémon count).
+Sly Cooper | Sly | 14
+Tom Nook | 14
+Timmy | 3
+Tommy | 3
+Rocket Raccoon | Rocket | 8
+Conker | 8
+Ratatoskr | 3
+Squirrel Girl | 2
+Marine the Raccoon | Marine | 1
+Ray the Flying Squirrel | Ray | 2
+Pachirisu | 2
+Skwovet | 1
+Greedent | 1
+Emolga | 1
+Marshal | 2
+Sandy Cheeks | Sandy | 2
+Rigby | 1
+Zigzagoon | 1
+Linoone | 1
+
+## char-0089 | hard | Name a video game character who is a hacker or netrunner
+notes: Hacking is a defining skill or profession.
+Aiden Pearce | Aiden | 12
+Marcus Holloway | Marcus | 6
+Wrench | 4
+Sitara Dhawan | Sitara | 2
+Josh Sauchak | Josh | 1
+T-Bone | Raymond Kenney | 2
+Clara Lille | Clara | 2
+Defalt | 1
+Sombra | 10
+Futaba Sakura | Futaba; Oracle | 6
+Otacon | Hal Emmerich | 5
+Bentley | 4
+T-Bug | 2
+Alt Cunningham | Alt | 2
+Songbird | 2
+Rache Bartmoss | Bartmoss | 1
+Dokkaebi | 2
+Crypto | 3
+
+## char-0090 | medium | Name a video game character with blue hair
+notes: Blue (or teal/navy) hair in their main/iconic appearance.
+Marth | 10
+Ike | 6
+Lucina | 6
+Chrom | 6
+Hector | 2
+Ephraim | 1
+Sigurd | 1
+Seliph | 1
+Azura | 2
+Saïx | 2
+Aqua | 4
+Makoto Yuki | 3
+Hatsune Miku | Miku | 8
+Ryu | 1
+Bulma | 3
+Kris | 1
+Byleth | 2
+Naoto Shirogane | Naoto | 1
+Rei Ayanami | 1
+
+## char-0091 | easy | Name a robot or android from any video game
+notes: Mechanical robots and androids (not fighting-game-only characters; AIs without a body don't count).
+Mega Man | Rockman | 12
+Proto Man | 3
+Bass | 2
+Zero | 4
+Mega Man X | 3
+Claptrap | 10
+Wheatley | 3
+Atlas | 2
+P-Body | 2
+2B | 6
+9S | 3
+A2 | 2
+R.O.B. | 3
+Metal Sonic | 4
+E-102 Gamma | Gamma | 1
+E-123 Omega | Omega | 1
+HK-47 | 3
+T3-M4 | 1
+BD-1 | 2
+Clank | 8
+Robo | 3
+Codsworth | 3
+Bastion | 2
+Zenyatta | 2
+Orisa | 1
+Pathfinder | 2
+KOS-MOS | 1
+Mettaton | 2
+Legion | 2
+BT-7274 | BT | 3
+Astro Bot | Astro | 2
+Gemerl | 1
+K-2SO | 1
+R2-D2 | 2
+C-3PO | 1
+Connor | 2
+
+## char-0092 | medium | Name a goat or sheep character from a video game
+notes: Goats, sheep and lambs (Pokémon count).
+Toriel | 14
+Asgore | 6
+Asriel | 4
+Ralsei | 4
+Pilgor | Goat | 8
+The Lamb | 8
+Sheep Man | 2
+Shaun the Sheep | Shaun | 2
+Kindred | 2
+Mareep | 4
+Wooloo | 4
+Dubwool | 1
+Skiddo | 2
+Gogoat | 2
+Dom | 2
+Pietro | 1
+Sherb | 1
+
+## char-0093 | hard | Name a video game character who can shapeshift or disguise as others
+notes: Can change their form or take on other people's appearance as a core ability.
+Mystique | 10
+Shang Tsung | 10
+Ditto | 12
+Zoroark | 5
+Zorua | 2
+Mew | 3
+Gandrayda | 1
+Alex Mercer | 6
+Spy | 8
+Martian Manhunter | 2
+Clayface | 3
+T-1000 | 3
+Odin | 2
+Neeko | 2
+Nidalee | 2
+Shyvana | 1
+Elise | 1
+Bigby Wolf | Bigby | 2
+Chameleon | 2
+Morgana | 2
+
+## char-0094 | easy | Name a ninja or samurai character from any video game
+notes: Characters canonically ninja/shinobi or samurai/ronin (fighting-game characters count too).
+Ryu Hayabusa | 12
+Joe Musashi | 3
+Raiden | 4
+Gray Fox | 2
+Sheik | 4
+Greninja | 4
+Yuffie Kisaragi | Yuffie | 2
+Edge | 1
+Shadow | 1
+Rikimaru | 2
+Ayame | 1
+Strider Hiryu | Strider | 2
+Wolf | Sekiro | 8
+Owl | 1
+Genji | 5
+Hanzo | 3
+Jin Sakai | Jin | 10
+Naoe | 3
+Yasuke | 3
+Mitsurugi | 3
+Haohmaru | 1
+Lord Shimura | Shimura | 2
+Yoshimitsu | 2
+Scorpion | 5
+Sub-Zero | 4
+Naruto | Naruto Uzumaki | 3
+Sasuke | Sasuke Uchiha | 1
+Hattori Hanzo | 1
+William | 1
+Miyamoto Musashi | Musashi | 1
+Date Masamune | 1
+Sanada Yukimura | 1
+Zed | 1
+Shen | 1
+Akali | 1
+Kennen | 1
+Yasuo | 2
+
+## char-0095 | medium | Name a mouse, rat or hamster character from a video game
+notes: Mice, rats and hamsters (rodent Pokémon such as Pikachu count).
+Mickey Mouse | Mickey | 16
+Minnie Mouse | Minnie | 4
+Pikachu | 16
+Raichu | 3
+Rattata | 3
+Raticate | 1
+Dedenne | 1
+Togedemaru | 1
+Morpeko | 1
+Pawmi | 1
+Plusle | 1
+Minun | 1
+Remy | 2
+Splinter | 4
+Speedy Gonzales | 2
+Jerry | 3
+Gadget Hackwrench | 1
+Rat King | 1
+Hamtaro | 2
+Pinky | 1
+The Brain | 1
+Chuck E. Cheese | 1
+Stuart Little | 1
+Despereaux | 1
+Twitch | 2
+
+## char-0096 | hard | Name a video game character with a robotic, prosthetic or weapon arm
+notes: Mechanical/cybernetic arm, prosthetic arm or arm-mounted cannon as part of their body or suit.
+Barret Wallace | Barret | 12
+Adam Jensen | Jensen | 8
+Nero | 6
+Nathan Spencer | Spencer | 4
+Jax Briggs | Jax | 4
+Venom Snake | 5
+Revolver Ocelot | Ocelot | 2
+Raiden | 3
+Junkrat | 3
+Doomfist | 3
+Genji | 2
+Samus Aran | Samus | 6
+Mega Man | 6
+Kazuhira Miller | Kaz | 2
+Edward Elric | Ed | 2
+Cyborg | 2
+Winter Soldier | Bucky | 1
+Johnny Silverhand | 3
+
+## char-0097 | easy | Name a god or goddess who appears as a character in a video game
+notes: Deities from myth or game lore who appear as characters (not just referenced).
+Zeus | 14
+Ares | 6
+Athena | 5
+Hades | 8
+Poseidon | 4
+Odin | 6
+Thor | 6
+Freya | 4
+Baldur | 3
+Heimdall | 2
+Tyr | 2
+Kratos | 6
+Hylia | 3
+Din | 1
+Nayru | 1
+Farore | 1
+Arceus | 3
+Palutena | 4
+Viridi | 1
+Persephone | 1
+Nyx | 1
+Chaos | 1
+Amaterasu | 3
+Hydaelyn | 1
+Zodiark | 1
+Marika | 2
+Akatosh | 1
+Talos | 1
+Sheogorath | 2
+Molag Bal | 1
+Hermaeus Mora | 1
+Mehrunes Dagon | 1
+Azura | 1
+Vivec | 1
+Raiden | 2
+Fujin | 1
+Shinnok | 1
+Dionysus | 1
+Aphrodite | 1
+Artemis | 1
+Hermes | 1
+Apollo | 1
+Demeter | 1
+Loki | 1
+
+## char-0098 | hard | Name a character from Telltale's The Wolf Among Us
+notes: Named characters from The Wolf Among Us (2013).
+Bigby Wolf | Bigby | 20
+Snow White | Snow | 14
+Ichabod Crane | Crane | 6
+Bufkin | 4
+Colin | 3
+Mr. Toad | Toad | 4
+Beauty | 3
+Beast | 3
+Faith | 4
+Nerissa | 3
+Georgie Porgie | Georgie | 3
+Vivian | 2
+Bloody Mary | 4
+The Crooked Man | 6
+Woodsman | Woody | 3
+Tweedle Dee | 2
+Tweedle Dum | 2
+Bluebeard | 3
+Grendel | 2
+Holly | 2
+Jack Horner | Jack | 2
+Prince Lawrence | Lawrence | 2
+Flycatcher | 1
+Aunty Greenleaf | Greenleaf | 1
+
+## char-0099 | easy | Name a dragon character from a video game (not a Pokémon)
+notes: Named dragons from any game. Pokémon species and generic enemy types don't count.
+Spyro | 18
+Alduin | 10
+Paarthurnax | 6
+Odahviing | 2
+Durnehviir | 1
+Mirmulnir | 1
+Bahamut | 6
+Tiamat | 2
+Shinryu | 1
+Deathwing | 6
+Alexstrasza | 2
+Ysera | 1
+Nozdormu | 1
+Malygos | 1
+Onyxia | 2
+Nefarian | 1
+Kalameet | 2
+Seath the Scaleless | Seath | 2
+Midir | 2
+Placidusax | 1
+Bayle the Dread | Bayle | 1
+Ignitus | 1
+Cynder | 2
+Malefor | 1
+Smaug | 1
+Toothless | 2
+Shenron | 2
+Volvagia | 2
+Valoo | 1
+Dinraal | 1
+Naydra | 1
+Farosh | 1
+Rathalos | 3
+Fatalis | 1
+Dragonlord | 1
+Mushu | 1
+
+## char-0100 | easy | Name a video game sidekick or companion character
+notes: Characters who accompany or assist the main hero (non-playable or secondary partners).
+Tails | 14
+Daxter | 8
+Clank | 8
+Kazooie | 4
+Navi | 6
+Midna | 4
+Fi | 2
+Tatl | 1
+Paimon | 4
+Elizabeth | 4
+Alyx Vance | Alyx | 4
+Dog | 1
+Cortana | 4
+Atreus | 3
+Mimir | 3
+Diddy Kong | Diddy | 3
+Luigi | 2
+Claptrap | 2
+Sparx | 2
+Aku Aku | 2
+Bentley | 1
+Murray | 1
+Dogmeat | 3
+Ghost | 2
+BD-1 | 1
+Ezlo | 1
+King of Red Lions | 1
+Cappy | 2
+F.L.U.D.D. | 1
+Starlow | 1
+Tippi | 1
+Goombella | 1
+Kooper | 1
+Murfy | 1
+Sully | Victor Sullivan | 2
+Chewbacca | 1
+Pikachu | 2

@@ -1,0 +1,3596 @@
+## br-0001 | easy | Name a battle royale game
+notes: Standalone battle royales or games best known for a battle royale mode (released before 2026).
+Fortnite | 28
+PUBG: Battlegrounds | PUBG; PlayerUnknown's Battlegrounds | 18
+Apex Legends | Apex | 16
+Call of Duty: Warzone | Warzone | 12
+Fall Guys | 5
+Free Fire | Garena Free Fire | 3
+H1Z1 | King of the Kill | 2
+Realm Royale | 2
+Call of Duty: Black Ops 4 | Blackout | 1
+Battlefield V | Firestorm | 1
+Spellbreak | 1
+Naraka: Bladepoint | Naraka | 1
+Ring of Elysium | 1
+Hyper Scape | 1
+Rumbleverse | 1
+Tetris 99 | 1
+Super Mario Bros. 35 | 1
+The Culling | 1
+Totally Accurate Battlegrounds | 1
+Stumble Guys | 1
+Super Animal Royale | 1
+Population: One | 1
+Pac-Man 99 | 1
+F-Zero 99 | 1
+PUBG Mobile | 2
+Call of Duty: Mobile | 1
+Islands of Nyne | 1
+Vampire: The Masquerade – Bloodhunt | Bloodhunt | 1
+Super People | 1
+Cuisine Royale | 1
+Radical Heights | 1
+
+## br-0002 | medium | Name a named location from Fortnite Chapter 2
+notes: Named POIs from Chapter 2 (Seasons 1–8), including returning ones.
+Sweaty Sands | 10
+Pleasant Park | 8
+Salty Springs | 6
+Retail Row | 6
+Holly Hedges | 6
+Frenzy Farm | 5
+Weeping Woods | 5
+Slurpy Swamp | 5
+Misty Meadows | 5
+Craggy Cliffs | 5
+Steamy Stacks | 5
+Dirty Docks | 5
+Lazy Lake | 4
+The Agency | 6
+The Shark | 3
+The Yacht | 3
+The Rig | 2
+The Grotto | 2
+Catty Corner | 3
+Rickety Rig | 1
+Coral Castle | 2
+The Authority | 2
+Colossal Coliseum | 2
+Boney Burbs | 2
+Stealthy Stronghold | 2
+Hunter's Haven | 1
+Believer Beach | 1
+Corny Complex | 1
+Logjam Lumberyard | 1
+The Spire | 1
+Stark Industries | 2
+Doom's Domain | 2
+Sentinel Graveyard | 1
+The Fortilla | 1
+Camp Cod | 1
+Lockie's Lighthouse | 1
+
+## br-0003 | medium | Name a raid from Destiny or Destiny 2
+notes: Raids released before 2026, including reprised ones.
+Vault of Glass | 18
+Last Wish | 12
+King's Fall | 10
+Crota's End | 8
+Deep Stone Crypt | 7
+Garden of Salvation | 6
+Leviathan | 6
+Wrath of the Machine | 4
+Vow of the Disciple | 5
+Root of Nightmares | 4
+Salvation's Edge | 4
+Scourge of the Past | 3
+Crown of Sorrow | 3
+Eater of Worlds | 2
+Spire of Stars | 2
+The Desert Perpetual | 1
+
+## br-0004 | hard | Name a Legend's ultimate ability in Apex Legends
+notes: Current or former ultimates of Legends released before 2025.
+Rolling Thunder | 8
+Dimensional Rift | 7
+Defensive Bombardment | 7
+Zipline Gun | 7
+Beast of the Hunt | 6
+Care Package | 6
+Life of the Party | 5
+Launch Pad | 6
+Black Hole | 5
+Skyward Dive | 5
+Nox Gas Grenade | 4
+Interception Pylon | 4
+Drone EMP | 4
+Black Market Boutique | 3
+Death Totem | 3
+Forged Shadows | 2
+Mobile Minigun "Sheila" | Sheila; Mobile Minigun | 3
+The Motherlode | 3
+Exhibit | 3
+Phase Breach | 2
+Wrecking Ball | 2
+Castle Wall | 2
+Sniper's Mark | 1
+Dark Veil | 1
+Tempest | 1
+Energy Barricade | 1
+Void Nexus | 1
+
+## br-0005 | easy | Name an operator from Rainbow Six Siege
+notes: Operators released before 2025.
+Ash | 10
+Thermite | 8
+Sledge | 8
+Jäger | 8
+Caveira | 6
+Mute | 5
+Smoke | 5
+Bandit | 6
+Doc | 5
+Rook | 5
+Thatcher | 5
+Montagne | 4
+Twitch | 4
+Glaz | 4
+Fuze | 4
+Blitz | 4
+IQ | 4
+Kapkan | 4
+Tachanka | 5
+Pulse | 3
+Castle | 3
+Frost | 3
+Valkyrie | 3
+Echo | 3
+Mira | 3
+Hibana | 3
+Buck | 3
+Blackbeard | 2
+Capitão | 2
+Jackal | 2
+Ying | 2
+Lesion | 2
+Ela | 2
+Zofia | 2
+Dokkaebi | 2
+Vigil | 2
+Lion | 2
+Finka | 2
+Maestro | 2
+Alibi | 2
+Maverick | 2
+Clash | 2
+Nomad | 1
+Kaid | 1
+Mozzie | 1
+Gridlock | 1
+Nøkk | Nokk | 1
+Warden | 1
+Goyo | 1
+Amaru | 1
+Kali | 1
+Wamai | 1
+Iana | 1
+Oryx | 1
+Ace | 1
+Melusi | 1
+Zero | 1
+Aruni | 1
+Flores | 1
+Thunderbird | 1
+Osa | 1
+Thorn | 1
+Azami | 1
+Sens | 1
+Grim | 1
+Solis | 1
+Brava | 1
+Fenrir | 1
+Ram | 1
+Tubarão | 1
+Deimos | 1
+Striker | 1
+Sentry | 1
+Skopós | 1
+
+## br-0006 | medium | Name a Warframe from Warframe
+notes: Base Warframes released before 2025 (Primes and Umbras count as the base frame).
+Excalibur | 14
+Loki | 8
+Rhino | 8
+Mag | 6
+Volt | 7
+Saryn | 6
+Nova | 5
+Mesa | 6
+Frost | 5
+Ember | 5
+Trinity | 5
+Nyx | 4
+Ash | 4
+Inaros | 4
+Nekros | 4
+Wukong | 4
+Octavia | 3
+Valkyr | 3
+Titania | 3
+Khora | 3
+Revenant | 3
+Gauss | 3
+Banshee | 2
+Vauban | 2
+Oberon | 2
+Zephyr | 2
+Hydroid | 2
+Mirage | 2
+Limbo | 2
+Chroma | 2
+Equinox | 2
+Atlas | 2
+Ivara | 2
+Nezha | 2
+Nidus | 2
+Harrow | 2
+Gara | 2
+Garuda | 2
+Baruuk | 1
+Hildryn | 1
+Wisp | 2
+Grendel | 1
+Protea | 1
+Xaku | 1
+Lavos | 1
+Sevagoth | 1
+Yareli | 1
+Caliban | 1
+Gyre | 1
+Styanax | 1
+Voruna | 1
+Citrine | 1
+Kullervo | 1
+Dagath | 1
+Qorvex | 1
+Dante | 1
+Jade | 1
+
+## br-0007 | medium | Name a business or property you can own in GTA Online
+notes: Ownable businesses and properties added before 2025.
+Nightclub | 14
+Bunker | 12
+Arcade | 7
+CEO Office | Office | 8
+MC Clubhouse | Clubhouse | 7
+Hangar | 6
+Facility | 6
+Agency | 5
+Auto Shop | 5
+Kosatka | Submarine | 6
+Acid Lab | 4
+Salvage Yard | 4
+Bail Office | 2
+Garment Factory | 1
+Vehicle Warehouse | 3
+Special Cargo Warehouse | Warehouse | 3
+Cocaine Lockup | 2
+Meth Lab | 2
+Counterfeit Cash Factory | 2
+Weed Farm | 2
+Document Forgery Office | 1
+Eclipse Blvd Garage | 1
+Galaxy Super Yacht | Yacht | 3
+Casino Penthouse | Penthouse | 3
+Apartment | 4
+Garage | 2
+Avenger | 2
+Terrorbyte | 2
+Mobile Operations Center | MOC | 1
+Arena Workshop | 1
+Car Meet Membership | Car Meet | 1
+
+## br-0008 | hard | Name an exotic armor piece from Destiny 2
+Celestial Nighthawk | 8
+One-Eyed Mask | 6
+Lucky Pants | 6
+Ophidian Aspect | 4
+Sunbracers | 4
+Starfire Protocol | 4
+Phoenix Protocol | 5
+Geomag Stabilizers | 4
+Crown of Tempests | 3
+Contraverse Hold | 3
+Heart of Inmost Light | 4
+Synthoceps | 4
+Doom Fang Pauldron | 2
+Cuirass of the Falling Star | 3
+Wormgod Caress | 2
+Peregrine Greaves | 2
+Lion Rampant | 2
+Antaeus Wards | 2
+Orpheus Rig | 3
+Shards of Galanor | 3
+Liar's Handshake | 2
+Gyrfalcon's Hauberk | 3
+Wormhusk Crown | 2
+Assassin's Cowl | 2
+St0mp-EE5 | Stompees | 3
+Dragon's Shadow | 1
+Raiju's Harness | 1
+Transversive Steps | 2
+Nezarec's Sin | 2
+Osmiomancy Gloves | 2
+Getaway Artist | 2
+Necrotic Grip | 2
+Verity's Brow | 1
+Karnstein Armlets | 1
+Lunafaction Boots | 2
+Ballidorse Wrathweavers | 1
+Precious Scars | 1
+Felwinter's Helm | 1
+Severance Enclosure | 1
+Hallowfire Heart | 1
+Ashen Wake | 1
+Loreley Splendor Helm | 1
+Phoenix Cradle | 1
+Armamentarium | 1
+Actium War Rig | 1
+Dunemarchers | 1
+Khepri's Horn | 1
+Mk. 44 Stand Asides | Stand Asides | 1
+Eternal Warrior | 1
+Hoarfrost-Z | 1
+Icefall Mantle | 1
+Abeyant Leap | 1
+Point-Contact Cannon Brace | 1
+Pyrogale Gauntlets | 1
+Ursa Furiosa | 1
+Helm of Saint-14 | 1
+Mask of the Quiet One | 1
+Second Chance | 1
+Aeon Swift | 1
+Aeon Safe | 1
+Aeon Soul | 1
+Chromatic Fire | 1
+Fr0st-EE5 | 1
+The Sixth Coyote | 1
+Gwisin Vest | 1
+Mothkeeper's Wraps | 1
+The Bombardiers | 1
+Knucklehead Radar | 1
+Oathkeeper | 1
+Speedloader Slacks | 1
+Athrys's Embrace | 1
+Caliban's Hand | 1
+Omnioculus | 1
+Foetracer | 1
+Shinobu's Vow | 1
+Young Ahamkara's Spine | 1
+Claws of Ahamkara | 1
+Nothing Manacles | 1
+Winter's Guile | 1
+Skull of Dire Ahamkara | 1
+Apotheosis Veil | 1
+Eye of Another World | 1
+Vesper of Radius | 1
+Astrocyte Verse | 1
+Sanguine Alchemy | 1
+Wings of Sacred Dawn | 1
+Dawn Chorus | 1
+Fallen Sunstar | 1
+Rime-Coat Raiment | 1
+Briarbinds | 1
+Swarmers | 1
+
+## br-0009 | easy | Name a named POI from the original Fortnite Chapter 1 island
+notes: Named POIs from the original island (Seasons 1–X).
+Tilted Towers | Tilted | 25
+Pleasant Park | 10
+Retail Row | 9
+Salty Springs | 7
+Dusty Depot | 5
+Dusty Divot | 5
+Loot Lake | 6
+Lucky Landing | 3
+Greasy Grove | 4
+Lonely Lodge | 3
+Wailing Woods | 3
+Snobby Shores | 3
+Haunted Hills | 3
+Junk Junction | 3
+Fatal Fields | 3
+Flush Factory | 2
+Moisty Mire | 3
+Anarchy Acres | 2
+Shifty Shafts | 3
+Tomato Town | 2
+Tomato Temple | 1
+Risky Reels | 3
+Lazy Links | 2
+Paradise Palms | 3
+Leaky Lake | 1
+Frosty Flights | 1
+Happy Hamlet | 1
+Polar Peak | 2
+Sunny Steps | 1
+Lazy Lagoon | 1
+Neo Tilted | 1
+Mega Mall | 1
+Pressure Plant | 1
+
+## br-0010 | medium | Name an enemy type from Helldivers 2
+notes: Terminid, Automaton or Illuminate units added before 2025.
+Bile Titan | 14
+Charger | 12
+Hulk | 8
+Hunter | 6
+Stalker | 6
+Bile Spewer | 5
+Devastator | 5
+Berserker | 5
+Factory Strider | 5
+Scavenger | 3
+Warrior | 3
+Hive Guard | 3
+Brood Commander | 3
+Nursing Spewer | 2
+Shrieker | 3
+Impaler | 3
+Pouncer | 2
+Alpha Commander | 1
+Spore Charger | 1
+Behemoth Charger | 1
+Trooper | 2
+Raider | 1
+Heavy Devastator | 2
+Rocket Devastator | 2
+Annihilator Tank | Tank | 3
+Shredder Tank | 1
+Scout Strider | 2
+Gunship | 3
+Dropship | 2
+Commissar | 1
+Cannon Turret | 1
+Voteless | 2
+Overseer | 2
+Watcher | 1
+Harvester | 2
+
+## br-0011 | easy | Name a weapon from Fortnite Battle Royale
+notes: Any weapon that has appeared in Fortnite Battle Royale (before 2025).
+SCAR | Assault Rifle; AR | 18
+Pump Shotgun | Pump | 16
+Tactical Shotgun | 7
+Bolt-Action Sniper Rifle | Bolt-Action Sniper; Bolt | 6
+Heavy Sniper Rifle | Heavy Sniper | 5
+Rocket Launcher | RPG | 6
+Grenade Launcher | 3
+Minigun | 4
+Drum Gun | 4
+Infinity Blade | 4
+Burst Assault Rifle | Burst AR | 3
+Tactical SMG | 3
+Compact SMG | 2
+Hunting Rifle | 3
+Hand Cannon | 2
+Revolver | 2
+Pistol | 2
+Suppressed Pistol | 1
+Double Barrel Shotgun | Double Barrel | 3
+Heavy Shotgun | 2
+Combat Shotgun | 2
+Charge Shotgun | 2
+Lever Action Shotgun | 1
+Guided Missile | 2
+Quad Launcher | 2
+Boom Bow | 2
+Flare Gun | 1
+Crossbow | 1
+Light Machine Gun | LMG | 1
+Thermal Scoped Assault Rifle | Thermal AR | 1
+Heavy Assault Rifle | Heavy AR | 2
+Suppressed SMG | 1
+Submachine Gun | SMG | 1
+Rail Gun | 1
+Kinetic Blade | 1
+Shockwave Hammer | 1
+Striker Pump Shotgun | Striker Pump | 1
+Frenzy Auto Shotgun | 1
+Hammer Pump Shotgun | Hammer Pump | 1
+Mammoth Pistol | 1
+
+## br-0012 | medium | Name a POI from any Apex Legends battle royale map
+notes: Named locations on Kings Canyon, World's Edge, Olympus, Storm Point or Broken Moon.
+Skull Town | 14
+Fragment East | Fragment | 10
+Bunker | 5
+Airbase | 4
+Thunderdome | 4
+Capitol City | 4
+Hydro Dam | 3
+Relay | 3
+Wetlands | 2
+Swamps | 3
+Repulsor | 3
+Market | 3
+Cage | 3
+Slum Lakes | 2
+Artillery | 3
+The Pit | 2
+Containment | 2
+Runoff | 2
+Water Treatment | 2
+Fragment West | 2
+Skyhook | 3
+Sorting Factory | 2
+The Dome | 2
+Thermal Station | 2
+Harvester | 2
+Overlook | 2
+Epicenter | 2
+Survey Camp | 1
+Lava Fissure | 1
+Train Yard | 2
+Refinery | 1
+Countdown | 1
+Launch Site | 1
+Climatizer | 1
+Lava Siphon | 1
+Staging | 1
+The Tree | 1
+Big Maude | 1
+Mirage à Trois | 1
+Bonsai Plaza | 2
+Estates | 1
+Hammond Labs | 1
+Solar Array | 1
+Turbine | 1
+Grow Towers | 1
+Oasis | 1
+Hydroponics | 1
+Docks | 1
+Phase Driver | 1
+Energy Depot | 1
+Orbital Cannon | 1
+Gardens | 1
+Elysium | 1
+Checkpoint | 1
+Barometer | 1
+Command Center | 1
+The Mill | 1
+Lightning Rod | 1
+Downed Beast | 1
+Antenna | 1
+Storm Catcher | 1
+Cascade Falls | 1
+Ship Fall | 1
+Gale Station | 1
+Highpoint | 1
+North Pad | 1
+Echo HQ | 1
+The Wall | 1
+Promenade | 1
+Atmostation | 1
+Breaker Wharf | 1
+Eternal Gardens | 1
+Cultivation | 1
+Quarantine Zone | 1
+Terraformer | 1
+Production Yard | 1
+Bionomics | 1
+The Divide | 1
+Stasis Array | 1
+Alpha Base | 1
+
+## br-0013 | hard | Name the real (full) name of an Apex Legends Legend
+notes: Per official lore, for Legends released before 2025.
+Renee Blasey | Blasey | 10
+Elliott Witt | Witt | 10
+Octavio Silva | 9
+Makoa Gibraltar | Makoa | 7
+Ajay Che | 7
+Anita Williams | 6
+Alexander Nox | Nox | 6
+Natalie Paquette | Paquette | 6
+Tae Joon Park | 5
+Kaleb Cross | 3
+Loba Andrade | Andrade | 4
+Ramya Parekh | Parekh | 3
+Mary Somers | Somers | 4
+Walter Fitzroy | Fitzroy | 3
+Kairi Imahara | Imahara | 4
+Obi Edolasim | Edolasim | 2
+Ashleigh Reid | Dr. Ashleigh Reid | 3
+Margaret Kōhere | Kohere | 2
+Jackson Williams | 2
+Xiomara Contreras | Contreras | 2
+Tressa Crane | 2
+August Brinkman | Brinkman | 1
+MRVN | Mobile Robot for Versatile Neutralization | 3
+
+## br-0014 | medium | Name a map from Rainbow Six Siege
+notes: Official PvP maps released before 2025.
+Bank | 12
+Oregon | 10
+Clubhouse | 10
+House | 8
+Border | 8
+Kafe Dostoyevsky | Kafe | 8
+Chalet | 7
+Consulate | 6
+Coastline | 6
+Villa | 5
+Hereford Base | Hereford | 5
+Skyscraper | 4
+Theme Park | 4
+Kanal | 4
+Favela | 3
+Outback | 3
+Presidential Plane | Plane | 3
+Yacht | 3
+Fortress | 2
+Tower | 2
+Emerald Plains | 2
+Nighthaven Labs | 2
+Stadium | 1
+Close Quarter | 1
+Lair | 1
+Bartlett University | Bartlett | 1
+
+## br-0015 | easy | Name a playable Legend in Apex Legends
+notes: Legends released before 2025.
+Wraith | 16
+Bloodhound | 10
+Pathfinder | 9
+Octane | 8
+Lifeline | 7
+Gibraltar | 7
+Bangalore | 6
+Mirage | 6
+Caustic | 5
+Horizon | 5
+Valkyrie | 5
+Wattson | 4
+Crypto | 3
+Revenant | 4
+Loba | 3
+Rampart | 2
+Fuse | 2
+Seer | 3
+Ash | 2
+Mad Maggie | Maggie | 2
+Newcastle | 2
+Vantage | 1
+Catalyst | 1
+Ballistic | 1
+Conduit | 1
+Alter | 1
+
+## br-0016 | medium | Name a Super ability from Destiny 2
+notes: Supers for any Light or Darkness subclass (before 2025).
+Golden Gun | 14
+Nova Bomb | 10
+Fist of Havoc | 8
+Blade Barrage | 7
+Well of Radiance | 8
+Arc Staff | 6
+Hammer of Sol | 5
+Daybreak | 5
+Stormtrance | 5
+Chaos Reach | 5
+Thundercrash | 5
+Ward of Dawn | 5
+Sentinel Shield | 4
+Shadowshot | 3
+Spectral Blades | 3
+Burning Maul | 3
+Gathering Storm | 2
+Silence and Squall | 2
+Glacial Quake | 2
+Winter's Wrath | 2
+Needlestorm | 2
+Bladefury | 2
+Silkstrike | 1
+Twilight Arsenal | 1
+Nova Warp | 1
+Storm's Edge | 1
+Song of Flame | 1
+
+## br-0017 | easy | Name an original Epic-made outfit (skin) from Fortnite
+notes: Fortnite-original outfits only (no collaborations, celebrities or crossover characters).
+Jonesy | 10
+Peely | 12
+Renegade Raider | 8
+Skull Trooper | 8
+Raven | 7
+Fishstick | 7
+Drift | 5
+Black Knight | 6
+Midas | 6
+Ghoul Trooper | 5
+Aerial Assault Trooper | 3
+Meowscles | 4
+Cuddle Team Leader | 4
+Brite Bomber | 2
+Lynx | 2
+Ragnarok | 2
+Omega | 3
+Carbide | 2
+Calamity | 2
+Dark Voyager | 2
+Tricera Ops | 1
+Rex | 1
+Crackshot | 1
+Raptor | 1
+Elite Agent | 1
+The Visitor | 2
+The Scientist | 1
+Sparkle Specialist | 1
+Love Ranger | 1
+Galaxy | 2
+Ikonik | 2
+Rust Lord | 1
+Teknique | 1
+Red Knight | 1
+Royale Knight | 1
+Blue Squire | 1
+Bunny Brawler | 1
+Tomatohead | 1
+Sgt. Winter | 1
+Brutus | 1
+Skye | 1
+Jules | 1
+TNTina | 1
+Kit | 1
+Dire | 1
+Luxe | 1
+The Ice King | 1
+Ultima Knight | 1
+Beef Boss | 1
+Crystal | 1
+Default | Default Skin | 1
+Leviathan | 1
+Funk Ops | 1
+
+## br-0018 | hard | Name an operator's unique gadget in Rainbow Six Siege
+notes: Unique abilities/gadgets of operators released before 2025.
+Black Mirror | 5
+Welcome Mat | 6
+Shock Drone | 5
+Exothermic Charge | 5
+Breaching Torch | 4
+Cluster Charge | 5
+Signal Disruptor | 4
+Armor Pack | 3
+Stim Pistol | 3
+Shock Wire | 4
+Active Defense System | ADS | 5
+Entry Denial Device | EDD | 3
+Gu Mines | Gu | 4
+Grzmot Mine | 2
+Black Eye | 3
+Silent Step | 2
+Yokai | 3
+ERC-7 | 1
+Evil Eye | 3
+Prisma | 2
+CCE Shield | 1
+Rtila Electroclaw | Electroclaw | 2
+Pest Launcher | Pests | 2
+Glance Smart Glasses | 1
+Volcán Canister | Volcan | 1
+Mag-NET | 1
+Remah Dash | 1
+Banshee | 2
+Surya Gate | 1
+Kóna Station | Kona | 1
+Razorbloom Shell | 1
+Kiba Barrier | 1
+Tactical Breaching Hammer | Sledgehammer | 4
+EG MKO-EMP Grenade | EMP Grenade | 3
+Breaching Rounds | 2
+Extendable Shield | 2
+Flip Sight | 1
+Flash Shield | 2
+Electronics Detector | 1
+Skeleton Key | 1
+Rifle Shield | 1
+Tactical Crossbow | 1
+X-KAIROS | 1
+Eyenox | 1
+Candela | 2
+KS79 Lifeline | 1
+Logic Bomb | 1
+EE-ONE-D | 2
+Adrenal Surge | 1
+Airjab Launcher | 1
+Trax Stingers | 1
+Garra Hook | 1
+Gemini Replicator | 1
+Argus Launcher | 1
+Kludge Drone | 1
+BU-GI Auto Breacher | 1
+Remote Gas Grenade | 1
+Armor Panel | 2
+Cardiac Sensor | Heartbeat Sensor | 2
+Shumikha Launcher | 1
+Mounted LMG | 1
+Talon-8 Clear Shield | 1
+SPEC-IO Electro-Sensor | 1
+
+## br-0019 | medium | Name a planet or region from Warframe's Origin System
+notes: Star-chart planets/moons, open worlds and other playable regions (before 2025).
+Earth | 12
+Mars | 8
+Venus | 7
+Mercury | 6
+Jupiter | 6
+Saturn | 6
+Pluto | 6
+Ceres | 5
+Phobos | 4
+Lua | 5
+Europa | 4
+Uranus | 4
+Neptune | 4
+Sedna | 4
+Eris | 4
+Void | 5
+Kuva Fortress | 3
+Deimos | 3
+Zariman | 2
+Duviri | 3
+Plains of Eidolon | 4
+Orb Vallis | 3
+Cambion Drift | 2
+Cetus | 2
+Fortuna | 2
+Necralisk | 1
+Sanctum Anatomica | 1
+Höllvania | 1
+
+## br-0020 | easy | Name a healing, shield or utility item from Fortnite
+notes: Consumables and throwables from Fortnite Battle Royale (before 2025).
+Chug Jug | 16
+Slurp Juice | 12
+Shield Potion | Big Pot; Big Shield | 12
+Mini Shield Potion | Mini Shield; Minis | 10
+Bandage | Bandages | 8
+Med Kit | 8
+Launch Pad | 5
+Boogie Bomb | 5
+Grenade | 3
+Impulse Grenade | 3
+Shockwave Grenade | 3
+Port-a-Fort | 3
+Grappler | 3
+Chug Splash | 3
+Bush | 2
+Clinger | 2
+Stink Bomb | 2
+Smoke Grenade | 1
+Small Shield Potion | 1
+Mythic Goldfish | Goldfish | 2
+Rift-To-Go | 1
+Med-Mist | 1
+Flowberry Fizz | 1
+Shield Keg | 1
+Chiller Grenade | 1
+Jetpack | 1
+Cozy Campfire | Campfire | 2
+Bandage Bazooka | 1
+Apple | 1
+Banana | 1
+Slurp Fish | 1
+Floppers | Flopper | 1
+Firefly Jar | 1
+
+## br-0021 | medium | Name a heist or heist-style score from GTA Online
+notes: Heist finales and contracts added before 2025.
+The Diamond Casino Heist | Casino Heist | 16
+The Cayo Perico Heist | Cayo Perico | 18
+The Pacific Standard Job | Pacific Standard | 10
+The Fleeca Job | Fleeca | 8
+The Prison Break | 6
+The Humane Labs Raid | Humane Labs | 6
+Series A Funding | 4
+The Doomsday Heist | Doomsday | 6
+The Data Breaches | 2
+The Bogdan Problem | 3
+The Doomsday Scenario | 2
+The Cluckin' Bell Farm Raid | Cluckin' Bell | 3
+The Union Depository Contract | Union Depository | 1
+The Superdollar Deal | 1
+The Bank Contract | 1
+The ECU Job | 1
+The Prison Contract | 1
+The Agency Deal | 1
+The Lost Contract | 1
+The Data Contract | 1
+The Contract: Dr. Dre | Dr. Dre Contract | 2
+Salvage Yard Robbery | 1
+
+## br-0022 | hard | Name a live in-game event from Fortnite Battle Royale
+notes: One-time live events and concerts held before 2025.
+The End | 12
+Blast Off | Rocket Launch | 8
+Astronomical | Travis Scott | 10
+Marshmello Concert | Marshmello | 8
+Rift Tour | Ariana Grande | 6
+The Final Showdown | Monster vs Mecha | 5
+The Unvaulting | 4
+The Butterfly | 3
+The Device | Doomsday | 5
+Nexus War | Galactus | 5
+Operation Sky Fire | 4
+Collision | 3
+Fracture | 4
+The Big Bang | Eminem | 4
+Remix: The Finale | 2
+Zero Crisis Finale | 2
+Ice Storm | 1
+
+## br-0023 | medium | Name a named location on PUBG's Erangel map
+Pochinki | 20
+School | 10
+Military Base | Sosnovka Military Base | 10
+Georgopol | 8
+Yasnaya Polyana | Yasnaya | 6
+Rozhok | 6
+Mylta | 4
+Mylta Power | 3
+Novorepnoye | Novo | 4
+Lipovka | 3
+Primorsk | 3
+Severny | 3
+Zharki | 3
+Stalber | 2
+Kameshki | 2
+Gatka | 3
+Shooting Range | 1
+Quarry | 2
+Prison | 2
+Shelter | 1
+Mansion | 1
+Hospital | 1
+Ferry Pier | 1
+Water Town | 1
+Ruins | 1
+
+## br-0024 | easy | Name a weapon from Apex Legends
+notes: Weapons added before 2025.
+R-301 Carbine | R-301 | 12
+R-99 SMG | R-99 | 12
+Peacekeeper | 10
+Wingman | 10
+Kraber .50-Cal Sniper | Kraber | 8
+Flatline | VK-47 Flatline | 7
+Spitfire | 6
+EVA-8 Auto | EVA-8 | 5
+Mastiff | 4
+Mozambique | 5
+Havoc | 5
+Devotion | 4
+L-STAR | 3
+Hemlok | 3
+Prowler | 3
+Alternator | 3
+Volt | 3
+P2020 | 2
+RE-45 | 2
+C.A.R. SMG | CAR | 3
+Longbow DMR | Longbow | 3
+Triple Take | 2
+G7 Scout | 2
+Sentinel | 2
+Charge Rifle | 2
+30-30 Repeater | 2
+Bocek Compound Bow | Bocek | 2
+Rampage | 2
+Nemesis | 2
+
+## br-0025 | medium | Name a named location in Warzone's Verdansk
+notes: Main POIs of the original 2020 Verdansk map (or its 1984/2025 versions).
+Superstore | 12
+Stadium | 10
+Airport | 10
+Dam | 8
+Prison | 7
+TV Station | 7
+Downtown | 7
+Military Base | 5
+Boneyard | 4
+Farmland | 4
+Quarry | 3
+Lumber | 3
+Storage Town | 3
+Hospital | 3
+Promenade East | 2
+Promenade West | 2
+Hills | 2
+Park | 2
+Port | 2
+Train Station | 2
+
+## br-0026 | easy | Name a Marvel character who has been a Fortnite outfit
+notes: Released before 2025.
+Spider-Man | 14
+Iron Man | 12
+Thor | 8
+Captain America | 7
+Deadpool | 9
+Thanos | 7
+Wolverine | 6
+Black Widow | 4
+Star-Lord | 4
+Groot | 3
+Storm | 3
+Venom | 4
+Doctor Doom | 4
+Black Panther | 3
+Doctor Strange | 3
+She-Hulk | 2
+Captain Marvel | 2
+Carnage | 2
+Mystique | 2
+Silver Surfer | 2
+Gamora | 2
+Taskmaster | 1
+Shang-Chi | 1
+Moon Knight | 1
+Loki | 2
+Ghost Rider | 1
+Psylocke | 1
+Miles Morales | 1
+Spider-Gwen | 1
+Scarlet Witch | 1
+
+## br-0027 | hard | Name a Season or Episode from Destiny 2
+notes: Seasonal content from Year 2 through The Final Shape's Episodes (2018–2025).
+Season of the Outlaw | Outlaw | 3
+Season of the Forge | Forge | 3
+Season of the Drifter | Drifter | 3
+Season of Opulence | Opulence | 4
+Season of the Undying | Undying | 4
+Season of Dawn | Dawn | 4
+Season of the Worthy | Worthy | 4
+Season of Arrivals | Arrivals | 5
+Season of the Hunt | Hunt | 4
+Season of the Chosen | Chosen | 4
+Season of the Splicer | Splicer | 5
+Season of the Lost | Lost | 4
+Season of the Risen | Risen | 4
+Season of the Haunted | Haunted | 6
+Season of Plunder | Plunder | 5
+Season of the Seraph | Seraph | 5
+Season of Defiance | Defiance | 4
+Season of the Deep | Deep | 5
+Season of the Witch | Witch | 5
+Season of the Wish | Wish | 5
+Episode: Echoes | Echoes | 4
+Episode: Revenant | Revenant | 4
+Episode: Heresy | Heresy | 4
+
+## br-0028 | medium | Name a consumable, attachment or survival item in Apex Legends
+Shield Battery | Bat | 12
+Shield Cell | Cell | 10
+Syringe | 9
+Med Kit | 9
+Phoenix Kit | 9
+Ultimate Accelerant | 5
+Mobile Respawn Beacon | 4
+Heat Shield | 3
+Evac Tower | 3
+Knockdown Shield | 4
+Evo Shield | 5
+Backpack | 3
+Helmet | 3
+Thermite Grenade | 4
+Frag Grenade | 3
+Arc Star | 4
+Gold Knockdown Shield | 1
+Extended Mag | 3
+Barrel Stabilizer | 2
+Laser Sight | 1
+Standard Stock | 1
+Sniper Stock | 1
+Shotgun Bolt | 2
+Hammerpoint Rounds | 2
+Skullpiercer Rifling | Skullpiercer | 1
+Boosted Loader | 1
+Double Tap Trigger | 1
+Anvil Receiver | 1
+Kinetic Feeder | 1
+Disruptor Rounds | 1
+Turbocharger | 2
+Selectfire Receiver | 1
+Digital Threat | 1
+1x HCOG Classic | HCOG | 1
+2x-4x Variable AOG | 1
+Care Package | 1
+
+## br-0029 | easy | Name a game mode or experience in Fortnite
+notes: Permanent modes and notable limited-time modes (before 2025).
+Battle Royale | 18
+Zero Build | 12
+Save the World | 10
+Creative | 10
+LEGO Fortnite | 8
+Fortnite Festival | 6
+Rocket Racing | 5
+Team Rumble | 5
+Arena | 4
+Reload | 4
+Ballistic | 2
+Fortnite OG | OG | 4
+Playground | 3
+50v50 | 3
+Solid Gold | 2
+Steady Storm | 1
+Food Fight | 1
+Disco Domination | 1
+Getaway | 1
+Sniper Shootout | 1
+Close Encounters | 1
+Blitz | 1
+Score Royale | 1
+Floor is Lava | 1
+Impostors | 1
+High Explosives | 1
+Air Royale | 1
+Infinity Gauntlet | 1
+Ranked | 2
+
+## br-0030 | medium | Name a primary or secondary weapon used by Rainbow Six Siege operators
+notes: Weapons added before 2025.
+R4-C | 6
+556xi | 4
+L85A2 | 4
+AK-12 | 6
+F2 | 4
+416-C Carbine | 3
+C8-SFW | 3
+MP5 | 6
+MP7 | 4
+P90 | 4
+Vector .45 ACP | Vector | 5
+UMP45 | 3
+MPX | 3
+Commando 9 | 3
+Spear .308 | 2
+552 Commando | 2
+G36C | 2
+AUG A2 | 2
+T-5 SMG | 2
+SMG-11 | 4
+SMG-12 | 3
+Bearing 9 | 2
+SPAS-12 | 2
+SPAS-15 | 1
+M590A1 | 2
+Super 90 | 1
+SuperNova | 1
+BOSG.12.2 | 1
+Alda 5.56 | 1
+Mk 14 EBR | 1
+OTs-03 | 1
+CAMRS | 1
+417 | 1
+LMG-E | 1
+M249 | 2
+6P41 | 1
+T-95 LSW | 1
+G8A1 | 1
+DP27 | 1
+POF-9 | 1
+FMG-9 | 1
+Scorpion EVO 3 A1 | Scorpion | 2
+MP5K | 1
+Mx4 Storm | 1
+AR33 | 1
+M762 | 1
+Type-89 | 1
+ARX200 | 1
+C7E | 1
+D-50 | 1
+5.7 USG | 1
+P12 | 1
+USP40 | 1
+Luison | 1
+Bailiff 410 | 1
+GSH-18 | 1
+Q-929 | 1
+.44 Mag Semi-Auto | 1
+Super Shorty | 1
+Keratos .357 | 1
+SDP 9mm | 1
+LFP586 | 1
+
+## br-0031 | hard | Name a weapon from Warframe
+notes: Primary, secondary or melee weapons (Prime/Kuva/Tenet variants count as the base weapon).
+Braton | 8
+Soma | 6
+Boltor | 5
+Tigris | 5
+Hek | 5
+Lex | 5
+Paris | 4
+Lanka | 3
+Rubico | 4
+Kohm | 3
+Ignis | 4
+Opticor | 3
+Acceltra | 3
+Bramma | 3
+Zarr | 2
+Ogris | 2
+Penta | 2
+Tonkor | 2
+Galatine | 3
+Nikana | 4
+Skana | 4
+Dread | 2
+Sobek | 2
+Strun | 2
+Amprex | 2
+Synapse | 1
+Glaive | 3
+Orthos | 2
+Gram | 2
+Atomos | 2
+Vectis | 2
+Vulkar | 1
+Supra | 1
+Gorgon | 1
+Grakata | 1
+Latron | 2
+Burston | 2
+Akstiletto | 2
+Kunai | 1
+Bolto | 1
+Akbolto | 1
+Kraken | 1
+Kulstar | 1
+Catchmoon | 1
+Lato | 2
+Furis | 1
+Afuris | 1
+Akjagara | 1
+Redeemer | 1
+Fragor | 1
+Tatsu | 1
+Venka | 1
+Kronen | 1
+Reaper Prime | 1
+Stropha | 1
+Phantasma | 1
+Torid | 1
+Felarx | 1
+Laetum | 1
+Epitaph | 1
+
+## br-0032 | medium | Name a Mythic or Exotic item from Fortnite Battle Royale
+notes: Mythic/Exotic-rarity weapons and items added before 2025.
+Infinity Gauntlet | 12
+Midas' Drum Gun | 8
+Mythic Goldfish | Goldfish | 6
+Skye's Assault Rifle | 5
+Brutus' Minigun | 5
+Meowscles' Peow Peow Rifle | Peow Peow Rifle | 5
+Kit's Shockwave Launcher | 4
+TNTina's Ka-Boom Bow | Ka-Boom Bow | 4
+Mjolnir | Thor's Hammer | 4
+Doctor Doom's Arcane Gauntlets | Doom's Gauntlets | 3
+Iron Man's Repulsor Gauntlets | Repulsor Gauntlets | 3
+Wolverine's Claws | 3
+Dragon's Breath Sniper | 3
+Boom Sniper Rifle | Boom Sniper | 2
+Shadow Tracker | 2
+Chug Cannon | 2
+The Dub | 2
+Hop Rock Dualies | 2
+Lightsaber | 4
+Spider-Man's Web-Shooters | Web-Shooters | 3
+Kymera Ray Gun | 2
+Captain America's Shield | 2
+
+## br-0033 | easy | Name a popular game (experience) on Roblox
+notes: Non-horror Roblox experiences with large player counts (before 2026).
+Adopt Me! | 16
+Brookhaven | Brookhaven RP | 14
+Blox Fruits | 12
+Jailbreak | 8
+Arsenal | 6
+Murder Mystery 2 | MM2 | 7
+Tower of Hell | 6
+Royale High | 4
+Pet Simulator X | 4
+Pet Simulator 99 | 2
+Bee Swarm Simulator | 4
+Natural Disaster Survival | 4
+Work at a Pizza Place | 4
+MeepCity | 4
+Phantom Forces | 3
+BedWars | 3
+Da Hood | 3
+Welcome to Bloxburg | Bloxburg | 6
+Theme Park Tycoon 2 | 2
+Lumber Tycoon 2 | 2
+Flee the Facility | 2
+The Strongest Battlegrounds | 2
+Dress to Impress | 4
+Grow a Garden | 6
+Blade Ball | 2
+Fisch | 2
+Shindo Life | 1
+Speed Run 4 | 1
+Steal a Brainrot | 3
+99 Nights in the Forest | 3
+Dead Rails | 1
+Rivals | 2
+Anime Defenders | 1
+Tower Defense Simulator | 2
+
+## br-0034 | medium | Name a dungeon or exotic mission from Destiny 2
+notes: Dungeons and exotic missions released before 2025.
+The Shattered Throne | 6
+Pit of Heresy | 8
+Prophecy | 8
+Grasp of Avarice | 6
+Duality | 6
+Spire of the Watcher | 4
+Ghosts of the Deep | 5
+Warlord's Ruin | 4
+Vesper's Host | 3
+The Whisper | 8
+Zero Hour | 7
+Presage | 5
+Harbinger | 3
+Vox Obscura | 3
+Operation: Seraph's Shield | Seraph's Shield | 3
+Node.Ovrd.Avalon | Avalon | 3
+Starcrossed | 2
+Encore | 1
+Dual Destiny | 3
+
+## br-0035 | hard | Name an island, outpost or region from Sea of Thieves
+Plunder Outpost | 5
+Golden Sands Outpost | Golden Sands | 7
+Sanctuary Outpost | 5
+Ancient Spire Outpost | 4
+Dagger Tooth Outpost | Dagger Tooth | 4
+Galleon's Grave Outpost | Galleon's Grave | 4
+Morrow's Peak Outpost | Morrow's Peak | 3
+Port Merrick | 3
+Reaper's Hideout | 6
+Plunder Valley | 4
+Mermaid's Hideaway | 4
+Shark Bait Cove | 3
+Kraken's Fall | 3
+Thieves' Haven | 4
+Crook's Hollow | 3
+Smuggler's Bay | 3
+Wanderers Refuge | 2
+Lone Cove | 2
+Sailor's Bounty | 2
+Cannon Cove | 2
+Crescent Isle | 2
+Snake Island | 2
+Old Faithful Isle | 2
+Devil's Ridge | 2
+Fetcher's Rest | 1
+Discovery Ridge | 2
+Shipwreck Bay | 2
+Marauder's Arch | 2
+The Crooked Masts | 2
+Mutineer Rock | 1
+Rapier Cay | 1
+Barnacle Cay | 1
+Lagoon of Whispers | 1
+Isle of Last Words | 1
+The Shores of Plenty | 2
+The Ancient Isles | 2
+The Wilds | 2
+The Devil's Roar | 3
+Fort of the Damned | 2
+
+## br-0036 | easy | Name a game that has a battle pass
+notes: Games that used a battle pass or equivalent seasonal pass before 2025.
+Fortnite | 25
+Call of Duty: Warzone | Warzone | 8
+Call of Duty | CoD | 6
+Apex Legends | Apex | 10
+Valorant | 6
+Overwatch 2 | Overwatch | 6
+Rocket League | 5
+Fall Guys | 4
+PUBG: Battlegrounds | PUBG | 4
+Halo Infinite | 3
+Destiny 2 | 3
+Marvel Rivals | 3
+Dota 2 | 2
+Rainbow Six Siege | Siege | 3
+Clash Royale | 2
+Brawl Stars | 2
+Free Fire | 1
+Genshin Impact | 1
+Diablo IV | 1
+MultiVersus | 1
+Sea of Thieves | 1
+Paladins | 1
+Smite | 1
+Splitgate | 1
+The Finals | 1
+Marvel Snap | 1
+Clash of Clans | 1
+Counter-Strike: Global Offensive | CS:GO | 1
+Pokémon Unite | 1
+League of Legends | 1
+
+## br-0037 | medium | Name an anime character who has been a Fortnite outfit
+notes: From the Dragon Ball, Naruto, My Hero Academia and Attack on Titan collaborations (before 2025).
+Goku | 16
+Naruto | 14
+Vegeta | 8
+Sasuke | 7
+Kakashi | 6
+Sakura | 4
+Itachi | 4
+Gaara | 3
+Hinata | 3
+Gohan | 3
+Bulma | 3
+Beerus | 2
+Piccolo | 2
+Izuku Midoriya | Deku | 4
+All Might | 3
+Katsuki Bakugo | Bakugo | 3
+Ochaco Uraraka | Uraraka | 2
+Shoto Todoroki | Todoroki | 1
+Eren Yeager | Eren | 3
+Mikasa Ackerman | Mikasa | 2
+Levi | 2
+Jiraiya | 1
+Orochimaru | 1
+
+## br-0038 | medium | Name a live-service game that first launched in 2024
+Helldivers 2 | 18
+Marvel Rivals | 14
+Palworld | 8
+Concord | 8
+XDefiant | 6
+Skull and Bones | 5
+Suicide Squad: Kill the Justice League | Suicide Squad | 5
+The First Descendant | 4
+Once Human | 3
+Path of Exile 2 | 4
+Zenless Zone Zero | 3
+Wuthering Waves | 2
+Delta Force | 2
+Spectre Divide | 1
+Throne and Liberty | 1
+Arena Breakout: Infinite | 1
+Gray Zone Warfare | 1
+Off the Grid | 1
+
+## br-0039 | hard | Name an Adversary Mode from GTA Online
+Hunting Pack | 6
+Come Out to Play | 5
+Every Bullet Counts | 4
+Siege Mentality | 3
+Hasta La Vista | 4
+Juggernaut | 3
+Lost vs. Damned | 3
+Slasher | 4
+Sumo | 5
+Beast vs. Slasher | 3
+Running Back | 4
+Relay | 2
+Inch By Inch | 2
+Till Death Do Us Part | 2
+Power Play | 2
+Entourage | 2
+Offense Defense | 2
+Drop Zone | 2
+Extraction | 2
+Trading Places | 3
+Kill Quota | 2
+Dawn Raid | 2
+Turf Wars | 2
+Deadline | 4
+Vehicle Vendetta | 2
+Air Quota | 1
+Bombushka Run | 2
+Stockpile | 1
+Hostile Takeover | 1
+Overtime Rumble | 2
+Overtime Shootout | 1
+Condemned | 1
+Resurrection | 1
+Motor Wars | 3
+Occupy | 1
+Tiny Racers | 1
+Air Shootout | 1
+Hot Property | 1
+Rhino Hunt | 1
+
+## br-0040 | easy | Name a battle royale map from any game other than Fortnite
+notes: Main battle royale or Resurgence maps released before 2025.
+Erangel | 16
+Verdansk | 16
+Kings Canyon | 12
+Miramar | 8
+World's Edge | 8
+Sanhok | 6
+Olympus | 5
+Vikendi | 5
+Storm Point | 4
+Rebirth Island | 5
+Caldera | 3
+Al Mazrah | 3
+Broken Moon | 2
+Urzikstan | 2
+Fortune's Keep | 1
+Ashika Island | 1
+Vondel | 1
+Karakin | 1
+Paramo | 1
+Taego | 1
+Deston | 1
+Rondo | 1
+Livik | 1
+Bermuda | 1
+Kalahari | 1
+Purgatory | 1
+Halvøy | 1
+Area 99 | 1
+
+## br-0041 | medium | Name a perk from Dead by Daylight
+notes: Killer or survivor perks added before 2025 (Hex/Scourge prefixes optional).
+Dead Hard | 12
+Decisive Strike | DS | 10
+Borrowed Time | BT | 9
+Sprint Burst | 8
+Adrenaline | 7
+Self-Care | 6
+Iron Will | 5
+Unbreakable | 4
+Lithe | 4
+Balanced Landing | 3
+Kindred | 3
+Bond | 2
+Prove Thyself | 3
+Spine Chill | 3
+Urban Evasion | 3
+Lucky Break | 2
+Off the Record | 2
+Circle of Healing | 2
+Windows of Opportunity | 3
+Resilience | 2
+Deliverance | 2
+We'll Make It | 2
+Botany Knowledge | 2
+Head On | 2
+Distortion | 2
+No One Left Behind | 1
+Hope | 1
+Made for This | 2
+Overcome | 2
+Boil Over | 2
+Flip-Flop | 1
+Lightweight | 1
+Premonition | 1
+Calm Spirit | 1
+Dark Sense | 1
+Empathy | 1
+Vigil | 1
+Saboteur | 1
+Wake Up! | 1
+Barbecue & Chili | BBQ | 6
+Hex: Ruin | Ruin | 6
+Hex: No One Escapes Death | NOED; No One Escapes Death | 8
+Hex: Devour Hope | Devour Hope | 4
+Pop Goes the Weasel | Pop | 5
+Corrupt Intervention | Corrupt | 4
+Discordance | 2
+Brutal Strength | 2
+Enduring | 2
+Spirit Fury | 2
+Bamboozle | 2
+Nurse's Calling | 2
+Sloppy Butcher | 2
+Thanatophobia | 1
+Dying Light | 1
+Iron Grasp | 1
+Agitation | 1
+Bitter Murmur | 1
+Whispers | 1
+Lightborn | 1
+Franklin's Demise | 1
+Infectious Fright | 1
+Scourge Hook: Pain Resonance | Pain Resonance | 2
+Eruption | 2
+Call of Brine | 1
+Dead Man's Switch | 1
+Grim Embrace | 1
+Starstruck | 1
+Make Your Choice | 1
+Save the Best for Last | 1
+Unrelenting | 1
+Monitor & Abuse | 1
+Insidious | 1
+Deerstalker | 1
+Coulrophobia | 1
+Overwhelming Presence | 1
+Unnerving Presence | 1
+Beast of Prey | 1
+Territorial Imperative | 1
+Hex: Huntress Lullaby | Huntress Lullaby | 1
+Hex: The Third Seal | The Third Seal | 1
+Hex: Thrill of the Hunt | Thrill of the Hunt | 1
+Tinkerer | 1
+Lethal Pursuer | 1
+Deadlock | 1
+Gearhead | 1
+Jolt | 1
+Surveillance | 1
+Rancor | 1
+Hex: Undying | Undying | 1
+No Way Out | 1
+Hex: Plaything | Plaything | 1
+Hex: Pentimento | Pentimento | 1
+Remember Me | 1
+Blood Warden | 1
+Mad Grit | 1
+Iron Maiden | 1
+Furtive Chase | 1
+Dragon's Grip | 1
+Gift of Pain | 1
+Fire Up | 1
+Hex: Haunted Ground | Haunted Ground | 1
+Hex: Retribution | Retribution | 1
+Hex: Blood Favour | Blood Favour | 1
+
+## br-0042 | medium | Name a map or trader from Escape from Tarkov
+notes: Released before 2025.
+Customs | 14
+Woods | 10
+Factory | 10
+Interchange | 8
+Shoreline | 7
+Reserve | 6
+The Lab | Labs | 6
+Lighthouse | 5
+Streets of Tarkov | Streets | 5
+Ground Zero | 3
+Prapor | 6
+Therapist | 6
+Skier | 4
+Peacekeeper | 4
+Mechanic | 4
+Ragman | 3
+Jaeger | 3
+Fence | 3
+Lightkeeper | 1
+Ref | 1
+
+## br-0043 | hard | Name a live-service multiplayer game whose servers were shut down
+notes: Online games fully shut down before 2026.
+Concord | 14
+Hyper Scape | 7
+Spellbreak | 6
+Rumbleverse | 5
+Knockout City | 7
+Crucible | 4
+Paragon | 6
+LawBreakers | 5
+Battleborn | 6
+Evolve | 4
+XDefiant | 6
+MultiVersus | 4
+Apex Legends Mobile | 3
+The Cycle: Frontier | 2
+Babylon's Fall | 2
+Radical Heights | 2
+The Culling 2 | 2
+Atlas Reactor | 1
+Warhaven | 1
+Super People | 1
+Hawken | 1
+Duelyst | 1
+Dawngate | 1
+Gigantic | 1
+Chromehounds | 1
+
+## br-0044 | easy | Name a round from Fall Guys
+notes: Official rounds added before 2025.
+Door Dash | 10
+Hex-A-Gone | 12
+Fall Mountain | 10
+Slime Climb | 7
+See Saw | 6
+Tip Toe | 6
+Jump Club | 5
+Block Party | 5
+Perfect Match | 5
+Roll Out | 4
+Fruit Chute | 4
+Whirlygig | 3
+Gate Crash | 3
+Hit Parade | 3
+Dizzy Heights | 3
+Royal Fumble | 3
+Jump Showdown | 4
+Egg Scramble | 2
+Egg Siege | 2
+Fall Ball | 3
+Hoarders | 2
+Hoopsie Daisy | 2
+Jinxed | 2
+Rock 'n' Roll | 2
+Team Tail Tag | 2
+Tail Tag | 2
+Wall Guys | 2
+Knight Fever | 2
+Tundra Run | 1
+Freezy Peak | 1
+Big Fans | 2
+Skyline Stumble | 1
+Thin Ice | 2
+Hex-A-Terrestrial | 1
+Ski Fall | 1
+Lily Leapers | 1
+Snowball Survival | 1
+Short Circuit | 1
+Pegwin Pursuit | 1
+Basketfall | 1
+Button Bashers | 1
+Hoverboard Heroes | 1
+Roll Off | 1
+Treetop Tumble | 1
+Volleyfall | 1
+Power Trip | 1
+Pixel Perfect | 1
+Track Attack | 1
+Sum Fruit | 1
+Stompin' Ground | 1
+Blast Ball | 1
+Hex-A-Ring | 1
+
+## br-0045 | medium | Name a vehicle from PUBG: Battlegrounds
+UAZ | Jeep | 14
+Dacia | 10
+Buggy | 10
+Motorcycle | Motorbike | 8
+Motorcycle with Sidecar | Sidecar | 3
+Scooter | 3
+Tukshai | Tuk-Tuk | 3
+Mirado | 4
+Pickup | Pickup Truck | 3
+Rony | 2
+Van | 2
+Aquarail | Jet Ski | 3
+PG-117 | Boat | 4
+Snowmobile | 2
+Zima | 1
+Coupe RB | 1
+Mountain Bike | Bicycle | 1
+BRDM-2 | 2
+Motor Glider | Glider | 2
+Pillar Security Car | 1
+Porter | 1
+Blanc | 1
+Dirt Bike | 1
+Food Truck | 1
+Pony Coupe | 1
+
+## br-0046 | hard | Name a realm or map from Dead by Daylight
+notes: Realms or their maps released before 2025.
+MacMillan Estate | Coal Tower; Ironworks of Misery | 8
+Autohaven Wreckers | Wreckers | 6
+Coldwind Farm | 6
+Crotus Prenn Asylum | Asylum | 5
+Haddonfield | Lampkin Lane | 6
+Backwater Swamp | 4
+Léry's Memorial Institute | Lery's | 4
+Red Forest | 4
+Springwood | Badham Preschool | 4
+Gideon Meat Plant | The Game | 3
+Yamaoka Estate | 3
+Ormond | Mount Ormond Resort | 3
+Hawkins National Laboratory | Hawkins | 3
+Grave of Glenvale | Dead Dawg Saloon | 2
+Silent Hill | Midwich Elementary School; Midwich | 3
+Raccoon City | Raccoon City Police Station; RPD | 3
+Forsaken Boneyard | Eyrie of Crows | 2
+Withered Isle | Garden of Joy | 2
+The Decimated Borgo | Borgo | 2
+Dvarka Deepwood | Toba Landing | 1
+
+## br-0047 | easy | Name an exotic weapon from Destiny or Destiny 2
+Gjallarhorn | 18
+Ace of Spades | 10
+Thorn | 9
+The Last Word | 8
+Hawkmoon | 6
+Sunshot | 5
+Riskrunner | 5
+Sweet Business | 5
+Vex Mythoclast | 5
+Outbreak Perfected | Outbreak Prime | 6
+Whisper of the Worm | Whisper | 7
+Sleeper Simulant | 5
+Telesto | 5
+Jötunn | 3
+Lord of Wolves | 3
+Wish-Ender | 2
+Le Monarque | 2
+Izanagi's Burden | 3
+Witherhoard | 3
+Anarchy | 4
+Divinity | 4
+Xenophage | 3
+Leviathan's Breath | 2
+Eyes of Tomorrow | 2
+Osteo Striga | 2
+Dead Man's Tale | 2
+Trinity Ghoul | 2
+Graviton Lance | 2
+Arbalest | 2
+Cloudstrike | 2
+Ticuu's Divination | 1
+Tarrabah | 1
+Heartshadow | 1
+Collective Obligation | 1
+Vexcalibur | 1
+Deterministic Chaos | 1
+Winterbite | 1
+Microcosm | 1
+Khvostov 7G-0X | Khvostov | 2
+Red Death | 2
+Necrochasm | 2
+Touch of Malice | 2
+Tractor Cannon | 1
+Two-Tailed Fox | 1
+Truth | 2
+Black Talon | 1
+Bastion | 1
+Cerberus+1 | 1
+MIDA Multi-Tool | 2
+Monte Carlo | 1
+Rat King | 2
+Merciless | 1
+Coldheart | 1
+Polaris Lance | 1
+Prometheus Lens | 1
+Skyburner's Oath | 1
+The Prospector | 1
+The Wardcliff Coil | 1
+Hard Light | 1
+Borealis | 1
+Fighting Lion | 1
+The Huckleberry | 1
+Wavesplitter | 1
+Malfeasance | 2
+Thunderlord | 2
+The Chaperone | 1
+Symmetry | 1
+Devil's Ruin | 1
+Sturm | 1
+Vigilance Wing | 1
+Lumina | 2
+Bad Juju | 2
+Ice Breaker | 2
+Quicksilver Storm | 1
+Grand Overture | 1
+Parasite | 1
+Euphony | 1
+Ex Diris | 1
+Still Hunt | 1
+
+## br-0048 | medium | Name a game mode from Apex Legends
+notes: Permanent or limited-time modes before 2025.
+Battle Royale | Trios | 14
+Ranked | Ranked Leagues | 8
+Arenas | 8
+Duos | 6
+Control | 5
+Team Deathmatch | TDM | 5
+Gun Run | 4
+Mixtape | 4
+Solos | 3
+Quads | 2
+Straight Shot | 2
+Shadow Royale | 2
+Armed and Dangerous | 2
+Winter Express | 2
+Three Strikes | 2
+Flashpoint | 1
+Locked and Loaded | 1
+Lockdown | 1
+Firing Range | 2
+Revival | 1
+
+## br-0049 | hard | Name a named location from Fortnite Chapter 4 or Chapter 5
+notes: Named POIs from the Chapter 4 or Chapter 5 islands (2022–2024).
+Mega City | 6
+Anvil Square | 5
+Brutal Boxcars | 4
+Shattered Slabs | 4
+Frenzy Fields | 4
+Lonely Labs | 4
+Breakwater Bay | 4
+The Citadel | 4
+Faulty Splits | 3
+Slappy Shores | 4
+Kenjutsu Crossing | 3
+Steamy Springs | 3
+Knotty Nets | 3
+Shady Stilts | 2
+Rumble Ruins | 2
+Eclipsed Estate | 1
+Relentless Retreat | 1
+Lavish Lair | 4
+Grand Glacier | 4
+Classy Courts | 4
+Snooty Steppes | 3
+Ruined Reels | 3
+Hazy Hillside | 3
+Fencing Fields | 3
+Pleasant Piazza | 3
+Reckless Railways | 3
+Brawler's Patch | 2
+Ritzy Riviera | 2
+Mount Olympus | 3
+Grim Gate | 2
+Restored Reels | 1
+Nitrodrome | 3
+Redline Rig | 1
+Brutal Beachhead | 1
+Sandy Steppes | 1
+
+## br-0050 | medium | Name a destination or planet from Destiny or Destiny 2
+Earth | 8
+The Moon | 10
+Venus | 6
+Mars | 6
+Mercury | 4
+Titan | 4
+Nessus | 6
+Io | 4
+European Dead Zone | EDZ | 8
+Cosmodrome | Old Russia | 8
+Tangled Shore | 5
+Dreaming City | 7
+Europa | 6
+Throne World | Savathûn's Throne World | 4
+Neomuna | Neptune | 5
+The Pale Heart | 5
+Dreadnaught | 3
+Leviathan | 2
+The Tower | 6
+The Reef | 3
+The Last City | 3
+H.E.L.M. | 1
+The Farm | 2
+Kepler | 1
+
+## br-0051 | easy | Name a premium or in-game currency from a live-service game
+notes: Currencies from live-service games (any platform), before 2025.
+V-Bucks | 25
+Robux | 16
+COD Points | CP | 8
+Apex Coins | 6
+Shark Cards | GTA$; GTA Dollars | 5
+Valorant Points | VP | 5
+Riot Points | RP | 4
+Primogems | 4
+Platinum | Plat | 3
+Silver | 2
+Bright Dust | 2
+Glimmer | 3
+Ancient Coins | 2
+Doubloons | 2
+Overwatch Coins | 2
+Lattice | 1
+Super Credits | 2
+R6 Credits | 1
+G-Coin | 1
+Diamonds | 1
+Minecoins | 2
+Gold Bars | 2
+Legend Tokens | 1
+Crafting Metals | 1
+Medals | 1
+Requisition Slips | 1
+Ducats | 1
+Endo | 1
+Kuva | 1
+Show-Bucks | 1
+Gems | 2
+Crowns | 1
+
+## br-0052 | medium | Name a Legend's tactical ability in Apex Legends
+notes: Current or former tacticals of Legends released before 2025.
+Grappling Hook | Grapple | 10
+Into the Void | 8
+Eye of the Allfather | Scan | 6
+Dome of Protection | Dome Shield; Bubble | 8
+D.O.C. Heal Drone | Heal Drone | 6
+Smoke Launcher | Smoke | 5
+Nox Gas Trap | Gas Trap | 5
+Psyche Out | 4
+Stim | 6
+Perimeter Security | Fences | 4
+Surveillance Drone | Drone | 3
+Silence | 2
+Shadow Pounce | 2
+Burglar's Best Friend | 2
+Amped Cover | 2
+Gravity Lift | 4
+Knuckle Cluster | 2
+VTOL Jets | Jets | 2
+Focus of Attention | 2
+Arc Snare | 2
+Riot Drill | 1
+Mobile Shield | 1
+Echo Relocation | 1
+Piercing Spikes | 1
+Whistler | 1
+Radiant Transfer | 1
+Void Passage | 1
+
+## br-0053 | hard | Name a season of Apex Legends by its title
+notes: Seasons 1–23 (2019–2024).
+Wild Frontier | 5
+Battle Charge | 4
+Meltdown | 6
+Assimilation | 6
+Fortune's Favor | 3
+Boosted | 4
+Ascension | 5
+Mayhem | 4
+Legacy | 6
+Emergence | 4
+Escape | 4
+Defiance | 3
+Saviors | 3
+Hunted | 3
+Eclipse | 4
+Revelry | 3
+Arsenal | 2
+Resurrection | 3
+Ignite | 3
+Breakthrough | 2
+Upheaval | 2
+Shockwave | 2
+From the Rift | 1
+
+## br-0054 | medium | Name a boss NPC from Fortnite Battle Royale
+notes: Named bosses/NPC bosses you can defeat for Mythics or medallions (Chapter 2–5).
+Midas | 12
+Meowscles | 8
+Skye | 6
+Brutus | 6
+TNTina | 6
+Doctor Doom | Doom | 6
+Iron Man | 5
+Storm | 3
+Wolverine | 4
+Mystique | 2
+Groot | 2
+Deadpool | 3
+Aquaman | 3
+Predator | 4
+Raz | 2
+Doctor Slone | Slone | 3
+Gunnar | 2
+Peter Griffin | 5
+Valeria | 3
+Nisha | 2
+Montague | 2
+Oscar | 2
+Medusa | 3
+Cerberus | 3
+Hades | 3
+Zeus | 3
+Megalo Don | 2
+Kado Thorne | 1
+
+## br-0055 | easy | Name an item rarity or special series in Fortnite
+Legendary | 20
+Epic | 15
+Rare | 12
+Common | 10
+Uncommon | 10
+Mythic | 10
+Exotic | 5
+Icon Series | 5
+Marvel Series | 3
+DC Series | 2
+Star Wars Series | 2
+Gaming Legends Series | Gaming Legends | 2
+Shadow Series | 1
+Slurp Series | 1
+Frozen Series | 1
+Lava Series | 1
+Dark Series | 1
+
+## br-0056 | medium | Name a Strike from Destiny or Destiny 2
+The Devil's Lair | 5
+Summoning Pits | 3
+Fallen S.A.B.E.R. | 4
+Winter's Run | 3
+Will of Crota | 2
+Cerberus Vae III | 2
+Dust Palace | 2
+Shield Brothers | 2
+The Nexus | 2
+The Undying Mind | 2
+Exodus Crash | 4
+The Inverted Spire | 5
+Savathûn's Song | 4
+Lake of Shadows | 4
+The Pyramidion | 4
+The Arms Dealer | 6
+Tree of Probabilities | 3
+Strange Terrain | 2
+A Garden World | 3
+Insight Terminus | 2
+Warden of Nothing | 3
+The Hollowed Lair | 2
+Broodhold | 2
+The Corrupted | 3
+The Scarlet Keep | 2
+The Festering Core | 1
+The Disgraced | 1
+Proving Grounds | 2
+The Glassway | 2
+The Lightblade | 2
+Birthplace of the Vile | 2
+HyperNet Current | 1
+
+## br-0057 | easy | Name a franchise that has had a Fortnite collaboration
+notes: Licensed outfits, items or events released before 2025.
+Marvel | 18
+Star Wars | 14
+DC | DC Comics | 10
+Dragon Ball | Dragon Ball Z | 6
+Naruto | 6
+Halo | 3
+God of War | 3
+Teenage Mutant Ninja Turtles | TMNT | 3
+Stranger Things | 3
+John Wick | 3
+My Hero Academia | 2
+Attack on Titan | 2
+Gears of War | 2
+Street Fighter | 2
+Tomb Raider | 2
+Assassin's Creed | 2
+Doom | 1
+Uncharted | 2
+The Witcher | 1
+Metal Gear Solid | Metal Gear | 1
+Horizon | Horizon Zero Dawn | 1
+Fall Guys | 1
+Avatar: The Last Airbender | Avatar | 1
+Ghostbusters | 1
+The Walking Dead | 1
+Terminator | 1
+Alien | 1
+Predator | 2
+Rick and Morty | 2
+Family Guy | 2
+Indiana Jones | 1
+LEGO | 2
+Pirates of the Caribbean | 1
+Transformers | 1
+Godzilla | 2
+Cyberpunk 2077 | 1
+The Matrix | 1
+Dune | 1
+NFL | 1
+Ratchet & Clank | 1
+
+## br-0058 | hard | Name a seasonal Operation from Rainbow Six Siege
+notes: Year 1 (2016) through Year 9 (2024) seasons.
+Black Ice | 5
+Dust Line | 4
+Skull Rain | 4
+Red Crow | 4
+Velvet Shell | 3
+Operation Health | Health | 4
+Blood Orchid | 3
+White Noise | 3
+Chimera | Outbreak | 4
+Para Bellum | 3
+Grim Sky | 3
+Wind Bastion | 3
+Burnt Horizon | 3
+Phantom Sight | 3
+Ember Rise | 2
+Shifting Tides | 2
+Void Edge | 2
+Steel Wave | 2
+Shadow Legacy | 3
+Neon Dawn | 2
+Crimson Heist | 2
+North Star | 2
+Crystal Guard | 2
+High Calibre | 2
+Demon Veil | 2
+Vector Glare | 1
+Brutal Swarm | 1
+Solar Raid | 1
+Commanding Force | 1
+Dread Factor | 1
+Heavy Mettle | 1
+Deep Freeze | 1
+Deadly Omen | 1
+New Blood | 1
+Twin Shells | 1
+Collision Point | 1
+
+## br-0059 | medium | Name a companion type from Warframe
+notes: Companion species, breeds and Sentinels (before 2025).
+Kubrow | 14
+Kavat | 12
+Sentinel | 10
+Carrier | 6
+Helios | 6
+Djinn | 4
+Shade | 4
+Taxon | 3
+Wyrm | 3
+Dethcube | 3
+Diriga | 2
+Oxylus | 2
+Nautilus | 2
+MOA | 3
+Hound | 2
+Predasite | 2
+Vulpaphyla | 2
+Smeeta Kavat | Smeeta | 4
+Adarza Kavat | Adarza | 2
+Vasca Kavat | Vasca | 1
+Sahasa Kubrow | Sahasa | 1
+Raksa Kubrow | Raksa | 1
+Sunika Kubrow | Sunika | 1
+Huras Kubrow | Huras | 1
+Chesa Kubrow | Chesa | 1
+Helminth Charger | 2
+Venari | 1
+
+## br-0060 | easy | Name a video game character who has been a Fortnite outfit
+notes: Characters from other video game franchises, released before 2025.
+Master Chief | 16
+Kratos | 12
+Lara Croft | 8
+Doom Slayer | Doomguy | 6
+Aloy | 5
+Chun-Li | 5
+Ryu | 5
+Geralt | Geralt of Rivia | 4
+Solid Snake | Snake | 4
+Nathan Drake | Drake | 4
+Marcus Fenix | 4
+Ezio | Ezio Auditore | 3
+Cammy | 2
+Guile | 2
+Kait Diaz | 1
+Chloe Frazer | 1
+Ratchet | 2
+Beans | 1
+
+## br-0061 | medium | Name a major content update from GTA Online
+notes: Named free updates released before 2025.
+The Cayo Perico Heist | 12
+The Diamond Casino Heist | 10
+The Doomsday Heist | 8
+After Hours | 6
+Heists | 6
+Gunrunning | 6
+Smuggler's Run | 4
+Bikers | 5
+Import/Export | 4
+Arena War | 4
+Los Santos Tuners | 6
+The Contract | 6
+The Criminal Enterprises | 4
+Los Santos Drug Wars | 4
+San Andreas Mercenaries | 3
+The Chop Shop | 3
+Bottom Dollar Bounties | 2
+Agents of Sabotage | 2
+The Diamond Casino & Resort | 3
+Los Santos Summer Special | 2
+Executives and Other Criminals | 3
+Further Adventures in Finance and Felony | 2
+Lowriders | 3
+Cunning Stunts | 2
+Ill-Gotten Gains | 2
+Beach Bum | 1
+The Business Update | 1
+The High Life | 1
+Flight School | 1
+Independence Day Special | 1
+Festive Surprise | 1
+Halloween Surprise | 1
+Valentine's Day Massacre | 1
+I'm Not a Hipster | 1
+Last Team Standing | 1
+Freemode Events | 1
+
+## br-0062 | hard | Name a counter-terrorist unit (CTU) or squad from Rainbow Six Siege
+notes: Original CTUs and the later operator squads (before 2025).
+SAS | 12
+GIGN | 10
+Spetsnaz | 10
+FBI SWAT | SWAT; FBI | 10
+GSG 9 | 8
+JTF2 | 4
+Navy SEAL | SEALs | 6
+BOPE | 3
+SAT | 3
+GEO | 3
+SDU | 2
+GROM | 3
+707th SMB | 2
+CBRN Threat Unit | CBRN | 2
+GIGR | 1
+Wolfguard | 2
+Nighthaven | 3
+Ghosteyes | 1
+Redhammer | 1
+Viperstrike | 1
+
+## br-0063 | medium | Name a primary weapon from Helldivers 2
+notes: Primary weapons released before 2025.
+Liberator | 14
+Breaker | 10
+Sickle | 8
+Punisher | 6
+Slugger | 6
+Scorcher | 5
+Diligence | 4
+Diligence Counter Sniper | DCS | 4
+Defender | 4
+Knight | 2
+Scythe | 2
+Blitzer | 4
+Eruptor | 5
+Crossbow | 3
+Dominator | 4
+Purifier | 2
+Adjudicator | 2
+Tenderizer | 2
+Liberator Penetrator | 3
+Liberator Concussive | 2
+Liberator Carbine | 2
+Breaker Spray & Pray | Spray and Pray | 2
+Breaker Incendiary | 3
+Punisher Plasma | 2
+Cookout | 1
+Torcher | 1
+Pummeler | 1
+Constitution | 1
+
+## br-0064 | easy | Name a DC character who has been a Fortnite outfit
+notes: Released before 2025.
+Batman | 18
+Harley Quinn | 12
+Joker | 10
+Superman | 10
+Wonder Woman | 8
+Catwoman | 5
+Aquaman | 5
+The Flash | 4
+Poison Ivy | 3
+Deathstroke | 3
+Green Arrow | 3
+Black Manta | 2
+Raven | 3
+Beast Boy | 2
+Starfire | 2
+Cyborg | 2
+Robin | 2
+Black Adam | 2
+Batman Who Laughs | 2
+Lex Luthor | 2
+Doctor Fate | 1
+Green Lantern | 1
+
+## br-0065 | medium | Name an item or piece of equipment from PUBG: Battlegrounds
+notes: Non-firearm loot: armor, healing, throwables, melee and utility items.
+Level 3 Helmet | Spetsnaz Helmet; Lvl 3 Helmet | 10
+Pan | Frying Pan | 12
+First Aid Kit | 8
+Med Kit | 6
+Bandage | 6
+Energy Drink | 6
+Painkiller | 5
+Adrenaline Syringe | 4
+Frag Grenade | 6
+Smoke Grenade | 4
+Stun Grenade | Flashbang | 3
+Molotov Cocktail | Molotov | 3
+C4 | 2
+Sticky Bomb | 1
+Blue Zone Grenade | 1
+Ghillie Suit | 3
+Backpack | 3
+Level 3 Vest | Military Vest | 4
+Machete | 2
+Crowbar | 2
+Sickle | 1
+Gas Can | Jerrycan | 2
+Drone | 1
+Spike Trap | 1
+Emergency Pickup | 1
+Self-AED | 1
+Mortar | 1
+Tactical Pack | 1
+Panzerfaust | 1
+Flare Gun | 2
+Bluechip Detector | 1
+
+## br-0066 | hard | Name an enemy type from Fortnite: Save the World
+Husk | 18
+Smasher | 10
+Blaster | 7
+Lobber | 6
+Taker | 5
+Flinger | 5
+Husky Husk | 4
+Beehive Husk | 3
+Pitcher Husk | Pitcher | 3
+Riot Husk | 3
+Propane Husk | 3
+Sploder | 3
+Mimic | 3
+Zapper | 2
+Mist Monster | 3
+Storm King | 3
+Chrome Husk | 1
+
+## br-0067 | easy | Name a tameable creature from ARK: Survival Evolved or Ascended
+Rex | T-Rex; Tyrannosaurus | 18
+Raptor | 10
+Argentavis | Argy | 8
+Pteranodon | Ptera | 8
+Quetzal | 6
+Giganotosaurus | Giga | 7
+Spinosaurus | Spino | 6
+Ankylosaurus | Anky | 5
+Triceratops | Trike | 6
+Stegosaurus | Stego | 4
+Brontosaurus | Bronto | 4
+Parasaur | 4
+Dodo | 5
+Mammoth | 4
+Sabertooth | 3
+Direwolf | 4
+Megalodon | 3
+Mosasaurus | 2
+Basilosaurus | 1
+Carnotaurus | Carno | 3
+Allosaurus | 2
+Therizinosaurus | Therizino | 3
+Wyvern | 4
+Griffin | 2
+Rock Drake | 2
+Doedicurus | 1
+Castoroides | Beaver | 1
+Thylacoleo | 1
+Yutyrannus | 1
+Woolly Rhino | 1
+Dimorphodon | 1
+Pachycephalosaurus | Pachy | 1
+Compy | 1
+Moschops | 1
+Phiomia | 1
+Pelagornis | 1
+Ichthyosaurus | Dolphin | 1
+Plesiosaur | 1
+Dunkleosteus | 1
+Snow Owl | 1
+Managarmr | 1
+Velonasaur | 1
+Shadowmane | 1
+Gacha | 1
+Baryonyx | 1
+Megatherium | 1
+Gigantopithecus | Bigfoot | 1
+Daeodon | 1
+Thorny Dragon | 1
+Morellatops | 1
+
+## br-0068 | medium | Name a named location on PUBG's Miramar map
+Los Leones | 12
+Pecado | 12
+San Martín | 8
+El Pozo | 7
+Hacienda del Patrón | Hacienda | 8
+Monte Nuevo | 4
+Chumacera | 4
+La Cobrería | 3
+Valle del Mar | 3
+Impala | 4
+El Azahar | 3
+Puerto Paraíso | 3
+Power Grid | 3
+Campo Militar | 4
+Water Treatment | 3
+Crater Fields | 2
+Torre Ahumada | 2
+Cruz del Valle | 2
+Tierra Bronca | 2
+Graveyard | 1
+Minas Generales | 1
+La Bendita | 1
+Ladrillera | 1
+Los Higos | 2
+Junkyard | 1
+
+## br-0069 | medium | Name a gameplay feature or mechanic from Call of Duty: Warzone
+notes: Systems found in Warzone battle royale (e.g. the Gulag), 2020–2024.
+Gulag | 25
+Buy Station | 12
+Loadout Drop | 12
+Armor Plates | Plates | 8
+Redeploy | Redeploy Balloon | 6
+Self-Revive Kit | Self-Revive | 6
+Contracts | 4
+Bounty Contract | Bounty | 4
+Scavenger Contract | 2
+Most Wanted | 2
+Recon Contract | 2
+Supply Run | 1
+Cash | 3
+Fire Sale | 2
+Jailbreak | 2
+Supply Box | 2
+Gas Mask | 3
+Gas Circle | Gas; Circle | 4
+Buyback | 3
+Stronghold | 1
+Black Site | 1
+Proximity Chat | 1
+
+## br-0070 | hard | Name a Crucible map from Destiny or Destiny 2
+Javelin-4 | 4
+Endless Vale | 5
+Midtown | 4
+Altar of Flame | 4
+Wormhaven | 3
+Distant Shore | 3
+Pacifica | 3
+Vostok | 3
+Equinox | 2
+The Burnout | 5
+Bannerfall | 3
+Rusted Lands | 4
+Twilight Gap | 4
+Convergence | 3
+Disjunction | 2
+Cathedral of Dusk | 2
+Widow's Court | 3
+Exodus Blue | 3
+Meltdown | 2
+Dead Cliffs | 2
+Emperor's Respite | 3
+The Anomaly | 2
+Solitude | 2
+Legion's Gulch | 2
+Retribution | 1
+Radiant Cliffs | 2
+Gambler's Ruin | 1
+The Citadel | 1
+Asylum | 1
+Shores of Time | 2
+First Light | 2
+Skyshock | 1
+Thieves' Den | 1
+Frontier | 1
+Cauldron | 1
+
+## br-0071 | easy | Name a weapon type (archetype) in Destiny 2
+Hand Cannon | 16
+Auto Rifle | 12
+Pulse Rifle | 10
+Scout Rifle | 8
+Shotgun | 8
+Sniper Rifle | 8
+Rocket Launcher | 6
+Sword | 6
+Submachine Gun | SMG | 5
+Sidearm | 4
+Bow | Combat Bow | 4
+Fusion Rifle | 4
+Linear Fusion Rifle | 3
+Grenade Launcher | 3
+Machine Gun | 3
+Trace Rifle | 2
+Glaive | 2
+
+## br-0072 | medium | Name a game mode from Call of Duty: Warzone
+notes: Permanent or limited-time Warzone modes, 2020–2024.
+Battle Royale | 18
+Resurgence | 14
+Plunder | 10
+DMZ | 6
+Blood Money | 3
+Payload | 2
+Rumble | 2
+Iron Trials | 2
+Clash | 1
+King Slayer | 2
+Armored Royale | 2
+Juggernaut Royale | 2
+Zombie Royale | 3
+Mini Royale | 2
+Rebirth Resurgence | 1
+Massive Resurgence | 1
+Ranked Play | Ranked | 3
+Solos | 1
+Quads | 1
+Trios | 1
+
+## br-0073 | hard | Name a raid boss from Destiny or Destiny 2
+Atheon | 14
+Crota | 12
+Oryx | 12
+Riven | 8
+Calus | 8
+Aksis | 4
+Argos | 3
+Val Ca'uor | 2
+Gahlran | 2
+Sanctified Mind | 2
+Consecrated Mind | 2
+Taniks | 4
+Rhulk | 4
+Nezarec | 3
+Golgoroth | 3
+Templar | 3
+Kalli | 3
+Shuro Chi | 2
+Morgeth | 2
+Insurrection Prime | 2
+Ir Yût | 1
+Warpriest | 2
+Vosik | 1
+Daughters of Oryx | 1
+Caretaker | 2
+The Witness | 4
+Atraks-1 | Atraks | 2
+Zo'aurc | 1
+
+## br-0074 | easy | Name an emote or dance from Fortnite
+notes: Emotes released before 2025.
+Floss | 18
+Default Dance | Default | 12
+Orange Justice | 10
+Take the L | 10
+Electro Shuffle | 6
+Fresh | 4
+Hype | 4
+Best Mates | 4
+Scenario | 4
+Laugh It Up | 4
+Ride the Pony | 3
+Dab | 3
+Infinite Dab | 2
+Pop Lock | 2
+Boneless | 2
+Tidy | 2
+Rambunctious | 1
+The Worm | 1
+Disco Fever | 1
+Zany | 1
+Smooth Moves | 2
+Gangnam Style | 2
+Rollie | 2
+Never Gonna | 2
+Get Griddy | 3
+Jabba Switchway | 2
+Out West | 1
+Billy Bounce | 2
+Wiggle | 1
+Squat Kick | 1
+Pumpernickel | 1
+Flapper | 1
+Fancy Feet | 1
+Running Man | 1
+Reanimated | 1
+Bhangra Boogie | 1
+Leave the Door Open | 1
+Groove Jam | 1
+
+## br-0075 | medium | Name a general (secondary) gadget or tool in Rainbow Six Siege
+notes: Shared gadgets and default tools, not operator-unique abilities.
+Drone | Drones | 14
+Claymore | 10
+Breach Charge | Soft Breach Charge | 8
+Frag Grenade | Frag | 8
+Smoke Grenade | Smoke | 7
+Stun Grenade | Flashbang | 6
+Barbed Wire | 6
+Nitro Cell | C4 | 8
+Deployable Shield | Shield | 5
+Impact Grenade | 5
+Bulletproof Camera | Bulletproof Cam | 4
+Proximity Alarm | 3
+Hard Breach Charge | 3
+Observation Blocker | 1
+Impact EMP Grenade | 1
+Reinforcement | Wall Reinforcement | 3
+
+## br-0076 | medium | Name a game mode or playlist in Rainbow Six Siege
+notes: Permanent modes, playlists and limited-time events before 2025.
+Ranked | 14
+Bomb | 12
+Secure Area | 8
+Hostage | 7
+Quick Match | Casual | 8
+Unranked | 6
+Arcade | 4
+Deathmatch | 4
+Team Deathmatch | TDM | 4
+Terrorist Hunt | T-Hunt | 6
+Situations | 4
+Outbreak | 5
+Golden Gun | 3
+Doktor's Curse | 3
+Snow Brawl | 2
+Free for All | 2
+Training Grounds | 2
+M.U.T.E. Protocol | 1
+Newcomer | 1
+
+## br-0077 | hard | Name a famous legendary (non-exotic) weapon from Destiny 2
+Recluse | 10
+Mountaintop | 9
+Fatebringer | 8
+Vision of Confluence | 5
+Gnawing Hunger | 4
+Funnelweb | 4
+Palindrome | 4
+Austringer | 4
+Revoker | 4
+Loaded Question | 4
+Hung Jury | 3
+Midnight Coup | 3
+The Messenger | 3
+Rose | 2
+Igneous Hammer | 3
+Fixed Odds | 2
+Mindbender's Ambition | 3
+Felwinter's Lie | 4
+Spare Rations | 3
+Beloved | 3
+Main Ingredient | 2
+Not Forgotten | 3
+Luna's Howl | 3
+Hammerhead | 2
+Falling Guillotine | 2
+Heritage | 2
+Apex Predator | 2
+Cataclysmic | 2
+Hothead | 1
+Edge Transit | 2
+Hezen Vengeance | 1
+Taipan-4fr | 1
+Wendigo GL3 | 1
+Calus Mini-Tool | 2
+Ikelos SMG | 1
+Breakneck | 2
+Chroma Rush | 1
+Blast Furnace | 1
+Matador 64 | 1
+Dire Promise | 1
+
+## br-0078 | easy | Name a drivable vehicle from Fortnite Battle Royale
+notes: Vehicles added before 2025.
+Shopping Cart | 12
+Golf Cart | ATK; All Terrain Kart | 12
+Quadcrasher | 8
+Baller | 6
+Driftboard | 5
+X-4 Stormwing | Stormwing; Plane | 6
+Motorboat | Boat | 6
+Choppa | Helicopter | 7
+Car | 8
+Truck | 4
+Whiplash | 3
+Bear | 2
+Mudflap | 2
+Prevalent | 1
+UFO | Saucer | 3
+B.R.U.T.E. | Mech | 4
+Battle Bus | 2
+Dirt Bike | Motorcycle | 3
+Tank | Armored Battle Bus | 2
+Cannon | 1
+Sports Car | 1
+
+## br-0079 | medium | Name an enemy race, faction or House from Destiny
+Fallen | Eliksni | 14
+Hive | 14
+Vex | 12
+Cabal | 12
+Taken | 10
+Scorn | 6
+Dread | 4
+Shadow Legion | 3
+Red Legion | 4
+Lucent Brood | Lucent Hive | 2
+House of Devils | 2
+House of Kings | 2
+House of Wolves | 3
+House of Dusk | 1
+House of Salvation | 2
+House of Winter | 1
+House of Exile | 1
+Blades of Crota | 1
+Hidden Swarm | 1
+Psions | 1
+Tormentors | 1
+
+## br-0080 | hard | Name a boss or major character from Warframe
+Lotus | Natah | 12
+Ordis | 8
+Stalker | 8
+Captain Vor | Vor | 6
+Lieutenant Lech Kril | Lech Kril; Kril | 4
+Councilor Vay Hek | Vay Hek | 5
+Alad V | 5
+Teshin | 4
+Ballas | Executor Ballas | 4
+Baro Ki'Teer | Baro | 6
+Darvo | 3
+Clem | 3
+Cephalon Simaris | Simaris | 3
+Hunhow | 3
+Erra | 2
+Sargas Ruk | 3
+Tyl Regor | 3
+The Sergeant | 1
+Kela De Thaym | Kela | 3
+Ambulas | 1
+Jackal | 2
+Lephantis | 2
+Phorid | 2
+Wolf of Saturn Six | Wolf | 2
+Profit-Taker | 3
+Exploiter Orb | 2
+Teralyst | Eidolon | 3
+Nef Anyo | 2
+Parvos Granum | 2
+Albrecht Entrati | 2
+Loid | 1
+Grustrag Three | 1
+Zanuka | 1
+Raptor | 1
+Konzu | 1
+Nakak | 1
+Little Duck | 1
+Arthur | 1
+Aoi | 1
+
+## br-0081 | easy | Name a Star Wars character who has been a Fortnite outfit
+notes: Released before 2025.
+Darth Vader | Vader | 16
+The Mandalorian | Din Djarin; Mando | 14
+Stormtrooper | 8
+Luke Skywalker | Luke | 7
+Kylo Ren | 6
+Rey | 5
+Han Solo | 5
+Princess Leia | Leia | 5
+Boba Fett | 6
+Chewbacca | 4
+Obi-Wan Kenobi | Obi-Wan | 4
+Anakin Skywalker | Anakin | 4
+Ahsoka Tano | Ahsoka | 3
+Darth Maul | 3
+Emperor Palpatine | Palpatine | 2
+Finn | 2
+Fennec Shand | 2
+Krrsantan | 1
+Padmé Amidala | Padmé | 1
+Mace Windu | 1
+Clone Trooper | 1
+Sith Trooper | 1
+Zorii Bliss | 1
+Cad Bane | 1
+
+## br-0082 | medium | Name an activity or game mode from Destiny 2
+notes: PvE and PvP activities and modes (before 2025).
+Raid | Raids | 10
+Strike | Strikes | 8
+Crucible | 10
+Gambit | 10
+Nightfall | 8
+Trials of Osiris | Trials | 8
+Iron Banner | 6
+Dungeon | 5
+Control | 4
+Clash | 3
+Survival | 2
+Elimination | 2
+Rumble | 2
+Mayhem | 2
+Momentum Control | 1
+Showdown | 1
+Supremacy | 1
+Breakthrough | 1
+Countdown | 1
+Rift | 1
+Checkmate | 1
+Collision | 1
+Lost Sector | Lost Sectors | 4
+Public Event | 3
+Patrol | 2
+Onslaught | 2
+Dares of Eternity | 2
+Vanguard Ops | 2
+Pantheon | 1
+Menagerie | 2
+Escalation Protocol | 2
+Blind Well | 2
+Altars of Sorrow | 1
+Wellspring | 1
+Pale Heart Overthrow | Overthrow | 1
+
+## br-0083 | medium | Name an expansion from Destiny or Destiny 2
+notes: Paid expansions/DLC campaigns released before 2026.
+Forsaken | 16
+The Taken King | 14
+The Final Shape | 10
+The Witch Queen | 10
+Shadowkeep | 8
+Beyond Light | 8
+Lightfall | 8
+Rise of Iron | 6
+The Dark Below | 4
+House of Wolves | 4
+Curse of Osiris | 4
+Warmind | 4
+The Edge of Fate | 3
+Renegades | 2
+The Red War | 1
+
+## br-0084 | hard | Name a story quest from Warframe
+notes: Main or side quests released before 2025.
+The Second Dream | 10
+The War Within | 8
+The New War | 10
+Vor's Prize | 6
+Natah | 4
+Once Awake | 3
+The Archwing | 2
+Chains of Harrow | 4
+Apostasy Prologue | 3
+The Sacrifice | 5
+Angels of the Zariman | 4
+Veilbreaker | 3
+The Duviri Paradox | 5
+Whispers in the Walls | 4
+Jade Shadows | 3
+The Lotus Eaters | 2
+Saya's Vigil | 3
+Vox Solaris | 2
+Heart of Deimos | 3
+Octavia's Anthem | 2
+The Limbo Theorem | 2
+Stolen Dreams | 2
+The New Strange | 2
+Hidden Messages | 1
+The Glast Gambit | 2
+Sands of Inaros | 2
+Rising Tide | 1
+Call of the Tempestarii | 2
+The Waverider | 1
+Mask of the Revenant | 1
+Patient Zero | 1
+Howl of the Kubrow | 1
+
+## br-0085 | easy | Name a character from Destiny or Destiny 2
+Cayde-6 | Cayde | 16
+Zavala | Commander Zavala | 12
+Ikora Rey | Ikora | 10
+Lord Shaxx | Shaxx | 10
+Xûr | 10
+Eris Morn | Eris | 6
+Saint-14 | Saint | 6
+Osiris | 5
+The Drifter | 6
+Banshee-44 | Banshee | 5
+Oryx | 5
+Savathûn | 5
+Mara Sov | 4
+Uldren Sov | Crow | 4
+Crota | 3
+Calus | Emperor Calus | 4
+Rhulk | 2
+The Witness | 4
+Xivu Arath | 2
+Riven | 2
+Ghaul | Dominus Ghaul | 3
+Ghost | 5
+Petra Venj | Petra | 2
+Hawthorne | Suraya Hawthorne | 2
+Ana Bray | 2
+Rasputin | 2
+Variks | 2
+Elsie Bray | Exo Stranger | 2
+Eramis | 2
+Caiatl | 1
+Mithrax | 1
+Lakshmi-2 | 1
+Ada-1 | 2
+Devrim Kay | 1
+Failsafe | 1
+Asher Mir | 1
+Sloane | 1
+The Speaker | 2
+Nezarec | 1
+Lord Saladin | Saladin | 2
+Taniks | 1
+Atheon | 1
+Skolas | 1
+Micah-10 | 1
+
+## br-0086 | medium | Name a mission type from Warframe
+Exterminate | 10
+Survival | 10
+Defense | 10
+Mobile Defense | 5
+Capture | 6
+Spy | 6
+Rescue | 5
+Sabotage | 5
+Interception | 6
+Excavation | 5
+Hijack | 2
+Assassination | 5
+Disruption | 4
+Defection | 2
+Infested Salvage | 1
+Hive | 1
+Assault | 1
+Mirror Defense | 1
+Void Flood | 1
+Void Cascade | 2
+Void Armageddon | 1
+Alchemy | 1
+Netracells | 1
+Archon Hunt | 2
+Sanctuary Onslaught | 1
+Elite Sanctuary Onslaught | 1
+Bounty | 2
+Arbitration | Arbitrations | 2
+Sortie | Sorties | 3
+Steel Path | 2
+Railjack | 1
+Archwing | 1
+Conclave | 1
+Lunaro | 1
+Index | 1
+Void Fissure | Fissure | 2
+Kuva Siphon | 1
+
+## br-0087 | hard | Name an ability of any Warframe in Warframe
+notes: Named Warframe abilities (any frame released before 2025).
+Exalted Blade | 6
+Slash Dash | 4
+Radial Blind | 4
+Radial Javelin | 3
+Iron Skin | 6
+Rhino Stomp | 4
+Roar | 4
+Rhino Charge | 2
+Invisibility | 4
+Decoy | 3
+Switch Teleport | 2
+Radial Disarm | 2
+Peacemaker | 6
+Shatter Shield | 2
+Ballistic Battery | 1
+Molecular Prime | 5
+Null Star | 2
+Antimatter Drop | 2
+Wormhole | 1
+Miasma | 5
+Molt | 2
+Spores | 3
+Toxic Lash | 2
+World on Fire | 4
+Fireball | 2
+Accelerant | 2
+Fire Blast | 1
+Avalanche | 3
+Snow Globe | 4
+Freeze | 2
+Ice Wave | 2
+Blessing | 3
+Well of Life | 2
+Energy Vampire | 2
+Link | 2
+Shock | 2
+Speed | 2
+Electric Shield | 2
+Discharge | 2
+Pull | 3
+Magnetize | 2
+Polarize | 2
+Crush | 2
+Mind Control | 2
+Psychic Bolts | 1
+Chaos | 2
+Absorb | 2
+Shuriken | 1
+Smoke Screen | 2
+Teleport | 1
+Blade Storm | 3
+Sonic Boom | 1
+Sound Quake | 1
+Silence | 1
+Bastille | 1
+Vortex | 2
+Tesla | 1
+Hysteria | 2
+Rip Line | 1
+Warcry | 1
+Paralysis | 1
+Desecrate | 2
+Terrify | 1
+Soul Punch | 1
+Shield of Shadows | 1
+Tornado | 1
+Tail Wind | 1
+Turbulence | 1
+Dive Bomb | 1
+Larva | 1
+Tentacle Swarm | 1
+Undertow | 1
+
+## br-0088 | easy | Name a gun from PUBG: Battlegrounds
+notes: Firearms added before 2025.
+M416 | 18
+AKM | 14
+Kar98k | Kar98 | 14
+AWM | 10
+SCAR-L | Scar | 8
+Groza | 5
+Beryl M762 | Beryl | 6
+M16A4 | M16 | 5
+UMP45 | UMP | 5
+Vector | 4
+Mini 14 | 4
+SKS | 4
+M24 | 4
+Mk14 | 3
+AUG | 3
+S12K | 3
+S1897 | 2
+S686 | 3
+DBS | 2
+Tommy Gun | Thompson | 2
+Micro UZI | UZI | 3
+DP-28 | 3
+M249 | 3
+Win94 | 2
+Mosin-Nagant | Mosin | 2
+SLR | 2
+QBZ | 2
+QBU | 1
+VSS | 2
+Mk47 Mutant | Mutant | 1
+G36C | 1
+K2 | 1
+ACE32 | 1
+FAMAS | 1
+Dragunov | 1
+Mk12 | 1
+Lynx AMR | 1
+PP-19 Bizon | Bizon | 1
+MP5K | 1
+P90 | 1
+JS9 | 1
+O12 | 1
+Sawed-off | 1
+MG3 | 1
+P92 | 1
+P1911 | 1
+P18C | 1
+R1895 | 1
+R45 | 1
+Deagle | Desert Eagle | 1
+Skorpion | 1
+Crossbow | 1
+
+## br-0089 | medium | Name a Syndicate or faction you can earn standing with in Warframe
+Steel Meridian | 8
+Arbiters of Hexis | 7
+Cephalon Suda | 7
+The Perrin Sequence | 6
+Red Veil | 6
+New Loka | 6
+Ostrons | 8
+Solaris United | 6
+Vox Solaris | 3
+Entrati | 5
+Necraloid | 2
+The Quills | 3
+Ventkids | 2
+Cavia | 2
+The Holdfasts | 2
+Kahl's Garrison | 1
+Conclave | 2
+Cephalon Simaris | Simaris | 3
+Nightwave | 3
+The Hex | 1
+
+## br-0090 | medium | Name a contact or NPC who gives you work in GTA Online
+Lester Crest | Lester | 16
+Lamar Davis | Lamar | 10
+Martin Madrazo | Madrazo | 6
+Simeon Yetarian | Simeon | 6
+Gerald | 5
+Ron Jakowski | Ron | 4
+Trevor Philips | Trevor | 4
+Agent 14 | 4
+Pavel | 6
+Tony Prince | 4
+Franklin Clinton | Franklin | 6
+English Dave | 2
+Malc | 2
+Sessanta | 2
+Yohan | 1
+Avi Schwartzman | Avi | 1
+Georgina Cheng | 1
+Tao Cheng | 1
+Dax | 2
+Vincent Effenburger | Vincent | 2
+Miguel Madrazo | 1
+Agatha Baker | Ms. Baker | 1
+Imani | 1
+Brucie Kibbutz | Brucie | 1
+
+## br-0091 | hard | Name a monument from Rust
+notes: Procedural-map monuments (before 2025).
+Launch Site | 10
+Airfield | 8
+Military Tunnels | 8
+Oil Rig | Large Oil Rig; Small Oil Rig | 8
+Cargo Ship | 6
+Bandit Camp | 6
+Outpost | Compound | 6
+The Dome | Sphere Tank | 5
+Water Treatment Plant | Water Treatment | 5
+Power Plant | 5
+Train Yard | 4
+Harbor | 4
+Lighthouse | 3
+Satellite Dish | 3
+Supermarket | 2
+Gas Station | Oxum's Gas Station | 2
+Mining Outpost | 2
+Junkyard | 3
+Giant Excavator Pit | Excavator | 3
+Arctic Research Base | 2
+Missile Silo | 2
+Ferry Terminal | 1
+Fishing Village | 1
+Abandoned Military Base | 1
+Sewer Branch | 1
+Ranch | 1
+Large Barn | 1
+Underwater Labs | 1
+Mining Quarry | Quarry | 1
+
+## br-0092 | easy | Name a real-world star with a Fortnite Icon Series outfit
+notes: Musicians, streamers and athletes with Icon Series outfits before 2025.
+Ninja | 18
+Marshmello | 12
+Travis Scott | 12
+Ariana Grande | 10
+Eminem | 8
+Snoop Dogg | 6
+Billie Eilish | 5
+MrBeast | 5
+The Weeknd | 4
+Lady Gaga | 3
+Doja Cat | 3
+Ice Spice | 2
+Bruno Mars | 2
+Anderson .Paak | 1
+Major Lazer | 2
+Lachlan | 3
+LazarBeam | 3
+Loserfruit | 2
+TheGrefg | 2
+Bugha | 2
+Ali-A | 2
+Chica | 1
+Neymar Jr. | Neymar | 3
+Harry Kane | 2
+Nick Eh 30 | 1
+SypherPK | 1
+Juice WRLD | 2
+Sabrina Carpenter | 1
+Mariah Carey | 1
+Metallica | 1
+
+## br-0093 | medium | Name a weapon or tool a pirate can use in Sea of Thieves
+Cutlass | Sword | 14
+Blunderbuss | 12
+Flintlock Pistol | Flintlock | 10
+Eye of Reach | 10
+Throwing Knives | 3
+Blowpipe | 2
+Double Barrel Pistol | 2
+Shovel | 6
+Compass | 5
+Spyglass | 4
+Lantern | 4
+Bucket | 4
+Fishing Rod | 3
+Speaking Trumpet | 2
+Hurdy-Gurdy | 2
+Concertina | 2
+Banjo | 2
+Drum | 1
+Tankard | Grog | 3
+Cannon | 3
+Cannonball | 2
+Chain Shot | 2
+Firebomb | 2
+Blunderbomb | 2
+Wooden Plank | Planks | 3
+Banana | 2
+Gunpowder Keg | Keg; Powder Keg | 3
+Treasure Map | Map | 2
+Harpoon | 1
+
+## br-0094 | hard | Name a major free update to No Man's Sky
+notes: Named updates released 2016–2024.
+NEXT | 10
+Beyond | 8
+Foundation | 6
+Pathfinder | 4
+Atlas Rises | 5
+Abyss | 3
+Visions | 3
+Synthesis | 3
+Living Ship | 3
+Exo Mech | 2
+Desolation | 2
+Origins | 4
+Next Generation | 2
+Companions | 2
+Expeditions | 3
+Prisms | 1
+Frontiers | 3
+Sentinel | 2
+Outlaws | 2
+Leviathan | 1
+Endurance | 2
+Waypoint | 2
+Fractal | 1
+Interceptor | 1
+Singularity | 1
+Echoes | 2
+Omega | 1
+Orbital | 1
+Adrift | 1
+Worlds Part I | Worlds | 3
+The Cursed | 1
+Aquarius | 1
+
+## br-0095 | easy | Name a threat or enemy you can face in Sea of Thieves
+Kraken | 22
+Megalodon | Meg | 18
+Skeleton | Skeletons | 10
+Skeleton Ship | Skeleton Ships | 8
+Siren | Sirens | 6
+Shark | Sharks | 6
+Skeleton Fort | Fort | 5
+Phantom | Phantoms | 3
+Ocean Crawler | Ocean Crawlers | 3
+Ashen Lord | 2
+Skeleton Lord | 2
+Captain Flameheart | Flameheart | 3
+Fort of Fortune | 2
+Fleet of Fortune | 1
+Ghost Fleet | Ghost Ships | 2
+Burning Blade | 1
+Volcano | 1
+Storm | 2
+Other Pirates | Players | 4
+Gold Skeleton | 1
+Shadow Skeleton | 1
+Plant Skeleton | 1
+Ashen Skeleton | 1
+The Shrouded Ghost | 1
+The Hungering One | 1
+
+## br-0096 | medium | Name a weapon or deployable item you can craft in Rust
+Assault Rifle | AK | 14
+Bolt Action Rifle | Bolty | 8
+Thompson | Tommy | 6
+Custom SMG | 5
+LR-300 | 3
+MP5A4 | MP5 | 3
+M249 | 3
+L96 | 3
+Semi-Automatic Rifle | SAR | 4
+Python Revolver | Python | 3
+Revolver | 3
+Eoka Pistol | Eoka | 4
+Waterpipe Shotgun | 3
+Double Barrel Shotgun | 3
+Pump Shotgun | 2
+Crossbow | 2
+Compound Bow | 1
+Hunting Bow | Bow | 4
+Rocket Launcher | Rockets | 5
+Satchel Charge | Satchel | 4
+Timed Explosive Charge | C4 | 5
+Beancan Grenade | Beancan | 3
+F1 Grenade | 2
+Sleeping Bag | 4
+Tool Cupboard | TC | 5
+Furnace | 3
+Code Lock | 3
+Workbench | 2
+Stone Hatchet | 2
+Torch | 1
+Hazmat Suit | 2
+Metal Facemask | 1
+Large Wood Box | Wood Box | 1
+Nailgun | 1
+
+## br-0097 | medium | Name a resource or component you gather or loot in Rust
+Wood | 16
+Stone | Stones | 14
+Metal Fragments | Frags | 10
+Sulfur | 10
+High Quality Metal | HQM | 8
+Scrap | 10
+Cloth | 5
+Leather | 3
+Low Grade Fuel | 4
+Animal Fat | 3
+Charcoal | 3
+Gunpowder | 4
+Crude Oil | 2
+Bone Fragments | 2
+Metal Ore | 3
+Sulfur Ore | 2
+High Quality Metal Ore | 1
+Diesel Fuel | 1
+Tech Trash | 2
+Rope | 1
+Tarp | 1
+Gears | 1
+Metal Spring | Springs | 1
+Metal Pipe | Pipes | 1
+Sewing Kit | 1
+Empty Can | 1
+Rifle Body | 1
+SMG Body | 1
+Road Signs | 1
+Sheet Metal | 1
+Explosives | 1
+
+## br-0098 | hard | Name a planet from Helldivers 2's Galactic War
+notes: Planets featured in the Galactic War before 2025.
+Malevelon Creek | 22
+Super Earth | 10
+Hellmire | 5
+Heeth | 3
+Estanu | 3
+Vernen Wells | 3
+Erata Prime | 2
+Meridia | 4
+Draupnir | 3
+Ubanea | 2
+Crimsica | 2
+Fori Prime | 2
+Turing | 2
+Vandalon IV | 2
+Menkent | 2
+Tien Kwan | 2
+Mantes | 1
+Troost | 2
+Gacrux | 1
+Mort | 1
+Ingmar | 1
+Aesir Pass | 1
+Ivis | 1
+Calypso | 1
+Choepessa IV | 1
+Martale | 1
+Marfark | 1
+Angel's Venture | 1
+Moradesh | 1
+Omicron | 1
+Chort Bay | 1
+Lesath | 1
+Pathfinder V | 1
+
+## br-0099 | easy | Name a weaponized vehicle or aircraft from GTA Online
+Oppressor Mk II | Mk2 | 18
+Oppressor | 8
+Hydra | 8
+Lazer | P-996 Lazer | 7
+Rhino Tank | Rhino; Tank | 8
+Deluxo | 6
+Savage | 3
+Hunter | 3
+Akula | 3
+Buzzard | 4
+Khanjali | 3
+APC | 3
+Insurgent Pick-Up | Insurgent | 3
+Toreador | 3
+Scramjet | 3
+Stromberg | 3
+Vigilante | 3
+Ruiner 2000 | Ruiner | 3
+Avenger | 2
+Kosatka | 2
+Chernobog | 2
+Thruster | Jetpack | 2
+B-11 Strikeforce | Strikeforce | 2
+Weaponized Tampa | 1
+Half-track | 1
+Nightshark | 1
+Technical | 1
+Barrage | 1
+Caracara | 1
+Volatol | 1
+Pyro | 1
+Rogue | 1
+Molotok | 1
+Starling | 1
+Nokota | 1
+Annihilator Stealth | 1
+Sparrow | 1
+Dune FAV | 1
+Phantom Wedge | 1
+Rocket Voltic | 1
+Armored Kuruma | Kuruma | 2
+Mobile Operations Center | MOC | 1
+Terrorbyte | 1
+
+## br-0100 | medium | Name a map from Apex Legends (battle royale, Arenas or Mixtape)
+notes: Maps released before 2025.
+Kings Canyon | 18
+World's Edge | 14
+Olympus | 10
+Storm Point | 8
+Broken Moon | 6
+Party Crasher | 4
+Phase Runner | 3
+Overflow | 3
+Encore | 3
+Habitat 4 | Habitat | 3
+Drop-Off | 2
+Thermal Station | 2
+Golden Gardens | 1
+Hillside Outskirts | 1
+Skull Town | 2
+Fragment | 2
+Estates | 1
+Monument | 1
+Barometer | 1
+Lava Siphon | 1
+Zeus Station | 1
+Hammond Labs | 1

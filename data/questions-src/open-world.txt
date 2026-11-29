@@ -1,0 +1,3090 @@
+## ow-0001 | easy | Name a Grand Theft Auto game
+notes: Released before 2026, including expansions and handheld entries.
+Grand Theft Auto V | GTA V | 24
+Grand Theft Auto: San Andreas | San Andreas; GTA SA | 18
+Grand Theft Auto: Vice City | Vice City; GTA VC | 14
+Grand Theft Auto IV | GTA IV | 12
+Grand Theft Auto III | GTA III | 9
+Grand Theft Auto | GTA 1 | 4
+Grand Theft Auto 2 | GTA 2 | 3
+Grand Theft Auto: London 1969 | GTA London | 1
+Grand Theft Auto: Liberty City Stories | Liberty City Stories; LCS | 3
+Grand Theft Auto: Vice City Stories | Vice City Stories; VCS | 3
+Grand Theft Auto: Chinatown Wars | Chinatown Wars | 2
+Grand Theft Auto Advance | GTA Advance | 1
+Grand Theft Auto IV: The Lost and Damned | The Lost and Damned | 2
+Grand Theft Auto: The Ballad of Gay Tony | The Ballad of Gay Tony | 2
+Grand Theft Auto Online | GTA Online | 5
+Grand Theft Auto: The Trilogy | The Trilogy | 1
+
+## ow-0002 | medium | Name a machine from Horizon Zero Dawn or Horizon Forbidden West
+Thunderjaw | 18
+Tallneck | 14
+Watcher | 12
+Sawtooth | 9
+Stormbird | 7
+Strider | 5
+Grazer | 5
+Snapmaw | 5
+Ravager | 4
+Stalker | 3
+Shell-Walker | 3
+Rockbreaker | 4
+Behemoth | 3
+Bellowback | 3
+Glinthawk | 3
+Longleg | 2
+Scrapper | 3
+Corruptor | 2
+Deathbringer | 2
+Scorcher | 2
+Trampler | 2
+Charger | 2
+Broadhead | 1
+Lancehorn | 1
+Fireclaw | 3
+Frostclaw | 2
+Slitherfang | 3
+Tremortusk | 4
+Sunwing | 2
+Clawstrider | 2
+Rollerback | 1
+Burrower | 1
+Fanghorn | 1
+Plowhorn | 1
+Leaplasher | 1
+Tideripper | 3
+Dreadwing | 1
+Stingspawn | 1
+Spikesnout | 1
+Bristleback | 1
+Skydrifter | 1
+Widemaw | 1
+Horus | 2
+Specter | 1
+Waterwing | 2
+Shellsnapper | 1
+Slaughterspine | 1
+Redeye Watcher | 1
+
+## ow-0003 | medium | Name a real historical figure who appears in an Assassin's Creed game
+Leonardo da Vinci | Leonardo | 20
+George Washington | Washington | 8
+Cesare Borgia | 6
+Rodrigo Borgia | Pope Alexander VI | 5
+Niccolò Machiavelli | Machiavelli | 6
+Lorenzo de' Medici | Lorenzo | 3
+Caterina Sforza | 3
+Lucrezia Borgia | 2
+Blackbeard | Edward Thatch; Edward Teach | 6
+Benjamin Franklin | 4
+Charles Lee | 2
+Samuel Adams | 2
+Paul Revere | 2
+Napoleon Bonaparte | Napoleon | 6
+Marquis de Sade | 1
+Maximilien Robespierre | Robespierre | 2
+Charles Darwin | 3
+Charles Dickens | 3
+Karl Marx | 2
+Alexander Graham Bell | Graham Bell | 2
+Florence Nightingale | 1
+Queen Victoria | 2
+Jack the Ripper | 2
+Cleopatra | 5
+Julius Caesar | Caesar | 5
+Ptolemy XIII | 1
+Socrates | 3
+Pericles | 2
+Leonidas | 3
+Herodotus | 2
+Hippocrates | 1
+Alcibiades | 1
+Aspasia | 1
+Alfred the Great | 2
+Ivarr the Boneless | Ivarr | 1
+Oda Nobunaga | Nobunaga | 3
+Yasuke | 2
+Hattori Hanzo | 1
+Tokugawa Ieyasu | 1
+Richard the Lionheart | Richard I | 2
+Salah ad-Din | Saladin | 1
+Suleiman the Magnificent | Suleiman | 1
+Piri Reis | 1
+Calico Jack Rackham | Calico Jack | 2
+Anne Bonny | 2
+Mary Read | 2
+Charles Vane | 1
+Benjamin Hornigold | 1
+Bartholomew Roberts | Black Bart | 1
+Stede Bonnet | 1
+Thomas Jefferson | 1
+
+## ow-0004 | hard | Name a radio station from any Grand Theft Auto game
+V-Rock | 10
+Flash FM | 9
+Wave 103 | 4
+Fever 105 | 4
+Emotion 98.3 | 4
+Radio Espantoso | 3
+Wildstyle | 3
+K-Chat | 1
+VCPR | Vice City Public Radio | 2
+Radio X | 6
+K-DST | 7
+K-Rose | 5
+Radio Los Santos | 8
+CSR 103.9 | 3
+Playback FM | 4
+Bounce FM | 4
+SF-UR | 2
+Master Sounds 98.3 | 3
+K-Jah West | 3
+WCTR | West Coast Talk Radio | 2
+Non Stop Pop FM | Non-Stop-Pop | 8
+Los Santos Rock Radio | 6
+West Coast Classics | 5
+Radio Mirror Park | 3
+Channel X | 3
+Rebel Radio | 4
+FlyLo FM | 3
+Worldwide FM | 2
+Blue Ark | 2
+Space 103.2 | 3
+Vinewood Boulevard Radio | 2
+The Lowdown 91.1 | 2
+Liberty Rock Radio | 4
+The Journey | 1
+Vladivostok FM | 4
+Electro-Choc | 1
+Lips 106 | 2
+Head Radio | 3
+Chatterbox FM | Chatterbox | 2
+Rise FM | 2
+Flashback 95.6 | Flashback FM | 2
+MSX FM | 1
+Game Radio FM | 1
+Double Cleff FM | 1
+K-Jah | 1
+Radio Broker | 1
+Self-Actualization FM | 1
+East Los FM | 2
+Soulwax FM | 1
+
+## ow-0005 | easy | Name a member of the Van der Linde gang in Red Dead Redemption 2
+Arthur Morgan | Arthur | 22
+Dutch van der Linde | Dutch | 18
+John Marston | John | 14
+Micah Bell | Micah | 10
+Sadie Adler | Sadie | 8
+Hosea Matthews | Hosea | 6
+Charles Smith | Charles | 5
+Javier Escuella | Javier | 4
+Bill Williamson | Bill | 4
+Lenny Summers | Lenny | 4
+Sean MacGuire | Sean | 3
+Abigail Roberts | Abigail | 3
+Jack Marston | Jack | 2
+Uncle | 3
+Kieran Duffy | Kieran | 2
+Simon Pearson | Pearson | 2
+Leopold Strauss | Strauss | 1
+Orville Swanson | Reverend Swanson | 2
+Susan Grimshaw | Miss Grimshaw | 2
+Molly O'Shea | Molly | 1
+Karen Jones | Karen | 1
+Mary-Beth Gaskill | Mary-Beth | 1
+Tilly Jackson | Tilly | 1
+Josiah Trelawny | Trelawny | 1
+Cain | 1
+
+## ow-0006 | medium | Name a real-world city used as the setting of an open-world game
+New York City | New York; NYC; Manhattan | 22
+London | 12
+Paris | 8
+Chicago | 7
+San Francisco | 6
+Hong Kong | 6
+Tokyo | 6
+Seattle | 4
+Los Angeles | 5
+Florence | 4
+Venice | 4
+Rome | 4
+Constantinople | Istanbul | 2
+Boston | 2
+Havana | 2
+Washington, D.C. | 3
+Miami | 2
+Nice | 1
+Alexandria | 2
+Athens | 3
+Kyoto | 2
+Baghdad | 2
+Jerusalem | 2
+Acre | 1
+Damascus | 1
+Kingston | 1
+Nassau | 1
+Sparta | 1
+
+## ow-0007 | easy | Name a villain from a Batman Arkham game
+The Joker | 24
+Harley Quinn | Harley | 10
+Scarecrow | 8
+The Riddler | 8
+Two-Face | 5
+The Penguin | 6
+Bane | 7
+Poison Ivy | Ivy | 4
+Killer Croc | Croc | 4
+Mr. Freeze | 4
+Hugo Strange | 3
+Ra's al Ghul | 3
+Talia al Ghul | Talia | 1
+Black Mask | 3
+Deathstroke | 3
+Firefly | 1
+Mad Hatter | 2
+Hush | 1
+Arkham Knight | Jason Todd; Red Hood | 4
+Deadshot | 1
+Victor Zsasz | Zsasz | 1
+Clayface | 2
+Man-Bat | 1
+Calendar Man | 1
+Electrocutioner | 1
+Copperhead | 1
+Bronze Tiger | 1
+Anarky | 1
+Professor Pyg | 1
+Solomon Grundy | 1
+Ventriloquist | Scarface | 1
+Lady Shiva | 1
+Killer Moth | 1
+Quincy Sharp | 1
+
+## ow-0008 | medium | Name a town or location in Red Dead Redemption 2
+Saint Denis | 16
+Valentine | 16
+Strawberry | 8
+Rhodes | 8
+Blackwater | 9
+Annesburg | 4
+Van Horn | Van Horn Trading Post | 3
+Armadillo | 6
+Tumbleweed | 4
+Emerald Ranch | 2
+Lagras | 1
+Colter | 3
+Horseshoe Overlook | 3
+Clemens Point | 2
+Shady Belle | 2
+Beaver Hollow | 2
+Guarma | 4
+Wapiti | 1
+Manzanita Post | 1
+Thieves' Landing | 2
+Butcher Creek | 1
+Flatneck Station | 1
+Riggs Station | 1
+Mount Hagen | 1
+Lake Isabella | 1
+Big Valley | 2
+Heartlands | 2
+Bayou Nwa | 2
+New Hanover | 2
+Lemoyne | 2
+Ambarino | 1
+West Elizabeth | 2
+New Austin | 2
+Beecher's Hope | 3
+Grizzlies | 1
+Mount Shann | 1
+Braithwaite Manor | 1
+
+## ow-0009 | hard | Name a suit Spider-Man can wear in Insomniac's Spider-Man games
+Advanced Suit | White Spider Suit | 12
+Classic Suit | 12
+Iron Spider | Iron Spider Armor | 10
+Spider-Punk | Punk Rock Suit | 6
+Scarlet Spider | 5
+Spider-Man 2099 | 2099 | 6
+Spider-Man Noir | Noir Suit; Noir | 8
+Velocity Suit | 2
+Negative Suit | 2
+Stark Suit | 3
+Last Stand | 1
+Homemade Suit | 3
+Secret War | 2
+Spirit Spider | 1
+Vintage Comic Book | 1
+ESU Suit | 1
+Dark Suit | 1
+Anti-Ock Suit | Anti-Ock | 2
+Into the Spider-Verse | Spider-Verse Suit | 3
+Programmable Matter Suit | Programmable Matter | 1
+Bodega Cat Suit | Bodega Cat | 2
+Uptown Pride | 1
+Crimson Cowl | 1
+Symbiote Suit | Black Suit | 10
+Big Time | 1
+Spider-UK | 1
+Amazing Suit | 1
+Webbed Suit | Raimi Suit | 3
+Upgraded Suit | 1
+Spider-Armor MK IV | 1
+Spider-Training Suit | 1
+
+## ow-0010 | easy | Name an Assassin's Creed game
+notes: Released before 2026, including spin-offs and standalone expansions.
+Assassin's Creed | AC1 | 10
+Assassin's Creed II | AC2 | 14
+Assassin's Creed: Brotherhood | Brotherhood; ACB | 8
+Assassin's Creed: Revelations | Revelations | 5
+Assassin's Creed III | AC3 | 7
+Assassin's Creed IV: Black Flag | Black Flag; AC4 | 12
+Assassin's Creed Rogue | Rogue | 3
+Assassin's Creed Unity | Unity | 5
+Assassin's Creed Syndicate | Syndicate | 5
+Assassin's Creed Origins | Origins | 7
+Assassin's Creed Odyssey | Odyssey | 8
+Assassin's Creed Valhalla | Valhalla | 8
+Assassin's Creed Mirage | Mirage | 4
+Assassin's Creed Shadows | Shadows | 5
+Assassin's Creed III: Liberation | Liberation | 1
+Assassin's Creed: Bloodlines | Bloodlines | 1
+Assassin's Creed: Altaïr's Chronicles | Altair's Chronicles | 1
+Assassin's Creed II: Discovery | Discovery | 1
+Assassin's Creed Chronicles | 1
+Assassin's Creed Identity | 1
+Assassin's Creed Rebellion | 1
+Assassin's Creed Nexus VR | Nexus | 1
+Assassin's Creed: Pirates | 1
+
+## ow-0011 | medium | Name a type of collectible from an open-world game
+Riddler Trophies | Riddler Trophy | 14
+Feathers | Feather | 8
+Hidden Packages | Hidden Package | 9
+Animus Fragments | 3
+Backpacks | Backpack | 5
+Dinosaur Bones | 3
+Cigarette Cards | 4
+Dreamcatchers | Dreamcatcher | 2
+Rock Carvings | 1
+Stunt Jumps | Unique Stunt Jumps | 4
+Spaceship Parts | 4
+Letter Scraps | 2
+Pigeons | Flying Rats | 3
+Horseshoes | 2
+Oysters | 2
+Snapshots | 2
+Tags | Graffiti Tags | 3
+Peyote Plants | Peyote | 2
+Epsilon Tracts | 1
+Haiku | 2
+Fox Dens | 2
+Shinto Shrines | 1
+Hot Springs | 2
+Bamboo Strikes | 1
+Flags | 3
+Viewpoints | Synchronization Points | 2
+Signal Jammers | 1
+Korok Seeds | 9
+Treasure Maps | 3
+Chests | Treasure Chests | 3
+Under the Bridge | 1
+
+## ow-0012 | easy | Name a Far Cry game
+notes: Released before 2026, including standalone spin-offs.
+Far Cry | 8
+Far Cry 2 | 6
+Far Cry 3 | 18
+Far Cry 3: Blood Dragon | Blood Dragon | 6
+Far Cry 4 | 12
+Far Cry Primal | Primal | 6
+Far Cry 5 | 14
+Far Cry New Dawn | New Dawn | 5
+Far Cry 6 | 9
+Far Cry Instincts | Instincts | 2
+Far Cry Instincts: Evolution | 1
+Far Cry Instincts: Predator | 1
+Far Cry Vengeance | 1
+Far Cry Classic | 1
+Far Cry VR: Dive into Insanity | Far Cry VR | 1
+Far Cry Paradise Lost | 1
+
+## ow-0013 | hard | Name a character from Assassin's Creed II, Brotherhood or Revelations
+Ezio Auditore da Firenze | Ezio | 24
+Leonardo da Vinci | Leonardo | 12
+Mario Auditore | Mario | 6
+Giovanni Auditore | Giovanni | 4
+Federico Auditore | Federico | 3
+Petruccio Auditore | Petruccio | 2
+Claudia Auditore | Claudia | 3
+Maria Auditore | 2
+Niccolò Machiavelli | Machiavelli | 5
+Lorenzo de' Medici | Lorenzo | 2
+Rodrigo Borgia | 6
+Cesare Borgia | 6
+Lucrezia Borgia | 2
+Caterina Sforza | Caterina | 3
+Bartolomeo d'Alviano | Bartolomeo | 2
+La Volpe | 2
+Paola | 1
+Teodora | 1
+Antonio de Magianis | Antonio | 1
+Rosa | 1
+Uberto Alberti | 1
+Vieri de' Pazzi | Vieri | 2
+Francesco de' Pazzi | 1
+Jacopo de' Pazzi | 1
+Emilio Barbarigo | 1
+Marco Barbarigo | 1
+Silvio Barbarigo | 1
+Dante Moro | 1
+Carlo Grimaldi | 1
+Micheletto Corella | Micheletto | 1
+Juan Borgia | 1
+Sofia Sartor | Sofia | 2
+Yusuf Tazim | Yusuf | 2
+Piri Reis | 1
+Suleiman | 1
+Prince Ahmet | Ahmet | 1
+Manuel Palaiologos | 1
+Altaïr Ibn-La'Ahad | Altair | 3
+Desmond Miles | Desmond | 3
+Lucy Stillman | Lucy | 2
+Shaun Hastings | Shaun | 1
+Rebecca Crane | Rebecca | 1
+Minerva | 1
+Subject 16 | Clay Kaczmarek | 1
+
+## ow-0014 | medium | Name a Spider-Man video game
+notes: Games starring Spider-Man as the lead, released before 2026.
+Marvel's Spider-Man | Spider-Man PS4; Spider-Man 2018 | 22
+Marvel's Spider-Man: Miles Morales | Miles Morales | 12
+Marvel's Spider-Man 2 | Spider-Man 2 2023 | 12
+Spider-Man | Spider-Man 2000 | 5
+Spider-Man 2 | 6
+Ultimate Spider-Man | 5
+Spider-Man: Web of Shadows | Web of Shadows | 4
+Spider-Man: Shattered Dimensions | Shattered Dimensions | 4
+Spider-Man: Edge of Time | Edge of Time | 1
+The Amazing Spider-Man | 4
+The Amazing Spider-Man 2 | 2
+Spider-Man 3 | 3
+Spider-Man: Friend or Foe | Friend or Foe | 1
+Spider-Man and Venom: Maximum Carnage | Maximum Carnage | 2
+Spider-Man 2: Enter Electro | Enter Electro | 1
+Spider-Man: Mysterio's Menace | Mysterio's Menace | 1
+Spider-Man: Return of the Sinister Six | Return of the Sinister Six | 1
+Spider-Man: The Video Game | 1
+Venom/Spider-Man: Separation Anxiety | Separation Anxiety | 1
+Spider-Man Unlimited | 1
+Spider-Man: Battle for New York | 1
+Spider-Man and the X-Men in Arcade's Revenge | Arcade's Revenge | 1
+
+## ow-0015 | medium | Name a gadget Batman uses in the Batman Arkham games
+Batarang | Batarangs | 22
+Batclaw | 8
+Explosive Gel | 10
+Cryptographic Sequencer | 5
+Line Launcher | 6
+Remote Electrical Charge | REC | 4
+Disruptor | 3
+Freeze Blast | Freeze Grenade | 3
+Smoke Pellet | Smoke Bomb | 5
+Remote Controlled Batarang | 3
+Sonic Batarang | 2
+Grapnel Gun | Grappling Hook | 9
+Batmobile | 6
+Remote Hacking Device | 2
+Voice Synthesizer | 1
+Glue Grenade | 1
+Shock Gloves | 2
+Concussion Detonator | 1
+Detective Vision | Detective Mode | 5
+Ultra Batclaw | 1
+Reverse Batarang | 1
+Batwing | 1
+Remote Claw | 1
+Multi-Batarang | 1
+Batsuit | 2
+
+## ow-0016 | hard | Name a human character from Horizon Zero Dawn or Forbidden West
+Aloy | 26
+Rost | 12
+Sylens | 10
+Elisabet Sobeck | Elisabet | 8
+Varl | 6
+Erend | 5
+Avad | 4
+Talanah | 4
+Nil | 2
+Petra | 2
+Ted Faro | Faro | 6
+Helis | 3
+Regalla | 3
+Hekarro | 2
+Zo | 2
+Kotallo | 3
+Alva | 2
+Beta | 3
+Tilda | 3
+Erik | 1
+Seyka | 2
+Teersa | 1
+Vanasha | 1
+Olin | 2
+Dervahl | 1
+Ersa | 1
+Gerrit | 1
+
+## ow-0017 | easy | Name a playable protagonist from an Assassin's Creed game
+Ezio Auditore da Firenze | Ezio; Ezio Auditore | 24
+Altaïr Ibn-La'Ahad | Altair | 14
+Edward Kenway | Edward | 12
+Connor | Ratonhnhaké:ton; Connor Kenway | 8
+Bayek | Bayek of Siwa | 8
+Kassandra | 6
+Alexios | 4
+Eivor | 7
+Arno Dorian | Arno | 5
+Jacob Frye | Jacob | 4
+Evie Frye | Evie | 4
+Shay Cormac | Shay | 3
+Basim Ibn Ishaq | Basim | 3
+Naoe | 3
+Yasuke | 3
+Desmond Miles | Desmond | 4
+Aveline de Grandpré | Aveline | 2
+Haytham Kenway | Haytham | 2
+Adéwalé | 1
+Aya | Amunet | 1
+Shao Jun | 1
+Arbaaz Mir | 1
+Nikolai Orelov | 1
+Layla Hassan | Layla | 1
+
+## ow-0018 | medium | Name a neighborhood or location in GTA V's Los Santos and Blaine County
+Vinewood | Vinewood Hills | 14
+Del Perro | Del Perro Pier | 6
+Vespucci Beach | Vespucci | 6
+Sandy Shores | 10
+Paleto Bay | 6
+Grapeseed | 4
+Mount Chiliad | 12
+Rockford Hills | 4
+Grove Street | 10
+Davis | 2
+Strawberry | 2
+Chumash | 2
+Blaine County | 4
+Los Santos International Airport | LSIA | 3
+Fort Zancudo | 6
+Humane Labs | 2
+Maze Bank Tower | Maze Bank | 4
+Mirror Park | 2
+La Mesa | 1
+Little Seoul | 2
+Alamo Sea | 3
+Vanilla Unicorn | 2
+Pillbox Hill | 2
+Downtown Vinewood | 1
+Richman | 1
+Chamberlain Hills | 1
+Harmony | 1
+Mount Gordo | 1
+Raton Canyon | 1
+Zancudo River | 1
+North Chumash | 1
+Del Perro Beach | 1
+Galileo Observatory | 1
+Vinewood Sign | 1
+Bolingbroke Penitentiary | Bolingbroke | 2
+Elysian Island | 1
+Terminal | 1
+Cypress Flats | 1
+Banham Canyon | 1
+Tongva Hills | 1
+
+## ow-0019 | medium | Name an open-world or action-adventure game set in Japan
+Ghost of Tsushima | 26
+Ghost of Yōtei | 10
+Assassin's Creed Shadows | AC Shadows | 9
+Yakuza 0 | 6
+Yakuza: Like a Dragon | 4
+Like a Dragon: Infinite Wealth | Infinite Wealth | 2
+Yakuza | 3
+Judgment | 3
+Lost Judgment | 1
+Ghostwire: Tokyo | Ghostwire | 5
+Rise of the Ronin | 5
+Shenmue | 5
+Sekiro: Shadows Die Twice | Sekiro | 5
+Nioh | 2
+Okami | 3
+Tokyo Jungle | 1
+Like a Dragon: Ishin! | Ishin | 1
+Onimusha | 1
+Way of the Samurai | 1
+Tenchu | 1
+
+## ow-0020 | hard | Name a character from Grand Theft Auto: Vice City
+Tommy Vercetti | Tommy | 24
+Lance Vance | Lance | 12
+Ken Rosenberg | Rosenberg | 8
+Sonny Forelli | Sonny | 8
+Ricardo Diaz | Diaz | 7
+Kent Paul | 4
+Avery Carrington | Avery | 4
+Phil Cassidy | Phil | 3
+Mercedes Cortez | Mercedes | 3
+Umberto Robina | Umberto | 3
+Auntie Poulet | 2
+Love Fist | 2
+Colonel Cortez | Juan Garcia Cortez | 3
+Candy Suxxx | 2
+Steve Scott | 1
+Earnest Kelly | 1
+Mitch Baker | 1
+Leo Teal | 1
+Alex Shrub | 1
+BJ Smith | 1
+Cam Jones | 1
+Hilary King | 1
+Gonzalez | 1
+Lazlow | 1
+
+## ow-0021 | easy | Name a fictional city where an open-world game is set
+Los Santos | 22
+Liberty City | 14
+Vice City | 14
+San Fierro | 4
+Las Venturas | 4
+Gotham City | Gotham; Arkham City | 8
+Night City | 9
+Stilwater | 3
+Steelport | 3
+Santo Ileso | 1
+Empire Bay | 2
+Lost Heaven | 2
+New Bordeaux | 2
+Empire City | 2
+New Marais | 1
+Pacific City | 1
+Harran | 3
+Sunset City | 1
+Bullworth | 2
+Saint Denis | 3
+Blackwater | 1
+Kamurocho | 3
+Paradise City | 2
+Meridian | 1
+
+## ow-0022 | hard | Name a character from the original Red Dead Redemption (2010)
+John Marston | John | 26
+Bonnie MacFarlane | Bonnie | 10
+Dutch van der Linde | Dutch | 10
+Bill Williamson | Bill | 8
+Javier Escuella | Javier | 7
+Edgar Ross | Ross | 7
+Abigail Marston | Abigail | 6
+Jack Marston | Jack | 6
+Uncle | 3
+Marshal Leigh Johnson | Leigh Johnson | 3
+Drew MacFarlane | 1
+Seth Briars | Seth | 3
+Nigel West Dickens | West Dickens | 4
+Irish | 2
+Landon Ricketts | Ricketts | 3
+Archer Fordham | 1
+Abraham Reyes | Reyes | 3
+Agustín Allende | Allende | 2
+Captain Espinoza | Espinoza | 1
+Vincente de Santa | De Santa | 1
+Luisa Fortuna | Luisa | 1
+Harold MacDougal | Professor MacDougal | 1
+Nastas | 1
+Jonah | 1
+Eli | 1
+
+## ow-0023 | medium | Name an open-world game set after an apocalypse
+Fallout 4 | 8
+Fallout 3 | 4
+Fallout: New Vegas | New Vegas | 4
+Horizon Zero Dawn | 10
+Mad Max | 8
+Days Gone | 9
+Death Stranding | 7
+Rage | 2
+Rage 2 | 2
+Far Cry New Dawn | New Dawn | 4
+Dying Light | 4
+State of Decay | 3
+DayZ | 3
+S.T.A.L.K.E.R.: Shadow of Chernobyl | Stalker | 4
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 5
+Nier: Automata | 3
+Atomfall | 2
+Biomutant | 1
+Generation Zero | 1
+7 Days to Die | 2
+Sunset Overdrive | 1
+Metro Exodus | 2
+
+## ow-0024 | medium | Name a real landmark you can climb in an Assassin's Creed game
+Notre-Dame de Paris | Notre-Dame | 18
+Big Ben | Westminster Palace | 10
+Colosseum | 10
+Pantheon | 4
+Florence Cathedral | Duomo; Santa Maria del Fiore | 8
+Hagia Sophia | 6
+Great Pyramid of Giza | Great Pyramid; Pyramids | 10
+Sphinx | Great Sphinx | 3
+Parthenon | Acropolis | 6
+Lighthouse of Alexandria | 3
+St Paul's Cathedral | 3
+Westminster Abbey | 2
+Tower of London | 2
+Buckingham Palace | 2
+St Mark's Campanile | 2
+Castel Sant'Angelo | 1
+Sainte-Chapelle | 1
+Galata Tower | 2
+Old North Church | 1
+Trinity Church | 1
+Giotto's Campanile | 1
+Statue of Zeus at Olympia | Statue of Zeus | 1
+Dome of the Rock | 1
+Palazzo Vecchio | 1
+Rialto Bridge | 1
+Tower Bridge | 1
+
+## ow-0025 | easy | Name a Spider-Man villain who appears in a Spider-Man video game
+Venom | 18
+Green Goblin | Norman Osborn | 12
+Doctor Octopus | Doc Ock; Otto Octavius | 14
+Kraven the Hunter | Kraven | 9
+Carnage | 6
+Mysterio | 6
+Electro | 6
+Vulture | 6
+Rhino | 7
+Scorpion | 5
+Sandman | 5
+Lizard | Curt Connors | 6
+Shocker | 4
+Mister Negative | Mr. Negative; Martin Li | 6
+Kingpin | Wilson Fisk | 5
+Black Cat | 3
+Tombstone | 2
+Taskmaster | 2
+Hobgoblin | 2
+Silver Sable | 1
+Hammerhead | 2
+Tinkerer | 1
+Prowler | 1
+Screwball | 1
+Chameleon | 1
+Jackal | 1
+Morbius | 1
+Beetle | 1
+Shriek | 1
+
+## ow-0026 | hard | Name a horse breed in Red Dead Redemption 2
+Arabian | Arabian Horse | 22
+Thoroughbred | 6
+Mustang | 8
+Morgan | 4
+Tennessee Walker | 6
+American Paint | 4
+Appaloosa | 5
+Kentucky Saddler | 4
+Missouri Fox Trotter | Fox Trotter | 6
+Shire | 3
+Belgian Draft | Belgian | 3
+Suffolk Punch | 2
+Dutch Warmblood | 2
+Hungarian Half-bred | 2
+Nokota | 2
+Turkoman | 4
+Andalusian | 3
+Ardennes | 2
+American Standardbred | Standardbred | 2
+Criollo | 1
+Kladruber | 1
+Breton | 1
+Gypsy Cob | 1
+Norfolk Roadster | 1
+
+## ow-0027 | easy | Name a protagonist from any Grand Theft Auto game
+notes: Story protagonists, including the officially revealed GTA VI leads.
+Carl Johnson | CJ | 22
+Tommy Vercetti | Tommy | 16
+Niko Bellic | Niko | 14
+Michael De Santa | Michael | 10
+Franklin Clinton | Franklin | 10
+Trevor Philips | Trevor | 10
+Claude | 5
+Victor Vance | Vic Vance | 2
+Toni Cipriani | Toni | 2
+Huang Lee | 2
+Johnny Klebitz | Johnny | 2
+Luis Lopez | Luis | 2
+Claude Speed | 1
+Mike | 1
+Lucia Caminos | Lucia | 3
+Jason Duval | Jason | 2
+
+## ow-0028 | medium | Name a weapon from Red Dead Redemption 2
+Cattleman Revolver | Cattleman | 10
+Schofield Revolver | Schofield | 8
+Double-Action Revolver | 3
+LeMat Revolver | LeMat | 4
+Volcanic Pistol | 2
+Mauser Pistol | Mauser | 3
+Semi-Automatic Pistol | 1
+M1899 Pistol | 1
+Springfield Rifle | 4
+Bolt Action Rifle | 4
+Rolling Block Rifle | 3
+Carcano Rifle | 3
+Lancaster Repeater | Lancaster | 4
+Litchfield Repeater | Litchfield | 3
+Evans Repeater | 2
+Carbine Repeater | 3
+Double-Barreled Shotgun | 4
+Pump-Action Shotgun | 4
+Repeating Shotgun | 2
+Semi-Auto Shotgun | 2
+Sawed-Off Shotgun | 3
+Varmint Rifle | 3
+Bow | Improved Bow | 8
+Throwing Knives | 2
+Tomahawk | 2
+Dynamite | 4
+Fire Bottle | Molotov | 3
+Lasso | 6
+Machete | 2
+Hunting Knife | Knife | 4
+Hatchet | 2
+Cleaver | 1
+Gatling Gun | 2
+
+## ow-0029 | hard | Name a story mission from Grand Theft Auto: San Andreas
+Big Smoke | 6
+Ryder | 5
+Tagging Up Turf | 6
+Cleaning the Hood | 3
+Drive-Thru | 4
+Nines and AKs | 3
+Drive-By | 3
+Sweet's Girl | 3
+Cesar Vialpando | 2
+Wrong Side of the Tracks | 12
+Just Business | 3
+Home Invasion | 3
+Catalyst | 1
+Robbing Uncle Sam | 2
+OG Loc | 2
+Running Dog | 1
+Life's a Beach | 2
+Madd Dogg's Rhymes | 2
+Management Issues | 1
+House Party | 3
+Reuniting the Families | 2
+The Green Sabre | 4
+Badlands | 1
+Supply Lines... | 6
+Black Project | 3
+Green Goo | 2
+Breaking the Bank at Caligula's | 3
+End of the Line | 5
+Riot | 2
+Los Desperados | 1
+Freefall | 2
+Saint Mark's Bistro | 2
+A Home in the Hills | 2
+Vertical Bird | 3
+Wu Zi Mu | 1
+Farewell, My Love | 1
+Are You Going to San Fierro? | 1
+Mountain Cloud Boys | 1
+Ran Fa Li | 1
+Amphibious Assault | 2
+The Da Nang Thang | 1
+Pier 69 | 2
+Toreno's Last Flight | 1
+Yay Ka-Boom-Boom | 1
+Ice Cold Killa | 1
+Interdiction | 1
+Learning to Fly | 2
+Jizzy | 1
+T-Bone Mendez | 1
+Mike Toreno | 1
+Outrider | 1
+Snail Trail | 1
+Tanker Commander | 1
+Body Harvest | 1
+Puncture Wounds | 1
+King in Exile | 1
+Small Town Bank | 1
+Local Liquor Store | 1
+Against All Odds | 1
+Wear Flowers in Your Hair | 1
+Monster | 1
+Highjack | 1
+Air Raid | 1
+Don Peyote | 1
+Fish in a Barrel | 1
+Zeroing In | 1
+
+## ow-0030 | medium | Name a character from Grand Theft Auto: San Andreas
+Carl Johnson | CJ | 20
+Big Smoke | Melvin Harris | 16
+Ryder | Lance Wilson | 12
+Sweet Johnson | Sweet | 12
+Officer Tenpenny | Frank Tenpenny; Tenpenny | 10
+Kendl Johnson | Kendl | 4
+Officer Pulaski | Eddie Pulaski; Pulaski | 4
+Officer Hernandez | Jimmy Hernandez | 2
+Cesar Vialpando | Cesar | 5
+Catalina | 4
+The Truth | 4
+Wu Zi Mu | Woozie | 4
+Mike Toreno | Toreno | 4
+Madd Dogg | 3
+OG Loc | Jeffrey Cross | 4
+Zero | 3
+Jizzy B | Jizzy | 1
+T-Bone Mendez | T-Bone | 1
+Ken Rosenberg | Rosenberg | 2
+Kent Paul | 1
+Maccer | 1
+Big Bear | 2
+Emmet | 2
+B Dup | 1
+Denise Robinson | Denise | 2
+Millie Perkins | Millie | 1
+Barbara Schternvart | 1
+Helena Wankstein | Helena | 1
+Michelle Cannes | Michelle | 1
+Katie Zhan | 1
+Salvatore Leone | 2
+Claude | 1
+Ran Fa Li | 1
+Jethro | 1
+Dwaine | 1
+
+## ow-0031 | easy | Name a vehicle you can drive or fly in a Grand Theft Auto game
+Infernus | 10
+Banshee | 6
+Cheetah | 5
+Hydra | 9
+Rhino | Tank | 12
+Sanchez | 5
+Faggio | 4
+Pegassi Zentorno | Zentorno | 3
+Truffade Adder | Adder | 3
+Buzzard | 3
+Oppressor | Oppressor Mk II | 4
+Comet | 2
+Turismo | 3
+Sabre | 1
+Bullet | 2
+Hotring Racer | 1
+Stinger | 1
+PCJ-600 | 2
+NRG-500 | 2
+Freeway | 1
+BMX | 3
+Kuruma | 2
+Insurgent | 1
+Blista | 1
+Esperanto | 1
+Admiral | 1
+Stallion | 1
+Voodoo | 1
+Hunter | 3
+P-996 Lazer | Lazer | 3
+Dodo | 3
+Squalo | 1
+Speeder | 1
+Jetmax | 1
+Caddy | Golf Cart | 1
+Mr. Whoopee | Ice Cream Truck | 2
+Pizza Boy | 1
+Securicar | 1
+Ambulance | 2
+Fire Truck | 2
+Taxi | Cab | 4
+Bus | 1
+Monster Truck | Monster | 2
+Jetpack | 3
+Combine Harvester | 2
+Bandito | 1
+Sparrow | 1
+Maverick | 2
+Shamal | 1
+Skimmer | 1
+Rustler | 1
+Stunt Plane | 1
+
+## ow-0032 | medium | Name a game in the Yakuza / Like a Dragon series
+notes: Released before 2026, including remakes and spin-offs.
+Yakuza 0 | 20
+Yakuza | Yakuza 1 | 6
+Yakuza Kiwami | Kiwami | 8
+Yakuza 2 | 3
+Yakuza Kiwami 2 | Kiwami 2 | 5
+Yakuza 3 | 4
+Yakuza 4 | 3
+Yakuza 5 | 3
+Yakuza 6: The Song of Life | Yakuza 6 | 4
+Yakuza: Like a Dragon | Like a Dragon; Yakuza 7 | 10
+Like a Dragon: Infinite Wealth | Infinite Wealth; Yakuza 8 | 8
+Like a Dragon Gaiden: The Man Who Erased His Name | Like a Dragon Gaiden; Gaiden | 4
+Like a Dragon: Pirate Yakuza in Hawaii | Pirate Yakuza | 4
+Like a Dragon: Ishin! | Ishin | 3
+Yakuza: Dead Souls | Dead Souls | 2
+Ryu ga Gotoku Kenzan! | Kenzan | 1
+Judgment | 4
+Lost Judgment | 2
+Yakuza: Kurohyō | Kurohyo | 1
+
+## ow-0033 | easy | Name a character from Grand Theft Auto V's story mode
+Michael De Santa | Michael | 18
+Franklin Clinton | Franklin | 18
+Trevor Philips | Trevor | 18
+Lamar Davis | Lamar | 12
+Lester Crest | Lester | 8
+Chop | 5
+Jimmy De Santa | Jimmy | 5
+Amanda De Santa | Amanda | 3
+Tracey De Santa | Tracey | 3
+Dave Norton | 2
+Steve Haines | 2
+Devin Weston | 2
+Wei Cheng | 1
+Stretch | Harold Joseph | 2
+Ron Jakowski | Ron | 2
+Wade Hebert | Wade | 2
+Floyd Hebert | Floyd | 1
+Martin Madrazo | Madrazo | 2
+Patricia Madrazo | 1
+Simeon Yetarian | Simeon | 2
+Tonya Wiggins | Tonya | 1
+Isiah Friedlander | Dr. Friedlander | 1
+Solomon Richards | 1
+Brad Snider | Brad | 1
+Maude Eccles | 1
+Denise Clinton | Aunt Denise | 1
+Lazlow | Lazlow Jones | 1
+Cris Formage | 1
+Tao Cheng | 1
+Mary-Ann Quinn | 1
+Barry | 1
+Josh Bernstein | 1
+Packie McReary | 1
+
+## ow-0034 | medium | Name a spell you can cast in Hogwarts Legacy
+Accio | 10
+Alohomora | 8
+Avada Kedavra | 10
+Bombarda | 3
+Confringo | 4
+Crucio | 5
+Depulso | 3
+Descendo | 3
+Diffindo | 3
+Disillusionment | 3
+Expelliarmus | 10
+Flipendo | 3
+Glacius | 3
+Imperio | 4
+Incendio | 6
+Levioso | 4
+Lumos | 7
+Oppugno | 2
+Petrificus Totalus | 4
+Protego | 6
+Reparo | 4
+Revelio | 6
+Stupefy | 6
+Transformation | 1
+Wingardium Leviosa | 7
+Arresto Momentum | 3
+Conjuration | 1
+Evanesco | 1
+Altering Spell | 1
+
+## ow-0035 | hard | Name a character from the Yakuza / Like a Dragon series
+Kazuma Kiryu | Kiryu | 26
+Goro Majima | Majima | 18
+Ichiban Kasuga | Ichiban; Kasuga | 12
+Akira Nishikiyama | Nishiki; Nishikiyama | 6
+Haruka Sawamura | Haruka | 6
+Makoto Date | Date | 2
+Shun Akiyama | Akiyama | 3
+Taiga Saejima | Saejima | 3
+Masayoshi Tanimura | Tanimura | 1
+Daigo Dojima | Daigo | 3
+Osamu Kashiwagi | Kashiwagi | 1
+Shintaro Kazama | Kazama | 2
+Masaru Sera | Sera | 1
+Ryuji Goda | 4
+Yoshitaka Mine | Mine | 2
+Daisaku Kuze | Kuze | 2
+Lau Ka Long | 1
+Futoshi Shimano | Shimano | 2
+Joji Kazama | 1
+Koichi Adachi | Adachi | 2
+Yu Nanba | Nanba | 2
+Saeko Mukoda | Saeko | 1
+Zhao Tianyou | Zhao | 1
+Han Joon-gi | 1
+Masumi Arakawa | Arakawa | 2
+Makoto Makimura | Makoto | 2
+Takayuki Yagami | Yagami | 3
+Masaharu Kaito | Kaito | 1
+Sotaro Komaki | Komaki | 1
+Jo Sawashiro | Sawashiro | 1
+Eric Tomizawa | 1
+
+## ow-0036 | medium | Name an animal you can encounter in a Far Cry game
+Tiger | 14
+Bear | 12
+Honey Badger | 8
+Eagle | 6
+Elephant | 8
+Rhino | Rhinoceros | 4
+Wolf | 6
+Cassowary | 4
+Komodo Dragon | 4
+Shark | 5
+Crocodile | 5
+Cougar | 3
+Leopard | 4
+Snow Leopard | 2
+Dhole | 2
+Boar | 3
+Deer | 3
+Buffalo | Water Buffalo | 2
+Goat | Mountain Goat | 2
+Yak | 2
+Moose | 2
+Bison | 2
+Skunk | 1
+Turkey | 1
+Pig | 1
+Elk | 1
+Mammoth | 4
+Sabretooth Tiger | Sabertooth | 4
+Cave Bear | 2
+Woolly Rhino | 1
+Wolverine | 1
+Owl | 1
+Badger | 1
+Tapir | 1
+Zebra | 1
+Gazelle | 1
+Dog | 3
+Chicken | 1
+Rooster | Chicharrón | 1
+
+## ow-0037 | easy | Name an open-world or action-adventure game with a female lead
+Horizon Zero Dawn | 16
+Horizon Forbidden West | 8
+Tomb Raider | 10
+Rise of the Tomb Raider | 4
+Shadow of the Tomb Raider | 4
+Assassin's Creed Syndicate | Syndicate | 2
+Assassin's Creed III: Liberation | Liberation | 2
+Assassin's Creed Odyssey | Odyssey | 4
+Assassin's Creed Shadows | 3
+Ghost of Yōtei | 6
+Star Wars Outlaws | 5
+Mirror's Edge Catalyst | 2
+Gravity Rush | 3
+Gravity Rush 2 | 1
+Infamous First Light | First Light | 2
+Tchia | 1
+Beyond Good & Evil | 2
+
+## ow-0038 | medium | Name an open-world game set in space or on another planet
+No Man's Sky | 20
+Starfield | 16
+Outer Wilds | 6
+Elite Dangerous | 5
+Star Citizen | 5
+Star Wars Outlaws | 4
+Avatar: Frontiers of Pandora | 3
+Subnautica | 5
+Subnautica: Below Zero | 1
+Halo Infinite | 3
+Red Faction: Guerrilla | 2
+Astroneer | 2
+The Planet Crafter | 1
+Space Engineers | 1
+Empyrion: Galactic Survival | Empyrion | 1
+X4: Foundations | X4 | 1
+Freelancer | 1
+Everspace 2 | 1
+Starbound | 1
+Mass Effect: Andromeda | 2
+The Outer Worlds | 2
+Spore | 1
+Journey to the Savage Planet | 1
+
+## ow-0039 | hard | Name a Templar or main antagonist from an Assassin's Creed game
+Rodrigo Borgia | Pope Alexander VI | 12
+Cesare Borgia | 10
+Haytham Kenway | Haytham | 10
+Al Mualim | 8
+Robert de Sablé | 4
+Warren Vidic | Vidic | 5
+Charles Lee | 4
+Laureano de Torres | Torres | 2
+Julien du Casse | 1
+François-Thomas Germain | Germain | 3
+Crawford Starrick | Starrick | 3
+Juno | 4
+Deimos | 5
+Flavius Metellus | Flavius | 2
+Lucius Septimius | 1
+The Order of the Ancients | 2
+Fulke | 1
+King Alfred | Alfred the Great | 2
+Ali ibn Muhammad | 1
+Ahmet | Prince Ahmet | 1
+Manuel Palaiologos | 1
+Shay Cormac | 2
+Daniel Cross | 1
+Alan Rikkin | 1
+Otso Berg | 1
+Lucy Stillman | 2
+Uberto Alberti | 1
+Francesco de' Pazzi | 1
+Jacopo de' Pazzi | 1
+
+## ow-0040 | medium | Name a Prince of Persia game
+notes: Released before 2026.
+Prince of Persia | 14
+Prince of Persia: The Sands of Time | Sands of Time | 22
+Prince of Persia: Warrior Within | Warrior Within | 12
+Prince of Persia: The Two Thrones | The Two Thrones | 9
+Prince of Persia: The Forgotten Sands | The Forgotten Sands | 5
+Prince of Persia: The Lost Crown | The Lost Crown | 9
+Prince of Persia 2: The Shadow and the Flame | The Shadow and the Flame | 3
+Prince of Persia 3D | 2
+Prince of Persia: The Fallen King | The Fallen King | 1
+Battles of Prince of Persia | 1
+Prince of Persia Classic | 1
+The Rogue Prince of Persia | 3
+Prince of Persia: Escape | 1
+Prince of Persia: Revelations | Revelations | 1
+Prince of Persia: Rival Swords | Rival Swords | 1
+
+## ow-0041 | easy | Name an animal you can find in Red Dead Redemption 2
+Horse | Horses | 14
+Bear | Grizzly Bear; Black Bear | 12
+Wolf | Wolves | 10
+Deer | Buck | 9
+Cougar | Mountain Lion | 6
+Alligator | Gator | 6
+Elk | 4
+Moose | 3
+Bison | Buffalo | 4
+Pronghorn | 2
+Panther | 3
+Boar | Wild Boar | 3
+Fox | 3
+Coyote | 3
+Rabbit | 3
+Beaver | 2
+Raccoon | 2
+Skunk | 2
+Opossum | Possum | 1
+Rattlesnake | Snake | 3
+Eagle | 3
+Hawk | 2
+Owl | 2
+Turkey | 2
+Duck | 2
+Goose | 1
+Heron | 1
+Pelican | 1
+Crow | 1
+Vulture | 2
+Bighorn Sheep | Ram | 2
+Cow | Cattle | 2
+Dog | Dogs | 2
+Cat | 1
+Chicken | 1
+Pig | 1
+Sheep | 1
+Goat | 1
+Donkey | 1
+Mule | 1
+Armadillo | 1
+Badger | 1
+Muskrat | 1
+Squirrel | 1
+Bat | 1
+Fish | Bass; Trout | 2
+Toad | Frog | 1
+Turtle | 1
+Iguana | 1
+Gila Monster | 1
+Javelina | 1
+Parakeet | Carolina Parakeet | 1
+Egret | 1
+Spoonbill | 1
+Condor | 1
+Seagull | 1
+Pigeon | 1
+Cardinal | 1
+Loon | 1
+Oriole | 1
+
+## ow-0042 | medium | Name an action-adventure game by a Japanese studio that is not set in Japan
+Metal Gear Solid V: The Phantom Pain | Metal Gear Solid V; MGSV | 14
+Death Stranding | 12
+Dead Rising | 5
+Gravity Rush | 4
+Shadow of the Colossus | 8
+Sonic Frontiers | 4
+Monster Hunter Wilds | 4
+Dragon Quest Builders 2 | 1
+Devil May Cry | 3
+Ico | 2
+The Last Guardian | 2
+Bayonetta | 2
+Ninja Gaiden | 2
+Dragon's Dogma | 2
+Final Fantasy XV | FFXV | 3
+Nier: Automata | 2
+Metal Gear Solid 3: Snake Eater | Snake Eater; MGS3 | 3
+Vanquish | 1
+Astral Chain | 1
+
+## ow-0043 | hard | Name a character from the Mafia series
+notes: Mafia, Mafia II, Mafia III and Mafia: The Old Country (and their remakes).
+Tommy Angelo | Tommy | 16
+Vito Scaletta | Vito | 16
+Joe Barbaro | Joe | 12
+Lincoln Clay | Lincoln | 12
+Paulie Lombardo | Paulie | 6
+Sam Trapani | Sam | 5
+Don Ennio Salieri | Salieri | 6
+Don Morello | Morello | 3
+Henry Tomasino | Henry | 3
+Leo Galante | Leo | 3
+Eddie Scarpa | Eddie | 1
+Sal Marcano | Marcano | 4
+Giorgi Marcano | 1
+John Donovan | Donovan | 3
+Cassandra | 2
+Thomas Burke | Burke | 2
+Frank Colletti | Frank | 1
+Carlo Falcone | Falcone | 1
+Derek Pullman | 1
+Enzo Favara | Enzo | 3
+Don Torrisi | 1
+Francesca Scaletta | Francesca | 1
+Lucas Bertone | 1
+Ralph | 1
+
+## ow-0044 | easy | Name an open-world survival game
+Minecraft | 16
+Rust | 8
+Ark: Survival Evolved | Ark | 10
+DayZ | 7
+Valheim | 8
+The Forest | 6
+Sons of the Forest | 5
+Subnautica | 8
+Raft | 4
+Grounded | 4
+Palworld | 6
+Enshrouded | 3
+Conan Exiles | 3
+7 Days to Die | 3
+Project Zomboid | 3
+The Long Dark | 3
+Green Hell | 2
+Stranded Deep | 1
+Astroneer | 2
+No Man's Sky | 3
+Once Human | 1
+Icarus | 1
+V Rising | 1
+Nightingale | 1
+Smalland | 1
+Medieval Dynasty | 1
+Don't Starve | 2
+Terraria | 2
+State of Decay | 2
+Dune: Awakening | 1
+Subnautica: Below Zero | 1
+The Planet Crafter | 1
+Scum | 1
+Unturned | 1
+
+## ow-0045 | medium | Name a LEGO game with an open world or free-roam hub
+notes: LEGO games where you freely roam an open world or large hub, released before 2026.
+Lego City Undercover | 16
+Lego Marvel Super Heroes | 12
+Lego Marvel Super Heroes 2 | 5
+Lego Star Wars: The Skywalker Saga | Skywalker Saga | 14
+Lego Batman 2: DC Super Heroes | Lego Batman 2 | 6
+Lego Batman 3: Beyond Gotham | Lego Batman 3 | 2
+Lego DC Super-Villains | 4
+Lego Marvel's Avengers | 3
+Lego Jurassic World | 4
+Lego Fortnite | 6
+Lego Worlds | 4
+Lego Island | 4
+Lego Island 2: The Brickster's Revenge | Lego Island 2 | 1
+Lego The Incredibles | 1
+Lego City Undercover: The Chase Begins | The Chase Begins | 1
+Lego The Lord of the Rings | 3
+Lego The Hobbit | 1
+
+## ow-0046 | medium | Name an action-adventure game where you play as a samurai or ninja
+Ghost of Tsushima | 24
+Sekiro: Shadows Die Twice | Sekiro | 14
+Assassin's Creed Shadows | AC Shadows | 6
+Rise of the Ronin | 5
+Nioh | 5
+Nioh 2 | 2
+Ninja Gaiden | 8
+Tenchu: Stealth Assassins | Tenchu | 4
+Shinobi | 3
+Way of the Samurai | 2
+Onimusha: Warlords | Onimusha | 3
+Trek to Yomi | 2
+Mark of the Ninja | 2
+Aragami | 1
+Ghostrunner | 1
+Muramasa: The Demon Blade | Muramasa | 1
+Otogi: Myth of Demons | 1
+Red Ninja: End of Honor | Red Ninja | 1
+Samurai Warriors | 2
+Afro Samurai | 1
+The Last Ninja | 1
+Strider | 1
+Katana Zero | 1
+Ninja Five-O | 1
+Kunoichi | 1
+
+## ow-0047 | hard | Name a location from a Batman Arkham game
+Arkham Asylum | Arkham Island | 18
+Arkham City | 12
+Gotham City | Gotham | 10
+Blackgate Prison | Blackgate | 5
+Ace Chemicals | 6
+Wayne Tower | 2
+Panessa Studios | 2
+Stagg Airships | 2
+Wonder City | 2
+Amusement Mile | 2
+Park Row | Crime Alley | 3
+Industrial District | 1
+Bleake Island | 2
+Miagani Island | 1
+Founders' Island | 1
+Monarch Theatre | 2
+Intensive Treatment | 1
+Botanical Gardens | 1
+Penitentiary | 1
+Batcave | 6
+Clock Tower | 2
+GCPD | GCPD Building | 3
+Lacey Towers | 1
+Steel Mill | 2
+Wonder Tower | 2
+Gotham City Museum | 1
+Iceberg Lounge | 3
+Arkham Mansion | 1
+Solomon Wayne Courthouse | 1
+
+## ow-0048 | medium | Name an Indiana Jones video game
+notes: Released before 2026.
+Indiana Jones and the Great Circle | The Great Circle | 22
+Lego Indiana Jones: The Original Adventures | Lego Indiana Jones | 14
+Lego Indiana Jones 2: The Adventure Continues | Lego Indiana Jones 2 | 4
+Indiana Jones and the Fate of Atlantis | Fate of Atlantis | 8
+Indiana Jones and the Last Crusade | The Last Crusade | 5
+Indiana Jones and the Temple of Doom | Temple of Doom | 4
+Raiders of the Lost Ark | 3
+Indiana Jones and the Infernal Machine | Infernal Machine | 5
+Indiana Jones and the Emperor's Tomb | Emperor's Tomb | 5
+Indiana Jones and the Staff of Kings | Staff of Kings | 3
+Indiana Jones' Greatest Adventures | Greatest Adventures | 2
+Indiana Jones and His Desktop Adventures | Desktop Adventures | 1
+Indiana Jones in the Lost Kingdom | 1
+Indiana Jones Adventure World | 1
+Indiana Jones in Revenge of the Ancients | Revenge of the Ancients | 1
+
+## ow-0049 | easy | Name an open-world game based on a film, TV or anime franchise
+Hogwarts Legacy | 22
+Middle-earth: Shadow of Mordor | Shadow of Mordor | 10
+Middle-earth: Shadow of War | Shadow of War | 6
+Mad Max | 8
+Star Wars Outlaws | 7
+Avatar: Frontiers of Pandora | 5
+The Godfather | 4
+The Godfather II | 1
+Scarface: The World Is Yours | Scarface | 4
+The Simpsons: Hit & Run | 6
+Lego Star Wars: The Skywalker Saga | Skywalker Saga | 4
+Dragon Ball Z: Kakarot | Kakarot | 5
+Indiana Jones and the Great Circle | The Great Circle | 3
+Star Wars Jedi: Survivor | Jedi Survivor | 3
+Spider-Man 2 | 3
+The Incredible Hulk | 1
+Superman Returns | 1
+Cars | 2
+One Piece: World Seeker | World Seeker | 2
+Terminator: Resistance | 1
+The Amazing Spider-Man | 2
+
+## ow-0050 | medium | Name an open-world game set mostly at sea or underwater
+Assassin's Creed IV: Black Flag | Black Flag | 22
+Subnautica | 16
+Sea of Thieves | 14
+Skull and Bones | 6
+Subnautica: Below Zero | Below Zero | 3
+Raft | 5
+Assassin's Creed Rogue | Rogue | 3
+Like a Dragon: Pirate Yakuza in Hawaii | Pirate Yakuza | 2
+Sid Meier's Pirates! | Pirates! | 3
+Atlas | 1
+Windward | 1
+Sunless Sea | 2
+Dredge | 4
+Maneater | 3
+Abzu | 2
+Beyond Blue | 1
+Stranded Deep | 1
+Endless Ocean | 2
+The Legend of Zelda: The Wind Waker | Wind Waker | 3
+Sea Dogs | 1
+Abandon Ship | 1
+
+
+## ow-0051 | medium | Name a town or location in GTA San Andreas
+Grove Street | Ganton | 18
+Los Santos | 10
+San Fierro | 8
+Las Venturas | 8
+Mount Chiliad | 10
+Area 69 | 8
+Red County | 2
+Flint County | 1
+Bone County | 2
+Tierra Robada | 1
+Whetstone | 1
+Angel Pine | 3
+Palomino Creek | 2
+Montgomery | 2
+Dillimore | 2
+Blueberry | 2
+Fort Carson | 2
+Las Payasadas | 1
+El Quebrados | 1
+Las Barrancas | 1
+Verdant Meadows | 2
+Sherman Dam | 2
+Bayside | 1
+Doherty | 2
+Chinatown | 1
+Easter Basin | 1
+Caligula's Palace | 2
+Four Dragons Casino | 2
+The Strip | 1
+Glen Park | 1
+Jefferson | 1
+East Los Santos | 1
+Vinewood | 3
+Santa Maria Beach | 2
+Verona Beach | 1
+Rodeo | 1
+Willowfield | 1
+El Corona | 1
+Unity Station | 1
+Idlewood | 2
+Big Smoke's Crack Palace | Crack Palace | 2
+Madd Dogg's Mansion | 1
+Pershing Square | 1
+Ocean Docks | 1
+Los Santos International | 1
+
+## ow-0052 | easy | Name a hero or ally of Spider-Man in Insomniac's Spider-Man games
+Peter Parker | Peter | 18
+Miles Morales | Miles | 18
+Mary Jane Watson | Mary Jane; MJ | 14
+Aunt May | May Parker | 10
+Harry Osborn | Harry | 6
+Yuri Watanabe | Yuri | 4
+Jefferson Davis | 3
+Rio Morales | Rio | 3
+Ganke Lee | Ganke | 3
+Phin Mason | Phin | 3
+Hailey Cooper | Hailey | 2
+J. Jonah Jameson | Jameson; JJJ | 5
+Otto Octavius | 3
+Uncle Aaron | Aaron Davis | 2
+Silver Sable | 1
+Black Cat | Felicia Hardy | 3
+Howard | 1
+Danika Hart | 1
+Wraith | 2
+Dr. Connors | Curt Connors | 2
+
+## ow-0053 | hard | Name a character from the Watch Dogs series
+Aiden Pearce | Aiden | 24
+Marcus Holloway | Marcus | 16
+Wrench | 10
+Jordi Chin | Jordi | 6
+Clara Lille | Clara | 5
+T-Bone | Raymond Kenney | 6
+Damien Brenks | Damien | 4
+Dermot Quinn | Lucky Quinn | 3
+Delford Wade | Iraq | 2
+Nicky Pearce | Nicky | 2
+Defalt | 2
+Maurice Vega | Maurice | 1
+Sitara Dhawan | Sitara | 4
+Josh Sauchak | Josh | 4
+Horatio Carlin | Horatio | 2
+Dušan Nemec | 2
+Lenni | 1
+Bagley | 6
+Sabine Brandt | Sabine | 2
+Mary Kelley | 1
+Nigel Cass | 1
+Skye Larsen | 1
+Emma Child | 1
+
+## ow-0054 | medium | Name a weapon or tool used in an Assassin's Creed game
+Hidden Blade | 30
+Phantom Blade | 4
+Rope Dart | 4
+Smoke Bomb | 6
+Throwing Knives | 6
+Crossbow | 3
+Pistol | Hidden Gun | 3
+Blowpipe | 2
+Sleep Darts | 3
+Berserk Darts | 4
+Poison Blade | 2
+Hookblade | 3
+Rope Launcher | 4
+Cane Sword | 2
+Kukri | 2
+Brass Knuckles | 1
+Spear of Leonidas | Broken Spear | 4
+Kusarigama | 2
+Bow | 5
+Tomahawk | 3
+Shuriken | 2
+Kunai | 1
+Katana | 2
+Tanto | 1
+Apple of Eden | 4
+Swivel Gun | 1
+Firecrackers | 1
+Mortar | 1
+Spear | 1
+Shield | 1
+Flail | 1
+Dane Axe | 1
+Bomb | Bombs | 1
+
+## ow-0055 | easy | Name an ally of Batman in the Batman Arkham games
+Robin | Tim Drake | 16
+Alfred Pennyworth | Alfred | 14
+Nightwing | Dick Grayson | 10
+Catwoman | Selina Kyle | 12
+Commissioner Gordon | James Gordon; Gordon | 12
+Oracle | Barbara Gordon | 8
+Batgirl | 3
+Lucius Fox | Lucius | 6
+Azrael | 3
+Aaron Cash | Cash | 3
+Vicki Vale | 1
+Jack Ryder | 1
+Harvey Bullock | Bullock | 1
+Spoiler | Stephanie Brown | 1
+Red Hood | Jason Todd | 3
+
+## ow-0056 | medium | Name a modern-day or Isu character from Assassin's Creed
+Desmond Miles | Desmond | 26
+Lucy Stillman | Lucy | 10
+Shaun Hastings | Shaun | 9
+Rebecca Crane | Rebecca | 8
+William Miles | 4
+Layla Hassan | Layla | 7
+Warren Vidic | Vidic | 6
+Juno | 6
+Minerva | 5
+Jupiter | 3
+Clay Kaczmarek | Subject 16 | 3
+Daniel Cross | 2
+Otso Berg | 1
+Alan Rikkin | Rikkin | 2
+Elijah | 1
+Aletheia | 2
+Loki | 2
+Odin | 2
+Consus | 1
+Tinia | 1
+Aita | 1
+Galina Voronina | 1
+Bishop | 1
+Basim | 1
+
+## ow-0057 | hard | Name a character from the Saints Row series
+Johnny Gat | Gat | 22
+Pierce Washington | Pierce | 8
+Shaundi | 8
+Kinzie Kensington | Kinzie | 6
+Matt Miller | 3
+Benjamin King | Ben King | 3
+Dex | Dexter Jackson | 2
+Troy Bradshaw | Troy | 3
+Julius Little | Julius | 4
+Carlos Mendoza | Carlos | 2
+Oleg Kirrlov | Oleg | 3
+Phillipe Loren | Loren | 2
+Zinyak | 4
+Asha Odekar | Asha | 1
+Viola DeWynter | Viola | 2
+Killbane | The Walking Apocalypse | 3
+Cyrus Temple | 1
+Keith David | 2
+Burt Reynolds | 2
+Josh Birk | 1
+CID | 1
+Angel de la Muerte | Angel | 1
+Lin | 1
+Aisha | 1
+Jyunichi | 1
+Maero | 1
+Eli | 1
+Neenah Ruiz | Neenah | 1
+Kevin | 1
+Shogo Akuji | 1
+Dane Vogel | 1
+
+## ow-0058 | easy | Name an open-world action game released before 2010
+Grand Theft Auto: San Andreas | San Andreas; GTA SA | 18
+Grand Theft Auto: Vice City | Vice City | 12
+Grand Theft Auto III | GTA III | 10
+Grand Theft Auto IV | GTA IV | 8
+Grand Theft Auto: Liberty City Stories | Liberty City Stories | 1
+Grand Theft Auto: Vice City Stories | Vice City Stories | 1
+Grand Theft Auto: Chinatown Wars | Chinatown Wars | 1
+Assassin's Creed | 6
+Assassin's Creed II | 5
+Bully | 4
+Saints Row | 3
+Saints Row 2 | 3
+Mafia | 3
+Just Cause | 2
+Far Cry 2 | 3
+Crackdown | 3
+Infamous | 3
+Prototype | 3
+Spider-Man 2 | 4
+Ultimate Spider-Man | 2
+The Incredible Hulk: Ultimate Destruction | Hulk: Ultimate Destruction | 2
+The Simpsons: Hit & Run | 4
+Mercenaries: Playground of Destruction | Mercenaries | 2
+Scarface: The World Is Yours | Scarface | 2
+The Godfather | 2
+True Crime: Streets of LA | True Crime | 2
+The Getaway | 1
+Driv3r | 1
+Shenmue | 2
+Jak II | 1
+Shadow of the Colossus | 3
+Gun | 1
+Destroy All Humans! | 1
+Red Faction: Guerrilla | 1
+The Saboteur | 1
+Spider-Man: Web of Shadows | Web of Shadows | 1
+Wheelman | 1
+Grand Theft Auto | 1
+Grand Theft Auto 2 | 1
+
+## ow-0059 | medium | Name a gang, family or faction from Red Dead Redemption 1 or 2
+Van der Linde Gang | Van der Linde | 24
+O'Driscoll Boys | O'Driscolls | 14
+Pinkertons | Pinkerton Detective Agency | 12
+Lemoyne Raiders | 6
+Murfree Brood | 6
+Skinner Brothers | 4
+Del Lobos | 4
+Laramie Gang | 3
+Night Folk | 3
+Braithwaite family | Braithwaites | 6
+Gray family | Grays | 5
+Bill Williamson's Gang | 2
+Walton's Gang | 2
+Bollard Twins | 1
+Treasure Hunters | 1
+Banditos | 1
+Watson's Boys | 1
+Mexican Army | 1
+Rebels | Reyes' Rebels | 1
+Bureau of Investigation | Bureau | 2
+U.S. Army | 1
+Wapiti Indians | Wapiti | 1
+Chelonians | 2
+
+## ow-0060 | hard | Name a gang or faction from the Saints Row series
+Third Street Saints | The Saints | 26
+Vice Kings | 8
+Los Carnales | Carnales | 8
+Westside Rollerz | Rollerz | 6
+The Brotherhood | 5
+The Ronin | 5
+Sons of Samedi | Samedi | 5
+The Syndicate | 6
+Morningstar | 4
+Luchadores | 4
+Deckers | 4
+STAG | Special Tactical Anti-Gang | 4
+Zin Empire | The Zin | 5
+Los Panteros | Panteros | 2
+The Idols | 2
+Marshall Defense Industries | Marshall | 2
+Ultor Corporation | Ultor | 3
+Stilwater Police Department | 1
+
+## ow-0061 | medium | Name a minigame or side activity from the Yakuza / Like a Dragon games
+Karaoke | 20
+Mahjong | 6
+Shogi | 3
+Pool | Billiards | 5
+Darts | 5
+Bowling | 4
+Golf | 3
+Batting Cage | Batting Center | 5
+UFO Catcher | Claw Machine | 6
+Pocket Circuit | 5
+Virtua Fighter | 3
+Out Run | 2
+Space Harrier | 2
+Puyo Puyo | 2
+Fantasy Zone | 1
+Super Hang-On | 1
+Taiko no Tatsujin | 2
+Dragon Kart | 4
+Cabaret Club | Cabaret Club Czar | 8
+Disco | Disco Dancing | 4
+Koi-Koi | 2
+Oicho-Kabu | 1
+Cho-Han | 2
+Blackjack | 2
+Poker | 2
+Fishing | 3
+Can Quest | 1
+Sujimon | 3
+Business Management | Ichiban Holdings | 3
+Real Estate Broker | Real Estate | 2
+Majima Construction | 2
+Hostess Club | 4
+Pachislot | 1
+Dondoko Island | 3
+Crazy Delivery | 2
+Sicko Snap | 1
+Coliseum | 2
+Arm Wrestling | 1
+Gambling | 1
+Toylets | 1
+Answer x Answer | 1
+
+## ow-0062 | easy | Name a weapon from any Grand Theft Auto game
+Pistol | Handgun | 10
+Shotgun | 6
+AK-47 | AK | 10
+M4 | Carbine Rifle | 6
+Uzi | Micro SMG | 5
+Rocket Launcher | RPG | 12
+Minigun | 8
+Flamethrower | 4
+Sniper Rifle | 6
+Baseball Bat | Bat | 6
+Golf Club | 3
+Katana | 4
+Chainsaw | 4
+Molotov Cocktail | Molotov | 5
+Grenade | 4
+Knife | 3
+Brass Knuckles | Knuckle Duster | 3
+Purple Dildo | Dildo | 3
+Flowers | 1
+Cane | 1
+Camera | 1
+Parachute | 2
+Night Vision Goggles | 1
+Spray Can | 2
+Fire Extinguisher | 1
+Tear Gas | 1
+Satchel Charge | Satchel Charges | 1
+Sticky Bomb | 3
+Railgun | 2
+Up-n-Atomizer | 1
+Stun Gun | 2
+Combat MG | 1
+Heavy Sniper | 1
+Grenade Launcher | 2
+Homing Launcher | 2
+Desert Eagle | 2
+Tec-9 | 1
+MP5 | SMG | 2
+Pool Cue | 1
+Shovel | 1
+Nightstick | 1
+Hammer | 1
+Crowbar | 1
+Machete | 1
+Hatchet | 1
+Musket | 1
+Firework Launcher | 1
+Widowmaker | 1
+Ray Pistol | 1
+Sawn-Off Shotgun | Sawed-Off Shotgun | 2
+Combat Shotgun | SPAS-12 | 1
+
+## ow-0063 | hard | Name a gang or criminal organization from a Grand Theft Auto game
+Grove Street Families | Grove Street; GSF | 20
+Ballas | 14
+Los Santos Vagos | Vagos | 8
+Varrios Los Aztecas | Aztecas | 5
+San Fierro Rifa | Rifa | 3
+Triads | Red Gecko Tong; Mountain Cloud Boys | 3
+Da Nang Boys | 3
+Leone Family | Leone | 4
+Forelli Family | Forelli | 3
+Sindacco Family | Sindacco | 2
+Yakuza | 3
+Diablos | 2
+Yardies | 2
+Colombian Cartel | Cartel | 2
+Haitians | 2
+Cubans | 2
+Sharks | 1
+The Lost MC | The Lost | 6
+Angels of Death | 2
+Families | 2
+Marabunta Grande | 2
+Madrazo Cartel | 2
+O'Neil Brothers | 1
+Pegorino Family | 1
+Ancelotti Family | 1
+Gambetti Family | 1
+Messina Family | 1
+Lupisella Family | 1
+Spanish Lords | 1
+Hillside Posse | 1
+Korean Mob | 1
+Uptown Riders | 1
+Russian Mafia | Bratva | 3
+Vercetti Gang | 2
+Altruist Cult | Altruists | 1
+Southside Hoods | 1
+
+## ow-0064 | medium | Name a single-player open-world game where you can buy property or businesses
+Grand Theft Auto: Vice City | Vice City | 18
+Grand Theft Auto V | GTA V | 14
+Grand Theft Auto: San Andreas | San Andreas | 8
+Assassin's Creed II | 10
+Assassin's Creed: Brotherhood | Brotherhood | 6
+Assassin's Creed III | 3
+Assassin's Creed IV: Black Flag | Black Flag | 3
+Saints Row 2 | 3
+Saints Row: The Third | 3
+Saints Row | 2
+Yakuza 0 | 6
+Yakuza Kiwami 2 | 2
+Scarface: The World Is Yours | Scarface | 3
+The Godfather | 3
+Fable II | 5
+Fable III | 4
+The Elder Scrolls V: Skyrim | Skyrim | 6
+Mount & Blade II: Bannerlord | Bannerlord | 2
+Sleeping Dogs | 1
+Mafia III | 2
+Grand Theft Auto: Vice City Stories | Vice City Stories | 1
+Like a Dragon: Infinite Wealth | Infinite Wealth | 1
+
+## ow-0065 | easy | Name an open-world game where you can ride a horse
+Red Dead Redemption 2 | RDR2 | 24
+Red Dead Redemption | RDR | 10
+The Witcher 3: Wild Hunt | Witcher 3 | 10
+Ghost of Tsushima | 10
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 9
+The Legend of Zelda: Tears of the Kingdom | Tears of the Kingdom; TotK | 4
+Elden Ring | 6
+Shadow of the Colossus | 5
+The Elder Scrolls V: Skyrim | Skyrim | 5
+Kingdom Come: Deliverance | Kingdom Come | 4
+Kingdom Come: Deliverance II | 2
+Assassin's Creed Odyssey | 2
+Assassin's Creed Valhalla | 2
+Assassin's Creed III | 2
+Assassin's Creed Origins | 1
+Assassin's Creed Shadows | 1
+Ghost of Yōtei | 3
+Mount & Blade II: Bannerlord | Bannerlord | 2
+Mount & Blade | 1
+The Elder Scrolls IV: Oblivion | Oblivion | 2
+Gun | 1
+Dragon Quest XI | 1
+Conan Exiles | 1
+Black Desert | 1
+Metal Gear Solid V: The Phantom Pain | MGSV | 2
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 1
+
+## ow-0066 | medium | Name an open-world game set in New York City
+notes: Set in the real New York City (not fictional stand-ins like Liberty City).
+Marvel's Spider-Man | Spider-Man PS4 | 24
+Marvel's Spider-Man: Miles Morales | Miles Morales | 10
+Marvel's Spider-Man 2 | 10
+Spider-Man 2 | 5
+Ultimate Spider-Man | 3
+Spider-Man: Web of Shadows | Web of Shadows | 2
+The Amazing Spider-Man | 2
+The Amazing Spider-Man 2 | 1
+Spider-Man 3 | 1
+Prototype | 6
+Prototype 2 | 2
+Tom Clancy's The Division | The Division | 8
+True Crime: New York City | True Crime NYC | 2
+The Godfather | 2
+Assassin's Creed III | 3
+Driver: Parallel Lines | Parallel Lines | 1
+Lego Marvel Super Heroes | 2
+Midnight Club | Midnight Club: Street Racing | 1
+
+## ow-0067 | medium | Name an open-world game set on an island or archipelago
+Far Cry 3 | 18
+Just Cause 2 | 10
+Just Cause 3 | 6
+Just Cause | 3
+Far Cry 6 | 6
+Far Cry | 4
+Ghost of Tsushima | 10
+Ghost Recon Breakpoint | Breakpoint | 3
+Crysis | 3
+Dead Island | 5
+Dead Island: Riptide | Riptide | 1
+The Forest | 4
+Tchia | 2
+Test Drive Unlimited | 2
+Forza Horizon 4 | 2
+Sleeping Dogs | 2
+Grand Theft Auto III | GTA III | 2
+Grand Theft Auto IV | GTA IV | 2
+Assassin's Creed IV: Black Flag | Black Flag | 4
+Sea of Thieves | 3
+Raft | 1
+Stranded Deep | 1
+Like a Dragon: Infinite Wealth | Infinite Wealth | 2
+Far Cry Instincts | 1
+Ark: Survival Evolved | Ark | 3
+
+## ow-0068 | easy | Name an open-world game where you play as a superhero
+Marvel's Spider-Man | Spider-Man PS4 | 22
+Marvel's Spider-Man: Miles Morales | Miles Morales | 8
+Marvel's Spider-Man 2 | 8
+Batman: Arkham City | Arkham City | 10
+Batman: Arkham Knight | Arkham Knight | 10
+Batman: Arkham Origins | Arkham Origins | 3
+Infamous | 5
+Infamous 2 | 2
+Infamous Second Son | Second Son | 4
+Prototype | 5
+Prototype 2 | 2
+Crackdown | 3
+Crackdown 2 | 1
+Crackdown 3 | 1
+Saints Row IV | 3
+Spider-Man 2 | 4
+Ultimate Spider-Man | 2
+Spider-Man: Web of Shadows | Web of Shadows | 2
+The Amazing Spider-Man | 2
+The Amazing Spider-Man 2 | 1
+Spider-Man 3 | 1
+The Incredible Hulk: Ultimate Destruction | Hulk: Ultimate Destruction | 3
+The Incredible Hulk | 1
+Superman Returns | 1
+Gotham Knights | 3
+Suicide Squad: Kill the Justice League | Suicide Squad | 2
+Lego Marvel Super Heroes | 2
+
+## ow-0069 | medium | Name a game in the Watch Dogs, Just Cause or Saints Row series
+notes: Released before 2026, including standalone expansions and spin-offs.
+Watch Dogs | 14
+Watch Dogs 2 | 10
+Watch Dogs: Legion | Legion | 6
+Just Cause | 5
+Just Cause 2 | 9
+Just Cause 3 | 7
+Just Cause 4 | 4
+Saints Row | 6
+Saints Row 2 | 7
+Saints Row: The Third | The Third | 8
+Saints Row IV | 6
+Saints Row: Gat out of Hell | Gat out of Hell | 3
+Agents of Mayhem | 2
+Watch Dogs: Bad Blood | Bad Blood | 1
+Watch Dogs: Legion – Bloodline | Bloodline | 1
+
+## ow-0070 | hard | Name an ally or companion character from a Far Cry game
+Hurk | Hurk Drubman | 14
+Dennis Rogers | Dennis | 6
+Citra | 4
+Willis Huntley | Willis | 6
+Sam Becker | Sam | 4
+Liza Snow | Liza | 4
+Riley Brody | Riley | 3
+Keith Ward | Keith | 1
+Daisy Lee | Daisy | 1
+Oliver Carswell | Oliver | 1
+Grant Brody | Grant | 2
+Sabal | 6
+Amita | 6
+Longinus | 3
+Yogi and Reggie | Yogi; Reggie | 4
+Bhadra | 2
+Nick Rye | Nick | 4
+Adelaide Drubman | Adelaide | 3
+Jess Black | Jess | 3
+Sharky Boshaw | Sharky | 4
+Grace Armstrong | Grace | 3
+Boomer | 5
+Peaches | 3
+Cheeseburger | 4
+Pastor Jerome | Jerome | 3
+Mary May Fairgrave | Mary May | 2
+Dutch | 2
+Kim Rye | 1
+Carmina Rodriguez | Carmina | 1
+Juan Cortez | Juan | 3
+Clara García | Clara | 2
+Guapo | 2
+Chorizo | 3
+Paolo de la Torre | Paolo | 1
+Tensay | 1
+Sayla | 1
+Karoona | 1
+Wogah | 1
+Jayma | 1
+
+## ow-0071 | medium | Name a video game where you play as Batman
+Batman: Arkham Asylum | Arkham Asylum | 16
+Batman: Arkham City | Arkham City | 14
+Batman: Arkham Knight | Arkham Knight | 14
+Batman: Arkham Origins | Arkham Origins | 8
+Batman: Arkham Origins Blackgate | Blackgate | 1
+Batman: Arkham VR | Arkham VR | 2
+Batman: Arkham Shadow | Arkham Shadow | 2
+Lego Batman: The Videogame | Lego Batman | 6
+Lego Batman 2: DC Super Heroes | Lego Batman 2 | 3
+Lego Batman 3: Beyond Gotham | Lego Batman 3 | 2
+Batman: The Telltale Series | Telltale Batman | 4
+Batman: The Enemy Within | The Enemy Within | 2
+Injustice: Gods Among Us | Injustice | 4
+Injustice 2 | 2
+Mortal Kombat vs. DC Universe | 1
+Batman Begins | 1
+Batman: Vengeance | 1
+Batman: Rise of Sin Tzu | 1
+Batman: Dark Tomorrow | 1
+Batman Forever | 1
+Batman & Robin | 1
+Batman Returns | 1
+Batman: The Brave and the Bold – The Videogame | Brave and the Bold | 1
+Batman: Return of the Joker | 1
+Batman | Batman NES | 2
+MultiVersus | 2
+DC Universe Online | 1
+Lego Dimensions | 1
+
+## ow-0072 | easy | Name an open-world game where you play as a criminal or outlaw
+Grand Theft Auto V | GTA V | 20
+Grand Theft Auto: San Andreas | San Andreas | 8
+Grand Theft Auto IV | GTA IV | 5
+Grand Theft Auto: Vice City | Vice City | 6
+Grand Theft Auto III | GTA III | 3
+Red Dead Redemption 2 | RDR2 | 16
+Red Dead Redemption | RDR | 5
+Saints Row | 4
+Saints Row: The Third | The Third | 3
+Saints Row 2 | 2
+Mafia | 3
+Mafia II | 4
+Mafia III | 3
+Mafia: The Old Country | The Old Country | 2
+Scarface: The World Is Yours | Scarface | 2
+The Godfather | 2
+Watch Dogs | 3
+Watch Dogs 2 | 2
+Yakuza 0 | 2
+Bully | 1
+Cyberpunk 2077 | 2
+The Getaway | 1
+Grand Theft Auto: Chinatown Wars | Chinatown Wars | 1
+Gangstar Vegas | 1
+
+## ow-0073 | hard | Name a character from Middle-earth: Shadow of Mordor or Shadow of War
+Talion | 22
+Celebrimbor | 16
+Gollum | Sméagol | 8
+Ratbag | 6
+Sauron | 8
+The Black Hand | Black Hand of Sauron | 4
+The Hammer of Sauron | 2
+The Tower of Sauron | 2
+Lithariel | 2
+Marwen | 2
+Torvin | 3
+Hirgon | 1
+Eltariel | 3
+Baranor | 2
+Idril | 1
+Brûz | 3
+Carnán | 2
+Shelob | 6
+Isildur | 3
+Witch-king of Angmar | Witch-king | 4
+Zog | 1
+Balrog | Tar Goroth | 3
+Nazgûl | Ringwraiths | 3
+Helm Hammerhand | Helm | 1
+Suladân | 1
+
+## ow-0074 | medium | Name a fictional island, country or region from an open-world game
+Panau | 8
+Medici | 6
+Solís | 4
+San Esperito | 2
+Yara | 10
+Kyrat | 10
+Rook Islands | 10
+Cayo Perico | 8
+Banoi | 4
+Lingshan Islands | Lingshan | 1
+Auroa | 2
+Hope County | 6
+Altis | 2
+Stratis | 1
+Chernarus | 4
+Hyrule | 4
+Oros | 2
+Palanai | 1
+Calradia | 1
+
+## ow-0075 | easy | Name an open-world game where you can pilot a plane or helicopter
+Grand Theft Auto V | GTA V | 24
+Grand Theft Auto: San Andreas | San Andreas | 12
+Grand Theft Auto IV | GTA IV | 4
+Grand Theft Auto: Vice City | Vice City | 4
+Just Cause 2 | 8
+Just Cause 3 | 5
+Just Cause 4 | 3
+Just Cause | 2
+Saints Row: The Third | 3
+Saints Row 2 | 2
+Saints Row IV | 1
+Far Cry 5 | 5
+Far Cry 6 | 3
+Ghost Recon Wildlands | Wildlands | 4
+Ghost Recon Breakpoint | Breakpoint | 2
+Mercenaries: Playground of Destruction | Mercenaries | 2
+Mercenaries 2: World in Flames | Mercenaries 2 | 1
+The Crew 2 | 3
+No Man's Sky | 4
+Starfield | 3
+Arma 3 | 2
+Star Wars Outlaws | 2
+Halo Infinite | 2
+Far Cry 4 | 2
+
+## ow-0076 | medium | Name an open-world game where a grappling hook is a key tool
+Just Cause 2 | 18
+Just Cause 3 | 10
+Just Cause 4 | 6
+Just Cause | 3
+Batman: Arkham City | Arkham City | 10
+Batman: Arkham Knight | Arkham Knight | 8
+Batman: Arkham Origins | Arkham Origins | 2
+Dying Light 2 Stay Human | Dying Light 2 | 6
+Assassin's Creed Syndicate | Syndicate | 6
+Far Cry 4 | 3
+Far Cry 6 | 2
+Ghost of Tsushima | 6
+Halo Infinite | 4
+Horizon Forbidden West | 4
+Gotham Knights | 2
+Attack on Titan | Attack on Titan: Wings of Freedom | 2
+Dying Light | 3
+Batman: Arkham Asylum | Arkham Asylum | 2
+
+## ow-0077 | hard | Name a story DLC or expansion for an open-world action game
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 16
+The Lost and Damned | 8
+The Ballad of Gay Tony | 7
+Legacy of the First Blade | 2
+The Fate of Atlantis | 3
+Wrath of the Druids | 2
+The Siege of Paris | 1
+Dawn of Ragnarök | 3
+The Hidden Ones | 1
+The Curse of the Pharaohs | 2
+Freedom Cry | 2
+The Tyranny of King Washington | 2
+Dead Kings | 1
+Jack the Ripper | 1
+The Frozen Wilds | 4
+Burning Shores | 3
+The City That Never Sleeps | 2
+Iki Island | 4
+Hours of Darkness | 1
+Lost on Mars | 1
+Dead Living Zombies | 1
+Vaas: Insanity | 1
+Infamous: First Light | First Light | 2
+Infamous: Festival of Blood | Festival of Blood | 1
+Harley Quinn's Revenge | 2
+A Matter of Family | 1
+Season of Infamy | 1
+Watch Dogs: Bad Blood | Bad Blood | 1
+Bloodline | 1
+Joe's Adventures | 1
+The Betrayal of Jimmy | 1
+Jimmy's Vendetta | 1
+Faster, Baby! | 1
+Stones Unturned | 1
+Sign of the Times | 1
+Nightmare in North Point | 1
+Year of the Snake | 1
+Blade of Galadriel | 1
+Desolation of Mordor | 1
+Dying Light: The Following | The Following | 3
+Gat out of Hell | 1
+Bloody Ties | 1
+
+## ow-0078 | easy | Name a store, brand or business from the GTA games
+notes: Fictional brands and businesses (vehicle manufacturers have their own question).
+Ammu-Nation | 18
+Cluckin' Bell | 14
+Burger Shot | 14
+Pay 'n' Spray | Pay and Spray | 12
+Sprunk | 8
+eCola | 4
+Pißwasser | Pisswasser | 4
+Maze Bank | 5
+Lifeinvader | 4
+Bean Machine | 2
+Up-n-Atom | 2
+Well Stacked Pizza | 3
+Merryweather | Merryweather Security | 3
+FlyUS | 1
+Fleeca | Fleeca Bank | 2
+Weazel News | Weazel | 2
+Binco | 3
+Suburban | 2
+Ponsonbys | 2
+Los Santos Customs | LS Customs | 5
+24/7 | 2
+Rob's Liquor | 1
+Cherry Popper | 1
+Logger | 1
+Redwood | Redwood Cigarettes | 1
+Epsilon Program | Epsilon | 2
+Vanilla Unicorn | 2
+Bahama Mamas | 1
+Tw@ | 1
+Pizza This | 1
+Didier Sachs | 1
+ZIP | 1
+Victim | 1
+ProLaps | 1
+Liquor Ace | 1
+Lombank | 1
+Gruppe Sechs | 1
+
+## ow-0079 | medium | Name a location in Insomniac's Spider-Man games
+Avengers Tower | 12
+Oscorp | Oscorp Tower | 10
+F.E.A.S.T. | F.E.A.S.T. Shelter | 8
+The Raft | 8
+Harlem | 6
+Midtown | 4
+Financial District | 3
+Upper West Side | 2
+Hell's Kitchen | 3
+Chinatown | 2
+Central Park | 8
+Greenwich | 2
+Queens | 6
+Brooklyn | 6
+Coney Island | 4
+Times Square | 6
+Sanctum Sanctorum | 4
+Daily Bugle | 4
+Fisk Tower | 3
+Roxxon Plaza | 2
+Empire State University | ESU | 3
+Statue of Liberty | 2
+Empire State Building | 2
+Chrysler Building | 1
+Peter's Apartment | 1
+Ryker's Island | Rikers | 2
+Grand Central Station | 2
+Astoria | 1
+Upper East Side | 1
+
+## ow-0080 | hard | Name a character from Hogwarts Legacy
+Sebastian Sallow | Sebastian | 18
+Ominis Gaunt | Ominis | 10
+Natsai Onai | Natty | 10
+Poppy Sweeting | Poppy | 10
+Professor Fig | Eleazar Fig | 12
+Ranrok | 10
+Victor Rookwood | Rookwood | 6
+Anne Sallow | Anne | 4
+Solomon Sallow | Solomon | 3
+Professor Weasley | Matilda Weasley | 4
+Professor Hecat | Dinah Hecat | 3
+Professor Sharp | Aesop Sharp | 3
+Professor Garlick | Mirabel Garlick | 2
+Professor Ronen | Abraham Ronen | 1
+Professor Kogawa | Nora Kogawa | 1
+Phineas Nigellus Black | Headmaster Black | 4
+Peeves | 3
+Nearly Headless Nick | 3
+Deek | 5
+Highwing | 2
+Isidora Morganach | Isidora | 3
+Percival Rackham | 2
+Charles Rackham | 1
+Niamh Fitzgerald | 1
+San Bakar | 1
+Gladwin Moon | Mr. Moon | 1
+Everett Clopton | 1
+Garreth Weasley | Garreth | 2
+Amit Thakkar | Amit | 1
+Lodgok | 2
+Harlow | 1
+Gerbold Ollivander | Ollivander | 2
+Leander Prewett | 1
+Nellie Oggspire | 1
+Duncan Hobhouse | 1
+Sirona Ryan | Sirona | 2
+Lenora Everleigh | 1
+
+## ow-0081 | medium | Name an open-world game set in a real European country
+Assassin's Creed Unity | Unity | 10
+Assassin's Creed II | AC2 | 12
+Assassin's Creed: Brotherhood | Brotherhood | 4
+Assassin's Creed Syndicate | Syndicate | 6
+Assassin's Creed Valhalla | Valhalla | 8
+Assassin's Creed Odyssey | Odyssey | 8
+Assassin's Creed: Revelations | Revelations | 2
+Watch Dogs: Legion | Legion | 6
+Kingdom Come: Deliverance | Kingdom Come | 8
+Kingdom Come: Deliverance II | 3
+The Saboteur | 2
+Mafia: The Old Country | 3
+Hogwarts Legacy | 6
+Atomfall | 2
+S.T.A.L.K.E.R. 2: Heart of Chornobyl | Stalker 2 | 3
+Generation Zero | 1
+Forza Horizon 4 | 3
+Forza Horizon 2 | 1
+The Getaway | 1
+Grand Theft Auto: London 1969 | GTA London | 1
+Euro Truck Simulator 2 | 2
+Chernobylite | 1
+
+## ow-0082 | easy | Name a main villain from a Far Cry game
+Vaas Montenegro | Vaas | 30
+Pagan Min | Pagan | 18
+Joseph Seed | Joseph; The Father | 16
+Antón Castillo | Castillo | 12
+Hoyt Volker | Hoyt | 6
+The Jackal | 3
+Jacob Seed | Jacob | 4
+John Seed | 4
+Faith Seed | Faith | 3
+Mickey and Lou | The Twins; Mickey; Lou | 3
+Sloan | Colonel Sloan | 1
+Dr. Krieger | Krieger | 1
+Ull | 1
+Batari | 1
+Paul De Pleur | 1
+Buck Hughes | Buck | 2
+Yuma Lau | Yuma | 1
+Noore Najjar | Noore | 1
+Citra Talugmai | Citra | 2
+
+## ow-0083 | hard | Name a legendary animal from Red Dead Redemption 2's story mode
+Legendary Bharati Grizzly Bear | Bharati Grizzly; Legendary Bear | 16
+Legendary Bull Gator | Bull Gator; Legendary Alligator | 10
+Legendary Buck | 8
+Legendary Beaver | 4
+Legendary Cogi Boar | Legendary Boar | 4
+Legendary Iguga Cougar | Legendary Cougar | 5
+Legendary Coyote | 3
+Legendary Katata Elk | Legendary Elk | 4
+Legendary Fox | 3
+Legendary Knight Moose | Legendary Moose | 4
+Legendary Giaguaro Panther | Legendary Panther | 5
+Legendary Pronghorn | 3
+Legendary Gabbro Horn Ram | Legendary Ram | 3
+Legendary Tatanka Bison | Tatanka Bison | 4
+Legendary White Bison | White Bison | 4
+Legendary Onyx Wolf | Legendary Wolf; Onyx Wolf | 6
+
+## ow-0084 | medium | Name a character from the Tomb Raider series
+Lara Croft | Lara | 30
+Jonah Maiava | Jonah | 8
+Sam Nishimura | Sam | 6
+Conrad Roth | Roth | 6
+Jacqueline Natla | Natla | 6
+Larson Conway | Larson | 3
+Pierre DuPont | Pierre | 2
+Kurtis Trent | Kurtis | 3
+Werner Von Croy | Von Croy | 5
+Winston Smith | Winston | 6
+Amanda Evert | Amanda | 3
+Mathias | 3
+Konstantin | 3
+Ana | 2
+Jacob | 2
+Pedro Dominguez | Dominguez | 3
+Lord Richard Croft | Richard Croft | 4
+Amelia Croft | 2
+Zip | 2
+Alister Fletcher | Alister | 2
+Marco Bartoli | Bartoli | 2
+Himiko | 4
+Nadia | 1
+Etza | 1
+Rutland | 1
+Doppelgänger | 1
+
+## ow-0085 | easy | Name an open-world action game released between 2010 and 2019
+Grand Theft Auto V | GTA V | 22
+Red Dead Redemption 2 | RDR2 | 16
+Red Dead Redemption | RDR | 6
+The Witcher 3: Wild Hunt | Witcher 3 | 10
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 10
+Marvel's Spider-Man | Spider-Man PS4 | 6
+Horizon Zero Dawn | 6
+Batman: Arkham City | Arkham City | 4
+Batman: Arkham Knight | Arkham Knight | 3
+Far Cry 3 | 4
+Far Cry 4 | 2
+Far Cry 5 | 3
+Far Cry Primal | 1
+Far Cry New Dawn | 1
+Assassin's Creed IV: Black Flag | Black Flag | 4
+Assassin's Creed Origins | 2
+Assassin's Creed Odyssey | 2
+Assassin's Creed Brotherhood | Brotherhood | 1
+Assassin's Creed III | 1
+Assassin's Creed Unity | 1
+Assassin's Creed Syndicate | 1
+Watch Dogs | 2
+Watch Dogs 2 | 1
+Sleeping Dogs | 2
+Saints Row: The Third | 2
+Saints Row IV | 1
+Just Cause 2 | 2
+Just Cause 3 | 1
+Just Cause 4 | 1
+Mafia II | 1
+Mafia III | 1
+Infamous 2 | 1
+Infamous Second Son | 1
+Middle-earth: Shadow of Mordor | Shadow of Mordor | 2
+Middle-earth: Shadow of War | Shadow of War | 1
+Mad Max | 2
+Days Gone | 2
+Death Stranding | 2
+Metal Gear Solid V: The Phantom Pain | MGSV | 2
+The Elder Scrolls V: Skyrim | Skyrim | 5
+Dying Light | 2
+Sunset Overdrive | 1
+L.A. Noire | 1
+Prototype 2 | 1
+Crackdown 3 | 1
+Yakuza 0 | 1
+Tomb Raider | 1
+
+## ow-0086 | medium | Name a beast or creature from Hogwarts Legacy
+Hippogriff | 14
+Thestral | 8
+Graphorn | 8
+Niffler | 8
+Kneazle | 4
+Mooncalf | 6
+Puffskein | 5
+Diricawl | 3
+Fwooper | 3
+Jobberknoll | 3
+Phoenix | 4
+Dragon | 6
+Highwing | 4
+Troll | 8
+Acromantula | Giant Spider | 6
+Dugbog | 3
+Inferius | Inferi | 4
+Goblin | Goblins | 3
+Unicorn | 3
+Merpeople | Mermaid | 1
+Giant Squid | 2
+
+## ow-0087 | medium | Name an open-world game released on the PlayStation 2
+Grand Theft Auto: San Andreas | San Andreas | 20
+Grand Theft Auto: Vice City | Vice City | 14
+Grand Theft Auto III | GTA III | 10
+Grand Theft Auto: Liberty City Stories | Liberty City Stories | 3
+Grand Theft Auto: Vice City Stories | Vice City Stories | 3
+Bully | Canis Canem Edit | 5
+The Getaway | 3
+The Getaway: Black Monday | Black Monday | 1
+True Crime: Streets of LA | Streets of LA | 2
+True Crime: New York City | 1
+Scarface: The World Is Yours | Scarface | 3
+The Godfather | 2
+Spider-Man 2 | 5
+Ultimate Spider-Man | 3
+The Incredible Hulk: Ultimate Destruction | Hulk: Ultimate Destruction | 3
+The Simpsons: Hit & Run | 4
+Mercenaries: Playground of Destruction | Mercenaries | 2
+Shadow of the Colossus | 4
+Jak II | 3
+Jak 3 | 1
+Mafia | 1
+Driv3r | 1
+Destroy All Humans! | 2
+Just Cause | 1
+Gun | 1
+Total Overdose | 1
+Spider-Man 3 | 1
+
+## ow-0088 | easy | Name an open-world action game that launched in 2020 or later
+notes: Original release from 2020 through 2026.
+Elden Ring | 18
+The Legend of Zelda: Tears of the Kingdom | Tears of the Kingdom; TotK | 12
+Ghost of Tsushima | 12
+Cyberpunk 2077 | 12
+Marvel's Spider-Man: Miles Morales | Miles Morales | 6
+Marvel's Spider-Man 2 | 7
+Hogwarts Legacy | 10
+Horizon Forbidden West | 7
+Assassin's Creed Valhalla | Valhalla | 6
+Assassin's Creed Mirage | Mirage | 2
+Assassin's Creed Shadows | 3
+Far Cry 6 | 4
+Watch Dogs: Legion | Legion | 2
+Saints Row | 1
+Dying Light 2 Stay Human | Dying Light 2 | 2
+Star Wars Outlaws | 2
+Avatar: Frontiers of Pandora | 1
+Ghost of Yōtei | 4
+Death Stranding 2: On the Beach | Death Stranding 2 | 3
+Mafia: The Old Country | 1
+Kingdom Come: Deliverance II | 2
+Like a Dragon: Infinite Wealth | Infinite Wealth | 1
+Yakuza: Like a Dragon | 1
+Rise of the Ronin | 1
+Immortals Fenyx Rising | 1
+Gotham Knights | 1
+Palworld | 2
+Starfield | 2
+Dragon's Dogma 2 | 1
+Monster Hunter Wilds | 1
+Crimson Desert | 1
+Forspoken | 1
+Sonic Frontiers | 1
+Biomutant | 1
+
+## ow-0089 | medium | Name a character from Grand Theft Auto IV or its episodes
+Niko Bellic | Niko | 26
+Roman Bellic | Roman; Cousin Roman | 16
+Little Jacob | Jacob | 8
+Brucie Kibbutz | Brucie | 8
+Packie McReary | Packie | 5
+Dimitri Rascalov | Dimitri | 5
+Mikhail Faustin | Faustin | 3
+Elizabeta Torres | Elizabeta | 2
+Playboy X | 3
+Dwayne Forge | Dwayne | 2
+Kate McReary | Kate | 2
+Gerry McReary | Gerry | 1
+Derrick McReary | Derrick | 1
+Francis McReary | Francis | 1
+Johnny Klebitz | Johnny | 4
+Luis Lopez | Luis | 4
+Gay Tony | Tony Prince | 4
+Ray Bulgarin | Bulgarin | 2
+Jimmy Pegorino | Pegorino | 2
+Phil Bell | 1
+Vlad Glebov | Vlad | 2
+Mallorie Bardas | Mallorie | 2
+Michelle | Karen | 2
+Manny Escuela | Manny | 1
+Bernie Crane | Bernie | 1
+Ray Boccino | 1
+Real Badman | 1
+Billy Grey | 1
+Jim Fitzgerald | 1
+Yusuf Amir | 1
+Ashley Butler | 1
+
+## ow-0090 | hard | Name a location in Grand Theft Auto: Vice City
+Ocean Beach | 10
+Washington Beach | 5
+Vice Point | 5
+Little Havana | 8
+Little Haiti | 6
+Downtown | 3
+Starfish Island | 6
+Prawn Island | 4
+Leaf Links | 3
+Viceport | 3
+Escobar International Airport | Escobar International | 5
+Malibu Club | The Malibu | 8
+Vercetti Estate | Diaz Mansion | 6
+Ocean View Hotel | 4
+Pole Position Club | 4
+North Point Mall | 4
+Sunshine Autos | 4
+Kaufman Cabs | 3
+InterGlobal Film Studio | Film Studio | 2
+Hyman Memorial Stadium | 3
+Print Works | 2
+Cherry Popper Ice Cream Factory | Cherry Popper | 2
+Boatyard | 2
+
+## ow-0091 | medium | Name an open-world game with a wingsuit or paraglider
+Just Cause 3 | 12
+Just Cause 4 | 6
+Far Cry 3 | 6
+Far Cry 4 | 6
+Far Cry 5 | 6
+Far Cry 6 | 4
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 16
+The Legend of Zelda: Tears of the Kingdom | Tears of the Kingdom; TotK | 8
+Ghost Recon Wildlands | Wildlands | 3
+Ghost Recon Breakpoint | Breakpoint | 2
+Steep | 3
+Riders Republic | 3
+Dying Light 2 Stay Human | Dying Light 2 | 4
+Genshin Impact | 8
+Marvel's Spider-Man 2 | 4
+Immortals Fenyx Rising | 2
+Palworld | 2
+Enshrouded | 1
+
+## ow-0092 | easy | Name a Tomb Raider game
+notes: Released before 2026, including spin-offs and remasters collections.
+Tomb Raider | 20
+Tomb Raider II | 8
+Tomb Raider III | 5
+Tomb Raider: The Last Revelation | The Last Revelation | 3
+Tomb Raider Chronicles | 2
+Tomb Raider: The Angel of Darkness | Angel of Darkness | 3
+Tomb Raider: Legend | Legend | 3
+Tomb Raider: Anniversary | Anniversary | 3
+Tomb Raider: Underworld | Underworld | 3
+Rise of the Tomb Raider | 14
+Shadow of the Tomb Raider | 12
+Lara Croft and the Guardian of Light | Guardian of Light | 2
+Lara Croft and the Temple of Osiris | Temple of Osiris | 1
+Lara Croft Go | 2
+Tomb Raider Reloaded | 1
+Tomb Raider: Curse of the Sword | 1
+Tomb Raider: The Prophecy | 1
+Tomb Raider I–III Remastered | Tomb Raider Remastered | 2
+Tomb Raider IV–VI Remastered | 1
+
+## ow-0093 | hard | Name a borough or neighborhood of Liberty City in Grand Theft Auto IV
+Broker | 12
+Dukes | 8
+Bohan | 8
+Algonquin | 12
+Alderney | 8
+Star Junction | 6
+Middle Park | 4
+Hove Beach | 8
+Firefly Island | 3
+Happiness Island | 6
+Charge Island | 2
+Colony Island | 2
+Chinatown | 2
+Little Italy | 2
+Meadows Park | 1
+East Holland | 2
+North Holland | 2
+Lancaster | 1
+Westminster | 1
+Hatton Gardens | 1
+Fortside | 1
+Port Tudor | 1
+Acter | 1
+Tudor | 1
+Berchem | 1
+Leftwood | 1
+Alderney City | 1
+Beechwood City | 1
+Steinway | 1
+Francis International Airport | 3
+Rotterdam Tower | 1
+Firefly Projects | 1
+Schottler | 1
+South Bohan | 1
+
+## ow-0094 | medium | Name an animal companion from an open-world game
+Chop | 14
+Boomer | 8
+Agro | 10
+D-Dog | DD | 8
+Torrent | 6
+Roach | 8
+Epona | 8
+Dogmeat | 10
+Cheeseburger | 4
+Peaches | 3
+Guapo | 2
+Chorizo | 3
+Senu | 3
+Ikaros | 2
+Synin | 1
+Enkidu | 1
+D-Horse | 2
+Highwing | 1
+Timber | 1
+Old Boy | 1
+Boadicea | 1
+Oluso | 1
+Boom Boom | 1
+Kage | 1
+Nobu | 1
+Sora | 1
+
+## ow-0095 | easy | Name an activity or minigame you can do in a GTA or Red Dead game
+Golf | 8
+Tennis | 6
+Bowling | 6
+Darts | 5
+Pool | Billiards | 4
+Poker | 8
+Blackjack | 4
+Five Finger Fillet | 4
+Dominoes | 3
+Horseshoes | 2
+Arm Wrestling | 2
+Fishing | 10
+Hunting | 10
+Yoga | 3
+Triathlon | 2
+Street Racing | Races | 6
+Flight School | 3
+Stunt Jumps | 2
+Taxi Missions | Taxi | 4
+Vigilante Missions | Vigilante | 3
+Firefighter Missions | Firefighter | 2
+Paramedic Missions | Paramedic | 2
+Pimping | 1
+Basketball | 2
+Dancing | 2
+Working Out | Gym | 3
+Lowrider Challenge | 1
+Strip Club | 2
+Bounty Hunting | 5
+Treasure Hunting | 3
+Liar's Dice | 2
+Parachuting | BASE Jumping | 2
+Off-Road Racing | 1
+Shooting Range | 2
+Trucking | 1
+Air Hockey | 1
+QUB3D | 1
+Gambling | Casino | 2
+Horse Racing | 1
+Drinking | Bar | 1
+Theater | Theatre Shows | 1
+Bank Robbery | 2
+Train Robbery | 2
+
+## ow-0096 | medium | Name an open-world game with in-game radio stations in its vehicles
+Grand Theft Auto V | GTA V | 20
+Grand Theft Auto: San Andreas | San Andreas | 12
+Grand Theft Auto: Vice City | Vice City | 12
+Grand Theft Auto IV | GTA IV | 6
+Grand Theft Auto III | GTA III | 4
+Saints Row: The Third | The Third | 4
+Saints Row 2 | 3
+Saints Row IV | 2
+Saints Row | 2
+Mafia II | 5
+Mafia III | 4
+Mafia: Definitive Edition | 2
+Sleeping Dogs | 4
+Cyberpunk 2077 | 8
+Watch Dogs 2 | 2
+Watch Dogs: Legion | 2
+Far Cry 5 | 2
+Far Cry 6 | 2
+Forza Horizon 5 | 4
+Forza Horizon 4 | 2
+Burnout Paradise | 3
+The Crew 2 | 1
+Midnight Club: Los Angeles | 1
+Test Drive Unlimited | 1
+
+## ow-0097 | hard | Name a fictional vehicle manufacturer from the GTA games
+Pegassi | 12
+Grotti | 10
+Vapid | 10
+Bravado | 6
+Declasse | 6
+Albany | 5
+Dinka | 5
+Benefactor | 5
+Ubermacht | 4
+Pfister | 4
+Karin | 4
+Truffade | 3
+Annis | 2
+Dewbauchee | 2
+Imponte | 2
+Invetero | 2
+Lampadati | 2
+Maibatsu | 2
+Obey | 2
+Ocelot | 2
+Överflöd | 2
+Progen | 2
+Vulcar | 1
+Weeny | 1
+Western Motorcycle Company | Western | 2
+Nagasaki | 2
+Shitzu | 2
+Principe | 1
+Coil | 1
+Canis | 1
+Cheval | 1
+Enus | 2
+BF | 1
+Willard | 1
+Zirconium | 1
+Hijak | 1
+Mammoth | 1
+Buckingham | 1
+
+## ow-0098 | easy | Name an open-world zombie game
+Dying Light | 18
+Dying Light 2 Stay Human | Dying Light 2 | 8
+State of Decay | 8
+State of Decay 2 | 6
+Days Gone | 12
+DayZ | 10
+7 Days to Die | 6
+Project Zomboid | 7
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 6
+Dead Rising | 6
+Dead Rising 2 | 2
+Dead Rising 3 | 2
+Dead Rising 4 | 1
+Dead Island | 5
+Dead Island: Riptide | Riptide | 1
+Unturned | 3
+Prototype | 2
+Miscreated | 1
+Dying Light: The Beast | The Beast | 2
+Dead Frontier | 1
+Infestation: Survivor Stories | The War Z | 1
+
+## ow-0099 | medium | Name a story mission from Grand Theft Auto V
+Franklin and Lamar | 6
+Repossession | 4
+Complications | 4
+Chop | 2
+Father/Son | 4
+Marriage Counseling | 3
+Daddy's Little Girl | 3
+Friend Request | 2
+Mr. Philips | 4
+Trevor Philips Industries | 3
+Nervous Ron | 3
+Crystal Maze | 2
+Friends Reunited | 2
+Fame or Shame | 3
+Dead Man Walking | 2
+Three's Company | 3
+By the Book | 6
+Monkey Business | 2
+Hang Ten | 1
+The Paleto Score | 4
+Blitz Play | 3
+The Big Score | 6
+The Jewel Store Job | 8
+The Merryweather Heist | 4
+The Bureau Raid | 4
+Something Sensible | 2
+The Third Way | Deathwish | 4
+The Time's Come | 2
+Lamar Down | 2
+Bury the Hatchet | 2
+Did Somebody Say Yoga? | 3
+Pack Man | 1
+The Wrap Up | 1
+Caida Libre | 1
+Minisub | 1
+I Fought the Law... | 1
+Eye in the Sky | 1
+Mr. Richards | 1
+Legal Trouble | 1
+Meltdown | 1
+Reuniting the Family | 1
+Predator | 1
+Scouting the Port | 1
+Fresh Meat | 1
+The Ballad of Rocco | 1
+Cleaning Out the Bureau | 1
+Hood Safari | 1
+Pulling Favors | 1
+Prologue | 2
+
+## ow-0100 | hard | Name a character from Sleeping Dogs
+Wei Shen | Wei | 30
+Winston Chu | Winston | 12
+Jackie Ma | Jackie | 10
+Uncle Po | 6
+Sonny Wong | Sonny | 6
+Dogeyes | 5
+Raymond Mak | Raymond | 5
+Thomas Pendrew | Pendrew | 5
+Big Smile Lee | 6
+Amanda Cheng | Amanda | 3
+Not Ping | 2
+Peggy Li | Peggy | 3
+Tiffany | 2
+Conroy Wu | Conroy | 2
+Mrs. Chu | 2
+Vivienne Lai | Vivienne | 2

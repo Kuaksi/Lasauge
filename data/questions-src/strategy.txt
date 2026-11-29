@@ -1,0 +1,3757 @@
+## strat-0001 | easy | Name a real-time strategy (RTS) game
+StarCraft | StarCraft: Brood War | 14
+StarCraft II | SC2 | 10
+Warcraft III | WC3; Warcraft III: Reign of Chaos | 10
+Warcraft II | Warcraft II: Tides of Darkness | 3
+Warcraft: Orcs & Humans | 1
+Age of Empires II | AoE2; Age of Kings | 12
+Age of Empires | AoE | 5
+Age of Empires III | AoE3 | 3
+Age of Empires IV | AoE4 | 3
+Age of Mythology | AoM | 4
+Command & Conquer | C&C; Tiberian Dawn | 6
+Command & Conquer: Red Alert | Red Alert | 4
+Red Alert 2 | RA2 | 4
+Red Alert 3 | RA3 | 1
+Command & Conquer: Generals | Generals | 2
+Command & Conquer 3: Tiberium Wars | Tiberium Wars; C&C 3 | 1
+Tiberian Sun | 1
+Company of Heroes | CoH | 4
+Warhammer 40,000: Dawn of War | Dawn of War | 3
+Supreme Commander | SupCom | 2
+Total Annihilation | 2
+Homeworld | 2
+Rise of Nations | 2
+Empire Earth | 2
+The Battle for Middle-earth | BFME | 2
+Halo Wars | 2
+Northgard | 1
+They Are Billions | 1
+Stronghold | 1
+Dune II | 1
+Emperor: Battle for Dune | 1
+Planetary Annihilation | 1
+Sins of a Solar Empire | 1
+World in Conflict | 1
+SpellForce | 1
+Iron Harvest | 1
+Ashes of the Singularity | 1
+Cossacks | 1
+Warzone 2100 | 1
+Myth: The Fallen Lords | Myth | 1
+Battle Realms | 1
+Kohan | 1
+Grey Goo | 1
+Stormgate | 1
+Tempest Rising | 1
+Beyond All Reason | 1
+Earth 2150 | 1
+KKND | 1
+Dark Reign | 1
+
+## strat-0002 | medium | Name a Protoss unit from StarCraft or StarCraft II
+notes: Multiplayer and campaign units from any StarCraft game
+Zealot | 16
+Stalker | 8
+Dragoon | 7
+High Templar | Templar | 8
+Dark Templar | DT | 7
+Archon | 6
+Carrier | 8
+Probe | 6
+Observer | 3
+Immortal | 4
+Colossus | 4
+Void Ray | 4
+Phoenix | 2
+Oracle | 2
+Tempest | 2
+Mothership | 3
+Mothership Core | 1
+Sentry | 2
+Adept | 2
+Disruptor | 2
+Reaver | 3
+Scout | 2
+Corsair | 2
+Arbiter | 2
+Dark Archon | 2
+Shuttle | 2
+Warp Prism | 2
+Interceptor | 1
+Scarab | 1
+Centurion | 1
+Annihilator | 1
+Destroyer | 1
+Energizer | 1
+Wrathwalker | 1
+
+## strat-0003 | medium | Name a nation you can play as in Age of Empires III
+notes: Base game, both original expansions and Definitive Edition DLC (through 2025)
+British | 14
+French | 12
+Spanish | 10
+Portuguese | 6
+Dutch | 6
+Germans | 7
+Russians | 7
+Ottomans | 7
+Haudenosaunee | Iroquois | 5
+Lakota | Sioux | 5
+Aztecs | 6
+Chinese | 5
+Japanese | 5
+Indians | 4
+Inca | Incas | 3
+Swedes | 3
+United States | Americans; USA | 3
+Mexicans | 2
+Ethiopians | 1
+Hausa | 1
+Italians | 1
+Maltese | 1
+
+## strat-0004 | hard | Name a commander in StarCraft II Co-op Missions
+Raynor | Jim Raynor | 14
+Kerrigan | Sarah Kerrigan | 12
+Artanis | 10
+Swann | Rory Swann | 6
+Zagara | 6
+Vorazun | 5
+Karax | 5
+Abathur | 6
+Alarak | 6
+Nova | 6
+Stukov | 5
+Fenix | 4
+Dehaka | 4
+Han & Horner | Horner; Mira Han | 3
+Tychus | Tychus Findlay | 3
+Zeratul | 5
+Stetmann | Egon Stetmann | 2
+Mengsk | Arcturus Mengsk | 3
+
+## strat-0005 | easy | Name a civilization from any mainline Civilization game
+notes: Playable civilizations in Sid Meier's Civilization I–VI
+Rome | Romans | 12
+Greece | Greeks | 9
+Egypt | Egyptians | 9
+America | United States; USA; Americans | 9
+England | English | 8
+France | French | 7
+Germany | Germans | 7
+Russia | Russians | 6
+China | Chinese | 7
+Japan | Japanese | 6
+India | Indians | 5
+Aztecs | Aztec | 6
+Mongols | Mongolia | 6
+Zulu | 6
+Babylon | Babylonians | 3
+Persia | Persians | 3
+Arabia | Arabs | 3
+Spain | Spanish | 3
+Ottomans | Turks | 2
+Korea | Koreans | 3
+Maya | Mayans | 2
+Inca | Incas | 2
+Iroquois | 2
+Carthage | Carthaginians | 2
+Celts | 1
+Vikings | 2
+Netherlands | Dutch | 1
+Portugal | 1
+Sweden | 1
+Poland | 1
+Brazil | 2
+Venice | 1
+Byzantium | Byzantines | 1
+Ethiopia | 1
+Huns | 1
+Austria | 1
+Assyria | 1
+Indonesia | 1
+Morocco | 1
+Shoshone | 1
+Polynesia | 1
+Siam | 1
+Songhai | 1
+Denmark | 1
+Sumeria | Sumerians | 1
+Scythia | 1
+Kongo | 1
+Nubia | 1
+Khmer | 1
+Australia | 1
+Macedon | Macedonia | 1
+Norway | 1
+Mapuche | 1
+Cree | 1
+Georgia | 1
+Scotland | 1
+Hungary | 1
+Maori | 1
+Canada | 1
+Mali | 1
+Gran Colombia | 1
+Phoenicia | 1
+Vietnam | 1
+Gaul | 1
+Sioux | 1
+Holy Roman Empire | HRE | 1
+Native America | 1
+Hittites | 1
+
+## strat-0006 | medium | Name a grand strategy game
+notes: Paradox-style map-painting grand strategy titles; each numbered entry counts
+Crusader Kings III | CK3 | 12
+Crusader Kings II | CK2 | 8
+Crusader Kings | 2
+Europa Universalis IV | EU4 | 12
+Europa Universalis V | EU5 | 2
+Europa Universalis III | EU3 | 2
+Europa Universalis II | EU2 | 1
+Europa Universalis | 2
+Hearts of Iron IV | HoI4 | 12
+Hearts of Iron III | HoI3 | 2
+Hearts of Iron II | HoI2 | 1
+Hearts of Iron | 2
+Victoria 3 | Vic3 | 4
+Victoria II | Vic2 | 3
+Victoria: An Empire Under the Sun | Victoria | 1
+Stellaris | 10
+Imperator: Rome | Imperator | 3
+March of the Eagles | 1
+Sengoku | 1
+Darkest Hour: A Hearts of Iron Game | Darkest Hour | 1
+For the Glory | 1
+Knights of Honor | 1
+Making History | 1
+Supreme Ruler | 1
+Field of Glory: Empires | 1
+Europa Universalis: Rome | 1
+
+## strat-0007 | medium | Name an alien enemy type from any XCOM game
+notes: X-COM (1994) through XCOM 2 and War of the Chosen
+Sectoid | 18
+Muton | 12
+Chryssalid | 9
+Floater | 6
+Ethereal | 7
+Thin Man | 4
+Cyberdisc | 3
+Berserker | Muton Berserker | 3
+Sectopod | 4
+Mechtoid | 2
+Seeker | 2
+Drone | 1
+Archon | 3
+Andromedon | 3
+Viper | 5
+Codex | 3
+Avatar | 3
+Gatekeeper | 3
+Faceless | 3
+The Lost | 2
+Purifier | 2
+Priest | 1
+Spectre | 1
+Stun Lancer | 2
+ADVENT Trooper | Advent | 3
+ADVENT Officer | 1
+Shieldbearer | 1
+ADVENT MEC | MEC | 1
+Sectoid Commander | 1
+Muton Elite | 1
+Reaper | 1
+Snakeman | 1
+Silacoid | 1
+Celatid | 1
+Zombie | 1
+Berserker Queen | 1
+Archon King | 1
+Viper King | 1
+Assassin | 1
+Hunter | 1
+Warlock | 1
+
+## strat-0008 | easy | Name a game in the Total War series
+notes: Mainline, Saga and stand-alone expansion titles
+Shogun: Total War | Shogun | 4
+Medieval: Total War | Medieval | 3
+Rome: Total War | Rome | 12
+Medieval II: Total War | Medieval 2 | 10
+Empire: Total War | Empire | 4
+Napoleon: Total War | Napoleon | 3
+Total War: Shogun 2 | Shogun 2 | 8
+Total War: Rome II | Rome 2 | 8
+Total War: Attila | Attila | 4
+Total War: Warhammer | Warhammer | 8
+Total War: Warhammer II | Warhammer 2 | 6
+Total War: Warhammer III | Warhammer 3 | 8
+Total War Saga: Thrones of Britannia | Thrones of Britannia | 2
+Total War: Three Kingdoms | Three Kingdoms | 6
+A Total War Saga: Troy | Troy | 2
+Total War: Pharaoh | Pharaoh | 2
+Total War: Arena | 1
+Total War: Shogun 2 – Fall of the Samurai | Fall of the Samurai | 2
+Rome: Total War – Barbarian Invasion | Barbarian Invasion | 1
+Rome: Total War – Alexander | Alexander | 1
+Medieval II: Total War – Kingdoms | Kingdoms | 1
+Total War: Rome Remastered | Rome Remastered | 1
+
+## strat-0009 | medium | Name a god you can worship in Age of Mythology
+notes: Major and minor gods from AoM, The Titans, Tale of the Dragon and Retold
+Zeus | 16
+Poseidon | 10
+Hades | 9
+Ra | 9
+Isis | 6
+Set | 6
+Odin | 8
+Thor | 8
+Loki | 7
+Freyr | 1
+Kronos | 3
+Oranos | 2
+Gaia | 3
+Fu Xi | 1
+Nu Wa | 1
+Shennong | 1
+Athena | 3
+Hermes | 2
+Ares | 2
+Apollo | 2
+Dionysus | 1
+Aphrodite | 2
+Hephaestus | 1
+Hera | 1
+Artemis | 2
+Anubis | 3
+Bast | Bastet | 1
+Ptah | 1
+Hathor | 1
+Sekhmet | 1
+Nephthys | 1
+Osiris | 2
+Horus | 2
+Thoth | 1
+Freyja | 1
+Heimdall | 1
+Forseti | 1
+Skadi | 1
+Njord | 1
+Bragi | 1
+Baldr | 1
+Tyr | 1
+Hel | 1
+Prometheus | 1
+Leto | 1
+Oceanus | 1
+Hyperion | 1
+Rheia | 1
+Theia | 1
+Helios | 1
+Atlas | 1
+Hekate | Hecate | 1
+
+## strat-0010 | hard | Name a creature from Heroes of Might and Magic III
+notes: Recruitable creatures from the base game and its official expansions
+Angel | 10
+Archangel | 8
+Black Dragon | 8
+Gold Dragon | 5
+Red Dragon | 3
+Green Dragon | 3
+Bone Dragon | 4
+Ghost Dragon | 2
+Azure Dragon | 3
+Crystal Dragon | 2
+Faerie Dragon | 2
+Rust Dragon | 2
+Titan | 5
+Giant | 2
+Behemoth | 4
+Ancient Behemoth | 2
+Hydra | 3
+Chaos Hydra | 2
+Devil | 3
+Arch Devil | 2
+Pikeman | 4
+Halberdier | 1
+Archer | 2
+Marksman | 1
+Griffin | 3
+Royal Griffin | 1
+Swordsman | 1
+Crusader | 1
+Monk | 1
+Zealot | 1
+Cavalier | 2
+Champion | 2
+Centaur | 2
+Dwarf | 2
+Wood Elf | 2
+Grand Elf | 1
+Pegasus | 1
+Dendroid Guard | Dendroid | 1
+Unicorn | 2
+Gremlin | 2
+Stone Gargoyle | Gargoyle | 1
+Stone Golem | Golem | 1
+Mage | 1
+Genie | 2
+Naga | 2
+Imp | 2
+Gog | 1
+Hell Hound | 1
+Cerberus | 1
+Demon | 1
+Pit Fiend | 1
+Efreet | 1
+Skeleton | 2
+Walking Dead | Zombie | 1
+Wight | 1
+Vampire | 1
+Vampire Lord | 1
+Lich | 2
+Black Knight | 1
+Dread Knight | 1
+Troglodyte | 1
+Harpy | 1
+Beholder | 1
+Medusa | 1
+Minotaur | 1
+Manticore | 1
+Goblin | 1
+Wolf Rider | 1
+Orc | 1
+Ogre | 1
+Roc | 1
+Thunderbird | 1
+Cyclops | 1
+Gnoll | 1
+Lizardman | 1
+Serpent Fly | 1
+Basilisk | 1
+Gorgon | 1
+Wyvern | 1
+Pixie | 1
+Sprite | 1
+Air Elemental | 1
+Earth Elemental | 1
+Fire Elemental | 1
+Water Elemental | 1
+Phoenix | 2
+Psychic Elemental | 1
+Magic Elemental | 1
+Peasant | 1
+
+## strat-0011 | medium | Name a Terran unit from StarCraft or StarCraft II
+notes: Multiplayer and campaign units from any StarCraft game
+Marine | 18
+Siege Tank | Tank | 10
+Battlecruiser | BC | 9
+SCV | 6
+Ghost | 6
+Firebat | 5
+Medic | 5
+Marauder | 5
+Medivac | 5
+Viking | 4
+Thor | 4
+Vulture | 3
+Goliath | 3
+Wraith | 3
+Dropship | 2
+Science Vessel | 2
+Valkyrie | 2
+Reaper | 3
+Hellion | 3
+Hellbat | 2
+Widow Mine | 2
+Cyclone | 2
+Banshee | 3
+Raven | 2
+Liberator | 2
+Diamondback | 1
+Spectre | 1
+Predator | 1
+Odin | 1
+Hercules | 1
+Spider Mine | 1
+MULE | 1
+
+## strat-0012 | easy | Name a civilization playable in Age of Empires II
+notes: Any civilization from the original game through Definitive Edition DLC (2025)
+Britons | 12
+Franks | 10
+Byzantines | 6
+Celts | 4
+Chinese | 6
+Goths | 4
+Japanese | 6
+Mongols | 8
+Persians | 5
+Saracens | 5
+Teutons | 6
+Turks | 5
+Vikings | 7
+Huns | 4
+Koreans | 3
+Spanish | 4
+Aztecs | 4
+Mayans | 3
+Italians | 2
+Hindustanis | Indians | 2
+Incas | 2
+Magyars | 2
+Slavs | 2
+Portuguese | 2
+Ethiopians | 1
+Malians | 1
+Berbers | 1
+Khmer | 1
+Malay | 1
+Burmese | 1
+Vietnamese | 1
+Bulgarians | 1
+Cumans | 1
+Lithuanians | 1
+Tatars | 1
+Burgundians | 1
+Sicilians | 1
+Poles | 1
+Bohemians | 1
+Dravidians | 1
+Bengalis | 1
+Gurjaras | 1
+Romans | 1
+Armenians | 1
+Georgians | 1
+Achaemenids | 1
+Athenians | 1
+Spartans | 1
+Jurchens | 1
+Khitans | 1
+Shu | 1
+Wei | 1
+Wu | 1
+
+## strat-0013 | hard | Name a personality trait in Crusader Kings III
+notes: The base-game personality traits (not education, congenital or lifestyle traits)
+Ambitious | 8
+Brave | 8
+Craven | 5
+Lustful | 7
+Chaste | 4
+Greedy | 6
+Generous | 4
+Wrathful | 5
+Calm | 3
+Patient | 3
+Impatient | 2
+Gluttonous | 4
+Temperate | 2
+Diligent | 3
+Lazy | 3
+Honest | 3
+Deceitful | 4
+Just | 3
+Arbitrary | 2
+Zealous | 4
+Cynical | 2
+Content | 3
+Humble | 2
+Arrogant | 3
+Forgiving | 2
+Vengeful | 3
+Paranoid | 3
+Trusting | 2
+Shy | 2
+Gregarious | 2
+Compassionate | 3
+Callous | 2
+Sadistic | 4
+Stubborn | 2
+Fickle | 2
+Eccentric | 2
+
+## strat-0014 | medium | Name a faction from any Command & Conquer game
+GDI | Global Defense Initiative | 16
+Nod | Brotherhood of Nod | 16
+Allies | Allied Forces | 12
+Soviets | Soviet Union; USSR | 12
+Empire of the Rising Sun | Rising Sun | 6
+Yuri | Yuri's Army; Epsilon | 6
+Scrin | 6
+USA | United States | 5
+China | 5
+GLA | Global Liberation Army | 6
+The Forgotten | Mutants | 2
+Steel Talons | 1
+ZOCOM | 1
+Black Hand | 1
+Marked of Kane | 1
+Reaper-17 | 1
+Traveler-59 | 1
+
+## strat-0015 | medium | Name a district you can build in Civilization VI
+notes: Standard and civilization-unique districts, base game and expansions
+Campus | 14
+Holy Site | 10
+Encampment | 6
+Commercial Hub | 10
+Harbor | 8
+Theater Square | 7
+Industrial Zone | 8
+Entertainment Complex | 5
+Water Park | 2
+Aqueduct | 4
+Neighborhood | 3
+Spaceport | 4
+Aerodrome | 3
+Government Plaza | 3
+Dam | 2
+Canal | 2
+Preserve | 1
+Diplomatic Quarter | 1
+City Center | 2
+Acropolis | 1
+Lavra | 1
+Hansa | 1
+Bath | 1
+Mbanza | 1
+Royal Navy Dockyard | 1
+Street Carnival | 1
+Copacabana | 1
+Seowon | 1
+Ikanda | 1
+Suguba | 1
+Thanh | 1
+Oppidum | 1
+Cothon | 1
+Hippodrome | 1
+Observatory | 1
+
+## strat-0016 | easy | Name a city-building game
+SimCity | SimCity 2000; SimCity 3000; SimCity 4 | 18
+Cities: Skylines | Cities: Skylines II | 18
+Anno | Anno 1800; Anno 1404; Anno 2070; Anno 1602 | 7
+Frostpunk | Frostpunk 2 | 7
+Banished | 4
+Tropico | 4
+Caesar III | Caesar | 3
+Pharaoh | 3
+Zeus: Master of Olympus | Zeus | 1
+Manor Lords | 3
+Timberborn | 2
+Foundation | 1
+Kingdoms and Castles | 1
+Surviving Mars | 2
+Against the Storm | 2
+Islanders | 1
+Townscaper | 1
+Children of the Nile | 1
+Cities XL | 1
+Farthest Frontier | 1
+Ostriv | 1
+Workers & Resources: Soviet Republic | Workers and Resources | 1
+The Settlers | 2
+Emperor: Rise of the Middle Kingdom | 1
+Endzone: A World Apart | Endzone | 1
+Patron | 1
+Rise of Industry | 1
+Dorfromantik | 1
+Stronghold | 1
+
+## strat-0017 | hard | Name a historical figure with a campaign or hero unit in Age of Empires II
+notes: Campaign leaders and hero units, original game through DE expansions
+William Wallace | Wallace | 12
+Joan of Arc | 12
+Saladin | 9
+Genghis Khan | 10
+Frederick Barbarossa | Barbarossa | 6
+Attila the Hun | Attila | 7
+El Cid | 5
+Montezuma | 4
+Alaric | 3
+Vlad Dracula | Dracula; Vlad the Impaler | 4
+Francesco Sforza | Sforza | 2
+Prithviraj | 2
+Sundjata | Sundiata | 2
+Tariq ibn Ziyad | Tariq | 2
+Yodit | 1
+Francisco de Almeida | 1
+Gajah Mada | 1
+Suryavarman I | Suryavarman | 1
+Bayinnaung | 1
+Le Loi | 1
+Tamerlane | Timur | 2
+Ivaylo | 1
+Kotyan Khan | Kotyan | 1
+Edward Longshanks | Edward I | 2
+Jan Zizka | 1
+Jadwiga | 1
+Rajendra | 1
+Devapala | 1
+Tamar | 1
+Thoros | 1
+Babur | 1
+Pachacuti | 1
+Richard the Lionheart | 2
+
+## strat-0018 | medium | Name a type of Bloon from Bloons Tower Defense
+notes: Standard bloons, blimps, properties and boss bloons from the Bloons TD series
+Red Bloon | Red | 14
+Blue Bloon | Blue | 8
+Green Bloon | Green | 6
+Yellow Bloon | Yellow | 5
+Pink Bloon | Pink | 4
+Black Bloon | Black | 5
+White Bloon | White | 4
+Purple Bloon | Purple | 3
+Lead Bloon | Lead | 6
+Zebra Bloon | Zebra | 4
+Rainbow Bloon | Rainbow | 5
+Ceramic Bloon | Ceramic | 6
+MOAB | Massive Ornary Air Blimp | 10
+BFB | Brutal Floating Behemoth | 5
+ZOMG | Zeppelin of Mighty Gargantuaness | 5
+DDT | Dark Dirigible Titan | 3
+BAD | Big Airship of Doom | 4
+Camo Bloon | Camo | 5
+Regrow Bloon | Regrow | 3
+Fortified Bloon | Fortified | 2
+Bloonarius | 1
+Lych | 1
+Vortex | 1
+Dreadbloon | 1
+Phayze | 1
+Blastapopoulos | 1
+
+## strat-0019 | easy | Name a Zerg unit from StarCraft or StarCraft II
+notes: Multiplayer and campaign units from any StarCraft game
+Zergling | Ling | 18
+Hydralisk | Hydra | 12
+Ultralisk | Ultra | 9
+Mutalisk | Muta | 10
+Overlord | 6
+Drone | 5
+Queen | 5
+Roach | 5
+Baneling | 6
+Infestor | 3
+Brood Lord | 3
+Corruptor | 2
+Lurker | 4
+Defiler | 3
+Guardian | 2
+Devourer | 2
+Scourge | 2
+Broodling | 1
+Larva | 2
+Overseer | 1
+Swarm Host | 1
+Viper | 1
+Ravager | 2
+Infested Terran | 1
+Locust | 1
+Changeling | 1
+Leviathan | 1
+Brutalisk | 1
+Aberration | 1
+
+## strat-0020 | hard | Name a natural wonder from any Civilization game
+notes: Natural wonders from Civilization V and VI (base game, expansions and DLC)
+Mount Everest | Everest | 10
+Mount Kilimanjaro | Kilimanjaro | 8
+Great Barrier Reef | 9
+Uluru | 6
+Mount Fuji | Fuji | 5
+Krakatoa | 4
+Old Faithful | 4
+Barringer Crater | 2
+Rock of Gibraltar | Gibraltar | 3
+Cerro de Potosí | Potosi | 2
+El Dorado | 3
+Fountain of Youth | 3
+Lake Victoria | 2
+Mount Kailash | 2
+Mount Sinai | 2
+Sri Pada | 1
+King Solomon's Mines | 2
+Grand Mesa | 1
+Cliffs of Dover | 3
+Crater Lake | 2
+Dead Sea | 3
+Galápagos Islands | Galapagos | 3
+Pantanal | 1
+Piopiotahi | 1
+Torres del Paine | 2
+Tsingy de Bemaraha | Tsingy | 1
+Yosemite | 2
+Giant's Causeway | 2
+Ha Long Bay | 2
+Eyjafjallajökull | 1
+Lake Retba | 1
+Matterhorn | 2
+Mount Roraima | 1
+Zhangye Danxia | 1
+Chocolate Hills | 1
+Gobustan | 1
+Ik-Kil | 1
+Pamukkale | 1
+Mount Vesuvius | Vesuvius | 2
+Delicate Arch | 1
+Eye of the Sahara | 1
+Bermuda Triangle | 2
+Paititi | 1
+Lysefjord | 1
+Mato Tipila | 1
+Ubsunur Hollow | 1
+
+## strat-0021 | easy | Name a World Wonder you can build in a Civilization game
+Pyramids | 14
+Great Wall | 10
+Colossus | 7
+Hanging Gardens | 6
+Great Library | 7
+Great Lighthouse | Lighthouse | 4
+Oracle | 3
+Stonehenge | 6
+Statue of Zeus | 2
+Temple of Artemis | 2
+Mausoleum of Halicarnassus | 1
+Colosseum | 3
+Petra | 2
+Terracotta Army | 2
+Chichen Itza | 2
+Machu Picchu | 3
+Notre Dame | 2
+Sistine Chapel | 2
+Hagia Sophia | 2
+Forbidden City | 2
+Taj Mahal | 3
+Statue of Liberty | 3
+Eiffel Tower | 3
+Big Ben | 2
+Kremlin | 1
+Sydney Opera House | 2
+CN Tower | 1
+Broadway | 1
+Panama Canal | 1
+Apollo Program | 2
+Manhattan Project | 3
+United Nations | 1
+Internet | 1
+Hubble Space Telescope | Hubble | 1
+Leaning Tower of Pisa | 1
+Angkor Wat | 1
+Alhambra | 1
+Porcelain Tower | 1
+Kilwa Kisiwani | 1
+Great Zimbabwe | 1
+Mont St. Michel | 1
+Potala Palace | 1
+Estádio do Maracanã | Maracana | 1
+Golden Gate Bridge | 1
+Cristo Redentor | Christ the Redeemer | 1
+Hermitage | 1
+Neuschwanstein | 1
+Brandenburg Gate | 1
+Ruhr Valley | 1
+Meenakshi Temple | 1
+Kotoku-in | 1
+Venetian Arsenal | 1
+Oxford University | 1
+Jebel Barkal | 1
+Apadana | 1
+Mahabodhi Temple | 1
+Huey Teocalli | 1
+Shakespeare's Theatre | 1
+Michelangelo's Chapel | 1
+Leonardo's Workshop | 1
+Magellan's Expedition | 1
+Copernicus' Observatory | 1
+King Richard's Crusade | 1
+Marco Polo's Embassy | 1
+Sun Tzu's War Academy | 1
+Adam Smith's Trading Co. | 1
+Isaac Newton's College | 1
+J.S. Bach's Cathedral | 1
+Darwin's Voyage | 1
+Hoover Dam | 2
+Women's Suffrage | 1
+Cure for Cancer | 1
+
+## strat-0022 | medium | Name a playable race in Total War: Warhammer I, II or III
+Empire | 14
+Dwarfs | Dwarves | 12
+Greenskins | Orcs | 9
+Vampire Counts | 8
+Warriors of Chaos | Chaos | 7
+Beastmen | 3
+Wood Elves | 4
+Bretonnia | 4
+Norsca | 3
+High Elves | 6
+Dark Elves | 5
+Lizardmen | 6
+Skaven | 7
+Tomb Kings | 4
+Vampire Coast | 3
+Kislev | 4
+Grand Cathay | Cathay | 4
+Ogre Kingdoms | Ogres | 3
+Khorne | 3
+Nurgle | 2
+Slaanesh | 2
+Tzeentch | 2
+Daemons of Chaos | 1
+Chaos Dwarfs | 2
+
+## strat-0023 | medium | Name a commanding officer (CO) from any Advance Wars game
+Andy | 14
+Max | 8
+Sami | 8
+Nell | 5
+Hachi | 3
+Rachel | 3
+Jake | 3
+Olaf | 6
+Grit | 5
+Colin | 3
+Sasha | 2
+Kanbei | 5
+Sonja | 4
+Sensei | 2
+Grimm | 2
+Eagle | 5
+Drake | 4
+Jess | 3
+Javier | 2
+Sturm | 5
+Hawke | 3
+Lash | 3
+Adder | 2
+Flak | 2
+Jugger | 1
+Koal | 1
+Kindle | 1
+Von Bolt | 2
+Will | 2
+Brenner | 2
+Lin | 1
+Isabella | 1
+Tasha | 1
+Gage | 1
+Forsythe | 1
+Waylon | 1
+Greyfield | 1
+Penny | 1
+Tabitha | 1
+Caulder | 1
+
+## strat-0024 | hard | Name a myth unit from Age of Mythology
+notes: Myth units from the original, The Titans and Retold (Greek, Egyptian, Norse, Atlantean)
+Minotaur | 12
+Cyclops | 7
+Centaur | 6
+Hydra | 6
+Medusa | 7
+Manticore | 4
+Chimera | 4
+Colossus | 4
+Nemean Lion | 3
+Pegasus | 4
+Scylla | 2
+Carcinos | 1
+Sphinx | 5
+Wadjet | 2
+Anubite | 2
+Petsuchos | 2
+Scarab | 3
+Mummy | 3
+Roc | 2
+Avenger | 2
+Phoenix | 3
+Leviathan | 2
+Scorpion Man | 2
+War Turtle | 1
+Troll | 3
+Frost Giant | 3
+Mountain Giant | 2
+Fire Giant | 3
+Valkyrie | 3
+Einherjar | 1
+Fenris Wolf Brood | 1
+Battle Boar | 1
+Draugr | 1
+Kraken | 3
+Nidhogg | 2
+Jormund Elver | 1
+Automaton | 2
+Caladria | 1
+Promethean | 1
+Satyr | 1
+Stymphalian Bird | 1
+Lampades | 1
+Nereid | 1
+Behemoth | 1
+Man O' War | 1
+Argus | 1
+Heka Gigantes | 1
+
+## strat-0025 | easy | Name a game in the Command & Conquer series
+notes: Main games, expansions and spin-offs
+Command & Conquer: Red Alert | Red Alert; RA1 | 14
+Red Alert 2 | RA2 | 12
+Command & Conquer | Tiberian Dawn; C&C 95 | 8
+Command & Conquer: Generals | Generals | 10
+Generals – Zero Hour | Zero Hour | 4
+Tiberian Sun | 6
+Yuri's Revenge | 5
+Command & Conquer 3: Tiberium Wars | Tiberium Wars; C&C 3 | 7
+Kane's Wrath | 2
+Red Alert 3 | RA3 | 5
+Red Alert 3: Uprising | Uprising | 1
+Command & Conquer 4: Tiberian Twilight | Tiberian Twilight; C&C 4 | 2
+Command & Conquer: Renegade | Renegade | 2
+Command & Conquer: Rivals | Rivals | 1
+Command & Conquer Remastered Collection | Remastered | 2
+Tiberian Sun: Firestorm | Firestorm | 1
+The Covert Operations | 1
+Red Alert: The Aftermath | The Aftermath | 1
+Red Alert: Counterstrike | Counterstrike | 1
+Sole Survivor | 1
+Tiberium Alliances | 1
+Red Alert: Retaliation | Retaliation | 1
+
+## strat-0026 | medium | Name a hero class from Warcraft III
+notes: Tavern/altar hero types (e.g. Archmage), not named campaign characters
+Archmage | 10
+Mountain King | 10
+Paladin | 10
+Blood Mage | 5
+Blademaster | 10
+Far Seer | 6
+Tauren Chieftain | 6
+Shadow Hunter | 5
+Death Knight | 10
+Lich | 6
+Dreadlord | 6
+Crypt Lord | 4
+Keeper of the Grove | 4
+Priestess of the Moon | 5
+Demon Hunter | 8
+Warden | 4
+Naga Sea Witch | 3
+Dark Ranger | 3
+Pandaren Brewmaster | Brewmaster | 3
+Beastmaster | 2
+Pit Lord | 2
+Goblin Tinker | Tinker | 2
+Firelord | 1
+Goblin Alchemist | Alchemist | 2
+
+## strat-0027 | medium | Name a strategy game based on a film, TV, book or tabletop franchise
+notes: Strategy/tactics games licensed from a non-video-game franchise
+Star Wars: Empire at War | Empire at War | 12
+Star Wars: Galactic Battlegrounds | Galactic Battlegrounds | 5
+Star Wars: Rebellion | 2
+Star Wars: Force Commander | Force Commander | 1
+The Battle for Middle-earth | BFME | 12
+The Battle for Middle-earth II | BFME 2 | 6
+The Lord of the Rings: War of the Ring | War of the Ring | 1
+Dune II | 6
+Dune 2000 | 3
+Emperor: Battle for Dune | 3
+Dune: Spice Wars | Spice Wars | 4
+Star Trek: Armada | 2
+Star Trek: Birth of the Federation | 1
+Star Trek: Infinite | 1
+Aliens: Dark Descent | 2
+Jurassic World Evolution | 4
+Jurassic Park: Operation Genesis | 2
+Starship Troopers: Terran Command | 2
+Battlestar Galactica Deadlock | 1
+Marvel's Midnight Suns | Midnight Suns | 2
+Game of Thrones: Genesis | 1
+Warhammer 40,000: Dawn of War | Dawn of War | 6
+Total War: Warhammer | 6
+BattleTech | 3
+MechCommander | 1
+Blood Bowl | 1
+Axis & Allies | 1
+Risk | 1
+
+## strat-0028 | easy | Name a tower defense game
+Bloons TD 6 | Bloons; Bloons Tower Defense; BTD6 | 18
+Kingdom Rush | 12
+Plants vs. Zombies | PvZ | 14
+Defense Grid: The Awakening | Defense Grid | 3
+Dungeon Defenders | 4
+Orcs Must Die! | 5
+Sanctum | 2
+Anomaly: Warzone Earth | 1
+Desktop Tower Defense | 2
+GemCraft | 2
+Fieldrunners | 2
+Element TD | 1
+Legion TD 2 | 1
+Thronefall | 1
+Rogue Tower | 1
+Mindustry | 1
+Creeper World | 1
+Crystal Defenders | 1
+PixelJunk Monsters | 2
+Revenge of the Titans | 1
+Defender's Quest | 1
+Toy Soldiers | 1
+Dungeon Warfare | 1
+Arknights | 1
+Cursed Treasure | 1
+They Are Billions | 1
+Kingdom Rush: Frontiers | Frontiers | 1
+Kingdom Rush: Origins | 1
+Kingdom Rush: Vengeance | 1
+
+## strat-0029 | medium | Name a unit type from any Advance Wars game
+Infantry | 14
+Mech | 6
+Recon | 6
+Tank | 12
+Medium Tank | Md Tank | 6
+Neotank | 6
+Megatank | 3
+Artillery | 8
+Rockets | 6
+Anti-Air | 5
+Missiles | 4
+APC | 5
+Fighter | 5
+Bomber | 5
+Battle Copter | B Copter | 5
+Transport Copter | T Copter | 3
+Stealth | 2
+Black Bomb | 2
+Battleship | 5
+Cruiser | 3
+Lander | 3
+Submarine | 4
+Carrier | 2
+Black Boat | 2
+Piperunner | 2
+Oozium | 2
+Bike | 1
+Flare | 1
+Anti-Tank | 1
+Duster | 1
+Seaplane | 1
+Gunboat | 1
+War Tank | 1
+
+## strat-0030 | hard | Name an expansion or story pack for Stellaris
+notes: Expansions, story packs and species packs released 2016–2025
+Utopia | 10
+Leviathans | 7
+Synthetic Dawn | 6
+Apocalypse | 8
+Distant Stars | 4
+MegaCorp | 7
+Ancient Relics | 4
+Lithoids | 4
+Federations | 7
+Necroids | 4
+Nemesis | 6
+Aquatics | 3
+Overlord | 5
+Toxoids | 2
+First Contact | 3
+Galactic Paragons | 2
+Astral Planes | 2
+The Machine Age | 3
+Cosmic Storms | 1
+Grand Archive | 1
+BioGenesis | 2
+Plantoids | 2
+Humanoids | 2
+Horizon Signal | 1
+
+## strat-0031 | medium | Name a disaster from SimCity or Cities: Skylines
+notes: Disasters from any SimCity game or the Natural Disasters DLC
+Fire | 12
+Earthquake | 12
+Tornado | 12
+Flood | 8
+Monster | Godzilla; Giant Lizard | 9
+Meteor | Meteor Strike | 9
+UFO | Alien Invasion; Alien Attack | 8
+Riots | Riot | 3
+Nuclear Meltdown | Meltdown | 4
+Plane Crash | 3
+Shipwreck | 1
+Hurricane | 2
+Volcano | 4
+Zombie Invasion | Zombies; Zombie Apocalypse | 2
+Tsunami | 5
+Sinkhole | 3
+Forest Fire | Wildfire | 2
+Thunderstorm | Lightning | 2
+Autonomous Robot | Robot | 1
+
+## strat-0032 | easy | Name a character from the StarCraft series
+Sarah Kerrigan | Kerrigan; Queen of Blades | 18
+Jim Raynor | Raynor | 16
+Zeratul | 10
+Tassadar | 6
+Artanis | 5
+Arcturus Mengsk | Mengsk | 6
+Fenix | 3
+Amon | 3
+Overmind | 3
+Tychus Findlay | Tychus | 4
+Abathur | 2
+Nova | 3
+Alexei Stukov | Stukov | 2
+Samir Duran | Duran | 1
+Matt Horner | Horner | 2
+Valerian Mengsk | Valerian | 2
+Rory Swann | Swann | 1
+Dehaka | 1
+Zagara | 1
+Izsha | 1
+Alarak | 2
+Karax | 1
+Vorazun | 1
+Selendis | 1
+Raszagal | 1
+Aldaris | 1
+Gerard DuGalle | DuGalle | 1
+Edmund Duke | 1
+Ariel Hanson | 1
+Egon Stetmann | Stetmann | 1
+Narud | 1
+Daggoth | 1
+
+## strat-0033 | hard | Name a famous custom map or mod for Warcraft III
+DotA | Defense of the Ancients; DotA Allstars | 20
+Footmen Frenzy | 5
+Element TD | 3
+Island Defense | 3
+Uther Party | 2
+Enfo's Team Survival | 2
+Legion TD | 4
+Hero Line Wars | 2
+Castle Fight | 3
+Vampirism | 2
+Wintermaul | 3
+Green Circle TD | 2
+Tree Tag | 2
+Battleships | 1
+Sheep Tag | 2
+Gem TD | 2
+Line Tower Wars | 1
+Run Kitty Run | 1
+Pudge Wars | 2
+Angel Arena | 1
+Troll and Elves | 1
+Burbenog TD | 1
+X Hero Siege | 1
+
+## strat-0034 | medium | Name a unique unit from Age of Empires II
+notes: Civilization-specific unique units (any expansion through DE 2025)
+Longbowman | Longbow | 12
+Teutonic Knight | 8
+Samurai | 7
+Mangudai | 7
+War Elephant | 6
+Mameluke | 4
+Janissary | 6
+Berserk | Berserker | 5
+Cataphract | 6
+Woad Raider | 4
+Chu Ko Nu | 5
+Throwing Axeman | 4
+Huskarl | 4
+Longboat | 3
+Tarkan | 3
+War Wagon | 3
+Turtle Ship | 4
+Conquistador | 4
+Missionary | 1
+Jaguar Warrior | 4
+Plumed Archer | 3
+Genoese Crossbowman | 2
+Elephant Archer | 2
+Kamayuk | 2
+Magyar Huszar | 2
+Boyar | 2
+Organ Gun | 2
+Caravel | 1
+Shotel Warrior | 1
+Gbeto | 1
+Camel Archer | 1
+Genitour | 1
+Ballista Elephant | 1
+Karambit Warrior | 1
+Arambai | 1
+Rattan Archer | 1
+Konnik | 1
+Kipchak | 1
+Leitis | 1
+Keshik | 1
+Flaming Camel | 1
+Coustillier | 1
+Flemish Militia | 1
+Serjeant | 1
+Obuch | 1
+Hussite Wagon | 1
+Urumi Swordsman | 1
+Thirisadai | 1
+Ratha | 1
+Chakram Thrower | 1
+Shrivamsha Rider | 1
+Ghulam | 1
+Centurion | 1
+Legionary | 1
+Composite Bowman | 1
+Monaspa | 1
+
+## strat-0035 | medium | Name a Maxis or EA game whose title starts with "Sim"
+notes: The SimCity family of simulation games
+SimCity | 18
+SimCity 2000 | 10
+SimCity 3000 | 6
+SimCity 4 | 7
+SimCity Societies | 2
+SimCity BuildIt | 3
+SimEarth | 5
+SimAnt | 6
+SimLife | 2
+SimTower | 4
+SimFarm | 3
+SimCopter | 3
+SimIsle | 1
+SimPark | 1
+SimGolf | 1
+SimSafari | 1
+SimTown | 1
+SimHealth | 1
+SimTunes | 1
+Sim Theme Park | 1
+SimCoaster | 1
+SimAnimals | 1
+
+## strat-0036 | easy | Name a 4X strategy game
+notes: eXplore, eXpand, eXploit, eXterminate games (turn-based or real-time)
+Civilization | Sid Meier's Civilization; Civ | 25
+Stellaris | 14
+Endless Space | 4
+Endless Legend | 4
+Master of Orion | 5
+Galactic Civilizations | 4
+Humankind | 4
+Old World | 2
+Sid Meier's Alpha Centauri | Alpha Centauri | 3
+Age of Wonders | 3
+Sins of a Solar Empire | 2
+Distant Worlds | 1
+The Battle of Polytopia | Polytopia | 2
+Master of Magic | 1
+Ara: History Untold | 1
+Millennia | 1
+Civilization: Beyond Earth | Beyond Earth | 2
+Space Empires | 1
+Pandora: First Contact | 1
+Star Ruler | 1
+Warhammer 40,000: Gladius | Gladius | 1
+Age of Wonders: Planetfall | Planetfall | 1
+Fallen Enchantress | 1
+Warlock: Master of the Arcane | 1
+Freeciv | 1
+Shadow Empire | 1
+
+## strat-0037 | hard | Name a civilization playable in Rise of Nations
+notes: Base game and the Thrones and Patriots expansion
+Aztecs | 6
+Bantu | 3
+British | 8
+Chinese | 7
+Egyptians | 6
+French | 6
+Germans | 6
+Greeks | 6
+Inca | 3
+Japanese | 6
+Koreans | 3
+Maya | 3
+Mongols | 5
+Nubians | 2
+Romans | 7
+Russians | 5
+Spanish | 4
+Turks | 4
+Americans | 3
+Dutch | 2
+Indians | 2
+Iroquois | 2
+Lakota | 2
+Persians | 2
+
+## strat-0038 | medium | Name a colony simulation game
+notes: Games about managing a settlement of individual colonists
+RimWorld | 18
+Dwarf Fortress | 12
+Oxygen Not Included | 10
+Banished | 5
+Frostpunk | 5
+Going Medieval | 3
+Prison Architect | 2
+Surviving Mars | 3
+Planetbase | 2
+Timberborn | 3
+Against the Storm | 2
+Craft the World | 1
+Gnomoria | 1
+Stonehearth | 2
+Clockwork Empires | 1
+Songs of Syx | 1
+Founders' Fortune | 1
+Rise to Ruins | 1
+Norland | 1
+Farthest Frontier | 1
+Settlement Survival | 1
+Space Haven | 1
+Aven Colony | 1
+Kenshi | 1
+Spacebase DF-9 | 1
+Manor Lords | 1
+
+## strat-0039 | easy | Name a leader you can play as in a Civilization game
+notes: Historical leaders from Civilization I–VI
+Gandhi | 20
+Montezuma | 9
+Napoleon | 7
+Genghis Khan | 7
+Cleopatra | 7
+Julius Caesar | Caesar | 6
+Augustus | 2
+Trajan | 2
+Alexander the Great | Alexander | 5
+Pericles | 2
+Gorgo | 2
+Elizabeth I | Elizabeth | 4
+Victoria | Queen Victoria | 3
+Theodore Roosevelt | Teddy Roosevelt | 4
+Abraham Lincoln | Lincoln | 4
+George Washington | Washington | 4
+Otto von Bismarck | Bismarck | 4
+Frederick Barbarossa | Barbarossa | 2
+Catherine the Great | Catherine | 4
+Peter the Great | 2
+Joseph Stalin | Stalin | 2
+Qin Shi Huang | 2
+Mao Zedong | Mao | 2
+Wu Zetian | 1
+Kublai Khan | 1
+Tokugawa Ieyasu | Tokugawa | 2
+Hojo Tokimune | 1
+Oda Nobunaga | 1
+Saladin | 2
+Harun al-Rashid | 1
+Suleiman | 1
+Hammurabi | 2
+Cyrus | 1
+Darius | 1
+Ramesses II | 1
+Hatshepsut | 1
+Shaka | Shaka Zulu | 3
+Isabella | 2
+Philip II | 1
+Pedro II | 1
+Pachacuti | 1
+Askia | 1
+Mansa Musa | 1
+Sundiata | 1
+Tamar | 1
+Jadwiga | 1
+Gustavus Adolphus | 1
+Kristina | 1
+Harald Hardrada | 1
+Dido | 1
+Hannibal | 1
+Boudica | 1
+Ambiorix | 1
+Gilgamesh | 2
+Attila | 1
+Theodora | 1
+Justinian | 1
+Basil II | 1
+Maria Theresa | 1
+Wilhelmina | 1
+Lautaro | 1
+Poundmaker | 1
+Wilfrid Laurier | 1
+John Curtin | 1
+Kupe | 1
+Seondeok | 1
+Sejong | 1
+Gitarja | 1
+Pocatello | 1
+Simón Bolívar | Bolivar | 1
+Matthias Corvinus | 1
+Tomyris | 1
+Amanitore | 1
+Mvemba a Nzinga | 1
+Jayavarman VII | 1
+Lady Six Sky | 1
+Robert the Bruce | 1
+Eleanor of Aquitaine | 1
+Menelik II | 1
+Ba Trieu | 1
+Sitting Bull | 1
+Hiawatha | 1
+Pacal | 1
+Enrico Dandolo | 1
+Casimir III | 1
+Ramkhamhaeng | 1
+Haile Selassie | 1
+Nebuchadnezzar II | Nebuchadnezzar | 1
+Ashurbanipal | 1
+Kamehameha | 1
+Ludwig II | 1
+
+## strat-0040 | hard | Name a legendary lord from Total War: Warhammer I–III
+notes: Playable legendary lords from any race, base games and DLC
+Karl Franz | 14
+Balthasar Gelt | 4
+Volkmar the Grim | Volkmar | 3
+Thorgrim Grudgebearer | Thorgrim | 6
+Ungrim Ironfist | 3
+Belegar Ironhammer | Belegar | 3
+Grimgor Ironhide | Grimgor | 6
+Azhag the Slaughterer | Azhag | 2
+Skarsnik | 3
+Wurrzag | 2
+Mannfred von Carstein | Mannfred | 4
+Heinrich Kemmler | Kemmler | 2
+Vlad von Carstein | Vlad | 3
+Isabella von Carstein | Isabella | 2
+Archaon | Archaon the Everchosen | 5
+Kholek Suneater | Kholek | 2
+Sigvald | 2
+Khazrak | 1
+Malagor | 1
+Morghur | 1
+Orion | 2
+Durthu | 2
+Louen Leoncoeur | Louen | 3
+Alberic | 1
+Fay Enchantress | 1
+Repanse | 1
+Throgg | 1
+Wulfrik | 2
+Tyrion | 4
+Teclis | 4
+Alarielle | 3
+Alith Anar | 2
+Eltharion | 2
+Imrik | 2
+Malekith | 4
+Morathi | 2
+Crone Hellebron | Hellebron | 1
+Lokhir Fellheart | 1
+Malus Darkblade | 2
+Lord Mazdamundi | Mazdamundi | 3
+Kroq-Gar | 2
+Tehenhauin | 1
+Tiktaq'to | 1
+Nakai | 1
+Gor-Rok | 1
+Oxyotl | 1
+Queek Headtaker | Queek | 2
+Lord Skrolk | Skrolk | 1
+Tretch Craventail | Tretch | 1
+Ikit Claw | 2
+Throt the Unclean | Throt | 1
+Settra the Imperishable | Settra | 4
+Khatep | 1
+Arkhan the Black | Arkhan | 1
+High Queen Khalida | Khalida | 1
+Luthor Harkon | 1
+Count Noctilus | Noctilus | 1
+Aranessa Saltspite | 1
+Cylostra Direfin | 1
+Tzarina Katarin | Katarin | 2
+Kostaltyn | 1
+Boris Ursus | 1
+Zhao Ming | 1
+Miao Ying | 1
+Greasus Goldtooth | Greasus | 1
+Skrag the Slaughterer | Skrag | 1
+Skarbrand | 1
+Ku'gath Plaguefather | Ku'gath | 1
+Kairos Fateweaver | Kairos | 1
+N'Kari | 1
+Be'lakor | 1
+Astragoth Ironhand | Astragoth | 1
+Drazhoath the Ashen | Drazhoath | 1
+Zhatan the Black | Zhatan | 1
+Thorek Ironbrow | Thorek | 1
+
+## strat-0041 | easy | Name a monkey tower or hero from Bloons TD 6
+Dart Monkey | 16
+Boomerang Monkey | 6
+Bomb Shooter | 5
+Tack Shooter | 6
+Ice Monkey | 5
+Glue Gunner | 5
+Sniper Monkey | 6
+Monkey Sub | 3
+Monkey Buccaneer | 3
+Monkey Ace | 4
+Heli Pilot | 3
+Mortar Monkey | 2
+Dartling Gunner | 3
+Wizard Monkey | 4
+Super Monkey | 9
+Ninja Monkey | 6
+Alchemist | 3
+Druid | 3
+Banana Farm | 7
+Spike Factory | 4
+Monkey Village | 4
+Engineer Monkey | 3
+Beast Handler | 1
+Mermonkey | 1
+Quincy | 3
+Gwendolin | 2
+Striker Jones | 1
+Obyn Greenfoot | Obyn | 2
+Benjamin | 1
+Ezili | 1
+Pat Fusty | 1
+Adora | 1
+Admiral Brickell | 1
+Etienne | 1
+Sauda | 1
+Psi | 1
+Geraldo | 1
+Corvus | 1
+Rosalia | 1
+Captain Churchill | Churchill | 1
+
+## strat-0042 | medium | Name a character from any Command & Conquer game
+Kane | 20
+Tanya | Tanya Adams | 14
+Yuri | 10
+CABAL | 4
+EVA | 4
+Seth | 2
+Nick "Havoc" Parker | Havoc | 3
+Michael McNeil | McNeil | 2
+Anton Slavik | Slavik | 2
+Vega | 1
+Hassan | 1
+Premier Romanov | Romanov | 2
+Joseph Stalin | Stalin | 3
+Albert Einstein | Einstein | 3
+Natasha | 1
+Zofia | 1
+Kirce James | Kirce | 1
+Eva Lee | 1
+Premier Cherdenko | Cherdenko | 1
+Emperor Yoshiro | Yoshiro | 1
+General Carville | Carville | 1
+General Vladimir | 1
+Boris | 1
+General Solomon | Solomon | 1
+Gunter von Esling | von Esling | 1
+Nadia | 1
+General Krukov | Krukov | 1
+Prince Kassad | Kassad | 1
+Dr. Thrax | Thrax | 1
+General Granger | Granger | 1
+Ignatio Mobius | Mobius | 1
+Umagon | 1
+Oxanna Kristos | Oxanna | 1
+Redmond Boyle | Boyle | 1
+Kilian Qatar | Kilian | 1
+
+## strat-0043 | medium | Name a soldier class from any XCOM game
+notes: Classes from XCOM: Enemy Unknown/Within, XCOM 2 (incl. War of the Chosen) and The Bureau
+Sniper | 14
+Assault | 12
+Heavy | 10
+Support | 10
+MEC Trooper | MEC | 4
+Ranger | 10
+Grenadier | 9
+Sharpshooter | 8
+Specialist | 8
+Psi Operative | Psi | 6
+Reaper | 4
+Skirmisher | 3
+Templar | 3
+SPARK | 2
+Commando | 1
+Engineer | 1
+Recon | 1
+
+## strat-0044 | hard | Name a competitive map from StarCraft: Brood War or StarCraft II
+notes: Ladder and major tournament maps
+Lost Temple | 12
+Python | 5
+Fighting Spirit | 6
+Destination | 3
+Blue Storm | 2
+Andromeda | 2
+Circuit Breaker | 3
+Neo Medusa | 1
+Tau Cross | 2
+Heartbreak Ridge | 2
+Match Point | 2
+Polypoid | 1
+Longinus | 2
+Luna | 2
+Othello | 1
+Big Game Hunters | BGH | 3
+Metalopolis | 8
+Shakuras Plateau | 4
+Xel'Naga Caverns | 4
+Steppes of War | 3
+Daybreak | 2
+Cloud Kingdom | 2
+Ohana | 2
+Antiga Shipyard | 2
+Whirlwind | 1
+Bel'Shir Vestige | 1
+Akilon Wastes | 1
+Frost | 1
+Dusk Towers | 1
+King's Cove | 1
+Habitation Station | 1
+Overgrowth | 1
+Tal'darim Altar | 1
+Scrap Station | 1
+Backwater Gulch | 1
+Delta Quadrant | 1
+Desert Oasis | 1
+Kulas Ravine | 1
+Abyssal Reef | 1
+Dreamcatcher | 1
+Lerilak Crest | 1
+Ever Dream | 1
+Eternal Empire | 1
+World of Sleepers | 1
+Ephemeron | 1
+Nightshade | 1
+Simulacrum | 1
+Zen | 1
+Pillars of Gold | 1
+Deathaura | 1
+Ice and Chrome | 1
+2000 Atmospheres | 1
+Oxide | 1
+Romanticide | 1
+Jagannatha | 1
+Lightshade | 1
+Blackburn | 1
+Golden Wall | 1
+
+## strat-0045 | easy | Name a weapon from the Worms series
+Bazooka | 16
+Holy Hand Grenade | 14
+Banana Bomb | 12
+Sheep | Exploding Sheep | 10
+Super Sheep | 6
+Concrete Donkey | 6
+Grenade | 6
+Cluster Bomb | 3
+Shotgun | 5
+Uzi | 2
+Minigun | 2
+Air Strike | 5
+Napalm Strike | 2
+Dynamite | 4
+Mine | 3
+Old Woman | 3
+Mad Cow | 3
+Homing Missile | 3
+Mortar | 1
+Fire Punch | 2
+Dragon Ball | 1
+Kamikaze | 2
+Baseball Bat | 3
+Prod | 1
+Blowtorch | 1
+Pneumatic Drill | 1
+Girder | 2
+Ninja Rope | 4
+Bungee | 1
+Parachute | 1
+Jet Pack | 2
+Teleport | 1
+Petrol Bomb | 1
+Ming Vase | 1
+Sheep Strike | 1
+Mole Bomb | 1
+Homing Pigeon | 1
+Earthquake | 1
+Armageddon | 2
+Nuclear Test | 1
+Skunk | 1
+Salvation Army | 1
+MB Bomb | 1
+Mail Strike | 1
+Mike's Carpet Bomb | 1
+Longbow | 1
+Handgun | 1
+Freeze | 1
+Super Banana Bomb | 1
+Aqua Sheep | 1
+Mole Squadron | 1
+
+## strat-0046 | medium | Name a building you can construct in Age of Empires II
+Town Center | TC | 16
+Barracks | 10
+Archery Range | 8
+Stable | 8
+Siege Workshop | 5
+Castle | 10
+Monastery | 5
+Blacksmith | 5
+University | 4
+Market | 4
+Dock | 5
+Mill | 4
+Lumber Camp | 4
+Mining Camp | 3
+House | 6
+Farm | 4
+Stone Wall | Wall | 4
+Palisade Wall | Palisade | 3
+Gate | 2
+Watch Tower | 2
+Guard Tower | 2
+Keep | 2
+Bombard Tower | 1
+Wonder | 4
+Outpost | 1
+Fish Trap | 1
+Feitoria | 1
+Krepost | 1
+Donjon | 1
+Harbor | 1
+Caravanserai | 1
+Folwark | 1
+Mule Cart | 1
+Fortified Wall | 1
+Palisade Gate | 1
+
+## strat-0047 | medium | Name a Warhammer or Warhammer 40,000 strategy game
+notes: Strategy and tactics games set in either Warhammer universe, including expansions
+Warhammer 40,000: Dawn of War | Dawn of War | 14
+Dawn of War II | DoW2 | 8
+Dawn of War III | DoW3 | 4
+Dark Crusade | 4
+Soulstorm | 3
+Winter Assault | 2
+Chaos Rising | 1
+Retribution | 1
+Total War: Warhammer | 10
+Total War: Warhammer II | 6
+Total War: Warhammer III | 6
+Warhammer 40,000: Gladius – Relics of War | Gladius | 2
+Warhammer 40,000: Battlesector | Battlesector | 1
+Warhammer 40,000: Mechanicus | Mechanicus | 2
+Warhammer 40,000: Chaos Gate | Chaos Gate | 1
+Chaos Gate – Daemonhunters | Daemonhunters | 2
+Battlefleet Gothic: Armada | Battlefleet Gothic | 2
+Warhammer 40,000: Sanctus Reach | Sanctus Reach | 1
+Warhammer 40,000: Armageddon | 1
+Final Liberation | 1
+Rites of War | 1
+Space Hulk | 1
+Space Hulk: Tactics | 1
+Warhammer: Shadow of the Horned Rat | Shadow of the Horned Rat | 1
+Warhammer: Dark Omen | Dark Omen | 1
+Warhammer: Mark of Chaos | Mark of Chaos | 1
+Mordheim: City of the Damned | Mordheim | 1
+Blood Bowl | 1
+Age of Sigmar: Realms of Ruin | Realms of Ruin | 1
+Necromunda: Underhive Wars | 1
+
+## strat-0048 | easy | Name a unit you can train in Age of Empires II
+notes: Generic (non-unique) units and their upgrades
+Villager | 12
+Knight | 10
+Paladin | 6
+Archer | 8
+Crossbowman | 5
+Arbalester | 4
+Trebuchet | 10
+Mangonel | 6
+Onager | 4
+Scorpion | 3
+Battering Ram | Ram | 6
+Capped Ram | 1
+Siege Ram | 1
+Militia | 4
+Man-at-Arms | 4
+Long Swordsman | 3
+Two-Handed Swordsman | 2
+Champion | 3
+Spearman | 5
+Pikeman | 4
+Halberdier | 3
+Skirmisher | 4
+Cavalry Archer | 4
+Hand Cannoneer | 4
+Bombard Cannon | 3
+Scout Cavalry | Scout | 5
+Light Cavalry | 2
+Hussar | 3
+Camel Rider | 3
+Monk | 7
+Eagle Scout | 2
+Siege Tower | 1
+Petard | 2
+Trade Cart | 2
+Fishing Ship | 2
+Galley | 2
+Fire Ship | 2
+Demolition Ship | 1
+Cannon Galleon | 2
+Transport Ship | 1
+Trade Cog | 1
+King | 2
+Battle Elephant | 1
+Steppe Lancer | 1
+Elite Skirmisher | 1
+Heavy Camel Rider | 1
+Cavalier | 3
+Heavy Scorpion | 1
+Elite Eagle Warrior | 1
+
+## strat-0049 | medium | Name a government, civic or ideology from a Civilization game
+notes: Government types, Civ IV civics or Civ V ideologies from Civilization I–VI
+Despotism | 10
+Monarchy | 12
+Republic | 10
+Democracy | 14
+Communism | 10
+Fascism | 6
+Theocracy | 6
+Oligarchy | 4
+Autocracy | 4
+Classical Republic | 3
+Merchant Republic | 3
+Anarchy | 4
+Chiefdom | 3
+Fundamentalism | 3
+Feudalism | 2
+Corporate Libertarianism | 1
+Digital Democracy | 1
+Synthetic Technocracy | 1
+Hereditary Rule | 1
+Representation | 1
+Police State | 1
+Universal Suffrage | 1
+Free Speech | 1
+Order | 1
+Freedom | 1
+State Property | 1
+
+## strat-0050 | hard | Name a mech squad from Into the Breach
+notes: Including the Advanced Edition squads
+Rift Walkers | 14
+Rusting Hulks | 8
+Zenith Guard | 8
+Blitzkrieg | 7
+Steel Judoka | 6
+Flame Behemoths | 6
+Frozen Titans | 6
+Hazardous Mechs | 5
+Bombermechs | 3
+Arachnophiles | 3
+Mist Eaters | 3
+Heat Sinkers | 3
+Cataclysm | 3
+Secret Squad | 3
+Random Squad | 1
+Custom Squad | 1
+
+## strat-0051 | medium | Name a strategy game with "Age" or "Empire" in its title
+notes: Each numbered entry counts separately
+Age of Empires | AoE | 14
+Age of Empires II | AoE2 | 14
+Age of Empires III | AoE3 | 6
+Age of Empires IV | AoE4 | 6
+Age of Mythology | AoM | 9
+Age of Wonders | 4
+Age of Wonders III | 2
+Age of Wonders 4 | 2
+Age of Wonders: Shadow Magic | 1
+Age of Wonders: Planetfall | 1
+Age of Empires Online | 1
+Age of Sail | 1
+Age of Rifles | 1
+Age of History | 1
+Age of Darkness: Final Stand | 1
+Empire Earth | 6
+Empire Earth II | 2
+Empire Earth III | 1
+Empire: Total War | 5
+Star Wars: Empire at War | Empire at War | 5
+Empires: Dawn of the Modern World | 1
+Empires of the Undergrowth | 2
+Forge of Empires | 2
+Empires of Sin | 1
+Empire Deluxe | 1
+
+## strat-0052 | easy | Name a game in the Sid Meier's Civilization series
+notes: Mainline games, expansions and official spin-offs
+Civilization V | Civ 5 | 16
+Civilization VI | Civ 6 | 16
+Civilization IV | Civ 4 | 10
+Civilization III | Civ 3 | 6
+Civilization II | Civ 2 | 6
+Civilization | Civ 1; Sid Meier's Civilization | 6
+Civilization VII | Civ 7 | 6
+Sid Meier's Alpha Centauri | Alpha Centauri | 3
+Civilization: Beyond Earth | Beyond Earth | 4
+Civilization Revolution | Civ Rev | 3
+Civilization Revolution 2 | 1
+Sid Meier's Colonization | Colonization | 2
+Civilization IV: Colonization | 1
+Civilization: Call to Power | Call to Power | 1
+Call to Power II | 1
+CivCity: Rome | 1
+Civilization Online | 1
+Gods & Kings | 2
+Brave New World | 2
+Rise and Fall | 1
+Gathering Storm | 2
+Beyond the Sword | 2
+Warlords | 1
+Conquests | 1
+Play the World | 1
+Test of Time | 1
+Rising Tide | 1
+
+## strat-0053 | hard | Name a civilization playable in the original Age of Empires
+notes: Age of Empires (1997), The Rise of Rome and Definitive Edition
+Egyptians | 12
+Greeks | 12
+Babylonians | 8
+Assyrians | 5
+Minoans | 4
+Hittites | 5
+Phoenicians | 5
+Sumerians | 5
+Persians | 7
+Shang | 4
+Yamato | 4
+Choson | 3
+Romans | 8
+Carthaginians | 4
+Palmyrans | 2
+Macedonians | 3
+Lac Viet | 1
+
+## strat-0054 | medium | Name an expansion for a StarCraft, Warcraft, Age of Empires or C&C game
+notes: Official expansion packs and DLC packs for those RTS series
+Brood War | 16
+The Frozen Throne | TFT | 14
+The Conquerors | 8
+Heart of the Swarm | HotS | 6
+Legacy of the Void | LotV | 6
+Beyond the Dark Portal | 3
+The Forgotten | 2
+The African Kingdoms | 2
+Rise of the Rajas | 2
+The Last Khans | 1
+Lords of the West | 1
+Dawn of the Dukes | 1
+Dynasties of India | 1
+Return of Rome | 1
+The Mountain Royals | 1
+The Rise of Rome | 3
+The WarChiefs | 2
+The Asian Dynasties | 2
+The Titans | 2
+Tale of the Dragon | 1
+Nova Covert Ops | 1
+Insurrection | 1
+Retribution | 1
+Yuri's Revenge | 6
+Zero Hour | 4
+Kane's Wrath | 2
+Uprising | 1
+Firestorm | 1
+The Aftermath | 1
+Counterstrike | 1
+Victors and Vanquished | 1
+Chronicles: Battle for Greece | 1
+The Three Kingdoms | 1
+Knights of the Mediterranean | 1
+
+## strat-0055 | medium | Name a map type in Age of Empires II
+notes: Random map scripts from the original game through Definitive Edition
+Arabia | 18
+Arena | 10
+Black Forest | 8
+Islands | 6
+Coastal | 3
+Continental | 3
+Mediterranean | 3
+Highland | 2
+Gold Rush | 4
+Team Islands | 2
+Baltic | 1
+Rivers | 2
+Mongolia | 3
+Yucatan | 2
+Salt Marsh | 1
+Scandinavia | 2
+Fortress | 2
+Hideout | 1
+Nomad | 4
+Ghost Lake | 2
+Acropolis | 1
+Budapest | 1
+Golden Pit | 1
+Hill Fort | 1
+Lombardia | 1
+Steppe | 1
+Valley | 1
+MegaRandom | 1
+Socotra | 1
+Land Madness | 1
+Four Lakes | 1
+Kilimanjaro | 1
+Mountain Pass | 1
+Nile Delta | 1
+Serengeti | 1
+Crater Lake | 1
+Archipelago | 1
+Oasis | 1
+Migration | 1
+Team Moats | 1
+
+## strat-0056 | easy | Name a turn-based strategy or tactics game
+Civilization | Civ | 20
+XCOM | XCOM 2; XCOM: Enemy Unknown | 14
+Heroes of Might and Magic | HoMM; Heroes III | 8
+Advance Wars | 6
+Into the Breach | 6
+Total War | 3
+Endless Legend | 2
+Humankind | 2
+Old World | 1
+The Battle for Wesnoth | Wesnoth | 2
+The Battle of Polytopia | Polytopia | 2
+Worms | 3
+Fire Emblem | 6
+Final Fantasy Tactics | FFT | 4
+Disgaea | 2
+Wargroove | 1
+Age of Wonders | 2
+Master of Orion | 1
+Galactic Civilizations | 1
+Jagged Alliance | 1
+Panzer General | 1
+Unity of Command | 1
+Hard West | 1
+Gears Tactics | 1
+Mario + Rabbids Kingdom Battle | Mario + Rabbids | 2
+Phoenix Point | 1
+The Banner Saga | 1
+Valkyria Chronicles | 1
+Battle Brothers | 1
+King's Bounty | 1
+Songs of Conquest | 1
+Disciples | 1
+Front Mission | 1
+Tactics Ogre | 1
+Triangle Strategy | 1
+Shadow Empire | 1
+Sid Meier's Alpha Centauri | Alpha Centauri | 1
+Master of Magic | 1
+Frozen Synapse | 1
+Invisible, Inc. | 1
+
+## strat-0057 | hard | Name an expansion for Europa Universalis IV
+notes: Major expansions released 2013–2023
+Conquest of Paradise | 4
+Wealth of Nations | 4
+Res Publica | 3
+Art of War | 5
+El Dorado | 4
+Common Sense | 5
+The Cossacks | 3
+Mare Nostrum | 3
+Rights of Man | 4
+Mandate of Heaven | 5
+Third Rome | 3
+Cradle of Civilization | 3
+Rule Britannia | 4
+Dharma | 4
+Golden Century | 3
+Emperor | 4
+Origins | 2
+Leviathan | 4
+Lions of the North | 2
+Domination | 3
+King of Kings | 2
+Winds of Change | 2
+
+## strat-0058 | medium | Name a building in Warcraft III
+notes: Buildings from the four playable races plus common neutral buildings
+Town Hall | 12
+Barracks | 10
+Farm | 6
+Lumber Mill | 5
+Blacksmith | 4
+Arcane Sanctum | 4
+Workshop | 3
+Gryphon Aviary | 4
+Scout Tower | 3
+Guard Tower | 3
+Cannon Tower | 2
+Arcane Tower | 2
+Altar of Kings | 3
+Arcane Vault | 2
+Keep | 2
+Castle | 3
+Great Hall | 6
+Stronghold | 2
+Fortress | 2
+Orc Burrow | Burrow | 4
+War Mill | 3
+Altar of Storms | 2
+Spirit Lodge | 2
+Beastiary | 2
+Tauren Totem | 2
+Voodoo Lounge | 2
+Watch Tower | 1
+Necropolis | 6
+Halls of the Dead | 1
+Black Citadel | 1
+Ziggurat | 5
+Spirit Tower | 1
+Nerubian Tower | 1
+Crypt | 3
+Graveyard | 2
+Slaughterhouse | 2
+Temple of the Damned | 2
+Altar of Darkness | 2
+Sacrificial Pit | 1
+Boneyard | 2
+Tomb of Relics | 1
+Tree of Life | 5
+Tree of Ages | 1
+Tree of Eternity | 1
+Moon Well | 5
+Ancient of War | 3
+Ancient of Lore | 2
+Ancient of Wind | 2
+Ancient Protector | 2
+Hunter's Hall | 2
+Altar of Elders | 1
+Chimaera Roost | 1
+Ancient of Wonders | 1
+Gold Mine | 3
+Goblin Merchant | 2
+Mercenary Camp | 1
+Tavern | 3
+Goblin Laboratory | 1
+Marketplace | 1
+
+## strat-0059 | easy | Name a game in the Age of Empires series
+notes: Includes Age of Mythology, expansions, remasters and spin-offs
+Age of Empires | AoE | 14
+Age of Empires II | AoE2; Age of Kings | 18
+Age of Empires III | AoE3 | 10
+Age of Empires IV | AoE4 | 10
+Age of Mythology | AoM | 9
+Age of Empires II: Definitive Edition | AoE2 DE | 4
+Age of Empires: Definitive Edition | AoE DE | 2
+Age of Empires III: Definitive Edition | AoE3 DE | 2
+Age of Empires II: HD Edition | AoE2 HD | 1
+Age of Mythology: Retold | Retold | 2
+Age of Mythology: Extended Edition | 1
+The Rise of Rome | 1
+The Conquerors | 2
+The WarChiefs | 1
+The Asian Dynasties | 1
+The Titans | 1
+Age of Empires Online | 1
+Age of Empires: Castle Siege | Castle Siege | 1
+Age of Empires Mobile | 1
+Age of Empires: The Age of Kings | 1
+Age of Empires: Mythologies | 1
+Age of Empires: World Domination | 1
+
+## strat-0060 | hard | Name a unit ability or spell from StarCraft or StarCraft II
+notes: Activated or toggled unit abilities from either game's multiplayer
+Psionic Storm | Psi Storm; Storm | 12
+Stimpack | Stim | 10
+Siege Mode | Siege | 6
+Cloak | Cloaking | 4
+Lockdown | 3
+EMP Shockwave | EMP | 6
+Nuclear Strike | Nuke | 6
+Irradiate | 3
+Defensive Matrix | 2
+Yamato Cannon | Yamato | 7
+Plague | 2
+Dark Swarm | 4
+Consume | 1
+Ensnare | 2
+Spawn Broodling | Broodlings | 2
+Parasite | 1
+Hallucination | 2
+Recall | 2
+Stasis Field | Stasis | 2
+Maelstrom | 1
+Mind Control | 2
+Feedback | 3
+Disruption Web | 1
+Restoration | 1
+Optical Flare | 1
+Blink | 6
+Force Field | 5
+Guardian Shield | 2
+Time Warp | 2
+Chrono Boost | 4
+Fungal Growth | Fungal | 4
+Neural Parasite | 3
+Abduct | 2
+Blinding Cloud | 1
+Transfusion | 2
+Inject Larva | 3
+Spawn Creep Tumor | Creep Tumor | 2
+Corrosive Bile | 2
+Snipe | 2
+Auto-Turret | 1
+Point Defense Drone | 1
+KD8 Charge | 1
+Tactical Jump | 1
+Graviton Beam | 1
+Purification Nova | 1
+Shadow Stride | 1
+Burrow | 3
+Scanner Sweep | Scan | 3
+Calldown: MULE | MULE | 2
+Spider Mines | 2
+
+## strat-0061 | easy | Name a character from Warcraft III's campaigns
+notes: Warcraft III: Reign of Chaos and The Frozen Throne
+Arthas | Arthas Menethil | 18
+Thrall | 14
+Jaina Proudmoore | Jaina | 10
+Illidan Stormrage | Illidan | 12
+Tyrande Whisperwind | Tyrande | 5
+Malfurion Stormrage | Malfurion; Furion | 5
+Uther the Lightbringer | Uther | 6
+Grom Hellscream | Grom | 6
+Cairne Bloodhoof | Cairne | 4
+Rexxar | 3
+Kel'Thuzad | 4
+Sylvanas Windrunner | Sylvanas | 6
+Kael'thas Sunstrider | Kael'thas | 4
+Maiev Shadowsong | Maiev | 3
+Mal'Ganis | 3
+Archimonde | 4
+Tichondrius | 2
+Anub'arak | 3
+Muradin Bronzebeard | Muradin | 3
+Antonidas | 2
+Medivh | 3
+Kil'jaeden | 2
+Rokhan | 1
+Chen Stormstout | Chen | 1
+Lady Vashj | Vashj | 2
+Akama | 1
+Mannoroth | 2
+Ner'zhul | Lich King | 3
+Varimathras | 1
+Detheroc | 1
+Balnazzar | 1
+Lord Garithos | Garithos | 1
+Drek'Thar | 1
+Daelin Proudmoore | 1
+Samuro | 1
+Nazgrel | 1
+Shandris Feathermoon | Shandris | 1
+Jarod Shadowsong | 1
+Terenas Menethil | Terenas | 1
+Anetheron | 1
+Azgalor | 1
+
+## strat-0062 | medium | Name a structure you can build in any Command & Conquer game
+Construction Yard | Con Yard | 14
+Power Plant | 10
+Advanced Power Plant | 3
+Barracks | 8
+Hand of Nod | 6
+Tiberium Refinery | Refinery | 8
+Ore Refinery | 3
+War Factory | 8
+Airfield | 3
+Helipad | 3
+Communications Center | 2
+Radar Dome | Radar | 3
+Obelisk of Light | Obelisk | 8
+Guard Tower | 2
+Advanced Guard Tower | 2
+SAM Site | 3
+Temple of Nod | 3
+Advanced Communications Center | 1
+Tesla Coil | 8
+Iron Curtain | 5
+Chronosphere | 5
+Nuclear Missile Silo | Nuke Silo; Missile Silo | 4
+Weather Control Device | 4
+Prism Tower | 4
+Pillbox | 2
+Gap Generator | 2
+Battle Lab | 2
+Service Depot | 1
+Naval Yard | 1
+Sub Pen | 1
+Ore Purifier | 1
+Cloning Vats | 1
+Flak Cannon | 1
+Sentry Gun | 1
+Grand Cannon | 1
+Psychic Sensor | 1
+Nuclear Reactor | 1
+Tesla Reactor | 1
+Kennel | 1
+Spy Satellite Uplink | 1
+Industrial Plant | 1
+Patriot Missile | 1
+Gattling Cannon | 1
+Bunker | 1
+Tunnel Network | 1
+Palace | 1
+Black Market | 1
+Stinger Site | 1
+SCUD Storm | 2
+Particle Cannon | 2
+Strategy Center | 1
+Propaganda Center | 1
+Supply Center | 1
+Psychic Dominator | 2
+Ion Cannon | 3
+
+## strat-0063 | medium | Name a game in the Anno, The Settlers or Tropico series
+notes: Each numbered entry counts separately
+Anno 1800 | 14
+Anno 1404 | Dawn of Discovery | 8
+Anno 2070 | 6
+Anno 1701 | 5
+Anno 1602 | 5
+Anno 1503 | 4
+Anno 2205 | 4
+Anno 117: Pax Romana | Anno 117 | 2
+The Settlers | 4
+The Settlers II | 6
+The Settlers III | 3
+The Settlers IV | 2
+The Settlers: Heritage of Kings | Heritage of Kings | 1
+The Settlers: Rise of an Empire | Rise of an Empire | 1
+The Settlers 7: Paths to a Kingdom | Paths to a Kingdom; Settlers 7 | 2
+The Settlers: New Allies | New Allies | 1
+Tropico | 6
+Tropico 2: Pirate Cove | Pirate Cove; Tropico 2 | 1
+Tropico 3 | 2
+Tropico 4 | 3
+Tropico 5 | 3
+Tropico 6 | 6
+
+## strat-0064 | hard | Name a town type or faction from Heroes of Might and Magic
+notes: Town types/factions from Heroes I–VII and their expansions, plus the Horn of the Abyss mod
+Castle | 12
+Rampart | 8
+Tower | 7
+Inferno | 9
+Necropolis | 12
+Dungeon | 8
+Stronghold | 7
+Fortress | 6
+Conflux | 4
+Cove | 2
+Factory | 1
+Haven | 5
+Sylvan | 4
+Academy | 4
+Sanctuary | 2
+Preserve | 2
+Asylum | 1
+Knight | 2
+Barbarian | 2
+Sorceress | 2
+Warlock | 2
+Wizard | 1
+Necromancer | 2
+
+## strat-0065 | easy | Name a game in the StarCraft or Warcraft strategy series
+notes: RTS games and expansions (not World of Warcraft)
+StarCraft | 16
+StarCraft: Brood War | Brood War | 10
+StarCraft II: Wings of Liberty | Wings of Liberty; StarCraft II; SC2 | 12
+StarCraft II: Heart of the Swarm | Heart of the Swarm | 6
+StarCraft II: Legacy of the Void | Legacy of the Void | 6
+StarCraft: Remastered | 3
+StarCraft 64 | 1
+Warcraft: Orcs & Humans | Warcraft | 6
+Warcraft II: Tides of Darkness | Warcraft II | 8
+Warcraft II: Beyond the Dark Portal | Beyond the Dark Portal | 2
+Warcraft III: Reign of Chaos | Warcraft III; WC3 | 14
+Warcraft III: The Frozen Throne | The Frozen Throne | 8
+Warcraft III: Reforged | Reforged | 4
+Warcraft II: Battle.net Edition | 1
+Nova Covert Ops | 1
+Warcraft Rumble | 2
+Warcraft: Remastered | 1
+Warcraft II: Remastered | 1
+
+## strat-0066 | medium | Name a terrain type or terrain feature in a Civilization game
+Grassland | 14
+Plains | 12
+Desert | 12
+Tundra | 8
+Snow | 6
+Hills | 10
+Mountains | 10
+Forest | Woods | 10
+Jungle | Rainforest | 7
+Marsh | Swamp | 5
+Floodplains | 4
+Oasis | 4
+Coast | 4
+Ocean | 6
+Lake | 3
+River | 4
+Ice | 3
+Reef | 2
+Volcano | 2
+Geothermal Fissure | 1
+Glacier | 1
+Arctic | 1
+Atoll | 1
+Fallout | 1
+Cliffs | 1
+Volcanic Soil | 1
+
+## strat-0067 | medium | Name a strategy or city-builder game set in ancient Rome or Greece
+Rome: Total War | 16
+Total War: Rome II | Rome II | 12
+Total War: Rome Remastered | Rome Remastered | 2
+Grand Ages: Rome | 2
+Imperator: Rome | Imperator | 4
+Caesar III | Caesar | 6
+Caesar IV | 1
+Zeus: Master of Olympus | Zeus | 3
+Age of Empires: The Rise of Rome | Rise of Rome | 3
+Age of Mythology | AoM | 6
+Praetorians | 2
+Hegemony: Philip of Macedon | 1
+Hegemony Rome: The Rise of Caesar | 1
+Glory of the Roman Empire | 1
+Imperivm | 1
+Expeditions: Rome | 1
+A Total War Saga: Troy | Troy | 2
+Rome: Total War – Alexander | 1
+Total War: Arena | 1
+CivCity: Rome | 1
+Spartan | 1
+Field of Glory: Empires | 1
+Anno 117: Pax Romana | Anno 117 | 2
+Poseidon | 1
+
+## strat-0068 | easy | Name a tycoon or management simulation game
+RollerCoaster Tycoon | RCT | 18
+Theme Park | 4
+Planet Coaster | 8
+Parkitect | 2
+Theme Hospital | 8
+Two Point Hospital | 6
+Zoo Tycoon | 8
+Planet Zoo | 6
+Jurassic World Evolution | 4
+Prison Architect | 4
+SimTower | 2
+Evil Genius | 2
+Game Dev Tycoon | 4
+Transport Tycoon | 3
+OpenTTD | 1
+Railroad Tycoon | 3
+Two Point Campus | 2
+Startopia | 1
+Megaquarium | 1
+Big Pharma | 1
+Software Inc. | 1
+Hospital Tycoon | 1
+Two Point Museum | 1
+Dungeon Keeper | 2
+Theme Park World | Sim Theme Park | 1
+Mall Tycoon | 1
+Airport Tycoon | 1
+Jurassic Park: Operation Genesis | 2
+Planet Coaster 2 | 1
+Prison Tycoon | 1
+Capitalism | 1
+Port Royale | 1
+Patrician | 1
+Offworld Trading Company | 1
+Production Line | 1
+Airline Tycoon | 1
+Lemonade Tycoon | 1
+Monopoly Tycoon | 1
+
+## strat-0069 | medium | Name a Heroes of Might and Magic or King's Bounty game or expansion
+Heroes of Might and Magic III | HoMM3; Heroes 3 | 16
+Heroes of Might and Magic | HoMM; Heroes 1 | 5
+Heroes of Might and Magic II | Heroes 2 | 6
+Heroes of Might and Magic IV | Heroes 4 | 4
+Heroes of Might and Magic V | Heroes 5 | 6
+Might & Magic: Heroes VI | Heroes 6 | 3
+Might & Magic Heroes VII | Heroes 7 | 2
+Heroes Chronicles | 1
+Heroes of Might and Magic Online | 1
+Armageddon's Blade | 3
+The Shadow of Death | 3
+Horn of the Abyss | HotA | 2
+The Price of Loyalty | 1
+The Gathering Storm | 1
+Winds of War | 1
+Hammers of Fate | 1
+Tribes of the East | 1
+King's Bounty | 3
+King's Bounty: The Legend | 2
+King's Bounty: Armored Princess | Armored Princess | 1
+King's Bounty: Crossworlds | Crossworlds | 1
+King's Bounty: Warriors of the North | Warriors of the North | 1
+King's Bounty: Dark Side | 1
+King's Bounty II | 1
+Heroes of Might and Magic: Quest for the Dragon Bone Staff | 1
+
+## strat-0070 | hard | Name an expansion or DLC pack for the original Cities: Skylines
+notes: Expansions and content creator packs for Cities: Skylines (2015)
+After Dark | 8
+Snowfall | 6
+Natural Disasters | 8
+Mass Transit | 7
+Green Cities | 5
+Parklife | 5
+Industries | 7
+Campus | 4
+Sunset Harbor | 4
+Airports | 5
+Plazas & Promenades | 3
+Financial Districts | 3
+Hotels & Retreats | 2
+Match Day | 2
+Concerts | 2
+Art Deco | 1
+High-Tech Buildings | 1
+European Suburbia | 1
+University City | 1
+Modern Japan | 1
+Mid-Century Modern | 1
+Train Stations | 1
+Bridges & Piers | 1
+
+## strat-0071 | medium | Name a strategy game set in feudal Japan or imperial China
+Shogun: Total War | 8
+Total War: Shogun 2 | Shogun 2 | 14
+Total War: Shogun 2 – Fall of the Samurai | Fall of the Samurai | 4
+Total War: Three Kingdoms | Three Kingdoms | 12
+Nobunaga's Ambition | 8
+Romance of the Three Kingdoms | 8
+Shadow Tactics: Blades of the Shogun | Shadow Tactics | 6
+Battle Realms | 3
+Kessen | 2
+Sengoku | 2
+Emperor: Rise of the Middle Kingdom | 2
+Age of Empires III: The Asian Dynasties | The Asian Dynasties | 2
+Taiko Risshiden | 1
+Shogun Showdown | 1
+Total War: Shogun 2 – Rise of the Samurai | Rise of the Samurai | 1
+
+## strat-0072 | easy | Name a strategy game set in space
+StarCraft | StarCraft II | 16
+Stellaris | 16
+Homeworld | 8
+Sins of a Solar Empire | 6
+Master of Orion | 5
+Endless Space | Endless Space 2 | 4
+Galactic Civilizations | 4
+Distant Worlds | 2
+Star Wars: Empire at War | Empire at War | 4
+Ashes of the Singularity | 1
+Planetary Annihilation | 2
+Sid Meier's Starships | Starships | 1
+Space Empires | 1
+Star Ruler | 1
+Stars! | 1
+Battlefleet Gothic: Armada | 1
+Gratuitous Space Battles | 1
+Imperium Galactica | 1
+Haegemonia | 1
+Nexus: The Jupiter Incident | 1
+Sid Meier's Alpha Centauri | Alpha Centauri | 2
+Civilization: Beyond Earth | Beyond Earth | 2
+FTL: Faster Than Light | FTL | 3
+Star Wars: Rebellion | 1
+Star Trek: Armada | 1
+Star Trek: Birth of the Federation | 1
+Star Trek: Infinite | 1
+Starsector | 1
+Aurora 4X | 1
+
+## strat-0073 | hard | Name a starting warlord in Total War: Three Kingdoms
+notes: Playable faction leaders from the base game and DLC
+Cao Cao | 16
+Liu Bei | 14
+Sun Jian | 10
+Sun Ce | 5
+Yuan Shao | 6
+Yuan Shu | 3
+Dong Zhuo | 6
+Lü Bu | 8
+Ma Teng | 3
+Kong Rong | 2
+Zheng Jiang | 2
+Gongsun Zan | 3
+Liu Biao | 2
+Zhang Yan | 2
+Huang Shao | 1
+He Yi | 1
+Gong Du | 1
+Zhang Jue | 2
+Meng Huo | 2
+Zhu Rong | 2
+Sima Yue | 1
+Sima Ying | 1
+Sima Lun | 1
+Sima Liang | 1
+Sima Wei | 1
+Sima Yong | 1
+Sima Jiong | 1
+Sima Ai | 1
+
+## strat-0074 | medium | Name a soldier, ship or artillery unit from Age of Empires III
+notes: Standard and civilization-specific units, base game through Definitive Edition
+Musketeer | 14
+Pikeman | 5
+Crossbowman | 4
+Hussar | 8
+Dragoon | 5
+Cuirassier | 4
+Grenadier | 5
+Skirmisher | 6
+Falconet | 4
+Culverin | 3
+Mortar | 3
+Settler | 5
+Coureur des Bois | 2
+Explorer | 3
+Janissary | 4
+Abus Gun | 2
+Spahi | 1
+Longbowman | 2
+Rodelero | 2
+Doppelsoldner | 2
+Halberdier | 2
+Uhlan | 2
+Strelet | 2
+Cossack | 3
+Oprichnik | 1
+Ruyter | 1
+Caravel | 2
+Galleon | 3
+Frigate | 3
+Monitor | 2
+Fluyt | 1
+Organ Gun | 1
+Cassador | 1
+Hakkapelit | 1
+Carolean | 1
+Rocket | 1
+Great Bombard | 1
+Horse Artillery | 1
+Heavy Cannon | 1
+Envoy | 1
+Petard | 1
+Spy | 1
+Priest | 1
+Imam | 1
+Missionary | 1
+Arrow Knight | 1
+Coyote Runner | 1
+Jaguar Prowl Knight | 1
+Tomahawk | 1
+Dog Soldier | 1
+Bow Rider | 1
+Rifle Rider | 1
+Samurai | 1
+Ashigaru | 1
+Sepoy | 1
+Zamburak | 1
+Mameluke | 1
+
+## strat-0075 | medium | Name a resource you gather or spend in a real-time strategy game
+notes: Resources as named in StarCraft, Warcraft, Age of Empires, C&C, Company of Heroes, Dawn of War, Supreme Commander, etc.
+Gold | 16
+Wood | Lumber | 14
+Minerals | 14
+Vespene Gas | Gas; Vespene | 10
+Food | 10
+Stone | 7
+Oil | 3
+Tiberium | 6
+Ore | 3
+Spice | Melange | 3
+Favor | 2
+Coin | 1
+Experience | XP | 1
+Export | 1
+Manpower | 2
+Munitions | 2
+Fuel | 2
+Requisition | 2
+Power | 2
+Energy | 2
+Mass | 1
+Metal | 1
+Resource Units | RU | 1
+Supplies | 1
+
+## strat-0076 | easy | Name a building you can construct in a Civilization city
+notes: City buildings (not wonders or districts) from Civilization I–VI
+Granary | 12
+Library | 12
+Barracks | 10
+Temple | 9
+Marketplace | Market | 8
+Colosseum | 4
+Aqueduct | 5
+Harbor | 4
+University | 7
+Bank | 6
+Factory | 6
+Power Plant | 3
+Stock Exchange | 3
+Courthouse | 3
+Monument | 4
+Walls | City Walls | 5
+Castle | 3
+Cathedral | 3
+Amphitheater | 2
+Arena | 1
+Lighthouse | 2
+Shrine | 2
+Monastery | 2
+Workshop | 3
+Stable | 2
+Observatory | 2
+Zoo | 2
+Stadium | 2
+Broadcast Tower | 2
+Research Lab | 2
+Airport | 2
+Hospital | 2
+Police Station | 1
+Military Academy | 1
+Armory | 1
+Bomb Shelter | 1
+Mass Transit | 1
+Recycling Center | 1
+Nuclear Plant | 1
+Solar Plant | 1
+Hydro Plant | 1
+Supermarket | 1
+Sewer System | 1
+Mint | 1
+Caravansary | 1
+Garden | 1
+Opera House | 1
+Museum | 2
+Public School | 1
+Stoneworks | 1
+Water Mill | 1
+Circus | 1
+Grocer | 1
+Coal Plant | 1
+
+## strat-0077 | hard | Name a unit from Warcraft II
+notes: Human and Orc units from Tides of Darkness and Beyond the Dark Portal
+Peasant | 8
+Peon | 8
+Footman | 10
+Grunt | 10
+Elven Archer | Archer | 6
+Elven Ranger | Ranger | 3
+Troll Axethrower | Axethrower | 5
+Troll Berserker | Berserker | 3
+Knight | 7
+Paladin | 5
+Ogre | 6
+Ogre-Mage | 4
+Ballista | 4
+Catapult | 4
+Gnomish Flying Machine | Flying Machine | 3
+Goblin Zeppelin | Zeppelin | 3
+Gryphon Rider | 5
+Dragon | 6
+Dwarven Demolition Squad | Demolition Squad | 3
+Goblin Sappers | Sappers | 3
+Elven Destroyer | 2
+Troll Destroyer | 2
+Battleship | 3
+Ogre Juggernaught | Juggernaught; Juggernaut | 2
+Transport | 2
+Oil Tanker | 2
+Gnomish Submarine | Submarine | 2
+Giant Turtle | 2
+Mage | 4
+Death Knight | 4
+Skeleton | 1
+Daemon | 1
+
+## strat-0078 | medium | Name a browser-based strategy game
+Travian | 12
+OGame | 10
+Forge of Empires | 10
+Grepolis | 6
+Ikariam | 5
+Tribal Wars | 6
+Elvenar | 3
+Goodgame Empire | 3
+Supremacy 1914 | 3
+Neptune's Pride | 2
+Utopia | 1
+Earth Empires | 1
+Conflict of Nations | 2
+Call of War | 2
+Kingdoms of Camelot | 1
+Evony | 3
+Desert Operations | 1
+Imperia Online | 1
+Stronghold Kingdoms | 1
+Lord of Ultima | 1
+Generals.io | 2
+
+## strat-0079 | easy | Name a unit type from the Civilization series
+Warrior | 10
+Settler | 12
+Worker | 8
+Archer | 8
+Spearman | 5
+Swordsman | 5
+Horseman | 4
+Chariot | 4
+Catapult | 6
+Trebuchet | 3
+Knight | 6
+Pikeman | 4
+Musketman | 5
+Cannon | 4
+Cavalry | 3
+Rifleman | 3
+Infantry | 4
+Tank | 7
+Artillery | 4
+Fighter | 3
+Bomber | 4
+Battleship | 5
+Destroyer | 3
+Submarine | 3
+Aircraft Carrier | Carrier | 3
+Galley | 3
+Trireme | 3
+Caravel | 3
+Frigate | 3
+Ironclad | 3
+Giant Death Robot | GDR | 5
+Nuclear Missile | Nuke | 3
+Helicopter Gunship | 2
+Paratrooper | 2
+Marine | 2
+Scout | 3
+Great General | 2
+Missionary | 2
+Apostle | 1
+Builder | 3
+Trader | 2
+Spy | 2
+Crossbowman | 2
+Longswordsman | 1
+Lancer | 1
+Ship of the Line | 1
+Machine Gun | 1
+Mobile SAM | 1
+Modern Armor | 1
+Stealth Bomber | 1
+Jet Fighter | 1
+Battering Ram | 1
+Siege Tower | 1
+Missile Cruiser | 1
+Privateer | 1
+Explorer | 1
+Caravan | 1
+Diplomat | 1
+Mechanized Infantry | Mech Infantry | 1
+Anti-Tank Gun | 1
+XCOM Squad | 1
+Slinger | 1
+
+## strat-0080 | hard | Name a technology you can research in Age of Empires II
+notes: Generic technologies (not unique techs), any version
+Loom | 12
+Wheelbarrow | 8
+Hand Cart | 4
+Double-Bit Axe | 5
+Bow Saw | 3
+Two-Man Saw | 2
+Horse Collar | 5
+Heavy Plow | 3
+Crop Rotation | 3
+Gold Mining | 3
+Gold Shaft Mining | 2
+Stone Mining | 2
+Stone Shaft Mining | 1
+Ballistics | 5
+Chemistry | 3
+Bracer | 2
+Fletching | 4
+Bodkin Arrow | 2
+Forging | 3
+Iron Casting | 2
+Blast Furnace | 2
+Scale Mail Armor | 2
+Chain Mail Armor | 2
+Plate Mail Armor | 2
+Padded Archer Armor | 2
+Leather Archer Armor | 1
+Ring Archer Armor | 1
+Scale Barding Armor | 1
+Chain Barding Armor | 1
+Plate Barding Armor | 1
+Bloodlines | 4
+Husbandry | 3
+Squires | 2
+Arson | 1
+Conscription | 2
+Hoardings | 1
+Sappers | 1
+Masonry | 2
+Architecture | 1
+Murder Holes | 2
+Treadmill Crane | 1
+Siege Engineers | 1
+Town Watch | 2
+Town Patrol | 1
+Coinage | 1
+Banking | 1
+Guilds | 1
+Caravan | 1
+Cartography | 1
+Redemption | 1
+Atonement | 1
+Fervor | 1
+Sanctity | 1
+Faith | 1
+Illumination | 1
+Block Printing | 1
+Theocracy | 1
+Heresy | 1
+Herbal Medicine | 1
+Thumb Ring | 2
+Parthian Tactics | 1
+Careening | 1
+Dry Dock | 1
+Shipwright | 1
+Supplies | 1
+Gambesons | 1
+Spies | Treason | 1
+
+## strat-0081 | easy | Name a city service building from SimCity or Cities: Skylines
+Police Station | 16
+Fire Station | 16
+Hospital | 12
+Medical Clinic | Clinic | 3
+Elementary School | 6
+High School | 5
+University | 5
+Library | 3
+Power Plant | 8
+Coal Power Plant | Coal Plant | 4
+Nuclear Power Plant | Nuclear Plant | 5
+Solar Power Plant | Solar Plant | 3
+Wind Turbine | 4
+Hydroelectric Dam | Dam | 3
+Water Tower | 5
+Water Pumping Station | Water Pump | 3
+Sewage Treatment Plant | Sewage Plant | 3
+Landfill | 5
+Incinerator | 2
+Recycling Center | 3
+Cemetery | 3
+Crematorium | 2
+Prison | Jail | 3
+Bus Depot | Bus Station | 3
+Train Station | 4
+Metro Station | Subway Station | 3
+Airport | 4
+Seaport | Harbor | 2
+Park | 4
+Stadium | 3
+Museum | 2
+Zoo | 2
+City Hall | 3
+Mayor's House | Mayor's Mansion | 2
+Post Office | 1
+Taxi Depot | 1
+Police Headquarters | 1
+Military Base | 1
+Arcology | 2
+
+## strat-0082 | medium | Name a remaster, remake or definitive edition of a strategy game
+Age of Empires II: Definitive Edition | AoE2 DE | 14
+Age of Empires: Definitive Edition | AoE DE | 6
+Age of Empires III: Definitive Edition | AoE3 DE | 5
+Age of Mythology: Retold | 6
+Command & Conquer Remastered Collection | C&C Remastered | 8
+StarCraft: Remastered | 9
+Warcraft III: Reforged | Reforged | 10
+Warcraft: Remastered | Warcraft I Remastered | 1
+Warcraft II: Remastered | 1
+Homeworld Remastered Collection | Homeworld Remastered | 3
+Rise of Nations: Extended Edition | 2
+Stronghold: Definitive Edition | 2
+Stronghold Crusader: Definitive Edition | 1
+Total War: Rome Remastered | Rome Remastered | 4
+Commandos 2 – HD Remaster | Commandos 2 HD | 1
+Praetorians – HD Remaster | 1
+Age of Empires II: HD Edition | AoE2 HD | 3
+Age of Mythology: Extended Edition | 2
+Pharaoh: A New Era | 2
+Heroes of Might and Magic III – HD Edition | Heroes 3 HD | 1
+Cossacks 3 | 1
+Master of Orion: Conquer the Stars | 1
+
+## strat-0083 | medium | Name a strategy game set in medieval Europe
+Medieval II: Total War | Medieval 2 | 14
+Medieval: Total War | 5
+Stronghold | 10
+Stronghold 2 | 2
+Crusader Kings III | CK3 | 12
+Crusader Kings II | CK2 | 8
+Crusader Kings | 2
+Knights of Honor | 3
+Knights of Honor II: Sovereign | 1
+Age of Empires II | AoE2 | 10
+Age of Empires IV | AoE4 | 5
+Manor Lords | 6
+Lords of the Realm | 2
+Lords of the Realm II | 2
+Knights and Merchants | 2
+Mount & Blade | Warband | 3
+Total War Saga: Thrones of Britannia | Thrones of Britannia | 2
+Medieval Lords | 1
+Europa Universalis IV | EU4 | 2
+Anno 1404 | 1
+The Guild | Europa 1400: The Guild | 1
+Patrician | 1
+Castles | 1
+
+## strat-0084 | hard | Name a playable faction in Medieval II: Total War
+notes: Grand campaign factions plus the Kingdoms expansion campaigns
+England | 12
+France | 10
+Holy Roman Empire | HRE | 9
+Spain | 7
+Venice | 6
+Sicily | 4
+Milan | 4
+Scotland | 5
+Byzantine Empire | Byzantium | 6
+Russia | 4
+Moors | 4
+Turks | 5
+Egypt | 5
+Denmark | 4
+Portugal | 3
+Poland | 4
+Hungary | 3
+Papal States | 3
+Mongols | 3
+Timurids | 2
+Aztecs | 2
+Teutonic Order | 2
+Lithuania | 1
+Norway | 1
+Kingdom of Jerusalem | Jerusalem | 1
+Principality of Antioch | Antioch | 1
+Novgorod | 1
+
+## strat-0085 | easy | Name a resource (strategic, luxury or bonus) in a Civilization game
+Iron | 14
+Horses | 12
+Coal | 6
+Oil | 8
+Aluminum | 4
+Uranium | 6
+Niter | Saltpeter | 3
+Wheat | 4
+Cattle | 3
+Sheep | 3
+Deer | 3
+Fish | 4
+Whales | 3
+Pearls | 3
+Gold | 6
+Silver | 3
+Gems | Diamonds | 3
+Marble | 2
+Stone | 2
+Spices | 3
+Silk | 3
+Wine | 3
+Incense | 2
+Dyes | 2
+Furs | 2
+Ivory | 3
+Cotton | 2
+Sugar | 2
+Bananas | 2
+Truffles | 1
+Citrus | 1
+Tea | 1
+Coffee | 1
+Tobacco | 1
+Salt | 2
+Copper | 2
+Crabs | 1
+Jade | 1
+Amber | 1
+Cocoa | 1
+Mercury | 1
+Rice | 1
+Maize | 1
+Honey | 1
+
+## strat-0086 | medium | Name a playable faction in Rome: Total War (2004)
+Julii | House of Julii | 12
+Brutii | House of Brutii | 9
+Scipii | House of Scipii | 9
+SPQR | Senate | 6
+Carthage | 8
+Gaul | Gauls | 7
+Germania | Germans | 6
+Britannia | Britons | 6
+Greek Cities | Greeks | 5
+Macedon | Macedonia | 5
+Egypt | 7
+Seleucid Empire | Seleucids | 4
+Parthia | 4
+Pontus | 3
+Armenia | 2
+Dacia | 2
+Thrace | 2
+Scythia | 2
+Numidia | 2
+Spain | 2
+
+## strat-0087 | medium | Name a turn-based squad tactics game other than XCOM
+Phoenix Point | 8
+Xenonauts | 6
+Jagged Alliance | Jagged Alliance 2 | 8
+UFO: Aftermath | 1
+Mutant Year Zero: Road to Eden | Mutant Year Zero | 5
+Gears Tactics | 6
+Mario + Rabbids Kingdom Battle | Mario + Rabbids | 8
+Marvel's Midnight Suns | Midnight Suns | 4
+Hard West | 3
+Phantom Doctrine | 2
+Invisible, Inc. | 2
+Warhammer 40,000: Chaos Gate – Daemonhunters | Chaos Gate | 2
+BattleTech | 3
+Silent Storm | 1
+Jagged Alliance 3 | 2
+Xenonauts 2 | 1
+Classified: France '44 | 1
+Corruption 2029 | 1
+Miasma Chronicles | 1
+Tactical Breach Wizards | 1
+Valkyria Chronicles | 3
+Fallout Tactics | 2
+Into the Breach | 4
+Othercide | 1
+Wasteland 3 | 1
+Shadowrun Returns | 1
+Banner Saga | 1
+
+## strat-0088 | easy | Name a unit you can build in any Command & Conquer game
+Mammoth Tank | 14
+Orca | 6
+Commando | 6
+Engineer | 6
+Harvester | 6
+MCV | Mobile Construction Vehicle | 4
+Apocalypse Tank | 8
+Kirov Airship | Kirov | 12
+Tanya | 6
+Rhino Tank | 4
+Stealth Tank | 4
+Flame Tank | 3
+Recon Bike | 2
+Humvee | 2
+Minigunner | 2
+Rocket Soldier | 2
+Grenadier | 2
+Light Tank | 2
+Medium Tank | 2
+Artillery | 2
+MLRS | 1
+Apache | 1
+Chinook | 1
+Hover MRLS | 1
+Titan | 2
+Wolverine | 1
+Mammoth Mk. II | 1
+Cyborg | 1
+Cyborg Commando | 1
+Banshee | 1
+Tick Tank | 1
+Avatar | 1
+Scorpion Tank | 1
+Venom | 1
+Vertigo Bomber | 1
+Zone Trooper | 1
+Juggernaut | 1
+Predator Tank | 1
+Pitbull | 1
+Overlord Tank | Overlord | 3
+Dragon Tank | 1
+Crusader Tank | 1
+Paladin Tank | 1
+Tomahawk | 1
+Scud Launcher | 1
+Technical | 1
+Rocket Buggy | 1
+Marauder Tank | 1
+Comanche | 1
+Raptor | 1
+Aurora Bomber | 1
+Tesla Trooper | 3
+Conscript | 3
+Prism Tank | 3
+Mirage Tank | 3
+Chrono Legionnaire | 2
+Yuri | 2
+Terror Drone | 2
+Desolator | 2
+Spy | 2
+Attack Dog | 2
+Tesla Tank | 1
+Battle Fortress | 1
+Dreadnought | 2
+GI | 2
+Rocketeer | 1
+Navy SEAL | 1
+Crazy Ivan | 1
+Flak Trooper | 1
+V3 Launcher | 1
+Harrier | 1
+Black Eagle | 1
+IFV | 1
+Aircraft Carrier | 1
+Giant Squid | 1
+Dolphin | 1
+Typhoon Attack Sub | 1
+Brute | 1
+Magnetron | 1
+Lasher Tank | 1
+Gattling Tank | 1
+Mastermind | 1
+Floating Disc | 1
+Boomer | 1
+Siege Chopper | 1
+Guardian GI | 1
+Demolition Truck | 1
+
+## strat-0089 | medium | Name an Age of Empires IV civilization or variant civ
+notes: Base game and DLC civilizations/variants released before 2025
+English | 14
+French | 12
+Holy Roman Empire | HRE | 10
+Rus | 8
+Mongols | 10
+Chinese | 8
+Delhi Sultanate | Delhi | 6
+Abbasid Dynasty | Abbasid | 6
+Ottomans | 5
+Malians | 4
+Byzantines | 4
+Japanese | 5
+Ayyubids | 2
+Jeanne d'Arc | Joan of Arc | 2
+Order of the Dragon | 2
+Zhu Xi's Legacy | 1
+Knights Templar | 2
+House of Lancaster | 1
+
+## strat-0090 | hard | Name a planet or moon from the StarCraft universe
+Aiur | 16
+Char | 14
+Korhal | Korhal IV | 10
+Tarsonis | 8
+Mar Sara | 8
+Shakuras | 8
+Chau Sara | 3
+Braxis | 2
+Antiga Prime | 2
+Umoja | 2
+Moria | 1
+Zerus | 4
+Ulnar | 2
+Kaldir | 2
+Agria | 1
+Bel'Shir | 2
+Haven | 1
+Meinhoff | 1
+Redstone | 1
+Slayn | 1
+
+## strat-0091 | medium | Name a Warhammer 40,000 faction playable in a strategy game
+notes: Factions playable in Dawn of War, Gladius, Battlesector, Mechanicus, Chaos Gate, etc.
+Space Marines | Adeptus Astartes | 16
+Orks | 12
+Eldar | Aeldari; Craftworlds | 8
+Chaos Space Marines | Chaos | 9
+Imperial Guard | Astra Militarum | 7
+Necrons | 8
+Tau | T'au Empire | 6
+Tyranids | 6
+Dark Eldar | Drukhari | 4
+Sisters of Battle | Adepta Sororitas | 4
+Adeptus Mechanicus | 3
+Grey Knights | 3
+Imperial Knights | 1
+Genestealer Cults | 1
+Chaos Daemons | 1
+Adeptus Custodes | Custodes | 1
+Blood Angels | 1
+Space Wolves | 1
+
+## strat-0092 | easy | Name a non-hero unit from Warcraft III
+Footman | 14
+Peasant | 8
+Peon | 8
+Grunt | 12
+Knight | 6
+Rifleman | 5
+Priest | 3
+Sorceress | 3
+Spell Breaker | 2
+Gryphon Rider | 4
+Mortar Team | 2
+Siege Engine | 1
+Flying Machine | 1
+Dragonhawk Rider | 1
+Militia | 1
+Troll Headhunter | Headhunter | 3
+Troll Berserker | 1
+Tauren | 4
+Raider | 3
+Kodo Beast | 2
+Wind Rider | 2
+Troll Batrider | Batrider | 1
+Shaman | 1
+Witch Doctor | 1
+Spirit Walker | 1
+Demolisher | 1
+Ghoul | 6
+Crypt Fiend | 4
+Gargoyle | 3
+Abomination | 4
+Meat Wagon | 3
+Necromancer | 3
+Banshee | 2
+Frost Wyrm | 5
+Obsidian Statue | 1
+Destroyer | 1
+Acolyte | 2
+Shade | 1
+Wisp | 4
+Archer | 3
+Huntress | 3
+Glaive Thrower | 1
+Dryad | 2
+Druid of the Claw | 2
+Druid of the Talon | 2
+Mountain Giant | 2
+Hippogryph | 1
+Hippogryph Rider | 1
+Chimaera | 2
+Faerie Dragon | 1
+Water Elemental | 2
+Spirit Wolf | 1
+Skeleton Warrior | 1
+
+## strat-0093 | hard | Name a real-time tactics (RTT) game
+notes: Real-time games focused on controlling squads or armies without base-building
+Commandos: Behind Enemy Lines | Commandos | 12
+Commandos 2: Men of Courage | Commandos 2 | 4
+Commandos: Origins | 1
+Desperados: Wanted Dead or Alive | Desperados | 4
+Desperados III | 6
+Shadow Tactics: Blades of the Shogun | Shadow Tactics | 8
+Shadow Gambit: The Cursed Crew | Shadow Gambit | 2
+Myth: The Fallen Lords | Myth | 4
+Ground Control | 3
+World in Conflict | 6
+Close Combat | 3
+Men of War | 5
+Sudden Strike | 3
+Wargame: Red Dragon | Wargame | 4
+Steel Division | 3
+Codename: Panzers | 1
+Syndicate | 3
+Door Kickers | 3
+Blitzkrieg | 2
+Robin Hood: The Legend of Sherwood | 1
+Partisans 1941 | 1
+Aliens: Dark Descent | 2
+Warhammer: Dark Omen | 1
+Total War | 3
+WARNO | 1
+Broken Arrow | 1
+Company of Heroes | 2
+
+## strat-0094 | medium | Name a strategy game set during the Cold War or the modern era
+World in Conflict | 12
+Wargame: European Escalation | 3
+Wargame: AirLand Battle | 3
+Wargame: Red Dragon | 5
+Command & Conquer: Generals | Generals | 10
+Act of War | 3
+Broken Arrow | 4
+WARNO | 4
+Regiments | 2
+Supreme Ruler | 2
+Command: Modern Operations | 2
+Twilight Struggle | 3
+DEFCON | 5
+Tom Clancy's EndWar | EndWar | 3
+Cuban Missile Crisis | 1
+Men of War: Vietnam | 1
+Balance of Power | 2
+Harpoon | 2
+Phantom Doctrine | 2
+
+## strat-0095 | medium | Name a StarCraft unit that is not in StarCraft II's multiplayer
+notes: Original StarCraft / Brood War units absent from SC2 multiplayer (as of 2025)
+Firebat | 12
+Medic | 10
+Vulture | 8
+Goliath | 8
+Science Vessel | 6
+Valkyrie | 4
+Wraith | 7
+Dragoon | 12
+Reaver | 6
+Scout | 4
+Corsair | 4
+Arbiter | 5
+Dark Archon | 4
+Shuttle | 4
+Defiler | 6
+Guardian | 5
+Devourer | 4
+Scourge | 5
+
+## strat-0096 | easy | Name a strategy game set in World War II
+Company of Heroes | CoH | 16
+Company of Heroes 2 | CoH2 | 8
+Company of Heroes 3 | CoH3 | 6
+Hearts of Iron IV | HoI4; Hearts of Iron | 14
+Steel Division | Steel Division 2 | 4
+Men of War | 5
+Blitzkrieg | 3
+Sudden Strike | 3
+Panzer General | 3
+Commandos | 4
+Close Combat | 2
+Order of Battle | 1
+Unity of Command | 2
+Panzer Corps | 2
+Codename: Panzers | 1
+Axis & Allies | 3
+Gary Grigsby's War in the East | War in the East | 1
+Theatre of War | 1
+Battlestations: Midway | 1
+Graviteam Tactics | 1
+Combat Mission | 2
+Call to Arms | 1
+R.U.S.E. | 2
+Gates of Hell | Call to Arms – Gates of Hell | 1
+Strategic Command | 1
+Partisans 1941 | 1
+Classified: France '44 | 1
+Making History | 1
+
+## strat-0097 | hard | Name an item from Warcraft III
+notes: Shop, neutral and drop items from melee games and campaigns
+Boots of Speed | 8
+Claws of Attack | 7
+Ring of Protection | 5
+Potion of Healing | 6
+Potion of Mana | 3
+Scroll of Town Portal | Town Portal | 7
+Orb of Fire | 4
+Orb of Frost | 4
+Orb of Lightning | 3
+Orb of Venom | 3
+Orb of Darkness | 2
+Orb of Corruption | 2
+Mask of Death | 4
+Crown of Kings | 4
+Kelen's Dagger of Escape | Kelen's Dagger | 3
+Wand of Negation | 2
+Staff of Teleportation | 2
+Tome of Experience | 2
+Tome of Strength | 2
+Tome of Agility | 2
+Tome of Intelligence | 2
+Gloves of Haste | 3
+Periapt of Vitality | 3
+Ring of Regeneration | 3
+Circlet of Nobility | 2
+Ankh of Reincarnation | Ankh | 4
+Scepter of Healing | 1
+Sobi Mask | 2
+Mantle of Intelligence | 2
+Talisman of Evasion | 2
+Wand of Illusion | 1
+Wand of Lightning Shield | 1
+Dust of Appearance | 2
+Moonstone | 1
+Orb of Slow | 1
+Gem of True Seeing | 2
+Healing Salve | 2
+Clarity Potion | 1
+Slippers of Agility | 1
+Gauntlets of Ogre Strength | 1
+Belt of Giant Strength | 1
+Robe of the Magi | 1
+Boots of Quel'Thalas | 1
+Frostmourne | 2
+
+## strat-0098 | medium | Name a strategy game about building railways or transport networks
+Railroad Tycoon | 10
+Railroad Tycoon II | 4
+Railroad Tycoon 3 | 2
+Sid Meier's Railroads! | Railroads | 4
+Transport Tycoon | Transport Tycoon Deluxe | 10
+OpenTTD | 6
+Transport Fever | 3
+Transport Fever 2 | 5
+Train Fever | 2
+Railway Empire | 4
+Railway Empire 2 | 2
+Mini Metro | 8
+Mini Motorways | 4
+Cities in Motion | 3
+Cities in Motion 2 | 1
+Chris Sawyer's Locomotion | Locomotion | 2
+Industry Giant II | 1
+Rise of Industry | 1
+Railroad Corporation | 1
+Workers & Resources: Soviet Republic | 1
+Airline Tycoon | 1
+Train Valley | 1
+NIMBY Rails | 1
+
+## strat-0099 | easy | Name a tile improvement you can build in Civilization
+notes: Worker/Builder improvements, including civilization-unique ones, from Civ I–VI
+Farm | 16
+Mine | 14
+Quarry | 6
+Plantation | 5
+Camp | 4
+Pasture | 5
+Fishing Boats | 4
+Lumber Mill | 4
+Trading Post | 4
+Road | 8
+Railroad | 6
+Fort | 3
+Oil Well | 3
+Offshore Platform | 2
+Irrigation | 6
+Windmill | 1
+Workshop | 1
+Cottage | 2
+Village | 1
+Town | 1
+Hamlet | 1
+Watermill | 1
+Ski Resort | 1
+Seaside Resort | 1
+Beach Resort | 1
+Solar Farm | 1
+Wind Farm | 1
+Academy | 1
+Customs House | 1
+Manufactory | 1
+Citadel | 1
+Landmark | 1
+Moai | 2
+Chateau | 1
+Terrace Farm | 1
+Kasbah | 1
+Polder | 1
+Feitoria | 1
+Sphinx | 1
+Great Wall | 1
+Pairidaeza | 1
+Stepwell | 1
+Ziggurat | 1
+Mekewap | 1
+Chemamull | 1
+Outback Station | 1
+Kampung | 1
+Golf Course | 1
+Missile Silo | 1
+Airstrip | 1
+Mountain Tunnel | 1
+
+## strat-0100 | hard | Name an expansion for Crusader Kings II
+notes: Major expansions released 2012–2018, plus Ruler Designer
+The Old Gods | 10
+Sword of Islam | 5
+Legacy of Rome | 5
+Sunset Invasion | 4
+The Republic | 5
+Sons of Abraham | 4
+Rajas of India | 4
+Charlemagne | 6
+Way of Life | 5
+Horse Lords | 5
+Conclave | 4
+The Reaper's Due | 5
+Monks and Mystics | 5
+Jade Dragon | 4
+Holy Fury | 6
+Ruler Designer | 3

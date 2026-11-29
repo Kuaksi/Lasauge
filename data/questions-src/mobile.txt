@@ -1,0 +1,3604 @@
+## mob-0001 | easy | Name a card in Clash Royale
+notes: Troop, spell and building cards released before 2025
+Hog Rider | 12
+P.E.K.K.A | 8
+Mega Knight | 8
+Goblin Barrel | 5
+Giant | 5
+Knight | 5
+Musketeer | 4
+Baby Dragon | 4
+Wizard | 4
+Prince | 4
+Golem | 3
+Balloon | 3
+Skeleton Army | 4
+Valkyrie | 4
+Witch | 3
+Archers | 3
+Barbarians | 3
+Minions | 3
+Fireball | 4
+The Log | 4
+Zap | 3
+Arrows | 3
+Rocket | 2
+Lightning | 2
+Freeze | 2
+Poison | 2
+Rage | 1
+Mirror | 1
+Clone | 1
+Tornado | 2
+Graveyard | 2
+Earthquake | 1
+Barbarian Barrel | 1
+Giant Snowball | 1
+Royal Delivery | 1
+Goblins | 2
+Skeletons | 2
+Bomber | 1
+Mini P.E.K.K.A | 3
+Spear Goblins | 1
+Giant Skeleton | 2
+Minion Horde | 2
+Ice Wizard | 2
+Royal Giant | 2
+Guards | 1
+Princess | 2
+Dark Prince | 1
+Three Musketeers | 2
+Lava Hound | 2
+Ice Spirit | 1
+Fire Spirit | Fire Spirits | 1
+Electro Spirit | 1
+Heal Spirit | 1
+Miner | 2
+Sparky | 2
+Bowler | 1
+Lumberjack | 1
+Battle Ram | 1
+Inferno Dragon | 2
+Inferno Tower | 2
+Ice Golem | 1
+Mega Minion | 1
+Dart Goblin | 1
+Goblin Gang | 1
+Electro Wizard | E-Wiz | 2
+Elite Barbarians | 1
+Hunter | 1
+Executioner | 1
+Bandit | 1
+Royal Recruits | 1
+Night Witch | 1
+Bats | 1
+Royal Ghost | 1
+Ram Rider | 1
+Zappies | 1
+Rascals | 1
+Cannon Cart | 1
+Skeleton Barrel | 1
+Flying Machine | 1
+Wall Breakers | 1
+Royal Hogs | 1
+Goblin Giant | 1
+Fisherman | 1
+Magic Archer | 1
+Electro Dragon | 1
+Firecracker | 1
+Mighty Miner | 1
+Elixir Golem | 1
+Battle Healer | 1
+Skeleton King | 1
+Archer Queen | 1
+Golden Knight | 1
+Monk | 1
+Skeleton Dragons | 1
+Mother Witch | 1
+Electro Giant | 1
+Phoenix | 1
+Little Prince | 1
+Cannon | 1
+Tesla | 1
+Mortar | 1
+X-Bow | 2
+Bomb Tower | 1
+Goblin Hut | 1
+Barbarian Hut | 1
+Furnace | 1
+Tombstone | 1
+Elixir Collector | 1
+Goblin Cage | 1
+Goblin Drill | 1
+
+## mob-0002 | medium | Name a bird or pig character from Angry Birds
+notes: Named characters from the Angry Birds games and films
+Red | 18
+Chuck | 12
+Bomb | 12
+Matilda | 6
+The Blues | 6
+Jay | 1
+Jake | 1
+Jim | 1
+Terence | 5
+Hal | 3
+Bubbles | 3
+Stella | 4
+Silver | 2
+Mighty Eagle | 6
+King Pig | 6
+Corporal Pig | 2
+Foreman Pig | 2
+Leonard | 2
+Chef Pig | 1
+Professor Pig | 1
+Zeta | 1
+Willow | 1
+Poppy | 1
+Dahlia | 1
+Luca | 1
+Gale | 1
+
+## mob-0003 | easy | Name a playable character in Genshin Impact
+notes: Characters released before 2025 (up to version 5.2)
+Traveler | Aether; Lumine | 6
+Hu Tao | 8
+Raiden Shogun | Raiden; Ei | 8
+Zhongli | 8
+Venti | 7
+Klee | 5
+Diluc | 5
+Keqing | 4
+Ganyu | 4
+Xiao | 4
+Tartaglia | Childe | 4
+Kaedehara Kazuha | Kazuha | 4
+Kamisato Ayaka | Ayaka | 3
+Nahida | 4
+Furina | 4
+Neuvillette | 3
+Yae Miko | 3
+Amber | 3
+Kaeya | 3
+Lisa | 2
+Barbara | 2
+Razor | 2
+Xiangling | 3
+Beidou | 2
+Xingqiu | 2
+Ningguang | 2
+Fischl | 2
+Bennett | 3
+Noelle | 2
+Chongyun | 1
+Sucrose | 1
+Jean | 2
+Qiqi | 2
+Mona | 2
+Diona | 1
+Xinyan | 1
+Albedo | 1
+Rosaria | 1
+Yanfei | 1
+Eula | 2
+Yoimiya | 2
+Sayu | 1
+Kujou Sara | 1
+Aloy | 1
+Sangonomiya Kokomi | Kokomi | 1
+Thoma | 1
+Arataki Itto | Itto | 2
+Gorou | 1
+Yun Jin | 1
+Shenhe | 1
+Kamisato Ayato | Ayato | 1
+Yelan | 1
+Kuki Shinobu | Shinobu | 1
+Shikanoin Heizou | Heizou | 1
+Tighnari | 1
+Collei | 1
+Dori | 1
+Candace | 1
+Cyno | 2
+Nilou | 1
+Layla | 1
+Wanderer | Scaramouche | 2
+Faruzan | 1
+Yaoyao | 1
+Alhaitham | 2
+Dehya | 1
+Mika | 1
+Baizhu | 1
+Kaveh | 1
+Kirara | 1
+Lyney | 1
+Lynette | 1
+Freminet | 1
+Wriothesley | 1
+Charlotte | 1
+Navia | 1
+Chevreuse | 1
+Gaming | 1
+Xianyun | 1
+Chiori | 1
+Arlecchino | 2
+Clorinde | 1
+Sigewinne | 1
+Emilie | 1
+Sethos | 1
+Kinich | 1
+Mualani | 1
+Kachina | 1
+Xilonen | 1
+Chasca | 1
+Ororon | 1
+Lan Yan | 1
+
+## mob-0004 | hard | Name a playable character in Honkai: Star Rail
+notes: Characters released before 2025 (up to version 2.7)
+Trailblazer | Caelus; Stelle | 8
+March 7th | March | 10
+Dan Heng | 6
+Himeko | 6
+Welt | 4
+Kafka | 7
+Silver Wolf | 5
+Blade | 6
+Jing Yuan | 4
+Seele | 5
+Bronya | 4
+Clara | 3
+Gepard | 2
+Bailu | 3
+Yanqing | 2
+Luocha | 2
+Fu Xuan | 2
+Jingliu | 3
+Topaz | 1
+Dr. Ratio | Ratio | 2
+Ruan Mei | 2
+Black Swan | 2
+Sparkle | 2
+Acheron | 4
+Aventurine | 3
+Robin | 2
+Boothill | 2
+Firefly | 4
+Jade | 1
+Yunli | 1
+Feixiao | 1
+Lingsha | 1
+Rappa | 1
+Sunday | 1
+Fugue | 1
+Arlan | 1
+Asta | 1
+Herta | 2
+Serval | 1
+Natasha | 1
+Pela | 1
+Sampo | 1
+Hook | 1
+Qingque | 1
+Sushang | 1
+Tingyun | 1
+Yukong | 1
+Luka | 1
+Lynx | 1
+Guinaifen | 1
+Hanya | 1
+Xueyi | 1
+Misha | 1
+Gallagher | 1
+Moze | 1
+Jiaoqiu | 1
+Huohuo | 1
+Argenti | 1
+Imbibitor Lunae | Dan Heng IL | 1
+
+## mob-0005 | medium | Name an item you can use in Pokémon GO
+Poké Ball | 14
+Great Ball | 7
+Ultra Ball | 8
+Master Ball | 5
+Premier Ball | 2
+Razz Berry | 7
+Nanab Berry | 3
+Pinap Berry | 4
+Golden Razz Berry | 3
+Silver Pinap Berry | 1
+Potion | 3
+Super Potion | 1
+Hyper Potion | 1
+Max Potion | 1
+Revive | 3
+Max Revive | 1
+Lucky Egg | 5
+Incense | 5
+Lure Module | Lure | 5
+Glacial Lure Module | Glacial Lure | 1
+Mossy Lure Module | Mossy Lure | 1
+Magnetic Lure Module | Magnetic Lure | 1
+Rainy Lure Module | Rainy Lure | 1
+Golden Lure Module | Golden Lure | 1
+Star Piece | 3
+Egg Incubator | Incubator | 3
+Super Incubator | 1
+Raid Pass | 4
+Remote Raid Pass | 2
+Premium Battle Pass | 1
+Fast TM | 1
+Charged TM | 1
+Elite Fast TM | 1
+Elite Charged TM | 1
+Rare Candy | 2
+Rare Candy XL | 1
+Sinnoh Stone | 1
+Unova Stone | 1
+King's Rock | 1
+Metal Coat | 1
+Dragon Scale | 1
+Up-Grade | 1
+Sun Stone | 1
+Mysterious Component | 1
+Poffin | 1
+Daily Adventure Incense | 1
+
+## mob-0006 | easy | Name a crewmate color in Among Us
+notes: The 18 standard colors
+Red | 20
+Blue | 10
+Green | 8
+Pink | 6
+Orange | 5
+Yellow | 6
+Black | 6
+White | 5
+Purple | 6
+Brown | 3
+Cyan | 4
+Lime | 4
+Maroon | 2
+Rose | 2
+Banana | 2
+Gray | Grey | 2
+Tan | 1
+Coral | 1
+
+## mob-0007 | medium | Name a brawler in Brawl Stars
+notes: Brawlers released before 2025
+Shelly | 12
+Colt | 8
+Spike | 7
+Leon | 6
+El Primo | 6
+Mortis | 5
+Crow | 5
+Bull | 4
+Brock | 3
+Rico | 3
+Barley | 2
+Jessie | 2
+Nita | 3
+Dynamike | 3
+Poco | 3
+Bo | 2
+Piper | 3
+Pam | 2
+Tara | 2
+Darryl | 2
+Penny | 2
+Frank | 2
+Gene | 2
+Tick | 1
+Rosa | 1
+Carl | 1
+Bibi | 2
+8-Bit | 2
+Sandy | 2
+Bea | 1
+Emz | 1
+Mr. P | 1
+Max | 1
+Jacky | 1
+Gale | 1
+Nani | 1
+Sprout | 1
+Surge | 2
+Colette | 1
+Amber | 1
+Lou | 1
+Byron | 1
+Edgar | 2
+Colonel Ruffs | Ruffs | 1
+Stu | 1
+Belle | 1
+Squeak | 1
+Grom | 1
+Buzz | 1
+Griff | 1
+Ash | 1
+Meg | 1
+Lola | 1
+Fang | 1
+Eve | 1
+Janet | 1
+Bonnie | 1
+Otis | 1
+Sam | 1
+Gus | 1
+Buster | 1
+Chester | 1
+Gray | 1
+Mandy | 1
+R-T | 1
+Willow | 1
+Maisie | 1
+Hank | 1
+Cordelius | 1
+Doug | 1
+Pearl | 1
+Chuck | 1
+Charlie | 1
+Mico | 1
+Kit | 1
+Larry and Lawrie | Larry; Lawrie | 1
+Melodie | 1
+Angelo | 1
+Draco | 1
+Lily | 1
+Berry | 1
+Clancy | 1
+Moe | 1
+Kenji | 1
+Shade | 1
+Juju | 1
+
+## mob-0008 | hard | Name a 5-star weapon in Genshin Impact
+notes: Weapons released before 2025
+Wolf's Gravestone | 8
+Staff of Homa | Homa | 8
+Aquila Favonia | 5
+Skyward Blade | 3
+Mistsplitter Reforged | Mistsplitter | 4
+Primordial Jade Cutter | 4
+Freedom-Sworn | 3
+Summit Shaper | 2
+Haran Geppaku Futsu | 2
+Key of Khaj-Nisut | 2
+Light of Foliar Incision | 1
+Splendor of Tranquil Waters | 1
+Uraku Misugiri | 1
+Absolution | 1
+Skyward Pride | 2
+The Unforged | 2
+Song of Broken Pines | 2
+Redhorn Stonethresher | 2
+Beacon of the Reed Sea | 1
+Verdict | 1
+Primordial Jade Winged-Spear | 3
+Skyward Spine | 2
+Vortex Vanquisher | 2
+Calamity Queller | 2
+Engulfing Lightning | 4
+Staff of the Scarlet Sands | 1
+Crimson Moon's Semblance | 1
+Amos' Bow | 3
+Skyward Harp | 2
+Elegy for the End | 2
+Thundering Pulse | 2
+Polar Star | 1
+Aqua Simulacra | 1
+Hunter's Path | 1
+The First Great Magic | 1
+Skyward Atlas | 2
+Lost Prayer to the Sacred Winds | 2
+Memory of Dust | 1
+Everlasting Moonglow | 1
+Kagura's Verity | 2
+A Thousand Floating Dreams | 1
+Tulaytullah's Remembrance | 1
+Tome of the Eternal Flow | 1
+Cashflow Supervision | 1
+Jadefall's Splendor | 1
+
+## mob-0009 | medium | Name an endless runner mobile game
+Subway Surfers | 22
+Temple Run | 14
+Temple Run 2 | 4
+Jetpack Joyride | 8
+Minion Rush | Despicable Me: Minion Rush | 5
+Sonic Dash | 5
+Crossy Road | 4
+Canabalt | 2
+Alto's Adventure | 4
+Alto's Odyssey | 2
+Talking Tom Gold Run | 3
+Super Mario Run | 4
+Rayman Jungle Run | 2
+Rayman Fiesta Run | 1
+Zombie Tsunami | 2
+Into the Dead | 1
+Agent Dash | 1
+Spider-Man Unlimited | 1
+Monster Dash | 1
+Smash Hit | 1
+Tiny Wings | 1
+Line Runner | 1
+Run Sausage Run! | 1
+Pac-Man 256 | 1
+Fun Run | 1
+Robot Unicorn Attack | 2
+Ski Safari | 1
+Doodle Jump | 1
+Looney Tunes Dash | 1
+Sonic Dash 2: Sonic Boom | 1
+Lara Croft: Relic Run | 1
+
+## mob-0010 | medium | Name a game made by Supercell
+notes: Globally released or soft-launched Supercell games
+Clash of Clans | 30
+Clash Royale | 25
+Brawl Stars | 18
+Hay Day | 12
+Boom Beach | 8
+Squad Busters | 5
+mo.co | 2
+Clash Mini | 2
+Clash Quest | 2
+Everdale | 1
+Rush Wars | 1
+Hay Day Pop | 1
+Spooky Pop | 1
+Smash Land | 1
+Battle Buddies | 1
+Pets vs Orcs | 1
+Gunshine | 1
+
+## mob-0011 | easy | Name a troop or hero in Clash of Clans
+notes: Home Village troops, Super Troops, Siege Machines and heroes (incl. Builder Base heroes) released before 2025
+Barbarian | 12
+Archer | 9
+Giant | 7
+Goblin | 5
+Wall Breaker | 5
+Hog Rider | 8
+P.E.K.K.A | 7
+Dragon | 6
+Balloon | 5
+Wizard | 5
+Healer | 3
+Baby Dragon | 3
+Miner | 3
+Electro Dragon | 3
+Yeti | 2
+Dragon Rider | 2
+Electro Titan | 1
+Root Rider | 1
+Thrower | 1
+Minion | 3
+Valkyrie | 3
+Golem | 3
+Witch | 2
+Lava Hound | 2
+Bowler | 2
+Ice Golem | 1
+Headhunter | 1
+Apprentice Warden | 1
+Druid | 1
+Super Barbarian | 1
+Super Archer | 1
+Super Giant | 1
+Sneaky Goblin | 1
+Super Wall Breaker | 1
+Rocket Balloon | 1
+Super Wizard | 1
+Super Dragon | 1
+Inferno Dragon | 1
+Super Minion | 1
+Super Valkyrie | 1
+Super Witch | 1
+Ice Hound | 1
+Super Bowler | 1
+Super Miner | 1
+Super Hog Rider | 1
+Barbarian King | 6
+Archer Queen | 5
+Grand Warden | 3
+Royal Champion | 2
+Minion Prince | 1
+Battle Machine | 1
+Battle Copter | 1
+Wall Wrecker | 1
+Battle Blimp | 1
+Stone Slammer | 1
+Siege Barracks | 1
+Log Launcher | 1
+Flame Flinger | 1
+Battle Drill | 1
+
+## mob-0012 | easy | Name a game in the Angry Birds series
+notes: Rovio's Angry Birds games and spin-offs, including Bad Piggies
+Angry Birds | 18
+Angry Birds 2 | 10
+Angry Birds Star Wars | 8
+Angry Birds Space | 7
+Angry Birds Rio | 6
+Angry Birds Seasons | 5
+Angry Birds Go! | 4
+Angry Birds Epic | 3
+Angry Birds Transformers | 3
+Angry Birds Star Wars II | 2
+Angry Birds Friends | 2
+Angry Birds Evolution | 1
+Angry Birds Fight! | 1
+Angry Birds Dream Blast | 1
+Angry Birds Match | 1
+Angry Birds POP! | 1
+Angry Birds Blast | 1
+Angry Birds Journey | 1
+Angry Birds Stella | 1
+Angry Birds Stella POP! | 1
+Angry Birds Action! | 1
+Angry Birds Reloaded | 1
+Angry Birds Islands | 1
+Angry Birds Trilogy | 1
+Angry Birds VR: Isle of Pigs | Isle of Pigs | 1
+Bad Piggies | 4
+
+## mob-0013 | hard | Name a boss in Genshin Impact
+notes: Normal (world) bosses and weekly bosses released before 2025
+Stormterror | Dvalin | 6
+Andrius | Wolf of the North | 4
+Childe | Tartaglia | 5
+Azhdaha | 4
+La Signora | Signora | 5
+Raiden Shogun | Magatsu Mitake Narukami no Mikoto | 4
+Shouki no Kami | Scaramouche | 3
+Guardian of Apep's Oasis | Apep | 2
+All-Devouring Narwhal | Narwhal | 2
+The Knave | 1
+Oceanid | 3
+Pyro Regisvine | 2
+Cryo Regisvine | 2
+Electro Hypostasis | 2
+Anemo Hypostasis | 2
+Geo Hypostasis | 2
+Cryo Hypostasis | 1
+Hydro Hypostasis | 1
+Dendro Hypostasis | 1
+Primo Geovishap | 1
+Thunder Manifestation | 1
+Golden Wolflord | 1
+Bathysmal Vishap Herd | 1
+Maguu Kenki | 1
+Perpetual Mechanical Array | 1
+Ruin Serpent | 1
+Jadeplume Terrorshroom | 1
+Setekh Wenut | 1
+Aeonblight Drake | 1
+Algorithm of Semi-Intransient Matrix of Overseer Network | 1
+Emperor of Fire and Iron | 1
+Millennial Pearl Seahorse | 1
+Hydro Tulpa | 1
+Icewind Suite | 1
+Experimental Field Generator | 1
+Solitary Suanni | 1
+Legatus Golem | 1
+Iniquitous Baptist | 1
+Prototype Cal. Breguet | 1
+
+## mob-0014 | easy | Name a gacha game
+notes: Games built around randomized character/item pulls
+Genshin Impact | 25
+Honkai: Star Rail | Star Rail; HSR | 12
+Zenless Zone Zero | ZZZ | 6
+Fate/Grand Order | FGO | 7
+Arknights | 5
+Azur Lane | 3
+Blue Archive | 4
+Summoners War | 3
+Raid: Shadow Legends | Raid | 4
+Fire Emblem Heroes | 3
+Dragalia Lost | 1
+Granblue Fantasy | 2
+Goddess of Victory: Nikke | Nikke | 3
+Honkai Impact 3rd | 3
+Punishing: Gray Raven | 2
+Wuthering Waves | 4
+Umamusume: Pretty Derby | Uma Musume | 2
+Epic Seven | 2
+Marvel Strike Force | 1
+Dragon Ball Z: Dokkan Battle | Dokkan Battle | 3
+One Piece Treasure Cruise | 1
+Bleach: Brave Souls | 1
+Pokémon Masters EX | 1
+Final Fantasy Brave Exvius | 1
+Monster Strike | 1
+Puzzle and Dragons | 1
+AFK Arena | 2
+Reverse: 1999 | 1
+Tower of Fantasy | 1
+Love and Deepspace | 1
+Girls' Frontline | 1
+Cookie Run: Kingdom | 2
+Star Wars: Galaxy of Heroes | 2
+Limbus Company | 1
+The Seven Deadly Sins: Grand Cross | 1
+Dragon Ball Legends | 1
+Princess Connect! Re:Dive | 1
+Pokémon TCG Pocket | 1
+
+## mob-0015 | medium | Name a game mode in Brawl Stars
+notes: Modes that have appeared in Brawl Stars before 2025
+Gem Grab | 16
+Showdown | Solo Showdown | 14
+Duo Showdown | 4
+Brawl Ball | 12
+Heist | 7
+Bounty | 6
+Siege | 4
+Hot Zone | 5
+Knockout | 5
+Wipeout | 2
+Duels | 3
+Big Game | 2
+Robo Rumble | 2
+Boss Fight | 2
+Present Plunder | 1
+Payload | 1
+Basket Brawl | 1
+Volley Brawl | 1
+Hold the Trophy | 1
+Trophy Thieves | 1
+Lone Star | 1
+Takedown | 1
+Hunters | 1
+Trio Showdown | 1
+Brawl Hockey | 1
+Dodgebrawl | 1
+Last Stand | 1
+Super City Rampage | 1
+
+## mob-0016 | medium | Name a building or defense in Clash of Clans
+notes: Home Village buildings, defenses and traps released before 2025
+Town Hall | 14
+Cannon | 8
+Archer Tower | 8
+Mortar | 5
+Inferno Tower | 6
+X-Bow | 5
+Eagle Artillery | 3
+Wizard Tower | 4
+Air Defense | 5
+Air Sweeper | 2
+Hidden Tesla | 3
+Bomb Tower | 2
+Scattershot | 2
+Monolith | 1
+Spell Tower | 1
+Multi-Archer Tower | 1
+Ricochet Cannon | 1
+Firespitter | 1
+Walls | Wall | 3
+Gold Mine | 4
+Elixir Collector | 4
+Dark Elixir Drill | 1
+Gold Storage | 2
+Elixir Storage | 2
+Dark Elixir Storage | 1
+Barracks | 3
+Dark Barracks | 1
+Army Camp | 3
+Laboratory | 2
+Spell Factory | 1
+Dark Spell Factory | 1
+Clan Castle | 3
+Workshop | 1
+Pet House | 1
+Blacksmith | 1
+Hero Hall | 1
+Builder's Hut | 2
+Bomb | 1
+Spring Trap | 1
+Giant Bomb | 1
+Air Bomb | 1
+Seeking Air Mine | 1
+Skeleton Trap | 1
+Tornado Trap | 1
+
+## mob-0017 | easy | Name a match-3 puzzle game on mobile
+Candy Crush Saga | Candy Crush | 30
+Candy Crush Soda Saga | 4
+Bejeweled Blitz | 4
+Bejeweled | 5
+Homescapes | 5
+Gardenscapes | 5
+Toon Blast | 3
+Toy Blast | 2
+Royal Match | 6
+Farm Heroes Saga | 3
+Puzzle and Dragons | 2
+Empires and Puzzles | 2
+Best Fiends | 2
+Cookie Jam | 2
+Disney Emoji Blitz | 1
+Angry Birds Match | 1
+Pokémon Shuffle | 1
+Lily's Garden | 1
+Matchington Mansion | 1
+Fishdom | 1
+Bejeweled Stars | 1
+Juice Jam | 1
+Jelly Splash | 1
+Puzzle Quest 3 | 1
+Royal Kingdom | 1
+Project Makeover | 1
+Candy Crush Jelly Saga | 1
+Candy Crush Friends Saga | 1
+Jewel Quest | 1
+Marvel Puzzle Quest | 1
+
+## mob-0018 | hard | Name a playable agent in Zenless Zone Zero
+notes: Agents released before 2025 (up to version 1.4)
+Anby | Anby Demara | 8
+Billy | Billy Kid | 6
+Nicole | Nicole Demara | 7
+Ellen | Ellen Joe | 9
+Lycaon | Von Lycaon | 4
+Rina | Alexandrina | 3
+Grace | Grace Howard | 3
+Koleda | Koleda Belobog | 3
+Anton | Anton Ivanov | 2
+Ben | Ben Bigger | 2
+Soukaku | 2
+Corin | Corin Wickes | 2
+Nekomata | Nekomiya Mana | 3
+Zhu Yuan | 4
+Qingyi | 2
+Jane Doe | Jane | 4
+Seth | Seth Lowell | 1
+Caesar | Caesar King | 2
+Burnice | Burnice White | 2
+Lucy | Luciana | 1
+Piper | Piper Wheel | 1
+Yanagi | Tsukishiro Yanagi | 2
+Lighter | 1
+Harumasa | Asaba Harumasa | 2
+Miyabi | Hoshimi Miyabi | 4
+
+## mob-0019 | easy | Name a plant from Plants vs. Zombies
+notes: Plants from the original Plants vs. Zombies (2009)
+Peashooter | 18
+Sunflower | 14
+Wall-nut | 10
+Cherry Bomb | 8
+Potato Mine | 5
+Snow Pea | 5
+Chomper | 6
+Repeater | 4
+Puff-shroom | 2
+Sun-shroom | 2
+Fume-shroom | 2
+Grave Buster | 1
+Hypno-shroom | 1
+Scaredy-shroom | 1
+Ice-shroom | 2
+Doom-shroom | 2
+Lily Pad | 2
+Squash | 3
+Threepeater | 2
+Tangle Kelp | 1
+Jalapeno | 3
+Spikeweed | 2
+Torchwood | 2
+Tall-nut | 3
+Sea-shroom | 1
+Plantern | 1
+Cactus | 1
+Blover | 1
+Split Pea | 1
+Starfruit | 1
+Pumpkin | 2
+Magnet-shroom | 1
+Cabbage-pult | 2
+Flower Pot | 1
+Kernel-pult | 1
+Coffee Bean | 1
+Garlic | 1
+Umbrella Leaf | 1
+Marigold | 1
+Melon-pult | 2
+Gatling Pea | 2
+Twin Sunflower | 2
+Gloom-shroom | 1
+Cattail | 1
+Winter Melon | 2
+Gold Magnet | 1
+Spikerock | 1
+Cob Cannon | 1
+Imitater | 1
+
+## mob-0020 | medium | Name a puzzle game that is popular on mobile
+Monument Valley | 12
+Two Dots | 4
+The Room | 6
+Cut the Rope | 10
+Where's My Water? | 5
+Threes! | 3
+2048 | 8
+Flow Free | 5
+Unblock Me | 2
+Brain Out | 2
+Hitman GO | 2
+Lara Croft GO | 2
+Bad Piggies | 2
+Hidden Folks | 1
+Mekorama | 1
+Gorogoa | 1
+Machinarium | 1
+Florence | 1
+Tetris | 4
+Monument Valley 2 | 2
+Lumino City | 1
+Shadowmatic | 1
+Prune | 1
+Dots | 1
+Blek | 1
+Device 6 | 1
+Amazing Alex | 1
+Bridge Constructor | 1
+Brain Test | 2
+World of Goo | 1
+
+## mob-0021 | hard | Name an official level in Geometry Dash
+notes: Main (official) levels of the full game as of update 2.2, not user-created levels
+Stereo Madness | 16
+Back on Track | 8
+Polargeist | 7
+Dry Out | 5
+Base After Base | 5
+Can't Let Go | 5
+Jumper | 5
+Time Machine | 4
+Cycles | 4
+xStep | 4
+Clutterfunk | 5
+Theory of Everything | 5
+Electroman Adventures | 4
+Clubstep | 5
+Electrodynamix | 3
+Hexagon Force | 3
+Blast Processing | 2
+Theory of Everything 2 | 2
+Geometrical Dominator | 2
+Deadlocked | 5
+Fingerdash | 2
+Dash | 2
+
+## mob-0022 | medium | Name a nation, region or city in Genshin Impact
+notes: Places in Teyvat known before 2025 (up to version 5.2)
+Mondstadt | 14
+Liyue | 12
+Inazuma | 10
+Sumeru | 8
+Fontaine | 7
+Natlan | 6
+Snezhnaya | 5
+Khaenri'ah | 3
+Dragonspine | 3
+The Chasm | 2
+Enkanomiya | 2
+Watatsumi Island | 1
+Seirai Island | 1
+Narukami Island | 1
+Yashiori Island | 1
+Kannazuka | 1
+Tsurumi Island | 1
+Liyue Harbor | 2
+Springvale | 1
+Windrise | 1
+Stormterror's Lair | 1
+Dawn Winery | 1
+Wangshu Inn | 1
+Qingce Village | 1
+Jueyun Karst | 1
+Chenyu Vale | 1
+Ritou | 1
+Sumeru City | 1
+Port Ormos | 1
+Gandharva Ville | 1
+Aaru Village | 1
+Caravan Ribat | 1
+Court of Fontaine | 1
+Poisson | 1
+Sea of Bygone Eras | 1
+Celestia | 2
+Mt. Aocang | 1
+Inazuma City | 1
+Fortress of Meropide | 1
+Lumidouce Harbor | 1
+
+## mob-0023 | medium | Name a mobile game made by King
+notes: Games developed or published by King (Candy Crush maker)
+Candy Crush Saga | 25
+Candy Crush Soda Saga | 10
+Farm Heroes Saga | 7
+Pet Rescue Saga | 5
+Bubble Witch Saga | 5
+Bubble Witch 3 Saga | 2
+Bubble Witch 2 Saga | 2
+Candy Crush Jelly Saga | 3
+Candy Crush Friends Saga | 3
+Papa Pear Saga | 2
+Pyramid Solitaire Saga | 2
+Diamond Digger Saga | 2
+AlphaBetty Saga | 1
+Blossom Blast Saga | 1
+Scrubby Dubby Saga | 1
+Paradise Bay | 1
+Pepper Panic Saga | 1
+Farm Heroes Super Saga | 1
+Crash Bandicoot: On the Run! | 2
+Legend of Solgard | 1
+Shuffle Cats | 1
+Candy Crush Solitaire | 1
+
+## mob-0024 | hard | Name a playable Resonator in Wuthering Waves
+notes: Resonators released before 2025 (up to version 1.4)
+Rover | 10
+Yangyang | 5
+Chixia | 5
+Baizhi | 4
+Sanhua | 4
+Yuanwu | 2
+Aalto | 3
+Danjin | 3
+Mortefi | 2
+Taoqi | 2
+Jianxin | 3
+Calcharo | 4
+Encore | 5
+Lingyang | 3
+Verina | 5
+Jiyan | 6
+Yinlin | 5
+Jinhsi | 5
+Changli | 5
+Xiangli Yao | 2
+Zhezhi | 2
+Shorekeeper | 4
+Youhu | 1
+Camellya | 3
+Lumi | 1
+
+## mob-0025 | easy | Name a mobile game where you build a town, city or farm
+Hay Day | 14
+Clash of Clans | 10
+SimCity BuildIt | 8
+FarmVille 2: Country Escape | FarmVille 2 | 5
+Township | 5
+The Simpsons: Tapped Out | Tapped Out | 6
+Fallout Shelter | 6
+Pocket City | 2
+Megapolis | 1
+Family Guy: The Quest for Stuff | 2
+Animal Crossing: Pocket Camp | Pocket Camp | 5
+Boom Beach | 2
+Stardew Valley | 4
+Minecraft | 3
+Gardenscapes | 2
+Homescapes | 1
+Dragon City | 1
+Tiny Tower | 2
+Smurfs' Village | 2
+Dragon Mania Legends | 1
+My Singing Monsters | 2
+Disney Magic Kingdoms | 2
+Rise of Kingdoms | 1
+Klondike Adventures | 1
+Townscaper | 1
+Frostpunk: Beyond the Ice | 1
+
+## mob-0026 | medium | Name a crewmate task in Among Us
+notes: Common, short and long tasks on any official map (not sabotages)
+Fix Wiring | Wires | 16
+Swipe Card | Card Swipe | 14
+Download Data | 6
+Upload Data | 5
+Empty Garbage | Garbage | 6
+Empty Chute | 2
+Clear Asteroids | Asteroids | 6
+Fuel Engines | 5
+Align Engine Output | 3
+Calibrate Distributor | 2
+Chart Course | 3
+Clean O2 Filter | 3
+Divert Power | 3
+Accept Diverted Power | 1
+Inspect Sample | 2
+Prime Shields | 2
+Stabilize Steering | 2
+Start Reactor | Reactor Simon Says | 4
+Submit Scan | Medbay Scan | 5
+Unlock Manifolds | 3
+Clean Vent | 1
+Fix Weather Node | 1
+Insert Keys | 1
+Scan Boarding Pass | 1
+Water Plants | 1
+Measure Weather | 1
+Reboot Wifi | 1
+Repair Drill | 1
+Record Temperature | 1
+Replace Water Jug | 1
+Fill Canisters | 1
+Store Artifacts | 1
+Sort Samples | 1
+Run Diagnostics | 1
+Buy Beverage | 1
+Process Data | 1
+Sort Records | 1
+Polish Ruby | 1
+Make Burger | 1
+Put Away Pistols | 1
+Rewind Tapes | 1
+Unlock Safe | 1
+Develop Photos | 1
+
+## mob-0027 | hard | Name a zombie from Plants vs. Zombies
+notes: Zombies from the original Plants vs. Zombies (2009)
+Zombie | Basic Zombie; Browncoat | 10
+Conehead Zombie | Conehead | 12
+Buckethead Zombie | Buckethead | 10
+Flag Zombie | 5
+Pole Vaulting Zombie | Pole Vaulter | 5
+Newspaper Zombie | 5
+Screen Door Zombie | 3
+Football Zombie | 6
+Dancing Zombie | 6
+Backup Dancer | 2
+Ducky Tube Zombie | 2
+Snorkel Zombie | 2
+Zomboni | 4
+Zombie Bobsled Team | Bobsled Team | 2
+Dolphin Rider Zombie | Dolphin Rider | 2
+Jack-in-the-Box Zombie | 3
+Balloon Zombie | 4
+Digger Zombie | 3
+Pogo Zombie | 3
+Zombie Yeti | Yeti | 2
+Bungee Zombie | 3
+Ladder Zombie | 2
+Catapult Zombie | 2
+Gargantuar | 6
+Giga-gargantuar | 1
+Imp | 3
+Dr. Zomboss | Zomboss | 6
+
+## mob-0028 | medium | Name a hero in Mobile Legends: Bang Bang
+notes: Heroes released before 2025
+Miya | 8
+Layla | 8
+Alucard | 7
+Tigreal | 5
+Balmond | 4
+Saber | 4
+Alice | 3
+Nana | 4
+Eudora | 3
+Zilong | 4
+Fanny | 6
+Gusion | 5
+Lancelot | 4
+Chou | 4
+Franco | 4
+Johnson | 2
+Bruno | 2
+Clint | 2
+Rafaela | 2
+Estes | 2
+Hayabusa | 4
+Lesley | 2
+Granger | 2
+Kagura | 3
+Lunox | 2
+Harith | 2
+Ling | 3
+Esmeralda | 2
+Khufra | 1
+Valir | 1
+Martis | 1
+Yu Zhong | 1
+Kimmy | 1
+Natalia | 1
+Karina | 2
+Hanabi | 2
+Hanzo | 1
+Selena | 1
+Grock | 1
+Hilda | 1
+Lolita | 1
+Minotaur | 1
+Akai | 1
+Freya | 1
+Aldous | 1
+Cyclops | 1
+Gord | 1
+Argus | 1
+Odette | 1
+Pharsa | 1
+Kadita | 1
+Atlas | 1
+Brody | 1
+Beatrix | 1
+Wanwan | 1
+Yve | 1
+Paquito | 1
+Mathilda | 1
+Gloo | 1
+Fredrinn | 1
+Joy | 1
+Xavier | 1
+Arlott | 1
+Nolan | 1
+Cici | 1
+Chip | 1
+Zhuxin | 1
+Suyou | 1
+Lukas | 1
+Zhask | 1
+Moskov | 1
+Irithel | 1
+Roger | 1
+X.Borg | 1
+Leomord | 1
+Thamuz | 1
+Terizla | 1
+Kaja | 1
+Belerick | 1
+Dyrroth | 1
+Baxia | 1
+Masha | 1
+Silvanna | 1
+Barats | 1
+Benedetta | 1
+Phoveus | 1
+Aulus | 1
+Floryn | 1
+Edith | 1
+Melissa | 1
+Valentina | 1
+Aamon | 1
+Yin | 1
+Julian | 1
+Novaria | 1
+Ixia | 1
+Aurora | 1
+Harley | 1
+Vexana | 1
+Sun | 1
+Jawhead | 1
+Badang | 1
+Guinevere | 1
+Hylos | 1
+Uranus | 1
+Angela | 1
+Diggie | 1
+Carmilla | 1
+Vale | 1
+Lylia | 1
+Cecilion | 1
+Faramis | 1
+Popol and Kupa | 1
+Claude | 1
+Bane | 1
+Alpha | 1
+Ruby | 1
+Helcurt | 1
+
+## mob-0029 | easy | Name a racing game released on mobile
+notes: Racing or driving games released on iOS or Android
+Asphalt 9: Legends | Asphalt 9; Asphalt Legends | 12
+Asphalt 8: Airborne | Asphalt 8 | 8
+Real Racing 3 | 8
+Mario Kart Tour | 10
+Hill Climb Racing | 10
+Hill Climb Racing 2 | 2
+CSR Racing | 2
+CSR Racing 2 | CSR 2 | 3
+Need for Speed: No Limits | 4
+Beach Buggy Racing | 3
+Traffic Rider | 2
+Traffic Racer | 2
+Riptide GP | 1
+Rush Rally | 1
+Horizon Chase | 1
+GRID Autosport | 1
+Gear.Club | 1
+Top Drives | 1
+Dr. Driving | 2
+Drive Ahead! | 1
+Hot Wheels Unlimited | 1
+Rally Fury | 1
+Bike Race | 2
+Smashy Road | 1
+Sonic Racing | 1
+Angry Birds Go! | 1
+F1 Mobile Racing | 1
+Mad Skills Motocross | 1
+Trials Frontier | 1
+Car Parking Multiplayer | 2
+Extreme Car Driving Simulator | 1
+Drift Max | 1
+
+## mob-0030 | easy | Name a Nintendo or Pokémon game made for smartphones
+notes: Mobile games published by Nintendo or The Pokémon Company
+Pokémon GO | 25
+Super Mario Run | 14
+Mario Kart Tour | 12
+Fire Emblem Heroes | 7
+Animal Crossing: Pocket Camp | Pocket Camp | 7
+Dr. Mario World | 4
+Miitomo | 2
+Dragalia Lost | 2
+Pokémon Masters EX | Pokémon Masters | 3
+Pikmin Bloom | 3
+Pokémon TCG Pocket | 6
+Pokémon Sleep | 3
+Pokémon Unite | 5
+Pokémon Quest | 2
+Pokémon Café ReMix | 1
+Pokémon Shuffle Mobile | Pokémon Shuffle | 1
+Pokémon Duel | 1
+Magikarp Jump | 2
+Pokémon Rumble Rush | 1
+Pokémon Playhouse | 1
+
+## mob-0031 | hard | Name a card in Marvel Snap
+notes: Character cards released before 2025
+Iron Man | 6
+Hulk | 6
+Thor | 3
+Captain America | 4
+Wolverine | 4
+Spider-Man | 3
+Black Panther | 3
+Ant-Man | 3
+Nightcrawler | 2
+Misty Knight | 2
+Abomination | 3
+Cyclops | 2
+The Thing | 2
+Quicksilver | 3
+Medusa | 2
+Mister Fantastic | 2
+Hawkeye | 2
+Punisher | 2
+Sentinel | 2
+Star-Lord | 2
+Gamora | 2
+Groot | 2
+Rocket Raccoon | 2
+Ka-Zar | 2
+Blue Marvel | 2
+Wong | 2
+Odin | 2
+Shang-Chi | 2
+Shuri | 2
+Red Skull | 2
+Thanos | 3
+Galactus | 2
+Death | 2
+Knull | 2
+Venom | 2
+Carnage | 1
+Doctor Doom | 2
+Magneto | 2
+Onslaught | 1
+Leech | 2
+Elektra | 1
+Iceman | 1
+Colossus | 1
+Armor | 1
+Cosmo | 1
+Jessica Jones | 1
+Hela | 2
+Arnim Zola | 1
+Mysterio | 1
+Sera | 1
+Wave | 1
+Zabu | 1
+Silver Surfer | 2
+America Chavez | 1
+Nova | 1
+Angel | 1
+Deadpool | 2
+Squirrel Girl | 1
+Kraven | 1
+Moon Girl | 1
+Devil Dinosaur | 1
+Multiple Man | 1
+Morbius | 1
+Dracula | 1
+Apocalypse | 1
+Dazzler | 1
+Mystique | 1
+Captain Marvel | 1
+She-Hulk | 1
+Ms. Marvel | 1
+White Tiger | 1
+Scarlet Witch | 1
+Loki | 1
+Professor X | 1
+Storm | 1
+Spectrum | 1
+Ironheart | 1
+Psylocke | 1
+Sunspot | 1
+Bucky Barnes | 1
+Lizard | 1
+Angela | 1
+Bishop | 1
+Blade | 1
+Enchantress | 1
+Kingpin | 1
+Vulture | 1
+Rogue | 1
+Ultron | 1
+Mantis | 1
+Okoye | 1
+Patriot | 1
+Debrii | 1
+Agatha Harkness | 1
+Jubilee | 1
+Klaw | 1
+Lady Sif | 1
+Mojo | 1
+Gambit | 1
+
+## mob-0032 | medium | Name a word game that is popular on mobile
+Words with Friends | 16
+Wordscapes | 10
+Word Cookies | 3
+Wordle | 10
+4 Pics 1 Word | 8
+Ruzzle | 3
+SpellTower | 1
+Letterpress | 2
+Word Connect | 2
+Bonza Word Puzzle | Bonza | 1
+Scrabble GO | 4
+Wordament | 1
+Boggle With Friends | 2
+Alphabear | 1
+Typeshift | 1
+Spelling Bee | 2
+Wordfeud | 2
+Word Collect | 1
+Word Crossy | 1
+WordBrain | 2
+Text Twist | 1
+Connections | 2
+Crossword Jam | 1
+Heads Up! | 2
+Pictoword | 1
+Words of Wonders | 1
+Strands | 1
+Word Stacks | 1
+
+## mob-0033 | easy | Name a shooter game released on mobile
+notes: First- or third-person shooters on iOS or Android; battle royales count
+Call of Duty: Mobile | COD Mobile; CODM | 16
+PUBG Mobile | 14
+Free Fire | Garena Free Fire | 10
+Fortnite | 6
+Standoff 2 | 3
+Modern Combat 5: Blackout | Modern Combat 5 | 3
+Dead Trigger 2 | 3
+Dead Trigger | 2
+Shadowgun Legends | 2
+Critical Ops | 2
+Pixel Gun 3D | 3
+Hitman Sniper | 2
+Sniper 3D | 3
+War Robots | 2
+Infinity Ops | 1
+Mech Arena | 1
+Bullet Echo | 1
+Farlight 84 | 1
+Blood Strike | 1
+Arena Breakout | 1
+Shadowgun | 1
+N.O.V.A. Legacy | 1
+Apex Legends Mobile | 2
+Brawl Stars | 2
+Delta Force | 1
+Warzone Mobile | Call of Duty: Warzone Mobile | 1
+Into the Dead 2 | 1
+Pubg New State | 1
+Bullet Force | 1
+Combat Master | 1
+
+## mob-0034 | medium | Name a hyper-casual or .io mobile game
+notes: Simple one-touch arcade games and .io-style multiplayer games
+Flappy Bird | 16
+Slither.io | 10
+Agar.io | 8
+Hole.io | 5
+Paper.io | 4
+Paper.io 2 | 1
+Helix Jump | 6
+Stack | 3
+Color Switch | 3
+Piano Tiles | 5
+Crossy Road | 4
+Aquapark.io | 2
+Run Race 3D | 1
+Mr Bullet | 1
+Rise Up | 1
+Knife Hit | 2
+Ball Blast | 1
+Fun Race 3D | 1
+Snake vs Block | 2
+Smash Hit | 1
+ZigZag | 1
+Diep.io | 2
+Krunker.io | 1
+Wormate.io | 1
+Draw Climber | 1
+Stickman Hook | 1
+Ballz | 1
+Dune! | 1
+Fruit Ninja | 2
+Doodle Jump | 2
+Timberman | 1
+Happy Glass | 1
+
+## mob-0035 | hard | Name an operator in Arknights
+notes: Global-server operators released before 2025
+Amiya | 12
+Exusiai | 8
+SilverAsh | 7
+Siege | 4
+Eyjafjalla | 5
+Ifrit | 4
+Saria | 4
+Shining | 3
+Nightingale | 3
+Hoshiguma | 3
+Texas | 4
+Lappland | 4
+Ch'en | 4
+Skadi | 5
+W | 4
+Surtr | 4
+Mudrock | 4
+Mostima | 3
+Blaze | 2
+Thorns | 3
+Kal'tsit | 4
+Mountain | 2
+Specter | 2
+Projekt Red | 2
+Schwarz | 2
+Angelina | 2
+Ptilopsis | 2
+Kroos | 2
+Melantha | 2
+Fang | 2
+Myrtle | 2
+Bagpipe | 2
+Saga | 1
+Suzuran | 2
+Rosmontis | 1
+Pallas | 1
+Gladiia | 1
+Goldenglow | 1
+Lumen | 1
+Ceobe | 1
+Weedy | 1
+Platinum | 1
+Blue Poison | 1
+Liskarm | 1
+Croissant | 1
+Cuora | 1
+Gummy | 1
+Shamare | 1
+Lava | 1
+Hellagur | 1
+Aak | 1
+Ash | 1
+Mlynar | 1
+Texas the Omertosa | 1
+Muelsyse | 1
+Executor | 1
+Beagle | 1
+Steward | 1
+Adnachiel | 1
+Durin | 1
+12F | 1
+Orchid | 1
+Courier | 1
+Ansel | 1
+Hibiscus | 1
+Lancet-2 | 1
+Castle-3 | 1
+Gravel | 1
+Vigna | 1
+Zima | 1
+Ines | 1
+
+## mob-0036 | easy | Name a collectible card game you can play on mobile
+Hearthstone | 18
+Marvel Snap | 12
+Pokémon TCG Pocket | 10
+Yu-Gi-Oh! Duel Links | Duel Links | 6
+Yu-Gi-Oh! Master Duel | Master Duel | 5
+Magic: The Gathering Arena | MTG Arena | 5
+Legends of Runeterra | 4
+Gwent | 4
+Shadowverse | 3
+The Elder Scrolls: Legends | 2
+Pokémon TCG Live | 2
+Clash Royale | 3
+Eternal | 1
+Faeria | 1
+Gods Unchained | 1
+Marvel Duel | 1
+Shadowverse: Worlds Beyond | 1
+Star Wars: Force Collection | 1
+Krosmaga | 1
+Mythgard | 1
+Star Realms | 1
+Ascension | 1
+Card Wars Kingdom | 1
+Plants vs. Zombies Heroes | 1
+Duel Masters Play's | 1
+Solforge | 1
+
+## mob-0037 | medium | Name a superhero game made for mobile
+notes: Mobile-first games based on Marvel or DC characters
+Marvel Strike Force | 10
+Marvel Contest of Champions | 12
+Marvel Future Fight | 6
+Marvel Puzzle Quest | 4
+Marvel Snap | 12
+Injustice 2 | 6
+Injustice: Gods Among Us | 5
+DC Legends | 2
+Marvel Future Revolution | 2
+Spider-Man Unlimited | 3
+Batman: Arkham City Lockdown | 2
+Marvel Duel | 1
+Avengers Academy | 1
+Marvel Realm of Champions | 1
+Marvel Battle Lines | 1
+Marvel Mighty Heroes | 1
+DC Worlds Collide | 1
+DC Heroes and Villains | 1
+Marvel War of Heroes | 1
+Marvel Avengers Alliance 2 | 1
+Spider-Man Total Mayhem | 1
+Iron Man 3 | 1
+The Amazing Spider-Man | 1
+DC Dual Force | 1
+Teeny Titans | 1
+
+## mob-0038 | hard | Name a Cookie in Cookie Run: Kingdom
+notes: Playable Cookies released before 2025
+GingerBrave | 12
+Pure Vanilla Cookie | Pure Vanilla | 10
+Hollyberry Cookie | Hollyberry | 6
+Dark Cacao Cookie | Dark Cacao | 6
+Golden Cheese Cookie | Golden Cheese | 5
+White Lily Cookie | White Lily | 5
+Dark Enchantress Cookie | Dark Enchantress | 5
+Strawberry Cookie | 3
+Wizard Cookie | 2
+Custard Cookie III | 2
+Angel Cookie | 2
+Muscle Cookie | 2
+Ninja Cookie | 2
+Beet Cookie | 2
+Knight Cookie | 2
+Sea Fairy Cookie | Sea Fairy | 4
+Frost Queen Cookie | Frost Queen | 3
+Moonlight Cookie | 3
+Espresso Cookie | Espresso | 4
+Madeleine Cookie | Madeleine | 3
+Latte Cookie | 2
+Pumpkin Pie Cookie | 2
+Licorice Cookie | 2
+Mint Choco Cookie | 2
+Snow Sugar Cookie | 2
+Cream Puff Cookie | 2
+Herb Cookie | 2
+Rye Cookie | 2
+Chili Pepper Cookie | 2
+Kumiho Cookie | 2
+Sorbet Shark Cookie | 1
+Black Pearl Cookie | 1
+Eclair Cookie | 1
+Pastry Cookie | 1
+Parfait Cookie | 1
+Mala Sauce Cookie | 1
+Tiger Lily Cookie | 1
+Vampire Cookie | 1
+Werewolf Cookie | 1
+Princess Cookie | 1
+Onion Cookie | 1
+Milk Cookie | 1
+Sparkling Cookie | 1
+Purple Yam Cookie | 1
+Avocado Cookie | 1
+Blackberry Cookie | 1
+Carrot Cookie | 1
+Cherry Cookie | 1
+Gumball Cookie | 1
+Adventurer Cookie | 1
+Alchemist Cookie | 1
+Clover Cookie | 1
+Lilac Cookie | 1
+Pomegranate Cookie | 1
+Raspberry Cookie | 1
+Almond Cookie | 1
+Rockstar Cookie | 1
+Squid Ink Cookie | 1
+Captain Caviar Cookie | 1
+Cotton Cookie | 1
+Wildberry Cookie | 1
+Crunchy Chip Cookie | 1
+Black Raisin Cookie | 1
+Twizzly Gummy Cookie | 1
+Financier Cookie | 1
+Burnt Cheese Cookie | 1
+Stormbringer Cookie | 1
+Fettuccine Cookie | 1
+Caramel Arrow Cookie | 1
+Crème Brûlée Cookie | 1
+Mystic Flour Cookie | Mystic Flour | 2
+
+## mob-0039 | medium | Name a gameplay feature or event in Pokémon GO
+notes: Recurring features, events and systems in Pokémon GO
+Raids | Raid Battles; Raid | 14
+Community Day | 10
+Gyms | Gym | 8
+PokéStops | PokéStop | 7
+GO Battle League | PvP | 5
+Team GO Rocket | Team Rocket | 6
+Trading | Trades | 5
+Buddy Pokémon | Buddy | 4
+Spotlight Hour | 3
+Pokémon GO Fest | GO Fest | 4
+Field Research | 3
+Special Research | 3
+Timed Research | 1
+Mega Evolution | Mega Raids | 4
+Dynamax | Max Battles | 3
+Shadow Pokémon | Shadows | 3
+Purification | 1
+Lucky Trade | Lucky Pokémon | 2
+Routes | 1
+Showcases | PokéStop Showcases | 1
+Party Play | 1
+Weather Boost | 1
+Adventure Sync | 2
+Raid Hour | 1
+Elite Raids | 1
+Remote Raids | 1
+Egg Hatching | Eggs | 3
+Pokédex | 1
+Friends | Friendship | 1
+Gift Sending | Gifts | 1
+Photobomb | 1
+GO Snapshot | 1
+
+## mob-0040 | easy | Name a mobile game featuring zombies
+Plants vs. Zombies | PvZ | 22
+Plants vs. Zombies 2 | PvZ 2 | 8
+Dead Trigger | 4
+Dead Trigger 2 | 4
+Into the Dead | 4
+Into the Dead 2 | 2
+Zombie Tsunami | 5
+Last Day on Earth: Survival | Last Day on Earth | 5
+State of Survival | 3
+Zombie Catchers | 2
+Age of Zombies | 1
+Earn to Die | 3
+Zombies, Run! | 1
+The Walking Dead: Road to Survival | 1
+The Walking Dead: No Man's Land | 1
+Zombie Highway | 1
+Dead Ahead | 1
+Unkilled | 1
+Zombieville USA | 1
+Doomsday: Last Survivors | 1
+Zombie Gunship | 1
+The Walking Dead: Our World | 1
+Call of Duty: Mobile | 2
+Plants vs. Zombies Heroes | 1
+Zombie Age | 1
+Zombie Frontier | 1
+Dead Ahead: Zombie Warfare | 1
+
+## mob-0041 | medium | Name a Star Wars game released on mobile
+Star Wars: Galaxy of Heroes | Galaxy of Heroes; SWGOH | 18
+Angry Birds Star Wars | 12
+Angry Birds Star Wars II | 4
+Star Wars: Knights of the Old Republic | KOTOR | 8
+Star Wars Knights of the Old Republic II | KOTOR 2 | 3
+Star Wars: Commander | 2
+Star Wars: Force Arena | 2
+Star Wars: Tiny Death Star | 2
+Star Wars: Hunters | 3
+Star Wars: Uprising | 1
+Star Wars: Assault Team | 1
+Star Wars Pinball | 1
+Lego Star Wars: The Complete Saga | 2
+Lego Star Wars: Castaways | 1
+Star Wars: Puzzle Droids | 1
+Lego Star Wars: The Force Awakens | 1
+Star Wars: Rivals | 1
+Lego Star Wars Battles | 1
+
+## mob-0042 | medium | Name a mobile game made by Gameloft
+Asphalt 8: Airborne | Asphalt 8 | 12
+Asphalt 9: Legends | Asphalt 9 | 10
+Modern Combat 5: Blackout | Modern Combat 5 | 6
+Modern Combat | 2
+N.O.V.A. Legacy | NOVA | 3
+Order and Chaos Online | Order and Chaos | 3
+Dungeon Hunter | 3
+Dungeon Hunter 5 | 1
+Disney Magic Kingdoms | 3
+Dragon Mania Legends | 2
+Gangstar Vegas | 4
+Gangstar | 1
+Sniper Fury | 2
+Spider-Man Unlimited | 2
+Minion Rush | Despicable Me: Minion Rush | 5
+Ice Age Adventures | 1
+My Little Pony: Magic Princess | 1
+Six-Guns | 1
+Brothers in Arms 3 | 1
+March of Empires | 1
+Heroes of Order and Chaos | 1
+Blitz Brigade | 1
+World at Arms | 1
+Iron Blade | 1
+Spider-Man Total Mayhem | 1
+Real Football | 1
+Asphalt 6 | 1
+Modern Combat Versus | 1
+
+## mob-0043 | medium | Name an idle or clicker game you can play on mobile
+AdVenture Capitalist | 10
+Cookie Clicker | 14
+Egg, Inc. | 6
+Tap Titans 2 | 4
+Tap Titans | 2
+Idle Miner Tycoon | 5
+AFK Arena | 3
+Idle Heroes | 2
+Clicker Heroes | 4
+Realm Grinder | 1
+Melvor Idle | 2
+Antimatter Dimensions | 2
+Universal Paperclips | 2
+A Dark Room | 2
+Idle Slayer | 1
+Make It Rain | 1
+Cell to Singularity | 2
+Idle Breakout | 1
+Idle Supermarket Tycoon | 1
+Bitcoin Billionaire | 1
+AdVenture Communist | 1
+Leaf Blower Revolution | 1
+NGU Idle | 1
+Idle Champions of the Forgotten Realms | 1
+Kittens Game | 1
+Banana | 1
+
+## mob-0044 | hard | Name a Servant class in Fate/Grand Order
+notes: Classes of playable Servants (Shielder and Extra Classes count)
+Saber | 18
+Archer | 12
+Lancer | 10
+Rider | 8
+Caster | 8
+Assassin | 8
+Berserker | 8
+Shielder | 6
+Ruler | 5
+Avenger | 5
+Moon Cancer | 3
+Alter Ego | 3
+Foreigner | 3
+Pretender | 2
+Beast | 1
+
+## mob-0045 | hard | Name a game available on Apple Arcade
+notes: Games that have been offered through Apple Arcade before 2025
+Sayonara Wild Hearts | 6
+Grindstone | 4
+What the Golf? | 4
+Oceanhorn 2: Knights of the Lost Realm | Oceanhorn 2 | 3
+Mutazione | 1
+Assemble with Care | 2
+Hot Lava | 1
+Where Cards Fall | 1
+Skate City | 1
+Frogger in Toy Town | 1
+Sneaky Sasquatch | 4
+Fantasian | 4
+Stitch. | 1
+Hello Kitty Island Adventure | 4
+Jetpack Joyride 2 | 2
+Crossy Road Castle | 2
+Lego Builder's Journey | 1
+Alto's Odyssey: The Lost City | 1
+Angry Birds Reloaded | 2
+NBA 2K Arcade Edition | 2
+Sonic Racing | 2
+Sonic Dream Team | 2
+Bleak Sword | 1
+Mini Motorways | 3
+Shinsekai: Into the Depths | 1
+Pac-Man Party Royale | 1
+Beyond a Steel Sky | 1
+Down in Bermuda | 1
+Wylde Flowers | 1
+Overland | 1
+Little Orpheus | 1
+Lego Star Wars: Castaways | 1
+Lego Star Wars Battles | 1
+Stardew Valley+ | 2
+Monument Valley+ | 1
+Cut the Rope Remastered | 1
+Fruit Ninja Classic+ | 1
+Balatro+ | 1
+
+## mob-0046 | easy | Name a mobile game released before 2012
+notes: Games first released on phones (including feature phones) before 2012
+Angry Birds | 18
+Fruit Ninja | 10
+Doodle Jump | 8
+Cut the Rope | 7
+Snake | 8
+Tiny Wings | 3
+Words with Friends | 4
+Infinity Blade | 4
+Plants vs. Zombies | 3
+Flight Control | 2
+Canabalt | 2
+Rolando | 1
+Pocket God | 2
+Paper Toss | 2
+Real Racing | 1
+Tap Tap Revenge | 2
+Smurfs' Village | 1
+Zombieville USA | 1
+Harbor Master | 1
+Osmos | 1
+Monster Dash | 1
+Fieldrunners | 1
+Galaxy on Fire 2 | 1
+Superbrothers: Sword and Sworcery EP | Sword and Sworcery | 1
+Where's My Water? | 2
+Shadowgun | 1
+Angry Birds Rio | 1
+Angry Birds Seasons | 1
+Space Impact | 2
+Bounce | 2
+Order and Chaos Online | 1
+Jetpack Joyride | 3
+Temple Run | 4
+Bejeweled 2 | 1
+
+## mob-0047 | medium | Name a location-based or AR mobile game
+notes: Games where you move around the real world using GPS
+Pokémon GO | 30
+Ingress | 8
+Harry Potter: Wizards Unite | Wizards Unite | 7
+Jurassic World Alive | 4
+Minecraft Earth | 5
+Pikmin Bloom | 5
+Monster Hunter Now | 6
+The Walking Dead: Our World | 2
+Orna | 1
+Zombies, Run! | 2
+Peridot | 1
+Dragon Quest Walk | 2
+Ghostbusters World | 1
+Geocaching | 1
+Draconius GO | 1
+Parallel Kingdom | 1
+Father.io | 1
+Catan: World Explorers | 1
+NBA All-World | 1
+
+## mob-0048 | medium | Name a mobile game published by Electronic Arts
+notes: Mobile games released under EA or its mobile labels
+The Simpsons: Tapped Out | Tapped Out | 10
+Real Racing 3 | 8
+FIFA Mobile | EA Sports FC Mobile | 10
+Madden NFL Mobile | 5
+Plants vs. Zombies 2 | 8
+SimCity BuildIt | 6
+The Sims FreePlay | 7
+The Sims Mobile | 3
+Star Wars: Galaxy of Heroes | 6
+Need for Speed: No Limits | 4
+Apex Legends Mobile | 3
+Bejeweled Blitz | 2
+Dead Space | 1
+Mass Effect Infiltrator | 1
+Dungeon Keeper | 1
+Command and Conquer: Rivals | 1
+NBA Live Mobile | 2
+Plants vs. Zombies Heroes | 1
+Tetris | 1
+Scrabble | 1
+Monopoly | 1
+The Sims 3 | 1
+Need for Speed: Most Wanted | 1
+UFC Mobile | 1
+
+## mob-0049 | medium | Name a mobile war strategy or 4X game
+notes: Base-building, kingdom or war strategy games made for mobile
+Rise of Kingdoms | 12
+Clash of Clans | 10
+Clash of Kings | 6
+Lords Mobile | 6
+Game of War: Fire Age | Game of War | 6
+Mobile Strike | 3
+State of Survival | 4
+Evony: The King's Return | Evony | 4
+Whiteout Survival | 5
+Last War: Survival | Last War | 4
+Top War: Battle Game | Top War | 2
+Age of Empires Mobile | 2
+Total Battle | 2
+Rise of Empires: Ice and Fire | 1
+Vikings: War of Clans | 2
+Infinity Kingdom | 1
+Puzzles and Survival | 1
+Last Shelter: Survival | 1
+Warpath | 1
+Call of Dragons | 2
+Age of Origins | 1
+King of Avalon | 2
+Guns of Glory | 1
+Star Trek Fleet Command | 2
+Game of Thrones: Conquest | 2
+Boom Beach | 3
+Kingshot | 1
+
+## mob-0050 | medium | Name a rhythm or music game made for mobile
+Piano Tiles | 12
+Piano Tiles 2 | 3
+Tap Tap Revenge | 6
+Cytus | 4
+Cytus II | 3
+Deemo | 5
+Lanota | 2
+Arcaea | 4
+Muse Dash | 4
+Phigros | 3
+Project Sekai: Colorful Stage | Project Sekai; Colorful Stage | 5
+BanG Dream! Girls Band Party! | Bandori | 3
+Love Live! School Idol Festival | 3
+The Idolmaster Cinderella Girls: Starlight Stage | Deresute | 2
+Beatstar | 3
+Magic Tiles 3 | 3
+Tiles Hop | 2
+Groove Coaster | 1
+Dynamix | 1
+Voez | 1
+Rhythm Hive | 1
+Ensemble Stars!! Music | 1
+Superstar SMTOWN | 1
+Taiko no Tatsujin Pop Tap Beat | 1
+Beat Fever | 1
+Duet | 1
+Geometry Dash | 3
+
+## mob-0051 | easy | Name a virtual pet game on mobile
+My Talking Tom | 18
+Pou | 16
+My Talking Angela | 8
+My Talking Tom 2 | 4
+My Talking Angela 2 | 2
+My Talking Hank | 2
+Neko Atsume | 8
+Tamagotchi Adventure Kingdom | 2
+Littlest Pet Shop | 3
+My Boo | 3
+Bubbu | 2
+Bubbu 2 | 1
+Moy | 1
+Duddu | 1
+Pocket Frogs | 2
+Cats and Soup | 2
+Dragon City | 1
+My Talking Tom Friends | 1
+
+## mob-0052 | medium | Name a game made or published by Zynga
+FarmVille | 16
+FarmVille 2 | 5
+FarmVille 3 | 2
+Words With Friends | 12
+Words With Friends 2 | 2
+Zynga Poker | Texas HoldEm Poker | 6
+CityVille | 5
+Mafia Wars | 5
+Draw Something | 4
+Empires and Puzzles | 3
+Merge Dragons! | 4
+Merge Magic! | 1
+Toon Blast | 2
+Toy Blast | 1
+Harry Potter: Puzzles and Spells | 1
+Hit It Rich! Slots | 1
+CSR Racing 2 | 2
+Clumsy Ninja | 1
+Star Wars: Hunters | 2
+Chess With Friends | 1
+Hanging With Friends | 1
+Scramble With Friends | 1
+FrontierVille | 1
+PetVille | 1
+YoVille | 1
+Café World | 1
+Treasure Isle | 1
+CastleVille | 1
+
+## mob-0053 | hard | Name a special candy, booster or blocker in Candy Crush Saga
+Striped Candy | 10
+Wrapped Candy | 10
+Color Bomb | 14
+Jelly Fish | 6
+Coconut Wheel | 3
+Lollipop Hammer | 6
+Free Switch | 3
+Sweet Teeth | 2
+Party Booster | 1
+Lucky Candy | 1
+UFO | 2
+Extra Moves | 3
+Chocolate | 6
+Licorice Swirl | 4
+Jelly | 6
+Frosting | 3
+Marmalade | 3
+Candy Bomb | Bomb | 3
+Cake Bomb | 2
+Magic Mixer | 2
+Chocolate Fountain | 1
+Toffee Tornado | 1
+Bubblegum Pop | 1
+Mystery Candy | 1
+Sugar Coat | 1
+Ingredients | 1
+Licorice Lock | 1
+
+## mob-0054 | medium | Name a world or location in Honkai: Star Rail
+notes: Places visited before 2025 (up to version 2.7)
+Astral Express | 10
+Herta Space Station | 8
+Jarilo-VI | Jarilo | 9
+Belobog | 7
+The Xianzhou Luofu | Luofu | 9
+Penacony | 9
+Planet of Festivities | 2
+Rivet Town | 2
+Great Mine | 1
+Boulder Town | 2
+Everwinter Hill | 1
+Backwater Pass | 1
+Corridor of Fading Echoes | 1
+Silvermane Guard Restricted Zone | 1
+Outlying Snow Plains | 1
+Administrative District | 1
+Aurum Alley | 2
+Scalegorge Waterscape | 1
+Cloudford | 1
+Stargazer Navalia | 1
+Alchemy Commission | 1
+Divination Commission | 1
+Fyxestroll Garden | 1
+Exalting Sanctum | 1
+Golden Hour | 1
+Dreamflux Reef | 1
+The Reverie | Reverie Hotel | 2
+Penacony Grand Theater | 1
+Clock Studios Theme Park | 1
+Simulated Universe | 2
+Dewlight Pavilion | 1
+Base Zone | 1
+Storage Zone | 1
+Supply Zone | 1
+Master Control Zone | 1
+
+## mob-0055 | easy | Name a sports game made for mobile
+FIFA Mobile | EA Sports FC Mobile | 14
+Madden NFL Mobile | 6
+NBA 2K Mobile | 4
+MLB 9 Innings | 2
+Golf Clash | 5
+Score! Hero | 4
+Head Ball 2 | 2
+Dream League Soccer | 8
+Top Eleven | 2
+eFootball | PES Mobile | 6
+Football Manager Mobile | 3
+Retro Bowl | 6
+Mini Golf King | 2
+Golf Battle | 2
+Basketball Stars | 2
+8 Ball Pool | 6
+Real Cricket | 2
+World Cricket Championship | 2
+Stick Cricket | 2
+NBA Live Mobile | 2
+Tennis Clash | 2
+Archery King | 2
+Bowling King | 1
+Soccer Stars | 2
+New Star Soccer | 3
+Flick Kick Football | 1
+Super Stickman Golf | 1
+Desert Golfing | 1
+Retro Goal | 1
+Ultimate Golf! | 1
+
+## mob-0056 | hard | Name a Valkyrie or playable character in Honkai Impact 3rd
+notes: Characters by name, not individual battlesuits
+Kiana Kaslana | Kiana | 12
+Raiden Mei | Mei | 10
+Bronya Zaychik | Bronya | 9
+Murata Himeko | Himeko | 6
+Theresa Apocalypse | Theresa | 5
+Fu Hua | 6
+Rita Rossweisse | Rita | 4
+Durandal | Bianka Durandal Ataegina | 4
+Seele Vollerei | Seele | 5
+Yae Sakura | Sakura | 4
+Kallen Kaslana | Kallen | 3
+Elysia | 6
+Mobius | 2
+Aponia | 2
+Eden | 2
+Vill-V | 2
+Kevin Kaslana | Kevin | 2
+Pardofelis | 2
+Griseo | 2
+Kosma | 1
+Su | 1
+Carole Pepper | Carole | 1
+Liliya Olenyeva | Liliya | 1
+Rozaliya Olenyeva | Rozaliya | 1
+Senadina | 1
+Thelema | 1
+Lantern | 1
+Ai-chan | 1
+Natasha Cioara | Raven | 1
+Asuka Langley Soryu | Asuka | 1
+Helia | 1
+Coralie | 1
+Songque | 1
+Vita | 1
+
+## mob-0057 | medium | Name a MOBA made for mobile
+Mobile Legends: Bang Bang | Mobile Legends; MLBB | 22
+Honor of Kings | King of Glory | 10
+Arena of Valor | AoV | 8
+League of Legends: Wild Rift | Wild Rift | 12
+Pokémon Unite | 10
+Vainglory | 5
+Onmyoji Arena | 2
+Heroes Evolved | 1
+Marvel Super War | 2
+Heroes Arena | 1
+Planet of Heroes | 1
+Legend of Ace | 1
+Extraordinary Ones | 1
+Light x Shadow | 1
+Heroes Strike | 1
+Iron League | 1
+Ace of Arenas | 1
+Fates Forever | 1
+Solstice Arena | 1
+
+## mob-0058 | easy | Name a battle royale game you can play on mobile
+PUBG Mobile | 22
+Free Fire | Garena Free Fire | 14
+Fortnite | 12
+Call of Duty: Mobile | COD Mobile; CODM | 10
+Apex Legends Mobile | 4
+Knives Out | 2
+Rules of Survival | 2
+Creative Destruction | 1
+Free Fire MAX | 2
+Farlight 84 | 2
+Blood Strike | 1
+Battlelands Royale | 1
+Zooba | 1
+Sigma Battle Royale | 1
+Hopeless Land | 1
+PUBG: New State | New State | 2
+Stumble Guys | 3
+Fall Guys | 2
+Warzone Mobile | Call of Duty: Warzone Mobile | 3
+Cyber Hunter | 1
+Sausage Man | 2
+Brawl Stars | 2
+Survivor Royale | 1
+Bullet Echo | 1
+
+## mob-0059 | hard | Name a Path or combat Type in Honkai: Star Rail
+notes: Paths (including those of Aeons) and the seven damage Types
+Destruction | 10
+The Hunt | 9
+Erudition | 8
+Harmony | 8
+Nihility | 8
+Preservation | 7
+Abundance | 7
+Remembrance | 4
+Elation | 2
+Propagation | 1
+Trailblaze | 2
+Enigmata | 1
+Beauty | 1
+Order | 1
+Equilibrium | 1
+Physical | 4
+Fire | 5
+Ice | 5
+Lightning | 5
+Wind | 4
+Quantum | 5
+Imaginary | 5
+
+## mob-0060 | medium | Name a fighting game available on mobile
+Mortal Kombat | Mortal Kombat Mobile | 10
+Injustice 2 | 6
+Injustice: Gods Among Us | 4
+Shadow Fight 2 | 10
+Shadow Fight 3 | 5
+Shadow Fight 4: Arena | 2
+Marvel Contest of Champions | 6
+Street Fighter IV: Champion Edition | 4
+Tekken Mobile | 2
+Brawlhalla | 4
+The King of Fighters ALLSTAR | 2
+The King of Fighters '98 UM OL | 1
+Skullgirls Mobile | 3
+Dragon Ball Legends | 4
+Real Steel World Robot Boxing | 2
+Power Rangers: Legacy Wars | 2
+Mortal Kombat: Onslaught | 1
+WWE Mayhem | 1
+Soulcalibur | 2
+Street Fighter Duel | 1
+
+## mob-0061 | easy | Name a classic board or card game app popular on mobile
+8 Ball Pool | 12
+Ludo King | 10
+UNO! | 10
+Chess.com | Chess | 10
+Solitaire | Klondike | 10
+Scrabble GO | 4
+Carrom Pool | 3
+Yahtzee with Buddies | 3
+Dominoes | 3
+Backgammon | 2
+Mahjong | Mahjong Solitaire | 3
+Catan Universe | 2
+Ticket to Ride | 3
+Monopoly | 5
+Clue | 1
+Battleship | 1
+Spades Plus | 1
+Sudoku | 4
+Phase 10 | 1
+Skip-Bo | 1
+Checkers | 1
+Hearts | 1
+Gin Rummy | 1
+Words With Friends | 2
+Exploding Kittens | 2
+Lichess | 1
+Teen Patti | 1
+
+## mob-0062 | medium | Name a tower or hero in Bloons TD 6
+notes: Monkey towers and heroes as of 2024
+Dart Monkey | 14
+Boomerang Monkey | 4
+Bomb Shooter | 4
+Tack Shooter | 4
+Ice Monkey | 4
+Glue Gunner | 3
+Sniper Monkey | 5
+Monkey Sub | 2
+Monkey Buccaneer | 2
+Monkey Ace | 3
+Heli Pilot | 3
+Mortar Monkey | 2
+Dartling Gunner | 2
+Wizard Monkey | 4
+Super Monkey | 6
+Ninja Monkey | 4
+Alchemist | 2
+Druid | 2
+Banana Farm | 4
+Spike Factory | 2
+Monkey Village | 3
+Engineer Monkey | 2
+Beast Handler | 1
+Mermonkey | 1
+Quincy | 3
+Gwendolin | 2
+Striker Jones | 1
+Obyn Greenfoot | 2
+Captain Churchill | 1
+Benjamin | 2
+Ezili | 1
+Pat Fusty | 1
+Adora | 2
+Admiral Brickell | 1
+Etienne | 1
+Sauda | 1
+Psi | 1
+Geraldo | 1
+Corvus | 1
+Rosalia | 1
+
+## mob-0063 | hard | Name a famous user-created level in Geometry Dash
+notes: Well-known community levels (not official main levels), created before 2025
+Bloodbath | 14
+Sonic Wave | 10
+Tartarus | 8
+Acheron | 6
+Slaughterhouse | 6
+Tidal Wave | 7
+Avernus | 4
+Silent Clubstep | 4
+Cataclysm | 6
+Zodiac | 4
+Yatagarasu | 3
+Erebus | 2
+Abyss of Darkness | 2
+Bloodlust | 4
+Nine Circles | 5
+Kenos | 2
+Kocmoc | 2
+Grief | 2
+Thinking Space | 2
+Allegiance | 1
+Limbo | 2
+The Golden | 2
+Every End | 1
+Windy Landscape | 2
+Sakupen Hell | 1
+Theory of Skrillex | 2
+Supersonic | 1
+Sonic Wave Infinity | 1
+Firework | 1
+
+## mob-0064 | easy | Name a trivia or quiz game on mobile
+Trivia Crack | 18
+QuizUp | 8
+HQ Trivia | 8
+Heads Up! | 6
+Kahoot! | 4
+Quiz Planet | 2
+Trivia Star | 1
+Logo Quiz | 4
+94% | 3
+QuizClash | Quizduell | 3
+Who Wants to Be a Millionaire? | 4
+Jeopardy! World Tour | 2
+Wheel of Fortune | 3
+Family Feud Live! | Family Feud | 3
+Brain Test | 3
+Quiz of Kings | 1
+Millionaire Trivia | 1
+Trivial Pursuit | 2
+4 Pics 1 Word | 2
+Brain Out | 1
+Trivia Crack 2 | 1
+Sporcle | 2
+
+## mob-0065 | medium | Name a mobile game published by Square Enix
+Final Fantasy Brave Exvius | FFBE | 8
+Final Fantasy Record Keeper | 5
+Dragon Quest Walk | 4
+Dragon Quest Tact | 2
+NieR Reincarnation | 3
+Kingdom Hearts Union χ | Union X; Kingdom Hearts Union Cross | 3
+SINoALICE | 2
+Octopath Traveler: Champions of the Continent | 3
+Romancing SaGa Re;univerSe | 1
+Mobius Final Fantasy | 2
+War of the Visions: Final Fantasy Brave Exvius | War of the Visions | 2
+Dissidia Final Fantasy Opera Omnia | Opera Omnia | 2
+Echoes of Mana | 1
+Final Fantasy VII Ever Crisis | Ever Crisis | 3
+Chaos Rings | 2
+Chaos Rings II | 1
+Hitman GO | 4
+Lara Croft GO | 4
+Deus Ex GO | 2
+Hitman Sniper | 3
+Final Fantasy Dimensions | 1
+Final Fantasy All the Bravest | 1
+Final Fantasy XV: Pocket Edition | 1
+Dragon Quest Rivals | 1
+Lara Croft: Relic Run | 1
+
+## mob-0066 | hard | Name the premium pull currency of a gacha game
+notes: Give the currency (e.g. Primogems), not the game
+Primogems | 16
+Stellar Jade | 12
+Polychrome | 6
+Astrite | 5
+Saint Quartz | 6
+Orundum | 3
+Originite Prime | 3
+Pyroxene | 3
+Orbs | 4
+Dragon Stones | 4
+Rainbow Gems | 1
+Spirit Orbs | 1
+Skystones | 1
+Magic Stones | 1
+Lapis | 1
+Crystals | 2
+Intertwined Fate | Fates | 4
+Acquaint Fate | 2
+Star Rail Pass | 2
+Master Tape | Encrypted Master Tape | 2
+
+## mob-0067 | easy | Name an element or elemental reaction in Genshin Impact
+Pyro | 12
+Hydro | 10
+Electro | 9
+Cryo | 9
+Anemo | 8
+Geo | 8
+Dendro | 8
+Vaporize | 6
+Melt | 6
+Overloaded | 4
+Superconduct | 3
+Electro-Charged | 3
+Frozen | 3
+Shattered | 1
+Swirl | 4
+Crystallize | 3
+Burning | 2
+Bloom | 3
+Hyperbloom | 2
+Burgeon | 1
+Quicken | 2
+Aggravate | 2
+Spread | 2
+Catalyze | 1
+
+## mob-0068 | medium | Name a horror game that is popular on mobile
+Five Nights at Freddy's | FNAF | 16
+Granny | 12
+Granny: Chapter Two | Granny 2 | 3
+Slendrina | 4
+Evil Nun | 4
+Ice Scream | 3
+Eyes: The Horror Game | 3
+Identity V | 5
+Dead by Daylight Mobile | 4
+Baldi's Basics | 3
+Hello Neighbor | 5
+Poppy Playtime | 6
+Death Park | 2
+Mr. Meat | 2
+Dark Riddle | 1
+Little Nightmares | 2
+Scary Teacher 3D | 3
+Horrorfield | 1
+Specimen Zero | 1
+Bendy and the Ink Machine | 2
+Siren Head | 1
+The Baby in Yellow | 2
+Granny 3 | 1
+Dead Space | 1
+Year Walk | 1
+Into the Dead | 1
+
+## mob-0069 | easy | Name a Talking Tom and Friends game by Outfit7
+My Talking Tom | 14
+My Talking Tom 2 | 6
+My Talking Angela | 8
+My Talking Angela 2 | 4
+Talking Tom Cat | Talking Tom | 12
+Talking Tom Gold Run | 8
+Talking Tom Hero Dash | 3
+Talking Tom Jetski | 1
+Talking Tom Bubble Shooter | 1
+Talking Ben the Dog | Talking Ben | 5
+Talking Angela | 3
+Talking Tom Camp | 1
+Talking Tom Time Rush | 1
+My Talking Hank | 2
+My Talking Tom Friends | 3
+Talking Tom Pool | 1
+Talking Tom Splash Force | 1
+Talking Tom Candy Run | 1
+Talking Ginger | 2
+Talking Pierre the Parrot | 1
+Talking Tom Cat 2 | 1
+Talking Tom Blast Park | 1
+
+## mob-0070 | hard | Name a game made by Kairosoft
+Game Dev Story | 14
+Pocket Academy | 3
+Hot Springs Story | 4
+Grand Prix Story | 4
+Mega Mall Story | 3
+Dungeon Village | 4
+Kairo Park | 2
+Cafeteria Nipponica | 2
+Pocket League Story | 3
+Venture Towns | 2
+Epic Astro Story | 2
+Dream House Days | 2
+Ninja Village | 2
+Pocket Harvest | 1
+Oh!Edo Towns | 1
+Basketball Club Story | 1
+Station Manager | 1
+Bonbon Cakery | 1
+Biz Builder Delux | 1
+Fishing Paradiso | 1
+Dungeon Village 2 | 1
+Anime Studio Story | 2
+Burger Bistro Story | 1
+Magazine Mogul | 1
+World Cruise Story | 1
+Pocket Stables | 1
+The Manga Works | 1
+Home Run High | 1
+Forest Camp Story | 1
+Jumbo Airport Story | 1
+
+## mob-0071 | medium | Name a sandbox or creative building game on mobile
+Minecraft | Minecraft Pocket Edition | 22
+Roblox | 14
+Terraria | 6
+Block Craft 3D | 2
+Toca Life World | 4
+Gacha Life | 4
+Gacha Club | 3
+The Sims FreePlay | 3
+Townscaper | 2
+Growtopia | 3
+Pixel Worlds | 1
+MultiCraft | 1
+Survivalcraft | 2
+Blockman Go | 2
+Melon Playground | 4
+Avakin Life | 1
+Exploration Lite | 1
+Craftsman: Building Craft | 1
+Mekorama | 1
+LokiCraft | 1
+
+## mob-0072 | easy | Name a cooking or restaurant game on mobile
+Cooking Fever | 12
+Cooking Madness | 4
+Diner Dash | 8
+Cooking Dash | 4
+Good Pizza, Great Pizza | 6
+Papa's Pizzeria To Go! | Papa's Pizzeria | 6
+Cooking Craze | 2
+Food Truck Chef | 2
+Restaurant Story | 2
+Burger Shop | 3
+Bakery Story | 2
+My Cafe: Recipes and Stories | My Cafe | 3
+Cooking Mama: Let's Cook! | Cooking Mama | 4
+Kitchen Scramble | 1
+Cafeland | 1
+Cooking Diary | 2
+Cooking City | 1
+Overcooked | 2
+Pizza Ready! | 1
+Hay Day | 1
+Papa's Burgeria To Go! | Papa's Burgeria | 2
+Papa's Freezeria To Go! | Papa's Freezeria | 2
+Cook, Serve, Delicious! | 1
+
+## mob-0073 | medium | Name a game in the Asphalt racing series
+Asphalt 9: Legends | Asphalt 9; Asphalt Legends; Asphalt Legends Unite | 16
+Asphalt 8: Airborne | Asphalt 8 | 16
+Asphalt 7: Heat | Asphalt 7 | 6
+Asphalt 6: Adrenaline | Asphalt 6 | 5
+Asphalt 5 | 3
+Asphalt 4: Elite Racing | Asphalt 4 | 3
+Asphalt 3: Street Rules | Asphalt 3 | 2
+Asphalt: Urban GT | Urban GT | 2
+Asphalt: Urban GT 2 | Urban GT 2 | 1
+Asphalt Xtreme | 3
+Asphalt Nitro | 4
+Asphalt Nitro 2 | 1
+Asphalt Overdrive | 2
+Asphalt Street Storm Racing | Asphalt Street Storm | 1
+Asphalt Injection | 1
+Asphalt 3D | 1
+
+## mob-0074 | hard | Name a student in Blue Archive
+notes: Playable students on the Global server released before 2025 (base versions)
+Shiroko | 12
+Hoshino | 8
+Nonomi | 3
+Serika | 4
+Ayane | 3
+Aru | 6
+Mutsuki | 3
+Kayoko | 3
+Haruka | 2
+Hina | 6
+Iori | 3
+Chinatsu | 1
+Akari | 1
+Haruna | 2
+Izumi | 1
+Junko | 1
+Yuuka | 6
+Noa | 3
+Koyuki | 2
+Momoi | 4
+Midori | 4
+Yuzu | 3
+Aris | Alice | 6
+Neru | 2
+Asuna | 3
+Karin | 2
+Akane | 2
+Toki | 2
+Hibiki | 1
+Utaha | 1
+Kotori | 1
+Hare | 1
+Maki | 1
+Chihiro | 1
+Mika | 4
+Nagisa | 2
+Hanako | 2
+Hifumi | 3
+Azusa | 2
+Koharu | 2
+Tsurugi | 1
+Mashiro | 1
+Hasumi | 1
+Ichika | 1
+Serina | 1
+Hanae | 1
+Fuuka | 1
+Juri | 1
+Shun | 1
+Kokona | 1
+Saya | 1
+Mimori | 1
+Shizuko | 1
+Izuna | 2
+Michiru | 1
+Tsukuyo | 1
+Wakamo | 2
+Kaede | 1
+Miyako | 1
+Saki | 1
+Miyu | 1
+Moe | 1
+Kanna | 1
+Kirino | 1
+Fubuki | 1
+Mine | 1
+Hinata | 1
+Mari | 1
+Ui | 1
+Shimiko | 1
+Kazusa | 1
+Natsu | 1
+Airi | 1
+Reisa | 1
+
+## mob-0075 | easy | Name a mobile game featuring dragons
+Dragon City | 14
+Dragon Mania Legends | 8
+DragonVale | 8
+School of Dragons | 3
+Merge Dragons! | 6
+War Dragons | 3
+Dragons: Rise of Berk | 4
+Dragons: Titan Uprising | 1
+Puzzle and Dragons | 6
+Dragalia Lost | 2
+Dragon Hills | 2
+Dragon Raja | 1
+Call of Dragons | 2
+Dragon Story | 1
+Dragon Land | 1
+DragonVale World | 1
+Clash of Clans | 2
+Dragon Quest Walk | 1
+Monster Legends | 2
+
+## mob-0076 | medium | Name a console or PC game that was ported to smartphones
+Minecraft | 10
+Stardew Valley | 10
+Terraria | 6
+Grand Theft Auto: San Andreas | GTA San Andreas | 8
+Grand Theft Auto: Vice City | GTA Vice City | 5
+Grand Theft Auto III | GTA III | 3
+Grand Theft Auto: Chinatown Wars | 1
+Bully | 2
+Max Payne | 2
+Final Fantasy VII | 3
+Final Fantasy IX | 1
+Chrono Trigger | 2
+Dead Cells | 3
+Hades | 3
+Death Stranding | 2
+Resident Evil Village | 2
+Resident Evil 4 | 3
+Assassin's Creed Mirage | 2
+Civilization VI | 2
+Limbo | 3
+Inside | 2
+Slay the Spire | 3
+Into the Breach | 2
+Fortnite | 3
+Star Wars: Knights of the Old Republic | KOTOR | 3
+Baldur's Gate: Enhanced Edition | 1
+Planescape: Torment: Enhanced Edition | 1
+Neverwinter Nights: Enhanced Edition | 1
+Sonic the Hedgehog | 2
+Crazy Taxi | 2
+Doom | 2
+XCOM 2 | 1
+Vampire Survivors | 2
+Balatro | 2
+Brotato | 1
+Dredge | 1
+Titan Quest | 1
+
+## mob-0077 | easy | Name a team, team leader or villain in Pokémon GO
+Team Mystic | Mystic | 14
+Team Valor | Valor | 14
+Team Instinct | Instinct | 10
+Candela | 5
+Blanche | 6
+Spark | 6
+Professor Willow | Willow | 6
+Team GO Rocket | Team Rocket | 6
+Giovanni | 7
+Cliff | 3
+Arlo | 3
+Sierra | 3
+Jessie | 1
+James | 1
+Rocket Grunt | Grunt | 2
+Rhi | 1
+Kai | 1
+
+## mob-0078 | hard | Name a Servant in Fate/Grand Order
+Mash Kyrielight | Mash | 10
+Artoria Pendragon | Artoria; Arturia | 10
+Gilgamesh | 8
+Jeanne d'Arc | Jeanne | 6
+Merlin | 6
+Scáthach | 5
+Cú Chulainn | 5
+EMIYA | Archer EMIYA | 5
+Medusa | 3
+Ishtar | 4
+Ereshkigal | 3
+Okita Souji | Okita | 4
+Nero Claudius | Nero | 4
+Tamamo-no-Mae | Tamamo | 4
+Karna | 3
+Arjuna | 2
+Heracles | 3
+Lancelot | 2
+Gawain | 1
+Tristan | 1
+Mordred | 3
+Nikola Tesla | Tesla | 1
+Altera | 1
+King Hassan | 1
+Miyamoto Musashi | Musashi | 3
+Kama | 1
+Abigail Williams | Abigail | 2
+Katsushika Hokusai | Hokusai | 1
+Florence Nightingale | Nightingale | 1
+Medb | 1
+Quetzalcoatl | 1
+Skadi | Scathach-Skadi | 2
+Oberon | 2
+Morgan | 2
+Zhuge Liang | Lord El-Melloi II; Waver | 3
+Iskandar | 2
+Gilles de Rais | 1
+Paracelsus | 1
+Spartacus | 1
+Leonidas | 1
+Cleopatra | 1
+Ozymandias | 2
+Nitocris | 1
+Minamoto-no-Raikou | Raikou | 2
+Shuten-Douji | Shuten | 1
+Ibaraki-Douji | Ibaraki | 1
+Kiyohime | 1
+Mata Hari | 1
+Carmilla | 1
+Stheno | 1
+Euryale | 1
+Atalante | 1
+Achilles | 1
+Hector | 1
+Diarmuid Ua Duibhne | Diarmuid | 1
+Robin Hood | 1
+Arash | 1
+Leonardo da Vinci | Da Vinci | 1
+Sherlock Holmes | 1
+James Moriarty | Moriarty | 1
+Edmond Dantès | 1
+Jeanne d'Arc Alter | Jalter | 2
+Hans Christian Andersen | Andersen | 1
+William Shakespeare | Shakespeare | 1
+Wolfgang Amadeus Mozart | Mozart | 1
+Marie Antoinette | 1
+Astolfo | 2
+Siegfried | 1
+Romulus | 1
+Gaius Julius Caesar | Caesar | 1
+Boudica | 1
+Ushiwakamaru | 1
+Musashibou Benkei | Benkei | 1
+Koyanskaya | 1
+Altria Caster | Castoria | 2
+
+## mob-0079 | medium | Name a mobile game starring cats
+Neko Atsume | 14
+My Talking Tom | 10
+Cats and Soup | 5
+The Battle Cats | 8
+Cat Quest | 4
+Cat Snack Bar | 2
+Simon's Cat Crunch Time | 2
+Nyan Cat: Lost in Space | 2
+Kleptocats | 2
+Purrfect Tale | 1
+Cat Condo | 1
+Neko Atsume 2 | 1
+Kitty Powers' Matchmaker | 1
+CATS: Crash Arena Turbo Stars | CATS | 3
+Talking Tom Gold Run | 1
+Talking Tom Cat | 2
+Cat Quest II | 1
+
+## mob-0080 | easy | Name a party or social game played on phones
+Among Us | 22
+Stumble Guys | 6
+Draw Something | 6
+Heads Up! | 6
+Psych! | 2
+Werewolf Online | 2
+Super Sus | 2
+Plato | 1
+Pictionary | 1
+Trivia Crack | 3
+QuizUp | 1
+HQ Trivia | 2
+8 Ball Pool | 3
+UNO! | 3
+Ludo King | 4
+Words With Friends | 3
+Spaceteam | 2
+BombSquad | 1
+Fall Guys | 2
+Eggy Party | 2
+Jackbox Party Pack | 1
+Gartic Phone | 2
+Skribbl.io | 2
+Kahoot! | 1
+Codenames | 1
+Monopoly GO! | 2
+Party Animals | 1
+
+## mob-0081 | medium | Name a mobile game based on a Disney property
+notes: Disney and Pixar franchises (not Marvel or Star Wars)
+Disney Magic Kingdoms | 8
+Disney Emoji Blitz | 6
+Disney Tsum Tsum | 8
+Disney Heroes: Battle Mode | 3
+Disney Mirrorverse | 3
+Disney Sorcerer's Arena | 2
+Disney Crossy Road | 3
+Where's My Water? | 6
+Where's My Mickey? | 2
+Frozen Free Fall | 4
+Disney Getaway Blast | 1
+Disney Solitaire | 1
+Toy Story Drop! | 1
+Temple Run: Brave | 2
+Club Penguin Island | 2
+Disney Speedstorm | 1
+Disney Wonderful Worlds | 1
+Kingdom Hearts Union χ | Union X | 2
+Disney Princess Majestic Quest | 1
+Disney Twisted-Wonderland | Twisted Wonderland | 2
+Disney Infinity: Toy Box | 1
+Inside Out Thought Bubbles | 1
+Disney Dreamlight Valley | 2
+Cars: Fast as Lightning | 1
+Disney Pop Town | 1
+
+## mob-0082 | hard | Name an artifact set in Genshin Impact
+notes: Artifact sets released before 2025
+Gladiator's Finale | 6
+Wanderer's Troupe | 5
+Noblesse Oblige | 6
+Bloodstained Chivalry | 3
+Viridescent Venerer | 6
+Maiden Beloved | 2
+Thundering Fury | 3
+Thundersoother | 1
+Crimson Witch of Flames | 5
+Lavawalker | 1
+Archaic Petra | 2
+Retracing Bolide | 1
+Blizzard Strayer | 3
+Heart of Depth | 2
+Tenacity of the Millelith | 2
+Pale Flame | 2
+Shimenawa's Reminiscence | 2
+Emblem of Severed Fate | 5
+Husk of Opulent Dreams | 2
+Ocean-Hued Clam | 1
+Vermillion Hereafter | 1
+Echoes of an Offering | 1
+Deepwood Memories | 2
+Gilded Dreams | 2
+Desert Pavilion Chronicle | 1
+Flower of Paradise Lost | 1
+Nymph's Dream | 1
+Vourukasha's Glow | 1
+Marechaussee Hunter | 2
+Golden Troupe | 2
+Song of Days Past | 1
+Nighttime Whispers in the Echoing Woods | 1
+Fragment of Harmonic Whimsy | 1
+Unfinished Reverie | 1
+Scroll of the Hero of Cinder City | 1
+Obsidian Codex | 1
+Instructor | 2
+Berserker | 1
+The Exile | 1
+Gambler | 1
+Scholar | 1
+Adventurer | 1
+Lucky Dog | 1
+Traveling Doctor | 1
+Resolution of Sojourner | 1
+Tiny Miracle | 1
+Martial Artist | 1
+Defender's Will | 1
+Brave Heart | 1
+Prayers for Illumination | 1
+Prayers for Wisdom | 1
+Prayers for Destiny | 1
+Prayers to Springtime | 1
+
+## mob-0083 | medium | Name a Sonic the Hedgehog game released on mobile
+Sonic Dash | 16
+Sonic Dash 2: Sonic Boom | Sonic Dash 2 | 4
+Sonic Forces: Speed Battle | Sonic Forces Mobile | 5
+Sonic Jump | 3
+Sonic Runners | 3
+Sonic CD | 3
+Sonic the Hedgehog | Sonic 1 | 5
+Sonic the Hedgehog 2 | Sonic 2 | 4
+Sonic the Hedgehog 4: Episode I | Sonic 4 | 3
+Sonic Racing | 2
+Sonic Dream Team | 3
+Sonic Rumble | 3
+Sonic Jump Fever | 1
+Sonic at the Olympic Games: Tokyo 2020 | 1
+Sonic Prime Dash | 1
+Sonic and Sega All-Stars Racing | 1
+Sonic Mania Plus | Sonic Mania | 3
+Sonic the Hedgehog 4: Episode II | 1
+
+## mob-0084 | easy | Name a merge puzzle game on mobile
+Merge Dragons! | 14
+Merge Mansion | 12
+Travel Town | 6
+EverMerge | 4
+Merge Magic! | 4
+Gossip Harbor | 4
+Love and Pies | 3
+Merge County | 2
+Merge Gardens | 2
+Seaside Escape | 2
+Mergest Kingdom | 2
+Merge Fables | 1
+Triple Town | 2
+Wonder Merge | 1
+Merge Villa | 1
+Top War: Battle Game | Top War | 2
+Merge Cooking | 1
+Merge Inn | 1
+2048 | 3
+Suika Game | Watermelon Game | 4
+Merge Plane | 1
+
+## mob-0085 | medium | Name a survival game available on mobile
+Last Day on Earth: Survival | Last Day on Earth | 12
+Minecraft | 10
+Don't Starve: Pocket Edition | Don't Starve | 6
+ARK: Survival Evolved | ARK | 6
+LifeAfter | 3
+Grim Soul | 3
+Westland Survival | 2
+Raft Survival: Ocean Nomad | Ocean Nomad | 3
+Survivalcraft | 2
+Mini DayZ | 2
+Craft the World | 1
+Terraria | 4
+Frostborn | 1
+Dawn of Zombies | 1
+Undawn | 1
+Once Human | 1
+State of Survival | 2
+Day R Survival | 1
+Prey Day | 1
+This War of Mine | 2
+
+## mob-0086 | hard | Name a horse girl in Umamusume: Pretty Derby
+Special Week | 12
+Silence Suzuka | 8
+Tokai Teio | 9
+Gold Ship | 9
+Vodka | 4
+Daiwa Scarlet | 4
+Mejiro McQueen | 6
+Oguri Cap | 7
+Symboli Rudolf | 4
+Rice Shower | 5
+Maruzensky | 3
+Taiki Shuttle | 2
+Grass Wonder | 3
+El Condor Pasa | 3
+T.M. Opera O | 2
+Narita Brian | 3
+Air Groove | 2
+Agnes Tachyon | 4
+Haru Urara | 4
+Mihono Bourbon | 2
+Biwa Hayahide | 1
+Seiun Sky | 2
+King Halo | 2
+Super Creek | 2
+Winning Ticket | 1
+Fuji Kiseki | 1
+Gold City | 1
+Sakura Bakushin O | 2
+Smart Falcon | 1
+Manhattan Cafe | 2
+Nice Nature | 2
+Matikanefukukitaru | 1
+Mayano Top Gun | 1
+Kitasan Black | 3
+Satono Diamond | 2
+Twin Turbo | 2
+Mejiro Ryan | 1
+Mejiro Dober | 1
+Eishin Flash | 1
+Curren Chan | 1
+Nishino Flower | 1
+Admire Vega | 1
+Inari One | 1
+Tamamo Cross | 2
+Hishi Amazon | 1
+Air Shakur | 1
+Meisho Doto | 1
+Sweep Tosho | 1
+Yaeno Muteki | 1
+Daitaku Helios | 1
+Ikuno Dictus | 1
+Zenno Rob Roy | 1
+Symboli Kris S | 1
+Tanino Gimlet | 1
+Fine Motion | 1
+
+## mob-0087 | easy | Name a map or role in Among Us
+notes: Official maps and roles as of 2024
+The Skeld | 14
+Mira HQ | Mira | 10
+Polus | 10
+The Airship | 8
+The Fungle | 6
+Dleks | 2
+Crewmate | 12
+Impostor | Imposter | 14
+Engineer | 4
+Scientist | 4
+Guardian Angel | 3
+Shapeshifter | 4
+Noisemaker | 2
+Tracker | 2
+Phantom | 2
+
+## mob-0088 | medium | Name a type of Bloon in the Bloons Tower Defense series
+notes: Bloon types, properties and boss Bloons in Bloons TD 6
+Red Bloon | Red | 12
+Blue Bloon | Blue | 6
+Green Bloon | Green | 5
+Yellow Bloon | Yellow | 4
+Pink Bloon | Pink | 4
+Black Bloon | Black | 3
+White Bloon | White | 3
+Purple Bloon | Purple | 2
+Lead Bloon | Lead | 6
+Zebra Bloon | Zebra | 3
+Rainbow Bloon | Rainbow | 4
+Ceramic Bloon | Ceramic | 6
+MOAB | 10
+BFB | 5
+ZOMG | 5
+DDT | 4
+BAD | 4
+Camo | 4
+Regrow | 2
+Fortified | 2
+Bloonarius | 2
+Lych | 1
+Vortex | 1
+Dreadbloon | 1
+Phayze | 1
+Blastapopoulos | 1
+
+## mob-0089 | hard | Name an Archon or a Fatui Harbinger in Genshin Impact
+notes: By name or title, as known before 2025
+Venti | Barbatos | 8
+Zhongli | Morax; Rex Lapis | 8
+Raiden Shogun | Ei; Beelzebul | 7
+Makoto | 1
+Nahida | Buer; Lesser Lord Kusanali | 6
+Rukkhadevata | 1
+Furina | Focalors | 6
+Egeria | 1
+Mavuika | 2
+The Tsaritsa | 4
+Pierro | 3
+Il Capitano | Capitano | 4
+Il Dottore | Dottore | 5
+Columbina | 3
+Arlecchino | The Knave | 5
+Pulcinella | 2
+Scaramouche | The Balladeer; Wanderer | 5
+Sandrone | 2
+Pantalone | 2
+La Signora | Signora | 5
+Tartaglia | Childe | 6
+
+## mob-0090 | easy | Name a mobile game based on an anime or manga
+Dragon Ball Z: Dokkan Battle | Dokkan Battle | 12
+Dragon Ball Legends | 8
+One Piece Treasure Cruise | 4
+One Piece Bounty Rush | 3
+Naruto: Ultimate Ninja Blazing | Naruto Blazing | 3
+Naruto x Boruto Ninja Voltage | 2
+Bleach: Brave Souls | 4
+Jujutsu Kaisen Phantom Parade | 2
+My Hero Ultra Impact | 1
+Sword Art Online: Memory Defrag | 1
+Sword Art Online: Integral Factor | 1
+The Seven Deadly Sins: Grand Cross | Grand Cross | 3
+Black Clover M | 1
+Love Live! School Idol Festival | 2
+Saint Seiya Awakening | 1
+Captain Tsubasa: Dream Team | 2
+Yu-Gi-Oh! Duel Links | Duel Links | 5
+Digimon ReArise | 1
+Solo Leveling: Arise | 4
+Attack on Titan: Brave Order | 1
+KonoSuba: Fantastic Days | 1
+Sailor Moon Drops | 1
+One Punch Man: The Strongest | 2
+Tokyo Ghoul: Break the Chains | 1
+Fullmetal Alchemist Mobile | 1
+Bungo Stray Dogs: Tales of the Lost | 1
+
+## mob-0091 | medium | Name a mobile gacha game based on a video game franchise
+Fire Emblem Heroes | 12
+Pokémon Masters EX | Pokémon Masters | 8
+Final Fantasy Brave Exvius | FFBE | 6
+Final Fantasy Record Keeper | 3
+War of the Visions: Final Fantasy Brave Exvius | War of the Visions | 2
+Dissidia Final Fantasy Opera Omnia | Opera Omnia | 2
+Dragon Quest Tact | 2
+Kingdom Hearts Union χ | Union X | 3
+Mega Man X Dive | 2
+Street Fighter Duel | 1
+Persona 5: The Phantom X | Phantom X | 3
+NieR Reincarnation | 2
+Tales of the Rays | 1
+Tales of Crestoria | 1
+Octopath Traveler: Champions of the Continent | 2
+Star Ocean: Anamnesis | 1
+Monster Hunter Riders | 1
+Atelier Resleriana | 1
+Romancing SaGa Re;univerSe | 1
+Echoes of Mana | 1
+Langrisser Mobile | 1
+Final Fantasy VII Ever Crisis | Ever Crisis | 3
+Mobius Final Fantasy | 1
+Metal Slug Attack | 1
+The King of Fighters ALLSTAR | 1
+
+## mob-0092 | hard | Name a mobile game made or published by NetEase
+Identity V | 10
+Onmyoji | 6
+Knives Out | 4
+Marvel Super War | 2
+Diablo Immortal | 6
+Harry Potter: Magic Awakened | 3
+The Lord of the Rings: Rise to War | 2
+Eggy Party | 3
+Rules of Survival | 3
+Cyber Hunter | 1
+Ace Racer | 1
+Badlanders | 1
+Dead by Daylight Mobile | 2
+LifeAfter | 2
+Fantasy Westward Journey | 1
+Justice Mobile | 1
+Racing Master | 1
+Naraka: Bladepoint Mobile | 1
+Onmyoji Arena | 2
+Lost Light | 1
+Destiny: Rising | 2
+Westworld | 1
+Marvel Duel | 1
+
+## mob-0093 | medium | Name a mobile game made by a Finnish studio
+notes: Developed by studios based in Finland (Supercell, Rovio, Fingersoft, etc.)
+Angry Birds | 14
+Clash of Clans | 12
+Clash Royale | 8
+Brawl Stars | 6
+Hay Day | 5
+Boom Beach | 3
+Hill Climb Racing | 6
+Hill Climb Racing 2 | 2
+Bad Piggies | 3
+Empires and Puzzles | 3
+Badland | 2
+Trials Frontier | 2
+Best Fiends | 2
+The Walking Dead: No Man's Land | 1
+Merge Mansion | 2
+Squad Busters | 2
+Angry Birds 2 | 2
+Small Town Murders | 1
+Battle Bay | 1
+
+## mob-0094 | easy | Name a mobile game released in the 2010s
+notes: First released on iOS or Android between 2010 and 2019
+Angry Birds | 10
+Clash of Clans | 10
+Candy Crush Saga | 10
+Pokémon GO | 10
+Subway Surfers | 8
+Temple Run | 6
+Fruit Ninja | 5
+Flappy Bird | 6
+Clash Royale | 6
+Among Us | 4
+Crossy Road | 4
+Monument Valley | 3
+Jetpack Joyride | 3
+Cut the Rope | 3
+Hay Day | 3
+Plants vs. Zombies 2 | 3
+Brawl Stars | 3
+Super Mario Run | 3
+Fire Emblem Heroes | 2
+2048 | 3
+Slither.io | 3
+Agar.io | 2
+Geometry Dash | 3
+PUBG Mobile | 4
+Fortnite | 1
+Call of Duty: Mobile | 3
+Free Fire | 3
+Mobile Legends: Bang Bang | Mobile Legends | 3
+Infinity Blade | 2
+Tiny Wings | 1
+Words With Friends | 1
+Real Racing 3 | 1
+Asphalt 8: Airborne | Asphalt 8 | 1
+Hearthstone | 1
+Boom Beach | 1
+Alto's Adventure | 1
+Threes! | 1
+Two Dots | 1
+Piano Tiles | 1
+Helix Jump | 1
+Fate/Grand Order | 1
+Dragon Ball Z: Dokkan Battle | 1
+The Room | 1
+Hill Climb Racing | 2
+
+## mob-0095 | medium | Name a tycoon or business sim on mobile
+AdVenture Capitalist | 10
+Idle Miner Tycoon | 6
+Game Dev Tycoon | 4
+Hotel Empire Tycoon | 2
+Airport City | 2
+Monopoly GO! | 6
+RollerCoaster Tycoon Touch | 4
+RollerCoaster Tycoon Classic | 3
+Transport Tycoon | 2
+Tiny Tower | 5
+Pocket Trains | 1
+Pocket Planes | 1
+Bit City | 1
+Game Dev Story | 4
+Hay Day | 2
+SimCity BuildIt | 3
+Idle Supermarket Tycoon | 1
+Egg, Inc. | 2
+Cafeland | 1
+Pizza Ready! | 1
+Make It Rain | 1
+
+## mob-0096 | hard | Name a Toca Boca app
+Toca Life World | Toca World | 14
+Toca Kitchen | 6
+Toca Kitchen 2 | 3
+Toca Hair Salon | 6
+Toca Hair Salon 2 | 2
+Toca Boo | 3
+Toca Band | 2
+Toca Builders | 2
+Toca Life: City | 3
+Toca Life: Vacation | 2
+Toca Life: School | 2
+Toca Life: Hospital | 2
+Toca Life: Stable | 1
+Toca Life: Office | 1
+Toca Life: Farm | 1
+Toca Life: After School | 1
+Toca Life: Pets | 1
+Toca Life: Neighborhood | 1
+Toca Pet Doctor | 2
+Toca Mini | 1
+Toca Lab | 2
+Toca Nature | 1
+Toca Tea Party | 1
+Toca Train | 1
+Toca Dance | 1
+Toca Robot Lab | 1
+Toca Cars | 1
+Toca Blocks | 1
+Toca Mystery House | 1
+Toca Store | 1
+Toca Kitchen Sushi | 1
+Toca Hair Salon Me | 1
+Toca Doctor | 1
+
+## mob-0097 | medium | Name an action RPG on mobile
+Genshin Impact | 14
+Diablo Immortal | 8
+Honkai Impact 3rd | 4
+Punishing: Gray Raven | 3
+Wuthering Waves | 4
+Zenless Zone Zero | 3
+Solo Leveling: Arise | 4
+Infinity Blade | 5
+Dungeon Hunter 5 | 2
+Order and Chaos Online | 1
+Eternium | 2
+Soul Knight | 4
+Archero | 4
+Shadow Fight 3 | 1
+Pascal's Wager | 1
+Grimvalor | 2
+Oceanhorn | 2
+Black Desert Mobile | 2
+Lineage 2: Revolution | 1
+Lineage M | 1
+Dragon Raja | 1
+Tower of Fantasy | 1
+The Elder Scrolls: Blades | 2
+Darkness Rises | 1
+Evil Lands | 1
+Implosion: Never Lose Hope | 1
+Raziel: Dungeon Arena | 1
+Bladebound | 1
+Dead Cells | 1
+Otherworld Legends | 1
+
+## mob-0098 | medium | Name a mobile game featuring dinosaurs
+Jurassic World Alive | 12
+Jurassic World: The Game | 10
+Jurassic Survival | 2
+Dino Hunter: Deadly Shores | Dino Hunter | 4
+ARK: Survival Evolved | ARK | 6
+Dino Bash | 2
+Path of Titans | 2
+Jurassic Park Builder | 3
+Jurassic Monster World | 1
+Chrome Dino | Dino Game; T-Rex Game | 6
+Jurassic World Primal Ops | 1
+Dinos Online | 1
+Carnivores: Dinosaur Hunter | 3
+Carnivores: Ice Age | 1
+Dino Tamers | 1
+Primal Conquest: Dino Era | 1
+
+## mob-0099 | medium | Name a mobile game set in the ocean or underwater
+Hungry Shark Evolution | 16
+Hungry Shark World | 6
+Fishdom | 6
+Fishing Clash | 3
+Ace Fishing | 2
+Hooked Inc: Fisher Tycoon | 1
+Ridiculous Fishing | 3
+Dredge | 2
+Raft Survival: Ocean Nomad | 2
+Sea of Conquest | 1
+Battle Bay | 1
+Splash: Fish Sanctuary | 1
+Tap Tap Fish AbyssRium | AbyssRium | 2
+Ocean Is Home | 1
+Seabeard | 1
+Whale Trail | 1
+Shark Dash | 1
+Fishing Paradiso | 1
+Ecco the Dolphin | 1
+Nemo's Reef | 1
+Insaniquarium | 1
+Pirate Kings | 1
+Sea Battle 2 | 1
+
+## mob-0100 | medium | Name a game made by Halfbrick or Ninja Kiwi
+Fruit Ninja | 18
+Jetpack Joyride | 12
+Bloons TD 6 | 12
+Bloons TD 5 | 4
+Bloons TD Battles | 3
+Bloons TD Battles 2 | 2
+Bloons Monkey City | 1
+Bloons Supermonkey 2 | 1
+Bloons Adventure Time TD | 1
+Bloons Pop! | 1
+SAS: Zombie Assault 4 | 1
+Bloons TD 4 | 1
+Age of Zombies | 2
+Monster Dash | 2
+Colossatron | 1
+Band of Bugs | 1
+Dan the Man | 3
+Fish Out of Water! | 1
+Jetpack Joyride 2 | 2
+Fruit Ninja 2 | 2
+Jetpack Joyride Racing | 1
+Fruit Ninja Classic+ | 1

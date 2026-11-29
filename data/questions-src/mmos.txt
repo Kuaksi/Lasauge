@@ -1,0 +1,4866 @@
+## mmo-0001 | easy | Name an MMORPG
+notes: Any massively multiplayer online role-playing game released (including shut-down ones) before 2026.
+World of Warcraft | WoW | 30
+Final Fantasy XIV | FF14; FFXIV | 12
+RuneScape | RS3 | 8
+Old School RuneScape | OSRS | 5
+Guild Wars 2 | GW2 | 5
+The Elder Scrolls Online | ESO | 5
+EverQuest | EQ | 3
+Star Wars: The Old Republic | SWTOR | 3
+Black Desert Online | Black Desert; BDO | 3
+Lost Ark | 3
+New World | 2
+EVE Online | EVE | 2
+Guild Wars | Guild Wars 1 | 2
+The Lord of the Rings Online | LOTRO | 2
+Final Fantasy XI | FF11; FFXI | 2
+Star Wars Galaxies | SWG | 2
+Ultima Online | UO | 2
+MapleStory | 2
+EverQuest II | EQ2 | 1
+Dark Age of Camelot | DAoC | 1
+Asheron's Call | 1
+Anarchy Online | 1
+City of Heroes | 1
+Age of Conan | 1
+Warhammer Online: Age of Reckoning | Warhammer Online | 1
+Aion | 1
+Lineage | 1
+Lineage II | 1
+Ragnarok Online | 1
+TERA | 1
+Blade and Soul | 1
+ArcheAge | 1
+Rift | 1
+WildStar | 1
+DC Universe Online | DCUO | 1
+Champions Online | 1
+Star Trek Online | 1
+Neverwinter | 1
+Dungeons and Dragons Online | DDO | 1
+Tibia | 1
+Albion Online | 1
+Throne and Liberty | 1
+Dragon Quest X | 1
+Phantasy Star Online 2 | PSO2 | 1
+Mabinogi | 1
+Metin2 | 1
+Silkroad Online | 1
+Runes of Magic | 1
+Perfect World | 1
+Dofus | 1
+Wizard101 | 1
+Toontown Online | Toontown | 1
+AdventureQuest Worlds | AQW | 1
+Tree of Savior | 1
+Flyff | 1
+The Secret World | Secret World Legends | 1
+Vanguard: Saga of Heroes | 1
+Tabula Rasa | 1
+The Matrix Online | 1
+
+## mmo-0002 | medium | Name a class specialization in World of Warcraft
+notes: Specs from any expansion up to The War Within (shared spec names such as Holy, Frost or Protection count once).
+Protection | 10
+Holy | 9
+Restoration | Resto | 8
+Frost | 8
+Fire | 6
+Arcane | 5
+Retribution | Ret | 6
+Arms | 5
+Fury | 5
+Beast Mastery | BM | 5
+Marksmanship | MM | 3
+Survival | 3
+Assassination | 3
+Outlaw | 2
+Combat | 2
+Subtlety | Sub | 2
+Discipline | Disc | 4
+Shadow | 5
+Blood | 3
+Unholy | 3
+Elemental | 3
+Enhancement | Enh | 3
+Affliction | 3
+Demonology | Demo | 2
+Destruction | 3
+Brewmaster | 2
+Mistweaver | 2
+Windwalker | 2
+Balance | Boomkin | 3
+Feral | 3
+Guardian | 2
+Havoc | 2
+Vengeance | 2
+Devastation | 1
+Preservation | 1
+Augmentation | 1
+
+## mmo-0003 | medium | Name a character from Final Fantasy XIV
+notes: Named NPCs from A Realm Reborn through Dawntrail.
+Y'shtola Rhul | Y'shtola | 14
+Alphinaud Leveilleur | Alphinaud | 12
+Alisaie Leveilleur | Alisaie | 10
+Thancred Waters | Thancred | 8
+Urianger Augurelle | Urianger | 6
+Emet-Selch | Hades | 8
+G'raha Tia | Crystal Exarch | 6
+Estinien Varlineau | Estinien | 6
+Haurchefant Greystone | Haurchefant | 5
+Tataru Taru | Tataru | 5
+Minfilia Warde | Minfilia | 4
+Zenos yae Galvus | Zenos | 4
+Krile Mayer Baldesion | Krile | 3
+Cid nan Garlond | Cid | 3
+Ysayle Dangoulain | Ysayle | 2
+Aymeric de Borel | Aymeric | 2
+Lyse Hext | Lyse | 2
+Hien Rijin | Hien | 1
+Yugiri Mistwalker | Yugiri | 1
+Gosetsu Daidoji | Gosetsu | 1
+Hythlodaeus | 2
+Venat | 2
+Hermes | 1
+Meteion | 2
+Wuk Lamat | 3
+Koana | 1
+Zoraal Ja | 1
+Bakool Ja Ja | 1
+Gulool Ja Ja | 1
+Erenville | 1
+Sphene | 1
+Papalymo Totolymo | Papalymo | 1
+Yda Hext | Yda | 1
+Nero tol Scaeva | Nero | 1
+Gaius van Baelsar | Gaius | 2
+Lahabrea | 1
+Elidibus | 1
+Fandaniel | 1
+Varis zos Galvus | Varis | 1
+Merlwyb Bloefhiswyn | Merlwyb | 1
+Kan-E-Senna | 1
+Raubahn Aldynn | Raubahn | 1
+Nanamo Ul Namo | Nanamo | 1
+Lolorito Nanarito | Lolorito | 1
+Edmont de Fortemps | Edmont | 1
+Artoirel de Fortemps | Artoirel | 1
+Emmanellain de Fortemps | Emmanellain | 1
+Honoroit | 1
+Hildibrand Manderville | Hildibrand | 2
+Godbert Manderville | Godbert | 1
+Ardbert | 1
+Ryne | 1
+Gaia | 1
+Vauthry | 1
+
+## mmo-0004 | hard | Name a ship from EVE Online
+notes: Player-flyable ship hulls (any class, faction or pirate hull).
+Rifter | 12
+Raven | 8
+Megathron | 6
+Drake | 7
+Avatar | 4
+Erebus | 3
+Ragnarok | 3
+Leviathan | 3
+Apocalypse | 4
+Tempest | 3
+Dominix | 4
+Hurricane | 4
+Merlin | 2
+Punisher | 2
+Incursus | 1
+Tristan | 2
+Kestrel | 1
+Atron | 1
+Slasher | 1
+Executioner | 1
+Condor | 1
+Vexor | 2
+Caracal | 2
+Thorax | 2
+Rupture | 2
+Stabber | 1
+Omen | 1
+Maller | 1
+Moa | 1
+Ferox | 1
+Brutix | 1
+Myrmidon | 2
+Harbinger | 1
+Prophecy | 1
+Cyclone | 1
+Rokh | 1
+Scorpion | 1
+Hyperion | 1
+Armageddon | 1
+Abaddon | 1
+Typhoon | 1
+Maelstrom | 1
+Naglfar | 1
+Revelation | 1
+Phoenix | 1
+Moros | 1
+Archon | 1
+Chimera | 1
+Thanatos | 1
+Nidhoggur | 1
+Nyx | 1
+Aeon | 1
+Wyvern | 1
+Hel | 1
+Ishtar | 2
+Vagabond | 1
+Cerberus | 1
+Zealot | 1
+Sabre | 1
+Heron | 1
+Imicus | 1
+Probe | 1
+Magnate | 1
+Venture | 2
+Procurer | 1
+Retriever | 1
+Covetor | 1
+Skiff | 1
+Mackinaw | 1
+Hulk | 1
+Orca | 1
+Rorqual | 1
+Golem | 1
+Paladin | 1
+Kronos | 1
+Vargur | 1
+Loki | 1
+Tengu | 1
+Legion | 1
+Proteus | 1
+Astero | 1
+Stratios | 1
+Nestor | 1
+Gila | 1
+Orthrus | 1
+Garmur | 1
+Worm | 1
+Machariel | 1
+Vindicator | 1
+Nightmare | 1
+Bhaalgorn | 1
+Rattlesnake | 1
+Leshak | 1
+Vedmak | 1
+Damavik | 1
+Ibis | 1
+Velator | 1
+Impairor | 1
+Reaper | 1
+Capsule | Pod | 1
+
+## mmo-0005 | easy | Name a playable race in World of Warcraft
+notes: Core and allied races up to The War Within.
+Night Elf | 14
+Human | 12
+Orc | 12
+Blood Elf | 10
+Undead | Forsaken | 9
+Tauren | 8
+Dwarf | 6
+Troll | 5
+Gnome | 5
+Draenei | 5
+Worgen | 4
+Goblin | 4
+Pandaren | 4
+Void Elf | 2
+Lightforged Draenei | 1
+Dark Iron Dwarf | 1
+Kul Tiran | 1
+Mechagnome | 1
+Nightborne | 1
+Highmountain Tauren | 1
+Mag'har Orc | 1
+Zandalari Troll | 1
+Vulpera | 1
+Dracthyr | 2
+Earthen | 1
+
+## mmo-0006 | medium | Name a raid from World of Warcraft
+notes: Raid instances from Classic through The War Within (Season 3, 2025).
+Molten Core | MC | 14
+Icecrown Citadel | ICC | 12
+Naxxramas | Naxx | 9
+Black Temple | BT | 8
+Karazhan | Kara | 7
+Ulduar | 7
+Blackwing Lair | BWL | 6
+Onyxia's Lair | Onyxia | 5
+Sunwell Plateau | Sunwell | 3
+Zul'Gurub | ZG | 3
+Ahn'Qiraj | AQ40; Temple of Ahn'Qiraj | 3
+Ruins of Ahn'Qiraj | AQ20 | 1
+Firelands | 3
+Dragon Soul | 3
+Siege of Orgrimmar | SoO | 3
+Gruul's Lair | 2
+Magtheridon's Lair | 1
+Serpentshrine Cavern | SSC | 2
+Tempest Keep | The Eye | 2
+Mount Hyjal | Battle for Mount Hyjal; Hyjal Summit | 1
+Zul'Aman | 1
+Trial of the Crusader | ToC | 2
+Ruby Sanctum | 1
+Eye of Eternity | 1
+Obsidian Sanctum | 1
+Vault of Archavon | 1
+Blackwing Descent | 1
+Bastion of Twilight | 1
+Throne of the Four Winds | 1
+Baradin Hold | 1
+Mogu'shan Vaults | 1
+Heart of Fear | 1
+Terrace of Endless Spring | 1
+Throne of Thunder | 1
+Highmaul | 1
+Blackrock Foundry | 1
+Hellfire Citadel | 1
+Emerald Nightmare | 1
+Trial of Valor | 1
+Nighthold | 1
+Tomb of Sargeras | 1
+Antorus, the Burning Throne | Antorus | 1
+Uldir | 1
+Battle of Dazar'alor | 1
+Crucible of Storms | 1
+Eternal Palace | 1
+Ny'alotha, the Waking City | Ny'alotha | 1
+Castle Nathria | 1
+Sanctum of Domination | 1
+Sepulcher of the First Ones | 1
+Vault of the Incarnates | 1
+Aberrus, the Shadowed Crucible | Aberrus | 1
+Amirdrassil, the Dream's Hope | Amirdrassil | 1
+Nerub-ar Palace | 1
+Liberation of Undermine | 1
+Manaforge Omega | 1
+
+## mmo-0007 | easy | Name a skill from RuneScape or Old School RuneScape
+notes: Trainable skills in either version, as of 2025 (including Sailing).
+Attack | 10
+Strength | 9
+Defence | Defense | 8
+Woodcutting | 10
+Fishing | 9
+Mining | 9
+Cooking | 7
+Magic | 6
+Ranged | 6
+Prayer | 5
+Hitpoints | Constitution | 5
+Smithing | 5
+Firemaking | 5
+Crafting | 3
+Fletching | 3
+Herblore | 3
+Agility | 4
+Thieving | 3
+Slayer | 4
+Farming | 3
+Runecrafting | Runecraft | 3
+Hunter | 2
+Construction | 2
+Summoning | 1
+Dungeoneering | 1
+Divination | 1
+Invention | 1
+Archaeology | 1
+Necromancy | 1
+Sailing | 1
+
+## mmo-0008 | medium | Name a job or class in Final Fantasy XIV
+notes: Combat jobs, base classes, and Disciples of the Hand/Land, up to Dawntrail.
+Dragoon | 10
+White Mage | 10
+Black Mage | 10
+Paladin | 7
+Warrior | 6
+Dark Knight | 6
+Summoner | 5
+Red Mage | 5
+Ninja | 5
+Samurai | 4
+Monk | 4
+Bard | 4
+Machinist | 3
+Scholar | 3
+Astrologian | 3
+Gunbreaker | 3
+Dancer | 3
+Reaper | 3
+Sage | 3
+Blue Mage | 2
+Viper | 2
+Pictomancer | 2
+Gladiator | 1
+Marauder | 1
+Conjurer | 1
+Pugilist | 1
+Lancer | 1
+Rogue | 1
+Archer | 1
+Thaumaturge | 1
+Arcanist | 1
+Carpenter | 1
+Blacksmith | 1
+Armorer | 1
+Goldsmith | 1
+Leatherworker | 1
+Weaver | 1
+Alchemist | 1
+Culinarian | 1
+Miner | 1
+Botanist | 1
+Fisher | 1
+
+## mmo-0009 | hard | Name a playable class in the original EverQuest
+notes: The 16 classes available in EverQuest (1999) and its expansions.
+Warrior | 12
+Cleric | 10
+Paladin | 8
+Wizard | 8
+Necromancer | 7
+Rogue | 7
+Ranger | 6
+Shadow Knight | SK | 6
+Druid | 6
+Monk | 5
+Bard | 5
+Shaman | 5
+Enchanter | 5
+Magician | Mage | 4
+Beastlord | 3
+Berserker | 3
+
+## mmo-0010 | medium | Name a class or advanced class in Star Wars: The Old Republic
+Jedi Knight | 12
+Sith Warrior | 10
+Bounty Hunter | 10
+Smuggler | 8
+Jedi Consular | 7
+Sith Inquisitor | 7
+Trooper | 6
+Imperial Agent | 6
+Guardian | 3
+Sentinel | 3
+Sage | 2
+Shadow | 2
+Gunslinger | 2
+Scoundrel | 2
+Commando | 2
+Vanguard | 2
+Juggernaut | 2
+Marauder | 2
+Sorcerer | 3
+Assassin | 2
+Mercenary | 2
+Powertech | 2
+Operative | 2
+Sniper | 2
+
+## mmo-0011 | easy | Name a lore character from World of Warcraft
+notes: Named NPCs and lore figures who appear in World of Warcraft (up to The War Within).
+Arthas Menethil | Arthas; The Lich King | 18
+Thrall | Go'el | 12
+Sylvanas Windrunner | Sylvanas | 12
+Illidan Stormrage | Illidan | 12
+Jaina Proudmoore | Jaina | 10
+Anduin Wrynn | Anduin | 6
+Varian Wrynn | Varian | 5
+Garrosh Hellscream | Garrosh | 6
+Deathwing | Neltharion | 6
+Gul'dan | 4
+Kel'Thuzad | 3
+Tyrande Whisperwind | Tyrande | 3
+Malfurion Stormrage | Malfurion | 3
+Vol'jin | 3
+Baine Bloodhoof | Baine | 2
+Cairne Bloodhoof | Cairne | 2
+Velen | Prophet Velen | 2
+Gallywix | Trade Prince Gallywix | 2
+Genn Greymane | Genn | 2
+Magni Bronzebeard | Magni | 2
+Moira Thaurissan | Moira | 1
+Lor'themar Theron | Lor'themar | 1
+Khadgar | 3
+Medivh | 2
+Kael'thas Sunstrider | Kael'thas | 3
+Alexstrasza | 2
+Ysera | 1
+Nozdormu | 1
+Kalecgos | 1
+Wrathion | 2
+Chromie | 2
+Bolvar Fordragon | Bolvar | 2
+Tirion Fordring | Tirion | 2
+Uther the Lightbringer | Uther | 2
+Ner'zhul | 1
+Grommash Hellscream | Grom | 2
+Durotan | 1
+Orgrim Doomhammer | 1
+Rexxar | 1
+Chen Stormstout | Chen | 1
+Varok Saurfang | Saurfang | 2
+Xal'atath | 1
+Alleria Windrunner | Alleria | 1
+Turalyon | 1
+Queen Azshara | Azshara | 2
+N'Zoth | 1
+Yogg-Saron | 1
+C'Thun | 1
+Sargeras | 1
+Kil'jaeden | 1
+Archimonde | 1
+Sire Denathrius | Denathrius | 1
+The Jailer | Zovaal | 1
+Bwonsamdi | 1
+Talanji | 1
+Gelbin Mekkatorque | Mekkatorque | 1
+Lady Liadrin | Liadrin | 1
+Thalyssra | 1
+Maiev Shadowsong | Maiev | 1
+Malygos | 1
+Fyrakk | 1
+Anub'arak | 1
+Lady Vashj | Vashj | 1
+Akama | 1
+Hogger | 2
+Mankrik | 1
+Leeroy Jenkins | Leeroy | 1
+Ragnaros | 1
+Onyxia | 1
+Nefarian | 1
+Valeera Sanguinar | Valeera | 1
+Brann Bronzebeard | Brann | 1
+Faerin Lothar | Faerin | 1
+
+## mmo-0012 | medium | Name a zone or city in Final Fantasy XIV
+notes: Overworld zones, city-states and hubs from A Realm Reborn through Dawntrail.
+Limsa Lominsa | Limsa | 14
+Gridania | 12
+Ul'dah | 12
+Ishgard | 7
+Kugane | 5
+Crystarium | 4
+Old Sharlayan | 3
+Doma | 2
+Ala Mhigo | 2
+Eulmore | 2
+Radz-at-Han | 1
+Tuliyollal | 2
+Solution Nine | 1
+Idyllshire | 1
+Rhalgr's Reach | 1
+Mor Dhona | 3
+Revenant's Toll | 1
+Garlemald | 1
+Thavnair | 1
+Labyrinthos | 1
+Elpis | 1
+Ultima Thule | 1
+Il Mheg | 1
+Kholusia | 1
+Lakeland | 1
+Amh Araeng | 1
+Rak'tika Greatwood | Rak'tika | 1
+The Tempest | 1
+Yak T'el | 1
+Urqopacha | 1
+Kozama'uka | 1
+Shaaloani | 1
+Heritage Found | 1
+Living Memory | 1
+Coerthas Central Highlands | Coerthas | 1
+Central Thanalan | Thanalan | 1
+Middle La Noscea | La Noscea | 1
+Central Shroud | Black Shroud | 1
+Dravanian Forelands | 1
+The Churning Mists | 1
+The Sea of Clouds | 1
+Azys Lla | 1
+The Ruby Sea | 1
+Yanxia | 1
+The Azim Steppe | 1
+The Peaks | 1
+The Lochs | 1
+The Fringes | 1
+Mare Lamentorum | 1
+The Gold Saucer | 2
+Foundation | 1
+The Firmament | 1
+
+## mmo-0013 | easy | Name an expansion for any MMO
+notes: Official expansions (or chapters/standalone campaigns) for any MMORPG, released before 2026.
+The Burning Crusade | TBC | 14
+Wrath of the Lich King | WotLK; Wrath | 14
+Mists of Pandaria | MoP | 6
+Cataclysm | Cata | 6
+Legion | 6
+Warlords of Draenor | WoD | 4
+Battle for Azeroth | BfA | 4
+Shadowlands | 4
+Dragonflight | 3
+The War Within | TWW | 3
+Heavensward | 5
+Stormblood | 3
+Shadowbringers | 5
+Endwalker | 4
+Dawntrail | 2
+Heart of Thorns | 2
+Path of Fire | 2
+End of Dragons | 1
+Secrets of the Obscure | 1
+Janthir Wilds | 1
+Visions of Eternity | 1
+Factions | Guild Wars Factions | 1
+Nightfall | Guild Wars Nightfall | 1
+Eye of the North | 1
+Morrowind | ESO Morrowind | 1
+Summerset | 1
+Elsweyr | 1
+Greymoor | 1
+Blackwood | 1
+High Isle | 1
+Necrom | 1
+Gold Road | 1
+Ruins of Kunark | 1
+Scars of Velious | 1
+Shadows of Luclin | 1
+Planes of Power | 1
+Mines of Moria | 1
+Siege of Mirkwood | 1
+Rise of Isengard | 1
+Riders of Rohan | 1
+Helm's Deep | 1
+Rise of the Hutt Cartel | 1
+Shadow of Revan | 1
+Knights of the Fallen Empire | 1
+Knights of the Eternal Throne | 1
+Onslaught | 1
+Legacy of the Sith | 1
+Rise of the Zilart | 1
+Chains of Promathia | 1
+Treasures of Aht Urhgan | 1
+Wings of the Goddess | 1
+Seekers of Adoulin | 1
+
+## mmo-0014 | hard | Name a god from RuneScape lore
+notes: Deities of Gielinor from RuneScape or Old School RuneScape.
+Guthix | 18
+Saradomin | 16
+Zamorak | 16
+Armadyl | 8
+Bandos | 8
+Zaros | 8
+Seren | 5
+Sliske | 2
+Tuska | 1
+Jas | 1
+Wen | 1
+Ful | 1
+Bik | 1
+Marimbo | 1
+Brassica Prime | 1
+Icthlarin | 1
+Tumeken | 2
+Elidinis | 1
+Amascut | 2
+Apmeken | 1
+Scabaras | 1
+Het | 1
+Crondis | 1
+Ralos | 1
+Ranul | 1
+Mah | 1
+
+## mmo-0015 | medium | Name a profession in World of Warcraft
+notes: Primary and secondary professions from any expansion (including removed ones).
+Alchemy | 12
+Blacksmithing | 10
+Engineering | 10
+Enchanting | 8
+Herbalism | 8
+Mining | 8
+Tailoring | 7
+Leatherworking | 6
+Jewelcrafting | 6
+Skinning | 6
+Inscription | 5
+Cooking | 5
+Fishing | 5
+First Aid | 3
+Archaeology | 3
+
+## mmo-0016 | easy | Name a town or city in RuneScape
+notes: Settlements of Gielinor in RuneScape or Old School RuneScape.
+Lumbridge | 22
+Varrock | 18
+Falador | 14
+Draynor Village | Draynor | 6
+Al Kharid | 5
+Edgeville | 5
+Ardougne | 4
+Seers' Village | 3
+Catherby | 3
+Camelot | 1
+Taverley | 2
+Burthorpe | 2
+Canifis | 2
+Port Sarim | 2
+Rimmington | 1
+Brimhaven | 1
+Shilo Village | 1
+Tai Bwo Wannai | 1
+Yanille | 2
+Rellekka | 1
+Neitiznot | 1
+Jatizso | 1
+Miscellania | 1
+Etceteria | 1
+Lletya | 1
+Prifddinas | 2
+Zanaris | 1
+Keldagrim | 1
+Port Phasmatys | 1
+Mort'ton | 1
+Burgh de Rott | 1
+Darkmeyer | 1
+Meiyerditch | 1
+Slepe | 1
+Sophanem | 1
+Menaphos | 1
+Pollnivneach | 1
+Nardah | 1
+Hosidius | 1
+Arceuus | 1
+Lovakengj | 1
+Piscarilius | 1
+Shayzien | 1
+Civitas illa Fortis | 1
+Tree Gnome Stronghold | Gnome Stronghold | 1
+Barbarian Village | 1
+Witchaven | 1
+Hemenster | 1
+Ferox Enclave | 1
+Marim | 1
+Corsair Cove | 1
+Lunar Isle | 1
+Mos Le'Harmless | 1
+Musa Point | 1
+Entrana | 1
+
+## mmo-0017 | medium | Name a battleground or arena in World of Warcraft
+Warsong Gulch | WSG | 16
+Alterac Valley | AV | 14
+Arathi Basin | AB | 12
+Eye of the Storm | EotS | 6
+Strand of the Ancients | 3
+Isle of Conquest | 3
+Battle for Gilneas | 2
+Twin Peaks | 2
+Silvershard Mines | 1
+Temple of Kotmogu | 1
+Deepwind Gorge | 1
+Seething Shore | 1
+Ashran | 2
+Wintergrasp | 3
+Tol Barad | 2
+Southshore vs. Tarren Mill | 1
+Deephaul Ravine | 1
+Korrak's Revenge | 1
+Nagrand Arena | Ring of Trials | 2
+Blade's Edge Arena | 2
+Ruins of Lordaeron | 2
+Dalaran Sewers | 1
+Ring of Valor | 1
+Tol'viron Arena | 1
+Tiger's Peak | 1
+Black Rook Hold Arena | 1
+Ashamane's Fall | 1
+Mugambala | 1
+Hook Point | 1
+Empyrean Domain | 1
+Enigma Crucible | 1
+Maldraxxus Coliseum | 1
+Nokhudon Proving Grounds | 1
+Gurubashi Arena | 1
+
+## mmo-0018 | hard | Name a raid series or raid from Final Fantasy XIV
+notes: Normal/Savage raid tiers, alliance raids and Ultimates, A Realm Reborn through Dawntrail.
+The Binding Coil of Bahamut | Binding Coil; Coil | 10
+Alexander | 6
+Omega | 6
+Eden | 7
+Pandaemonium | 5
+Arcadion | 3
+The Second Coil of Bahamut | Second Coil | 2
+The Final Coil of Bahamut | Final Coil | 2
+Crystal Tower | 4
+The Labyrinth of the Ancients | 1
+Syrcus Tower | 1
+The World of Darkness | 1
+The Void Ark | 1
+The Weeping City of Mhach | Weeping City | 1
+Dun Scaith | 1
+Return to Ivalice | 2
+The Royal City of Rabanastre | Rabanastre | 1
+The Ridorana Lighthouse | 1
+The Orbonne Monastery | 1
+YoRHa: Dark Apocalypse | NieR raids | 2
+The Copied Factory | 1
+The Puppets' Bunker | 1
+The Tower at Paradigm's Breach | Paradigm's Breach | 1
+Myths of the Realm | 1
+Aglaia | 1
+Euphrosyne | 1
+Thaleia | 1
+Echoes of Vana'diel | 1
+Jeuno: The First Walk | 1
+The Unending Coil of Bahamut | UCoB | 3
+The Weapon's Refrain | UWU | 2
+The Epic of Alexander | TEA | 2
+Dragonsong's Reprise | DSR | 2
+The Omega Protocol | TOP | 2
+Futures Rewritten | FRU | 1
+
+## mmo-0019 | easy | Name a zone from World of Warcraft
+notes: Outdoor zones from any expansion up to The War Within (not dungeons, raids or cities).
+Elwynn Forest | 14
+Westfall | 10
+Durotar | 8
+The Barrens | 9
+Stranglethorn Vale | Stranglethorn; STV | 8
+Duskwood | 6
+Tirisfal Glades | Tirisfal | 4
+Mulgore | 5
+Teldrassil | 4
+Dun Morogh | 4
+Ashenvale | 4
+Tanaris | 4
+Un'Goro Crater | Un'Goro | 3
+Silithus | 3
+Winterspring | 2
+Felwood | 2
+Feralas | 2
+Desolace | 2
+Thousand Needles | 2
+Dustwallow Marsh | 2
+Stonetalon Mountains | 1
+Azshara | 1
+Moonglade | 1
+Badlands | 1
+Searing Gorge | 1
+Burning Steppes | 1
+Blasted Lands | 1
+Swamp of Sorrows | 1
+Redridge Mountains | Redridge | 2
+Loch Modan | 2
+Wetlands | 2
+Arathi Highlands | 1
+Hillsbrad Foothills | Hillsbrad | 2
+Alterac Mountains | 1
+The Hinterlands | 1
+Western Plaguelands | 1
+Eastern Plaguelands | 1
+Silverpine Forest | 1
+Deadwind Pass | 1
+Darkshore | 2
+Eversong Woods | 1
+Ghostlands | 1
+Azuremyst Isle | 1
+Bloodmyst Isle | 1
+Hellfire Peninsula | 3
+Zangarmarsh | 2
+Terokkar Forest | 1
+Nagrand | 2
+Blade's Edge Mountains | 1
+Netherstorm | 1
+Shadowmoon Valley | 1
+Borean Tundra | 2
+Howling Fjord | 2
+Dragonblight | 1
+Grizzly Hills | 2
+Zul'Drak | 1
+Sholazar Basin | 1
+The Storm Peaks | 1
+Icecrown | 2
+Crystalsong Forest | 1
+Wintergrasp | 1
+Mount Hyjal | 1
+Vashj'ir | 1
+Deepholm | 1
+Uldum | 1
+Twilight Highlands | 1
+The Jade Forest | 2
+Valley of the Four Winds | 1
+Krasarang Wilds | 1
+Kun-Lai Summit | 1
+Townlong Steppes | 1
+Dread Wastes | 1
+Vale of Eternal Blossoms | 1
+Timeless Isle | 1
+Frostfire Ridge | 1
+Gorgrond | 1
+Talador | 1
+Spires of Arak | 1
+Tanaan Jungle | 1
+Azsuna | 1
+Val'sharah | 1
+Highmountain | 1
+Stormheim | 1
+Suramar | 1
+Broken Shore | 1
+Argus | 1
+Zuldazar | 1
+Nazmir | 1
+Vol'dun | 1
+Tiragarde Sound | 1
+Drustvar | 1
+Stormsong Valley | 1
+Nazjatar | 1
+Mechagon | 1
+Bastion | 1
+Maldraxxus | 1
+Ardenweald | 1
+Revendreth | 1
+The Maw | 1
+Korthia | 1
+Zereth Mortis | 1
+The Waking Shores | 1
+Ohn'ahran Plains | 1
+The Azure Span | 1
+Thaldraszus | 1
+The Forbidden Reach | 1
+Zaralek Cavern | 1
+Emerald Dream | 1
+Isle of Dorn | 1
+The Ringing Deeps | 1
+Hallowfall | 1
+Azj-Kahet | 1
+Siren Isle | 1
+Undermine | 1
+K'aresh | 1
+Gilneas | 1
+Kezan | 1
+Lost Isles | 1
+Echo Isles | 1
+Exile's Reach | 1
+
+## mmo-0020 | medium | Name a reputation faction from World of Warcraft
+notes: Factions you can earn reputation with, Classic through The War Within.
+Argent Dawn | 8
+Timbermaw Hold | Timbermaw | 6
+Cenarion Circle | 4
+Brood of Nozdormu | 2
+Thorium Brotherhood | 3
+Hydraxian Waterlords | 2
+Zandalar Tribe | 2
+Steamwheedle Cartel | 2
+Bloodsail Buccaneers | 3
+Ravenholdt | 2
+Wintersaber Trainers | 2
+The Aldor | 6
+The Scryers | 6
+The Sha'tar | 3
+Cenarion Expedition | 3
+Keepers of Time | 2
+Lower City | 2
+The Consortium | 2
+Kurenai | 1
+The Mag'har | 1
+Honor Hold | 2
+Thrallmar | 2
+Netherwing | 4
+Ogri'la | 2
+Sha'tari Skyguard | 2
+Shattered Sun Offensive | 2
+The Violet Eye | 1
+Ashtongue Deathsworn | 1
+The Scale of the Sands | 1
+Sporeggar | 2
+Kirin Tor | 3
+Argent Crusade | 3
+Knights of the Ebon Blade | Ebon Blade | 2
+The Wyrmrest Accord | 2
+The Sons of Hodir | 3
+The Kalu'ak | 2
+The Oracles | 1
+Frenzyheart Tribe | Frenzyheart | 1
+The Ashen Verdict | 1
+Ramkahen | 1
+Guardians of Hyjal | 1
+The Earthen Ring | 1
+Therazane | 1
+Wildhammer Clan | 1
+Dragonmaw Clan | 1
+Avengers of Hyjal | 1
+Golden Lotus | 1
+Shado-Pan | 1
+The Klaxxi | 1
+The August Celestials | 1
+The Tillers | 2
+Order of the Cloud Serpent | 1
+The Lorewalkers | 1
+The Anglers | 1
+The Nightfallen | 1
+Valarjar | 1
+Highmountain Tribe | 1
+Dreamweavers | 1
+Court of Farondis | 1
+The Wardens | 1
+Army of the Light | 1
+Argussian Reach | 1
+Proudmoore Admiralty | 1
+Storm's Wake | 1
+Order of Embers | 1
+Zandalari Empire | 1
+Talanji's Expedition | 1
+Voldunai | 1
+Rustbolt Resistance | 1
+The Unshackled | 1
+Uldum Accord | 1
+Rajani | 1
+Court of Harvesters | 1
+The Undying Army | 1
+The Wild Hunt | 1
+The Ascended | 1
+The Avowed | 1
+Death's Advance | 1
+The Enlightened | 1
+Maruuk Centaur | 1
+Iskaara Tuskarr | 1
+Dragonscale Expedition | 1
+Valdrakken Accord | 1
+Loamm Niffen | 1
+Dream Wardens | 1
+Council of Dornogal | 1
+The Assembly of the Deeps | 1
+Hallowfall Arathi | 1
+The Severed Threads | 1
+Stormwind | 1
+Orgrimmar | 1
+Darkmoon Faire | 1
+
+## mmo-0021 | easy | Name a five-player dungeon from World of Warcraft
+notes: Five-player dungeons from any expansion, Classic through The War Within.
+The Deadmines | VC | 18
+Wailing Caverns | WC | 8
+Scarlet Monastery | SM | 10
+Shadowfang Keep | SFK | 7
+The Stockade | Stockades; Stormwind Stockade | 4
+Ragefire Chasm | RFC | 4
+Blackrock Depths | BRD | 6
+Stratholme | Strat | 5
+Scholomance | Scholo | 4
+Uldaman | 3
+Zul'Farrak | ZF | 3
+Maraudon | Mara | 3
+Sunken Temple | Temple of Atal'Hakkar | 2
+Lower Blackrock Spire | LBRS | 2
+Upper Blackrock Spire | UBRS | 2
+Dire Maul | DM | 3
+Gnomeregan | Gnomer | 3
+Razorfen Kraul | RFK | 2
+Razorfen Downs | RFD | 2
+Blackfathom Deeps | BFD | 2
+Hellfire Ramparts | Ramparts | 2
+The Blood Furnace | 1
+The Shattered Halls | 1
+The Slave Pens | 1
+The Underbog | 1
+The Steamvault | 1
+Mana-Tombs | 1
+Auchenai Crypts | 1
+Sethekk Halls | 1
+Shadow Labyrinth | Shadow Lab | 1
+Old Hillsbrad Foothills | Escape from Durnholde | 1
+The Black Morass | 1
+The Mechanar | 1
+The Botanica | 1
+The Arcatraz | 1
+Magisters' Terrace | 1
+Utgarde Keep | 2
+Utgarde Pinnacle | 1
+The Nexus | 1
+The Oculus | 1
+Azjol-Nerub | 1
+Ahn'kahet: The Old Kingdom | Ahn'kahet; Old Kingdom | 1
+Drak'Tharon Keep | 1
+The Violet Hold | 1
+Gundrak | 1
+Halls of Stone | 1
+Halls of Lightning | 1
+The Culling of Stratholme | 1
+Trial of the Champion | 1
+The Forge of Souls | 1
+Pit of Saron | 1
+Halls of Reflection | 1
+Throne of the Tides | 1
+The Stonecore | 1
+The Vortex Pinnacle | 1
+Grim Batol | 1
+Halls of Origination | 1
+Lost City of the Tol'vir | 1
+Blackrock Caverns | 1
+End Time | 1
+Well of Eternity | 1
+Hour of Twilight | 1
+Stormstout Brewery | 1
+Scarlet Halls | 1
+Temple of the Jade Serpent | 1
+Shado-Pan Monastery | 1
+Siege of Niuzao Temple | 1
+Gate of the Setting Sun | 1
+Mogu'shan Palace | 1
+Grimrail Depot | 1
+Iron Docks | 1
+Skyreach | 1
+The Everbloom | 1
+Shadowmoon Burial Grounds | 1
+Auchindoun | 1
+Bloodmaul Slag Mines | 1
+Halls of Valor | 1
+Neltharion's Lair | 1
+Court of Stars | 1
+Black Rook Hold | 1
+Darkheart Thicket | 1
+Eye of Azshara | 1
+Maw of Souls | 1
+Vault of the Wardens | 1
+The Arcway | 1
+Return to Karazhan | 1
+Cathedral of Eternal Night | 1
+Seat of the Triumvirate | 1
+Freehold | 1
+Atal'Dazar | 1
+Waycrest Manor | 1
+Shrine of the Storm | 1
+Tol Dagor | 1
+Siege of Boralus | 1
+Kings' Rest | 1
+Temple of Sethraliss | 1
+The MOTHERLODE!! | 1
+The Underrot | 1
+Operation: Mechagon | 1
+Mists of Tirna Scithe | 1
+The Necrotic Wake | 1
+Plaguefall | 1
+Halls of Atonement | 1
+Sanguine Depths | 1
+Spires of Ascension | 1
+Theater of Pain | 1
+De Other Side | 1
+Tazavesh, the Veiled Market | Tazavesh | 1
+Ruby Life Pools | 1
+The Nokhud Offensive | 1
+The Azure Vault | 1
+Algeth'ar Academy | 1
+Brackenhide Hollow | 1
+Halls of Infusion | 1
+Neltharus | 1
+Uldaman: Legacy of Tyr | 1
+Dawn of the Infinite | 1
+Ara-Kara, City of Echoes | Ara-Kara | 1
+City of Threads | 1
+The Stonevault | 1
+The Dawnbreaker | 1
+Priory of the Sacred Flame | 1
+Cinderbrew Meadery | 1
+Darkflame Cleft | 1
+The Rookery | 1
+Operation: Floodgate | 1
+Eco-Dome Al'dani | 1
+
+## mmo-0022 | medium | Name a playable race or clan in Final Fantasy XIV
+Miqo'te | 18
+Au Ra | 12
+Lalafell | 12
+Viera | 10
+Elezen | 7
+Hyur | 7
+Roegadyn | 6
+Hrothgar | 6
+Midlander | 2
+Highlander | 2
+Wildwood | 1
+Duskwight | 1
+Plainsfolk | 1
+Dunesfolk | 1
+Seeker of the Sun | 2
+Keeper of the Moon | 2
+Sea Wolf | 1
+Hellsguard | 1
+Raen | 1
+Xaela | 1
+Rava | 1
+Veena | 1
+Helions | 1
+The Lost | 1
+
+## mmo-0023 | hard | Name a playable class in Black Desert Online
+notes: Classes released in the global version before 2025.
+Warrior | 8
+Ranger | 6
+Sorceress | 8
+Berserker | 5
+Tamer | 4
+Musa | 4
+Maehwa | 4
+Valkyrie | 5
+Kunoichi | 4
+Ninja | 4
+Wizard | 5
+Witch | 5
+Dark Knight | 5
+Striker | 4
+Mystic | 3
+Lahn | 3
+Archer | 3
+Shai | 3
+Guardian | 3
+Hashashin | 3
+Nova | 3
+Sage | 2
+Corsair | 2
+Drakania | 2
+Woosa | 2
+Maegu | 2
+Scholar | 1
+Dosa | 1
+Deadeye | 1
+
+## mmo-0024 | medium | Name a quest from RuneScape or Old School RuneScape
+Cook's Assistant | 14
+Dragon Slayer | Dragon Slayer I | 12
+Recipe for Disaster | RFD | 8
+Desert Treasure | Desert Treasure I; DT1 | 6
+Monkey Madness | Monkey Madness I; MM1 | 6
+Song of the Elves | SotE | 4
+Dragon Slayer II | DS2 | 4
+Waterfall Quest | 3
+Romeo and Juliet | 4
+Sheep Shearer | 4
+The Restless Ghost | 3
+Demon Slayer | 4
+Imp Catcher | 2
+Rune Mysteries | 3
+Black Knights' Fortress | 1
+Witch's Potion | 1
+Doric's Quest | 1
+Ernest the Chicken | 2
+Goblin Diplomacy | 1
+Pirate's Treasure | 1
+Prince Ali Rescue | 1
+Vampyre Slayer | Vampire Slayer | 1
+Lost City | 2
+Heroes' Quest | 1
+Legends' Quest | 1
+Underground Pass | 1
+Regicide | 1
+Roving Elves | 1
+Mourning's End Part I | 1
+Mourning's End Part II | 1
+Plague City | 1
+Biohazard | 1
+Tree Gnome Village | 1
+The Grand Tree | 1
+Fight Arena | 1
+Druidic Ritual | 1
+Priest in Peril | 1
+Nature Spirit | 1
+Animal Magnetism | 1
+Horror from the Deep | 1
+Lunar Diplomacy | 1
+Dream Mentor | 1
+The Fremennik Trials | 1
+Throne of Miscellania | 1
+Royal Trouble | 1
+Cabin Fever | 1
+Rum Deal | 1
+Swan Song | 1
+The Great Brain Robbery | 1
+A Fairy Tale Part I | Fairytale I | 1
+The Lost Tribe | 1
+Death Plateau | 1
+Troll Stronghold | 1
+Eadgar's Ruse | 1
+My Arm's Big Adventure | 1
+Making History | 1
+Desert Treasure II | DT2 | 2
+Sins of the Father | 1
+A Kingdom Divided | 1
+Monkey Madness II | MM2 | 2
+While Guthix Sleeps | 2
+The World Wakes | 1
+Ritual of the Mahjarrat | 1
+The Light Within | 1
+Children of Mah | 1
+Fate of the Gods | 1
+Plague's End | 1
+Dimension of Disaster | 1
+Sliske's Endgame | 1
+Gertrude's Cat | 1
+Witch's House | 1
+Shilo Village | 1
+Jungle Potion | 1
+Merlin's Crystal | 1
+Holy Grail | 1
+Monk's Friend | 1
+Hazeel Cult | 1
+Clock Tower | 1
+Sea Slug | 1
+Family Crest | 1
+Tribal Totem | 1
+Observatory Quest | 1
+Watchtower | 1
+Dwarf Cannon | 1
+Elemental Workshop I | 1
+Ghosts Ahoy | 1
+Haunted Mine | 1
+Creature of Fenkenstrain | 1
+In Search of the Myreque | 1
+In Aid of the Myreque | 1
+Darkness of Hallowvale | 1
+A Taste of Hope | 1
+Legacy of Seergaze | 1
+Smoking Kills | 1
+Rag and Bone Man | 1
+The Feud | 1
+Icthlarin's Little Helper | 1
+Contact! | 1
+The Golem | 1
+Spirits of the Elid | 1
+Shadow of the Storm | 1
+Beneath Cursed Sands | 1
+Secrets of the North | 1
+
+## mmo-0025 | easy | Name a raid boss from World of Warcraft
+notes: Bosses fought in any raid instance, Classic through The War Within.
+The Lich King | Arthas | 18
+Ragnaros | Rag | 12
+Illidan Stormrage | Illidan | 10
+Onyxia | Ony | 9
+Kel'Thuzad | KT | 6
+Deathwing | Madness of Deathwing; Spine of Deathwing | 6
+Yogg-Saron | Yogg | 5
+C'Thun | 5
+Nefarian | 5
+Garrosh Hellscream | Garrosh | 4
+Kil'jaeden | 4
+Archimonde | 3
+Lady Vashj | Vashj | 3
+Kael'thas Sunstrider | Kael'thas | 3
+Gul'dan | 2
+Hakkar the Soulflayer | Hakkar | 2
+Vaelastrasz the Corrupt | Vaelastrasz; Vael | 2
+Sylvanas Windrunner | Sylvanas | 2
+Sire Denathrius | Denathrius | 2
+N'Zoth | 2
+G'huun | 1
+Queen Azshara | Azshara | 1
+Lady Jaina Proudmoore | Jaina | 1
+Malygos | 1
+Sartharion | 1
+Algalon the Observer | Algalon | 2
+Mimiron | 1
+Thorim | 1
+Freya | 1
+Hodir | 1
+Razorscale | 1
+Ignis the Furnace Master | Ignis | 1
+XT-002 Deconstructor | XT-002 | 1
+Kologarn | 1
+Auriaya | 1
+Flame Leviathan | 1
+General Vezax | Vezax | 1
+Patchwerk | 3
+Thaddius | 1
+Loatheb | 1
+Sapphiron | 1
+Anub'Rekhan | 1
+Heigan the Unclean | Heigan | 2
+Grobbulus | 1
+Gluth | 1
+Noth the Plaguebringer | Noth | 1
+Maexxna | 1
+Grand Widow Faerlina | Faerlina | 1
+Gothik the Harvester | Gothik | 1
+The Four Horsemen | 1
+Lord Marrowgar | Marrowgar | 1
+Lady Deathwhisper | Deathwhisper | 1
+Deathbringer Saurfang | 1
+Festergut | 1
+Rotface | 1
+Professor Putricide | Putricide | 1
+Sindragosa | 1
+Blood-Queen Lana'thel | Lana'thel | 1
+Valithria Dreamwalker | Valithria | 1
+Gruul the Dragonkiller | Gruul | 1
+Magtheridon | 1
+Prince Malchezaar | Malchezaar | 1
+Attumen the Huntsman | Attumen | 1
+Moroes | 1
+Maiden of Virtue | 1
+Netherspite | 1
+Nightbane | 1
+Shade of Aran | 1
+The Curator | 1
+Terestian Illhoof | Illhoof | 1
+Al'ar | 1
+Void Reaver | 1
+High Astromancer Solarian | Solarian | 1
+Brutallus | 1
+Felmyst | 1
+M'uru | 1
+Lucifron | 1
+Magmadar | 1
+Gehennas | 1
+Garr | 1
+Baron Geddon | Geddon | 1
+Shazzrah | 1
+Sulfuron Harbinger | 1
+Golemagg the Incinerator | Golemagg | 1
+Majordomo Executus | 1
+Razorgore the Untamed | Razorgore | 1
+Broodlord Lashlayer | Broodlord | 1
+Firemaw | 1
+Ebonroc | 1
+Flamegor | 1
+Chromaggus | 1
+Ouro | 1
+Viscidus | 1
+Princess Huhuran | Huhuran | 1
+Twin Emperors | 1
+Fankriss the Unyielding | Fankriss | 1
+The Prophet Skeram | Skeram | 1
+Battleguard Sartura | Sartura | 1
+Lei Shen | 1
+Ji-Kun | 1
+Durumu the Forgotten | Durumu | 1
+Horridon | 1
+Elegon | 1
+Sha of Fear | 1
+Grand Empress Shek'zeer | Shek'zeer | 1
+Blackhand | 1
+Imperator Mar'gok | Mar'gok | 1
+Xavius | 1
+Grand Magistrix Elisande | Elisande | 1
+Argus the Unmaker | Argus | 1
+King Rastakhan | Rastakhan | 1
+Uu'nat | 1
+Za'qul | 1
+Sludgefist | 1
+The Jailer | Zovaal | 1
+Raszageth | 1
+Sarkareth | 1
+Fyrakk | 1
+Tindral Sageswift | Tindral | 1
+Smolderon | 1
+Queen Ansurek | Ansurek | 1
+Chrome King Gallywix | Gallywix | 1
+Dimensius | 1
+Lord Jaraxxus | Jaraxxus | 1
+Anub'arak | 1
+Halion | 1
+Cho'gall | 1
+Al'Akir | 1
+Ultraxion | 1
+Majordomo Staghelm | Staghelm | 1
+Alysrazor | 1
+Baleroc | 1
+Shannox | 1
+Lord Rhyolith | Rhyolith | 1
+Beth'tilac | 1
+Morchok | 1
+Yor'sahj | 1
+Hagara | 1
+Warmaster Blackhorn | Blackhorn | 1
+
+## mmo-0026 | medium | Name a weapon from Old School RuneScape
+Abyssal whip | Whip | 16
+Dragon scimitar | D scim | 8
+Twisted bow | Tbow | 8
+Armadyl godsword | AGS | 7
+Granite maul | Gmaul | 4
+Dragon claws | D claws | 5
+Scythe of Vitur | Scythe | 5
+Toxic blowpipe | Blowpipe | 5
+Rune scimitar | Rune scim | 4
+Bandos godsword | BGS | 3
+Saradomin godsword | SGS | 2
+Zamorak godsword | ZGS | 2
+Dragon dagger | DDS | 4
+Dharok's greataxe | 3
+Ghrazi rapier | 2
+Tumeken's shadow | Shadow | 3
+Kodai wand | 1
+Dragon warhammer | DWH | 2
+Rune crossbow | 2
+Armadyl crossbow | 1
+Dragon hunter crossbow | DHCB | 1
+Dragon hunter lance | 1
+Osmumten's fang | Fang | 2
+Zaryte crossbow | 1
+Abyssal tentacle | Tentacle | 2
+Abyssal dagger | 1
+Abyssal bludgeon | 1
+Saradomin sword | Sara sword | 1
+Elder maul | 1
+Inquisitor's mace | 1
+Sanguinesti staff | Sang staff | 1
+Trident of the seas | 1
+Trident of the swamp | 1
+Staff of the dead | 1
+Toxic staff of the dead | 1
+Ancient staff | 1
+Master wand | 1
+Dragon 2h sword | 1
+Dragon longsword | 1
+Dragon mace | 1
+Dragon battleaxe | 1
+Dragon halberd | 1
+Bronze sword | 1
+Iron scimitar | 1
+Rune 2h sword | 1
+Magic shortbow | MSB | 2
+Magic longbow | 1
+Dark bow | 2
+Crystal bow | 1
+Bow of faerdhinen | Bowfa | 2
+Heavy ballista | 1
+Light ballista | 1
+Viggora's chainmace | 1
+Craw's bow | 1
+Thammaron's sceptre | 1
+Voidwaker | 1
+Dragon crossbow | 1
+Karil's crossbow | 1
+Verac's flail | 1
+Guthan's warspear | 1
+Torag's hammers | 1
+Ahrim's staff | 1
+Arclight | 1
+Darklight | 1
+Silverlight | 1
+Excalibur | 1
+Keris | 1
+Leaf-bladed battleaxe | 1
+Leaf-bladed sword | 1
+Barrelchest anchor | 1
+Dragon sword | 1
+Blade of saeldor | 1
+Soulreaper axe | 1
+Dual macuahuitl | 1
+Webweaver bow | 1
+Ursine chainmace | 1
+Accursed sceptre | 1
+Rune dagger | 1
+Iron dagger | 1
+Bronze dagger | 1
+Mithril scimitar | 1
+Adamant scimitar | 1
+Steel scimitar | 1
+Maple shortbow | 1
+Yew longbow | 1
+Shortbow | 1
+Rubber chicken | 1
+
+## mmo-0027 | easy | Name a non-playable creature race in World of Warcraft
+notes: Monster and NPC races (not the player races).
+Murloc | 22
+Kobold | 10
+Gnoll | 8
+Harpy | 5
+Centaur | 4
+Quilboar | 4
+Furbolg | 3
+Naga | 5
+Satyr | 3
+Ogre | 4
+Trogg | 2
+Nerubian | 3
+Qiraji | 2
+Mogu | 2
+Mantid | 2
+Saurok | 1
+Hozen | 2
+Jinyu | 1
+Grummle | 1
+Arakkoa | 2
+Ethereal | 2
+Vrykul | 2
+Tuskarr | 2
+Taunka | 1
+Wolvar | 1
+Gorloc | 1
+Iron Dwarf | 1
+Sethrak | 1
+Faceless One | 1
+Tol'vir | 1
+Ogron | 1
+Botani | 1
+Drogbar | 1
+Nathrezim | Dreadlord | 2
+Eredar | 1
+Mo'arg | 1
+Imp | 1
+Voidwalker | 1
+Succubus | 1
+Infernal | 1
+Doomguard | 1
+Banshee | 1
+Ghoul | 1
+Abomination | 1
+Lich | 1
+Gronn | 1
+Owlkin | 1
+Dryad | 1
+Treant | 1
+Djinn | 1
+Kobyss | 1
+Dragonspawn | 1
+Yeti | 1
+Wendigo | 1
+Pygmy | 1
+Ancient | 1
+Keeper of the Grove | 1
+Sha | 1
+Yaungol | 1
+
+## mmo-0028 | hard | Name a DLC or Chapter for The Elder Scrolls Online
+notes: Paid DLC packs and yearly Chapters released before 2026.
+Morrowind | 14
+Summerset | 8
+Elsweyr | 7
+Greymoor | 6
+Blackwood | 5
+High Isle | 4
+Necrom | 4
+Gold Road | 4
+Imperial City | 4
+Orsinium | 4
+Thieves Guild | 4
+Dark Brotherhood | 4
+Shadows of the Hist | 1
+Horns of the Reach | 1
+Clockwork City | 3
+Dragon Bones | 1
+Wolfhunter | 1
+Murkmire | 2
+Wrathstone | 1
+Scalebreaker | 1
+Dragonhold | 1
+Harrowstorm | 1
+Stonethorn | 1
+Markarth | 2
+Flames of Ambition | 1
+Waking Flame | 1
+Deadlands | 1
+Ascending Tide | 1
+Lost Depths | 1
+Firesong | 1
+Scribes of Fate | 1
+Scions of Ithelia | 1
+Fallen Banners | 1
+
+## mmo-0029 | medium | Name a collectible mount in World of Warcraft
+notes: Mounts by their in-game name (item or collection name).
+Invincible | Invincible's Reins | 12
+Mimiron's Head | 8
+Ashes of Al'ar | 8
+Swift Spectral Tiger | Spectral Tiger | 5
+Reins of the Raven Lord | Raven Lord | 3
+Rivendare's Deathcharger | Deathcharger's Reins; Baron's mount | 4
+Swift Zulian Tiger | 3
+Swift Razzashi Raptor | 3
+Amani War Bear | 3
+Fiery Warhorse | 2
+Grand Expedition Yak | 4
+Traveler's Tundra Mammoth | 4
+Sandstone Drake | 2
+X-53 Touring Rocket | 2
+Celestial Steed | 3
+The Headless Horseman's Mount | 3
+Big Love Rocket | 2
+Onyxian Drake | 2
+Vitreous Stone Drake | 1
+Drake of the North Wind | 1
+Blazing Drake | 1
+Experiment 12-B | 1
+Blue Proto-Drake | 1
+Red Proto-Drake | 1
+Plagued Proto-Drake | 1
+Violet Proto-Drake | 1
+Time-Lost Proto-Drake | TLPD | 2
+Ironbound Proto-Drake | 1
+Rusted Proto-Drake | 1
+Black Qiraji Battle Tank | Black Qiraji Resonating Crystal | 2
+Tyrael's Charger | 1
+Grand Black War Mammoth | 1
+Sky Golem | 1
+Mechano-Hog | 1
+Mekgineer's Chopper | 1
+Chauffeured Mechano-Hog | 1
+Magic Broom | 1
+Pureblood Fire Hawk | 1
+Felsteel Annihilator | 1
+Infinite Timereaver | 1
+Smoldering Ember Wyrm | 1
+Arcanist's Manasaber | 1
+Glacial Tidestorm | 1
+Ny'alotha Allseer | 1
+Vengeance | 1
+Zereth Overseer | 1
+Heavenly Onyx Cloud Serpent | 1
+Kor'kron Juggernaut | 1
+Spawn of Horridon | 1
+Astral Cloud Serpent | 1
+Brewfest Ram | 1
+Swift Brewfest Ram | 1
+
+## mmo-0030 | easy | Name a monster from RuneScape
+notes: Ordinary (non-boss) monster types from RuneScape or Old School RuneScape.
+Goblin | 14
+Cow | 10
+Chicken | 10
+Giant rat | Rat | 6
+Man | 4
+Hill Giant | 5
+Moss Giant | 3
+Lesser demon | 4
+Greater demon | 3
+Black demon | 2
+Abyssal demon | 4
+Green dragon | 5
+Blue dragon | 3
+Red dragon | 2
+Black dragon | 2
+Bronze dragon | 1
+Iron dragon | 1
+Steel dragon | 1
+Mithril dragon | 1
+Adamant dragon | 1
+Rune dragon | 1
+Skeleton | 3
+Zombie | 2
+Ghost | 2
+Imp | 2
+Dark wizard | 2
+Guard | 2
+Hobgoblin | 2
+Ice giant | 1
+Ice warrior | 1
+Fire giant | 1
+Cockatrice | 1
+Basilisk | 1
+Gargoyle | 2
+Nechryael | 1
+Dust devil | 1
+Bloodveld | 1
+Aberrant spectre | 1
+Banshee | 1
+Crawling Hand | 1
+Cave crawler | 1
+Rock crab | 2
+Sand crab | 1
+Ankou | 1
+Hellhound | 1
+Kalphite worker | Kalphite | 1
+Kurask | 1
+Turoth | 1
+Jelly | 1
+Pyrefiend | 1
+Infernal mage | 1
+Dagannoth | 1
+Troll | 1
+Ogre | 1
+Jogre | 1
+Mugger | 1
+Al-Kharid warrior | 1
+Skeletal Wyvern | 1
+Cave horror | 1
+Smoke devil | 1
+Wyrm | 1
+Drake | 1
+Hydra | 1
+Spiritual mage | 1
+Werewolf | 1
+Revenant | 1
+Chaos druid | 1
+Scorpion | 1
+Barbarian | 1
+Unicorn | 1
+Bear | 1
+Wolf | 1
+Spider | 1
+
+## mmo-0031 | medium | Name an MMO based on an existing film, book, comic or game franchise
+notes: MMORPGs set in a franchise that existed before the MMO (e.g. Warcraft, Star Wars, Tolkien).
+World of Warcraft | WoW | 16
+Star Wars: The Old Republic | SWTOR | 12
+The Lord of the Rings Online | LOTRO | 10
+Star Wars Galaxies | SWG | 8
+Final Fantasy XIV | FFXIV; FF14 | 8
+The Elder Scrolls Online | ESO | 8
+Star Trek Online | STO | 5
+DC Universe Online | DCUO | 5
+Final Fantasy XI | FFXI; FF11 | 3
+Dragon Quest X | DQ10 | 2
+Dungeons and Dragons Online | DDO | 3
+Neverwinter | 3
+Age of Conan: Hyborian Adventures | Age of Conan | 3
+Warhammer Online: Age of Reckoning | Warhammer Online | 3
+The Matrix Online | 3
+Ultima Online | UO | 3
+Fallout 76 | 3
+Pirates of the Caribbean Online | 2
+LEGO Universe | 2
+Marvel Heroes | 1
+Ragnarok Online | 1
+Lineage | 1
+Phantasy Star Online | PSO | 2
+Phantasy Star Online 2 | PSO2 | 1
+Dragon Ball Online | 1
+Star Wars: Clone Wars Adventures | Clone Wars Adventures | 1
+The Sims Online | 1
+Wizardry Online | 1
+Dune: Awakening | 1
+
+## mmo-0032 | hard | Name a legendary item from World of Warcraft
+notes: Orange-quality (Legendary) items from any expansion up to The War Within.
+Thunderfury, Blessed Blade of the Windseeker | Thunderfury | 18
+Sulfuras, Hand of Ragnaros | Sulfuras | 12
+Warglaives of Azzinoth | Warglaives | 12
+Atiesh, Greatstaff of the Guardian | Atiesh | 8
+Shadowmourne | 10
+Val'anyr, Hammer of Ancient Kings | Val'anyr | 6
+Thori'dal, the Stars' Fury | Thori'dal | 6
+Dragonwrath, Tarecgosa's Rest | Dragonwrath | 5
+Fangs of the Father | 4
+Fyr'alath the Dreamrender | Fyr'alath | 4
+Rae'shalare, Death's Whisper | Rae'shalare | 2
+Nasz'uro, the Unbound Legacy | Nasz'uro | 2
+Ashjra'kamas, Shroud of Resolve | Ashjra'kamas; Legendary cloak | 2
+Prydaz, Xavaric's Magnum Opus | Prydaz | 2
+Sephuz's Secret | 2
+Kil'jaeden's Burning Wish | 2
+Velen's Future Sight | 1
+Aggramar's Stride | 1
+Norgannon's Foresight | 1
+Archimonde's Hatred Reborn | 1
+Thorasus, the Stone Heart of Draenor | Thorasus | 1
+Maalus, the Blood Drinker | Maalus | 1
+Sanctus, Sigil of the Unbroken | Sanctus | 1
+Etheralus, the Eternal Reward | Etheralus | 1
+Nithramus, the All-Seer | Nithramus | 1
+Fen-Yu, Fury of Xuen | Fen-Yu | 1
+Gong-Lu, Strength of Xuen | Gong-Lu | 1
+Jina-Kang, Kindness of Chi-Ji | Jina-Kang | 1
+Xing-Ho, Breath of Yu'lon | Xing-Ho | 1
+Qian-Ying, Fortitude of Niuzao | Qian-Ying | 1
+Qian-Le, Courage of Niuzao | Qian-Le | 1
+
+## mmo-0033 | easy | Name an NPC from RuneScape
+notes: Named non-player characters from RuneScape or Old School RuneScape (not gods).
+Hans | 14
+Bob | 6
+Duke Horacio | 6
+Wise Old Man | 8
+Gertrude | 4
+Cook | Lumbridge Cook | 6
+King Roald | 4
+Aubury | 3
+Doric | 3
+Father Aereck | 2
+Romeo | 3
+Juliet | 2
+Sedridor | 2
+Elvarg | 5
+Thurgo | 2
+Hetty | 1
+Oziach | 2
+Gnome Child | 3
+Brother Kojo | 1
+Gypsy Aris | 2
+Sir Prysin | 1
+Delrith | 2
+Ali Morrisane | 1
+Kaqemeex | 1
+Zaff | 1
+Horvik | 1
+Lowe | 1
+Thessalia | 1
+Party Pete | 2
+Sir Tiffy Cashien | 1
+Postie Pete | 1
+Death | 1
+Sir Amik Varze | 1
+Ned | 1
+Veronica | 1
+Professor Oddenstein | 1
+Kolodion | 1
+Wizard Mizgog | 1
+Dr Harlow | 1
+Count Draynor | 1
+Morgan | 1
+Fred the Farmer | 1
+Bob Barter | 1
+Ellis | 1
+Lumbridge Guide | 1
+Sir Vyvin | 1
+Squire | 1
+Doomsayer | 1
+Turael | 1
+Duradel | 1
+Nieve | 1
+Mazchna | 1
+Vannaka | 1
+Chaeldar | 1
+Konar | 1
+Krystilia | 1
+Thormac | 1
+Vanstrom Klause | 1
+Veliaf Hurtz | 1
+Ivan Strom | 1
+Safalaan | 1
+Lord Iorwerth | 1
+Arianwyn | 1
+Lucien | 1
+Azzanadra | 1
+Lord Drakan | Drakan | 1
+Juna | 1
+King Arthur | 1
+Merlin | 1
+Morgan le Faye | 1
+Reldo | 1
+Baraek | 1
+Charlie the Tramp | 1
+Straven | 1
+Katrine | 1
+Weaponsmaster | 1
+Jonny the beard | 1
+
+## mmo-0034 | medium | Name a primal or trial boss from Final Fantasy XIV
+notes: Bosses of trials (normal, extreme or unreal) from A Realm Reborn through Dawntrail.
+Ifrit | 14
+Titan | 10
+Garuda | 10
+Shiva | 6
+Leviathan | 5
+Ramuh | 5
+Good King Moggle Mog XII | Moggle Mog | 3
+Bismarck | 3
+Ravana | 3
+Thordan | King Thordan | 4
+Sephirot | 2
+Nidhogg | 3
+Sophia | 2
+Zurvan | 2
+Susano | 2
+Lakshmi | 2
+Shinryu | 3
+Byakko | 2
+Tsukuyomi | 3
+Suzaku | 2
+Seiryu | 2
+Titania | 4
+Innocence | 2
+Hades | 2
+Ruby Weapon | 2
+Emerald Weapon | 1
+Diamond Weapon | 1
+Warrior of Light | 2
+Zodiark | 3
+Hydaelyn | 2
+Endsinger | 2
+Barbariccia | 1
+Rubicante | 1
+Golbez | 1
+Zeromus | 1
+Valigarmanda | 2
+Zoraal Ja | 1
+Sphene | 1
+Rathalos | 1
+Odin | 1
+Gilgamesh | 1
+Ultima Weapon | 2
+
+## mmo-0035 | hard | Name a profession or elite specialization in Guild Wars 2
+notes: The nine core professions and the elite specs from Heart of Thorns, Path of Fire and End of Dragons.
+Guardian | 10
+Warrior | 10
+Necromancer | Necro | 9
+Elementalist | Ele | 8
+Mesmer | 8
+Thief | 6
+Ranger | 6
+Engineer | 6
+Revenant | 5
+Dragonhunter | DH | 4
+Firebrand | 3
+Willbender | 1
+Berserker | 2
+Spellbreaker | 1
+Bladesworn | 1
+Scrapper | 1
+Holosmith | 2
+Mechanist | 2
+Druid | 3
+Soulbeast | 2
+Untamed | 1
+Daredevil | 2
+Deadeye | 1
+Specter | 1
+Tempest | 1
+Weaver | 2
+Catalyst | 1
+Chronomancer | Chrono | 3
+Mirage | 1
+Virtuoso | 1
+Reaper | 3
+Scourge | 2
+Harbinger | 1
+Herald | 1
+Renegade | 1
+Vindicator | 1
+
+## mmo-0036 | easy | Name a spell or ability from World of Warcraft
+notes: Class spells and abilities from any expansion.
+Fireball | 12
+Frostbolt | 10
+Polymorph | Sheep | 8
+Charge | 6
+Execute | 4
+Heroic Strike | 4
+Blink | 4
+Divine Shield | Bubble | 5
+Lay on Hands | 3
+Flash Heal | 3
+Power Word: Shield | PW:S | 3
+Shadow Word: Pain | SW:P | 3
+Renew | 2
+Mind Control | 2
+Fear | 2
+Corruption | 2
+Shadow Bolt | 3
+Chaos Bolt | 2
+Life Tap | 1
+Soulstone | 1
+Rejuvenation | 2
+Regrowth | 1
+Moonfire | 2
+Starfire | 1
+Wrath | 1
+Bear Form | 1
+Cat Form | 1
+Travel Form | 1
+Sap | 1
+Backstab | 2
+Sinister Strike | 2
+Eviscerate | 1
+Vanish | 2
+Stealth | 1
+Kick | 1
+Kidney Shot | 1
+Cheap Shot | 1
+Arcane Shot | 1
+Aimed Shot | 1
+Multi-Shot | 1
+Feign Death | 2
+Hunter's Mark | 1
+Freezing Trap | 1
+Lightning Bolt | 2
+Chain Lightning | 1
+Chain Heal | 1
+Bloodlust | 2
+Heroism | 1
+Earth Shock | 1
+Frost Shock | 1
+Flame Shock | 1
+Ghost Wolf | 1
+Reincarnation | 1
+Death Grip | 3
+Army of the Dead | 1
+Death and Decay | 1
+Obliterate | 1
+Mortal Strike | 1
+Whirlwind | 2
+Bladestorm | 2
+Shield Wall | 1
+Taunt | 1
+Thunder Clap | 1
+Pyroblast | 2
+Flamestrike | 1
+Blizzard | 1
+Arcane Explosion | 1
+Arcane Missiles | 1
+Ice Block | 2
+Counterspell | 1
+Frost Nova | 2
+Conjure Water | 1
+Holy Light | 1
+Flash of Light | 1
+Consecration | 1
+Hammer of Justice | 1
+Judgment | 1
+Avenging Wrath | 1
+Blessing of Kings | 1
+Holy Nova | 1
+Prayer of Mending | 1
+Psychic Scream | 1
+Mind Flay | 1
+Fade | 1
+Resurrection | 1
+Rebirth | Battle Res | 1
+Tranquility | 1
+Innervate | 1
+Starfall | 1
+Entangling Roots | 1
+Death Coil | 1
+Metamorphosis | 1
+Eye Beam | 1
+Fel Rush | 1
+Roll | 1
+Touch of Death | 1
+Fists of Fury | 1
+Leg Sweep | 1
+Vivify | 1
+Living Flame | 1
+Fire Breath | 1
+Disintegrate | 1
+Hover | 1
+Mana Shield | 1
+Ice Lance | 1
+Evocation | 1
+Time Warp | 1
+Shadowstep | 1
+Ambush | 1
+Garrote | 1
+Rupture | 1
+Mutilate | 1
+Shiv | 1
+Sprint | 1
+Evasion | 1
+Blind | 1
+Kill Command | 1
+Serpent Sting | 1
+Disengage | 1
+Rampage | 1
+Rend | 1
+Hamstring | 1
+Pummel | 1
+Intervene | 1
+Heroic Leap | 1
+Spell Reflection | 1
+Avatar | 1
+Hand of Freedom | Blessing of Freedom | 1
+Blessing of Protection | 1
+Seal of Command | 1
+Crusader Strike | 1
+Divine Storm | 1
+Templar's Verdict | 1
+Penance | 1
+Holy Fire | 1
+Smite | 1
+Shadowfiend | 1
+Vampiric Touch | 1
+Dispersion | 1
+Immolate | 1
+Incinerate | 1
+Drain Life | 1
+Hellfire | 1
+Rain of Fire | 1
+Summon Voidwalker | 1
+Banish | 1
+Howl of Terror | 1
+Ritual of Summoning | 1
+Hurricane | 1
+Typhoon | 1
+Shred | 1
+Rake | 1
+Ferocious Bite | 1
+Swipe | 1
+Maul | 1
+Wild Growth | 1
+Lifebloom | 1
+Barkskin | 1
+Healing Wave | 1
+Lava Burst | 1
+Stormstrike | 1
+Windfury | 1
+Earthquake | 1
+Hex | 1
+Purge | 1
+Icy Touch | 1
+Plague Strike | 1
+Heart Strike | 1
+Anti-Magic Shell | 1
+Death Strike | 1
+Raise Dead | 1
+Mind Freeze | 1
+
+## mmo-0037 | medium | Name an MMORPG developed in South Korea
+notes: MMORPGs originally developed by South Korean studios, released before 2026.
+Lost Ark | 14
+Black Desert Online | Black Desert; BDO | 14
+MapleStory | 10
+Lineage | 5
+Lineage II | 6
+Aion | 6
+Ragnarok Online | 6
+Blade and Soul | 6
+TERA | 5
+ArcheAge | 5
+Throne and Liberty | 5
+Mabinogi | 3
+Vindictus | Mabinogi Heroes | 2
+Elsword | 2
+Silkroad Online | 2
+Flyff | Fly for Fun | 2
+RF Online | 1
+Rohan Online | 1
+Atlantica Online | 1
+Dragon Nest | 2
+Cabal Online | 1
+MU Online | 1
+Elyon | Ascent: Infinite Realm | 1
+Lineage W | 1
+Night Crows | 1
+Odin: Valhalla Rising | 1
+Legend of Ymir | 1
+Tree of Savior | 1
+Bless Online | 1
+Dekaron | 1
+Seal Online | 1
+Nexus: The Kingdom of the Winds | Kingdom of the Winds | 1
+Lineage 2M | 1
+MapleStory 2 | 1
+Ragnarok Online 2 | 1
+Blade and Soul NEO | 1
+
+## mmo-0038 | medium | Name a Hunter pet family in World of Warcraft
+notes: Tameable pet families up to The War Within.
+Wolf | 12
+Cat | 12
+Bear | 6
+Raptor | 6
+Spider | 4
+Boar | 4
+Bat | 3
+Bird of Prey | Owl | 3
+Gorilla | 3
+Crab | 2
+Crocolisk | 2
+Scorpid | 2
+Turtle | 2
+Hyena | 2
+Wind Serpent | 2
+Carrion Bird | 2
+Tallstrider | 1
+Ravager | 1
+Warp Stalker | 1
+Sporebat | 1
+Nether Ray | 1
+Dragonhawk | 1
+Serpent | 1
+Moth | 1
+Wasp | 1
+Devilsaur | 3
+Core Hound | 3
+Chimaera | 1
+Silithid | 1
+Spirit Beast | 4
+Worm | 1
+Rhino | 1
+Monkey | 1
+Hound | Dog | 1
+Beetle | 1
+Shale Beast | Shale Spider | 1
+Fox | 1
+Goat | 1
+Hydra | 1
+Porcupine | 1
+Quilen | 1
+Water Strider | 1
+Crane | 1
+Riverbeast | 1
+Stag | 1
+Mechanical | 1
+Clefthoof | 1
+Direhorn | 1
+Feathermane | 1
+Lizard | 1
+Gruffhorn | 1
+Blood Beast | 1
+Camel | 1
+Courser | 1
+Oxen | 1
+Rodent | 1
+Toad | 1
+Krolusk | 1
+Pterrordax | 1
+Stone Hound | 1
+Waterfowl | 1
+Aqiri | 1
+Mammoth | 1
+Lesser Dragonkin | 1
+Basilisk | 1
+Ray | 1
+Rylak | 1
+Carapid | 1
+Scalehide | 1
+
+## mmo-0039 | hard | Name a zone or city from the original EverQuest
+notes: Zones from EverQuest (1999) and its first three expansions (Kunark, Velious, Luclin).
+Qeynos | 10
+Freeport | 10
+Kelethin | 5
+Felwithe | 4
+Kaladim | 4
+Neriak | 5
+Rivervale | 4
+Ak'Anon | 3
+Halas | 3
+Grobb | 2
+Oggok | 2
+Erudin | 3
+Paineel | 2
+Cabilis | 2
+Shar Vahl | 1
+Thurgadin | 2
+Crushbone | 5
+Befallen | 4
+Blackburrow | 4
+Unrest | 2
+Lower Guk | Guk | 4
+Upper Guk | 2
+Najena | 1
+Castle Mistmoore | Mistmoore | 2
+Kedge Keep | 1
+Plane of Fear | 3
+Plane of Hate | 2
+Plane of Sky | 2
+Nagafen's Lair | Sol B | 2
+Solusek's Eye | Sol A | 1
+Lake Rathetear | 1
+The Commonlands | East Commonlands; West Commonlands | 3
+East Karana | 1
+West Karana | 1
+North Karana | 1
+Kithicor Forest | Kithicor | 1
+Oasis of Marr | 1
+Nektulos Forest | 1
+Lavastorm Mountains | Lavastorm | 1
+Dreadlands | 1
+Karnor's Castle | 1
+Old Sebilis | Sebilis | 1
+Field of Bone | 1
+Lake of Ill Omen | 1
+Warslik's Woods | 1
+Overthere | 1
+Timorous Deep | 1
+City of Mist | 1
+Chardok | 1
+Veeshan's Peak | 1
+Skyfire Mountains | 1
+Great Divide | 1
+Eastern Wastes | 1
+Iceclad Ocean | 1
+Cobalt Scar | 1
+Temple of Veeshan | 1
+Sleeper's Tomb | 1
+Kael Drakkel | 1
+Velketor's Labyrinth | 1
+Crystal Caverns | 1
+Shadow Haven | 1
+The Nexus | 1
+Vex Thal | 1
+Ssraeshza Temple | 1
+Everfrost Peaks | Everfrost | 1
+Butcherblock Mountains | Butcherblock | 1
+Greater Faydark | 2
+Lesser Faydark | 1
+Steamfont Mountains | 1
+Dagnor's Cauldron | 1
+Highpass Hold | 1
+Misty Thicket | 1
+Innothule Swamp | 1
+Feerrott | 1
+Toxxulia Forest | 1
+Kerra Isle | 1
+Runnyeye Citadel | 1
+Splitpaw Lair | 1
+Permafrost Keep | Permafrost | 1
+Qeynos Hills | 1
+Surefall Glade | 1
+Erud's Crossing | 1
+Ocean of Tears | 1
+North Ro | 1
+South Ro | 1
+
+## mmo-0040 | easy | Name a city or town in World of Warcraft
+notes: Cities, capitals and towns (not zones, dungeons or raids), up to The War Within.
+Stormwind City | Stormwind | 22
+Orgrimmar | Org | 20
+Ironforge | IF | 10
+Undercity | UC | 8
+Thunder Bluff | TB | 6
+Darnassus | 5
+Silvermoon City | Silvermoon | 5
+The Exodar | 3
+Shattrath City | Shattrath | 4
+Dalaran | 5
+Booty Bay | 4
+Gadgetzan | 3
+Ratchet | 2
+Everlook | 1
+Theramore Isle | Theramore | 2
+Goldshire | 4
+Southshore | 2
+Tarren Mill | 2
+Lakeshire | 1
+Darkshire | 1
+Sentinel Hill | 1
+Menethil Harbor | 1
+Astranaar | 1
+Auberdine | 1
+The Crossroads | XRoads | 2
+Camp Taurajo | 1
+Brill | 1
+The Sepulcher | 1
+Valdrakken | 2
+Dornogal | 1
+Oribos | 1
+Boralus | 1
+Dazar'alor | 1
+Gilneas City | 1
+Suramar City | 1
+Shrine of Seven Stars | 1
+Shrine of Two Moons | 1
+Stormshield | 1
+Warspear | 1
+Light's Hope Chapel | 1
+Razor Hill | 1
+Sen'jin Village | 1
+Bloodhoof Village | 1
+Kharanos | 1
+Thelsamar | 1
+Refuge Pointe | 1
+Hammerfall | 1
+Cenarion Hold | 1
+Marshal's Refuge | 1
+Thorium Point | 1
+Kargath | 1
+Grom'gol Base Camp | Grom'gol | 1
+Splintertree Post | 1
+Freewind Post | 1
+Honor Hold | 1
+Thrallmar | 1
+Valiance Keep | 1
+Warsong Hold | 1
+Area 52 | 1
+Telaar | 1
+Garadar | 1
+Moa'ki Harbor | 1
+Bilgewater Harbor | 1
+
+## mmo-0041 | medium | Name a zone or city in Guild Wars 2
+notes: Open-world maps and cities from the core game and expansions up to Janthir Wilds.
+Lion's Arch | LA | 16
+Divinity's Reach | 10
+Queensdale | 8
+Black Citadel | 5
+Hoelbrak | 5
+Rata Sum | 5
+The Grove | 4
+Kessex Hills | 2
+Gendarran Fields | 2
+Harathi Hinterlands | 1
+Bloodtide Coast | 1
+Sparkfly Fen | 1
+Mount Maelstrom | 1
+Caledon Forest | 2
+Metrica Province | 2
+Brisban Wildlands | 1
+Wayfarer Foothills | 2
+Snowden Drifts | 1
+Lornar's Pass | 1
+Dredgehaunt Cliffs | 1
+Frostgorge Sound | 2
+Timberline Falls | 1
+Diessa Plateau | 1
+Plains of Ashford | 2
+Blazeridge Steppes | 1
+Fields of Ruin | 1
+Iron Marches | 1
+Fireheart Rise | 1
+Straits of Devastation | 1
+Malchor's Leap | 1
+Cursed Shore | 2
+Southsun Cove | 1
+Dry Top | 1
+The Silverwastes | 2
+Verdant Brink | 2
+Auric Basin | 1
+Tangled Depths | 2
+Dragon's Stand | 1
+Crystal Oasis | 1
+Desert Highlands | 1
+Elon Riverlands | 1
+The Desolation | 1
+Domain of Vabbi | 1
+Domain of Istan | 1
+Sandswept Isles | 1
+Domain of Kourna | 1
+Jahai Bluffs | 1
+Thunderhead Peaks | 1
+Dragonfall | 1
+Grothmar Valley | 1
+Bjora Marches | 1
+Drizzlewood Coast | 1
+Seitung Province | 1
+New Kaineng City | 1
+The Echovald Wilds | 1
+Dragon's End | 1
+Skywatch Archipelago | 1
+Amnytas | 1
+Inner Nayos | 1
+Lowland Shore | 1
+Janthir Syntri | 1
+Mistburned Barrens | 1
+Bava Nisos | 1
+Bitterfrost Frontier | 1
+Lake Doric | 1
+Ember Bay | 1
+Draconis Mons | 1
+Siren's Landing | 1
+Bloodstone Fen | 1
+Arborstone | 1
+Wizard's Tower | 1
+Eye of the North | 1
+
+## mmo-0042 | easy | Name a boss from RuneScape or Old School RuneScape
+Zulrah | 12
+Vorkath | 10
+TzTok-Jad | Jad | 12
+King Black Dragon | KBD | 8
+General Graardor | Graardor | 5
+Kree'arra | 4
+Commander Zilyana | Zilyana | 4
+K'ril Tsutsaroth | K'ril | 4
+Corporeal Beast | Corp | 4
+Kalphite Queen | KQ | 4
+Giant Mole | Mole | 4
+Dagannoth Rex | 2
+Dagannoth Prime | 2
+Dagannoth Supreme | 2
+Barrows Brothers | Barrows | 4
+Dharok the Wretched | Dharok | 1
+Ahrim the Blighted | Ahrim | 1
+Karil the Tainted | Karil | 1
+Guthan the Infested | Guthan | 1
+Torag the Corrupted | Torag | 1
+Verac the Defiled | Verac | 1
+Chaos Elemental | 2
+Cerberus | 3
+Abyssal Sire | 2
+Kraken | 2
+Thermonuclear Smoke Devil | Thermy | 1
+Alchemical Hydra | Hydra | 3
+Nex | 3
+TzKal-Zuk | Zuk | 3
+Callisto | 2
+Venenatis | 2
+Vet'ion | 2
+Scorpia | 1
+Sarachnis | 1
+The Nightmare | 2
+Phosani's Nightmare | 1
+Grotesque Guardians | 1
+Hespori | 1
+Wintertodt | 2
+Tempoross | 1
+Zalcano | 1
+Corrupted Hunllef | Hunllef; Crystalline Hunllef | 2
+Great Olm | Olm | 2
+Verzik Vitur | Verzik | 2
+Tumeken's Warden | Wardens | 1
+Akkha | 1
+Ba-Ba | 1
+Kephri | 1
+Zebak | 1
+Phantom Muspah | Muspah | 1
+Duke Sucellus | 1
+The Leviathan | 1
+Vardorvis | 1
+The Whisperer | 1
+Scurrius | 1
+Araxxor | 1
+Telos | 1
+Vorago | 2
+Raksha | 1
+Solak | 1
+Arch-Glacor | 1
+Kerapac | 1
+Rasial | 1
+Helwyr | 1
+Gregorovic | 1
+Twin Furies | 1
+Vindicta | 1
+Elvarg | 2
+Sol Heredit | 1
+Amoxliatl | 1
+Yama | 1
+Hueycoatl | 1
+Royal Titans | 1
+Bryophyta | 1
+Obor | 1
+Skotizo | 1
+Crazy Archaeologist | 1
+Deranged Archaeologist | 1
+Chaos Fanatic | 1
+Kalphite King | 1
+Queen Black Dragon | QBD | 1
+Nomad | 1
+Dagannoth Mother | 1
+Delrith | 1
+
+## mmo-0043 | medium | Name a holiday or world event in World of Warcraft
+Hallow's End | 14
+Feast of Winter Veil | Winter Veil | 12
+Brewfest | 12
+Darkmoon Faire | 8
+Love is in the Air | 5
+Midsummer Fire Festival | Midsummer | 5
+Lunar Festival | 4
+Noblegarden | 5
+Children's Week | 3
+Harvest Festival | 2
+Pilgrim's Bounty | 3
+Day of the Dead | 2
+Pirates' Day | 2
+Timewalking | 2
+Stranglethorn Fishing Extravaganza | 1
+Kalu'ak Fishing Derby | 1
+WoW's Anniversary | Anniversary Celebration | 2
+Hatching of the Hippogryphs | 1
+Spring Balloon Festival | 1
+Moonkin Festival | 1
+Trial of Style | 1
+Secrets of Azeroth | 1
+Call of the Scarab | 1
+Plunderstorm | 1
+Remix: Mists of Pandaria | MoP Remix; Timerunning | 1
+Zalazane's Fall | 1
+Elemental Unrest | 1
+Scourge Invasion | 1
+Gates of Ahn'Qiraj | AQ War Effort | 1
+Turbulent Timeways | 1
+
+## mmo-0044 | hard | Name a job from Final Fantasy XI
+notes: The 22 jobs available as of Seekers of Adoulin.
+White Mage | 10
+Black Mage | 10
+Red Mage | 9
+Warrior | 8
+Thief | 7
+Monk | 6
+Paladin | 5
+Dark Knight | 5
+Summoner | 5
+Ninja | 5
+Dragoon | 5
+Samurai | 4
+Bard | 4
+Ranger | 4
+Beastmaster | 3
+Blue Mage | 3
+Corsair | 2
+Puppetmaster | 2
+Dancer | 2
+Scholar | 2
+Geomancer | 1
+Rune Fencer | 1
+
+## mmo-0045 | medium | Name a zone in Outland or Northrend in World of Warcraft
+notes: Burning Crusade and Wrath of the Lich King outdoor zones.
+Hellfire Peninsula | 16
+Nagrand | 10
+Zangarmarsh | 9
+Terokkar Forest | 6
+Shadowmoon Valley | 6
+Blade's Edge Mountains | 5
+Netherstorm | 5
+Icecrown | 9
+Borean Tundra | 8
+Howling Fjord | 8
+Dragonblight | 5
+Grizzly Hills | 5
+Zul'Drak | 3
+Sholazar Basin | 4
+The Storm Peaks | 4
+Crystalsong Forest | 2
+Wintergrasp | 3
+Hrothgar's Landing | 1
+Shattrath City | Shattrath | 1
+Dalaran | 1
+
+## mmo-0046 | hard | Name an advanced class from Lost Ark
+notes: Advanced classes released in the global version before 2026.
+Sorceress | 10
+Berserker | 10
+Gunlancer | 8
+Paladin | 7
+Bard | 7
+Deathblade | 6
+Shadowhunter | 5
+Sharpshooter | 5
+Artillerist | 4
+Deadeye | 4
+Gunslinger | 4
+Machinist | 3
+Wardancer | 4
+Scrapper | 3
+Soulfist | 3
+Striker | 3
+Glaivier | 3
+Destroyer | 3
+Arcanist | 3
+Summoner | 3
+Reaper | 3
+Souleater | 2
+Artist | 2
+Aeromancer | 2
+Slayer | 3
+Breaker | 2
+Wildsoul | 1
+
+## mmo-0047 | medium | Name a minigame from RuneScape or Old School RuneScape
+notes: Official minigames, including skilling and combat minigames.
+Castle Wars | 14
+Pest Control | 12
+Barbarian Assault | 8
+Duel Arena | 6
+Soul Wars | 5
+Fight Caves | 4
+Fight Pits | TzHaar Fight Pit | 3
+Trouble Brewing | 2
+Mage Training Arena | MTA | 3
+Pyramid Plunder | 2
+Gnome Restaurant | 1
+Tithe Farm | 2
+Blast Furnace | 3
+Last Man Standing | LMS | 2
+Clan Wars | 2
+Fishing Trawler | 2
+Rogues' Den | 1
+Mahogany Homes | 1
+Guardians of the Rift | GotR | 3
+Volcanic Mine | 1
+Brimhaven Agility Arena | 1
+Sorceress's Garden | 1
+Temple Trekking | 1
+Burthorpe Games Room | 1
+Gnomeball | 1
+Stealing Creation | 2
+Fist of Guthix | 1
+Great Orb Project | 1
+Shades of Mort'ton | 1
+Tears of Guthix | 1
+Warriors' Guild | 1
+Nightmare Zone | NMZ | 2
+Giants' Foundry | 1
+Tempoross | 1
+Wintertodt | 2
+Hallowed Sepulchre | 1
+Inferno | 1
+Mastering Mixology | 1
+Rat Pits | 1
+Sinkholes | 1
+Shooting Stars | 1
+Penguin Hide and Seek | 1
+Dominion Tower | 1
+Flash Powder Factory | 1
+Puro-Puro | 1
+Bounty Hunter | 1
+Champions' Challenge | 1
+Mobilising Armies | 1
+Heist | 1
+Vinesweeper | 1
+Cabbage Facepunch Bonanza | 1
+
+## mmo-0048 | medium | Name a zone from The Elder Scrolls Online
+notes: Overland zones from the base game, DLC and Chapters released before 2026.
+Vvardenfell | 10
+Auridon | 6
+Glenumbra | 6
+Stonefalls | 6
+Cyrodiil | 8
+Summerset | 5
+Craglorn | 4
+Coldharbour | 4
+Grahtwood | 3
+Greenshade | 2
+Malabal Tor | 2
+Reaper's March | 2
+Khenarthi's Roost | 2
+Stormhaven | 2
+Rivenspire | 2
+Alik'r Desert | 2
+Bangkorai | 2
+Betnikh | 1
+Stros M'Kai | 1
+Deshaan | 2
+Shadowfen | 2
+Eastmarch | 2
+The Rift | 2
+Bleakrock Isle | 1
+Bal Foyen | 1
+Imperial City | 2
+Wrothgar | 2
+Hew's Bane | 1
+Gold Coast | 1
+Clockwork City | 2
+Artaeum | 1
+Murkmire | 1
+Northern Elsweyr | Elsweyr | 2
+Southern Elsweyr | 1
+Western Skyrim | 2
+Blackreach | 1
+The Reach | 1
+Blackwood | 2
+Fargrave | 1
+The Deadlands | 1
+High Isle | 2
+Galen | 1
+Telvanni Peninsula | 1
+Apocrypha | 1
+West Weald | 1
+Solstice | 1
+
+## mmo-0049 | hard | Name a companion from Star Wars: The Old Republic
+notes: Companions from class stories and later expansions.
+Kira Carsen | Kira | 8
+HK-51 | 8
+Vette | 8
+Khem Val | 6
+Lana Beniko | Lana | 8
+Theron Shan | Theron | 7
+T7-O1 | T7 | 6
+Mako | 5
+Torian Cadera | Torian | 5
+Kaliyo Djannis | Kaliyo | 4
+Malavai Quinn | Quinn | 5
+Jaesa Willsaam | Jaesa | 4
+Doc | 4
+Lord Scourge | Scourge | 3
+Corso Riggs | Corso | 3
+Risha Drayen | Risha | 3
+Bowdaar | 2
+Akaavi Spar | Akaavi | 2
+Guss Tuno | Guss | 2
+Aric Jorgan | Jorgan | 2
+Elara Dorne | Elara | 2
+Tanno Vik | 1
+Yuun | 1
+M1-4X | 2
+Qyzen Fess | Qyzen | 2
+Tharan Cedrax | Tharan | 1
+Nadia Grell | Nadia | 1
+Zenith | 1
+Felix Iresso | Iresso | 1
+Pierce | Lieutenant Pierce | 2
+Broonmark | 1
+Andronikos Revel | Andronikos | 2
+Ashara Zavros | Ashara | 1
+Talos Drellik | Talos | 1
+Xalek | 1
+Raina Temple | 1
+SCORPIO | 2
+Treek | 2
+Koth Vortena | Koth | 2
+Senya Tirall | Senya | 1
+Arcann | 2
+Shae Vizla | 1
+Lokin | 1
+Nico Okarr | 1
+Vector Hyllus | Vector | 2
+Gault Rennow | Gault | 2
+Blizz | 2
+Skadge | 1
+Hylo Visz | 1
+C2-N2 | 1
+2V-R8 | 1
+
+## mmo-0050 | medium | Name a dungeon from Final Fantasy XIV
+notes: Four-player dungeons from A Realm Reborn through Dawntrail (Hard versions count under the base name).
+Sastasha | 14
+The Tam-Tara Deepcroft | Tam-Tara | 8
+Copperbell Mines | Copperbell | 6
+Halatali | 3
+The Thousand Maws of Toto-Rak | Toto-Rak | 5
+Haukke Manor | 4
+Brayflox's Longstop | Brayflox | 4
+The Stone Vigil | 3
+Dzemael Darkhold | 2
+The Aurum Vale | 3
+The Wanderer's Palace | 2
+Castrum Meridianum | 4
+The Praetorium | 6
+Amdapor Keep | 2
+Pharos Sirius | 2
+Qarn | The Sunken Temple of Qarn | 2
+The Keeper of the Lake | 2
+Snowcloak | 2
+The Dusk Vigil | 1
+Sohm Al | 2
+The Aery | 1
+The Vault | 2
+The Great Gubal Library | 2
+The Aetherochemical Research Facility | 2
+Neverreap | 1
+The Fractal Continuum | 1
+Saint Mocianne's Arboretum | 1
+The Lost City of Amdapor | 1
+The Antitower | 1
+Sohr Khai | 1
+Xelphatol | 1
+Baelsar's Wall | 1
+The Sirensong Sea | 1
+Shisui of the Violet Tides | 1
+Bardam's Mettle | 1
+Doma Castle | 1
+Castrum Abania | 1
+Kugane Castle | 1
+The Temple of the Fist | 1
+The Drowned City of Skalla | Skalla | 1
+Hells' Lid | 1
+The Swallow's Compass | 1
+The Burn | 1
+The Ghimlyt Dark | 1
+Holminster Switch | 2
+Dohn Mheg | 2
+The Qitana Ravel | 2
+Malikah's Well | 1
+Mt. Gulg | 1
+Amaurot | 3
+The Twinning | 1
+Akadaemia Anyder | 1
+The Grand Cosmos | 1
+Anamnesis Anyder | 1
+The Heroes' Gauntlet | 1
+Matoya's Relict | 1
+Paglth'an | 1
+The Tower of Zot | 1
+The Tower of Babil | 1
+Vanaspati | 1
+Ktisis Hyperboreia | 1
+The Aitiascope | 1
+The Dead Ends | 1
+Smileton | 1
+The Stigma Dreamscape | 1
+Alzadaal's Legacy | 1
+The Fell Court of Troia | 1
+Lapis Manalis | 1
+The Aetherfont | 1
+The Lunar Subterrane | 1
+Ihuykatumu | 1
+Worqor Zormor | 1
+The Skydeep Cenote | 1
+Vanguard | 1
+Origenics | 1
+Alexandria | 1
+The Strayborough Deadwalk | Strayborough | 1
+Tender Valley | 1
+Yuweyawata Field Station | 1
+
+## mmo-0051 | easy | Name a common MMO gameplay term or acronym
+notes: Jargon widely used in MMORPG communities (roles, mechanics, group play).
+DPS | Damage per second | 14
+Tank | 12
+Healer | 8
+Aggro | 8
+Raid | 5
+AoE | Area of effect | 5
+Nerf | 4
+Buff | 4
+Debuff | 2
+Wipe | 4
+Loot | 2
+Grind | 3
+Farm | Farming | 2
+Mob | 3
+Pull | 2
+Add | Adds | 2
+Kite | Kiting | 2
+Gank | Ganking | 2
+Twink | 1
+Alt | 2
+Main | 1
+PUG | Pick-up group | 2
+LFG | Looking for group | 3
+AFK | Away from keyboard | 3
+Respawn | 1
+Cooldown | CD | 2
+Proc | 2
+DoT | Damage over time | 2
+HoT | Heal over time | 1
+Crowd control | CC | 2
+Zerg | 1
+Camping | 1
+Carry | 1
+Ninja | Ninja looting | 2
+Need or Greed | Need/Greed | 1
+DKP | Dragon kill points | 1
+Threat | 1
+Enrage | 1
+Tank and spank | 1
+Instance | 1
+Guild | 2
+PvP | Player versus player | 3
+PvE | Player versus environment | 2
+Lockout | Raid lockout | 1
+BiS | Best in slot | 2
+GCD | Global cooldown | 1
+Rez | Res; Resurrect | 1
+Battle res | Brez | 1
+Mana | 1
+Hit points | HP | 1
+Kill stealing | KS | 1
+Gold farmer | 1
+Endgame | 1
+Gear score | GS; Item level; ilvl | 1
+Mythic+ | M+ | 1
+Patch | 1
+Expansion | 1
+Boss | 1
+Dungeon | 1
+MMORPG | 1
+Off-tank | 1
+Trash | Trash mobs | 1
+Leveling | 1
+Dailies | Daily quests | 1
+Server | Realm | 1
+Rotation | 1
+Stun | 1
+Taunt | 1
+
+## mmo-0052 | medium | Name a character from Guild Wars 2
+notes: Named NPCs from the core game, Living World seasons and expansions.
+Rytlock Brimstone | Rytlock | 12
+Logan Thackeray | Logan | 10
+Eir Stegalkin | Eir | 6
+Caithe | 8
+Zojja | 6
+Trahearne | 10
+Braham Eirsson | Braham | 6
+Rox | 5
+Marjory Delaqua | Marjory | 5
+Kasmeer Meade | Kasmeer | 5
+Taimi | 8
+Canach | 4
+Aurene | 8
+Palawa Joko | Joko | 7
+Kralkatorrik | 3
+Queen Jennah | Jennah | 4
+Lord Faren | Faren | 3
+Mai Trin | 1
+Scarlet Briar | Scarlet | 5
+Snaff | 1
+Glint | 2
+Mordremoth | 2
+Zhaitan | 2
+Gorrik | 1
+Countess Anise | Anise | 2
+Captain Magnus | Magnus | 1
+Ogden Stonehealer | Ogden | 2
+Blish | 1
+Livia | 1
+Balthazar | 2
+Dhuum | 1
+Ellen Kiel | 1
+Almorra Soulkeeper | Almorra | 1
+Laranthir | 1
+Tybalt Leftpaw | Tybalt | 2
+Jory | Jory Delaqua | 1
+Ankka | 1
+Lazarus | 1
+Smodur the Unflinching | Smodur | 1
+Crecia Stoneglow | Crecia | 1
+Bangar Ruinbringer | Bangar | 1
+Soo-Won | 2
+Vlast | 1
+Primordus | 1
+Jormag | 2
+Bubbles | 1
+Gorseval | 1
+Sabetha | 1
+Vale Guardian | 1
+Deimos | 1
+Xera | 1
+Qadim | 1
+
+## mmo-0053 | hard | Name an MMO that has been officially shut down
+notes: MMORPGs whose servers were shut down (in the West, if regional), before 2026.
+Star Wars Galaxies | SWG | 16
+City of Heroes | City of Villains | 14
+WildStar | 10
+Warhammer Online: Age of Reckoning | Warhammer Online | 8
+The Matrix Online | 5
+Tabula Rasa | 5
+TERA | 6
+Asheron's Call | 4
+Asheron's Call 2 | 2
+Marvel Heroes | 4
+Toontown Online | Toontown | 5
+Club Penguin | 5
+Earth and Beyond | 1
+Auto Assault | 1
+Hellgate: London | 2
+Glitch | 1
+Firefall | 2
+The Sims Online | 2
+Free Realms | 2
+Clone Wars Adventures | 1
+EverQuest Online Adventures | 1
+LEGO Universe | 2
+Bless Online | 1
+Vanguard: Saga of Heroes | Vanguard | 2
+Shadowbane | 2
+Fallen Earth | 1
+Defiance | 1
+MapleStory 2 | 2
+Wizardry Online | 1
+Gods and Heroes | 1
+Pirates of the Caribbean Online | 1
+Final Fantasy XIV 1.0 | Original Final Fantasy XIV | 2
+ArcheAge | 2
+Landmark | EverQuest Landmark | 1
+Dragon Ball Online | 1
+Darkfall | Darkfall Online | 1
+Phantasy Star Online | PSO | 1
+
+## mmo-0054 | easy | Name a famous weapon from Warcraft lore
+notes: Named weapons that appear in World of Warcraft (lore weapons, legendaries or artifacts).
+Frostmourne | 26
+Ashbringer | 14
+Doomhammer | 10
+Gorehowl | 6
+Thunderfury | 6
+Sulfuras | 6
+Warglaives of Azzinoth | Warglaives | 6
+Atiesh | 3
+Shadowmourne | 4
+Shalamayne | 2
+Thori'dal | 1
+Val'anyr | 1
+Dragonwrath | 1
+Fangs of the Father | 1
+Xal'atath, Blade of the Black Empire | Xal'atath | 2
+Felo'melorn | 1
+Fyr'alath | 1
+Twinblades of the Deceiver | 1
+Fist of Ra-den | 1
+Scythe of Elune | 1
+Truthguard | 1
+Talonclaw | 1
+Thas'dorah | 1
+Aluneth | 1
+Ebonchill | 1
+Scepter of Sargeras | 1
+Skull of the Man'ari | 1
+Ulthalesh | 1
+Sheilun | 1
+Fu Zan | 1
+Kingslayers | 1
+Maw of the Damned | 1
+Blades of the Fallen Prince | 1
+Strom'kar | 1
+Warswords of the Valarjar | 1
+Scale of the Earth-Warder | 1
+Fangs of Ashamane | 1
+Claws of Ursoc | 1
+G'Hanir | 1
+Titanstrike | 1
+Light's Wrath | 1
+T'uure | 1
+Sharas'dal | 1
+Quel'Delar | 1
+Quel'Serrar | 1
+Corrupted Ashbringer | 1
+Rhok'delar | 1
+Benediction | 1
+Anathema | 1
+Dreadblades | 1
+Apocalypse | 1
+Kingsbane | 1
+
+## mmo-0055 | medium | Name a boss from a Classic World of Warcraft dungeon
+notes: Bosses from the original 1.x five-player dungeons (Deadmines through Stratholme).
+Edwin VanCleef | VanCleef | 16
+Mutanus the Devourer | Mutanus | 5
+Archmage Arugal | Arugal | 6
+Bazil Thredd | 2
+Taragaman the Hungerer | Taragaman | 2
+Herod | 5
+High Inquisitor Whitemane | Whitemane | 6
+Scarlet Commander Mograine | Mograine | 5
+Bloodmage Thalnos | Thalnos | 2
+Houndmaster Loksey | Loksey | 2
+Arcanist Doan | Doan | 2
+Archaedas | 2
+Chief Ukorz Sandscalp | Ukorz | 1
+Gahz'rilla | 2
+Princess Theradras | Theradras | 2
+Celebras the Cursed | Celebras | 1
+Lord Vyletongue | 1
+Avatar of Hakkar | 1
+Shade of Eranikus | Eranikus | 1
+Emperor Dagran Thaurissan | Thaurissan | 3
+Princess Moira Bronzebeard | Moira | 1
+General Drakkisath | Drakkisath | 3
+Warchief Rend Blackhand | Rend Blackhand; Rend | 3
+Gyth | 1
+Baron Rivendare | Rivendare | 5
+Darkmaster Gandling | Gandling | 3
+Ras Frostwhisper | 1
+Kirtonos the Herald | Kirtonos | 1
+Jandice Barov | 1
+Mekgineer Thermaplugg | Thermaplugg | 2
+Lady Anacondra | 1
+Lord Cobrahn | 1
+Lord Pythas | 1
+Lord Serpentis | 1
+Verdan the Everliving | 1
+Charlga Razorflank | 1
+Agathelos the Raging | 1
+Amnennar the Coldbringer | Amnennar | 1
+Aku'mai | 2
+Twilight Lord Kelris | 1
+Ghamoo-ra | 1
+Oggleflint | 1
+Jergosh the Invoker | 1
+Bazzalan | 1
+Immol'thar | 1
+King Gordok | 1
+Prince Tortheldrin | 1
+Alzzin the Wildshaper | 1
+Rhahk'Zor | 1
+Sneed | 1
+Gilnid | 1
+Mr. Smite | 1
+Captain Greenskin | 1
+Cookie | 1
+Baron Silverlaine | 1
+Commander Springvale | 1
+Fenrus the Devourer | 1
+Wolf Master Nandos | 1
+Targorr the Dread | 1
+Kam Deepfury | 1
+Hamhock | 1
+Dextren Ward | 1
+Bruegal Ironknuckle | 1
+Magistrate Barthilas | 1
+Balnazzar | 2
+Ramstein the Gorger | 1
+Maleki the Pallid | 1
+Nerub'enkan | 1
+The Unforgiven | 1
+Timmy the Cruel | 1
+Postmaster Malown | 1
+Lord Alexei Barov | 1
+Rattlegore | 1
+Instructor Malicia | 1
+Vectus | 1
+Hydromancer Velratha | 1
+Antu'sul | 1
+Ironaya | 1
+Revelosh | 1
+Galgann Firehammer | 1
+Grimlok | 1
+Lord Incendius | 1
+Bael'Gar | 1
+Magmus | 1
+Golem Lord Argelmach | 1
+Ambassador Flamelash | 1
+Phalanx | 1
+Hurley Blackbreath | 1
+Pyroguard Emberseer | 1
+Overlord Wyrmthalak | 1
+The Beast | 1
+Highlord Omokk | 1
+Mother Smolderweb | 1
+Halycon | 1
+Warmaster Voone | 1
+
+## mmo-0056 | medium | Name a continent or major landmass in World of Warcraft
+notes: Continents, island landmasses and realms players can visit, up to The War Within.
+Kalimdor | 18
+Eastern Kingdoms | 18
+Northrend | 14
+Outland | 10
+Pandaria | 8
+Draenor | 6
+Broken Isles | 5
+Argus | 3
+Kul Tiras | 4
+Zandalar | 4
+Shadowlands | 4
+Dragon Isles | 4
+Khaz Algar | 3
+Nazjatar | 1
+Lost Isles | 1
+Kezan | 1
+Emerald Dream | 1
+Quel'Thalas | 1
+K'aresh | 1
+Zereth Mortis | 1
+Isle of Quel'Danas | 1
+
+## mmo-0057 | easy | Name a fish you can catch in RuneScape
+notes: Fish from RuneScape or Old School RuneScape.
+Shrimp | Shrimps | 14
+Lobster | 14
+Shark | 12
+Trout | 8
+Salmon | 7
+Swordfish | 7
+Anchovies | 5
+Tuna | 5
+Monkfish | 5
+Sardine | 3
+Herring | 3
+Pike | 2
+Manta ray | 3
+Sea turtle | 2
+Anglerfish | 3
+Dark crab | 2
+Karambwan | 3
+Lava eel | 1
+Cave eel | 1
+Slimy eel | 1
+Mackerel | 1
+Cod | 1
+Bass | 1
+Rainbow fish | 1
+Leaping trout | 1
+Leaping salmon | 1
+Leaping sturgeon | 1
+Rocktail | 1
+Cavefish | 1
+Sailfish | 1
+Minnow | 1
+Infernal eel | 1
+Sacred eel | 1
+Karambwanji | 1
+Crayfish | 1
+Great white shark | 1
+Blue blubber jellyfish | 1
+Green blubber jellyfish | 1
+Desert sole | 1
+Catfish | 1
+Beltfish | 1
+
+## mmo-0058 | hard | Name a hero archetype from City of Heroes or City of Villains
+Blaster | 12
+Tanker | 12
+Scrapper | 10
+Controller | 8
+Defender | 8
+Brute | 7
+Mastermind | 6
+Corruptor | 5
+Dominator | 5
+Stalker | 5
+Peacebringer | 4
+Warshade | 4
+Arachnos Soldier | 3
+Arachnos Widow | 3
+Sentinel | 2
+
+## mmo-0059 | medium | Name a region or kingdom of Gielinor in RuneScape
+notes: Kingdoms, provinces and major regions in RuneScape or Old School RuneScape.
+Misthalin | 14
+Asgarnia | 12
+Kandarin | 10
+Morytania | 10
+Karamja | 8
+The Wilderness | Wildy | 14
+Kharidian Desert | Desert | 6
+Fremennik Province | Fremennik | 4
+Tirannwn | 4
+Great Kourend | Kourend; Zeah | 5
+Varlamore | 4
+Feldip Hills | 2
+Troll Country | 1
+Fossil Island | 2
+Menaphos | 1
+Mos Le'Harmless | 1
+Lunar Isle | 1
+Anachronia | 2
+Eastern Lands | 1
+Isafdar | 1
+Ape Atoll | 1
+Kebos Lowlands | 1
+
+## mmo-0060 | easy | Name an armour set from RuneScape
+notes: Armour sets or metal tiers from RuneScape or Old School RuneScape.
+Rune armour | Rune | 14
+Dragon armour | Dragon | 10
+Bandos | Bandos armour | 10
+Armadyl | Armadyl armour | 6
+Torva | 6
+Barrows | Barrows armour | 6
+Dharok's | Dharok's armour | 4
+Ahrim's | 2
+Karil's | 2
+Guthan's | 2
+Torag's | 1
+Verac's | 1
+Bronze armour | Bronze | 5
+Iron armour | Iron | 3
+Steel armour | Steel | 3
+Black armour | Black | 3
+Mithril armour | Mithril | 3
+Adamant armour | Adamant | 3
+Void Knight armour | Void | 4
+Elite Void | 1
+Fighter torso | 1
+Obsidian armour | 1
+Granite armour | 1
+Crystal armour | 1
+Third age | 3rd age | 3
+Gilded armour | Gilded | 1
+Saradomin armour | 1
+Zamorak armour | 1
+Guthix armour | 1
+Proselyte | 1
+Initiate | 1
+Rock-shell | 1
+Spined | 1
+Skeletal | 1
+Green d'hide | Green dragonhide | 1
+Blue d'hide | 1
+Red d'hide | 1
+Black d'hide | 1
+Studded leather | 1
+Leather | 1
+Snakeskin | 1
+Mystic | Mystic robes | 2
+Infinity | 1
+Splitbark | 1
+Lunar | 1
+Ancestral | Ancestral robes | 2
+Justiciar | 1
+Inquisitor's | 1
+Masori | 1
+Pernix | 1
+Virtus | 1
+Ghostly | 1
+Blue moon | 1
+Oathplate | 1
+
+## mmo-0061 | medium | Name a monster or creature type found in Final Fantasy XIV
+Morbol | Malboro | 10
+Coeurl | 6
+Behemoth | 6
+Cactuar | Sabotender | 6
+Tonberry | 6
+Bomb | 4
+Goobbue | 5
+Marmot | 3
+Ladybug | 3
+Funguar | 2
+Mandragora | 3
+Dodo | 2
+Raptor | 2
+Aldgoat | 2
+Ahriman | 2
+Adamantoise | 2
+Ochu | 1
+Flan | 2
+Hecteyes | 1
+Opo-opo | 2
+Treant | 1
+Imp | 1
+Wyvern | 1
+Dragon | 2
+Antling | 1
+Coblyn | 1
+Golem | 1
+Gigantoad | 1
+Puk | 1
+Ziz | 1
+Chimera | 1
+Kobold | 1
+Sahagin | 1
+Amalj'aa | 1
+Gnath | 1
+Wolf | 1
+Bat | 1
+Spriggan | 2
+Voidsent | 1
+Sin eater | Sin Eaters | 2
+Dullahan | 1
+Lamia | 1
+Pudding | 1
+Nutkin | 1
+Chocobo | 1
+Magitek armor | 1
+
+## mmo-0062 | hard | Name a playable race in the original EverQuest
+notes: The 16 races of EverQuest (1999) and its expansions.
+Human | 10
+Dark Elf | 10
+Wood Elf | 8
+High Elf | 8
+Troll | 8
+Ogre | 7
+Barbarian | 7
+Dwarf | 7
+Gnome | 6
+Halfling | 6
+Erudite | 6
+Half Elf | 6
+Iksar | 6
+Vah Shir | 5
+Froglok | 4
+Drakkin | 3
+
+## mmo-0063 | easy | Name an enemy faction or organization from World of Warcraft
+Scourge | 16
+Burning Legion | The Legion | 16
+Defias Brotherhood | Defias | 12
+Scarlet Crusade | 8
+Twilight's Hammer | 5
+Cult of the Damned | 4
+Black Dragonflight | 3
+Iron Horde | 4
+Kor'kron | 2
+Venture Company | 3
+Syndicate | 2
+Dark Iron Dwarves | Dark Iron | 3
+Bloodsail Buccaneers | 2
+Dragonmaw Clan | 1
+Grimtotem | 2
+Burning Blade | 2
+Shadow Council | 2
+Infinite Dragonflight | 2
+Primalists | 2
+Black Empire | 1
+True Horde | 1
+Scarlet Onslaught | 1
+Sha | 1
+Mantid | 1
+Naga | 1
+Sethrak | 1
+Old Gods | 1
+Nerubians | 1
+Faceless Ones | 1
+Dark Horde | 1
+Blackrock Clan | 1
+Gurubashi | 1
+Amani | 1
+Kvaldir | 1
+Shadowmoon Clan | 1
+Gorian Empire | 1
+
+## mmo-0064 | medium | Name a raid boss from Final Fantasy XIV
+notes: Bosses of FFXIV normal/savage raid series, alliance raids or Ultimates, A Realm Reborn through Dawntrail.
+Bahamut Prime | Bahamut | 14
+Twintania | 10
+Nael deus Darnus | Nael | 5
+Phoenix | 2
+Kaliya | 1
+Ragnarok | 1
+Imdugud | 1
+Melusine | 1
+Alexander Prime | Alexander | 5
+Brute Justice | 2
+Cruise Chaser | 2
+Living Liquid | 1
+Omega | 6
+Kefka | 5
+Exdeath | 3
+Neo Exdeath | 1
+Chaos | 2
+Midgardsormr | 2
+Eden Prime | 1
+Voidwalker | 1
+Leviathan | 1
+Titan | 1
+Ramuh | 1
+Ifrit | 1
+Garuda | 1
+Shiva | 1
+Shadowkeeper | 1
+Eden's Promise | 3
+Erichthonios | 1
+Hippokampos | 1
+Phoinix | 1
+Hesperos | 3
+Hephaistos | 2
+Kokytos | 1
+Themis | 2
+Athena | 2
+Pallas Athena | 1
+Black Cat | 2
+Honey B. Lovely | 2
+Brute Bomber | 1
+Wicked Thunder | 1
+Dancing Green | 1
+Sugar Riot | 1
+Brute Abombinator | 1
+Howling Blade | 1
+Ultima the High Seraph | 1
+Hashmal | 1
+Mateus | 1
+Rofocale | 1
+Argath | 1
+Famfrit | 1
+Belias | 1
+Construct 7 | 1
+Yiazmat | 1
+Mustadio | 1
+Agrias | 1
+Cloud of Darkness | 2
+Xande | 1
+Amon | 1
+Scylla | 1
+Glasya Labolas | 1
+Phlegethon | 1
+Ozma | 1
+Calofisteri | 1
+Diabolos Hollow | Diabolos | 1
+Byregot | 1
+Rhalgr | 1
+Azeyma | 1
+Nald'thal | 1
+Nophica | 1
+Halone | 1
+Menphina | 1
+Thaliak | 1
+Llymlaen | 1
+Oschon | 1
+Fatebreaker | 1
+Nidhogg | 1
+Dragon-king Thordan | King Thordan | 1
+Ultima Weapon | 1
+
+## mmo-0065 | hard | Name a hero talent tree from World of Warcraft: The War Within
+notes: The hero talent specializations introduced in The War Within (2024).
+Mountain Thane | 4
+Colossus | 3
+Slayer | 3
+Templar | 3
+Lightsmith | 2
+Herald of the Sun | 2
+Pack Leader | 3
+Dark Ranger | 5
+Sentinel | 2
+Deathstalker | 2
+Fatebound | 2
+Trickster | 2
+Oracle | 2
+Voidweaver | 2
+Archon | 2
+Deathbringer | 2
+San'layn | 3
+Rider of the Apocalypse | 3
+Stormbringer | 2
+Farseer | 2
+Totemic | 2
+Sunfury | 2
+Spellslinger | 2
+Frostfire | 3
+Diabolist | 2
+Hellcaller | 2
+Soul Harvester | 2
+Conduit of the Celestials | 2
+Master of Harmony | 1
+Shado-Pan | 2
+Druid of the Claw | 2
+Wildstalker | 1
+Keeper of the Grove | 2
+Elune's Chosen | 2
+Aldrachi Reaver | 2
+Fel-Scarred | 2
+Flameshaper | 1
+Chronowarden | 1
+Scalecommander | 1
+
+## mmo-0066 | easy | Name a Horde leader or hero from World of Warcraft
+Thrall | 20
+Sylvanas Windrunner | Sylvanas | 14
+Garrosh Hellscream | Garrosh | 12
+Vol'jin | 8
+Baine Bloodhoof | Baine | 6
+Cairne Bloodhoof | Cairne | 6
+Lor'themar Theron | Lor'themar | 4
+Gallywix | Trade Prince Gallywix | 4
+Varok Saurfang | Saurfang | 7
+Rexxar | 3
+Grommash Hellscream | Grom | 4
+Durotan | 3
+Orgrim Doomhammer | Orgrim | 3
+Talanji | 2
+Thalyssra | 2
+Mayla Highmountain | Mayla | 1
+Rokhan | 1
+Nazgrim | 2
+Eitrigg | 1
+Drek'Thar | 1
+Lady Liadrin | Liadrin | 2
+Kael'thas Sunstrider | Kael'thas | 1
+Nathanos Blightcaller | Nathanos | 1
+Zekhan | 1
+Lilian Voss | 1
+Gazlowe | 1
+Ji Firepaw | 1
+Geya'rah | 1
+Calia Menethil | Calia | 1
+
+## mmo-0067 | medium | Name a character from The Elder Scrolls Online
+notes: Named NPCs and villains from the base game, DLC and Chapters.
+Molag Bal | 12
+Sai Sahan | 8
+Abnur Tharn | 8
+Lyris Titanborn | 8
+Mannimarco | 8
+The Prophet | Varen Aquilarios | 6
+Queen Ayrenn | Ayrenn | 6
+Jorunn the Skald-King | Jorunn | 4
+King Emeric | Emeric | 4
+Razum-dar | Raz | 5
+Naryu Virian | Naryu | 3
+Sir Cadwell | Cadwell | 6
+Vivec | 4
+Barbas | 2
+Sotha Sil | 3
+Almalexia | 2
+Divayth Fyr | 2
+Euraxia Tharn | Euraxia | 2
+Fennorian | 1
+Darien Gautier | Darien | 1
+Clivia Tharn | 1
+Sheogorath | 3
+Hermaeus Mora | 2
+Mehrunes Dagon | 2
+Nocturnal | 1
+Kaalgrontiid | 1
+Vandacia | 1
+Mirri Elendis | Mirri | 1
+Bastian Hallix | Bastian | 1
+Isobel Veloise | Isobel | 1
+Ember | 1
+Azandar Al-Cybiades | Azandar | 1
+Tanlorin | 1
+Zerith-var | 1
+Khamira | 1
+Count Verandis Ravenwatch | Verandis | 1
+
+## mmo-0068 | medium | Name a playable class in MapleStory
+notes: Jobs/classes in global MapleStory released before 2025 (final 4th-job names count).
+Hero | 6
+Paladin | 5
+Dark Knight | 6
+Bishop | 6
+Arch Mage (Fire, Poison) | Fire Poison; F/P | 3
+Arch Mage (Ice, Lightning) | Ice Lightning; I/L | 3
+Bowmaster | 5
+Marksman | 4
+Night Lord | 6
+Shadower | 4
+Dual Blade | 3
+Buccaneer | 3
+Corsair | 4
+Cannoneer | 3
+Dawn Warrior | 2
+Blaze Wizard | 2
+Wind Archer | 2
+Night Walker | 2
+Thunder Breaker | 2
+Aran | 4
+Evan | 3
+Mercedes | 3
+Phantom | 3
+Luminous | 3
+Shade | 1
+Battle Mage | 2
+Wild Hunter | 2
+Mechanic | 2
+Blaster | 1
+Xenon | 2
+Demon Slayer | 3
+Demon Avenger | 2
+Kaiser | 2
+Angelic Buster | 2
+Cadena | 1
+Kain | 1
+Illium | 1
+Ark | 1
+Adele | 1
+Hayato | 1
+Kanna | 1
+Zero | 2
+Kinesis | 1
+Hoyoung | 1
+Lara | 1
+Khali | 1
+Lynn | 1
+Pathfinder | 1
+Mihile | 1
+Beast Tamer | 1
+Jett | 1
+
+## mmo-0069 | easy | Name an Alliance leader or hero from World of Warcraft
+Jaina Proudmoore | Jaina | 18
+Anduin Wrynn | Anduin | 14
+Varian Wrynn | Varian | 12
+Tyrande Whisperwind | Tyrande | 8
+Malfurion Stormrage | Malfurion | 7
+Prophet Velen | Velen | 6
+Genn Greymane | Genn | 6
+Magni Bronzebeard | Magni | 5
+Moira Thaurissan | Moira | 2
+Gelbin Mekkatorque | Mekkatorque | 3
+Muradin Bronzebeard | Muradin | 4
+Turalyon | 3
+Alleria Windrunner | Alleria | 3
+Bolvar Fordragon | Bolvar | 3
+Uther the Lightbringer | Uther | 3
+Mathias Shaw | Shaw | 2
+Danath Trollbane | Danath | 1
+Kurdran Wildhammer | Kurdran | 1
+Falstad Wildhammer | Falstad | 1
+Aysa Cloudsinger | Aysa | 1
+Shandris Feathermoon | Shandris | 1
+Vereesa Windrunner | Vereesa | 1
+Anduin Lothar | Lothar | 2
+Khadgar | 2
+Maiev Shadowsong | Maiev | 1
+Highlord Tirion Fordring | Tirion | 1
+Brann Bronzebeard | Brann | 1
+Faerin Lothar | Faerin | 1
+Katherine Proudmoore | 1
+Flynn Fairwind | 1
+Taelia Fordragon | Taelia | 1
+
+## mmo-0070 | hard | Name a Legion artifact weapon from World of Warcraft
+notes: The 36 class artifact weapons from Legion (2016), by name.
+Ashbringer | 14
+Doomhammer | 8
+Xal'atath, Blade of the Black Empire | Xal'atath | 6
+Twinblades of the Deceiver | 5
+Ebonchill | 4
+Felo'melorn | 3
+Aluneth | 3
+Strom'kar, the Warbreaker | Strom'kar | 3
+Warswords of the Valarjar | 3
+Scale of the Earth-Warder | 2
+Truthguard | 2
+The Silver Hand | 2
+Titanstrike | 3
+Thas'dorah, Legacy of the Windrunners | Thas'dorah | 3
+Talonclaw | 2
+The Kingslayers | 2
+The Dreadblades | 2
+Fangs of the Devourer | 2
+Light's Wrath | 2
+T'uure, Beacon of the Naaru | T'uure | 2
+Maw of the Damned | 2
+Blades of the Fallen Prince | 3
+Apocalypse | 2
+The Fist of Ra-den | 2
+Sharas'dal, Scepter of Tides | Sharas'dal | 1
+Ulthalesh, the Deadwind Harvester | Ulthalesh | 3
+Skull of the Man'ari | 2
+Scepter of Sargeras | 2
+Fu Zan, the Wanderer's Companion | Fu Zan | 1
+Sheilun, Staff of the Mists | Sheilun | 2
+Fists of the Heavens | 1
+Scythe of Elune | 2
+Fangs of Ashamane | 1
+Claws of Ursoc | 1
+G'Hanir, the Mother Tree | G'Hanir | 1
+Aldrachi Warblades | 1
+
+## mmo-0071 | medium | Name a Mythic+ affix from World of Warcraft
+notes: Mythic Keystone affixes from Legion through The War Within.
+Fortified | 12
+Tyrannical | 12
+Bolstering | 6
+Bursting | 6
+Explosive | 6
+Grievous | 4
+Inspiring | 2
+Necrotic | 5
+Quaking | 4
+Raging | 4
+Sanguine | 5
+Skittish | 2
+Spiteful | 3
+Storming | 3
+Volcanic | 4
+Teeming | 3
+Overflowing | 1
+Relentless | 1
+Infested | 2
+Reaping | 2
+Beguiling | 1
+Awakened | 2
+Prideful | 2
+Tormented | 2
+Encrypted | 1
+Shrouded | 1
+Thundering | 1
+Entangling | 1
+Incorporeal | 1
+Afflicted | 1
+Ascendant | 1
+Challenger's Peril | 1
+Xal'atath's Bargain | 1
+Guile | 1
+
+## mmo-0072 | easy | Name a type of tree you can chop in RuneScape
+notes: Woodcutting trees from RuneScape or Old School RuneScape.
+Yew | Yew tree | 18
+Magic | Magic tree | 16
+Oak | Oak tree | 14
+Willow | Willow tree | 14
+Maple | Maple tree | 10
+Tree | Normal tree | 6
+Teak | 4
+Mahogany | 4
+Redwood | 4
+Elder | Elder tree | 2
+Ivy | 2
+Arctic pine | 1
+Hollow tree | 1
+Achey | 1
+Dead tree | 1
+Evergreen | 1
+Eucalyptus | 1
+Blisterwood | 1
+Crystal tree | 1
+
+## mmo-0073 | medium | Name an EverQuest expansion
+notes: Expansions for the original EverQuest, released before 2026.
+The Ruins of Kunark | Kunark | 14
+The Scars of Velious | Velious | 12
+The Shadows of Luclin | Luclin | 10
+The Planes of Power | 8
+The Legacy of Ykesha | 3
+Lost Dungeons of Norrath | 3
+Gates of Discord | 4
+Omens of War | 3
+Dragons of Norrath | 2
+Depths of Darkhollow | 2
+Prophecy of Ro | 2
+The Serpent's Spine | 2
+The Buried Sea | 1
+Secrets of Faydwer | 1
+Seeds of Destruction | 1
+Underfoot | 1
+House of Thule | 1
+Veil of Alaris | 1
+Rain of Fear | 1
+Call of the Forsaken | 1
+The Darkened Sea | 1
+The Broken Mirror | 1
+Empires of Kunark | 1
+Ring of Scale | 1
+The Burning Lands | 1
+Torment of Velious | 1
+Claws of Veeshan | 1
+Terror of Luclin | 1
+Night of Shadows | 1
+Laurion's Song | 1
+The Outer Brood | 1
+
+## mmo-0074 | hard | Name an orc clan from Warcraft lore
+notes: Orc clans that appear in World of Warcraft (including Warlords of Draenor's alternate Draenor).
+Frostwolf | Frostwolf Clan | 16
+Warsong | Warsong Clan | 14
+Blackrock | Blackrock Clan | 12
+Shattered Hand | 6
+Bleeding Hollow | 6
+Dragonmaw | 6
+Shadowmoon | 6
+Thunderlord | 4
+Burning Blade | 4
+Laughing Skull | 3
+Bonechewer | 2
+Black Tooth Grin | 2
+Stormreaver | 2
+Twilight's Hammer | 2
+Lightning's Blade | 1
+
+## mmo-0075 | easy | Name an ore or rock you can mine in RuneScape
+notes: Mining rocks/ores from RuneScape or Old School RuneScape.
+Copper | Copper ore | 12
+Tin | Tin ore | 12
+Iron | Iron ore | 12
+Coal | 10
+Mithril | Mithril ore | 8
+Adamantite | Adamant ore; Addy | 7
+Runite | Rune ore | 8
+Gold | Gold ore | 6
+Silver | Silver ore | 4
+Clay | 4
+Rune essence | 4
+Pure essence | 2
+Granite | 2
+Sandstone | 2
+Gem rock | Gems | 2
+Amethyst | 2
+Blurite | 1
+Elemental | 1
+Daeyalt | 1
+Luminite | 1
+Orichalcite | 1
+Drakolith | 1
+Necrite | 1
+Phasmatite | 1
+Banite | 1
+Light animica | 1
+Dark animica | 1
+Limestone | 1
+Lovakite | 1
+Volcanic ash | 1
+
+## mmo-0076 | medium | Name a legendary weapon from Guild Wars 2
+notes: First- and second-generation legendary weapons (by name).
+Twilight | 14
+Sunrise | 10
+Eternity | 10
+Bolt | 8
+The Bifrost | 8
+Frostfang | 4
+Incinerator | 4
+Howler | 3
+Kudzu | 4
+Kraitkin | 2
+Meteorlogicus | 3
+The Dreamer | 4
+The Flameseeker Prophecies | 2
+The Juggernaut | 4
+The Minstrel | 2
+The Moot | 2
+The Predator | 3
+Quip | 3
+Rodgort | 2
+Frenzy | 1
+Astralaria | 2
+Nevermore | 2
+Chuka and Champawat | 2
+H.O.P.E. | 2
+Shooshadoo | 1
+Xiuquatl | 1
+Exordium | 1
+Sharur | 1
+Verdarach | 1
+Pharus | 1
+Claw of the Khan-Ur | 1
+Flames of War | 1
+
+## mmo-0077 | medium | Name a weapon type that players can wield in Guild Wars 2
+notes: Land and underwater weapon types, up to Janthir Wilds.
+Greatsword | 14
+Sword | 10
+Staff | 10
+Dagger | 8
+Hammer | 6
+Axe | 6
+Mace | 5
+Pistol | 5
+Rifle | 5
+Longbow | 5
+Short bow | 5
+Scepter | 4
+Focus | 3
+Shield | 3
+Torch | 3
+Warhorn | 3
+Harpoon gun | Speargun | 2
+Spear | 2
+Trident | 2
+
+## mmo-0078 | easy | Name a dragon from World of Warcraft
+notes: Named dragons, Dragon Aspects and dragonflight leaders appearing in WoW.
+Deathwing | Neltharion | 22
+Alexstrasza | 12
+Onyxia | 12
+Nefarian | 8
+Ysera | 7
+Malygos | 6
+Nozdormu | 5
+Kalecgos | 4
+Sindragosa | 4
+Chromie | 3
+Wrathion | 3
+Fyrakk | 2
+Raszageth | 2
+Sartharion | 2
+Iridikron | 1
+Sabellian | 1
+Ebyssian | 1
+Vaelastrasz | 2
+Korialstrasz | Krasus | 2
+Valithria Dreamwalker | Valithria | 1
+Halion | 1
+Sintharia | 1
+Chromaggus | 1
+Nightbane | 1
+Ultraxion | 1
+Tarecgosa | 1
+Ysondre | 1
+Emeriss | 1
+Lethon | 1
+Taerar | 1
+Merithra | 1
+Eranikus | 1
+Tyrygosa | 1
+Galakrond | 1
+Vyranoth | 1
+Gyth | 1
+Murozond | 1
+Sarkareth | 1
+Firemaw | 1
+Ebonroc | 1
+Flamegor | 1
+
+## mmo-0079 | hard | Name an NPC faction from EVE Online
+notes: Empires, pirate factions and other NPC organizations.
+Amarr Empire | Amarr | 14
+Caldari State | Caldari | 14
+Gallente Federation | Gallente | 14
+Minmatar Republic | Minmatar | 14
+Jove Empire | Jove | 4
+ORE | Outer Ring Excavations | 2
+Sansha's Nation | Sansha | 4
+Guristas Pirates | Guristas | 4
+Angel Cartel | Angels | 4
+Blood Raider Covenant | Blood Raiders | 3
+Serpentis | 4
+Sisters of EVE | 2
+CONCORD | 4
+Drifters | 3
+Triglavian Collective | Triglavians | 4
+Mordu's Legion | 1
+Thukker Tribe | 1
+Society of Conscious Thought | 1
+Khanid Kingdom | 1
+Ammatar Mandate | 1
+Intaki Syndicate | 1
+EDENCOM | 1
+Rogue Drones | 2
+Upwell Consortium | 1
+InterBus | 1
+Deathless Circle | 1
+
+## mmo-0080 | medium | Name a weapon type in World of Warcraft
+notes: Equippable weapon/off-hand item types from any expansion (including removed ones).
+Sword | One-handed sword; Two-handed sword | 12
+Axe | One-handed axe; Two-handed axe | 10
+Mace | One-handed mace; Two-handed mace | 8
+Dagger | 8
+Staff | 8
+Bow | 8
+Polearm | 5
+Fist weapon | 4
+Crossbow | 4
+Gun | 4
+Wand | 4
+Warglaive | 4
+Thrown | 2
+Shield | 3
+Off-hand | Held in off-hand | 1
+Relic | 1
+Totem | 1
+Libram | 1
+Idol | 1
+Sigil | 1
+Fishing pole | 1
+
+## mmo-0081 | easy | Name an MMO with a science-fiction setting
+notes: MMOs (including MMO shooters) set in space or a sci-fi world, released before 2026.
+EVE Online | EVE | 20
+Star Wars: The Old Republic | SWTOR | 14
+Star Wars Galaxies | SWG | 8
+Star Trek Online | 8
+Anarchy Online | 4
+Phantasy Star Online 2 | PSO2 | 4
+Phantasy Star Online | PSO | 3
+WildStar | 4
+Tabula Rasa | 2
+Earth and Beyond | 1
+Jumpgate | 1
+Dual Universe | 1
+Entropia Universe | 1
+Star Citizen | 3
+The Matrix Online | 2
+Firefall | 1
+Defiance | 1
+Fallen Earth | 1
+PlanetSide | 1
+PlanetSide 2 | 2
+Dune: Awakening | 2
+Neocron | 1
+Black Prophecy | 1
+Vendetta Online | 1
+Destiny 2 | 2
+Warframe | 2
+Fallout 76 | 2
+Elite Dangerous | 1
+Phantasy Star Universe | 1
+Skyforge | 1
+The Division 2 | 1
+
+## mmo-0082 | hard | Name a profession from Star Wars Galaxies
+notes: Pre-NGE professions (starting and elite) or post-NGE professions.
+Jedi | 14
+Bounty Hunter | 10
+Smuggler | 8
+Entertainer | 6
+Commando | 5
+Medic | 5
+Brawler | 4
+Marksman | 4
+Artisan | 4
+Scout | 4
+Pistoleer | 2
+Carbineer | 2
+Rifleman | 2
+Squad Leader | 2
+Teras Kasi Artist | 2
+Fencer | 1
+Swordsman | 1
+Pikeman | 1
+Combat Medic | 1
+Doctor | 2
+Ranger | 1
+Creature Handler | 2
+Bio-Engineer | 1
+Architect | 1
+Armorsmith | 1
+Weaponsmith | 1
+Droid Engineer | 1
+Chef | 1
+Tailor | 1
+Merchant | 1
+Shipwright | 1
+Musician | 1
+Dancer | 2
+Image Designer | 1
+Politician | 1
+Officer | 1
+Spy | 1
+Trader | 1
+Pilot | 1
+
+## mmo-0083 | medium | Name a Magic spell you can cast in RuneScape
+notes: Spells from the standard, Ancient, Lunar or Arceuus spellbooks.
+High Level Alchemy | High Alch | 12
+Ice Barrage | 10
+Wind Strike | 8
+Fire Strike | 6
+Varrock Teleport | 6
+Lumbridge Home Teleport | Home Teleport | 4
+Water Strike | 2
+Earth Strike | 2
+Wind Bolt | 1
+Water Bolt | 1
+Earth Bolt | 1
+Fire Bolt | 2
+Wind Blast | 1
+Water Blast | 1
+Earth Blast | 1
+Fire Blast | 2
+Wind Wave | 1
+Water Wave | 1
+Earth Wave | 1
+Fire Wave | 2
+Wind Surge | 1
+Water Surge | 1
+Earth Surge | 1
+Fire Surge | 2
+Lumbridge Teleport | 1
+Falador Teleport | 2
+Camelot Teleport | 2
+Ardougne Teleport | 1
+Watchtower Teleport | 1
+Trollheim Teleport | 1
+Teleport to House | 1
+Low Level Alchemy | Low Alch | 2
+Superheat Item | 2
+Telekinetic Grab | 2
+Confuse | 1
+Weaken | 1
+Curse | 1
+Bind | 1
+Snare | 1
+Entangle | 1
+Vulnerability | 1
+Enfeeble | 1
+Stun | 1
+Crumble Undead | 1
+Iban Blast | 1
+Magic Dart | 1
+Saradomin Strike | 1
+Claws of Guthix | 1
+Flames of Zamorak | 1
+Charge | 1
+Bones to Bananas | 1
+Bones to Peaches | 1
+Charge Water Orb | 1
+Ice Blitz | 1
+Ice Burst | 1
+Ice Rush | 1
+Blood Barrage | 2
+Blood Blitz | 1
+Smoke Barrage | 1
+Shadow Barrage | 1
+Paddewwa Teleport | 1
+Senntisten Teleport | 1
+Kharyrll Teleport | 1
+Lassar Teleport | 1
+Dareeyak Teleport | 1
+Carrallanger Teleport | 1
+Annakarl Teleport | 1
+Ghorrock Teleport | 1
+Vengeance | 3
+Humidify | 1
+Heal Group | 1
+Spellbook Swap | 1
+NPC Contact | 1
+Plank Make | 1
+Moonclan Teleport | 1
+Fertile Soil | 1
+Cure Plant | 1
+Superglass Make | 1
+String Jewellery | 1
+Tan Leather | 1
+Bake Pie | 1
+Death Charge | 1
+Resurrect Greater Ghost | 1
+Ghostly Grasp | 1
+Enchant Crossbow Bolt | 1
+
+## mmo-0084 | easy | Name a potion you can make with Herblore in RuneScape
+Prayer potion | Prayer pot | 14
+Super restore | 6
+Saradomin brew | Sara brew | 10
+Strength potion | 6
+Attack potion | 5
+Defence potion | 4
+Super attack | 4
+Super strength | 4
+Super defence | 3
+Zamorak brew | 3
+Ranging potion | 4
+Magic potion | 3
+Antipoison | 4
+Superantipoison | 2
+Antifire potion | Antifire | 4
+Extended antifire | 2
+Super antifire potion | Super antifire | 1
+Divine super combat potion | 1
+Super combat potion | 4
+Stamina potion | 4
+Energy potion | 3
+Super energy | 2
+Combat potion | 1
+Restore potion | 1
+Agility potion | 1
+Fishing potion | 1
+Hunter potion | 1
+Antidote++ | 1
+Anti-venom | 2
+Overload | 4
+Prayer renewal | 1
+Bastion potion | 1
+Battlemage potion | 1
+Sanfew serum | 1
+Guthix balance | 1
+Relicym's balm | 1
+Weapon poison | 1
+Ancient brew | 1
+Forgotten brew | 1
+Menaphite remedy | 1
+Guthix rest | 1
+
+## mmo-0085 | medium | Name an MMORPG first released in the 2010s
+notes: Original release (in any region) between 2010 and 2019 inclusive.
+Guild Wars 2 | GW2 | 16
+The Elder Scrolls Online | ESO | 12
+Final Fantasy XIV: A Realm Reborn | Final Fantasy XIV; FFXIV; A Realm Reborn | 14
+Star Wars: The Old Republic | SWTOR | 10
+Black Desert Online | Black Desert; BDO | 8
+Old School RuneScape | OSRS | 6
+WildStar | 4
+Rift | 3
+TERA | 3
+ArcheAge | 3
+Blade and Soul | 3
+Neverwinter | 3
+Lost Ark | 3
+Albion Online | 2
+The Secret World | 2
+DC Universe Online | DCUO | 2
+Star Trek Online | 2
+Dragon Quest X | 1
+Phantasy Star Online 2 | PSO2 | 2
+Wizardry Online | 1
+Skyforge | 1
+Tree of Savior | 1
+MapleStory 2 | 1
+Bless Online | 1
+Fallout 76 | 2
+Revelation Online | 1
+Age of Wushu | 1
+Firefall | 1
+Defiance | 1
+
+## mmo-0086 | hard | Name a playable class or race in The Lord of the Rings Online
+notes: Classes and races available as of 2025.
+Hobbit | 10
+Elf | 10
+Dwarf | 10
+Man | Race of Man | 8
+Beorning | 6
+High Elf | 4
+Stout-axe Dwarf | Stout-axe | 2
+River Hobbit | 2
+Burglar | 6
+Captain | 5
+Champion | 6
+Guardian | 6
+Hunter | 6
+Lore-master | 5
+Minstrel | 5
+Rune-keeper | 4
+Warden | 4
+Brawler | 2
+Mariner | 2
+
+## mmo-0087 | easy | Name an MMORPG that you can play on a home console
+notes: MMORPGs released on PlayStation, Xbox or Nintendo consoles before 2026.
+Final Fantasy XIV | FFXIV; FF14 | 20
+The Elder Scrolls Online | ESO | 16
+Black Desert | Black Desert Online; BDO | 8
+DC Universe Online | DCUO | 6
+Neverwinter | 6
+Final Fantasy XI | FFXI; FF11 | 6
+Star Trek Online | 4
+Phantasy Star Online | PSO | 4
+Phantasy Star Online 2 | PSO2 | 3
+Fallout 76 | 5
+Dragon Quest X | 2
+EverQuest Online Adventures | 2
+Throne and Liberty | 2
+New World | 2
+Monster Hunter Frontier | 1
+Phantasy Star Universe | 1
+Defiance | 1
+TERA | 2
+Tower of Fantasy | 1
+
+## mmo-0088 | medium | Name a reputation standing or level in World of Warcraft
+notes: Standard reputation tiers plus friendship/renown-style levels from any expansion.
+Exalted | 22
+Revered | 12
+Honored | 12
+Friendly | 10
+Neutral | 8
+Unfriendly | 6
+Hostile | 6
+Hated | 8
+Paragon | 3
+Stranger | 1
+Acquaintance | 1
+Buddy | 1
+Good Friend | 1
+Best Friend | 2
+Renown | 2
+
+## mmo-0089 | medium | Name a region from The Lord of the Rings Online
+The Shire | 14
+Bree-land | Bree | 12
+Moria | Mines of Moria | 10
+Ered Luin | 6
+Lone-lands | 6
+North Downs | 4
+Evendim | 3
+Trollshaws | 3
+Misty Mountains | 3
+Forochel | 2
+Angmar | 4
+Eregion | 2
+Lothlórien | 4
+Mirkwood | 4
+Enedwaith | 2
+Dunland | 2
+Gap of Rohan | 1
+Isengard | 2
+Great River | 1
+East Rohan | 2
+Wildermore | 1
+West Rohan | 1
+Western Gondor | 1
+Central Gondor | 1
+Eastern Gondor | 1
+Minas Tirith | 3
+Pelennor | 1
+Mordor | 3
+Gorgoroth | 1
+Dale | 1
+Erebor | 1
+Wells of Langflood | 1
+Elderslade | 1
+Gundabad | 1
+Vales of Anduin | 1
+Umbar | 1
+
+## mmo-0090 | easy | Name an MMO with "Online" in its title
+notes: MMOs (any genre) whose official name includes the word Online.
+EVE Online | 16
+The Elder Scrolls Online | ESO | 16
+Black Desert Online | 10
+The Lord of the Rings Online | LOTRO | 8
+Ragnarok Online | 6
+Star Trek Online | 6
+DC Universe Online | DCUO | 5
+Dungeons and Dragons Online | DDO | 3
+Phantasy Star Online | PSO | 5
+Phantasy Star Online 2 | PSO2 | 3
+Albion Online | 3
+Champions Online | 2
+Silkroad Online | 2
+Toontown Online | 2
+The Matrix Online | 2
+Anarchy Online | 2
+Ultima Online | 4
+Mortal Online | 1
+RF Online | 1
+Cabal Online | 1
+MU Online | 1
+Rohan Online | 1
+Atlantica Online | 1
+Pirates of the Caribbean Online | 1
+Dragon Ball Online | 1
+Wizardry Online | 1
+Bless Online | 1
+Darkfall Online | 1
+Monster Hunter Online | 1
+Final Fantasy XIV Online | 2
+Grand Theft Auto Online | GTA Online | 2
+Red Dead Online | 1
+
+## mmo-0091 | hard | Name a zone or city from Final Fantasy XI
+notes: Areas from the original game through Seekers of Adoulin.
+San d'Oria | Southern San d'Oria; Northern San d'Oria | 12
+Bastok | Bastok Markets; Bastok Mines | 12
+Windurst | Windurst Woods; Windurst Waters | 12
+Jeuno | Lower Jeuno; Upper Jeuno; Port Jeuno | 10
+Valkurm Dunes | 6
+Norg | 3
+Mhaura | 2
+Selbina | 3
+Kazham | 2
+Rabao | 1
+Tavnazian Safehold | 1
+Aht Urhgan Whitegate | Whitegate | 2
+Nashmau | 1
+Al Zahbi | 1
+Adoulin | Western Adoulin; Eastern Adoulin | 2
+West Ronfaure | Ronfaure; East Ronfaure | 3
+North Gustaberg | Gustaberg; South Gustaberg | 2
+West Sarutabaruta | Sarutabaruta; East Sarutabaruta | 2
+La Theine Plateau | 2
+Konschtat Highlands | 2
+Tahrongi Canyon | 2
+Buburimu Peninsula | 2
+Qufim Island | 3
+Batallia Downs | 1
+Rolanberry Fields | 1
+Sauromugue Champaign | 1
+Jugner Forest | 2
+Pashhow Marshlands | 1
+Meriphataud Mountains | 1
+Beaucedine Glacier | 1
+Xarcabard | 1
+Castle Oztroja | 1
+Davoi | 1
+Beadeaux | 1
+Palborough Mines | 1
+Gusgen Mines | 1
+Giddeus | 1
+Ranguemont Pass | 1
+King Ranperre's Tomb | 1
+Dangruf Wadi | 1
+Crawlers' Nest | 1
+Garlaige Citadel | 1
+The Eldieme Necropolis | 1
+Fei'Yin | 1
+Ifrit's Cauldron | 1
+Kuftal Tunnel | 1
+Yuhtunga Jungle | 1
+Yhoator Jungle | 1
+Sea Serpent Grotto | 1
+Den of Rancor | 1
+Ru'Aun Gardens | 1
+Ru'Lude Gardens | 1
+Dynamis | 1
+Limbus | 1
+Promyvion | 1
+Castle Zvahl | 1
+Delkfutt's Tower | 1
+
+## mmo-0092 | medium | Name a planet from Star Wars: The Old Republic
+notes: Planets and moons visitable in SWTOR up to Legacy of the Sith.
+Tython | 10
+Korriban | 10
+Coruscant | 10
+Dromund Kaas | 10
+Tatooine | 8
+Hoth | 7
+Ord Mantell | 5
+Hutta | 5
+Balmorra | 4
+Nar Shaddaa | 6
+Taris | 5
+Alderaan | 5
+Quesh | 2
+Belsavis | 3
+Voss | 3
+Corellia | 4
+Ilum | 3
+Makeb | 3
+Rishi | 2
+Yavin 4 | 2
+Ziost | 2
+Zakuul | 3
+Odessen | 2
+Iokath | 1
+Ossus | 2
+Onderon | 2
+Dantooine | 2
+Mek-Sha | 1
+Dxun | 1
+Manaan | 1
+Elom | 1
+Oricon | 1
+CZ-198 | 1
+Darvannis | 1
+Ruhnuk | 1
+
+## mmo-0093 | easy | Name a class resource from World of Warcraft
+notes: Class resources (power types) from any expansion, including removed ones.
+Mana | 20
+Rage | 16
+Energy | 14
+Focus | 6
+Runic Power | 8
+Runes | 4
+Combo Points | 6
+Holy Power | 5
+Soul Shards | 5
+Astral Power | Lunar Power | 3
+Maelstrom | 3
+Insanity | 3
+Chi | 4
+Fury | 3
+Pain | 1
+Essence | 2
+Arcane Charges | 2
+Demonic Fury | 1
+Burning Embers | 1
+Shadow Orbs | 1
+Eclipse | 1
+
+## mmo-0094 | medium | Name a region, town or city in Black Desert Online
+Velia | 14
+Heidel | 12
+Calpheon | 12
+Valencia | 8
+Altinova | 6
+Grána | 4
+Duvencrune | 3
+O'dyllita | 3
+Kamasylvia | 4
+Drieghan | 3
+Mediah | 5
+Serendia | 4
+Balenos | 4
+Port Epheria | Epheria | 2
+Olvia | 2
+Glish | 1
+Keplan | 1
+Trent | 1
+Tarif | 1
+Shakatu | 1
+Arehaza | 1
+Ancado Inner Harbor | Ancado | 1
+Old Wisdom Tree | 1
+Eilton | 1
+Florin | 1
+Behr | 1
+Iliya Island | Iliya | 1
+Lema Island | 1
+Sand Grain Bazaar | 1
+Land of the Morning Light | 2
+Margoria | 1
+Edania | 1
+Port Ratt | 1
+
+## mmo-0095 | hard | Name an item from an early RuneScape holiday event
+notes: Rares and holiday items from RuneScape holiday events of 2001–2007 (tradeable rares or reclaimable items).
+Red partyhat | Red phat | 12
+Blue partyhat | Blue phat | 8
+Green partyhat | 5
+Yellow partyhat | 5
+Purple partyhat | 5
+White partyhat | 6
+Santa hat | 12
+Christmas cracker | 8
+Green halloween mask | Green h'ween mask | 3
+Blue halloween mask | Blue h'ween mask | 3
+Red halloween mask | Red h'ween mask | 3
+Pumpkin | 4
+Easter egg | 4
+Disk of returning | 3
+Half full wine jug | 3
+Bunny ears | 3
+Scythe | 3
+Easter ring | 1
+Jack lantern mask | 1
+Yo-yo | 1
+Rubber chicken | 1
+Marionette | 1
+Partyhat | 4
+
+## mmo-0096 | medium | Name a demon a Warlock can summon in World of Warcraft
+notes: Warlock pets and summoned demons from any expansion.
+Imp | 16
+Voidwalker | 14
+Succubus | 12
+Felhunter | 10
+Felguard | 10
+Infernal | 6
+Doomguard | 6
+Incubus | 2
+Fel Imp | 1
+Voidlord | 1
+Shivarra | 1
+Wrathguard | 1
+Observer | 1
+Darkglare | 2
+Dreadstalker | Dreadstalkers | 2
+Demonic Tyrant | 2
+Vilefiend | 1
+Pit Lord | 1
+Wild Imp | 1
+Sayaad | 1
+Eye of Kilrogg | 1
+
+## mmo-0097 | medium | Name a weapon from New World
+notes: Weapon types available in New World (incl. Aeternum) as of 2025.
+Sword and Shield | Sword | 12
+Fire Staff | 10
+Life Staff | 10
+Musket | 8
+Bow | 8
+Great Axe | 8
+War Hammer | 8
+Hatchet | 6
+Spear | 6
+Rapier | 6
+Ice Gauntlet | 6
+Void Gauntlet | 5
+Blunderbuss | 4
+Greatsword | 4
+Flail | 3
+
+## mmo-0098 | hard | Name a beast tribe or allied society from Final Fantasy XIV
+notes: Tribes with daily quest lines, A Realm Reborn through Dawntrail.
+Amalj'aa | 8
+Sylphs | Sylph | 10
+Kobolds | Kobold | 8
+Sahagin | 8
+Ixal | 6
+Vanu Vanu | 5
+Vath | 3
+Moogles | Moogle | 8
+Kojin | 4
+Ananta | 3
+Namazu | 6
+Pixies | Pixie | 3
+Qitari | 2
+Dwarves | Dwarf | 2
+Arkasodara | 2
+Omicrons | Omicron | 1
+Loporrits | Loporrit | 3
+Pelupelu | 2
+Mamool Ja | 2
+Yok Huy | 1
+
+## mmo-0099 | medium | Name a world boss from Guild Wars 2
+Tequatl the Sunless | Tequatl | 16
+The Shatterer | 12
+Claw of Jormag | 8
+Admiral Taidha Covington | Taidha Covington | 5
+Megadestroyer | 4
+Inquest Golem Mark II | Golem Mark II | 4
+Fire Elemental | 4
+Shadow Behemoth | 4
+Svanir Shaman Chief | 4
+Great Jungle Wurm | Jungle Wurm | 4
+Karka Queen | 3
+Triple Trouble | Evolved Jungle Wurm | 4
+Modniir Ulgoth | Ulgoth | 2
+Ley-Line Anomaly | 2
+Drakkar | 2
+Chak Gerent | 2
+Vinewrath | 1
+Death-Branded Shatterer | 1
+Dragonstorm | 1
+
+## mmo-0100 | hard | Name a demon of the Burning Legion from Warcraft lore
+notes: Named demons (eredar, nathrezim, pit lords, etc.) serving the Legion that appear in WoW.
+Kil'jaeden | 16
+Archimonde | 16
+Sargeras | 12
+Mannoroth | 10
+Magtheridon | 6
+Azgalor | 3
+Kaz'rogal | 2
+Tichondrius | 4
+Mal'Ganis | 5
+Varimathras | 3
+Balnazzar | 3
+Detheroc | 2
+Anetheron | 2
+Lord Jaraxxus | Jaraxxus | 3
+Doom Lord Kazzak | Kazzak | 3
+Supremus | 2
+Mephistroth | 2
+Hakkar the Houndmaster | 1
+Mother Shahraz | 1
+Lady Sacrolash | Sacrolash | 1
+Grand Warlock Alythess | Alythess | 1
+Fel Lord Betrug | 1
+Brutallus | 2
+Highlord Kruul | Kruul | 1
+Xavius | 2

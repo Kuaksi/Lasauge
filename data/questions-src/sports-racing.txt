@@ -1,0 +1,2919 @@
+# Sports & racing (spr). Written in batches of 50.
+
+## spr-0001 | easy | Name an item you can use in a Mario Kart game
+notes: Any Mario Kart game up to and including Mario Kart World (2025); character-specific Double Dash items count
+Banana | Banana Peel | 18
+Green Shell | 14
+Red Shell | 12
+Spiny Shell | Blue Shell | 16
+Mushroom | 10
+Star | Super Star; Starman | 7
+Lightning | Lightning Bolt | 6
+Bullet Bill | 5
+Bob-omb | Bomb | 4
+Blooper | Squid | 3
+Golden Mushroom | Gold Mushroom | 3
+Triple Mushrooms | Triple Mushroom | 2
+Triple Bananas | 1
+Triple Green Shells | 1
+Triple Red Shells | 1
+Fake Item Box | Fake Item | 2
+Boo | 3
+Thunder Cloud | 1
+Feather | 2
+POW Block | 1
+Mega Mushroom | 2
+Fire Flower | 2
+Super Leaf | Tanooki Leaf | 1
+Piranha Plant | Potted Piranha Plant | 1
+Boomerang Flower | Boomerang | 1
+Super Horn | 2
+Lucky Seven | Lucky 7 | 1
+Crazy Eight | Crazy 8 | 1
+Coin | 2
+Giant Banana | 1
+Chain Chomp | 1
+Heart | 1
+Yoshi Egg | 1
+Birdo Egg | 1
+Bowser Shell | 1
+Fireballs | 1
+Ice Flower | 1
+Hammer | 1
+Coin Shell | 1
+
+## spr-0002 | medium | Name a car body you can drive in Rocket League
+notes: Any car body released in Rocket League (standard and licensed)
+Octane | 25
+Dominus | 12
+Fennec | 10
+Breakout | 7
+Merc | 5
+Batmobile | 6
+Backfire | 2
+Gizmo | 2
+Hotshot | 2
+Paladin | 2
+Road Hog | 2
+Venom | 2
+Takumi | 2
+X-Devil | 1
+Scarab | 2
+Zippy | 1
+Endo | 2
+Mantis | 1
+Animus GP | 1
+Twin Mill III | Twin Mill | 1
+Jager 619 | Jäger | 1
+Imperator DT5 | Imperator | 1
+Centio | 1
+Cyclone | 1
+Nimbus | 1
+Masamune | 1
+Marauder | 1
+Aftershock | 1
+Grog | 1
+Ripper | 1
+Esper | 1
+Sweet Tooth | 1
+DeLorean Time Machine | DeLorean | 2
+Ecto-1 | 1
+Nissan Skyline GT-R | Skyline | 1
+
+## spr-0003 | medium | Name a real pro skater playable in a Tony Hawk's Pro Skater game
+notes: Real skateboarders on any THPS roster, including the 2020 and 2025 remakes; fictional/guest characters excluded
+Tony Hawk | 25
+Bam Margera | 10
+Rodney Mullen | 6
+Bob Burnquist | 6
+Chad Muska | 5
+Kareem Campbell | 4
+Andrew Reynolds | 4
+Geoff Rowley | 4
+Elissa Steamer | 5
+Jamie Thomas | 4
+Bucky Lasek | 4
+Eric Koston | 4
+Rune Glifberg | 3
+Steve Caballero | 4
+Riley Hawk | 2
+Nyjah Huston | 3
+Leticia Bufoni | 2
+Lizzie Armanto | 2
+Leo Baker | 1
+Aori Nishimura | 1
+Shane O'Neill | 1
+Tyshawn Jones | 1
+
+## spr-0004 | hard | Name an athlete who appeared on the cover of a Madden NFL game
+notes: North American standard-edition covers through Madden NFL 26; John Madden himself counts
+John Madden | 18
+Tom Brady | 12
+Patrick Mahomes | 10
+Michael Vick | 6
+Ray Lewis | 4
+Brett Favre | 4
+Drew Brees | 4
+Calvin Johnson | Megatron | 4
+Rob Gronkowski | Gronk | 4
+Odell Beckham Jr. | Odell Beckham; OBJ | 4
+Lamar Jackson | 5
+Josh Allen | 4
+Eddie George | 2
+Daunte Culpepper | 2
+Marshall Faulk | 2
+Donovan McNabb | 2
+Shaun Alexander | 2
+Vince Young | 2
+Larry Fitzgerald | 2
+Troy Polamalu | 2
+Peyton Hillis | 3
+Adrian Peterson | 2
+Barry Sanders | 2
+Richard Sherman | 2
+Antonio Brown | 2
+Christian McCaffrey | 3
+Saquon Barkley | 3
+
+## spr-0005 | easy | Name a sport in Wii Sports, Wii Sports Resort or Switch Sports
+notes: Any sport from Wii Sports (2006), Wii Sports Resort (2009) or Nintendo Switch Sports (2022)
+Bowling | 22
+Tennis | 20
+Baseball | 10
+Boxing | 10
+Golf | 10
+Swordplay | Sword Fighting | 5
+Table Tennis | Ping Pong | 4
+Archery | 4
+Wakeboarding | 2
+Frisbee | Frisbee Dog | 2
+Basketball | 3
+Power Cruising | Jet Ski | 1
+Canoeing | 1
+Cycling | 1
+Air Sports | Skydiving | 2
+Volleyball | 2
+Badminton | 2
+Soccer | Football | 2
+Chambara | 1
+
+## spr-0006 | medium | Name a series published under the EA Sports label
+notes: Includes the EA Sports BIG sub-label; FIFA and EA Sports FC count as one answer
+FIFA | EA Sports FC; EA FC; FC 24; FC 25 | 25
+Madden NFL | Madden | 20
+NHL | 8
+NBA Live | 7
+UFC | EA Sports UFC | 5
+PGA Tour | Tiger Woods PGA Tour; Tiger Woods | 5
+NCAA Football | College Football | 5
+SSX | 5
+Fight Night | 4
+FIFA Street | 3
+NBA Street | 3
+NFL Street | 2
+F1 | EA Sports F1; Formula 1 | 3
+WRC | EA Sports WRC | 1
+NASCAR | NASCAR Thunder | 2
+MVP Baseball | 2
+Triple Play | Triple Play Baseball | 1
+Knockout Kings | 1
+Grand Slam Tennis | 1
+NCAA March Madness | March Madness | 1
+EA Sports Active | 1
+Rugby | EA Sports Rugby | 1
+Cricket | Cricket 07 | 1
+Def Jam | Def Jam Vendetta | 1
+
+## spr-0007 | medium | Name a level from Tony Hawk's Pro Skater 1 or 2
+notes: Levels from the original THPS (1999) and THPS2 (2000), also in the 2020 remake
+Warehouse | 20
+School | School 1 | 8
+School II | 6
+Mall | 7
+Downtown | 5
+Downhill Jam | 4
+Burnside | 3
+Streets | San Francisco | 3
+Roswell | 3
+Chicago | Skate Park Chicago | 3
+Hangar | 8
+Marseille | 3
+New York City | NY City; New York | 4
+Venice Beach | Venice | 5
+Skatestreet | Ventura | 2
+Philadelphia | Philly | 3
+Bullring | 2
+Skate Heaven | 2
+Chopper Drop | Hawaii | 1
+
+## spr-0008 | easy | Name a game in the Need for Speed series
+notes: Mainline and spin-off titles through Need for Speed Unbound (2022); same-name reboots count once
+Need for Speed: Most Wanted | Most Wanted; NFS Most Wanted; NFSMW | 25
+Need for Speed: Underground 2 | Underground 2; NFSU2 | 15
+Need for Speed: Underground | Underground; NFSU | 12
+Need for Speed: Carbon | Carbon | 8
+Need for Speed: Hot Pursuit | Hot Pursuit | 6
+Need for Speed: Heat | Heat | 4
+Need for Speed: Payback | Payback | 4
+Need for Speed: Unbound | Unbound | 4
+Need for Speed: Rivals | Rivals | 3
+Need for Speed: ProStreet | ProStreet | 3
+Need for Speed: Undercover | Undercover | 2
+Need for Speed: The Run | The Run | 2
+Need for Speed: Shift | Shift | 2
+Shift 2: Unleashed | Shift 2 | 1
+Need for Speed | NFS 2015 | 3
+Need for Speed II | NFS 2 | 2
+Need for Speed III: Hot Pursuit | NFS 3 | 2
+Need for Speed: High Stakes | High Stakes | 1
+Need for Speed: Porsche Unleashed | Porsche Unleashed | 1
+Need for Speed: Hot Pursuit 2 | Hot Pursuit 2 | 2
+Need for Speed: Nitro | 1
+Need for Speed: World | 1
+Need for Speed: No Limits | No Limits | 1
+
+## spr-0009 | medium | Name a Japanese car model you can drive in Gran Turismo
+notes: Any Gran Turismo game; model names, not manufacturers
+Nissan Skyline GT-R | Skyline; GT-R R34; R34 | 22
+Toyota Supra | Supra | 15
+Mazda RX-7 | RX-7 | 8
+Honda NSX | NSX | 6
+Mitsubishi Lancer Evolution | Lancer Evo; Evo | 6
+Subaru Impreza WRX STI | Impreza; WRX STI; WRX | 6
+Toyota AE86 | AE86; Sprinter Trueno; Corolla Levin | 6
+Nissan Silvia | Silvia; S15 | 4
+Mazda MX-5 | Miata; MX-5; Roadster | 4
+Nissan GT-R | R35 | 4
+Nissan 350Z | 350Z | 3
+Honda S2000 | S2000 | 3
+Honda Civic Type R | Civic | 3
+Mazda RX-8 | RX-8 | 2
+Toyota GT86 | GT86; 86 | 2
+Subaru BRZ | BRZ | 1
+Lexus LFA | LFA | 2
+Toyota MR2 | MR2 | 1
+Toyota Celica | Celica | 1
+Honda Integra Type R | Integra | 1
+Nissan Fairlady Z | Fairlady | 1
+Mitsubishi GTO | 3000GT | 1
+Nissan 180SX | 180SX | 1
+Mazda 787B | 787B | 1
+Toyota GR Yaris | GR Yaris; Yaris | 1
+Mazda RX-Vision GT3 | RX-Vision | 1
+
+## spr-0010 | hard | Name a footballer who appeared on a FIFA or EA Sports FC cover
+notes: Global or UK cover athletes of EA's FIFA series and EA Sports FC through FC 25
+Lionel Messi | Messi | 20
+Cristiano Ronaldo | Ronaldo; CR7 | 12
+Kylian Mbappe | Mbappe | 12
+Wayne Rooney | Rooney | 8
+Erling Haaland | Haaland | 6
+Jude Bellingham | Bellingham | 5
+Ronaldinho | 5
+Kaka | 3
+Neymar | 3
+Eden Hazard | Hazard | 3
+Marco Reus | Reus | 2
+Kevin De Bruyne | De Bruyne; KDB | 2
+Paulo Dybala | Dybala | 1
+Virgil van Dijk | Van Dijk | 1
+Zinedine Zidane | Zidane | 2
+Theo Walcott | Walcott | 1
+Frank Lampard | Lampard | 1
+Jack Wilshere | Wilshere | 1
+Thierry Henry | Henry | 2
+Alessandro Del Piero | Del Piero | 1
+Ryan Giggs | Giggs | 1
+Roberto Carlos | 1
+Edgar Davids | Davids | 1
+Andriy Shevchenko | Shevchenko | 1
+Patrick Vieira | Vieira | 1
+David Beckham | Beckham | 2
+Dennis Bergkamp | Bergkamp | 1
+Alex Morgan | 1
+Sam Kerr | 1
+Christine Sinclair | 1
+Steph Catley | 1
+
+## spr-0011 | easy | Name a playable driver in any Mario Kart game
+notes: Any Mario Kart game through Mario Kart World; Miis and guest characters count
+Mario | 15
+Luigi | 10
+Yoshi | 10
+Bowser | 9
+Peach | Princess Peach | 8
+Toad | 7
+Donkey Kong | DK | 7
+Wario | 5
+Waluigi | 5
+Daisy | Princess Daisy | 3
+Koopa Troopa | Koopa | 3
+Toadette | 2
+Rosalina | 3
+Bowser Jr. | 2
+Diddy Kong | 2
+Shy Guy | 2
+Baby Mario | 2
+Baby Luigi | 1
+Baby Peach | 1
+Baby Daisy | 1
+Baby Rosalina | 1
+Metal Mario | 1
+Pink Gold Peach | 1
+Lakitu | 1
+Dry Bones | 1
+Dry Bowser | 1
+King Boo | 2
+Birdo | 1
+Funky Kong | 1
+Petey Piranha | 1
+Larry | Larry Koopa | 1
+Lemmy | Lemmy Koopa | 1
+Wendy | Wendy O. Koopa | 1
+Iggy | Iggy Koopa | 1
+Roy | Roy Koopa | 1
+Morton | Morton Koopa Jr. | 1
+Ludwig | Ludwig von Koopa | 1
+Link | 2
+Inkling | 1
+Villager | 1
+Isabelle | 1
+Mii | 1
+Tanooki Mario | 1
+Cat Peach | 1
+Wiggler | 1
+Honey Queen | 1
+
+## spr-0012 | medium | Name a standard arena in Rocket League
+notes: Any arena (and its variants) used for Soccar or other standard modes
+DFH Stadium | DFH | 15
+Mannfield | 12
+Champions Field | 10
+Urban Central | 8
+Beckwith Park | 7
+Utopia Coliseum | Utopia | 6
+Wasteland | 6
+Neo Tokyo | 5
+AquaDome | 5
+Starbase ARC | Starbase | 4
+Farmstead | 4
+Salty Shores | 4
+Forbidden Temple | 3
+Rivals Arena | 2
+Neon Fields | 2
+Deadeye Canyon | 2
+Sovereign Heights | 2
+Estadio Vida | 2
+Throwback Stadium | 2
+Dunk House | 1
+Core 707 | 1
+
+## spr-0013 | hard | Name a track added by the Mario Kart 8 Deluxe Booster Course Pass
+notes: All 48 tracks of Waves 1–6; the Wii and 3DS Rainbow Road remakes are left out to avoid confusion with base-game tracks
+Coconut Mall | 15
+Paris Promenade | 8
+Tokyo Blur | 6
+Ninja Hideaway | 6
+Toad Circuit | 4
+Choco Mountain | 4
+Shroom Ridge | 3
+Sky Garden | 3
+New York Minute | 5
+Mario Circuit 3 | 2
+Kalimari Desert | 3
+Waluigi Pinball | 5
+Sydney Sprint | 3
+Snow Land | 2
+Mushroom Gorge | 4
+Sky-High Sundae | 3
+London Loop | 3
+Boo Lake | 2
+Rock Rock Mountain | Alpine Pass | 2
+Maple Treeway | 5
+Berlin Byways | 2
+Peach Gardens | 2
+Merry Mountain | 2
+Amsterdam Drift | 2
+Riverside Park | 2
+DK Summit | DK Snowboard Cross | 3
+Yoshi's Island | 3
+Bangkok Rush | 2
+Waluigi Stadium | 3
+Singapore Speedway | 2
+Athens Dash | 2
+Daisy Cruiser | 3
+Moonview Highway | 3
+Squeaky Clean Sprint | 3
+Los Angeles Laps | 2
+Sunset Wilds | 1
+Koopa Cape | 3
+Vancouver Velocity | 2
+Rome Avanti | 2
+DK Mountain | 3
+Daisy Circuit | 2
+Piranha Plant Cove | 2
+Madrid Drive | 2
+Rosalina's Ice World | 2
+Bowser Castle 3 | 1
+
+## spr-0014 | hard | Name a basketball player who appeared on an NBA 2K cover
+notes: Standard, special and legend edition covers from NBA 2K (1999) through NBA 2K25
+Kobe Bryant | Kobe | 18
+LeBron James | LeBron | 14
+Michael Jordan | Jordan; MJ | 12
+Stephen Curry | Steph Curry; Curry | 6
+Kevin Durant | KD | 6
+Allen Iverson | Iverson | 6
+Shaquille O'Neal | Shaq | 5
+Giannis Antetokounmpo | Giannis | 4
+Luka Doncic | Luka | 4
+Anthony Davis | 3
+Kyrie Irving | Kyrie | 3
+Zion Williamson | Zion | 3
+Damian Lillard | Dame | 2
+Devin Booker | Booker | 2
+Jayson Tatum | Tatum | 2
+Kevin Garnett | KG | 2
+Chris Paul | CP3 | 2
+Derrick Rose | 2
+Blake Griffin | 2
+James Harden | Harden | 2
+Paul George | 2
+Dwyane Wade | 2
+Magic Johnson | Magic | 2
+Larry Bird | 2
+Ben Wallace | 1
+Kareem Abdul-Jabbar | Kareem | 1
+Dirk Nowitzki | Dirk | 1
+Candace Parker | 1
+Diana Taurasi | 1
+A'ja Wilson | 1
+Vince Carter | 1
+
+## spr-0015 | easy | Name a racing video game series
+notes: Any franchise where racing is the core gameplay; kart, sim, arcade and futuristic racers all count
+Mario Kart | 22
+Gran Turismo | 14
+Forza | Forza Motorsport; Forza Horizon | 13
+Need for Speed | NFS | 13
+Burnout | 4
+Crash Team Racing | CTR | 3
+Ridge Racer | 2
+F-Zero | 3
+Wipeout | 2
+Dirt | Colin McRae Rally | 2
+F1 | Formula 1 | 3
+Project Gotham Racing | PGR | 2
+Midnight Club | 2
+Grid | 1
+Trackmania | 2
+Diddy Kong Racing | 1
+Sonic Racing | Sonic & All-Stars Racing | 1
+OutRun | 1
+Daytona USA | 1
+Cruis'n | Cruis'n USA | 1
+Hot Wheels | Hot Wheels Unleashed | 1
+MotorStorm | 1
+Split/Second | 1
+Pole Position | 1
+San Francisco Rush | Rush | 1
+Initial D Arcade Stage | Initial D | 1
+Test Drive | 1
+The Crew | 1
+Assetto Corsa | 1
+iRacing | 1
+Project CARS | 1
+NASCAR | 1
+MotoGP | 1
+Excitebike | 1
+Road Rash | 1
+Blur | 1
+FlatOut | 1
+Wreckfest | 1
+Sega Rally | 1
+WRC | 1
+Wave Race | 1
+Rad Racer | 1
+
+## spr-0016 | medium | Name a real or fictional circuit found in a Gran Turismo game
+notes: Any Gran Turismo game; layouts of the same venue count once
+Nurburgring | Nordschleife; Green Hell | 18
+Trial Mountain | 8
+Deep Forest Raceway | Deep Forest | 8
+Laguna Seca | WeatherTech Raceway Laguna Seca | 6
+Suzuka | Suzuka Circuit | 6
+Spa-Francorchamps | Spa | 5
+Le Mans | Circuit de la Sarthe | 5
+High Speed Ring | 5
+Tokyo Expressway | 4
+Special Stage Route 5 | SSR5 | 3
+Grand Valley | Grand Valley Speedway | 4
+Autumn Ring | 3
+Fuji Speedway | Fuji | 3
+Monza | 3
+Mount Panorama | Bathurst | 3
+Brands Hatch | 2
+Tsukuba | Tsukuba Circuit | 2
+Interlagos | 2
+Daytona | Daytona International Speedway | 2
+Red Bull Ring | 1
+Watkins Glen | 1
+Road Atlanta | 1
+Willow Springs | 1
+Autopolis | 1
+Barcelona-Catalunya | Catalunya | 1
+Goodwood | 1
+Dragon Trail | 1
+Kyoto Driving Park | 1
+Sardegna | 1
+Lake Maggiore | 1
+Alsace | 1
+Apricot Hill | 1
+Midfield Raceway | Midfield | 1
+Clubman Stage Route 5 | 1
+Blue Moon Bay Speedway | Blue Moon Bay | 1
+Northern Isle Speedway | 1
+Broad Bean Raceway | 1
+Colorado Springs | 1
+Eiger Nordwand | 1
+Cote d'Azur | 1
+Special Stage Route X | SSRX | 1
+
+## spr-0017 | medium | Name a game in the Tony Hawk's video game series
+notes: Any Tony Hawk-branded skating game through Tony Hawk's Pro Skater 3 + 4 (2025)
+Tony Hawk's Pro Skater | THPS | 18
+Tony Hawk's Pro Skater 2 | THPS 2 | 15
+Tony Hawk's Pro Skater 3 | THPS 3 | 10
+Tony Hawk's Pro Skater 4 | THPS 4 | 7
+Tony Hawk's Underground | THUG | 10
+Tony Hawk's Underground 2 | THUG 2 | 6
+Tony Hawk's American Wasteland | American Wasteland; THAW | 5
+Tony Hawk's Project 8 | Project 8 | 4
+Tony Hawk's Proving Ground | Proving Ground | 3
+Tony Hawk's Pro Skater 1 + 2 | THPS 1+2; Pro Skater 1 + 2 | 6
+Tony Hawk's Pro Skater 3 + 4 | THPS 3+4; Pro Skater 3 + 4 | 3
+Tony Hawk's Pro Skater HD | THPS HD | 2
+Tony Hawk's Pro Skater 5 | THPS 5 | 2
+Tony Hawk: Ride | Ride | 2
+Tony Hawk: Shred | Shred | 1
+Tony Hawk's Downhill Jam | Downhill Jam | 1
+Tony Hawk's American Sk8land | American Sk8land | 1
+Tony Hawk's Motion | 1
+Tony Hawk's Pro Skater 2x | THPS 2x | 1
+
+## spr-0018 | easy | Name a track from the base game of Mario Kart 8 Deluxe
+notes: The 48 original tracks (no Booster Course Pass); repeated names like Rainbow Road count once
+Rainbow Road | 20
+Mario Kart Stadium | 8
+Bowser's Castle | 7
+Mount Wario | 6
+Moo Moo Meadows | 5
+Toad Harbor | 5
+Mario Circuit | 5
+Sweet Sweet Canyon | 4
+Water Park | 3
+Thwomp Ruins | 3
+Twisted Mansion | 3
+Shy Guy Falls | 3
+Sunshine Airport | 3
+Dolphin Shoals | 4
+Electrodrome | 3
+Cloudtop Cruise | 3
+Bone-Dry Dunes | 2
+Cheep Cheep Beach | 2
+Toad's Turnpike | 2
+Dry Dry Desert | 2
+Donut Plains 3 | 2
+Royal Raceway | 2
+DK Jungle | 2
+Wario Stadium | 2
+Sherbet Land | 2
+Music Park | 2
+Yoshi Valley | 2
+Tick-Tock Clock | 2
+Piranha Plant Slide | 1
+Grumble Volcano | 2
+Yoshi Circuit | 2
+Excitebike Arena | 2
+Dragon Driftway | 2
+Mute City | 2
+Wario's Gold Mine | 2
+Ice Ice Outpost | 2
+Hyrule Circuit | 3
+Baby Park | 4
+Cheese Land | 1
+Wild Woods | 1
+Animal Crossing | 2
+Neo Bowser City | 2
+Ribbon Road | 1
+Super Bell Subway | 1
+Big Blue | 2
+
+## spr-0019 | medium | Name a game mode in FIFA or EA Sports FC
+notes: Any mode or major sub-mode in EA's FIFA series or EA Sports FC through FC 25
+Ultimate Team | FUT | 25
+Career Mode | Career; Manager Career; Manager Mode | 20
+Kick-Off | Quick Match | 10
+Pro Clubs | Clubs | 8
+Volta Football | Volta | 6
+Seasons | Online Seasons | 5
+Squad Battles | 4
+Division Rivals | Rivals | 4
+FUT Champions | Weekend League | 4
+FUT Draft | Draft | 4
+The Journey | 4
+Be a Pro | Player Career | 3
+Skill Games | 2
+Tournaments | Tournament Mode | 2
+Co-op Seasons | 1
+Rush | 1
+Online Friendlies | 1
+FUT Moments | Moments | 1
+House Rules | 1
+Practice Arena | 1
+
+## spr-0020 | hard | Name a band or artist on the original THPS or THPS2 soundtrack
+notes: Original 1999 Tony Hawk's Pro Skater and 2000 THPS2 releases only (not remake additions)
+Goldfinger | 20
+Rage Against the Machine | RATM | 12
+Primus | 8
+Dead Kennedys | 6
+Papa Roach | 5
+Anthrax | 5
+Public Enemy | 4
+Suicidal Tendencies | 4
+Bad Religion | 4
+Powerman 5000 | 4
+The Vandals | 3
+Millencolin | 3
+Lagwagon | 2
+Naughty by Nature | 3
+Fu Manchu | 2
+The Ernies | 1
+Even Rude | 1
+Speedealer | 1
+Styles of Beyond | 1
+Consumed | 1
+Unsane | 1
+
+## spr-0021 | easy | Name a Mario sports game (not Mario Kart)
+notes: Mario-branded tennis, golf, soccer, baseball, basketball, Olympic and multi-sport games
+Mario Tennis | 18
+Mario Golf | 15
+Mario Strikers | Super Mario Strikers | 10
+Mario & Sonic at the Olympic Games | Mario and Sonic | 12
+Mario Tennis Aces | 7
+Mario Power Tennis | 5
+Mario Superstar Baseball | 5
+Mario Super Sluggers | 4
+Mario Hoops 3-on-3 | Mario Hoops | 3
+Mario Strikers Charged | 4
+Mario Strikers: Battle League | Battle League | 4
+Mario Golf: Super Rush | Super Rush | 4
+Mario Golf: Toadstool Tour | Toadstool Tour | 3
+Mario Golf: Advance Tour | Advance Tour | 1
+Mario Golf: World Tour | World Tour | 1
+Mario Tennis Open | 1
+Mario Tennis: Ultra Smash | Ultra Smash | 1
+Mario Tennis: Power Tour | Power Tour | 1
+Mario Sports Mix | 2
+Mario Sports Superstars | 1
+NES Open Tournament Golf | 1
+Mario's Tennis | 1
+
+## spr-0022 | medium | Name a skateboarding trick you can pull in a Tony Hawk game
+notes: Real skate tricks (flips, grabs, grinds, slides, manuals, specials) found in THPS games
+Kickflip | 18
+Ollie | 12
+900 | 900 Spin | 10
+Heelflip | 6
+McTwist | 4
+Christ Air | 3
+50-50 | Fifty-Fifty | 5
+5-0 | Five-O | 2
+Nosegrind | 3
+Crooked Grind | Crooked | 2
+Smith Grind | Smith | 2
+Feeble Grind | Feeble | 2
+Boardslide | 3
+Lipslide | 2
+Tailslide | 2
+Noseslide | 2
+Manual | 4
+Nose Manual | 2
+Pop Shove-It | Shove-It | 3
+Impossible | 2
+Hardflip | 2
+Varial Kickflip | Varial Flip | 2
+360 Flip | Tre Flip | 3
+Melon | Melon Grab | 2
+Indy | Indy Grab | 3
+Method | Method Air | 2
+Benihana | 2
+Japan Air | Japan | 1
+Madonna | 2
+Airwalk | 2
+Stalefish | 1
+Rocket Air | 1
+Darkslide | 1
+Casper | 1
+Primo | 1
+Hospital Flip | 1
+Kickflip McTwist | 1
+Handplant | 1
+
+## spr-0023 | hard | Name a kart racing game that is not part of the Mario Kart series
+notes: Kart-style or mascot kart racers only; full-size car or sim racers don't count
+Crash Team Racing | CTR; Crash Team Racing Nitro-Fueled | 20
+Diddy Kong Racing | DKR | 12
+Sonic & All-Stars Racing Transformed | Sonic Racing Transformed | 7
+Team Sonic Racing | 5
+Sonic Racing: CrossWorlds | CrossWorlds | 3
+Sonic & Sega All-Stars Racing | 3
+Crash Nitro Kart | 4
+Crash Tag Team Racing | 2
+Nickelodeon Kart Racers | 2
+Chocobo GP | 2
+Chocobo Racing | 2
+KartRider: Drift | KartRider | 2
+Garfield Kart | 2
+LittleBigPlanet Karting | 2
+ModNation Racers | 3
+Jak X: Combat Racing | Jak X | 2
+Disney Speedstorm | 2
+Konami Krazy Racers | 1
+Mega Man Battle & Chase | 1
+Bomberman Kart | 1
+Pac-Man World Rally | 1
+Muppet RaceMania | 1
+Hello Kitty Kruisers | 1
+Sonic Drift | 1
+Beach Buggy Racing | 1
+Kirby Air Ride | 2
+Banjo-Pilot | 1
+South Park Rally | 1
+
+## spr-0024 | hard | Name a boxing video game
+notes: Games where boxing is the core sport; multi-sport packs (e.g. Wii Sports) don't count
+Fight Night | Fight Night Round 3; Fight Night Champion; Fight Night Round 2 | 20
+Punch-Out!! | 15
+Mike Tyson's Punch-Out!! | 12
+Super Punch-Out!! | 5
+Knockout Kings | 7
+Ready 2 Rumble Boxing | Ready 2 Rumble | 7
+Undisputed | 4
+Creed: Rise to Glory | Creed | 3
+The Thrill of the Fight | 3
+Rocky | 2
+Rocky Legends | 1
+Facebreaker | 2
+Don King Presents: Prizefighter | Prizefighter | 1
+Evander Holyfield's Real Deal Boxing | Real Deal Boxing | 1
+George Foreman's KO Boxing | 1
+Victorious Boxers | Hajime no Ippo | 1
+Black & Bruised | 1
+Boxing | Activision Boxing | 1
+
+## spr-0025 | easy | Name a Premier League club playable in EA Sports FC 24
+notes: The 20 clubs of the 2023–24 Premier League season
+Manchester United | Man United; Man Utd | 15
+Manchester City | Man City | 12
+Liverpool | 12
+Arsenal | 12
+Chelsea | 10
+Tottenham Hotspur | Tottenham; Spurs | 7
+Newcastle United | Newcastle | 5
+Aston Villa | Villa | 4
+West Ham United | West Ham | 4
+Everton | 3
+Brighton | Brighton & Hove Albion | 3
+Wolverhampton Wanderers | Wolves | 2
+Crystal Palace | Palace | 2
+Fulham | 2
+Brentford | 2
+Nottingham Forest | Forest | 1
+Bournemouth | AFC Bournemouth | 1
+Burnley | 1
+Luton Town | Luton | 1
+Sheffield United | Sheffield Utd | 1
+
+## spr-0026 | medium | Name a race or battle course from Mario Kart 64
+notes: The 16 race courses and 4 battle courses of Mario Kart 64
+Rainbow Road | 18
+Bowser's Castle | 8
+Luigi Raceway | 7
+Moo Moo Farm | 6
+Koopa Troopa Beach | 6
+Kalimari Desert | 5
+Toad's Turnpike | 5
+Frappe Snowland | 4
+Choco Mountain | 4
+Mario Raceway | 5
+Wario Stadium | 5
+Sherbet Land | 3
+Royal Raceway | 4
+D.K.'s Jungle Parkway | DK Jungle Parkway | 4
+Yoshi Valley | 4
+Banshee Boardwalk | 4
+Block Fort | 2
+Double Deck | 1
+Skyscraper | 1
+Big Donut | 1
+
+## spr-0027 | medium | Name an opponent boxer from a Punch-Out!! game
+notes: Opponents from NES Punch-Out!!, Super Punch-Out!!, Punch-Out!! (Wii) or the arcade games
+Glass Joe | 18
+King Hippo | 12
+Mike Tyson | 10
+Mr. Dream | 5
+Bald Bull | 8
+Piston Honda | Piston Hondo | 6
+Von Kaiser | 6
+Soda Popinski | 6
+Don Flamenco | 6
+Great Tiger | 5
+Mr. Sandman | 5
+Super Macho Man | 5
+Disco Kid | 3
+Aran Ryan | 3
+Bear Hugger | 3
+Gabby Jay | 2
+Dragon Chan | 2
+Masked Muscle | 2
+Heike Kagero | 1
+Mad Clown | 1
+Narcis Prince | 1
+Hoy Quarlow | 1
+Rick Bruiser | 1
+Nick Bruiser | 1
+Piston Hurricane | 1
+Bob Charlie | 1
+Donkey Kong | 1
+
+## spr-0028 | easy | Name a soccer video game or series other than FIFA or EA Sports FC
+notes: Football/soccer games of any kind, including management sims
+Pro Evolution Soccer | PES; Winning Eleven; eFootball | 25
+Football Manager | FM | 12
+Mario Strikers | Super Mario Strikers | 10
+Rocket League | 4
+Inazuma Eleven | 4
+Captain Tsubasa | 3
+Sensible Soccer | Sensible World of Soccer | 3
+Championship Manager | 3
+International Superstar Soccer | ISS | 3
+Kick Off | 2
+Virtua Striker | 2
+Red Card | RedCard 20-03 | 1
+Nintendo World Cup | 1
+Tecmo World Cup | 1
+Super Sidekicks | 1
+Soccer | NES Soccer | 1
+Libero Grande | 1
+This Is Football | 1
+UFL | 1
+Sociable Soccer | 1
+Total Club Manager | 1
+Mario Strikers Charged | 1
+Sega Soccer Slam | 1
+
+## spr-0029 | medium | Name a game mode in Rocket League (permanent or limited-time)
+notes: Playlists and modes that have appeared in Rocket League, including extra and limited-time modes
+Standard | 3v3; Soccar | 12
+Doubles | 2v2 | 10
+Duel | 1v1 | 10
+Chaos | 4v4 | 5
+Hoops | 10
+Snow Day | Hockey | 8
+Rumble | 10
+Dropshot | 7
+Heatseeker | 5
+Gridiron | 3
+Knockout | Knockout Bash | 3
+Spike Rush | 3
+Beach Ball | 2
+Boomer Ball | 2
+Speed Demon | 1
+Super Cube | 1
+Spooky Cube | 1
+Tactical Rumble | 1
+Free Play | 2
+Training | Custom Training | 2
+Tournaments | 2
+Season | Season Mode | 1
+
+## spr-0030 | hard | Name a kid character from the Backyard Sports games
+notes: Original Humongous Entertainment kids from Backyard Baseball, Football, Soccer, Basketball, Hockey and Skateboarding
+Pablo Sanchez | Pablo | 25
+Pete Wheeler | 8
+Achmed Khan | 6
+Amir Khan | 4
+Ashley Webber | 4
+Sidney Webber | 3
+Dante Robinson | 4
+Dmitri Petrovich | 4
+Ernie Steele | 3
+Gretchen Hasselhoff | 4
+Jocinda Smith | 2
+Jorge Garcia | 2
+Kenny Kawaguchi | 3
+Vicki Kawaguchi | 2
+Kimmy Eckman | 2
+Luanne Lui | 2
+Maria Luna | 2
+Marky Dubois | 2
+Mikey Thomas | 2
+Reese Worthington | 2
+Ricky Johnson | 2
+Stephanie Morgan | 2
+Tony Delvecchio | 2
+Annie Frazier | 2
+
+## spr-0031 | easy | Name an NFL team playable in Madden NFL 25
+notes: The 32 NFL franchises of the 2024 season; nickname or city + nickname accepted
+Dallas Cowboys | Cowboys | 12
+Kansas City Chiefs | Chiefs | 10
+New England Patriots | Patriots | 7
+Green Bay Packers | Packers | 7
+Pittsburgh Steelers | Steelers | 6
+San Francisco 49ers | 49ers; Niners | 6
+Philadelphia Eagles | Eagles | 6
+Baltimore Ravens | Ravens | 5
+Buffalo Bills | Bills | 4
+Chicago Bears | Bears | 4
+New York Giants | Giants | 3
+New York Jets | Jets | 3
+Seattle Seahawks | Seahawks | 3
+Miami Dolphins | Dolphins | 3
+Detroit Lions | Lions | 3
+Las Vegas Raiders | Raiders | 3
+Denver Broncos | Broncos | 2
+Cincinnati Bengals | Bengals | 2
+Cleveland Browns | Browns | 2
+Minnesota Vikings | Vikings | 2
+New Orleans Saints | Saints | 2
+Los Angeles Rams | Rams | 2
+Los Angeles Chargers | Chargers | 1
+Tampa Bay Buccaneers | Buccaneers; Bucs | 2
+Atlanta Falcons | Falcons | 1
+Carolina Panthers | Panthers | 1
+Houston Texans | Texans | 1
+Indianapolis Colts | Colts | 1
+Jacksonville Jaguars | Jaguars | 1
+Tennessee Titans | Titans | 1
+Arizona Cardinals | Cardinals | 1
+Washington Commanders | Commanders | 1
+
+## spr-0032 | medium | Name a golf video game or series
+notes: Games where golf (including mini golf) is the main sport; multi-sport packs don't count
+Mario Golf | 20
+Tiger Woods PGA Tour | Tiger Woods | 15
+PGA Tour 2K | PGA 2K | 8
+Everybody's Golf | Hot Shots Golf | 8
+EA Sports PGA Tour | 3
+Rory McIlroy PGA Tour | 2
+Golf Story | 4
+Golf With Your Friends | 4
+What the Golf? | 3
+Links | Links 386 | 2
+Golf | NES Golf | 3
+The Golf Club | 2
+Kirby's Dream Course | 2
+Neo Turf Masters | Big Tournament Golf | 1
+Pangya | 2
+Outlaw Golf | 2
+Golden Tee | Golden Tee Golf | 2
+Swingerz Golf | Ace Golf | 1
+John Daly's ProStroke Golf | 1
+Powerstar Golf | 1
+Golf Clash | 2
+Cursed to Golf | 1
+Leaderboard | 1
+Super Stickman Golf | 1
+Walkabout Mini Golf | 1
+
+## spr-0033 | medium | Name a pro wrestling video game or series
+notes: Licensed or original wrestling games; WWE 2K and SmackDown vs. Raw entries count as their series
+WWE 2K | WWE 2K24; WWE 2K23; WWE 2K25 | 20
+WWF No Mercy | No Mercy | 12
+WWE SmackDown vs. Raw | SmackDown vs Raw; SvR | 12
+WWF SmackDown! | SmackDown | 6
+WWF WrestleMania 2000 | WrestleMania 2000 | 5
+Fire Pro Wrestling | Fire Pro | 5
+Def Jam Vendetta | 3
+Def Jam: Fight for NY | Fight for NY | 4
+WCW vs. nWo: World Tour | World Tour | 2
+WCW/nWo Revenge | Revenge | 3
+SmackDown! Here Comes the Pain | Here Comes the Pain; HCTP | 4
+Legends of Wrestling | 2
+Showdown: Legends of Wrestling | 1
+WWF WrestleMania: The Arcade Game | 1
+WWF Royal Rumble | Royal Rumble | 1
+WWF Attitude | Attitude | 2
+WWF War Zone | War Zone | 1
+Saturday Night Slam Masters | Slam Masters | 1
+Pro Wrestling | 1
+Tecmo World Wrestling | 1
+WWE All Stars | 2
+WWE Day of Reckoning | Day of Reckoning | 2
+AEW Fight Forever | Fight Forever | 3
+Rumble Roses | 1
+WWE Battlegrounds | 1
+WWF WrestleFest | WrestleFest | 1
+Virtual Pro Wrestling | 1
+King of Colosseum | 1
+
+## spr-0034 | hard | Name a playable rider from the SSX series
+notes: Riders from SSX (2000), SSX Tricky, SSX 3, SSX On Tour or SSX (2012)
+Mac Fraser | Mac; Mackenzie Fraser | 15
+Elise Riggs | Elise | 12
+Kaori Nishidake | Kaori | 10
+Moby Jones | Moby | 10
+Psymon Stark | Psymon | 8
+Zoe Payne | Zoe | 6
+JP Arsenault | JP | 5
+Eddie Wachowski | Eddie | 6
+Hiro Sakai | Hiro | 3
+Jurgen Hauser | Jurgen | 3
+Brodi Ratchet | Brodi | 4
+Marisol Diez | Marisol | 3
+Luther-Dwayne Grady | Luther | 3
+Seeiah Owens | Seeiah | 2
+Griff Simmons | Griff | 2
+Allegra Sauvageau | Allegra | 2
+
+## spr-0035 | easy | Name a basketball video game or series
+notes: Games where basketball is the main sport; multi-sport packs don't count
+NBA 2K | 2K | 25
+NBA Live | 12
+NBA Jam | 14
+NBA Street | 8
+Mario Hoops 3-on-3 | Mario Hoops | 3
+Backyard Basketball | 4
+Double Dribble | 3
+Arch Rivals | 2
+NBA Ballers | 3
+NBA Playgrounds | 2
+NCAA March Madness | March Madness | 2
+College Hoops 2K | College Hoops | 2
+NBA ShootOut | 1
+NBA In the Zone | 1
+Jordan vs. Bird: One on One | Jordan vs Bird | 1
+Space Jam | 1
+Basketball | Atari Basketball | 1
+Harlem Globetrotters | 1
+NBA Hangtime | Hangtime | 2
+NBA Showtime | Showtime | 1
+Shaq Fu | 1
+
+## spr-0036 | medium | Name a baseball game, from arcade classics to MLB The Show
+notes: Games where baseball is the main sport; multi-sport packs don't count
+MLB The Show | The Show | 25
+Backyard Baseball | 10
+Mario Superstar Baseball | 6
+Mario Super Sluggers | 4
+Ken Griffey Jr. Presents Major League Baseball | Ken Griffey Jr. | 6
+R.B.I. Baseball | 5
+MVP Baseball | MVP Baseball 2005 | 5
+Super Mega Baseball | 4
+MLB 2K | 3
+Baseball Stars | 2
+Bases Loaded | 2
+Triple Play Baseball | Triple Play | 2
+High Heat Baseball | High Heat | 1
+World Series Baseball | 1
+The Bigs | 2
+MLB Slugfest | Slugfest | 1
+Baseball | NES Baseball | 2
+MLB Power Pros | Power Pros | 1
+HardBall! | 1
+Earl Weaver Baseball | 1
+Frank Thomas Big Hurt Baseball | Big Hurt Baseball | 1
+Bottom of the 9th | 1
+
+## spr-0037 | medium | Name a playable racer from a Crash Team Racing game
+notes: Original CTR (1999) or Crash Team Racing Nitro-Fueled (2019), including Grand Prix additions
+Crash Bandicoot | Crash | 25
+Coco Bandicoot | Coco | 10
+Neo Cortex | Cortex; Dr. Neo Cortex | 10
+Dingodile | 6
+Tiny Tiger | Tiny | 6
+N. Gin | 5
+N. Tropy | Doctor N. Tropy | 5
+Crunch Bandicoot | Crunch | 5
+Polar | 3
+Pura | 3
+Nitros Oxide | Oxide | 6
+Ripper Roo | 3
+Papu Papu | 2
+Komodo Joe | 2
+Komodo Moe | 1
+Pinstripe | Pinstripe Potoroo | 2
+Penta Penguin | 2
+Fake Crash | 2
+Nina Cortex | 2
+Zem | 1
+Zam | 1
+Krunk | 1
+Nash | 1
+Velo | Emperor Velo | 1
+Spyro | 2
+Baby Crash | 1
+Baby T | 1
+Ami | 1
+Isabella | 1
+Liz | 1
+Megumi | 1
+
+## spr-0038 | easy | Name an American football video game or series
+notes: Games where gridiron football is the main sport
+Madden NFL | Madden | 30
+NFL 2K | NFL 2K5; ESPN NFL 2K5 | 10
+NFL Blitz | Blitz | 10
+Tecmo Bowl | 6
+Tecmo Super Bowl | 5
+NCAA Football | 7
+College Football 25 | EA Sports College Football | 6
+NFL Street | 5
+Backyard Football | 4
+Retro Bowl | 4
+Mutant League Football | 2
+Joe Montana Football | 1
+NFL GameDay | GameDay | 2
+NFL Fever | 1
+NFL Quarterback Club | 1
+All-Pro Football 2K8 | 1
+Blitz: The League | 1
+Axis Football | 1
+Doug Flutie's Maximum Football | Maximum Football | 1
+10-Yard Fight | 1
+John Elway's Quarterback | 1
+
+## spr-0039 | medium | Name a circuit on the calendar of EA Sports F1 24
+notes: The 24 Grands Prix venues of the 2024 season; circuit, city or Grand Prix name accepted
+Monaco | Circuit de Monaco; Monte Carlo | 18
+Silverstone | British Grand Prix | 15
+Monza | Italian Grand Prix | 10
+Spa-Francorchamps | Spa; Belgian Grand Prix | 10
+Suzuka | Japanese Grand Prix | 6
+Interlagos | Sao Paulo; Brazilian Grand Prix | 5
+Circuit of the Americas | COTA; Austin; United States Grand Prix | 5
+Albert Park | Melbourne; Australian Grand Prix | 4
+Bahrain | Sakhir; Bahrain International Circuit | 4
+Las Vegas | Las Vegas Strip Circuit | 4
+Marina Bay | Singapore | 4
+Miami | Miami International Autodrome | 3
+Circuit Gilles Villeneuve | Montreal; Canadian Grand Prix | 3
+Baku | Azerbaijan | 3
+Yas Marina | Abu Dhabi | 3
+Zandvoort | Dutch Grand Prix | 3
+Imola | Emilia Romagna | 2
+Barcelona-Catalunya | Barcelona; Spanish Grand Prix | 3
+Red Bull Ring | Spielberg; Austrian Grand Prix | 2
+Hungaroring | Hungary | 2
+Jeddah | Saudi Arabia | 2
+Shanghai | China | 2
+Hermanos Rodriguez | Mexico City | 2
+Lusail | Qatar | 1
+
+## spr-0040 | hard | Name a Blacklist racer from Need for Speed: Most Wanted (2005)
+notes: The 15 racers on the Blacklist in the 2005 game
+Razor | Clarence Callahan; Razor Callahan | 25
+Bull | 8
+Ronnie | 6
+JV | 4
+Kaze | 4
+Webster | 3
+Ming | 3
+Jewels | 3
+Earl | 3
+Baron | 3
+Big Lou | 3
+Izzy | 3
+Vic | 2
+Taz | 2
+Sonny | 3
+
+## spr-0041 | easy | Name a car manufacturer featured in a Gran Turismo game
+notes: Any Gran Turismo game; real-world manufacturers only
+Toyota | 15
+Nissan | 14
+Honda | 10
+Mazda | 8
+Subaru | 7
+Mitsubishi | 7
+Ferrari | 8
+Porsche | 7
+Lamborghini | 6
+BMW | 6
+Mercedes-Benz | Mercedes | 6
+Audi | 5
+Ford | 6
+Chevrolet | Chevy | 5
+Lexus | 3
+Suzuki | 2
+Daihatsu | 1
+Volkswagen | VW | 3
+Dodge | 3
+McLaren | 3
+Aston Martin | 3
+Jaguar | 2
+Bugatti | 3
+Pagani | 2
+Alfa Romeo | 2
+Renault | 2
+Peugeot | 2
+Citroen | 2
+Fiat | 1
+Lancia | 1
+Lotus | 2
+Mini | 1
+Shelby | 1
+Plymouth | 1
+Pontiac | 1
+Hyundai | 1
+Genesis | 1
+Infiniti | 1
+De Tomaso | 1
+Alpine | 1
+TVR | 1
+Tesla | 1
+Acura | 1
+
+## spr-0042 | medium | Name an activity or exercise from Wii Fit or Wii Fit Plus
+notes: Balance games, aerobics, yoga poses and strength exercises from Wii Fit (2007) or Wii Fit Plus (2009)
+Hula Hoop | 18
+Ski Jump | 8
+Soccer Heading | Heading | 8
+Ski Slalom | 5
+Table Tilt | 4
+Tightrope Walk | Tightrope | 4
+Penguin Slide | 4
+Balance Bubble | 3
+Snowboard Slalom | 3
+Lotus Focus | Zazen | 2
+Basic Step | Step | 4
+Basic Run | Jogging | 4
+Super Hula Hoop | 2
+Rhythm Boxing | Boxing | 4
+Rhythm Kung Fu | 2
+Segway Circuit | 2
+Bird's-Eye Bull's-Eye | 2
+Skateboard Arena | 2
+Snowball Fight | 2
+Obstacle Course | 2
+Island Cycling | Cycling | 2
+Driving Range | 1
+Perfect 10 | 1
+Tilt City | 1
+Big Top Juggling | 1
+Tree | Tree Pose | 3
+Warrior | Warrior Pose | 2
+Downward-Facing Dog | Downward Dog | 2
+Push-Up and Side Plank | Push-Up | 2
+Lunge | 2
+Jackknife | 1
+Torso Twists | 1
+Plank | 1
+Deep Breathing | 1
+Half-Moon | 1
+
+## spr-0043 | medium | Name a game mode in the Mario Kart series
+notes: Race and battle modes from any Mario Kart game through Mario Kart World; engine classes don't count except Mirror and 200cc
+Grand Prix | 25
+Time Trial | Time Trials | 15
+Battle Mode | Battle | 12
+VS Race | Versus; VS Mode | 8
+Balloon Battle | 8
+Coin Runners | 4
+Shine Thief | 4
+Bob-omb Blast | 3
+Renegade Roundup | 2
+Coin Battle | 1
+Mission Mode | Missions | 2
+Knockout Tour | 4
+Free Roam | 3
+Online | Online Play; Worldwide | 3
+Mirror Mode | Mirror | 3
+200cc | 3
+Match Race | 1
+Team Race | Team VS | 1
+
+## spr-0044 | hard | Name a race track or battle arena from Crash Team Racing (1999)
+notes: The 18 race tracks and 7 battle arenas of the original PlayStation game (also in Nitro-Fueled)
+Crash Cove | 12
+Roo's Tubes | 6
+Tiger Temple | 6
+Coco Park | 7
+Mystery Caves | 5
+Blizzard Bluff | 5
+Sewer Speedway | 5
+Dingo Canyon | 5
+Papu's Pyramid | 5
+Dragon Mines | 4
+Polar Pass | 4
+Cortex Castle | 5
+Tiny Arena | 4
+Hot Air Skyway | 4
+N. Gin Labs | 4
+Oxide Station | 4
+Slide Coliseum | 3
+Turbo Track | 3
+Nitro Court | 2
+Rampage Ruins | 1
+Parking Lot | 1
+North Bowl | 1
+Skull Rock | 2
+Rocky Road | 1
+Lab Basement | 1
+
+## spr-0045 | easy | Name a game in the Mario Kart series
+notes: Console, handheld, mobile and arcade entries through Mario Kart World (2025)
+Mario Kart 8 Deluxe | MK8 Deluxe; MK8DX | 20
+Mario Kart Wii | MKWii | 16
+Mario Kart 64 | MK64 | 14
+Mario Kart: Double Dash!! | Double Dash | 10
+Super Mario Kart | SMK | 9
+Mario Kart DS | MKDS | 8
+Mario Kart 8 | MK8 | 8
+Mario Kart World | 6
+Mario Kart 7 | MK7 | 4
+Mario Kart Tour | 3
+Mario Kart: Super Circuit | Super Circuit | 3
+Mario Kart Live: Home Circuit | Home Circuit | 2
+Mario Kart Arcade GP | Arcade GP | 1
+Mario Kart Arcade GP 2 | Arcade GP 2 | 1
+Mario Kart Arcade GP DX | Arcade GP DX | 1
+Mario Kart Arcade GP VR | Arcade GP VR | 1
+
+## spr-0046 | medium | Name a snowboarding video game or series
+notes: Games where snowboarding is the main sport (mixed winter-sports games like Steep count)
+SSX | SSX Tricky; SSX 3 | 25
+1080 Snowboarding | 1080; 1080 Avalanche | 12
+Shaun White Snowboarding | 8
+Cool Boarders | 8
+Amped | Amped 2; Amped 3 | 5
+Steep | 5
+Snowboard Kids | 4
+Tony Hawk's Shred | Shred | 1
+Dark Summit | 2
+Shaun Palmer's Pro Snowboarder | 2
+Supreme Snowboarding | 1
+Transworld Snowboarding | 1
+Twisted Edge Extreme Snowboarding | Twisted Edge | 1
+Infinite Air | Mark McMorris Infinite Air | 1
+Stoked | 1
+Riders Republic | 2
+Shredders | 1
+Snowboard Supercross | 1
+Jet X2O | 1
+
+## spr-0047 | medium | Name a sport in Kinect Sports or PlayStation Move's Sports Champions
+notes: Events from Kinect Sports, Kinect Sports: Season Two, Kinect Sports Rivals, Sports Champions or Sports Champions 2
+Bowling | 18
+Boxing | 12
+Table Tennis | Ping Pong | 8
+Tennis | 8
+Soccer | Football | 7
+Golf | 6
+Archery | 8
+Beach Volleyball | Volleyball | 6
+Track and Field | Athletics | 5
+Baseball | 3
+Skiing | 3
+Darts | 4
+American Football | 2
+Wake Racing | Jet Ski | 1
+Climbing | Rock Climbing | 2
+Target Shooting | 1
+Bocce | 2
+Disc Golf | 3
+Gladiator Duel | Gladiator | 3
+
+## spr-0048 | easy | Name an NBA franchise playable in NBA 2K25
+notes: The 30 NBA teams of the 2024–25 season; nickname or city + nickname accepted
+Los Angeles Lakers | Lakers | 18
+Golden State Warriors | Warriors | 10
+Chicago Bulls | Bulls | 10
+Boston Celtics | Celtics | 10
+Miami Heat | Heat | 6
+New York Knicks | Knicks | 5
+Brooklyn Nets | Nets | 3
+Philadelphia 76ers | 76ers; Sixers | 3
+Milwaukee Bucks | Bucks | 3
+Dallas Mavericks | Mavericks; Mavs | 3
+Phoenix Suns | Suns | 3
+Denver Nuggets | Nuggets | 2
+Cleveland Cavaliers | Cavaliers; Cavs | 2
+Toronto Raptors | Raptors | 2
+San Antonio Spurs | Spurs | 2
+Houston Rockets | Rockets | 2
+Los Angeles Clippers | Clippers | 2
+Oklahoma City Thunder | Thunder; OKC | 2
+Atlanta Hawks | Hawks | 1
+Charlotte Hornets | Hornets | 1
+Detroit Pistons | Pistons | 1
+Indiana Pacers | Pacers | 1
+Memphis Grizzlies | Grizzlies | 1
+Minnesota Timberwolves | Timberwolves; Wolves | 1
+New Orleans Pelicans | Pelicans | 1
+Orlando Magic | Magic | 1
+Portland Trail Blazers | Trail Blazers; Blazers | 1
+Sacramento Kings | Kings | 1
+Utah Jazz | Jazz | 1
+Washington Wizards | Wizards | 1
+
+## spr-0049 | medium | Name a tennis video game or series
+notes: Games where tennis is the main sport; multi-sport packs don't count
+Mario Tennis | Mario Tennis Aces | 25
+Virtua Tennis | 14
+Top Spin | Top Spin 2K25; Top Spin 4 | 12
+Grand Slam Tennis | 4
+AO Tennis | 3
+Tennis World Tour | 3
+Tennis | NES Tennis | 4
+Mario Power Tennis | 4
+Smash Court Tennis | 2
+Sega Superstars Tennis | 2
+Super Tennis | 2
+Pete Sampras Tennis | 1
+Matchpoint: Tennis Championships | Matchpoint | 1
+Andre Agassi Tennis | 1
+Jennifer Capriati Tennis | 1
+Agassi Tennis Generation | 1
+Tennis for Two | 1
+Final Match Tennis | 1
+Everybody's Tennis | Hot Shots Tennis | 1
+Tennis Elbow | 1
+
+## spr-0050 | hard | Name a real commentator heard in a FIFA, EA FC, Madden or NBA 2K game
+notes: Play-by-play or color commentators in those series' English-language releases
+John Madden | 15
+Martin Tyler | 12
+Kevin Harlan | 8
+Alan Smith | 8
+Pat Summerall | 5
+Andy Townsend | 4
+John Motson | Motty | 4
+Clive Tyldesley | 4
+Ally McCoist | 3
+Derek Rae | 3
+Stewart Robson | 2
+Lee Dixon | 2
+Guy Mowbray | 2
+Al Michaels | 3
+Cris Collinsworth | 3
+Jim Nantz | 3
+Phil Simms | 2
+Gus Johnson | 2
+Brandon Gaudin | 1
+Charles Davis | 1
+Greg Anthony | 2
+Clark Kellogg | 2
+Doris Burke | 1
+Chris Webber | 1
+Brent Barry | 1
+
+## spr-0051 | easy | Name a ball sport that has a video game dedicated to it
+notes: Real-world sports played with a ball that have at least one dedicated commercial video game
+Soccer | Football; Association Football | 25
+Basketball | 18
+American Football | Gridiron | 14
+Baseball | 12
+Tennis | 10
+Golf | 10
+Volleyball | Beach Volleyball | 5
+Cricket | 4
+Rugby | Rugby Union; Rugby League | 4
+Bowling | Ten-Pin Bowling | 4
+Table Tennis | Ping Pong | 4
+Pool | Billiards; 8-Ball | 3
+Snooker | 2
+Dodgeball | 3
+Handball | 1
+Lacrosse | 1
+Softball | 1
+Australian Rules Football | Aussie Rules; AFL | 1
+Gaelic Football | 1
+Hurling | 1
+Bocce | Boules; Petanque | 1
+Pickleball | 1
+Squash | 1
+
+## spr-0052 | medium | Name a game mode in NBA 2K
+notes: Modes from any NBA 2K game through NBA 2K25
+MyCareer | 25
+MyTeam | 15
+MyGM | 6
+MyLeague | 5
+MyNBA | 3
+Play Now | Quick Game | 6
+Blacktop | 5
+The Neighborhood | The City | 5
+Pro-Am | 3
+The Rec | 3
+The Park | 2K Park | 3
+The W | WNBA | 2
+Jordan Challenge | 2
+Mamba Moments | 1
+MyNBA Eras | Eras | 2
+Association | 2
+Crew | 1
+Triple Threat | 1
+Clutch Time | 1
+Three-Point Contest | 3-Point Contest | 1
+Online Head-to-Head | Online H2H; Play Online | 1
+
+## spr-0053 | hard | Name a guest or secret character playable in a Tony Hawk game
+notes: Non-pro-skater guests, crossovers and unlockables from any Tony Hawk's game
+Spider-Man | 22
+Darth Maul | 8
+Wolverine | 8
+Officer Dick | 6
+Private Carrera | Carrera | 4
+Kelly Slater | 4
+Jango Fett | 4
+Iron Man | 4
+Shrek | 4
+Gene Simmons | 3
+Eddie | Iron Maiden Eddie | 2
+Ben Franklin | 2
+Steve-O | 2
+Phil Margera | 2
+Demoness | 1
+Doomguy | Doom Slayer | 2
+McSqueeb | 1
+
+## spr-0054 | hard | Name a special-card promo from FIFA or EA FC Ultimate Team
+notes: Recurring or notable Ultimate Team promos/card types through FC 25
+Team of the Year | TOTY | 18
+Team of the Season | TOTS | 14
+Team of the Week | TOTW; Inform | 12
+Icons | Icon | 8
+Heroes | FUT Heroes | 5
+Future Stars | 5
+Ones to Watch | OTW | 5
+FUT Birthday | Birthday | 3
+Shapeshifters | 3
+Road to the Final | RTTF; Road to the Knockouts; RTTK | 4
+Ultimate Scream | Halloween | 3
+FUTTIES | 3
+Flashback | 2
+Record Breakers | 2
+Winter Wildcards | 2
+Centurions | 2
+Thunderstruck | 2
+Trophy Titans | 2
+Lunar New Year | 1
+Fantasy FUT | 2
+Rulebreakers | 2
+Showdown | 1
+Headliners | 2
+Freeze | 1
+Signature Signings | 1
+Team of the Tournament | TOTT | 1
+Player of the Month | POTM | 2
+Path to Glory | 1
+Trailblazers | 1
+Numero FUT | 1
+World Cup Stars | 1
+Black Friday | 1
+FUT Captains | Captains | 1
+Total Rush | 1
+
+## spr-0055 | easy | Name a game in EA's FIFA or EA Sports FC series by its title
+notes: Mainline yearly titles FIFA International Soccer (94) through EA Sports FC 26, plus official World Cup tie-ins and spin-offs
+FIFA 23 | 10
+EA Sports FC 24 | FC 24 | 9
+EA Sports FC 25 | FC 25 | 8
+EA Sports FC 26 | FC 26 | 5
+FIFA 22 | 6
+FIFA 21 | 5
+FIFA 20 | 5
+FIFA 19 | 5
+FIFA 18 | 6
+FIFA 17 | 5
+FIFA 16 | 5
+FIFA 15 | 5
+FIFA 14 | 6
+FIFA 13 | 5
+FIFA 12 | 5
+FIFA 11 | 4
+FIFA 10 | 4
+FIFA 09 | 4
+FIFA 08 | 3
+FIFA 07 | 3
+FIFA 06 | 3
+FIFA Football 2005 | FIFA 2005; FIFA 05 | 2
+FIFA Football 2004 | FIFA 2004; FIFA 04 | 2
+FIFA Football 2003 | FIFA 2003; FIFA 03 | 2
+FIFA Football 2002 | FIFA 2002; FIFA 02 | 2
+FIFA 2001 | FIFA 01 | 2
+FIFA 2000 | FIFA 00 | 2
+FIFA 99 | 3
+FIFA: Road to World Cup 98 | FIFA 98 | 4
+FIFA 97 | 2
+FIFA 96 | 2
+FIFA Soccer 95 | FIFA 95 | 2
+FIFA International Soccer | FIFA 94 | 3
+FIFA Street | 3
+FIFA World Cup | 2006 FIFA World Cup; 2010 FIFA World Cup South Africa | 2
+FIFA Manager | 1
+FIFA Mobile | 2
+FIFA Online | 1
+
+## spr-0056 | medium | Name an ice hockey video game or series
+notes: Games where ice hockey is the main sport
+NHL | EA Sports NHL; NHL 94; NHL 24 | 25
+NHL 2K | 6
+NHL Hitz | 6
+Blades of Steel | 6
+Ice Hockey | NES Ice Hockey | 5
+NHLPA Hockey '93 | NHLPA 93 | 3
+Mutant League Hockey | 2
+Wayne Gretzky's 3D Hockey | Gretzky 3D Hockey | 2
+Wayne Gretzky Hockey | 1
+NHL Slapshot | 2
+Hit the Ice | 1
+NHL FaceOff | 2
+NHL Breakaway | 1
+NHL Powerplay | 1
+Old Time Hockey | 1
+NHL Championship 2000 | 1
+Gretzky NHL | 1
+Super Hockey | 1
+
+## spr-0057 | medium | Name a race type or event type from a Need for Speed game
+notes: Event types from any Need for Speed game through Unbound
+Circuit | 18
+Sprint | 15
+Drag | Drag Race | 14
+Drift | 12
+Lap Knockout | Knockout | 6
+Speedtrap | 5
+Tollbooth | 4
+Outrun | 4
+Canyon Duel | Canyon | 3
+Time Trial | 3
+Pursuit | Police Chase | 5
+Hot Pursuit | 3
+Interceptor | 2
+Tournament | 2
+Checkpoint | 2
+Grip | 2
+Speed Challenge | 1
+Street X | 2
+URL | Underground Racing League | 1
+Highway Battle | 1
+Rapid Response | 1
+Escape | 1
+Head-to-Head | Duel | 2
+
+## spr-0058 | easy | Name a car part or upgrade you can tune in racing games
+notes: Performance or visual upgrades found in games like Forza, Gran Turismo or Need for Speed
+Engine | 15
+Turbo | Turbocharger | 14
+Tires | Tyres | 10
+Nitrous | NOS; Nitro | 12
+Brakes | 8
+Suspension | 8
+Exhaust | 6
+Transmission | Gearbox | 6
+Spoiler | Wing; Rear Wing | 6
+Body Kit | 4
+Rims | Wheels | 5
+Supercharger | 3
+Intake | Air Filter | 3
+ECU | Engine Tune | 2
+Clutch | 2
+Differential | Diff; LSD | 2
+Flywheel | 1
+Intercooler | 2
+Weight Reduction | 2
+Roll Cage | 1
+Drivetrain Swap | AWD Swap | 1
+Camshaft | Cams | 1
+Pistons | 1
+Fuel System | 1
+Ignition | 1
+Oil Cooler | 1
+Radiator | 1
+Anti-Roll Bars | Sway Bars | 1
+Driveshaft | 1
+Hood | Bonnet | 1
+Vinyls | Livery; Paint | 2
+
+## spr-0059 | medium | Name a driver on the 2024 Formula 1 grid in EA Sports F1 24
+notes: Race drivers of the 2024 F1 season, including mid-season replacements added by updates
+Max Verstappen | Verstappen | 22
+Lewis Hamilton | Hamilton | 18
+Charles Leclerc | Leclerc | 8
+Lando Norris | Norris | 8
+Fernando Alonso | Alonso | 6
+Carlos Sainz | Sainz | 5
+George Russell | Russell | 4
+Sergio Perez | Perez; Checo | 4
+Oscar Piastri | Piastri | 3
+Daniel Ricciardo | Ricciardo | 3
+Lance Stroll | Stroll | 2
+Pierre Gasly | Gasly | 2
+Esteban Ocon | Ocon | 2
+Alexander Albon | Alex Albon; Albon | 2
+Logan Sargeant | Sargeant | 1
+Yuki Tsunoda | Tsunoda | 2
+Valtteri Bottas | Bottas | 2
+Zhou Guanyu | Guanyu Zhou; Zhou | 1
+Nico Hulkenberg | Hulkenberg | 1
+Kevin Magnussen | Magnussen | 1
+Oliver Bearman | Bearman | 1
+Franco Colapinto | Colapinto | 1
+Liam Lawson | Lawson | 1
+
+## spr-0060 | hard | Name a kart, bike or ATV body from Mario Kart 8 Deluxe
+notes: Vehicle bodies (not wheels or gliders) in Mario Kart 8 Deluxe
+Standard Kart | 12
+Pipe Frame | 8
+B Dasher | 6
+Mach 8 | 4
+Steel Driver | 3
+Cat Cruiser | 3
+Circuit Special | 3
+Tri-Speeder | 2
+Badwagon | 2
+Prancer | 2
+Biddybuggy | 4
+Landship | 2
+Sneeker | 2
+Sports Coupe | 2
+Gold Standard | Gold Kart | 2
+GLA | Mercedes GLA | 1
+W 25 Silver Arrow | Silver Arrow | 1
+300 SL Roadster | 1
+Blue Falcon | 3
+Tanooki Kart | 2
+Streetle | 1
+P-Wing | 1
+Koopa Clown | 1
+Standard Bike | 4
+Comet | 1
+Sport Bike | 3
+The Duke | 1
+Flame Rider | 2
+Varmint | 1
+Mr. Scooty | 2
+Jet Bike | 1
+Yoshi Bike | 3
+Master Cycle | 2
+Master Cycle Zero | 1
+City Tripper | 1
+Standard ATV | 2
+Wild Wiggler | 1
+Teddy Buggy | 1
+Bone Rattler | 1
+Splat Buggy | 1
+Inkstriker | 1
+
+## spr-0061 | easy | Name a racing game developed by Polyphony Digital
+notes: Gran Turismo games (including Prologue/Concept releases), Tourist Trophy and Motor Toon Grand Prix
+Gran Turismo | GT; GT1 | 18
+Gran Turismo 2 | GT2 | 10
+Gran Turismo 3: A-Spec | GT3 | 12
+Gran Turismo 4 | GT4 | 12
+Gran Turismo 5 | GT5 | 9
+Gran Turismo 6 | GT6 | 6
+Gran Turismo Sport | GT Sport | 8
+Gran Turismo 7 | GT7 | 12
+Gran Turismo 4 Prologue | GT4 Prologue | 1
+Gran Turismo 5 Prologue | GT5 Prologue | 2
+Gran Turismo Concept | GT Concept | 1
+Gran Turismo HD Concept | GT HD | 1
+Gran Turismo PSP | Gran Turismo Portable | 2
+Tourist Trophy | 2
+Motor Toon Grand Prix | 1
+Motor Toon Grand Prix 2 | 1
+
+## spr-0062 | medium | Name a sports game with a real athlete's name in its title
+notes: Commercial sports/racing games whose title names a real athlete
+Tony Hawk's Pro Skater | Tony Hawk | 20
+Tiger Woods PGA Tour | Tiger Woods | 12
+Mike Tyson's Punch-Out!! | Mike Tyson | 12
+John Madden Football | Madden | 10
+Ken Griffey Jr. Presents Major League Baseball | Ken Griffey Jr. | 5
+Shaun White Snowboarding | Shaun White | 4
+Dave Mirra Freestyle BMX | Dave Mirra | 3
+Mat Hoffman's Pro BMX | Mat Hoffman | 2
+Kelly Slater's Pro Surfer | Kelly Slater | 2
+Colin McRae Rally | Colin McRae | 4
+Joe Montana Football | Joe Montana | 2
+Michael Jordan: Chaos in the Windy City | Chaos in the Windy City | 1
+Barkley Shut Up and Jam! | Barkley | 2
+Pete Sampras Tennis | 1
+Andre Agassi Tennis | 1
+Jennifer Capriati Tennis | 1
+Jimmy Connors Tennis | 1
+Frank Thomas Big Hurt Baseball | Big Hurt Baseball | 1
+Evander Holyfield's Real Deal Boxing | 1
+George Foreman's KO Boxing | 1
+Muhammad Ali Heavyweight Boxing | 1
+Wayne Gretzky Hockey | Gretzky | 1
+Mia Hamm Soccer | 1
+Brian Lara Cricket | 2
+Shane Warne Cricket | 1
+Jonah Lomu Rugby | 1
+Jimmy White's Whirlwind Snooker | 1
+Rory McIlroy PGA Tour | 1
+John Daly's ProStroke Golf | 1
+Jack Nicklaus Golf | 1
+Nigel Mansell's World Championship | 1
+Ayrton Senna's Super Monaco GP II | 1
+Richard Burns Rally | 1
+Shaun Palmer's Pro Snowboarder | 1
+Shaun Murray's Pro Wakeboarder | 1
+Jeremy McGrath Supercross | 1
+Troy Aikman NFL Football | 1
+Emmitt Smith Football | 1
+David Beckham Soccer | 1
+Pele's Soccer | 1
+Bo Jackson: Hit and Run | 1
+Michael Schumacher Racing World Kart | 1
+Mario Andretti Racing | 1
+
+## spr-0063 | hard | Name a rally racing video game or series
+notes: Games focused on rally/rallycross stages
+Colin McRae Rally | Colin McRae | 18
+Dirt Rally | Dirt Rally 2.0 | 12
+WRC | WRC Generations; WRC 10 | 10
+Sega Rally | Sega Rally Championship | 10
+EA Sports WRC | 4
+Richard Burns Rally | RBR | 5
+V-Rally | 4
+RalliSport Challenge | 3
+Dirt | Colin McRae: Dirt; Dirt 2; Dirt 3 | 6
+Dirt 4 | 2
+Art of Rally | 3
+Sega Rally Revo | 1
+Rally Cross | 1
+Mobil 1 Rally Championship | Rally Championship | 1
+Network Q RAC Rally | 1
+Xpand Rally | 1
+Rally Trophy | 1
+Screamer Rally | 1
+Sebastien Loeb Rally Evo | 1
+
+## spr-0064 | hard | Name a skateboarding video game not in the Tony Hawk series
+notes: Games where skateboarding is the core gameplay; Tony Hawk-branded games excluded
+Skate | EA Skate | 20
+Skate 3 | 12
+Skate 2 | 8
+Session | Session: Skate Sim | 8
+Skater XL | 6
+OlliOlli | 5
+OlliOlli World | 4
+OlliOlli2 | 1
+Skate or Die! | 4
+720 Degrees | 720 | 3
+Thrasher: Skate and Destroy | Thrasher | 2
+Street Sk8er | 2
+Grind Session | 2
+Evolution Skateboarding | 1
+Skate It | 2
+Skate City | 1
+SkateBIRD | 1
+Skate Story | 1
+Top Skater | 1
+MTV Sports: Skateboarding | 1
+Skate Crazy | 1
+
+## spr-0065 | easy | Name an MLB team playable in MLB The Show 24
+notes: The 30 Major League Baseball clubs of the 2024 season; nickname or city + nickname accepted
+New York Yankees | Yankees | 18
+Boston Red Sox | Red Sox | 10
+Los Angeles Dodgers | Dodgers | 10
+Chicago Cubs | Cubs | 8
+San Francisco Giants | Giants | 4
+St. Louis Cardinals | Cardinals | 4
+New York Mets | Mets | 4
+Atlanta Braves | Braves | 4
+Houston Astros | Astros | 3
+Toronto Blue Jays | Blue Jays | 3
+Philadelphia Phillies | Phillies | 3
+Chicago White Sox | White Sox | 2
+Seattle Mariners | Mariners | 2
+Texas Rangers | Rangers | 2
+Detroit Tigers | Tigers | 2
+San Diego Padres | Padres | 2
+Baltimore Orioles | Orioles | 2
+Oakland Athletics | Athletics; A's | 2
+Cleveland Guardians | Guardians | 1
+Cincinnati Reds | Reds | 1
+Pittsburgh Pirates | Pirates | 1
+Milwaukee Brewers | Brewers | 1
+Minnesota Twins | Twins | 1
+Kansas City Royals | Royals | 1
+Los Angeles Angels | Angels | 1
+Arizona Diamondbacks | Diamondbacks; D-backs | 1
+Colorado Rockies | Rockies | 1
+Miami Marlins | Marlins | 1
+Tampa Bay Rays | Rays | 1
+Washington Nationals | Nationals; Nats | 1
+
+## spr-0066 | medium | Name a motorcycle racing video game or series
+notes: Games where racing motorbikes (road, motocross or trials) is the core gameplay
+Excitebike | 18
+Road Rash | 14
+MotoGP | 10
+Trials | Trials Fusion; Trials Rising; Trials HD | 8
+MX vs. ATV | 6
+Motocross Madness | 4
+Moto Racer | 3
+Tourist Trophy | 2
+Ride | 2
+Monster Energy Supercross | Supercross | 2
+Hang-On | 3
+Super Hang-On | 2
+Manx TT Super Bike | Manx TT | 1
+GP500 | 1
+TT Isle of Man | 1
+MXGP | 1
+Jeremy McGrath Supercross | 1
+Excitebike 64 | 2
+Freekstyle | 1
+MX Unleashed | 1
+SBK | Superbike World Championship | 1
+Excite Bots | 1
+
+## spr-0067 | medium | Name a racing game released for the Nintendo 64
+notes: Racing games of any kind (cars, karts, bikes, jet skis, snowboards, pods) released on N64
+Mario Kart 64 | MK64 | 25
+Diddy Kong Racing | DKR | 14
+F-Zero X | 8
+Wave Race 64 | Wave Race | 6
+Star Wars Episode I: Racer | Episode I Racer; Pod Racer | 5
+Cruis'n USA | 4
+Cruis'n World | 2
+Beetle Adventure Racing | 3
+Excitebike 64 | 3
+San Francisco Rush | SF Rush | 2
+Rush 2 | 1
+Rush 2049 | San Francisco Rush 2049 | 1
+Ridge Racer 64 | 2
+1080 Snowboarding | 1080 | 3
+Top Gear Rally | 1
+Top Gear Overdrive | 1
+Extreme-G | 2
+Extreme-G 2 | 1
+Automobili Lamborghini | 1
+World Driver Championship | 1
+Road Rash 64 | 1
+Penny Racers | 1
+Micro Machines 64 Turbo | 1
+Hydro Thunder | 1
+F1 World Grand Prix | 1
+Mickey's Speedway USA | 2
+Re-Volt | 1
+Destruction Derby 64 | 1
+Snowboard Kids | 2
+Wipeout 64 | 1
+GT 64: Championship Edition | 1
+Multi Racing Championship | 1
+NASCAR 99 | 1
+
+## spr-0068 | easy | Name an NHL team playable in EA Sports NHL 24
+notes: The 32 NHL teams of the 2023–24 season; nickname or city + nickname accepted
+Toronto Maple Leafs | Maple Leafs; Leafs | 12
+Montreal Canadiens | Canadiens; Habs | 8
+Boston Bruins | Bruins | 8
+Chicago Blackhawks | Blackhawks | 7
+Pittsburgh Penguins | Penguins | 7
+Detroit Red Wings | Red Wings | 7
+New York Rangers | Rangers | 6
+Edmonton Oilers | Oilers | 5
+Vancouver Canucks | Canucks | 3
+Philadelphia Flyers | Flyers | 3
+Washington Capitals | Capitals; Caps | 3
+Tampa Bay Lightning | Lightning | 2
+Colorado Avalanche | Avalanche; Avs | 3
+Vegas Golden Knights | Golden Knights | 2
+Los Angeles Kings | Kings | 2
+Calgary Flames | Flames | 2
+Ottawa Senators | Senators; Sens | 2
+New Jersey Devils | Devils | 2
+New York Islanders | Islanders | 2
+Florida Panthers | Panthers | 2
+Dallas Stars | Stars | 2
+St. Louis Blues | Blues | 2
+San Jose Sharks | Sharks | 1
+Anaheim Ducks | Ducks | 1
+Buffalo Sabres | Sabres | 1
+Carolina Hurricanes | Hurricanes; Canes | 1
+Columbus Blue Jackets | Blue Jackets | 1
+Minnesota Wild | Wild | 1
+Nashville Predators | Predators; Preds | 1
+Winnipeg Jets | Jets | 1
+Seattle Kraken | Kraken | 1
+Arizona Coyotes | Coyotes | 1
+
+## spr-0069 | medium | Name a vehicular combat or demolition derby game
+notes: Games built around wrecking or shooting rival vehicles
+Twisted Metal | Twisted Metal: Black; Twisted Metal 2 | 22
+Carmageddon | 10
+Destruction Derby | 10
+Vigilante 8 | 6
+FlatOut | 5
+Wreckfest | 5
+Full Auto | 3
+Interstate '76 | 3
+Rock n' Roll Racing | 3
+Spy Hunter | 3
+Death Rally | 2
+Blur | 2
+Jak X: Combat Racing | Jak X | 2
+Road Rash | 3
+Crashday | 1
+Calling All Cars! | 1
+Autoduel | 1
+Mashed | 1
+Re-Volt | 1
+RC Pro-Am | 2
+Rogue Trip | 1
+Destruction AllStars | 2
+Gas Guzzlers | 1
+Cel Damage | 1
+
+## spr-0070 | hard | Name a futuristic or anti-gravity racing game
+notes: Racers set in the future with hover/anti-grav/pod vehicles or sci-fi craft
+F-Zero | F-Zero X; F-Zero GX | 22
+Wipeout | WipEout 2097; Wipeout HD | 18
+Star Wars Episode I: Racer | Episode I Racer; Pod Racer | 8
+Extreme-G | 5
+Redout | 4
+BallisticNG | 2
+Fast RMX | 3
+Fast Racing Neo | 1
+Quantum Redshift | 1
+POD | Planet of Death | 1
+Rollcage | 2
+Hi-Octane | 1
+MegaRace | 1
+Distance | 1
+Antigraviator | 1
+Pacer | 1
+Formula Fusion | 1
+GRIP | GRIP: Combat Racing | 1
+Jet Moto | 2
+Tube Slider | 1
+Fatal Inertia | 1
+F-Zero 99 | 1
+
+## spr-0071 | easy | Name a racing game you can play on Nintendo Switch or Switch 2
+notes: Racing games with a native Switch or Switch 2 release (classic games only via Nintendo Switch Online don't count)
+Mario Kart 8 Deluxe | MK8 Deluxe; MK8DX | 25
+Mario Kart World | 12
+Crash Team Racing Nitro-Fueled | CTR Nitro-Fueled; Crash Team Racing | 8
+Rocket League | 6
+Hot Wheels Unleashed | 4
+Hot Wheels Unleashed 2 | 1
+Asphalt 9: Legends | Asphalt 9 | 3
+Team Sonic Racing | 3
+Sonic Racing: CrossWorlds | CrossWorlds | 2
+Mario Kart Live: Home Circuit | Home Circuit | 2
+Fast RMX | 2
+F-Zero 99 | 3
+GRID Autosport | 1
+Need for Speed: Hot Pursuit Remastered | Hot Pursuit Remastered | 2
+Burnout Paradise Remastered | Burnout Paradise | 2
+Gear.Club Unlimited | 1
+Horizon Chase Turbo | 1
+Nickelodeon Kart Racers | 1
+Monster Energy Supercross | 1
+MX vs. ATV All Out | 1
+Disney Speedstorm | 2
+Cruis'n Blast | 1
+Wreckfest | 1
+LEGO 2K Drive | 1
+Garfield Kart: Furious Racing | Garfield Kart | 1
+Redout 2 | 1
+MotoGP 24 | 1
+
+## spr-0072 | medium | Name a racing game that debuted in arcades
+notes: Racing games first released as arcade cabinets (later home ports are fine)
+OutRun | 18
+Daytona USA | 12
+Ridge Racer | 10
+Cruis'n USA | 8
+Pole Position | 8
+Hydro Thunder | 5
+San Francisco Rush | SF Rush | 4
+Sega Rally Championship | Sega Rally | 5
+Initial D Arcade Stage | Initial D | 4
+Wangan Midnight Maximum Tune | Maximum Tune | 2
+Mario Kart Arcade GP | 3
+Crazy Taxi | 4
+Hard Drivin' | 2
+Virtua Racing | 3
+Scud Race | 1
+Chase H.Q. | 2
+Spy Hunter | 2
+Super Sprint | 2
+OutRun 2 | 2
+Turbo | 1
+Night Driver | 1
+Rad Mobile | 1
+Power Drift | 1
+Hang-On | 2
+Super Hang-On | 1
+Daytona USA 2 | 1
+H2Overdrive | 1
+Rave Racer | 1
+Final Lap | 1
+Winning Run | 1
+Speed Race | 1
+Gran Trak 10 | 1
+RoadBlasters | 1
+Ironman Ivan Stewart's Super Off Road | Super Off Road | 1
+Manx TT Super Bike | Manx TT | 1
+
+## spr-0073 | hard | Name an Olympic-style multi-event sports video game
+notes: Games built around a set of Olympic/athletics events, official Olympic licenses included
+Track & Field | Hyper Olympic | 18
+Mario & Sonic at the Olympic Games | Mario and Sonic | 18
+Summer Games | 6
+Winter Games | 6
+California Games | 5
+Hyper Sports | 4
+Decathlon | The Activision Decathlon | 3
+Daley Thompson's Decathlon | 3
+International Track & Field | 3
+Olympic Gold | 2
+London 2012 | London 2012: The Official Video Game | 3
+Beijing 2008 | 2
+Vancouver 2010 | 2
+Athens 2004 | 2
+Torino 2006 | 1
+Salt Lake 2002 | 1
+Sydney 2000 | 1
+Nagano Winter Olympics '98 | 1
+Olympic Summer Games: Atlanta 1996 | Atlanta 1996 | 1
+Olympic Games Tokyo 2020 | Tokyo 2020 | 2
+Summer Games II | 1
+Winter Olympics: Lillehammer '94 | 1
+Summer Athletics | 1
+The Games: Winter Challenge | 1
+
+## spr-0074 | hard | Name a real boxer playable in an EA Sports Fight Night game
+notes: Licensed real boxers from Fight Night 2004, Round 2, Round 3, Round 4 or Champion
+Muhammad Ali | Ali | 22
+Mike Tyson | Tyson | 15
+Manny Pacquiao | Pacquiao | 6
+George Foreman | Foreman | 5
+Joe Frazier | Frazier | 5
+Evander Holyfield | Holyfield | 4
+Lennox Lewis | 3
+Oscar De La Hoya | De La Hoya | 4
+Roy Jones Jr. | Roy Jones | 4
+Sugar Ray Leonard | 3
+Marvin Hagler | Marvelous Marvin Hagler | 2
+Thomas Hearns | Hearns | 2
+Roberto Duran | Duran | 2
+Ricky Hatton | Hatton | 3
+Joe Calzaghe | Calzaghe | 2
+Wladimir Klitschko | 2
+Vitali Klitschko | 2
+Bernard Hopkins | 2
+Rocky Marciano | Marciano | 3
+Arturo Gatti | Gatti | 1
+Micky Ward | 1
+Sugar Ray Robinson | 2
+Larry Holmes | 1
+Jermain Taylor | 1
+Miguel Cotto | 1
+Erik Morales | 1
+Marco Antonio Barrera | 1
+
+## spr-0075 | easy | Name a sport or event in a Mario & Sonic at the Olympic Games title
+notes: Standard or Dream events from any Mario & Sonic Olympic game (summer or winter); sports and named athletics events both count
+Swimming | 10
+100m | 100m Dash; Sprint | 12
+Fencing | 6
+Archery | 6
+Table Tennis | Ping Pong | 6
+Football | Soccer | 6
+Boxing | 5
+Skateboarding | 3
+Surfing | 3
+Karate | 2
+Badminton | 3
+Beach Volleyball | 3
+Rowing | 2
+Equestrian | Show Jumping | 2
+Judo | 2
+Sport Climbing | Climbing | 2
+Rugby Sevens | Rugby | 2
+Trampoline | Gymnastics | 3
+Canoeing | Canoe | 1
+Shooting | Skeet | 2
+Cycling | 2
+Hurdles | 110m Hurdles | 3
+Long Jump | 3
+Triple Jump | 1
+Javelin | Javelin Throw | 3
+Hammer Throw | 3
+High Jump | 1
+Pole Vault | 1
+Curling | 3
+Figure Skating | 3
+Bobsleigh | Bobsled | 3
+Ice Hockey | Hockey | 2
+Ski Jumping | 2
+Snowboarding | Snowboard Cross | 2
+Alpine Skiing | Skiing | 2
+Speed Skating | 2
+Skeleton | 1
+
+## spr-0076 | medium | Name a racing game based on a movie, TV show, cartoon or toy line
+notes: Licensed racing games tied to an outside film, TV, comic or toy property
+Cars | Disney Pixar Cars | 18
+Hot Wheels Unleashed | Hot Wheels | 12
+Star Wars Episode I: Racer | Episode I Racer; Pod Racer | 10
+Cars 2 | 3
+Cars 3: Driven to Win | Cars 3 | 2
+Speed Racer | 4
+Wacky Races | 3
+The Fast and the Furious | 3
+Fast & Furious Crossroads | 1
+Days of Thunder | 1
+Initial D | 3
+Wangan Midnight | 1
+Micro Machines | 4
+LEGO Racers | 4
+LEGO 2K Drive | 2
+Shrek Smash n' Crash Racing | 1
+Disney Speedstorm | 2
+Nickelodeon Kart Racers | 2
+Nicktoons Racing | 1
+Looney Tunes: Space Race | 1
+South Park Rally | 1
+Mickey's Speedway USA | 2
+Muppet RaceMania | 1
+Smurf Racer! | 1
+Garfield Kart | 1
+Knight Rider | 1
+Choro Q | Penny Racers | 1
+
+## spr-0077 | medium | Name a game mode in Madden NFL
+notes: Modes from any Madden NFL game through Madden NFL 26
+Franchise | Franchise Mode; Connected Franchise | 25
+Madden Ultimate Team | Ultimate Team; MUT | 20
+Superstar | Superstar Mode | 8
+Face of the Franchise | 6
+Longshot | 5
+Exhibition | Play Now | 6
+Superstar KO | 3
+The Yard | 3
+Practice | Skills Trainer | 2
+Online Head-to-Head | Online H2H | 2
+Madden Moments | 1
+Training Camp | 2
+Mini-Camp | 1
+Superstar Showdown | 1
+Two-Minute Drill | 2
+Draft Champions | 1
+Situation | Situation Mode | 1
+Season | Season Mode | 2
+Owner Mode | 1
+
+## spr-0078 | easy | Name a real car model you can drive in a Need for Speed game
+notes: Well-known licensed cars from mainline Need for Speed games; model names, not just brands
+BMW M3 GTR | M3 GTR | 18
+Nissan Skyline GT-R | Skyline | 12
+Mitsubishi Eclipse | Eclipse | 8
+Mazda RX-7 | RX-7 | 6
+Lamborghini Murcielago | Murcielago | 5
+Porsche 911 | 911 | 6
+Ford Mustang | Mustang | 6
+Chevrolet Corvette | Corvette | 5
+Dodge Viper | Viper | 4
+Toyota Supra | Supra | 5
+Honda Civic | Civic | 3
+Nissan 350Z | 350Z | 4
+Mazda RX-8 | RX-8 | 3
+Mitsubishi Lancer Evolution | Lancer Evo | 4
+Subaru Impreza WRX STI | Impreza | 3
+Lotus Elise | Elise | 2
+Aston Martin DB9 | DB9 | 2
+Ford GT | 2
+Porsche Carrera GT | Carrera GT | 2
+Mercedes-Benz SLR McLaren | SLR McLaren | 2
+Lamborghini Gallardo | Gallardo | 2
+Koenigsegg CCX | CCX | 2
+Bugatti Veyron | Veyron | 2
+Pagani Zonda | Zonda | 1
+Dodge Challenger | Challenger | 2
+Chevrolet Camaro | Camaro | 2
+Audi R8 | R8 | 1
+Nissan GT-R | 2
+Volkswagen Golf GTI | Golf GTI | 1
+Peugeot 206 | 1
+Toyota AE86 | AE86; Corolla GTS | 1
+Renault Clio V6 | Clio | 1
+Cadillac CTS | 1
+
+## spr-0079 | medium | Name a La Liga club playable in EA Sports FC 24
+notes: The 20 clubs of the 2023–24 La Liga season
+Real Madrid | 22
+Barcelona | FC Barcelona; Barca | 20
+Atletico Madrid | Atletico | 12
+Sevilla | 7
+Valencia | 6
+Villarreal | 4
+Real Betis | Betis | 4
+Real Sociedad | 4
+Athletic Club | Athletic Bilbao | 4
+Celta Vigo | Celta | 2
+Getafe | 2
+Osasuna | 2
+Rayo Vallecano | Rayo | 1
+Mallorca | RCD Mallorca | 1
+Girona | 2
+Las Palmas | 1
+Alaves | Deportivo Alaves | 1
+Cadiz | 1
+Granada | 1
+Almeria | 1
+
+## spr-0080 | hard | Name a race track or battle arena from Diddy Kong Racing
+notes: Courses from the original N64 Diddy Kong Racing (1997)
+Ancient Lake | 10
+Fossil Canyon | 8
+Jungle Falls | 6
+Hot Top Volcano | 6
+Whale Bay | 6
+Pirate Lagoon | 5
+Crescent Island | 6
+Treasure Caves | 4
+Everfrost Peak | 4
+Walrus Cove | 4
+Snowball Valley | 4
+Frosty Village | 4
+Boulder Canyon | 4
+Greenwood Village | 3
+Windmill Plains | 3
+Haunted Woods | 4
+Spacedust Alley | 4
+Darkmoon Caverns | 3
+Spaceport Alpha | 3
+Star City | 3
+Smokey Castle | 1
+Darkwater Beach | 1
+Icicle Pyramid | 1
+Fire Mountain | 1
+
+## spr-0081 | easy | Name an extreme or action sport that has its own video games
+notes: Action/extreme sports featured as the core of at least one commercial game
+Skateboarding | Skating | 25
+Snowboarding | 18
+BMX | 12
+Surfing | 8
+Motocross | Dirt Biking; Supercross | 8
+Wakeboarding | 4
+Freestyle Skiing | Skiing | 6
+Inline Skating | Rollerblading; Aggressive Inline | 3
+Mountain Biking | Downhill Biking | 4
+Wingsuit | Wingsuit Flying | 2
+Skydiving | 2
+Rock Climbing | Climbing; Bouldering | 2
+Scootering | Freestyle Scooter | 1
+Snowmobiling | 1
+Paragliding | 1
+Jet Skiing | Jet Ski | 2
+Parkour | Free Running | 1
+
+## spr-0082 | medium | Name a sim racing game or series
+notes: Games aimed at realistic driving simulation (console sims like Gran Turismo count)
+Gran Turismo | 20
+iRacing | 12
+Assetto Corsa | 12
+Forza Motorsport | 10
+Assetto Corsa Competizione | ACC | 5
+Project CARS | 5
+rFactor | rFactor 2 | 4
+Automobilista | Automobilista 2 | 2
+RaceRoom | RaceRoom Racing Experience | 2
+Grand Prix Legends | 1
+Live for Speed | LFS | 2
+BeamNG.drive | BeamNG | 3
+Richard Burns Rally | 2
+GTR | GTR 2 | 1
+GT Legends | 1
+Race 07 | 1
+NASCAR Racing | Papyrus NASCAR Racing | 1
+Le Mans Ultimate | 2
+Kart Racing Pro | 1
+Grand Prix 4 | 1
+Enthusia Professional Racing | Enthusia | 1
+F1 | EA Sports F1; F1 24 | 4
+Dirt Rally | 3
+
+## spr-0083 | medium | Name a footballer who has been an Icon in FIFA or EA FC Ultimate Team
+notes: Players released as Ultimate Team Icons (FIFA 17 onward, through FC 25)
+Pele | 18
+Diego Maradona | Maradona | 12
+Zinedine Zidane | Zidane | 10
+Ronaldo Nazario | R9; Ronaldo | 12
+Ronaldinho | 8
+Thierry Henry | Henry | 6
+Johan Cruyff | Cruyff | 4
+Paolo Maldini | Maldini | 4
+Kaka | 3
+Steven Gerrard | Gerrard | 3
+Frank Lampard | Lampard | 2
+David Beckham | Beckham | 3
+Wayne Rooney | Rooney | 2
+Didier Drogba | Drogba | 2
+Gianluigi Buffon | Buffon | 2
+Andrea Pirlo | Pirlo | 2
+Ruud Gullit | Gullit | 2
+Marco van Basten | Van Basten | 2
+Eusebio | 2
+Lev Yashin | Yashin | 2
+Franz Beckenbauer | Beckenbauer | 2
+Roberto Carlos | 2
+Patrick Vieira | Vieira | 2
+Rio Ferdinand | Ferdinand | 1
+Cafu | 1
+Lothar Matthaus | Matthaus | 1
+Gerd Muller | 1
+Bobby Moore | 1
+Michael Owen | Owen | 1
+Alan Shearer | Shearer | 1
+Raul | 1
+Peter Schmeichel | Schmeichel | 1
+Petr Cech | Cech | 1
+Iker Casillas | Casillas | 1
+Xavi | 1
+Carles Puyol | Puyol | 1
+Rui Costa | 1
+Luis Figo | Figo | 1
+Alessandro Nesta | Nesta | 1
+Fabio Cannavaro | Cannavaro | 1
+Clarence Seedorf | Seedorf | 1
+Edwin van der Sar | Van der Sar | 1
+Dennis Bergkamp | Bergkamp | 1
+Ian Wright | 1
+Rivaldo | 1
+Hristo Stoichkov | Stoichkov | 1
+Ferenc Puskas | Puskas | 1
+Mia Hamm | 1
+
+## spr-0084 | hard | Name a game in Namco's Ridge Racer series
+notes: Arcade, console, handheld and mobile Ridge Racer titles and direct spin-offs
+Ridge Racer | 18
+Ridge Racer 7 | 6
+R4: Ridge Racer Type 4 | R4; Ridge Racer Type 4 | 8
+Ridge Racer V | 5
+Ridge Racer Revolution | 4
+Rage Racer | 4
+Rave Racer | 2
+Ridge Racer 2 | 1
+Ridge Racer 64 | 4
+Ridge Racer DS | 1
+R: Racing Evolution | R: Racing | 1
+Ridge Racers | 3
+Ridge Racers 2 | 1
+Ridge Racer 6 | 4
+Ridge Racer 3D | 1
+Ridge Racer Vita | 1
+Ridge Racer Unbounded | Unbounded | 2
+Ridge Racer Slipstream | 1
+Ridge Racer Accelerated | 1
+Ridge Racer Draw & Drift | 1
+
+## spr-0085 | easy | Name a player position on a Madden NFL roster
+notes: Positions (or their standard abbreviations) used in Madden NFL rosters and depth charts
+Quarterback | QB | 25
+Running Back | Halfback; HB; RB | 15
+Wide Receiver | WR | 14
+Tight End | TE | 8
+Linebacker | LB; MLB; OLB | 8
+Cornerback | CB | 6
+Kicker | K | 4
+Punter | P | 3
+Fullback | FB | 3
+Center | C | 3
+Offensive Tackle | OT; LT; RT; Tackle | 2
+Guard | OG; LG; RG | 2
+Defensive End | DE; LE; RE | 3
+Defensive Tackle | DT | 2
+Free Safety | FS | 2
+Strong Safety | SS | 2
+Long Snapper | LS | 1
+Kick Returner | KR | 1
+Punt Returner | PR | 1
+
+## spr-0086 | medium | Name a chemistry style from FIFA or EA FC Ultimate Team
+notes: Player and goalkeeper chemistry styles (FIFA 15 through FC 25)
+Hunter | 18
+Shadow | 16
+Engine | 10
+Anchor | 10
+Catalyst | 5
+Sniper | 6
+Finisher | 5
+Deadeye | 5
+Marksman | 4
+Hawk | 4
+Artist | 3
+Architect | 3
+Powerhouse | 3
+Maestro | 3
+Gladiator | 3
+Backbone | 3
+Sentinel | 3
+Guardian | 3
+Basic | 2
+Wall | 1
+Shield | 1
+Cat | 2
+Glove | 1
+
+## spr-0087 | medium | Name a Formula 1 video game or series
+notes: Games built around Formula One (licensed or not)
+F1 | EA Sports F1; Codemasters F1; F1 24; F1 23 | 25
+Formula One | Psygnosis Formula One; Formula 1 97 | 6
+Grand Prix | Geoff Crammond's Grand Prix | 4
+Grand Prix 2 | 2
+Grand Prix 4 | 2
+F1 Manager | F1 Manager 2024 | 4
+F1 Race Stars | 2
+F1 Challenge '99-'02 | F1 Challenge | 2
+Formula One Championship Edition | 1
+F1 Pole Position | 1
+Super Monaco GP | 3
+F-1 Race | 2
+F1 World Grand Prix | 2
+Nigel Mansell's World Championship | 1
+Ayrton Senna's Super Monaco GP II | Super Monaco GP II | 1
+Monaco GP | 1
+Final Lap | 1
+F1 Circus | 1
+F1 Career Challenge | 1
+F1 Racing Championship | 1
+F1 2000 | 1
+Grand Prix Legends | 1
+Pole Position | 4
+
+## spr-0088 | easy | Name a winter sport you can play in a video game
+notes: Snow and ice sports that have appeared as playable events or full games
+Snowboarding | 22
+Skiing | Alpine Skiing; Downhill Skiing | 18
+Ice Hockey | Hockey | 18
+Figure Skating | Ice Skating | 6
+Curling | 6
+Bobsleigh | Bobsled | 5
+Ski Jumping | 5
+Luge | 3
+Biathlon | 3
+Speed Skating | 3
+Skeleton | 1
+Cross-Country Skiing | 1
+Freestyle Skiing | Moguls | 2
+Snowmobiling | Snowmobile Racing | 2
+Sledding | Sled | 2
+Snowball Fight | 1
+
+## spr-0089 | medium | Name a motorsport discipline or series featured in racing games
+notes: Real-world racing disciplines or championships that games simulate
+Formula 1 | F1 | 22
+NASCAR | Stock Car | 15
+Rally | WRC | 14
+Drifting | Drift | 10
+Drag Racing | 8
+Touring Cars | BTCC; Touring Car | 3
+GT Racing | GT3 | 3
+Endurance | Le Mans; WEC | 4
+IndyCar | Indy 500 | 4
+Rallycross | 2
+Karting | Go-Karts | 3
+Hill Climb | Pikes Peak | 2
+Time Attack | 1
+Street Racing | 4
+Off-Road Racing | Baja; Off-Road | 2
+Truck Racing | 1
+Formula E | 2
+Supercars | V8 Supercars | 1
+DTM | 1
+Super GT | 1
+MotoGP | 4
+Superbike | WSBK | 1
+Motocross | Supercross | 3
+Isle of Man TT | TT | 1
+
+## spr-0090 | hard | Name a race or battle course from Mario Kart: Double Dash!!
+notes: The 16 race courses and 6 battle courses of the GameCube game
+Rainbow Road | 15
+Baby Park | 12
+Luigi Circuit | 6
+Peach Beach | 6
+DK Mountain | 6
+Daisy Cruiser | 6
+Waluigi Stadium | 5
+Wario Colosseum | 5
+Mushroom City | 5
+Dry Dry Desert | 4
+Mushroom Bridge | 3
+Mario Circuit | 4
+Sherbet Land | 4
+Yoshi Circuit | 4
+Dino Dino Jungle | 4
+Bowser's Castle | 4
+Cookie Land | 1
+Block City | 1
+Nintendo GameCube | GameCube | 1
+Pipe Plaza | 1
+Luigi's Mansion | 2
+Tilt-A-Kart | 1
+
+## spr-0091 | easy | Name a skill move you can perform in FIFA or EA Sports FC
+notes: Named skill moves/tricks from any FIFA or EA Sports FC game
+Step Over | 18
+Rainbow Flick | Rainbow | 15
+Roulette | Marseille Turn | 10
+Elastico | 10
+McGeady Spin | 4
+Heel to Heel | Heel to Heel Flick | 4
+Ball Roll | 4
+Drag Back | 4
+Bridge | 2
+La Croqueta | Croqueta | 3
+Scoop Turn | 2
+Berba Spin | 3
+El Tornado | Tornado | 2
+Bolasie Flick | 2
+Flair Nutmeg | Nutmeg | 4
+Fake Shot | 5
+Heel Chop | 2
+Rabona | 4
+Sombrero Flick | 2
+Lane Change | 1
+Ronaldo Chop | 3
+Around the World | 2
+Hocus Pocus | 1
+Triple Elastico | 1
+Reverse Elastico | 1
+Body Feint | 3
+Stop and Turn | 1
+Turn and Spin | 1
+Heel Flick | 1
+Ball Hop | 1
+Stutter Feint | 1
+Fake Pass | 1
+
+## spr-0092 | medium | Name a sports game released on the Sega Dreamcast
+notes: Sports (not racing) games with a Dreamcast release
+NFL 2K | 14
+NBA 2K | 10
+Virtua Tennis | Power Smash | 12
+Tony Hawk's Pro Skater | THPS | 6
+Tony Hawk's Pro Skater 2 | THPS 2 | 6
+NFL 2K1 | 5
+Ready 2 Rumble Boxing | Ready 2 Rumble | 6
+Ready 2 Rumble Boxing: Round 2 | Round 2 | 2
+Sega Bass Fishing | 5
+Virtua Tennis 2 | Tennis 2K2 | 4
+NBA 2K1 | 3
+NBA 2K2 | 2
+NHL 2K | 2
+NHL 2K2 | 1
+NCAA College Football 2K2 | 1
+World Series Baseball 2K1 | 1
+World Series Baseball 2K2 | 1
+Virtua Striker 2 | 2
+Dave Mirra Freestyle BMX | 2
+Sega Marine Fishing | 1
+UEFA Striker | Striker Pro 2000 | 1
+Sydney 2000 | 1
+Sega Extreme Sports | 1
+
+## spr-0093 | medium | Name a racing game you could play on a PS2
+notes: Racing games of any style with a PlayStation 2 release
+Gran Turismo 4 | GT4 | 16
+Gran Turismo 3: A-Spec | GT3 | 14
+Need for Speed: Underground 2 | Underground 2; NFSU2 | 10
+Need for Speed: Most Wanted | Most Wanted | 10
+Burnout 3: Takedown | Burnout 3 | 8
+Need for Speed: Underground | Underground; NFSU | 6
+Midnight Club 3: DUB Edition | Midnight Club 3 | 5
+Midnight Club II | 3
+Burnout Revenge | 4
+Burnout 2: Point of Impact | Burnout 2 | 2
+Burnout Dominator | 1
+Need for Speed: Carbon | Carbon | 3
+Need for Speed: Hot Pursuit 2 | Hot Pursuit 2 | 2
+Jak X: Combat Racing | Jak X | 2
+Crash Nitro Kart | 2
+Ridge Racer V | 2
+Wipeout Fusion | 1
+ATV Offroad Fury | 3
+MX Unleashed | 1
+Juiced | 2
+Colin McRae Rally 3 | 1
+WRC | WRC: World Rally Championship | 1
+Tourist Trophy | 1
+OutRun 2006: Coast 2 Coast | OutRun 2006 | 1
+Test Drive Unlimited | 1
+Twisted Metal: Black | 2
+Destruction Derby Arenas | 1
+Downhill Domination | 1
+Splashdown | 1
+Enthusia Professional Racing | 1
+Auto Modellista | 1
+Smuggler's Run | 1
+Rumble Racing | 1
+Sonic Riders | 1
+Cars | 1
+Gran Turismo 4 Prologue | GT4 Prologue | 1
+
+## spr-0094 | hard | Name a made-up name PES or FIFA used for an unlicensed club
+notes: Fake club names used in place of real clubs in Pro Evolution Soccer/eFootball or FIFA/EA FC
+Man Red | 20
+Merseyside Red | 12
+London FC | 10
+North London | 8
+Man Blue | 6
+Piemonte Calcio | 10
+West Midlands Village | 4
+Tyneside | 3
+Merseyside Blue | 3
+East London | 3
+North East London | 3
+Yorkshire Orange | 1
+Hampshire Red | 1
+West London White | 1
+West Midlands Stripes | 1
+Latium | 2
+Bergamo Calcio | 2
+
+## spr-0095 | easy | Name a Nintendo-published sports game that doesn't star Mario
+notes: Sports or fitness games published by Nintendo, without Mario in the title
+Wii Sports | 25
+Wii Sports Resort | 12
+Nintendo Switch Sports | Switch Sports | 10
+Punch-Out!! | Mike Tyson's Punch-Out!! | 10
+Wii Fit | 10
+Ring Fit Adventure | 6
+Wii Fit Plus | 3
+Super Punch-Out!! | 3
+Excitebike | 4
+Wii Sports Club | 2
+Wii Fit U | 1
+1080 Snowboarding | 1080 | 3
+Wave Race | Wave Race 64 | 2
+Ice Hockey | 2
+Tennis | 1
+Golf | 1
+Baseball | 1
+Volleyball | 1
+Soccer | 1
+Pro Wrestling | 1
+Kirby's Dream Course | 1
+Nintendo World Cup | 1
+Slalom | 1
+
+## spr-0096 | medium | Name a mode or feature from a Gran Turismo game
+notes: Named modes, menus and in-game features from any Gran Turismo game through GT7
+GT Mode | Career Mode; Gran Turismo Mode | 15
+License Tests | Licenses; License | 15
+Arcade Mode | Arcade | 10
+Cafe | GT Cafe; Menu Books | 6
+Brand Central | 4
+Used Car Dealership | Used Cars | 4
+Legend Cars | 2
+Scapes | 3
+Sport Mode | 3
+Missions | Mission Races | 3
+Circuit Experience | 2
+Music Rally | 1
+Tuning Shop | Tune Shop | 3
+GT Auto | 3
+Livery Editor | Livery | 3
+Photo Mode | 4
+Showroom | 1
+Special Events | 2
+Time Trial | 2
+Drift Trial | 1
+B-Spec | 2
+Coffee Break | 1
+Course Maker | Track Path Editor | 1
+Split Screen | 1
+Garage | 2
+Simulation Mode | 2
+Sophy Race | GT Sophy | 1
+
+## spr-0097 | medium | Name a real football league licensed in EA Sports FC 24
+notes: Men's and women's leagues licensed in FC 24 (2023–24 season)
+Premier League | EPL | 25
+La Liga | LaLiga EA Sports | 15
+Bundesliga | 12
+Serie A | 12
+Ligue 1 | 8
+Eredivisie | 5
+MLS | Major League Soccer | 5
+EFL Championship | Championship | 4
+Liga Portugal | Primeira Liga | 3
+Saudi Pro League | Roshn Saudi League | 3
+Scottish Premiership | SPFL | 3
+League One | EFL League One | 2
+League Two | EFL League Two | 1
+2. Bundesliga | Bundesliga 2 | 2
+Serie B | 2
+Ligue 2 | 2
+LaLiga 2 | LaLiga Hypermotion | 1
+Super Lig | 2
+Belgian Pro League | Jupiler Pro League | 1
+Austrian Bundesliga | 1
+Swiss Super League | 1
+Danish Superliga | 1
+Eliteserien | 1
+Allsvenskan | 1
+K League 1 | K League | 1
+A-League | 1
+Liga Profesional | Argentine Primera Division | 1
+League of Ireland | 1
+3. Liga | 1
+Women's Super League | WSL | 2
+NWSL | 1
+D1 Arkema | 1
+Liga F | 1
+Frauen-Bundesliga | 1
+
+## spr-0098 | easy | Name a basketball move or shot you can perform in NBA 2K
+notes: Real basketball moves, shots, passes and plays
+Dunk | Slam Dunk | 20
+Crossover | 12
+Layup | 10
+Three-Pointer | Three; 3-Pointer | 10
+Jump Shot | Jumper | 8
+Alley-Oop | 8
+Euro Step | 5
+Spin Move | Spin | 4
+Step-Back | Stepback Jumper | 5
+Fadeaway | 4
+Hook Shot | Skyhook | 3
+Behind the Back | 3
+Between the Legs | 3
+Hesitation | Hesi | 2
+Pump Fake | 2
+Post Up | 2
+Floater | 2
+Bank Shot | 1
+Free Throw | 2
+Block | 3
+Steal | 2
+Rebound | 2
+Windmill Dunk | Windmill | 2
+Tomahawk Dunk | Tomahawk | 1
+360 Dunk | 1
+Dream Shake | 1
+Pick and Roll | 2
+Putback | 1
+Bounce Pass | 1
+No-Look Pass | 1
+
+## spr-0099 | medium | Name a game in the Trackmania series
+notes: Nadeo's TrackMania games and stand-alone editions from 2003 through Trackmania (2020)
+Trackmania | Trackmania 2020 | 20
+TrackMania Nations Forever | Nations Forever; TMNF | 15
+TrackMania United Forever | United Forever; TMUF | 6
+TrackMania Nations | Nations ESWC | 5
+TrackMania Sunrise | Sunrise | 4
+TrackMania United | 3
+TrackMania Original | 2
+TrackMania Power Up! | Power Up | 1
+TrackMania Sunrise eXtreme | 1
+Trackmania Turbo | 5
+TrackMania DS | 1
+TrackMania Wii | 1
+Trackmania 2: Canyon | Trackmania Canyon | 4
+Trackmania 2: Stadium | Trackmania Stadium | 3
+Trackmania 2: Valley | Trackmania Valley | 2
+Trackmania 2: Lagoon | Trackmania Lagoon | 1
+
+## spr-0100 | hard | Name a skate spot you could ride in THPS3 or THPS4
+notes: Career and bonus levels of the original THPS3 (2001) and THPS4 (2002)
+Foundry | 10
+Canada | 8
+Rio | 5
+Suburbia | 6
+Airport | 8
+Skater Island | 4
+Los Angeles | LA | 5
+Tokyo | 5
+Cruise Ship | 5
+College | 8
+San Francisco | 5
+Alcatraz | 6
+Kona | 3
+Shipyard | 3
+London | 5
+Zoo | 4
+Carnival | 3
+Chicago | 2

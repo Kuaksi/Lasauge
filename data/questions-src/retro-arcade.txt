@@ -1,0 +1,4264 @@
+## retro-0001 | easy | Name a classic arcade game from the 1970s or 1980s
+notes: Coin-op arcade games first released between 1970 and 1989
+Pac-Man | 20
+Space Invaders | 14
+Galaga | 12
+Donkey Kong | 12
+Asteroids | 10
+Pong | 10
+Ms. Pac-Man | 8
+Frogger | 8
+Centipede | 6
+Dig Dug | 6
+Defender | 5
+Missile Command | 5
+Q*bert | 5
+Galaxian | 4
+Joust | 4
+Breakout | 4
+Gauntlet | 4
+Double Dragon | 4
+Tempest | 3
+Robotron: 2084 | Robotron | 3
+Paperboy | 3
+Out Run | 3
+Bubble Bobble | 3
+Pole Position | 3
+Dragon's Lair | 3
+Rampage | 3
+Berzerk | 2
+Battlezone | 2
+Tron | 2
+Mario Bros. | 2
+Donkey Kong Jr. | Donkey Kong Junior | 2
+Xevious | 2
+Spy Hunter | 2
+Punch-Out!! | 2
+1942 | 2
+Ghosts 'n Goblins | 2
+Arkanoid | 2
+BurgerTime | 2
+Zaxxon | 2
+Track & Field | 2
+R-Type | 2
+Street Fighter | 2
+Commando | 1
+Tapper | 1
+Moon Patrol | 1
+Phoenix | 1
+Scramble | 1
+Time Pilot | 1
+Gyruss | 1
+Kung-Fu Master | 1
+Star Wars | 1
+Marble Madness | 1
+Crystal Castles | 1
+Millipede | 1
+Lunar Lander | 1
+Elevator Action | 1
+Contra | 1
+Gradius | 1
+Golden Axe | 1
+Final Fight | 1
+Teenage Mutant Ninja Turtles | TMNT | 1
+Altered Beast | 1
+Rastan | 1
+Rygar | 1
+Bomb Jack | 1
+Mappy | 1
+Pengo | 1
+Qix | 1
+Sinistar | 1
+Mr. Do! | 1
+Space Harrier | 1
+Hang-On | 1
+After Burner | 1
+Bad Dudes | 1
+Ikari Warriors | 1
+Shinobi | 1
+Wonder Boy | 1
+Rolling Thunder | 1
+Karate Champ | 1
+Yie Ar Kung-Fu | 1
+
+## retro-0002 | medium | Name a Robot Master from Mega Man 1–6 on the NES
+notes: Robot Masters from the original NES Mega Man 1 through 6 (Powered Up additions do not count)
+Metal Man | 9
+Cut Man | 8
+Guts Man | 7
+Air Man | 7
+Ice Man | 6
+Elec Man | 6
+Bubble Man | 6
+Quick Man | 6
+Wood Man | 6
+Bomb Man | 5
+Fire Man | 5
+Crash Man | 5
+Magnet Man | 5
+Flash Man | 4
+Heat Man | 4
+Snake Man | 4
+Shadow Man | 4
+Needle Man | 3
+Gemini Man | 3
+Hard Man | 3
+Top Man | 3
+Spark Man | 3
+Toad Man | 2
+Drill Man | 2
+Pharaoh Man | 2
+Skull Man | 2
+Bright Man | 1
+Ring Man | 1
+Dust Man | 1
+Dive Man | 1
+Gravity Man | 1
+Wave Man | 1
+Stone Man | 1
+Gyro Man | 1
+Star Man | 1
+Charge Man | 1
+Napalm Man | 1
+Crystal Man | 1
+Blizzard Man | 1
+Centaur Man | 1
+Flame Man | 1
+Knight Man | 1
+Plant Man | 1
+Tomahawk Man | 1
+Wind Man | 1
+Yamato Man | 1
+
+## retro-0003 | medium | Name a Sonic the Hedgehog game released before 2000
+notes: Any Sonic-series game (incl. spin-offs and handheld titles) first released before 2000
+Sonic the Hedgehog | Sonic 1 | 18
+Sonic the Hedgehog 2 | Sonic 2 | 15
+Sonic the Hedgehog 3 | Sonic 3 | 8
+Sonic Adventure | 8
+Sonic & Knuckles | 7
+Sonic CD | 6
+Sonic Spinball | 4
+Sonic 3D Blast | Sonic 3D: Flickies' Island | 4
+Sonic R | 4
+Sonic 3 & Knuckles | 3
+Knuckles' Chaotix | 3
+Dr. Robotnik's Mean Bean Machine | Mean Bean Machine | 3
+Sonic Chaos | 2
+Sonic Triple Trouble | 2
+Tails Adventure | 2
+Sonic the Fighters | 2
+Sonic Jam | 2
+Sonic Blast | G Sonic | 1
+Sonic Drift | 1
+Sonic Drift 2 | 1
+Tails' Skypatrol | 1
+Sonic Labyrinth | 1
+Sonic Pocket Adventure | 1
+SegaSonic the Hedgehog | 1
+Sonic Eraser | 1
+Sonic's Schoolhouse | 1
+Waku Waku Sonic Patrol Car | 1
+
+## retro-0004 | hard | Name a game released for the Neo Geo
+notes: Any game released for SNK's Neo Geo MVS/AES/CD hardware; series entries count under the series name where grouped
+Metal Slug | 12
+The King of Fighters | KOF; KOF 94; KOF 98; KOF 2002 | 12
+Samurai Shodown | Samurai Spirits | 8
+Fatal Fury | Garou Densetsu; Real Bout Fatal Fury; Fatal Fury Special | 7
+Art of Fighting | 4
+Garou: Mark of the Wolves | Mark of the Wolves | 4
+Metal Slug 2 | 3
+Metal Slug X | 3
+Metal Slug 3 | 3
+The Last Blade | 3
+World Heroes | 3
+Windjammers | 3
+Shock Troopers | 2
+Neo Turf Masters | 2
+Baseball Stars 2 | 2
+Puzzle Bobble | Bust-a-Move | 2
+Magician Lord | 2
+Nam-1975 | 2
+Blazing Star | 2
+Twinkle Star Sprites | 2
+King of the Monsters | 2
+Metal Slug 4 | 1
+Metal Slug 5 | 1
+Top Hunter | 1
+Pulstar | 1
+Last Resort | 1
+Aggressors of Dark Kombat | 1
+Savage Reign | 1
+Kizuna Encounter | 1
+Ninja Masters | 1
+Waku Waku 7 | 1
+Breakers | 1
+Sengoku | 1
+Sengoku 2 | 1
+Burning Fight | 1
+Robo Army | 1
+Mutation Nation | 1
+Super Sidekicks | 1
+Ghost Pilots | 1
+Alpha Mission II | 1
+Cyber-Lip | 1
+Riding Hero | 1
+Neo Bomberman | 1
+Magical Drop II | 1
+Viewpoint | 1
+Galaxy Fight | 1
+Kabuki Klash | 1
+Spinmaster | 1
+Ninja Combat | 1
+Ninja Commando | 1
+Karnov's Revenge | 1
+Blue's Journey | 1
+Thrash Rally | 1
+League Bowling | 1
+Top Player's Golf | 1
+Crossed Swords | 1
+Rage of the Dragons | 1
+Matrimelee | 1
+
+## retro-0005 | easy | Name an NES game
+notes: Any game released for the Nintendo Entertainment System / Famicom
+Super Mario Bros. | SMB | 20
+The Legend of Zelda | Zelda | 12
+Duck Hunt | 10
+Super Mario Bros. 3 | SMB3 | 10
+Mike Tyson's Punch-Out!! | Punch-Out!! | 8
+Metroid | 7
+Mega Man 2 | 6
+Mega Man | Rockman | 6
+Castlevania | 6
+Contra | 6
+Super Mario Bros. 2 | SMB2 | 5
+Tetris | 5
+Kid Icarus | 4
+Excitebike | 4
+Ninja Gaiden | 4
+Final Fantasy | 4
+Battletoads | 4
+DuckTales | 4
+Dragon Warrior | Dragon Quest | 3
+Zelda II: The Adventure of Link | Zelda II; The Adventure of Link | 3
+Double Dragon | 3
+Tecmo Bowl | 3
+Ice Climber | 3
+Kirby's Adventure | 3
+Teenage Mutant Ninja Turtles | TMNT | 3
+Balloon Fight | 2
+Dr. Mario | 2
+Castlevania III: Dracula's Curse | Castlevania III; Dracula's Curse | 2
+Castlevania II: Simon's Quest | Castlevania II; Simon's Quest | 2
+Metal Gear | 2
+Blaster Master | 2
+Bubble Bobble | 2
+Ghosts 'n Goblins | 2
+River City Ransom | 2
+Bionic Commando | 2
+StarTropics | 2
+Mega Man 3 | 2
+Chip 'n Dale Rescue Rangers | Rescue Rangers | 2
+Adventure Island | 2
+Donkey Kong | 2
+Mega Man 4 | 1
+Mega Man 5 | 1
+Mega Man 6 | 1
+Paperboy | 1
+Gradius | 1
+Life Force | 1
+Super C | 1
+Little Nemo: The Dream Master | Little Nemo | 1
+Faxanadu | 1
+Crystalis | 1
+Pac-Man | 1
+Galaga | 1
+Mario Bros. | 1
+Wrecking Crew | 1
+Gyromite | 1
+Ice Hockey | 1
+Kung Fu | 1
+Ghostbusters | 1
+Top Gun | 1
+Rad Racer | 1
+R.C. Pro-Am | 1
+Snake Rattle 'n' Roll | 1
+Solomon's Key | 1
+Shadowgate | 1
+Maniac Mansion | 1
+Rygar | 1
+Darkwing Duck | 1
+Jackal | 1
+Ikari Warriors | 1
+Bad Dudes | 1
+Bomberman | 1
+Lode Runner | 1
+
+## retro-0006 | medium | Name a game for the Atari 2600
+notes: Any game released for the Atari 2600 (Atari VCS)
+Pitfall! | 12
+E.T. the Extra-Terrestrial | E.T. | 10
+Adventure | 8
+Space Invaders | 8
+Pac-Man | 7
+Combat | 6
+Asteroids | 6
+Missile Command | 6
+Breakout | 5
+Yars' Revenge | 5
+River Raid | 5
+Frogger | 4
+Kaboom! | 4
+Donkey Kong | 3
+Enduro | 3
+Freeway | 2
+H.E.R.O. | 2
+Pitfall II: Lost Caverns | Pitfall II | 2
+Berzerk | 2
+Centipede | 2
+Haunted House | 2
+Warlords | 2
+Defender | 2
+Ms. Pac-Man | 2
+Megamania | 2
+Demon Attack | 2
+Raiders of the Lost Ark | 2
+Video Olympics | Pong | 1
+Video Pinball | 1
+Q*bert | 1
+Dig Dug | 1
+Galaxian | 1
+Phoenix | 1
+Superman | 1
+Air-Sea Battle | 1
+Surround | 1
+Outlaw | 1
+Solaris | 1
+Atlantis | 1
+Cosmic Ark | 1
+Spider Fighter | 1
+Chopper Command | 1
+Keystone Kapers | 1
+Fishing Derby | 1
+Skiing | 1
+Boxing | 1
+Stampede | 1
+Laser Blast | 1
+Barnstorming | 1
+Dragster | 1
+Kangaroo | 1
+Mario Bros. | 1
+Jungle Hunt | 1
+Moon Patrol | 1
+Popeye | 1
+Tutankham | 1
+Venture | 1
+Halloween | 1
+The Texas Chainsaw Massacre | 1
+Swordquest | 1
+Star Raiders | 1
+Circus Atari | 1
+Night Driver | 1
+Indy 500 | 1
+
+## retro-0007 | medium | Name a Castlevania game released before 2000
+notes: Any Castlevania-series game (incl. Kid Dracula and Haunted Castle) first released before 2000
+Castlevania: Symphony of the Night | Symphony of the Night; SotN | 18
+Castlevania | Castlevania NES; Castlevania 1 | 15
+Castlevania II: Simon's Quest | Simon's Quest; Castlevania 2 | 8
+Super Castlevania IV | Castlevania IV | 8
+Castlevania III: Dracula's Curse | Dracula's Curse; Castlevania 3 | 7
+Castlevania: Rondo of Blood | Rondo of Blood; Dracula X: Rondo of Blood | 6
+Castlevania: Bloodlines | Bloodlines; Castlevania: The New Generation | 4
+Castlevania 64 | Castlevania N64 | 3
+Castlevania: The Adventure | 2
+Castlevania II: Belmont's Revenge | Belmont's Revenge | 2
+Castlevania: Dracula X | 2
+Castlevania Legends | 1
+Castlevania: Legacy of Darkness | Legacy of Darkness | 1
+Haunted Castle | 1
+Vampire Killer | 1
+Kid Dracula | 1
+
+## retro-0008 | easy | Name a Super Nintendo (SNES) game
+notes: Any game released for the Super Nintendo / Super Famicom
+Super Mario World | SMW | 16
+The Legend of Zelda: A Link to the Past | A Link to the Past; ALttP | 12
+Super Metroid | 10
+Donkey Kong Country | DKC | 10
+Super Mario Kart | 9
+Chrono Trigger | 8
+Final Fantasy VI | FF6; Final Fantasy III (US) | 6
+Street Fighter II | 6
+Super Mario RPG | 6
+Star Fox | Starwing | 6
+EarthBound | 5
+Super Mario World 2: Yoshi's Island | Yoshi's Island | 5
+Secret of Mana | 5
+Mega Man X | 5
+Donkey Kong Country 2: Diddy's Kong Quest | Donkey Kong Country 2; DKC2 | 5
+F-Zero | 4
+Kirby Super Star | 3
+Super Mario All-Stars | 3
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Donkey Kong Country 3; DKC3 | 2
+Super Punch-Out!! | 2
+Super Castlevania IV | 2
+Contra III: The Alien Wars | Contra III | 2
+Final Fantasy IV | FF4; Final Fantasy II (US) | 2
+Mortal Kombat | 2
+Killer Instinct | 2
+SimCity | 2
+Harvest Moon | 2
+Teenage Mutant Ninja Turtles IV: Turtles in Time | Turtles in Time | 2
+Zombies Ate My Neighbors | 2
+Mario Paint | 2
+Mortal Kombat II | 1
+NBA Jam | 1
+Super Ghouls 'n Ghosts | 1
+ActRaiser | 1
+Pilotwings | 1
+Super Bomberman | 1
+Earthworm Jim | 1
+Aladdin | 1
+The Lion King | 1
+Illusion of Gaia | 1
+Terranigma | 1
+Lufia II: Rise of the Sinistrals | Lufia II | 1
+Breath of Fire | 1
+Breath of Fire II | 1
+Ogre Battle: The March of the Black Queen | Ogre Battle | 1
+Super Star Wars | 1
+Uniracers | 1
+Kirby's Dream Land 3 | 1
+Tetris Attack | 1
+Star Ocean | 1
+Kirby's Dream Course | 1
+
+## retro-0009 | hard | Name a game for the TurboGrafx-16 or PC Engine
+notes: Any HuCard or CD-ROM game released for the TurboGrafx-16 / PC Engine family
+Bonk's Adventure | PC Genjin | 12
+Blazing Lazers | Gunhed | 5
+Castlevania: Rondo of Blood | Rondo of Blood; Dracula X | 4
+Bonk's Revenge | 4
+Military Madness | Nectaris | 4
+Ys Book I & II | 4
+Splatterhouse | 4
+Keith Courage in Alpha Zones | 4
+R-Type | 3
+Bomberman '93 | 3
+Bomberman | 3
+Alien Crush | 3
+Devil's Crush | 3
+Neutopia | 3
+The Legendary Axe | 3
+Bonk 3: Bonk's Big Adventure | Bonk 3 | 2
+Neutopia II | 2
+Air Zonk | 2
+Lords of Thunder | 2
+Gate of Thunder | 2
+Dungeon Explorer | 2
+Bloody Wolf | 2
+China Warrior | 2
+Ninja Spirit | 2
+The Legendary Axe II | 1
+Victory Run | 1
+Galaga '90 | Galaga '88 | 1
+New Adventure Island | 1
+Soldier Blade | 1
+Super Star Soldier | 1
+Parasol Stars | 1
+Order of the Griffon | 1
+Cadash | 1
+Dragon Spirit | 1
+Vigilante | 1
+J.J. & Jeff | 1
+Dead Moon | 1
+Silent Debuggers | 1
+Valis II | 1
+Exile | 1
+Cotton | 1
+Fighting Street | 1
+Street Fighter II' Champion Edition | 1
+Psychosis | 1
+Shockman | 1
+Tricky Kick | 1
+World Court Tennis | 1
+Pac-Land | 1
+Final Lap Twin | 1
+Moto Roader | 1
+Power Golf | 1
+Monster Lair | 1
+Gradius | 1
+Salamander | 1
+Riot Zone | 1
+
+## retro-0010 | medium | Name a beat 'em up released before 2000
+notes: Side-scrolling or belt-scrolling brawlers (arcade or console) first released before 2000
+Streets of Rage | Bare Knuckle | 12
+Final Fight | 12
+Double Dragon | 10
+Streets of Rage 2 | Bare Knuckle II | 8
+Golden Axe | 7
+Teenage Mutant Ninja Turtles (arcade) | TMNT arcade; Teenage Mutant Ninja Turtles | 6
+Teenage Mutant Ninja Turtles: Turtles in Time | Turtles in Time | 6
+The Simpsons (arcade) | The Simpsons Arcade Game; The Simpsons | 4
+River City Ransom | 4
+Battletoads | 4
+X-Men (arcade) | X-Men | 3
+Bad Dudes vs. DragonNinja | Bad Dudes | 3
+Double Dragon II: The Revenge | Double Dragon II | 3
+Altered Beast | 3
+Streets of Rage 3 | 2
+Captain Commando | 2
+Cadillacs and Dinosaurs | 2
+Renegade | 2
+Comix Zone | 2
+Fighting Force | 2
+Final Fight 2 | 1
+Final Fight 3 | 1
+Golden Axe II | 1
+Golden Axe: The Revenge of Death Adder | Revenge of Death Adder | 1
+Dungeons & Dragons: Tower of Doom | Tower of Doom | 1
+Dungeons & Dragons: Shadow over Mystara | Shadow over Mystara | 1
+Alien vs. Predator | 1
+Knights of the Round | 1
+The King of Dragons | 1
+The Punisher | 1
+Battle Circuit | 1
+Armored Warriors | 1
+Kung-Fu Master | 1
+Vigilante | 1
+Spider-Man: The Video Game | 1
+Captain America and the Avengers | 1
+Growl | 1
+Crime Fighters | 1
+Vendetta | 1
+Ninja Baseball Bat Man | 1
+Undercover Cops | 1
+Night Slashers | 1
+Guardian Heroes | 1
+Die Hard Arcade | Dynamite Deka | 1
+Dynamite Cop | 1
+Mighty Final Fight | 1
+Burning Fight | 1
+P.O.W.: Prisoners of War | P.O.W. | 1
+Two Crude | Crude Buster | 1
+Splatterhouse | 1
+Batman Returns | 1
+
+## retro-0011 | easy | Name a video game mascot or hero from the 8-bit or 16-bit era
+notes: Lead characters of games released roughly 1983–1996 on 8-bit and 16-bit consoles or computers
+Mario | 18
+Sonic the Hedgehog | Sonic | 18
+Mega Man | Rockman | 8
+Pac-Man | 8
+Donkey Kong | 6
+Link | 5
+Kirby | 5
+Samus Aran | Samus | 4
+Alex Kidd | 4
+Earthworm Jim | 4
+Bubsy | 4
+Bonk | 3
+Yoshi | 3
+Tails | 3
+Knuckles | 3
+Bomberman | 3
+Simon Belmont | 2
+Dizzy | 2
+James Pond | 2
+Zool | 2
+ToeJam & Earl | ToeJam; Earl | 2
+Vectorman | 2
+Wonder Boy | 2
+Bub and Bob | Bub; Bob | 2
+Q*bert | 2
+Ecco the Dolphin | Ecco | 2
+Pit | 2
+Wario | 2
+Master Higgins | 2
+Cool Spot | 2
+Battletoads | 2
+Sparkster | 2
+Ristar | 2
+Aero the Acro-Bat | 2
+Kid Chameleon | 1
+Boogerman | 1
+Plok | 1
+Sir Arthur | Arthur | 1
+Awesome Possum | 1
+Mr. Nutz | 1
+Pulseman | 1
+Dynamite Headdy | Headdy | 1
+Rocky Rodent | 1
+Zero the Kamikaze Squirrel | 1
+Chuck Rock | 1
+Psycho Fox | 1
+Opa-Opa | 1
+Joe Musashi | 1
+Dig Dug | 1
+
+## retro-0012 | medium | Name a Mega Man game released before 2000
+notes: Classic, X and Legends games plus spin-offs first released before 2000 (Game Boy Mega Man II–V not listed to avoid confusion)
+Mega Man | Rockman; Mega Man 1 | 10
+Mega Man 2 | Rockman 2 | 10
+Mega Man X | 10
+Mega Man 3 | 6
+Mega Man X2 | 4
+Mega Man X4 | 4
+Mega Man 8 | 4
+Mega Man Legends | Rockman DASH | 4
+Mega Man 4 | 3
+Mega Man 5 | 3
+Mega Man 7 | 3
+Mega Man X3 | 3
+Mega Man 6 | 2
+Mega Man: The Wily Wars | Wily Wars | 2
+Mega Man & Bass | Rockman & Forte | 1
+Mega Man: Dr. Wily's Revenge | Dr. Wily's Revenge | 1
+The Misadventures of Tron Bonne | Tron Bonne | 1
+Mega Man: The Power Battle | The Power Battle | 1
+Mega Man 2: The Power Fighters | The Power Fighters | 1
+Mega Man Soccer | 1
+Mega Man Battle & Chase | 1
+Super Adventure Rockman | 1
+
+## retro-0013 | hard | Name a game for the Sega Master System
+notes: Any game released for the Sega Master System / Mark III (including built-in games)
+Alex Kidd in Miracle World | 12
+Sonic the Hedgehog | 8
+Wonder Boy III: The Dragon's Trap | The Dragon's Trap | 6
+Phantasy Star | 6
+Hang-On | 4
+Shinobi | 4
+Fantasy Zone | 4
+Castle of Illusion Starring Mickey Mouse | Castle of Illusion | 4
+Psycho Fox | 3
+Wonder Boy | 3
+Wonder Boy in Monster Land | 3
+Golden Axe Warrior | 3
+Sonic the Hedgehog 2 | 3
+Out Run | 3
+Safari Hunt | 2
+After Burner | 2
+Space Harrier | 2
+Ys: The Vanished Omens | 2
+Kenseiden | 2
+Zillion | 2
+R-Type | 2
+Double Dragon | 2
+Asterix | 2
+Land of Illusion Starring Mickey Mouse | Land of Illusion | 2
+Alex Kidd in Shinobi World | 2
+Snail Maze | 2
+Black Belt | 1
+Alex Kidd: The Lost Stars | 1
+Alex Kidd in High-Tech World | 1
+Ninja Gaiden | 1
+Power Strike | 1
+Aztec Adventure | 1
+Rastan | 1
+Rampage | 1
+Spellcaster | 1
+Golvellius | 1
+Miracle Warriors | 1
+Lord of the Sword | 1
+Alien Syndrome | 1
+Altered Beast | 1
+Thunder Blade | 1
+Shooting Gallery | 1
+Sonic Chaos | 1
+Streets of Rage | 1
+Mortal Kombat | 1
+Bomber Raid | 1
+Fantasy Zone II | 1
+Global Defense | 1
+Penguin Land | 1
+Ghost House | 1
+Choplifter | 1
+Wonder Boy in Monster World | 1
+Ecco the Dolphin | 1
+Master of Darkness | 1
+Gauntlet | 1
+Galaxy Force | 1
+
+## retro-0014 | medium | Name a shoot 'em up (shmup) released before 2000
+notes: Vertical, horizontal or fixed-screen shooters (arcade or console) first released before 2000
+R-Type | 10
+Gradius | Nemesis | 10
+Galaga | 6
+Space Invaders | 6
+Xevious | 5
+1942 | 5
+Raiden | 5
+Salamander | Life Force | 3
+1943: The Battle of Midway | 1943 | 3
+Thunder Force IV | Lightening Force | 3
+Radiant Silvergun | 3
+DoDonPachi | 3
+Darius | 3
+Defender | 3
+Zero Wing | 3
+Einhänder | 3
+Asteroids | 2
+Thunder Force III | 2
+DonPachi | 2
+Batsugun | 2
+Truxton | Tatsujin | 2
+Twin Cobra | 2
+Strikers 1945 | 2
+Parodius | 2
+TwinBee | 2
+Fantasy Zone | 2
+Space Harrier | 2
+Axelay | 2
+Battle Garegga | 2
+Galaxian | 2
+Tiger-Heli | 1
+19XX: The War Against Destiny | 19XX | 1
+Darius Gaiden | 1
+G-Darius | 1
+Super R-Type | 1
+R-Type III | 1
+R-Type Delta | 1
+Gunbird | 1
+Blazing Lazers | 1
+Lords of Thunder | 1
+Soldier Blade | 1
+Gate of Thunder | 1
+Silpheed | 1
+Musha | 1
+Gley Lancer | 1
+Hellfire | 1
+Gun.Smoke | 1
+Gaplus | 1
+Phoenix | 1
+Scramble | 1
+Zaxxon | 1
+Gyruss | 1
+Star Soldier | 1
+Raiden II | 1
+Sky Shark | 1
+Gradius II | 1
+Gradius III | 1
+Thunder Cross | 1
+Image Fight | 1
+In the Hunt | 1
+Pulstar | 1
+Blazing Star | 1
+Mars Matrix | 1
+Giga Wing | 1
+Guwange | 1
+ESP Ra.De. | 1
+RayForce | 1
+RayStorm | 1
+
+## retro-0015 | easy | Name a Sega Genesis (Mega Drive) game
+notes: Any game released for the Sega Genesis / Mega Drive
+Sonic the Hedgehog | Sonic 1 | 18
+Sonic the Hedgehog 2 | Sonic 2 | 15
+Sonic the Hedgehog 3 | Sonic 3 | 8
+Streets of Rage 2 | 8
+Sonic & Knuckles | 6
+Streets of Rage | 5
+Golden Axe | 5
+Altered Beast | 5
+Ecco the Dolphin | 5
+Earthworm Jim | 5
+Aladdin | 5
+Gunstar Heroes | 4
+ToeJam & Earl | 4
+Mortal Kombat | 4
+Phantasy Star IV | 3
+Shining Force | 3
+Castle of Illusion Starring Mickey Mouse | Castle of Illusion | 3
+Street Fighter II: Special Champion Edition | 3
+Comix Zone | 3
+Vectorman | 3
+Road Rash | 3
+Streets of Rage 3 | 2
+Phantasy Star II | 2
+Shining Force II | 2
+The Lion King | 2
+Mortal Kombat II | 2
+NBA Jam | 2
+John Madden Football | Madden NFL | 2
+Ristar | 2
+Shinobi III: Return of the Ninja Master | Shinobi III | 2
+The Revenge of Shinobi | 2
+Contra: Hard Corps | 2
+Castlevania: Bloodlines | 2
+Rocket Knight Adventures | 2
+Kid Chameleon | 2
+Columns | 2
+Dr. Robotnik's Mean Bean Machine | 2
+Sonic Spinball | 2
+Strider | 2
+Desert Strike | 2
+Michael Jackson's Moonwalker | Moonwalker | 2
+Dynamite Headdy | 1
+Sonic 3D Blast | 1
+Landstalker | 1
+Beyond Oasis | 1
+Road Rash II | 1
+Thunder Force III | 1
+Thunder Force IV | 1
+Ghouls 'n Ghosts | 1
+Jungle Strike | 1
+Micro Machines | 1
+Cool Spot | 1
+Zombies Ate My Neighbors | 1
+ToeJam & Earl in Panic on Funkotron | 1
+Bubsy | 1
+Splatterhouse 2 | 1
+Mega Turrican | 1
+Flashback | 1
+Alien Soldier | 1
+Herzog Zwei | 1
+World of Illusion | 1
+QuackShot | 1
+Mutant League Football | 1
+General Chaos | 1
+Eternal Champions | 1
+Shadow Dancer | 1
+E-SWAT | 1
+Wonder Boy in Monster World | 1
+Musha | 1
+
+## retro-0016 | hard | Name a boss from a Castlevania game released before 2000
+notes: Bosses from Castlevania games first released before 2000 (classic, Rondo, Symphony of the Night, N64 etc.)
+Dracula | Count Dracula | 18
+Death | Grim Reaper | 12
+Medusa | Medusa Head | 6
+Frankenstein's Monster | Frankenstein; The Creature | 6
+Giant Bat | Phantom Bat; Vampire Bat | 5
+Mummy | Mummy Man | 4
+Carmilla | 4
+Legion | Granfaloon | 3
+Galamoth | 3
+Succubus | 3
+Olrox | 3
+Doppelganger | Doppleganger | 3
+Shaft | 3
+Slogra | 2
+Gaibon | 2
+Akmodan II | 2
+Beelzebub | 2
+Werewolf | 2
+Minotaur | 2
+Cerberus | 2
+Richter Belmont | Richter | 2
+Cyclops | 1
+Karasuman | 1
+Scylla | 1
+Hippogryph | 1
+Lesser Demon | 1
+Darkwing Bat | 1
+Actrise | 1
+
+## retro-0017 | medium | Name a Konami arcade game released before 2000
+notes: Coin-op games developed or published by Konami, first released before 2000
+Frogger | 14
+Teenage Mutant Ninja Turtles | TMNT | 10
+The Simpsons | The Simpsons Arcade Game | 8
+Gradius | Nemesis | 7
+X-Men | 6
+Contra | Gryzor | 6
+Track & Field | Hyper Olympic | 6
+Dance Dance Revolution | DDR | 5
+Time Pilot | 4
+Gyruss | 4
+Sunset Riders | 4
+Scramble | 3
+Teenage Mutant Ninja Turtles: Turtles in Time | Turtles in Time | 3
+Lethal Enforcers | 3
+Super Cobra | 2
+Hyper Sports | 2
+Circus Charlie | 2
+Yie Ar Kung-Fu | 2
+Salamander | Life Force | 2
+Green Beret | Rush'n Attack | 2
+TwinBee | 2
+Beatmania | 2
+Silent Scope | 2
+Haunted Castle | 1
+Vendetta | 1
+Aliens | 1
+Parodius | 1
+Jackal | 1
+Combat School | 1
+Double Dribble | 1
+Mikie | 1
+Roc'n Rope | 1
+Pooyan | 1
+Tutankham | 1
+Juno First | 1
+Mega Zone | 1
+Gradius II | 1
+Gradius III | 1
+Thunder Cross | 1
+Crime Fighters | 1
+Bucky O'Hare | 1
+G.I. Joe | 1
+Mystic Warriors | 1
+Metamorphic Force | 1
+Asterix | 1
+Wild West C.O.W.-Boys of Moo Mesa | 1
+Run and Gun | 1
+Pop'n Music | 1
+Ajax | 1
+Jungler | 1
+
+## retro-0018 | easy | Name a Sonic the Hedgehog character introduced before 2000
+notes: Characters who first appeared in a Sonic video game released before 2000 (cartoon/comic-only characters do not count)
+Sonic | Sonic the Hedgehog | 20
+Tails | Miles Prower; Miles Tails Prower | 16
+Knuckles | Knuckles the Echidna | 14
+Dr. Robotnik | Robotnik; Dr. Eggman; Eggman | 14
+Amy Rose | Amy | 8
+Metal Sonic | 6
+Big the Cat | Big | 4
+Chaos | Perfect Chaos | 4
+E-102 Gamma | Gamma | 3
+Espio | Espio the Chameleon | 3
+Vector | Vector the Crocodile | 3
+Charmy Bee | Charmy | 2
+Mighty the Armadillo | Mighty | 2
+Fang the Sniper | Nack the Weasel; Fang; Nack | 2
+Tikal | 2
+Mecha Sonic | 2
+Chao | 2
+Tails Doll | 2
+Super Sonic | 2
+Ray the Flying Squirrel | Ray | 1
+Bean the Dynamite | Bean | 1
+Bark the Polar Bear | Bark | 1
+Froggy | 1
+Flicky | Flickies | 1
+Metal Knuckles | 1
+Heavy and Bomb | 1
+EggRobo | 1
+E-101 Beta | Beta | 1
+ZERO | E-100 Alpha | 1
+
+## retro-0019 | medium | Name a run-and-gun game released before 2000
+notes: Run-and-gun shooters (side-scrolling or top-down), first released before 2000
+Contra | Probotector | 15
+Metal Slug | 12
+Contra III: The Alien Wars | Contra III; Super Probotector | 6
+Gunstar Heroes | 6
+Commando | 5
+Sunset Riders | 5
+Super C | Super Contra | 4
+Contra: Hard Corps | Hard Corps | 4
+Metal Slug 2 | 4
+Ikari Warriors | 4
+Smash TV | 4
+Metal Slug X | 3
+Robotron: 2084 | Robotron | 3
+Alien Soldier | 2
+Shock Troopers | 2
+Mercs | 2
+Midnight Resistance | 2
+Heavy Barrel | 2
+Total Carnage | 2
+Gun.Smoke | 2
+Turrican | 2
+Wild Guns | 2
+Bloody Wolf | 1
+Guerrilla War | 1
+Operation C | 1
+Contra: Legacy of War | 1
+C: The Contra Adventure | 1
+Turrican II: The Final Fight | Turrican II | 1
+Super Turrican | 1
+Mega Turrican | 1
+Jackal | 1
+Shatterhand | 1
+Narc | 1
+Nam-1975 | 1
+Cybernator | 1
+
+## retro-0020 | hard | Name a game released on the Sega Saturn
+notes: Any game released for the Sega Saturn (any region)
+Nights into Dreams | NiGHTS | 10
+Panzer Dragoon Saga | 6
+Panzer Dragoon | 6
+Virtua Fighter 2 | 5
+Daytona USA | 5
+Sega Rally Championship | Sega Rally | 5
+Virtua Cop | 4
+Guardian Heroes | 4
+Radiant Silvergun | 4
+Virtua Fighter | 3
+Panzer Dragoon II Zwei | Panzer Dragoon Zwei | 3
+Burning Rangers | 3
+Shining Force III | 3
+Saturn Bomberman | 3
+Sonic R | 2
+Sonic 3D Blast | 2
+Sonic Jam | 2
+Christmas Nights | 2
+Clockwork Knight | 2
+Bug! | 2
+Fighters Megamix | 2
+Fighting Vipers | 2
+Dragon Force | 2
+Grandia | 2
+Sakura Wars | 2
+Tomb Raider | 2
+Last Bronx | 1
+Astal | 1
+Magic Knight Rayearth | 1
+Lunar: Silver Star Story | 1
+Street Fighter Alpha 2 | 1
+X-Men vs. Street Fighter | 1
+Marvel Super Heroes | 1
+Resident Evil | 1
+Castlevania: Symphony of the Night | Symphony of the Night | 1
+Mr. Bones | 1
+Deep Fear | 1
+Enemy Zero | 1
+Darius Gaiden | 1
+Silhouette Mirage | 1
+Dead or Alive | 1
+Virtua On | Cyber Troopers Virtual-On | 1
+Die Hard Arcade | 1
+The House of the Dead | 1
+Albert Odyssey | 1
+Shining the Holy Ark | 1
+Shining Wisdom | 1
+Thunder Force V | 1
+Layer Section | Galactic Attack | 1
+Princess Crown | 1
+Duke Nukem 3D | 1
+Quake | 1
+Exhumed | PowerSlave | 1
+Worms | 1
+Baku Baku Animal | 1
+Manx TT Super Bike | 1
+Sega Touring Car Championship | 1
+Athlete Kings | 1
+Virtua Racing | 1
+
+## retro-0021 | easy | Name a game playable on the original Game Boy
+notes: Game Boy games, including dual-mode (black) cartridges that also run on the original Game Boy
+Tetris | 18
+Pokémon Red | 10
+The Legend of Zelda: Link's Awakening | Link's Awakening | 10
+Pokémon Blue | 8
+Super Mario Land | 8
+Kirby's Dream Land | 6
+Super Mario Land 2: 6 Golden Coins | Super Mario Land 2 | 5
+Metroid II: Return of Samus | Metroid II | 5
+Wario Land: Super Mario Land 3 | Wario Land; Super Mario Land 3 | 4
+Pokémon Yellow | 4
+Donkey Kong | Donkey Kong '94 | 3
+Donkey Kong Land | 3
+Dr. Mario | 3
+Final Fantasy Adventure | Mystic Quest | 3
+Pokémon Gold | 2
+Pokémon Silver | 2
+Kirby's Dream Land 2 | 2
+Mega Man: Dr. Wily's Revenge | 2
+The Final Fantasy Legend | 2
+Castlevania: The Adventure | 2
+Gargoyle's Quest | 2
+Alleyway | 2
+DuckTales | 2
+Teenage Mutant Ninja Turtles: Fall of the Foot Clan | Fall of the Foot Clan | 2
+Donkey Kong Land 2 | 1
+Donkey Kong Land III | 1
+Mega Man II | 1
+Mega Man III | 1
+Castlevania II: Belmont's Revenge | 1
+Batman | 1
+Bionic Commando | 1
+Kid Icarus: Of Myths and Monsters | 1
+Operation C | 1
+Qix | 1
+Baseball | 1
+Tennis | 1
+Golf | 1
+F-1 Race | 1
+Balloon Kid | 1
+Radar Mission | 1
+Solar Striker | 1
+Yoshi | 1
+Mario's Picross | 1
+Kirby's Pinball Land | 1
+Wave Race | 1
+Tetris Attack | 1
+Mole Mania | 1
+Revenge of the 'Gator | 1
+Bubble Bobble | 1
+Harvest Moon GB | 1
+Game & Watch Gallery | 1
+Pocket Bomberman | 1
+Pac-Man | 1
+Street Fighter II | 1
+Mortal Kombat | 1
+Wario Land II | 1
+Pokémon Green | 1
+
+## retro-0022 | medium | Name a zone from Sonic 1, 2, 3, CD or Sonic & Knuckles
+notes: Zones from the Genesis/Mega-CD games; the word "Zone" is optional
+Green Hill Zone | Green Hill | 20
+Emerald Hill Zone | Emerald Hill | 8
+Chemical Plant Zone | Chemical Plant | 8
+Casino Night Zone | Casino Night | 7
+IceCap Zone | IceCap | 6
+Marble Zone | Marble | 5
+Labyrinth Zone | Labyrinth | 5
+Angel Island Zone | Angel Island | 5
+Hydrocity Zone | Hydrocity | 5
+Carnival Night Zone | Carnival Night | 5
+Spring Yard Zone | Spring Yard | 4
+Scrap Brain Zone | Scrap Brain | 4
+Aquatic Ruin Zone | Aquatic Ruin | 4
+Mystic Cave Zone | Mystic Cave | 4
+Oil Ocean Zone | Oil Ocean | 4
+Metropolis Zone | Metropolis | 4
+Mushroom Hill Zone | Mushroom Hill | 4
+Sandopolis Zone | Sandopolis | 4
+Sky Sanctuary Zone | Sky Sanctuary | 4
+Star Light Zone | Star Light | 3
+Hill Top Zone | Hill Top | 3
+Sky Chase Zone | Sky Chase | 3
+Wing Fortress Zone | Wing Fortress | 3
+Death Egg Zone | Death Egg | 3
+Marble Garden Zone | Marble Garden | 3
+Launch Base Zone | Launch Base | 3
+Flying Battery Zone | Flying Battery | 3
+Lava Reef Zone | Lava Reef | 3
+Palmtree Panic | Palmtree Panic Zone | 3
+Stardust Speedway | Stardust Speedway Zone | 3
+Hidden Palace Zone | Hidden Palace | 2
+The Doomsday Zone | Doomsday | 2
+Collision Chaos | Collision Chaos Zone | 2
+Tidal Tempest | Tidal Tempest Zone | 2
+Quartz Quadrant | Quartz Quadrant Zone | 2
+Wacky Workbench | Wacky Workbench Zone | 2
+Metallic Madness | Metallic Madness Zone | 2
+Final Zone | 1
+
+## retro-0023 | medium | Name a light gun game released before 2000
+notes: Arcade or console games played with a light gun, first released before 2000
+Duck Hunt | 18
+Time Crisis | 8
+The House of the Dead | 8
+Virtua Cop | 6
+Operation Wolf | 5
+Hogan's Alley | 4
+Lethal Enforcers | 4
+Point Blank | 4
+Area 51 | 3
+Terminator 2: Judgment Day | Terminator 2; T2 | 3
+Mad Dog McCree | 3
+Wild Gunman | 3
+The House of the Dead 2 | 3
+Time Crisis II | 2
+Virtua Cop 2 | 2
+Silent Scope | 2
+Safari Hunt | 2
+Operation Thunderbolt | 1
+Lethal Enforcers II: Gun Fighters | Lethal Enforcers II | 1
+Crypt Killer | 1
+Police Trainer | 1
+Gunblade NY | 1
+Steel Gunner | 1
+Space Gun | 1
+Beast Busters | 1
+Chiller | 1
+Who Shot Johnny Rock? | 1
+Revolution X | 1
+Maximum Force | 1
+Elemental Gearbolt | 1
+Shooting Gallery | 1
+Gumshoe | 1
+Barker Bill's Trick Shooting | 1
+Laser Invasion | 1
+Crime Patrol | 1
+Mechanized Attack | 1
+
+## retro-0024 | hard | Name a game for the Commodore 64
+notes: Any game released for the Commodore 64
+Impossible Mission | 6
+The Last Ninja | 6
+Maniac Mansion | 5
+Boulder Dash | 5
+Paradroid | 4
+Turrican | 4
+The Great Giana Sisters | Giana Sisters | 4
+Wizball | 3
+Uridium | 3
+International Karate + | IK+ | 3
+Bruce Lee | 3
+Summer Games | 3
+Elite | 3
+Zak McKracken and the Alien Mindbenders | Zak McKracken | 2
+Winter Games | 2
+California Games | 2
+Sid Meier's Pirates! | Pirates! | 2
+Choplifter | 2
+Spy vs. Spy | 2
+Lode Runner | 2
+Archon | 2
+M.U.L.E. | 2
+Commando | 2
+Ghosts 'n Goblins | 2
+Bubble Bobble | 2
+Barbarian | 2
+Monty on the Run | 2
+Jumpman | 2
+Skate or Die! | 2
+Defender of the Crown | 2
+Ghostbusters | 2
+The Way of the Exploding Fist | 2
+Pitstop II | 1
+Raid on Bungeling Bay | 1
+Ultima IV: Quest of the Avatar | Ultima IV | 1
+The Bard's Tale | 1
+Pool of Radiance | 1
+Zork | 1
+Creatures | 1
+Mayhem in Monsterland | 1
+Katakis | 1
+Armalyte | 1
+Delta | 1
+Thing on a Spring | 1
+Wizard of Wor | 1
+Forbidden Forest | 1
+Beach-Head | 1
+Raid over Moscow | 1
+Druid | 1
+Gauntlet | 1
+Paperboy | 1
+Little Computer People | 1
+Hacker | 1
+Mercenary | 1
+Dropzone | 1
+Nebulus | 1
+RoboCop | 1
+Wasteland | 1
+Head over Heels | 1
+Seven Cities of Gold | 1
+Racing Destruction Set | 1
+
+## retro-0025 | easy | Name a game based on a movie or TV show, released before 2000
+notes: Licensed games adapting a film or TV series, first released before 2000 (comic-book-only licenses do not count)
+GoldenEye 007 | GoldenEye | 15
+E.T. the Extra-Terrestrial | E.T. | 8
+DuckTales | 8
+Aladdin | 8
+The Lion King | 6
+Teenage Mutant Ninja Turtles | TMNT | 6
+The Simpsons | The Simpsons Arcade Game | 5
+Jurassic Park | 4
+Ghostbusters | 4
+Batman | 4
+Super Star Wars | 4
+Bart vs. the Space Mutants | 3
+Back to the Future | 3
+Star Wars | 3
+RoboCop | 3
+Terminator 2: Judgment Day | Terminator 2 | 3
+Top Gun | 3
+Chip 'n Dale Rescue Rangers | Rescue Rangers | 3
+Batman Returns | 2
+Star Wars: Shadows of the Empire | Shadows of the Empire | 2
+Star Wars Episode I: Racer | Episode I Racer | 2
+Alien 3 | 2
+Home Alone | 2
+Darkwing Duck | 2
+Tiny Toon Adventures | 2
+Raiders of the Lost Ark | 2
+Indiana Jones and the Fate of Atlantis | 2
+Die Hard Trilogy | 2
+Toy Story | 2
+Friday the 13th | 2
+Jaws | 2
+Mighty Morphin Power Rangers | Power Rangers | 2
+Who Framed Roger Rabbit | 1
+TaleSpin | 1
+Animaniacs | 1
+Indiana Jones and the Temple of Doom | 1
+Blade Runner | 1
+Mission: Impossible | 1
+Tomorrow Never Dies | 1
+A Bug's Life | 1
+Hercules | 1
+The Jungle Book | 1
+Beauty and the Beast | 1
+The Little Mermaid | 1
+Pinocchio | 1
+The Ren & Stimpy Show | Ren & Stimpy | 1
+Rugrats: Search for Reptar | 1
+Star Trek: 25th Anniversary | 1
+Godzilla | 1
+A Nightmare on Elm Street | 1
+Gremlins 2: The New Batch | Gremlins 2 | 1
+Ghostbusters II | 1
+Total Recall | 1
+Predator | 1
+The Addams Family | 1
+Hook | 1
+Cliffhanger | 1
+Platoon | 1
+
+## retro-0026 | medium | Name a classic Taito coin-op
+notes: Coin-op games developed by Taito, first released before 2000
+Space Invaders | 18
+Bubble Bobble | 12
+Arkanoid | 8
+Puzzle Bobble | Bust-a-Move | 6
+Elevator Action | 5
+Rainbow Islands | 4
+Qix | 4
+Operation Wolf | 4
+Chase H.Q. | 4
+Darius | 4
+The NewZealand Story | 3
+Rastan | 3
+The Ninja Warriors | 2
+Kiki Kaikai | 1
+Jungle King | Jungle Hunt | 1
+Front Line | 1
+Lunar Rescue | 1
+Cadash | 1
+Night Striker | 1
+RayForce | 1
+RayStorm | 1
+Sonic Blast Man | 1
+Elevator Action Returns | 1
+Bubble Symphony | 1
+Bubble Memories | 1
+Western Gun | 1
+Space Gun | 1
+Continental Circus | 1
+Darius II | 1
+Darius Gaiden | 1
+G-Darius | 1
+Operation Thunderbolt | 1
+Syvalion | 1
+Top Speed | 1
+
+## retro-0027 | medium | Name a point-and-click adventure game released before 2000
+notes: Graphic adventure games (mostly PC/Amiga) first released before 2000
+The Secret of Monkey Island | Monkey Island | 15
+Grim Fandango | 8
+Day of the Tentacle | 7
+Myst | 6
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 5
+Full Throttle | 5
+Sam & Max Hit the Road | Sam & Max | 5
+Maniac Mansion | 5
+King's Quest | 5
+The Curse of Monkey Island | 4
+Broken Sword: The Shadow of the Templars | Broken Sword | 4
+Space Quest | 3
+Leisure Suit Larry | 3
+Gabriel Knight: Sins of the Fathers | Gabriel Knight | 3
+Indiana Jones and the Fate of Atlantis | Fate of Atlantis | 3
+Police Quest | 2
+Loom | 2
+Discworld | 2
+Beneath a Steel Sky | 2
+Simon the Sorcerer | 2
+The Dig | 2
+Zak McKracken and the Alien Mindbenders | Zak McKracken | 2
+Riven | 2
+The 7th Guest | 2
+Quest for Glory | 2
+I Have No Mouth, and I Must Scream | 1
+Blade Runner | 1
+Toonstruck | 1
+Phantasmagoria | 1
+Lure of the Temptress | 1
+The Longest Journey | 1
+Shadow of the Comet | 1
+Return to Zork | 1
+Flight of the Amazon Queen | 1
+The Legend of Kyrandia | Kyrandia | 1
+
+## retro-0028 | easy | Name a 3D platformer released before 2000
+notes: Fully 3D platform games first released before 2000 (2.5D side-scrollers do not count)
+Super Mario 64 | Mario 64 | 18
+Crash Bandicoot | 15
+Spyro the Dragon | Spyro | 12
+Banjo-Kazooie | 12
+Donkey Kong 64 | DK64 | 5
+Crash Bandicoot 2: Cortex Strikes Back | Crash Bandicoot 2; Crash 2 | 4
+Crash Bandicoot: Warped | Crash Bandicoot 3; Crash 3 | 4
+Sonic Adventure | 4
+Spyro 2: Ripto's Rage! | Spyro 2; Gateway to Glimmer | 3
+Rayman 2: The Great Escape | Rayman 2 | 3
+Croc: Legend of the Gobbos | Croc | 3
+Ape Escape | 3
+Gex: Enter the Gecko | 2
+Bubsy 3D | 2
+Jumping Flash! | 2
+Glover | 1
+Bugs Bunny: Lost in Time | 1
+Chameleon Twist | 1
+Jersey Devil | 1
+Space Station Silicon Valley | 1
+Gex 3: Deep Cover Gecko | Gex 3 | 1
+Croc 2 | 1
+Toy Story 2: Buzz Lightyear to the Rescue | Toy Story 2 | 1
+Rocket: Robot on Wheels | 1
+Pac-Man World | 1
+Blasto | 1
+Bug! | 1
+
+## retro-0029 | hard | Name a Badnik enemy from Sonic 1 or Sonic 2 (Genesis)
+notes: Robot enemies from the 16-bit Sonic the Hedgehog (1991) or Sonic the Hedgehog 2 (1992)
+Motobug | 8
+Buzz Bomber | 6
+Crabmeat | 6
+Chopper | 5
+Newtron | 3
+Caterkiller | 3
+Batbrain | 3
+Orbinaut | 3
+Masher | 3
+Buzzer | 3
+Coconuts | 3
+Roller | 2
+Ball Hog | 2
+Bomb | 2
+Burrobot | 2
+Jaws | 2
+Grabber | 2
+Spiny | 2
+Rexon | 2
+Asteron | 2
+Shellcracker | 2
+Slicer | 2
+Grounder | 2
+Spiker | 1
+Crawl | 1
+Whisp | 1
+Sol | 1
+Aquis | 1
+Octus | 1
+Clucker | 1
+Balkiry | 1
+Nebula | 1
+Turtloid | 1
+Flasher | 1
+Crawlton | 1
+Chop Chop | 1
+
+## retro-0030 | medium | Name a Disney game from the 8-bit or 16-bit era
+notes: Disney-licensed games on 8-bit and 16-bit consoles and handhelds (NES, SNES, Genesis, Master System, Game Gear, Game Boy)
+DuckTales | 14
+Aladdin | 14
+The Lion King | 10
+Chip 'n Dale Rescue Rangers | Rescue Rangers | 7
+Castle of Illusion Starring Mickey Mouse | Castle of Illusion | 6
+The Magical Quest Starring Mickey Mouse | Magical Quest | 4
+QuackShot | 3
+World of Illusion | 3
+Goof Troop | 3
+Darkwing Duck | 3
+Mickey Mania | 3
+Toy Story | 3
+TaleSpin | 2
+The Little Mermaid | 2
+The Jungle Book | 2
+DuckTales 2 | 2
+Land of Illusion Starring Mickey Mouse | Land of Illusion | 2
+Mickey Mousecapade | 2
+Chip 'n Dale Rescue Rangers 2 | 1
+Beauty and the Beast | 1
+Pocahontas | 1
+Maui Mallard in Cold Shadow | Maui Mallard | 1
+Bonkers | 1
+Gargoyles | 1
+Fantasia | 1
+Legend of Illusion Starring Mickey Mouse | Legend of Illusion | 1
+Mickey's Dangerous Chase | 1
+Deep Duck Trouble Starring Donald Duck | Deep Duck Trouble | 1
+The Great Circus Mystery Starring Mickey & Minnie | The Great Circus Mystery | 1
+Adventures in the Magic Kingdom | 1
+The Lucky Dime Caper Starring Donald Duck | The Lucky Dime Caper | 1
+Mickey's Ultimate Challenge | 1
+
+## retro-0031 | easy | Name a game made or published by Sega before 2000
+notes: Arcade or home games developed or published by Sega, first released before 2000
+Sonic the Hedgehog | Sonic | 18
+Streets of Rage | 8
+Golden Axe | 7
+Altered Beast | 6
+Sonic the Hedgehog 2 | Sonic 2 | 6
+Out Run | 6
+Virtua Fighter | 5
+Shinobi | 5
+Phantasy Star | 4
+Alex Kidd in Miracle World | Alex Kidd | 4
+Daytona USA | 4
+Ecco the Dolphin | 4
+Space Harrier | 4
+After Burner | 4
+Hang-On | 3
+Nights into Dreams | NiGHTS | 3
+Panzer Dragoon | 3
+Virtua Cop | 3
+The House of the Dead | 3
+Sega Rally Championship | Sega Rally | 3
+Shenmue | 3
+Sonic Adventure | 3
+Crazy Taxi | 3
+Comix Zone | 2
+ToeJam & Earl | 2
+Shining Force | 2
+Vectorman | 2
+Kid Chameleon | 2
+Columns | 2
+Fantasy Zone | 2
+Wonder Boy | 2
+Zaxxon | 2
+Gunstar Heroes | 2
+Ristar | 2
+Burning Rangers | 1
+Clockwork Knight | 1
+Congo Bongo | 1
+Bonanza Bros. | 1
+Power Drift | 1
+Super Monaco GP | 1
+Virtua Racing | 1
+Sega Bass Fishing | 1
+Die Hard Arcade | 1
+Fighting Vipers | 1
+Last Bronx | 1
+Knuckles' Chaotix | 1
+Sonic R | 1
+Dynamite Headdy | 1
+Landstalker | 1
+Seaman | 1
+Space Channel 5 | 1
+Samba de Amigo | 1
+Sakura Wars | 1
+Thunder Blade | 1
+Galaxy Force | 1
+Turbo | 1
+
+## retro-0032 | medium | Name an arcade game developed by Namco before 2000
+notes: Coin-op games developed by Namco, first released before 2000
+Pac-Man | 18
+Galaga | 14
+Dig Dug | 8
+Galaxian | 6
+Pole Position | 6
+Tekken | 6
+Ridge Racer | 5
+Time Crisis | 5
+Xevious | 4
+Mappy | 4
+Rally-X | 3
+Point Blank | 3
+Rolling Thunder | 3
+Splatterhouse | 3
+Pac-Land | 3
+Pac-Mania | 2
+Bosconian | 2
+Gaplus | 2
+Galaga '88 | 2
+Dragon Spirit | 2
+Sky Kid | 2
+The Tower of Druaga | 2
+Soul Edge | Soul Blade | 2
+Soulcalibur | 2
+Super Pac-Man | 2
+Pole Position II | 1
+Final Lap | 1
+Winning Run | 1
+Ace Driver | 1
+Cyber Sled | 1
+Alpine Racer | 1
+Prop Cycle | 1
+Tank Battalion | 1
+Gee Bee | 1
+King & Balloon | 1
+Libble Rabble | 1
+Baraduke | 1
+Metro-Cross | 1
+Dig Dug II | 1
+Phozon | 1
+Assault | 1
+Ordyne | 1
+Warp & Warp | 1
+Bomb Bee | 1
+Starblade | 1
+Tokyo Wars | 1
+Dunk Mania | 1
+Mr. Driller | 1
+
+## retro-0033 | hard | Name a real pinball machine released before 2000
+notes: Physical (not video) pinball tables from any manufacturer, released before 2000
+The Addams Family | 12
+Twilight Zone | 6
+Medieval Madness | 6
+Attack from Mars | 5
+Black Knight | 4
+Funhouse | 4
+Theatre of Magic | 3
+Monster Bash | 3
+Star Trek: The Next Generation | 3
+Terminator 2: Judgment Day | Terminator 2 | 3
+Indiana Jones: The Pinball Adventure | Indiana Jones | 2
+Elvira and the Party Monsters | 2
+Bride of Pin·Bot | 2
+Pin·Bot | 2
+Fireball | 2
+Eight Ball Deluxe | 2
+Cirqus Voltaire | 2
+Creature from the Black Lagoon | 2
+High Speed | 2
+Gorgar | 2
+Jurassic Park | 2
+Star Wars | 2
+Xenon | 1
+Haunted House | 1
+Scared Stiff | 1
+Tales of the Arabian Nights | 1
+Whirlwind | 1
+Earthshaker | 1
+Space Shuttle | 1
+Firepower | 1
+Black Hole | 1
+The Getaway: High Speed II | 1
+The Simpsons | 1
+Johnny Mnemonic | 1
+Cactus Canyon | 1
+Revenge from Mars | 1
+Junk Yard | 1
+White Water | 1
+Dirty Harry | 1
+Congo | 1
+Who Dunnit | 1
+Doctor Who | 1
+Red & Ted's Road Show | 1
+Hurricane | 1
+Bram Stoker's Dracula | 1
+World Cup Soccer | 1
+Demolition Man | 1
+Judge Dredd | 1
+Popeye Saves the Earth | 1
+Rollergames | 1
+Taxi | 1
+Comet | 1
+Cyclone | 1
+Black Knight 2000 | 1
+Champion Pub | 1
+NBA Fastbreak | 1
+The Shadow | 1
+Lethal Weapon 3 | 1
+
+## retro-0034 | medium | Name a Pac-Man series game released before 2000
+notes: Games starring Pac-Man or his family, first released before 2000
+Pac-Man | 18
+Ms. Pac-Man | 14
+Pac-Man World | 6
+Pac-Land | 5
+Super Pac-Man | 4
+Jr. Pac-Man | 4
+Pac-Mania | 4
+Pac-Man Plus | 3
+Baby Pac-Man | 3
+Pac-Attack | Pac-Panic | 3
+Pac-Man 2: The New Adventures | Pac-Man 2 | 3
+Professor Pac-Man | 2
+Pac & Pal | 2
+Pac-In-Time | 2
+Pac-Man VR | 1
+Pac-Man Arrangement | 1
+
+## retro-0035 | easy | Name a coin-op game made by Atari before 2000
+notes: Coin-op games made by Atari, Inc. or Atari Games, first released before 2000
+Pong | 18
+Asteroids | 16
+Centipede | 10
+Missile Command | 9
+Breakout | 8
+Tempest | 5
+Gauntlet | 7
+Paperboy | 5
+Battlezone | 4
+Star Wars | 4
+Marble Madness | 4
+Millipede | 3
+Crystal Castles | 3
+Lunar Lander | 3
+Asteroids Deluxe | 2
+Rampart | 2
+Klax | 2
+Pit-Fighter | 2
+Hard Drivin' | 2
+Primal Rage | 2
+San Francisco Rush | 2
+Area 51 | 2
+Gauntlet II | 2
+Toobin' | 1
+Xybots | 1
+Space Duel | 1
+Night Driver | 1
+Gravitar | 1
+Liberator | 1
+Food Fight | 1
+Major Havoc | 1
+Black Widow | 1
+Warlords | 1
+Firefox | 1
+Road Runner | 1
+Indiana Jones and the Temple of Doom | 1
+720° | 1
+Super Sprint | 1
+Championship Sprint | 1
+APB | 1
+Cyberball | 1
+Badlands | 1
+Steel Talons | 1
+T-MEK | 1
+Off the Wall | 1
+Gauntlet Legends | 1
+The Empire Strikes Back | 1
+Return of the Jedi | 1
+Sprint 2 | 1
+
+## retro-0036 | hard | Name a game released for the Commodore Amiga
+notes: Any game released for the Amiga computer family
+Lemmings | 10
+Shadow of the Beast | 6
+Cannon Fodder | 6
+Worms | 6
+Sensible Soccer | 5
+Speedball 2: Brutal Deluxe | Speedball 2 | 5
+Another World | Out of This World | 4
+Defender of the Crown | 4
+Populous | 4
+Alien Breed | 4
+Flashback | 3
+Turrican II: The Final Fight | Turrican II | 3
+The Secret of Monkey Island | Monkey Island | 3
+Zool | 3
+James Pond 2: Codename RoboCod | James Pond 2; RoboCod | 3
+Pinball Dreams | 3
+Xenon 2: Megablast | Xenon 2 | 3
+The Chaos Engine | 3
+James Pond | 2
+Lotus Esprit Turbo Challenge | Lotus Turbo Challenge | 2
+Stunt Car Racer | 2
+Pinball Fantasies | 2
+Project-X | 2
+Frontier: Elite II | 2
+The Settlers | 2
+Syndicate | 2
+Dungeon Master | 2
+Superfrog | 2
+Kick Off 2 | 2
+Rick Dangerous | 2
+Gods | 2
+Agony | 1
+Elite | 1
+Eye of the Beholder | 1
+Beneath a Steel Sky | 1
+Shadow of the Beast II | 1
+Moonstone | 1
+Hired Guns | 1
+Mega-lo-Mania | 1
+Rainbow Islands | 1
+Speedball | 1
+Blood Money | 1
+Menace | 1
+Sword of Sodan | 1
+Hunter | 1
+Chuck Rock | 1
+Lionheart | 1
+Ruff 'n' Tumble | 1
+Body Blows | 1
+Simon the Sorcerer | 1
+Formula One Grand Prix | 1
+Wings | 1
+It Came from the Desert | 1
+Ishar | 1
+Captive | 1
+Fire & Ice | 1
+Banshee | 1
+Benefactor | 1
+Putty | 1
+Silkworm | 1
+Turrican | 1
+Apidya | 1
+Stardust | 1
+Battle Squadron | 1
+Dune II | 1
+
+## retro-0037 | medium | Name an SNES game whose title begins with "Super"
+notes: Super Nintendo / Super Famicom games whose title starts with the word "Super"
+Super Mario World | 16
+Super Metroid | 14
+Super Mario Kart | 12
+Super Mario RPG | 8
+Super Castlevania IV | 6
+Super Street Fighter II | 5
+Super Punch-Out!! | 5
+Super Mario All-Stars | 5
+Super Ghouls 'n Ghosts | 4
+Super Star Wars | 4
+Super Bomberman | 4
+Super Mario World 2: Yoshi's Island | Super Mario World 2 | 4
+Super Empire Strikes Back | 2
+Super Return of the Jedi | 2
+Super Double Dragon | 2
+Super Tennis | 1
+Super Turrican | 2
+Super Soccer | 1
+Super R-Type | 2
+Super Smash TV | 1
+Super Adventure Island | 1
+Super Off Road | 1
+Super Bonk | 1
+Super Battletank | 1
+Super Ninja Boy | 1
+Super Valis IV | 1
+Super Baseball Simulator 1.000 | 1
+Super Probotector: Alien Rebels | Super Probotector | 1
+Super Bomberman 2 | 1
+Super Bomberman 3 | 1
+Super Godzilla | 1
+Super Play Action Football | 1
+
+## retro-0038 | easy | Name a company that made arcade games before 2000
+notes: Developers or manufacturers of coin-op video games released before 2000
+Atari | Atari Games | 15
+Namco | 14
+Sega | 14
+Capcom | 12
+Konami | 10
+Midway | Bally Midway | 10
+Nintendo | 8
+Taito | 8
+SNK | 8
+Williams | Williams Electronics | 6
+Data East | 4
+Irem | 3
+Stern | Stern Electronics | 3
+Gottlieb | 3
+Cinematronics | 2
+Exidy | 2
+Technōs Japan | Technos | 2
+Jaleco | 2
+Toaplan | 2
+Cave | 2
+Tecmo | Tehkan | 2
+Universal | 1
+Psikyo | 1
+Seibu Kaihatsu | 1
+Nichibutsu | 1
+Sunsoft | 1
+Video System | 1
+Kaneko | 1
+Visco | 1
+ADK | Alpha Denshi | 1
+Gremlin Industries | Gremlin | 1
+Centuri | 1
+Sammy | 1
+Raizing | 1
+UPL | 1
+Orca | 1
+
+## retro-0039 | medium | Name a boss from Mega Man X, X2, X3 or X4
+notes: Mavericks and other bosses from the first four Mega Man X games (SNES/PS1/Saturn)
+Sigma | 12
+Chill Penguin | 9
+Storm Eagle | 7
+Spark Mandrill | 7
+Flame Mammoth | 6
+Armored Armadillo | 6
+Launch Octopus | 6
+Boomer Kuwanger | 5
+Sting Chameleon | 5
+Vile | 6
+Wire Sponge | 3
+Wheel Gator | 3
+Bubble Crab | 3
+Flame Stag | 3
+Morph Moth | 3
+Magna Centipede | 3
+Crystal Snail | 3
+Overdrive Ostrich | 3
+Blizzard Buffalo | 2
+Toxic Seahorse | 2
+Tunnel Rhino | 2
+Volt Catfish | 2
+Crush Crawfish | 2
+Neon Tiger | 2
+Gravity Beetle | 2
+Blast Hornet | 2
+Web Spider | 2
+Split Mushroom | 2
+Cyber Peacock | 2
+Storm Owl | 2
+Magma Dragoon | 3
+Jet Stingray | 2
+Frost Walrus | 2
+Slash Beast | 2
+Dr. Doppler | 2
+Agile | 1
+Serges | 1
+Violen | 1
+Bit | 1
+Byte | 1
+Colonel | 1
+General | 1
+Double | 1
+Iris | 1
+
+## retro-0040 | hard | Name a game released for the ZX Spectrum
+notes: Any game released for the Sinclair ZX Spectrum
+Manic Miner | 8
+Jet Set Willy | 7
+Knight Lore | 5
+Jetpac | 5
+Atic Atac | 4
+Sabre Wulf | 4
+Chuckie Egg | 4
+Dizzy | Dizzy: The Ultimate Cartoon Adventure | 4
+Head over Heels | 3
+Elite | 3
+The Hobbit | 3
+Fantasy World Dizzy | 2
+Treasure Island Dizzy | 2
+Skool Daze | 2
+Horace Goes Skiing | 2
+Daley Thompson's Decathlon | 2
+Match Day | 2
+Saboteur! | 2
+The Lords of Midnight | 2
+Ant Attack | 2
+Chaos | 1
+Tir Na Nog | 1
+Underwurlde | 1
+Alien 8 | 1
+Pssst | 1
+Lunar Jetman | 1
+Cookie | 1
+Batman | 1
+R-Type | 1
+Rainbow Islands | 1
+Target: Renegade | 1
+Renegade | 1
+Exolon | 1
+Cybernoid | 1
+Starquake | 1
+Bomb Jack | 1
+Commando | 1
+Ghosts 'n Goblins | 1
+RoboCop | 1
+Chase H.Q. | 1
+Myth: History in the Making | 1
+Lightforce | 1
+Deathchase | 1
+Uridium | 1
+Gauntlet | 1
+Bubble Bobble | 1
+Dynamite Dan | 1
+Wanted: Monty Mole | 1
+Auf Wiedersehen Monty | 1
+Spellbound | 1
+Rebelstar | 1
+Batty | 1
+Arkanoid | 1
+Feud | 1
+Back to Skool | 1
+Jack the Nipper | 1
+Turbo Esprit | 1
+The Great Escape | 1
+Highway Encounter | 1
+Fairlight | 1
+Cobra | 1
+Avalon | 1
+Hungry Horace | 1
+
+## retro-0041 | easy | Name a puzzle game released before 2000
+notes: Puzzle and falling-block games (any platform) first released before 2000
+Tetris | 22
+Dr. Mario | 8
+Lemmings | 7
+Columns | 5
+Puyo Puyo | 5
+Puzzle Bobble | Bust-a-Move | 5
+Minesweeper | 5
+Tetris Attack | Panel de Pon | 4
+Klax | 3
+Pipe Mania | Pipe Dream | 3
+Boulder Dash | 3
+Dr. Robotnik's Mean Bean Machine | Mean Bean Machine | 3
+Kirby's Avalanche | 2
+Super Puzzle Fighter II Turbo | Puzzle Fighter | 3
+The Incredible Machine | 2
+Sokoban | 2
+Yoshi's Cookie | 2
+Wario's Woods | 2
+Baku Baku Animal | Baku Baku | 1
+Zoop | 1
+Intelligent Qube | Kurushi; I.Q. | 1
+Devil Dice | 1
+Pac-Attack | 1
+Mr. Driller | 1
+ChuChu Rocket! | 1
+Tetrisphere | 1
+Tetris 2 | 1
+Yoshi | 1
+Qix | 1
+Lode Runner | 2
+Pengo | 1
+
+## retro-0042 | medium | Name a video game first released in 1998
+notes: Games whose first release anywhere (any region, any platform) was in 1998
+The Legend of Zelda: Ocarina of Time | Ocarina of Time | 14
+Half-Life | 12
+Metal Gear Solid | 10
+StarCraft | 8
+Banjo-Kazooie | 6
+Spyro the Dragon | 6
+Grim Fandango | 4
+Resident Evil 2 | 6
+Crash Bandicoot: Warped | 4
+Baldur's Gate | 4
+Fallout 2 | 3
+Thief: The Dark Project | Thief | 3
+Unreal | 3
+Tomb Raider III | 3
+Xenogears | 3
+Parasite Eve | 3
+Sonic Adventure | 3
+Tom Clancy's Rainbow Six | Rainbow Six | 2
+Star Wars: Rogue Squadron | Rogue Squadron | 2
+Turok 2: Seeds of Evil | Turok 2 | 2
+F-Zero X | 2
+1080° Snowboarding | 1
+Tenchu: Stealth Assassins | Tenchu | 2
+MediEvil | 2
+Mario Party | 2
+Brave Fencer Musashi | 1
+Panzer Dragoon Saga | 1
+Burning Rangers | 1
+Commandos: Behind Enemy Lines | Commandos | 1
+Pokémon Yellow | 1
+Dance Dance Revolution | 1
+
+## retro-0043 | medium | Name a Dreamcast game released in 1998 or 1999
+notes: Dreamcast games whose first release (any region) was in 1998 or 1999
+Sonic Adventure | 16
+Soulcalibur | 14
+Shenmue | 8
+Power Stone | 6
+The House of the Dead 2 | 6
+Ready 2 Rumble Boxing | 4
+NFL 2K | 4
+Hydro Thunder | 3
+Marvel vs. Capcom | 3
+Space Channel 5 | 3
+ChuChu Rocket! | 3
+Seaman | 3
+Virtua Fighter 3tb | 3
+Sega Rally 2 | 3
+NBA 2K | 2
+Blue Stinger | 2
+Toy Commander | 2
+Mortal Kombat Gold | 2
+TrickStyle | 2
+Tokyo Xtreme Racer | 2
+Sega Bass Fishing | Get Bass | 2
+Dynamite Cop | 1
+Godzilla Generations | 1
+Pen Pen TriIcelon | 1
+Evolution: The World of Sacred Device | 1
+Climax Landers | 1
+Incoming | 1
+Monaco Grand Prix | 1
+Speed Devils | 1
+Buggy Heat | 1
+AeroWings | 1
+
+## retro-0044 | hard | Name a game released for the Sega CD (Mega-CD)
+notes: Games released for Sega's CD add-on for the Genesis / Mega Drive
+Sonic CD | 16
+Night Trap | 8
+Lunar: The Silver Star | 6
+Snatcher | 5
+Sewer Shark | 4
+Lunar: Eternal Blue | 4
+Popful Mail | 2
+Final Fight CD | 3
+Batman Returns | 2
+Silpheed | 3
+Ecco the Dolphin | 2
+Robo Aleste | 1
+Keio Flying Squadron | 2
+Shining Force CD | 2
+Vay | 1
+Road Avenger | 1
+Time Gal | 1
+Wing Commander | 1
+Mortal Kombat | 2
+Jurassic Park | 1
+Star Wars: Rebel Assault | Rebel Assault | 2
+Corpse Killer | 1
+Ground Zero Texas | 1
+Double Switch | 1
+Prize Fighter | 1
+Make My Video | 1
+Earthworm Jim: Special Edition | 1
+Sol-Feace | 1
+Android Assault | 1
+Battlecorps | 1
+Eternal Champions: Challenge from the Dark Side | 1
+Dracula Unleashed | 1
+The Terminator | 1
+Heart of the Alien | 1
+Flashback | 1
+Fahrenheit | 1
+Tomcat Alley | 1
+Mad Dog McCree | 1
+Who Shot Johnny Rock? | 1
+Lethal Enforcers | 1
+Sherlock Holmes: Consulting Detective | 1
+Microcosm | 1
+Cobra Command | 1
+Dragon's Lair | 1
+Space Ace | 1
+
+## retro-0045 | easy | Name a game with "Mario" in its title, released before 2000
+notes: Any game with Mario in the official title, first released before 2000
+Super Mario Bros. | 14
+Super Mario 64 | Mario 64 | 10
+Super Mario Bros. 3 | 8
+Super Mario World | 8
+Mario Kart 64 | 8
+Super Mario Kart | 6
+Super Mario RPG | 5
+Mario Party | 5
+Mario Bros. | 4
+Dr. Mario | 4
+Super Mario Land | 4
+Super Mario Bros. 2 | Super Mario USA | 4
+Mario Paint | 3
+Super Mario All-Stars | 3
+Mario Party 2 | 2
+Super Mario Land 2: 6 Golden Coins | Super Mario Land 2 | 2
+Mario Tennis | 2
+Mario Golf | 2
+Mario Is Missing! | 2
+Hotel Mario | 2
+Super Mario World 2: Yoshi's Island | 2
+Super Mario Bros.: The Lost Levels | The Lost Levels | 1
+Mario's Picross | 1
+Mario's Time Machine | 1
+Mario Clash | 1
+Mario's Tennis | 1
+Mario & Wario | 1
+Mario's Early Years! | 1
+Mario's Cement Factory | 1
+Mario Bombs Away | 1
+Super Mario Bros. Deluxe | 1
+Mario no Photopi | 1
+
+## retro-0046 | medium | Name a Williams or Midway arcade game released before 2000
+notes: Coin-op video games from Williams Electronics, Midway, Bally Midway or Midway Games, first released before 2000
+Mortal Kombat | 14
+NBA Jam | 10
+Defender | 9
+Joust | 7
+Robotron: 2084 | Robotron | 6
+Mortal Kombat II | 5
+Rampage | 5
+Smash TV | 4
+Spy Hunter | 4
+Tapper | 4
+Mortal Kombat 3 | 3
+Killer Instinct | 3
+Cruis'n USA | 3
+NFL Blitz | 3
+Tron | 3
+Sinistar | 3
+Stargate | 2
+Narc | 2
+Gorf | 2
+Wizard of Wor | 2
+Total Carnage | 2
+Terminator 2: Judgment Day | Terminator 2 | 2
+Revolution X | 1
+Cruis'n World | 1
+Killer Instinct 2 | 1
+Hydro Thunder | 1
+Off Road Challenge | 1
+Discs of Tron | 1
+Satan's Hollow | 1
+Kozmik Krooz'r | 1
+Journey | 1
+Domino Man | 1
+Timber | 1
+Bubbles | 1
+Splat! | 1
+Blaster | 1
+Arch Rivals | 1
+High Impact Football | 1
+Rampage World Tour | 1
+War Gods | 1
+
+## retro-0047 | medium | Name a Star Wars game released before 2000
+notes: Any Star Wars-licensed video game first released before 2000
+Star Wars: Shadows of the Empire | Shadows of the Empire | 8
+Star Wars: Rogue Squadron | Rogue Squadron | 8
+Star Wars: TIE Fighter | TIE Fighter | 7
+Star Wars: X-Wing | X-Wing | 7
+Star Wars Episode I: Racer | Episode I Racer; Star Wars Racer | 7
+Super Star Wars | 6
+Star Wars: Dark Forces | Dark Forces | 6
+Star Wars Jedi Knight: Dark Forces II | Jedi Knight | 5
+Star Wars (arcade) | 5
+Star Wars: Rebel Assault | Rebel Assault | 4
+Super Star Wars: The Empire Strikes Back | Super Empire Strikes Back | 3
+Super Star Wars: Return of the Jedi | Super Return of the Jedi | 3
+Star Wars Episode I: The Phantom Menace | The Phantom Menace | 3
+Star Wars: X-Wing vs. TIE Fighter | X-Wing vs. TIE Fighter | 3
+Star Wars: Masters of Teräs Käsi | Masters of Teras Kasi | 2
+Star Wars: Rebel Assault II | Rebel Assault II | 2
+Star Wars: X-Wing Alliance | X-Wing Alliance | 2
+Star Wars: Rebellion | 1
+Star Wars: Yoda Stories | Yoda Stories | 1
+Star Wars Trilogy Arcade | 1
+Star Wars: Jedi Knight: Mysteries of the Sith | Mysteries of the Sith | 1
+Star Wars: The Empire Strikes Back (arcade) | 1
+Return of the Jedi (arcade) | 1
+Star Wars (NES) | 1
+Star Wars: Droidworks | Droidworks | 1
+Star Wars: Pit Droids | Pit Droids | 1
+
+## retro-0048 | easy | Name a character from the classic or X Mega Man series
+notes: Characters from Mega Man games released before 2000 other than numbered Robot Masters/Mavericks
+Mega Man | Rock; Rockman | 18
+Dr. Wily | Wily | 12
+Proto Man | Blues | 10
+Roll | 8
+Dr. Light | Light | 8
+Rush | 8
+X | Mega Man X | 8
+Zero | 10
+Sigma | 6
+Bass | Forte | 5
+Vile | 3
+Treble | Gospel | 3
+Beat | 2
+Eddie | Flip Top | 2
+Auto | 2
+Duo | 1
+Dr. Cain | 1
+Dr. Cossack | 1
+Kalinka | 1
+Mega Man Volnutt | Volnutt | 2
+Tron Bonne | 2
+Roll Caskett | 1
+Data | 1
+Servbots | 1
+Mr. X | 1
+King | 1
+Iris | 1
+Dr. Doppler | 1
+
+## retro-0049 | hard | Name a composer known for 8-bit or 16-bit era game music
+notes: Composers with notable game soundtracks released before 2000 (public credits)
+Koji Kondo | 15
+Nobuo Uematsu | 12
+Yuzo Koshiro | 6
+David Wise | 5
+Yasunori Mitsuda | 5
+Michiru Yamane | 4
+Koichi Sugiyama | 4
+Yoko Shimomura | 4
+Hirokazu Tanaka | Hip Tanaka | 3
+Masato Nakamura | 3
+Rob Hubbard | 3
+Tim Follin | 3
+Grant Kirkhope | 3
+Akira Yamaoka | 3
+Kinuyo Yamashita | 2
+Manami Matsumae | 2
+Takashi Tateishi | 2
+Motoi Sakuraba | 2
+Hitoshi Sakimoto | 2
+Martin Galway | 2
+Chris Hülsbeck | Chris Huelsbeck | 2
+Kazumi Totaka | 2
+Bobby Prince | 2
+Frank Klepacki | 2
+Michael Land | 2
+Hiroshi Kawaguchi | 2
+Kenji Yamamoto | 2
+Hiroki Kikuta | 2
+Jun Senoue | 2
+Kenji Ito | 1
+Ben Daglish | 1
+Jeroen Tel | 1
+Peter McConnell | 1
+Jesper Kyd | 1
+Tommy Tallarico | 1
+Matt Furniss | 1
+Allister Brimble | 1
+Junko Tamiya | 1
+Mieko Ishikawa | 1
+Takenobu Mitsuyoshi | 1
+Jun Ishikawa | 1
+Mark Knight | 1
+Richard Joseph | 1
+Harumi Fujita | 1
+Michael Giacchino | 1
+
+## retro-0050 | medium | Name a character from Final Fight, Streets of Rage, Double Dragon or Golden Axe
+notes: Playable characters and bosses from these series' games released before 2000
+Mike Haggar | Haggar | 10
+Billy Lee | Billy | 8
+Axel Stone | Axel | 8
+Cody | Cody Travers | 8
+Guy | 6
+Jimmy Lee | Jimmy | 6
+Blaze Fielding | Blaze | 6
+Abobo | 5
+Poison | 4
+Mr. X | 4
+Ax Battler | 3
+Tyris Flare | 3
+Gilius Thunderhead | Gilius | 3
+Death Adder | 3
+Adam Hunter | Adam | 2
+Max Thunder | Max | 2
+Skate | Eddie Hunter; Sammy | 2
+Shiva | 2
+Marian | 2
+Belger | 2
+Sodom | 2
+Rolento | 2
+Andore | 2
+Jessica | 2
+Zan | 1
+Roo | Victy | 1
+Willy | 1
+Damnd | 1
+Edi. E | 1
+Maki | 1
+Carlos | 1
+Dean | 1
+Lucia | 1
+Dark Guld | 1
+Proud Cragger | 1
+Kain Grinder | 1
+
+## retro-0051 | easy | Name an arcade game first released in the 1990s
+notes: Coin-op arcade games first released between 1990 and 1999
+Street Fighter II | 18
+Mortal Kombat | 14
+NBA Jam | 8
+Teenage Mutant Ninja Turtles: Turtles in Time | Turtles in Time | 5
+The Simpsons Arcade Game | The Simpsons | 5
+X-Men | 4
+Time Crisis | 6
+The House of the Dead | 6
+Daytona USA | 6
+Mortal Kombat II | 5
+Killer Instinct | 5
+Metal Slug | 5
+Tekken | 5
+Virtua Fighter | 4
+Dance Dance Revolution | DDR | 5
+Cruis'n USA | 4
+Ridge Racer | 3
+Sega Rally Championship | Sega Rally | 3
+Sunset Riders | 3
+Area 51 | 3
+Crazy Taxi | 3
+Hydro Thunder | 3
+Marvel vs. Capcom | 3
+The King of Fighters | KOF | 3
+Samurai Shodown | 3
+Smash TV | 2
+Raiden | 2
+Puzzle Bobble | Bust-a-Move | 2
+Point Blank | 2
+Alien vs. Predator | 2
+Dungeons & Dragons: Tower of Doom | 1
+Captain Commando | 2
+Golden Axe: The Revenge of Death Adder | 1
+Rampage World Tour | 1
+Off Road Challenge | 1
+San Francisco Rush | 2
+Primal Rage | 2
+Revolution X | 1
+Terminator 2: Judgment Day | Terminator 2 | 2
+Lethal Enforcers | 2
+Virtua Cop | 2
+Strikers 1945 | 1
+DoDonPachi | 1
+Silent Scope | 1
+Beatmania | 1
+Mortal Kombat 3 | 2
+NFL Blitz | 2
+Gauntlet Legends | 1
+Street Fighter Alpha | 2
+Street Fighter III | 2
+Fatal Fury | 1
+Battletoads | 1
+Cadillacs and Dinosaurs | 1
+Sega Bass Fishing | 1
+Total Carnage | 1
+Knights of the Round | 1
+Night Slashers | 1
+
+## retro-0052 | medium | Name a maze game from the golden age of arcades
+notes: Maze-based arcade games (or direct home versions) first released before 1990
+Pac-Man | 20
+Ms. Pac-Man | 12
+Dig Dug | 6
+Gauntlet | 6
+Berzerk | 5
+Lady Bug | 4
+Mappy | 3
+Pengo | 4
+Rally-X | 4
+Mouse Trap | 3
+Wizard of Wor | 3
+Lock 'n' Chase | 3
+Make Trax | 2
+Amidar | 3
+Jr. Pac-Man | 3
+Super Pac-Man | 2
+Mr. Do! | 3
+Crystal Castles | 2
+Tutankham | 2
+Pepper II | 2
+Head On | 2
+Nibbler | 2
+Venture | 2
+Targ | 1
+Frenzy | 1
+Thief | 1
+Gauntlet II | 1
+Pac-Mania | 1
+Dig Dug II | 1
+
+## retro-0053 | hard | Name a full-motion video (FMV) game released before 2000
+notes: Games built mainly around live-action or laserdisc video footage, first released before 2000
+Night Trap | 10
+Dragon's Lair | 10
+Space Ace | 5
+Sewer Shark | 5
+Mad Dog McCree | 5
+The 7th Guest | 6
+Phantasmagoria | 4
+Wing Commander III: Heart of the Tiger | Wing Commander III | 4
+Wing Commander IV: The Price of Freedom | Wing Commander IV | 2
+Under a Killing Moon | 3
+Tex Murphy: The Pandora Directive | The Pandora Directive | 2
+Gabriel Knight 2: The Beast Within | Gabriel Knight 2 | 2
+Who Shot Johnny Rock? | 2
+Ground Zero Texas | 2
+Double Switch | 2
+Corpse Killer | 2
+Supreme Warrior | 1
+Prize Fighter | 1
+Make My Video | 1
+Plumbers Don't Wear Ties | 2
+Star Wars: Rebel Assault | Rebel Assault | 2
+Ripper | 1
+Phantasmagoria: A Puzzle of Flesh | Phantasmagoria 2 | 1
+The Black Dahlia | 1
+Harvester | 1
+The X-Files Game | 1
+Star Trek: Klingon | 1
+Johnny Mnemonic | 1
+Cobra Command | 1
+Time Gal | 1
+Road Avenger | 1
+Thayer's Quest | 1
+Astron Belt | 1
+Braindead 13 | 1
+Drug Wars | 1
+Crime Patrol | 1
+Space Pirates | 1
+The Last Bounty Hunter | 1
+Mad Dog II: The Lost Gold | 1
+The 11th Hour | 2
+Dragon's Lair II: Time Warp | 1
+
+## retro-0054 | medium | Name a game on the SNES Classic Edition
+notes: The 21 games built into Nintendo's 2017 Super NES Classic Edition (North American lineup)
+Super Mario World | 14
+The Legend of Zelda: A Link to the Past | A Link to the Past | 12
+Super Metroid | 10
+Donkey Kong Country | 10
+Super Mario Kart | 10
+Street Fighter II Turbo: Hyper Fighting | Street Fighter II Turbo; Street Fighter II | 6
+Star Fox | 6
+Star Fox 2 | 6
+EarthBound | 6
+Super Mario RPG: Legend of the Seven Stars | Super Mario RPG | 6
+Secret of Mana | 5
+Final Fantasy III | Final Fantasy VI | 5
+Mega Man X | 5
+Contra III: The Alien Wars | Contra III | 4
+Super Castlevania IV | 4
+F-Zero | 4
+Kirby Super Star | 4
+Super Mario World 2: Yoshi's Island | Yoshi's Island | 4
+Super Punch-Out!! | 3
+Super Ghouls 'n Ghosts | 3
+Kirby's Dream Course | 2
+
+## retro-0055 | easy | Name a main villain or final boss from an 8-bit or 16-bit game
+notes: Main antagonists or final bosses of games on 8-bit and 16-bit platforms (incl. arcades of that era)
+Bowser | King Koopa | 18
+Dr. Robotnik | Dr. Eggman; Eggman; Robotnik | 14
+Dr. Wily | 10
+Ganon | Ganondorf | 10
+Dracula | Count Dracula | 8
+Mother Brain | 8
+King K. Rool | K. Rool | 6
+Shredder | 6
+M. Bison | Vega; Dictator | 6
+Mike Tyson | 3
+Mr. Dream | 1
+Wart | 3
+Ridley | 3
+Andross | 3
+Kefka | 4
+Sigma | 4
+Giygas | 3
+Lavos | 3
+Death Adder | 2
+Mr. X | 2
+Abobo | 1
+Shao Kahn | 3
+Shang Tsung | 2
+Goro | 2
+Medusa | 2
+Agahnim | 2
+Dark Queen | 2
+Krang | 2
+King Dedede | 3
+Zeromus | 1
+Exdeath | 1
+Golbez | 1
+Chaos | 1
+Dragonlord | 2
+Zoma | 1
+Mecha Sonic | 1
+Metal Sonic | 1
+Belger | 1
+Vaati | 1
+Tatanga | 1
+Psy-Crow | 1
+
+## retro-0056 | hard | Name an arcade game made by Nintendo
+notes: Coin-op video games developed or released by Nintendo (incl. VS. System titles), before 2000
+Donkey Kong | 15
+Donkey Kong Jr. | Donkey Kong Junior | 10
+Mario Bros. | 10
+Punch-Out!! | 8
+Donkey Kong 3 | 5
+Popeye | 5
+Super Punch-Out!! | 4
+Radar Scope | 4
+Vs. Super Mario Bros. | 3
+Sheriff | 2
+Space Fever | 2
+Arm Wrestling | 2
+Vs. Excitebike | 2
+Vs. Balloon Fight | 2
+Vs. Ice Climber | 2
+Sky Skipper | 1
+Heli Fire | 1
+Space Firebird | 1
+Vs. Duck Hunt | 1
+Vs. Tennis | 1
+Vs. Golf | 1
+Vs. Baseball | 1
+Computer Othello | 1
+EVR Race | 1
+
+## retro-0057 | medium | Name a game for the Sega Game Gear
+notes: Any game released for Sega's Game Gear handheld
+Sonic the Hedgehog | 12
+Sonic the Hedgehog 2 | 8
+Sonic Chaos | 4
+Sonic Triple Trouble | 4
+Tails Adventure | 3
+Columns | 5
+Shinobi | The GG Shinobi | 4
+Castle of Illusion Starring Mickey Mouse | Castle of Illusion | 4
+Aladdin | 4
+The Lion King | 3
+Streets of Rage | 3
+Mortal Kombat | 4
+Ecco the Dolphin | 3
+Sonic Spinball | 2
+Sonic Drift | 2
+Sonic Blast | 2
+Sonic Labyrinth | 1
+Tails' Skypatrol | 1
+Dr. Robotnik's Mean Bean Machine | 2
+Shinobi II: The Silent Fury | Shinobi II | 2
+Land of Illusion Starring Mickey Mouse | Land of Illusion | 2
+Streets of Rage 2 | 2
+Mortal Kombat II | 2
+Defenders of Oasis | 1
+Phantasy Star Adventure | 1
+Phantasy Star Gaiden | 1
+Shining Force: The Sword of Hajya | 1
+Shining Force Gaiden | 1
+Wonder Boy | 1
+Wonder Boy: The Dragon's Trap | 1
+Gunstar Heroes | 1
+Ristar | 1
+Super Monaco GP | 1
+Pac-Man | 1
+Ms. Pac-Man | 1
+Jurassic Park | 1
+Coca-Cola Kid | 1
+Puyo Puyo | 1
+Joe Montana Football | 1
+Space Harrier | 1
+G-LOC: Air Battle | 1
+Halley Wars | 1
+Ax Battler: A Legend of Golden Axe | Ax Battler | 1
+Chakan: The Forever Man | Chakan | 1
+Fatal Fury Special | 1
+Samurai Shodown | 1
+Batman Returns | 1
+Lemmings | 1
+Prince of Persia | 1
+Mega Man | 1
+Galaga '91 | 1
+Ninja Gaiden | 1
+Crystal Warriors | 1
+Dragon Crystal | 1
+Popils | 1
+
+## retro-0058 | easy | Name a superhero video game released before 2000
+notes: Games starring comic-book superheroes (Marvel, DC, etc.), first released before 2000
+Batman | 10
+Spider-Man | 10
+X-Men | 8
+Superman 64 | 6
+Marvel vs. Capcom | 6
+X-Men vs. Street Fighter | 4
+Spider-Man and Venom: Maximum Carnage | Maximum Carnage | 5
+Batman Returns | 4
+The Adventures of Batman & Robin | 3
+Batman Forever | 3
+X-Men: Children of the Atom | 3
+X-Men: Mutant Apocalypse | 2
+Marvel Super Heroes | 3
+Marvel Super Heroes vs. Street Fighter | 2
+Captain America and the Avengers | 3
+The Death and Return of Superman | 2
+Justice League Task Force | 2
+Superman | 2
+Wolverine | 2
+Silver Surfer | 2
+The Punisher | 2
+Venom/Spider-Man: Separation Anxiety | Separation Anxiety | 1
+The Amazing Spider-Man | 1
+Spider-Man vs. the Kingpin | 1
+Batman: Return of the Joker | 1
+Fantastic Four | 1
+Iron Man and X-O Manowar in Heavy Metal | 1
+The Incredible Hulk | 1
+X-Men 2: Clone Wars | 1
+Spider-Man: The Video Game | 1
+Batman & Robin | 1
+Spawn | 1
+The Tick | 1
+
+## retro-0059 | medium | Name a text adventure (interactive fiction) game
+notes: Text-based adventure / interactive fiction games first released before 2000
+Zork | Zork I | 16
+Colossal Cave Adventure | Adventure | 10
+The Hitchhiker's Guide to the Galaxy | 8
+Zork II | 4
+Zork III | 3
+Planetfall | 4
+Enchanter | 3
+Sorcerer | 2
+Spellbreaker | 2
+Trinity | 2
+A Mind Forever Voyaging | 2
+Deadline | 2
+Suspended | 2
+Witness | 1
+Infidel | 1
+Starcross | 2
+Wishbringer | 2
+Leather Goddesses of Phobos | 3
+Bureaucracy | 1
+Moonmist | 1
+Ballyhoo | 1
+Hollywood Hijinx | 1
+Plundered Hearts | 1
+The Lurking Horror | 1
+Stationfall | 1
+Beyond Zork | 1
+Mystery House | 2
+The Hobbit | 3
+Adventureland | 2
+Pirate Adventure | 1
+Curses | 1
+Anchorhead | 1
+Photopia | 1
+Spider and Web | 1
+Seastalker | 1
+Cutthroats | 1
+Hunt the Wumpus | 2
+
+## retro-0060 | hard | Name a Nintendo Game & Watch title
+notes: Nintendo's LCD Game & Watch handhelds (1980–1991)
+Donkey Kong | 12
+Mario Bros. | 6
+Octopus | 5
+Fire | 5
+Parachute | 4
+Ball | 4
+Chef | 4
+Donkey Kong Jr. | 4
+Oil Panic | 4
+Mario's Cement Factory | 3
+Super Mario Bros. | 3
+Zelda | 3
+Manhole | 3
+Helmet | 3
+Judge | 3
+Vermin | 3
+Flagman | 2
+Lion | 2
+Popeye | 2
+Egg | 2
+Fire Attack | 2
+Green House | 2
+Donkey Kong II | 2
+Mickey Mouse | 2
+Snoopy Tennis | 2
+Turtle Bridge | 2
+Balloon Fight | 2
+Climber | 1
+Mario the Juggler | 1
+Mickey & Donald | 1
+Rain Shower | 1
+Lifeboat | 1
+Pinball | 1
+Spitball Sparky | 1
+Crab Grab | 1
+Boxing | 1
+Tropical Fish | 1
+Safe Buster | 1
+Gold Cliff | 1
+Black Jack | 1
+Bomb Sweeper | 1
+Squish | 1
+Donkey Kong Circus | 1
+Donkey Kong Hockey | 1
+Snoopy | 1
+
+## retro-0061 | easy | Name a side-scrolling platform game from before 2000
+notes: Side-scrolling platform games (any platform) first released before 2000
+Super Mario Bros. | 16
+Sonic the Hedgehog | 14
+Super Mario World | 10
+Super Mario Bros. 3 | 10
+Mega Man | 8
+Donkey Kong Country | 8
+Castlevania | 7
+Metroid | 6
+Sonic the Hedgehog 2 | 6
+Kirby's Dream Land | 4
+Earthworm Jim | 5
+Rayman | 5
+Prince of Persia | 4
+Ghosts 'n Goblins | 4
+Contra | 3
+Ninja Gaiden | 3
+Mega Man X | 4
+Super Metroid | 4
+Castlevania: Symphony of the Night | Symphony of the Night | 4
+Yoshi's Island | 3
+Donkey Kong | 3
+Pitfall! | 3
+Commander Keen | 3
+Duke Nukem | 2
+Jazz Jackrabbit | 2
+Aladdin | 3
+The Lion King | 2
+Bubsy | 2
+Kid Chameleon | 2
+Wonder Boy | 2
+Adventure Island | 2
+Alex Kidd in Miracle World | 2
+Bonk's Adventure | 2
+Klonoa: Door to Phantomile | Klonoa | 2
+Ristar | 1
+Rocket Knight Adventures | 1
+Cool Spot | 1
+DuckTales | 2
+Bubble Bobble | 2
+Manic Miner | 1
+Jet Set Willy | 1
+Super Mario Land | 2
+Wario Land | 1
+Kirby's Adventure | 2
+Super Ghouls 'n Ghosts | 1
+Shinobi | 1
+Strider | 1
+Vectorman | 1
+Dynamite Headdy | 1
+Lode Runner | 1
+Little Nemo: The Dream Master | 1
+Mega Man 2 | 2
+
+## retro-0062 | medium | Name a Capcom arcade game released before 2000
+notes: Coin-op games developed by Capcom, first released before 2000
+Street Fighter II | 16
+Final Fight | 10
+1942 | 7
+Ghosts 'n Goblins | 7
+Marvel vs. Capcom | 5
+Street Fighter Alpha | 4
+Street Fighter III | 4
+Darkstalkers | 4
+Commando | 4
+Strider | 4
+Captain Commando | 3
+Ghouls 'n Ghosts | 3
+1943: The Battle of Midway | 1943 | 3
+Mercs | 2
+Forgotten Worlds | 2
+Bionic Commando | 2
+Gun.Smoke | 2
+X-Men: Children of the Atom | 2
+X-Men vs. Street Fighter | 2
+Marvel Super Heroes | 2
+Alien vs. Predator | 2
+Cadillacs and Dinosaurs | 2
+The Punisher | 2
+Knights of the Round | 1
+The King of Dragons | 1
+Magic Sword | 1
+Super Puzzle Fighter II Turbo | Puzzle Fighter | 1
+Pocket Fighter | 1
+Cyberbots | 1
+Street Fighter | 2
+Section Z | 1
+Trojan | 1
+Legendary Wings | 1
+Black Tiger | 1
+Side Arms | 1
+Tiger Road | 1
+Son Son | 1
+Vulgus | 1
+Pirate Ship Higemaru | 1
+Exed Exes | 1
+1941: Counter Attack | 1
+19XX: The War Against Destiny | 19XX | 1
+Varth | 1
+Mega Twins | 1
+Three Wonders | 1
+Carrier Air Wing | 1
+Warriors of Fate | 1
+Saturday Night Slam Masters | 1
+Eco Fighters | 1
+Battle Circuit | 1
+Red Earth | 1
+Armored Warriors | 1
+Power Stone | 1
+Dungeons & Dragons: Tower of Doom | 1
+
+## retro-0063 | medium | Name a Looney Tunes or Tiny Toons game released before 2000
+notes: Games starring Warner Bros. Looney Tunes or Tiny Toon Adventures characters, first released before 2000
+Space Jam | 6
+Bugs Bunny: Lost in Time | 6
+Taz-Mania | 8
+The Bugs Bunny Crazy Castle | 8
+Tiny Toon Adventures | 6
+Tiny Toon Adventures: Buster Busts Loose! | Buster Busts Loose | 4
+Road Runner | 4
+Desert Speedtrap Starring Road Runner and Wile E. Coyote | Desert Speedtrap | 3
+Road Runner's Death Valley Rally | 3
+Speedy Gonzales: Los Gatos Bandidos | 3
+Bugs Bunny: Rabbit Rampage | Rabbit Rampage | 3
+The Bugs Bunny Crazy Castle 2 | 2
+The Bugs Bunny Birthday Blowout | 2
+Taz in Escape from Mars | Escape from Mars | 2
+Daffy Duck: The Marvin Missions | The Marvin Missions | 2
+Looney Tunes B-Ball | 2
+Tiny Toon Adventures: Buster's Hidden Treasure | Buster's Hidden Treasure | 2
+Tiny Toon Adventures: Wacky Sports Challenge | 1
+Tiny Toon Adventures: Babs' Big Break | 1
+Speedy Gonzales | 1
+Bugs Bunny in Double Trouble | 1
+Daffy Duck in Hollywood | 1
+Sylvester and Tweety in Cagey Capers | 1
+Porky Pig's Haunted Holiday | 1
+Looney Tunes: Acme Animation Factory | 1
+
+## retro-0064 | hard | Name a game developed or published by Data East
+notes: Arcade or console games from Data East, first released before 2000
+BurgerTime | 12
+Bad Dudes vs. DragonNinja | Bad Dudes; DragonNinja | 8
+Karnov | 6
+RoboCop | 5
+Joe & Mac | Caveman Ninja | 5
+Heavy Barrel | 3
+Midnight Resistance | 3
+Tumblepop | 3
+Captain America and the Avengers | 3
+Fighter's History | 2
+Night Slashers | 2
+Breakthru | 2
+Lock 'n' Chase | 2
+Bump 'n' Jump | 2
+Side Pocket | 2
+Tag Team Wrestling | 2
+Chelnov | Atomic Runner | 2
+Two Crude | Crude Buster | 2
+Magical Drop | 2
+Cobra Command | 2
+Sly Spy | Secret Agent | 2
+Shadowrun | 2
+Wizard Fire | 1
+Boogie Wings | 1
+Shoot Out | 1
+Express Raider | 1
+Edward Randy | 1
+Gate of Doom | 1
+Dark Seal | 1
+Rohga: Armor Force | 1
+Bega's Battle | 1
+Burnin' Rubber | 1
+Trio The Punch | 1
+Vapor Trail | 1
+Act-Fancer | 1
+Gondomania | 1
+Darwin 4078 | 1
+Hippodrome | 1
+High Seas Havoc | 1
+Congo's Caper | 1
+Dashin' Desperadoes | 1
+
+## retro-0065 | easy | Name a pre-2000 game with "2" or "II" in its title
+notes: Games first released before 2000 whose title contains the number 2 or II (as in a sequel)
+Street Fighter II | 12
+Super Mario Bros. 2 | 8
+Sonic the Hedgehog 2 | Sonic 2 | 10
+Resident Evil 2 | 8
+Mortal Kombat II | 6
+Mega Man 2 | 6
+Streets of Rage 2 | 6
+Donkey Kong Country 2: Diddy's Kong Quest | Donkey Kong Country 2 | 6
+Zelda II: The Adventure of Link | Zelda II | 5
+Doom II | 5
+Warcraft II | 5
+Fallout 2 | 5
+Castlevania II: Simon's Quest | Castlevania II | 4
+Final Fantasy II | 4
+Quake II | 4
+Tekken 2 | 4
+Crash Bandicoot 2: Cortex Strikes Back | Crash Bandicoot 2 | 4
+Metroid II: Return of Samus | Metroid II | 4
+Super Mario Land 2 | 4
+Civilization II | 4
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 4
+Tomb Raider II | 4
+Age of Empires II | 4
+Spyro 2: Ripto's Rage! | Spyro 2 | 3
+Double Dragon II | 3
+Turok 2: Seeds of Evil | Turok 2 | 3
+Mario Party 2 | 3
+Earthworm Jim 2 | 3
+Phantasy Star II | 3
+Shining Force II | 3
+Twisted Metal 2 | 3
+Gran Turismo 2 | 3
+Virtua Fighter 2 | 3
+Rayman 2: The Great Escape | Rayman 2 | 3
+System Shock 2 | 3
+Grand Theft Auto 2 | GTA 2 | 3
+Dragon Quest II | 2
+Golden Axe II | 2
+Final Fight 2 | 2
+Kirby's Dream Land 2 | 2
+Duke Nukem II | 2
+Ninja Gaiden II | 2
+Metal Gear 2: Solid Snake | 2
+Wario Land II | 2
+Breath of Fire II | 2
+Lufia II | 2
+Suikoden II | 2
+Speedball 2 | 2
+Worms 2 | 2
+Heroes of Might and Magic II | 2
+MechWarrior 2 | 2
+The Elder Scrolls II: Daggerfall | Daggerfall | 2
+Wing Commander II | 2
+Toy Story 2 | 2
+Destruction Derby 2 | 2
+Star Wars Jedi Knight: Dark Forces II | Dark Forces II | 2
+Mega Man X2 | 2
+Ultima II | 1
+King's Quest II | 1
+Space Quest II | 1
+Quest for Glory II | 1
+Gabriel Knight 2 | 1
+Broken Sword II | 1
+Populous II | 1
+Lemmings 2 | 1
+Cannon Fodder 2 | 1
+Descent II | 1
+Heretic II | 1
+Hexen II | 1
+Blood II | 1
+Carmageddon II | 1
+Need for Speed II | 1
+Myth II | 1
+Dungeon Keeper 2 | 1
+Jagged Alliance 2 | 1
+Samurai Shodown II | 1
+Art of Fighting 2 | 1
+Fatal Fury 2 | 1
+Killer Instinct 2 | 1
+Daytona USA 2 | 1
+Sega Rally 2 | 1
+Virtua Cop 2 | 1
+The House of the Dead 2 | 1
+Time Crisis II | 1
+Raiden II | 1
+R-Type II | 1
+Gradius II | 1
+Thunder Force II | 1
+Darius II | 1
+Tetris 2 | 1
+Adventure Island II | 1
+Turrican II | 1
+Bubsy II | 1
+Splatterhouse 2 | 1
+Croc 2 | 1
+Donkey Kong Land 2 | 1
+Wild Arms 2 | 1
+Parasite Eve II | 1
+
+## retro-0066 | medium | Name a game featuring dinosaurs, released before 2000
+notes: Games where dinosaurs are central to the setting, enemies or heroes, first released before 2000
+Jurassic Park | 12
+Dino Crisis | 8
+Turok: Dinosaur Hunter | Turok | 8
+Joe & Mac | Caveman Ninja | 5
+Primal Rage | 5
+The Lost World: Jurassic Park | The Lost World | 4
+Cadillacs and Dinosaurs | 4
+Bonk's Adventure | 3
+Chuck Rock | 3
+Turok 2: Seeds of Evil | Turok 2 | 3
+Yoshi's Island | 2
+Yoshi's Story | 2
+Dino Riki | 2
+Trespasser | 2
+Jurassic Park: Rampage Edition | 1
+Jurassic Park 2: The Chaos Continues | 1
+Warpath: Jurassic Park | 1
+Chaos Island: The Lost World | Chaos Island | 1
+Dino-City | 1
+Radical Rex | 1
+Prehistorik | 1
+Prehistorik Man | 1
+Dinosaurs for Hire | 1
+DinoPark Tycoon | 1
+Dino Rex | 1
+
+## retro-0067 | medium | Name a video game first released before 1980
+notes: Arcade, console, computer or mainframe games first released before 1980
+Pong | 20
+Space Invaders | 14
+Breakout | 8
+Asteroids | 8
+Galaxian | 5
+Spacewar! | 6
+Computer Space | 5
+Tennis for Two | 4
+Lunar Lander | 3
+Combat | 3
+Colossal Cave Adventure | Adventure | 3
+Gun Fight | Western Gun | 3
+Night Driver | 2
+Sea Wolf | 2
+Blockade | 2
+Death Race | 2
+Tank | 2
+Gran Trak 10 | 2
+Super Breakout | 2
+Zork | 2
+Head On | 1
+Space Wars | 1
+Speed Race | 1
+Shark Jaws | 1
+Circus | 1
+Sprint 2 | 1
+Starship 1 | 1
+Hunt the Wumpus | 1
+The Oregon Trail | 2
+Maze War | 1
+Star Trek | 1
+Video Olympics | 1
+Atari Football | 1
+Gee Bee | 1
+Lunar Rescue | 1
+Monaco GP | 1
+Warrior | 1
+Pong Doubles | 1
+
+## retro-0068 | easy | Name a game about fighting aliens, released before 2000
+notes: Games whose main enemies are extraterrestrials, first released before 2000
+Space Invaders | 16
+Galaga | 8
+Defender | 6
+Contra | 6
+Metroid | 6
+Half-Life | 6
+Duke Nukem 3D | 6
+Galaxian | 5
+StarCraft | 5
+X-COM: UFO Defense | X-COM; UFO: Enemy Unknown | 4
+R-Type | 3
+Alien Syndrome | 3
+Area 51 | 3
+Super Metroid | 3
+Alien Breed | 3
+Aliens | 2
+Alien 3 | 2
+Alien Trilogy | 2
+Alien vs. Predator | 2
+Zero Wing | 2
+Xenophobe | 2
+Phoenix | 2
+Gorf | 2
+Commander Keen | 2
+Body Harvest | 2
+Contra III: The Alien Wars | Contra III | 2
+Star Control | 1
+Master of Orion | 1
+Alien Soldier | 1
+Turrican | 1
+Galaga '88 | 1
+Gaplus | 1
+Space Invaders Part II | 1
+Gradius | 1
+
+## retro-0069 | hard | Name an arcade game that used a vector display
+notes: Coin-op games with vector (XY) monitors, released before 2000
+Asteroids | 16
+Battlezone | 10
+Tempest | 10
+Star Wars | 10
+Lunar Lander | 5
+Asteroids Deluxe | 4
+Space Wars | 3
+Star Castle | 3
+Gravitar | 3
+Black Widow | 2
+Major Havoc | 2
+Red Baron | 2
+Space Duel | 2
+Omega Race | 2
+Armor Attack | 2
+Rip Off | 2
+Tail Gunner | 2
+Star Trek | 2
+The Empire Strikes Back | 2
+Quantum | 1
+Star Hawk | 1
+Warrior | 1
+Solar Quest | 1
+Boxing Bugs | 1
+Speed Freak | 1
+Eliminator | 1
+Space Fury | 1
+Zektor | 1
+Tac/Scan | 1
+Cosmic Chasm | 1
+Barrier | 1
+Sundance | 1
+War of the Worlds | 1
+Demon | 1
+Aztarac | 1
+
+## retro-0070 | medium | Name a pre-2000 game based on an anime or manga
+notes: Games adapting an existing anime or manga series, first released before 2000
+Dragon Ball Z | DBZ; Dragon Ball Z: Super Butoden; Dragon Ball GT: Final Bout | 12
+Sailor Moon | Bishōjo Senshi Sailor Moon | 5
+Fist of the North Star | Hokuto no Ken | 4
+Yu Yu Hakusho | 4
+Mobile Suit Gundam | Gundam | 4
+JoJo's Bizarre Adventure | JoJo | 4
+Ranma ½ | 3
+Captain Tsubasa | Tecmo Cup Soccer | 3
+Ghost in the Shell | 3
+Super Robot Wars | 3
+Yu-Gi-Oh! Duel Monsters | Yu-Gi-Oh! | 3
+Saint Seiya | 2
+Akira | 2
+Astro Boy | Tetsuwan Atom | 2
+SD Gundam | 2
+Gundam Wing: Endless Duel | 2
+The Super Dimension Fortress Macross | Macross | 2
+M.U.S.C.L.E. | Kinnikuman | 2
+Doraemon | 2
+Neon Genesis Evangelion | Evangelion | 2
+Slam Dunk | 2
+Rurouni Kenshin | 2
+Magic Knight Rayearth | 2
+Dragon Power | Dragon Ball | 2
+Dr. Slump | 1
+Urusei Yatsura | 1
+Lupin III | 1
+City Hunter | 1
+Mazinger Z | 1
+Bastard!! | 1
+Ninja Hattori-kun | 1
+GeGeGe no Kitarō | 1
+Cowboy Bebop | 1
+
+## retro-0071 | easy | Name a game released on both the SNES and the Sega Genesis
+notes: Games that got a version on both 16-bit consoles (versions may differ), released before 2000
+Mortal Kombat | 10
+Street Fighter II | Super Street Fighter II | 8
+Aladdin | 8
+The Lion King | 8
+Mortal Kombat II | 6
+NBA Jam | 6
+Earthworm Jim | 6
+Zombies Ate My Neighbors | 4
+Mortal Kombat 3 | 3
+Cool Spot | 3
+Lemmings | 3
+Flashback | 3
+Spider-Man and Venom: Maximum Carnage | Maximum Carnage | 3
+Madden NFL | John Madden Football | 3
+Another World | Out of This World | 2
+Prince of Persia | 2
+Mighty Morphin Power Rangers | 2
+Battletoads & Double Dragon | 2
+Teenage Mutant Ninja Turtles: Tournament Fighters | Tournament Fighters | 2
+Sunset Riders | 2
+FIFA International Soccer | 2
+NHL '94 | 2
+Mickey Mania | 2
+Toy Story | 2
+Jurassic Park | 2
+Primal Rage | 2
+Clay Fighter | 2
+Bubsy | 2
+The Lost Vikings | 2
+Rock n' Roll Racing | 2
+Desert Strike | 2
+Earthworm Jim 2 | 2
+Jungle Strike | 1
+Urban Strike | 1
+Micro Machines | 1
+Ms. Pac-Man | 1
+Pac-Attack | 1
+Animaniacs | 1
+The Death and Return of Superman | 1
+Justice League Task Force | 1
+Judge Dredd | 1
+WeaponLord | 1
+Samurai Shodown | 1
+Fatal Fury | 1
+Art of Fighting | 1
+World Heroes | 1
+Shaq Fu | 1
+Boogerman | 1
+Ultimate Mortal Kombat 3 | 1
+Lethal Enforcers | 1
+Super Off Road | 1
+Pitfall: The Mayan Adventure | 1
+Spider-Man and the X-Men in Arcade's Revenge | Arcade's Revenge | 1
+
+## retro-0072 | medium | Name an animated series based on a video game, aired before 2000
+notes: TV cartoons (and anime series) adapting video games, first aired before 2000
+Pokémon | 15
+The Super Mario Bros. Super Show! | 12
+Sonic the Hedgehog | Sonic SatAM | 8
+Adventures of Sonic the Hedgehog | 8
+The Adventures of Super Mario Bros. 3 | 6
+The Legend of Zelda | 6
+Captain N: The Game Master | Captain N | 6
+Super Mario World | 4
+Sonic Underground | 4
+Donkey Kong Country | 4
+Mega Man | 4
+Pac-Man | 4
+Street Fighter | 4
+Mortal Kombat: Defenders of the Realm | 3
+Earthworm Jim | 3
+Double Dragon | 3
+Saturday Supercade | 2
+Dragon's Lair | 2
+Darkstalkers | 2
+Street Fighter II V | 1
+Pole Position | 1
+Monster Rancher | 1
+
+## retro-0073 | hard | Name a game for the Atari Jaguar or Atari Lynx
+notes: Games released for Atari's Jaguar console (incl. Jaguar CD) or Lynx handheld
+Alien vs. Predator | 10
+Tempest 2000 | 8
+Doom | 6
+California Games | 5
+Wolfenstein 3D | 4
+Cybermorph | 4
+Rayman | 4
+Chip's Challenge | 4
+Iron Soldier | 3
+Kasumi Ninja | 3
+Blue Lightning | 3
+Klax | 2
+Rampage | 2
+Gates of Zendocon | 2
+Todd's Adventures in Slime World | Slime World | 2
+Checkered Flag | 2
+Club Drive | 1
+Trevor McFur in the Crescent Galaxy | 1
+Raiden | 1
+Defender 2000 | 2
+Super Burnout | 1
+Zool 2 | 1
+Bubsy in Fractured Furry Tales | 1
+Flashback | 1
+Attack of the Mutant Penguins | 1
+Power Drive Rally | 1
+Atari Karts | 1
+NBA Jam Tournament Edition | 1
+Myst | 1
+Battlemorph | 1
+Hover Strike | 1
+Ultra Vortek | 1
+Fight for Life | 1
+Highlander: The Last of the MacLeods | 1
+Brutal Sports Football | 1
+Dragon: The Bruce Lee Story | 1
+Pinball Fantasies | 1
+Cannon Fodder | 1
+Theme Park | 1
+Syndicate | 1
+Breakout 2000 | 1
+Electrocop | 1
+Robo-Squash | 1
+Shanghai | 1
+Xenophobe | 1
+Zarlor Mercenary | 1
+Ms. Pac-Man | 1
+Paperboy | 1
+Rygar | 1
+Gauntlet: The Third Encounter | 1
+Warbirds | 1
+Hard Drivin' | 1
+S.T.U.N. Runner | 1
+Toki | 1
+Ninja Gaiden | 1
+Lemmings | 1
+Batman Returns | 1
+Joust | 1
+Dracula the Undead | 1
+Awesome Golf | 1
+Pit-Fighter | 1
+Scrapyard Dog | 1
+Shadow of the Beast | 1
+Steel Talons | 1
+Switchblade II | 1
+Turbo Sub | 1
+Xybots | 1
+Ishido | 1
+A.P.B. | 1
+
+## retro-0074 | medium | Name a Bomberman game released before 2000
+notes: Bomberman-series games (incl. regional titles like Dyna Blaster) first released before 2000
+Bomberman | 8
+Super Bomberman | 8
+Bomberman 64 | 6
+Super Bomberman 2 | 4
+Bomberman II | 3
+Bomberman '93 | 3
+Bomberman Hero | 3
+Saturn Bomberman | 3
+Super Bomberman 3 | 2
+Bomberman '94 | 2
+Bomberman Fantasy Race | 2
+Mega Bomberman | 2
+Panic Bomber | 2
+Super Bomberman 4 | 1
+Super Bomberman 5 | 1
+Bomberman World | 1
+Bomberman Quest | 1
+Pocket Bomberman | 1
+Neo Bomberman | 1
+Atomic Punk | 1
+Dyna Blaster | 1
+Bomberman Wars | 1
+Wario Blast: Featuring Bomberman! | Wario Blast | 1
+
+## retro-0075 | easy | Name a game released on a home console in the 1980s
+notes: Games first released for a home console (Atari, NES/Famicom, Master System, Genesis, TurboGrafx etc.) between 1980 and 1989
+Super Mario Bros. | 18
+The Legend of Zelda | 10
+Duck Hunt | 6
+Super Mario Bros. 3 | 6
+Metroid | 5
+Pitfall! | 5
+Mike Tyson's Punch-Out!! | Punch-Out!! | 5
+Pac-Man | 4
+E.T. the Extra-Terrestrial | E.T. | 4
+Mega Man | 4
+Castlevania | 4
+Contra | 4
+Super Mario Bros. 2 | 4
+Tetris | 3
+Kid Icarus | 3
+Zelda II: The Adventure of Link | Zelda II | 3
+Excitebike | 3
+Adventure | 3
+Space Invaders | 3
+Alex Kidd in Miracle World | 3
+Final Fantasy | 3
+Dragon Quest | Dragon Warrior | 3
+Ninja Gaiden | 3
+Mega Man 2 | 3
+Phantasy Star | 2
+Altered Beast | 2
+Golden Axe | 2
+Double Dragon | 2
+Metal Gear | 2
+Tecmo Bowl | 2
+Ghosts 'n Goblins | 2
+Ice Climber | 2
+Donkey Kong | 2
+River Raid | 2
+Yars' Revenge | 2
+Missile Command | 2
+Asteroids | 2
+Castlevania II: Simon's Quest | 2
+Blaster Master | 2
+Bionic Commando | 2
+DuckTales | 2
+Teenage Mutant Ninja Turtles | 2
+Combat | 1
+Bubble Bobble | 1
+Bonk's Adventure | 1
+Keith Courage in Alpha Zones | 1
+Balloon Fight | 1
+Wrecking Crew | 1
+Gyromite | 1
+Hogan's Alley | 1
+Frogger | 1
+Kaboom! | 1
+H.E.R.O. | 1
+BurgerTime | 1
+Ghostbusters | 1
+Top Gun | 1
+Rad Racer | 1
+Shinobi | 1
+Wonder Boy | 1
+Fantasy Zone | 1
+Hang-On | 1
+R.C. Pro-Am | 1
+Faxanadu | 1
+Castlevania III: Dracula's Curse | 1
+Mother | 1
+Mario Bros. | 1
+Kung Fu | 1
+Paperboy | 1
+Rygar | 1
+Solomon's Key | 1
+Adventure Island | 1
+
+## retro-0076 | hard | Name a video game set in the Wild West, released before 2000
+notes: Western/frontier-themed video games (incl. western fantasy) first released before 2000
+Sunset Riders | 10
+Gun.Smoke | 8
+Wild Gunman | 5
+Mad Dog McCree | 6
+Wild Guns | 6
+Outlaws | 5
+Gun Fight | Western Gun | 4
+Wild Arms | 2
+Express Raider | 2
+Tin Star | 2
+Boot Hill | 2
+Lucky Luke | 2
+Wild West C.O.W.-Boys of Moo Mesa | 2
+Blood Bros. | 2
+Outlaw | 2
+Iron Horse | 2
+The Oregon Trail | 2
+Back to the Future Part III | 2
+Sheriff | 2
+Mad Dog II: The Lost Gold | 1
+The Last Bounty Hunter | 1
+Wanted | 1
+
+## retro-0077 | medium | Name a game in the Wonder Boy or Adventure Island series
+notes: Wonder Boy / Monster World games and Hudson's Adventure Island games, released before 2000
+Wonder Boy | 10
+Adventure Island | Takahashi Meijin no Bōken Jima | 10
+Wonder Boy III: The Dragon's Trap | The Dragon's Trap | 8
+Wonder Boy in Monster Land | Super Wonder Boy | 6
+Adventure Island II | 5
+Wonder Boy in Monster World | 4
+Adventure Island 3 | 3
+Super Adventure Island | 3
+Monster World IV | 3
+Wonder Boy III: Monster Lair | Monster Lair | 2
+Adventure Island IV | 1
+Super Adventure Island II | 2
+New Adventure Island | 2
+Dynastic Hero | 1
+Adventure Island (Game Boy) | 1
+Adventure Island II: Aliens in Paradise | 1
+
+## retro-0078 | easy | Name a pre-2000 game that later got a remake or remaster
+notes: Games first released before 2000 that received an official remake or remaster in 2000 or later
+Resident Evil 2 | 12
+Final Fantasy VII | FF7 | 12
+Crash Bandicoot | Crash Bandicoot N. Sane Trilogy | 8
+Spyro the Dragon | Spyro Reignited Trilogy | 8
+The Legend of Zelda: Ocarina of Time | Ocarina of Time | 6
+The Legend of Zelda: Link's Awakening | Link's Awakening | 6
+Resident Evil | 6
+Resident Evil 3: Nemesis | Resident Evil 3 | 5
+Tony Hawk's Pro Skater | 5
+Super Mario 64 | 4
+The Legend of Zelda: Majora's Mask | Majora's Mask | 3
+Metal Gear Solid | 3
+MediEvil | 3
+Grim Fandango | 3
+The Secret of Monkey Island | Monkey Island | 3
+StarCraft | 3
+Tomb Raider | 3
+Super Mario RPG | 3
+Secret of Mana | 2
+Trials of Mana | Seiken Densetsu 3 | 2
+Panzer Dragoon | 2
+Wonder Boy III: The Dragon's Trap | The Dragon's Trap | 2
+Day of the Tentacle | 2
+Full Throttle | 2
+Oddworld: Abe's Oddysee | Abe's Oddysee | 2
+Age of Empires | 2
+Age of Empires II | 2
+Baldur's Gate | 2
+System Shock | 2
+Quake | 2
+Dragon Quest III | 2
+Final Fantasy | 2
+Metroid II: Return of Samus | Metroid II | 2
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 1
+Another World | 1
+Flashback | 1
+Turok: Dinosaur Hunter | Turok | 1
+GoldenEye 007 | GoldenEye | 1
+Live A Live | 1
+Star Ocean: The Second Story | 1
+Romancing SaGa 2 | 1
+Front Mission | 1
+Metroid | 1
+Klonoa: Door to Phantomile | Klonoa | 1
+Lunar: The Silver Star | 1
+Prince of Persia | 1
+Shadow of the Beast | 1
+Ys I | 1
+
+## retro-0079 | medium | Name a character from a Teenage Mutant Ninja Turtles game before 2000
+notes: Characters appearing in TMNT video games first released before 2000
+Leonardo | Leo | 12
+Shredder | 12
+Michelangelo | Mikey | 10
+Donatello | Donnie | 10
+Raphael | Raph | 10
+Splinter | Master Splinter | 6
+April O'Neil | April | 6
+Krang | 5
+Bebop | 5
+Rocksteady | 5
+Casey Jones | 4
+Baxter Stockman | 3
+Super Shredder | 2
+Foot Soldier | Foot Clan | 2
+Leatherhead | 2
+Tokka | 2
+Rahzar | 2
+Metalhead | 2
+Slash | 2
+Rat King | 2
+General Traag | 1
+Granitor | 1
+Tatsu | 1
+Karai | 1
+Cement Man | 1
+Tora | 1
+Chrome Dome | 1
+Groundchuck | 1
+Dirtbag | 1
+Armaggon | 1
+Wingnut | 1
+Aska | 1
+Cyber Shredder | 1
+Mutagen Man | 1
+Scale Tail | 1
+Hothead | 1
+
+## retro-0080 | hard | Name a game released for the 3DO
+notes: Games released for the Panasonic/Goldstar 3DO Interactive Multiplayer
+Gex | 8
+Road Rash | 6
+The Need for Speed | 6
+Return Fire | 4
+Star Control II | 4
+Crash 'n Burn | 4
+Total Eclipse | 3
+Twisted: The Game Show | Twisted | 2
+Wing Commander III: Heart of the Tiger | Wing Commander III | 3
+Super Street Fighter II Turbo | 4
+Samurai Shodown | 2
+Way of the Warrior | 4
+Alone in the Dark | 2
+Doom | 3
+Killing Time | 2
+Night Trap | 3
+Sewer Shark | 2
+Lemmings | 1
+Myst | 2
+Theme Park | 1
+Shock Wave | 2
+Escape from Monster Manor | 1
+Space Hulk: Vengeance of the Blood Angels | 1
+Immercenary | 1
+Policenauts | 1
+Captain Quazar | 1
+Pebble Beach Golf Links | 1
+FIFA International Soccer | 1
+John Madden Football | 1
+Slam 'N Jam '95 | 1
+Wolfenstein 3D | 1
+Demolition Man | 1
+Off-World Interceptor | 1
+Super Wing Commander | 1
+Jurassic Park Interactive | 1
+The Horde | 1
+Plumbers Don't Wear Ties | 1
+Mad Dog McCree | 1
+Cyberia | 1
+BladeForce | 1
+PO'ed | 1
+Lucienne's Quest | 1
+Guardian War | 1
+Snow Job | 1
+Brain Dead 13 | 1
+Dragon's Lair | 1
+Space Ace | 1
+Doctor Hauzer | 1
+D | 1
+Burning Soldier | 1
+Starblade | 1
+
+## retro-0081 | easy | Name a pre-2000 game that was later adapted into a movie
+notes: Games first released before 2000 that received a live-action or animated feature film (any year)
+Super Mario Bros. | 14
+Street Fighter | Street Fighter II | 12
+Mortal Kombat | 12
+Pokémon | 10
+Resident Evil | 10
+Tomb Raider | 10
+Sonic the Hedgehog | 10
+Silent Hill | 8
+Doom | 6
+Double Dragon | 4
+Wing Commander | 3
+Prince of Persia | 5
+The House of the Dead | 3
+Alone in the Dark | 2
+Dead or Alive | 3
+Tekken | 3
+The King of Fighters | 2
+Rampage | 4
+Warcraft | 4
+Final Fantasy | 2
+Fatal Fury | 1
+
+## retro-0082 | medium | Name a ninja-themed game released before 2000
+notes: Games starring or centered on ninja, first released before 2000
+Ninja Gaiden | Shadow Warriors | 12
+Shinobi | 10
+Tenchu: Stealth Assassins | Tenchu | 6
+The Revenge of Shinobi | 5
+Shinobi III: Return of the Ninja Master | Shinobi III | 5
+Strider | 4
+The Last Ninja | 4
+Ninja Gaiden II: The Dark Sword of Chaos | Ninja Gaiden II | 3
+Ninja Gaiden III: The Ancient Ship of Doom | Ninja Gaiden III | 2
+The Legend of Kage | 3
+Mystical Ninja Starring Goemon | Mystical Ninja | 3
+Teenage Mutant Ninja Turtles | TMNT | 4
+Shadow Dancer | 2
+Bad Dudes vs. DragonNinja | Bad Dudes | 2
+The Ninja Warriors | 2
+Shadow of the Ninja | Blue Shadow | 2
+Ninja Spirit | 2
+Shinobi Legions | 1
+Kid Niki: Radical Ninja | 1
+Ninja Combat | 1
+Ninja Commando | 1
+Ninja Masters | 1
+Shadow Warrior | 2
+Ninja-Kun | 1
+The Ninja Kids | 1
+Ninja Gaiden Shadow | 1
+Last Ninja 2 | 1
+Ninja Five-O | 1
+
+## retro-0083 | medium | Name a game released in 1991, the year the SNES reached America
+notes: Games whose first release (any region, any platform) was in 1991
+Sonic the Hedgehog | 16
+Street Fighter II | Street Fighter II: The World Warrior | 14
+The Legend of Zelda: A Link to the Past | A Link to the Past | 10
+Streets of Rage | 6
+Final Fantasy IV | 5
+Super Castlevania IV | 4
+Civilization | Sid Meier's Civilization | 5
+Lemmings | 4
+Another World | Out of This World | 3
+ToeJam & Earl | 3
+Super Ghouls 'n Ghosts | 3
+Teenage Mutant Ninja Turtles: Turtles in Time | Turtles in Time | 3
+The Simpsons Arcade Game | 3
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 3
+Battletoads | 3
+Metroid II: Return of Samus | Metroid II | 3
+Mega Man 4 | 2
+Final Fantasy Adventure | 2
+Sunset Riders | 2
+Road Rash | 2
+Golden Axe II | 2
+QuackShot | 2
+Kid Icarus: Of Myths and Monsters | 1
+Wing Commander II | 1
+Gods | 1
+Mega-lo-Mania | 1
+Turrican II: The Final Fight | Turrican II | 1
+Super R-Type | 1
+Joe & Mac | 1
+Captain Commando | 1
+Knights of the Round | 1
+Terminator 2: Judgment Day | 1
+Eye of the Beholder II | 1
+
+## retro-0084 | hard | Name a game for the Intellivision or ColecoVision
+notes: Games released for Mattel's Intellivision or Coleco's ColecoVision
+Donkey Kong | 10
+Burgertime | 6
+Zaxxon | 4
+Astrosmash | 4
+Mr. Do! | 4
+Lady Bug | 3
+Venture | 3
+Night Stalker | 3
+Utopia | 3
+Smurf: Rescue in Gargamel's Castle | 3
+Cosmic Avenger | 2
+Carnival | 2
+Mouse Trap | 2
+Turbo | 2
+Antarctic Adventure | 2
+Pepper II | 2
+Frogger | 2
+Q*bert | 2
+Pitfall! | 2
+Montezuma's Revenge | 2
+Donkey Kong Jr. | 2
+Major League Baseball | 2
+Snafu | 2
+Shark! Shark! | 2
+Sea Battle | 1
+Space Armada | 1
+Space Battle | 1
+Star Strike | 1
+Lock 'n' Chase | 1
+Advanced Dungeons & Dragons: Cloudy Mountain | Cloudy Mountain | 1
+Treasure of Tarmin | 1
+Tron: Deadly Discs | 1
+Thunder Castle | 1
+Microsurgeon | 1
+Frog Bog | 1
+Vectron | 1
+Beamrider | 1
+Bump 'n' Jump | 1
+Gorf | 1
+Space Fury | 1
+Choplifter | 1
+Front Line | 1
+Looping | 1
+Tarzan | 1
+War Room | 1
+Rocky Super Action Boxing | 1
+Gyruss | 1
+Zenji | 1
+Defender | 1
+Spy Hunter | 1
+Tapper | 1
+Time Pilot | 1
+Fathom | 1
+H.E.R.O. | 1
+Buck Rogers: Planet of Zoom | 1
+
+## retro-0085 | easy | Name a pre-2000 game with "Dragon" in its title
+notes: Games first released before 2000 whose title contains the word Dragon
+Double Dragon | 14
+Spyro the Dragon | 12
+Dragon's Lair | 10
+Dragon Quest | Dragon Warrior | 10
+Dragon Ball Z | DBZ | 6
+Double Dragon II: The Revenge | Double Dragon II | 4
+Wonder Boy III: The Dragon's Trap | The Dragon's Trap | 3
+Dragon Spirit | 3
+Dragon Force | 2
+Super Double Dragon | 2
+Double Dragon III: The Sacred Stones | Double Dragon III | 2
+Dragon Warrior Monsters | 2
+Dragon's Lair II: Time Warp | 1
+Dragon Slayer | 1
+Dragon Buster | 1
+Dragon Crystal | 1
+Dragon Saber | 1
+Dragon View | 1
+Dragon Breed | 1
+Dragon: The Bruce Lee Story | 1
+DragonHeart: Fire & Steel | DragonHeart | 1
+Dragon Valor | 1
+Dragon Seeds | 1
+Dragon's Curse | 1
+Dragon Power | 1
+Battletoads & Double Dragon | 1
+Bad Dudes vs. DragonNinja | DragonNinja | 1
+
+## retro-0086 | medium | Name a cinematic platformer released before 2000
+notes: Rotoscoped/realistic-animation action platformers in the Prince of Persia mould, first released before 2000
+Prince of Persia | 16
+Another World | Out of This World | 12
+Flashback | Flashback: The Quest for Identity | 10
+Oddworld: Abe's Oddysee | Abe's Oddysee | 10
+Oddworld: Abe's Exoddus | Abe's Exoddus | 5
+Prince of Persia 2: The Shadow and the Flame | Prince of Persia 2 | 5
+Heart of Darkness | 4
+Karateka | 4
+Blackthorne | 3
+Heart of the Alien | 2
+Fade to Black | 2
+Impossible Mission | 2
+Prince of Persia 3D | 2
+Bermuda Syndrome | 1
+Nosferatu | 1
+Generations Lost | 1
+
+## retro-0087 | medium | Name a World War II video game released before 2000
+notes: Games set during World War II (any genre), first released before 2000
+1942 | 10
+Medal of Honor | 10
+Wolfenstein 3D | 10
+1943: The Battle of Midway | 1943 | 6
+Castle Wolfenstein | 4
+Commandos: Behind Enemy Lines | Commandos | 5
+Silent Service | 3
+Secret Weapons of the Luftwaffe | 2
+Their Finest Hour: The Battle of Britain | Their Finest Hour | 2
+Panzer General | 3
+Close Combat | 2
+Hidden & Dangerous | 2
+Steel Panthers | 2
+Battlehawks 1942 | 1
+Aces of the Pacific | 1
+1941: Counter Attack | 1
+Strikers 1945 | 2
+Sky Shark | 1
+B-17 Flying Fortress | 1
+European Air War | 1
+Combat Flight Simulator | 1
+Beach-Head | 1
+Kampfgruppe | 1
+Medal of Honor: Underground | 1
+
+## retro-0088 | easy | Name a mascot character from the 32/64-bit era (1994–1999)
+notes: Lead characters introduced in games released 1994–1999
+Crash Bandicoot | Crash | 18
+Spyro | Spyro the Dragon | 14
+Banjo | Banjo-Kazooie | 8
+Lara Croft | 10
+Rayman | 8
+Gex | 5
+Croc | 4
+Abe | 4
+Klonoa | 3
+PaRappa the Rapper | PaRappa | 4
+Sir Daniel Fortesque | Sir Dan; MediEvil | 3
+Kazooie | 2
+Conker | 3
+NiGHTS | 2
+Tomba | 2
+Spike | 2
+Glover | 1
+Jersey Devil | 1
+Sweet Tooth | 1
+Big the Cat | 1
+Neo Cortex | Doctor Neo Cortex | 2
+Vectorman | 1
+Jumping Flash! Robbit | Robbit | 1
+Dynamite Headdy | Headdy | 1
+
+## retro-0089 | hard | Name a pre-2000 game made to advertise a brand or product
+notes: Advergames starring or promoting a company, mascot or product, first released before 2000
+Cool Spot | 8
+Pepsiman | 6
+McDonald's Treasure Land Adventure | 5
+M.C. Kids | 5
+Yo! Noid | 5
+Global Gladiators | 4
+Chester Cheetah: Too Cool to Fool | 3
+Chester Cheetah: Wild Wild Quest | 2
+Spot: The Video Game | 2
+Spot Goes to Hollywood | 2
+Kool-Aid Man | 3
+Avoid the Noid | 2
+Tooth Protectors | 1
+Chase the Chuck Wagon | 1
+Coca-Cola Kid | 1
+Push-Over | 1
+
+## retro-0090 | medium | Name a pre-2000 game with "Quest" in its title
+notes: Games first released before 2000 whose title contains the word Quest
+King's Quest | 12
+Dragon Quest | 12
+Space Quest | 8
+Police Quest | 5
+Quest for Glory | Hero's Quest | 5
+Castlevania II: Simon's Quest | Simon's Quest | 6
+Final Fantasy Mystic Quest | Mystic Quest | 4
+Gargoyle's Quest | 3
+Donkey Kong Country 2: Diddy's Kong Quest | Diddy's Kong Quest | 4
+The Magical Quest Starring Mickey Mouse | Magical Quest | 3
+EverQuest | 4
+Quest 64 | 3
+Bomberman Quest | 1
+Quest for Camelot | 1
+Ultima IV: Quest of the Avatar | Quest of the Avatar | 2
+Questron | 1
+Quest for the Rings | 1
+Gargoyle's Quest II | 1
+Thayer's Quest | 1
+
+## retro-0091 | easy | Name a pre-2000 game featuring a gorilla, ape or monkey
+notes: Games where an ape or monkey is a main character or central enemy, first released before 2000
+Donkey Kong | 18
+Donkey Kong Country | 12
+Donkey Kong 64 | 8
+Ape Escape | 8
+Donkey Kong Jr. | 6
+Rampage | 6
+Donkey Kong Country 2: Diddy's Kong Quest | Donkey Kong Country 2 | 5
+Diddy Kong Racing | 4
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Donkey Kong Country 3 | 3
+Toki | 3
+Donkey Kong Land | 2
+Congo Bongo | 2
+Primal Rage | 2
+Gorillas | 2
+Donkey Kong 3 | 2
+Spanky's Quest | 1
+The Secret of Monkey Island | Monkey Island | 2
+
+## retro-0092 | medium | Name a Game Boy Color game released before 2000
+notes: Game Boy Color-enhanced or exclusive games first released 1998–1999
+Pokémon Gold | 10
+Pokémon Silver | 9
+The Legend of Zelda: Link's Awakening DX | Link's Awakening DX | 10
+Super Mario Bros. Deluxe | 8
+Tetris DX | 6
+Pokémon Pinball | 5
+Pokémon Trading Card Game | 5
+Mario Golf | 3
+Dragon Warrior Monsters | 3
+Wario Land II | 3
+Conker's Pocket Tales | 3
+R-Type DX | 2
+Shadowgate Classic | 1
+Dragon Warrior I & II | 2
+Game & Watch Gallery 2 | 2
+Survival Kids | 1
+Toy Story 2 | 1
+Pocket Bomberman | 1
+Bomberman Quest | 1
+Mortal Kombat 4 | 1
+Space Invaders | 1
+Ghosts 'n Goblins | 1
+Pac-Man: Special Color Edition | 1
+Quest for Camelot | 1
+Tarzan | 1
+Gex: Enter the Gecko | 1
+Montezuma's Return! | 1
+Bugs Bunny Crazy Castle 3 | 1
+
+## retro-0093 | hard | Name a game released for the Philips CD-i
+notes: Games released for the Philips CD-i multimedia player
+Link: The Faces of Evil | 10
+Zelda: The Wand of Gamelon | 10
+Hotel Mario | 8
+Zelda's Adventure | 6
+Burn:Cycle | 3
+Mad Dog McCree | 2
+The 7th Guest | 2
+Space Ace | 2
+Dragon's Lair | 2
+Dragon's Lair II: Time Warp | 1
+Micro Machines | 1
+Lemmings | 1
+Tetris | 2
+Defender of the Crown | 1
+Kether | 1
+Mutant Rampage: Bodyslam | 1
+Escape from CyberCity | 1
+Voyeur | 1
+Thunder in Paradise | 1
+Mystic Midway | 1
+International Tennis Open | 1
+Litil Divil | 1
+Flashback | 1
+Chaos Control | 1
+Pac-Panic | 1
+Brain Dead 13 | 1
+The Apprentice | 1
+Alien Gate | 1
+Atlantis: The Last Resort | 1
+Inca | 1
+Dimo's Quest | 1
+Caesar's World of Boxing | 1
+Labyrinth of Crete | 1
+Lords of the Rising Sun | 1
+Plunderball | 1
+Video Speedway | 1
+Shaolin's Road | 1
+
+## retro-0094 | medium | Name a pre-2000 game where time travel is central
+notes: Games first released before 2000 where time travel drives the plot or gameplay
+Chrono Trigger | 16
+The Legend of Zelda: Ocarina of Time | Ocarina of Time | 12
+The Legend of Zelda: Majora's Mask | Majora's Mask | 8
+Day of the Tentacle | 8
+Back to the Future | 6
+Sonic CD | 6
+Time Pilot | 4
+Mario's Time Machine | 3
+Teenage Mutant Ninja Turtles: Turtles in Time | Turtles in Time | 4
+Bugs Bunny: Lost in Time | 3
+The Lost Vikings | 3
+The Journeyman Project | 2
+Time Commando | 2
+Pac-In-Time | 1
+Time Lord | 1
+Back to the Future Part II & III | 1
+Space Quest IV: Roger Wilco and the Time Rippers | Space Quest IV | 1
+Time Gal | 1
+Where in Time Is Carmen Sandiego? | 1
+
+## retro-0095 | easy | Name a pre-2000 console game with split-screen multiplayer
+notes: Console games first released before 2000 with a split-screen multiplayer mode
+GoldenEye 007 | GoldenEye | 18
+Mario Kart 64 | 16
+Super Mario Kart | 10
+Diddy Kong Racing | 6
+Crash Team Racing | 6
+Star Fox 64 | 4
+Gran Turismo | 3
+F-Zero X | 3
+Turok 2: Seeds of Evil | Turok 2 | 3
+Wave Race 64 | 2
+1080° Snowboarding | 2
+Quake II | 2
+Duke Nukem 64 | 2
+Sonic the Hedgehog 2 | 3
+ToeJam & Earl | 3
+Jet Force Gemini | 2
+Twisted Metal | 2
+Twisted Metal 2 | 2
+Tony Hawk's Pro Skater | 2
+Ridge Racer Type 4 | 1
+
+## retro-0096 | hard | Name a game released for the MSX or MSX2
+notes: Games released for the MSX family of home computers
+Metal Gear | 12
+Metal Gear 2: Solid Snake | 8
+Vampire Killer | 4
+Nemesis | Gradius | 4
+Nemesis 2 | 2
+Salamander | 2
+Parodius | 2
+The Maze of Galious | 3
+Knightmare | 3
+Penguin Adventure | 3
+Antarctic Adventure | 2
+Snatcher | 3
+SD Snatcher | 2
+Space Manbow | 2
+Aleste | 2
+Eggerland Mystery | 1
+Hydlide | 2
+Ys | 1
+Xak | 1
+Zanac | 2
+King's Valley | 2
+King's Valley II | 1
+F1 Spirit | 1
+Yie Ar Kung-Fu | 1
+Road Fighter | 1
+TwinBee | 1
+Nemesis 3: The Eve of Destruction | 1
+Quarth | 1
+Usas | 1
+Pippols | 1
+Hinotori | 1
+Shalom | 1
+Puyo Puyo | 1
+Bomberman | 1
+Thexder | 1
+Golvellius | 1
+Dragon Quest | 1
+Final Fantasy | 1
+Castle Excellent | 1
+
+## retro-0097 | medium | Name an educational video game released before 2000
+notes: Games designed to teach (math, reading, typing, geography etc.), first released before 2000
+The Oregon Trail | 16
+Where in the World Is Carmen Sandiego? | Carmen Sandiego | 12
+Mavis Beacon Teaches Typing | 8
+Math Blaster! | 6
+Number Munchers | 5
+Reader Rabbit | 5
+Mario Is Missing! | 4
+Mario's Time Machine | 2
+Word Munchers | 2
+The Magic School Bus | 2
+Treasure Mountain! | 2
+Gizmos & Gadgets! | 1
+The Logical Journey of the Zoombinis | Zoombinis | 3
+JumpStart | 2
+Lemonade Stand | 2
+Odell Lake | 1
+The Typing of the Dead | 2
+Operation Neptune | 1
+Treasure MathStorm! | 1
+Midnight Rescue! | 1
+The Island of Dr. Brain | 1
+The Castle of Dr. Brain | 1
+Mixed-Up Mother Goose | 1
+Where in Time Is Carmen Sandiego? | 1
+The Amazon Trail | 1
+Thinkin' Things | 1
+Mario Teaches Typing | 2
+Donkey Kong Jr. Math | 1
+
+## retro-0098 | easy | Name a pre-2000 game where you rescue a princess
+notes: Games first released before 2000 in which rescuing a princess is a main goal
+Super Mario Bros. | 18
+The Legend of Zelda | 10
+Super Mario Bros. 3 | 6
+Super Mario World | 6
+Super Mario 64 | 6
+Prince of Persia | 5
+Dragon's Lair | 4
+Ghosts 'n Goblins | 4
+Dragon Quest | Dragon Warrior | 3
+Super Mario Land | 3
+Zelda II: The Adventure of Link | Zelda II | 3
+Ghouls 'n Ghosts | 2
+Super Ghouls 'n Ghosts | 2
+Super Mario RPG | 2
+Paper Mario | 2
+Battletoads | 2
+Earthworm Jim | 2
+Rocket Knight Adventures | 2
+Wizards & Warriors | 1
+Golden Axe | 1
+Shining in the Darkness | 1
+
+## retro-0099 | medium | Name a game included in Namco Museum Vol. 1–5 on PlayStation
+notes: Main arcade games in the five PlayStation Namco Museum volumes (1995–1997); hidden bonus games do not count
+Pac-Man | 18
+Galaga | 14
+Ms. Pac-Man | 10
+Dig Dug | 10
+Pole Position | 6
+Xevious | 5
+Galaxian | 5
+Pac-Mania | 4
+Pac-Land | 4
+Super Pac-Man | 4
+Mappy | 4
+Rally-X | 3
+Dragon Spirit | 3
+Pole Position II | 2
+Bosconian | 2
+Gaplus | 2
+The Tower of Druaga | 2
+Metro-Cross | 2
+New Rally-X | 1
+Toy Pop | 1
+Grobda | 1
+Dragon Buster | 1
+Phozon | 1
+Ordyne | 1
+Assault | 1
+The Genji and the Heike Clans | 1
+The Return of Ishtar | 1
+Baraduke | 1
+The Legend of Valkyrie | 1
+
+## retro-0100 | hard | Name an arcade game that ran on Sega's Model 2 hardware
+notes: Coin-op games released on the Sega Model 2 arcade board family (1993–1998)
+Daytona USA | 14
+Virtua Fighter 2 | 12
+Sega Rally Championship | Sega Rally | 10
+Virtua Cop | 8
+The House of the Dead | 8
+Virtua Cop 2 | 6
+Dead or Alive | 5
+Fighting Vipers | 4
+Cyber Troopers Virtual-On | Virtual On | 4
+Last Bronx | 3
+Sonic the Fighters | 3
+Manx TT Super Bike | Manx TT | 2
+Indy 500 | 2
+Sega Touring Car Championship | 2
+Gunblade NY | 2
+Desert Tank | 1
+Dynamite Cop | 1
+Zero Gunner | 1
+Top Skater | 1
+Wing War | 1
+Sky Target | 1
+Virtua Striker | 1
+Motor Raid | 1
+Pilot Kids | 1

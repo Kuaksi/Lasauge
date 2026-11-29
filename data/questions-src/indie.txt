@@ -1,0 +1,4074 @@
+## indie-0001 | easy | Name a crop you can grow in Stardew Valley
+notes: Plantable crops from seeds/starters, up to and including update 1.6 (2024)
+Parsnip | 14
+Strawberry | 7
+Melon | 6
+Starfruit | 8
+Ancient Fruit | 6
+Pumpkin | 7
+Cauliflower | 5
+Blueberry | 6
+Corn | 4
+Wheat | 3
+Potato | 5
+Tomato | 4
+Hot Pepper | Pepper | 3
+Cranberries | Cranberry | 4
+Coffee Bean | Coffee | 3
+Green Bean | 2
+Kale | 2
+Garlic | 2
+Rhubarb | 2
+Tulip | 2
+Blue Jazz | 1
+Radish | 2
+Red Cabbage | 2
+Hops | 2
+Poppy | 1
+Summer Spangle | 1
+Sunflower | 2
+Eggplant | 2
+Yam | 1
+Grape | Grapes | 2
+Artichoke | 1
+Beet | 1
+Bok Choy | 1
+Amaranth | 1
+Fairy Rose | 1
+Sweet Gem Berry | 2
+Pineapple | 1
+Taro Root | Taro | 1
+Unmilled Rice | Rice | 1
+Cactus Fruit | 1
+Qi Fruit | 1
+Carrot | 1
+Summer Squash | 1
+Broccoli | 1
+Powdermelon | 1
+Tea Leaves | Tea | 1
+
+## indie-0002 | medium | Name a boss in Hollow Knight
+notes: Base game plus free DLC (Grimm Troupe, Lifeblood, Godmaster); includes Warrior Dreams and Dream variants
+The Radiance | 10
+Hornet | Hornet Protector; Hornet Sentinel | 12
+False Knight | 9
+Mantis Lords | Mantis Lord | 8
+Soul Master | 7
+Hollow Knight | 7
+Nightmare King Grimm | NKG | 6
+Troupe Master Grimm | Grimm | 7
+Pure Vessel | 4
+Absolute Radiance | 3
+Gruz Mother | 4
+Vengefly King | 2
+Massive Moss Charger | 2
+Brooding Mawlek | 2
+Dung Defender | 4
+Broken Vessel | 3
+Lost Kin | 2
+Watcher Knights | Watcher Knight | 4
+The Collector | 3
+Uumuu | 2
+Traitor Lord | 2
+Nosk | 3
+Crystal Guardian | 2
+Enraged Guardian | 1
+Flukemarm | 2
+Soul Tyrant | 1
+Failed Champion | 1
+White Defender | 1
+Grey Prince Zote | 2
+Hive Knight | 1
+God Tamer | 1
+Oblobbles | 1
+Sisters of Battle | 1
+Marmu | 1
+Galien | 1
+Xero | 1
+Gorb | 1
+Elder Hu | 1
+No Eyes | 1
+Markoth | 1
+Nailmasters Oro and Mato | Oro and Mato; Oro; Mato | 1
+Paintmaster Sheo | Sheo | 1
+Great Nailsage Sly | Sly | 1
+
+## indie-0003 | easy | Name a character in Undertale
+notes: Named characters and monsters from Undertale (2015)
+Sans | 22
+Papyrus | 14
+Toriel | 9
+Undyne | 8
+Asgore | 6
+Flowey | 7
+Frisk | 6
+Chara | 4
+Alphys | 4
+Mettaton | 4
+Asriel | Asriel Dreemurr | 3
+Napstablook | 3
+Muffet | 2
+Temmie | 3
+W. D. Gaster | Gaster | 2
+Grillby | 1
+Monster Kid | 1
+Burgerpants | 1
+Mad Dummy | 1
+Shyren | 1
+Doggo | 1
+Lesser Dog | 1
+Greater Dog | 1
+Dogamy | 1
+Dogaressa | 1
+Froggit | 1
+Whimsun | 1
+Moldsmal | 1
+Loox | 1
+Vegetoid | 1
+Migosp | 1
+Snowdrake | 1
+Ice Cap | 1
+Gyftrot | 1
+Aaron | 1
+Woshua | 1
+Tsunderplane | 1
+Vulkin | 1
+Pyrope | 1
+Madjick | 1
+Knight Knight | 1
+Final Froggit | 1
+Gerson | 1
+Bratty | 1
+Catty | 1
+So Sorry | 1
+Glyde | 1
+Nice Cream Guy | 1
+River Person | 1
+
+## indie-0004 | hard | Name a relic in Slay the Spire
+notes: Relics from the full release of Slay the Spire (2019)
+Burning Blood | 6
+Snecko Eye | 6
+Dead Branch | 5
+Runic Pyramid | 4
+Kunai | 3
+Shuriken | 3
+Pen Nib | 4
+Vajra | 3
+Anchor | 3
+Akabeko | 2
+Bag of Marbles | 2
+Bag of Preparation | 2
+Blood Vial | 2
+Bronze Scales | 2
+Centennial Puzzle | 1
+Ceramic Fish | 1
+Dream Catcher | 1
+Happy Flower | 2
+Juzu Bracelet | 1
+Lantern | 2
+Maw Bank | 1
+Meal Ticket | 1
+Nunchaku | 2
+Oddly Smooth Stone | 1
+Omamori | 1
+Orichalcum | 2
+Potion Belt | 1
+Preserved Insect | 1
+Regal Pillow | 1
+Smiling Mask | 1
+Strawberry | 1
+Toy Ornithopter | 1
+War Paint | 1
+Whetstone | 1
+Ornamental Fan | 1
+Letter Opener | 1
+Mercury Hourglass | 1
+Bird-Faced Urn | 1
+Calipers | 2
+Ice Cream | 2
+Incense Burner | 1
+Lizard Tail | 2
+Mango | 1
+Old Coin | 1
+Peace Pipe | 1
+Pocketwatch | 1
+Prayer Wheel | 1
+Shovel | 1
+Torii | 1
+Tungsten Rod | 1
+Unceasing Top | 1
+Wing Boots | 1
+Runic Dome | 2
+Philosopher's Stone | 2
+Coffee Dripper | 2
+Fusion Hammer | 2
+Ectoplasm | 2
+Sozu | 2
+Cursed Key | 1
+Velvet Choker | 2
+Black Star | 1
+Busted Crown | 1
+Pandora's Box | 2
+Astrolabe | 1
+Tiny House | 1
+Empty Cage | 1
+Necronomicon | 2
+Mark of Pain | 1
+Black Blood | 1
+Ring of the Snake | 2
+Ring of the Serpent | 1
+Cracked Core | 2
+Frozen Core | 1
+Pure Water | 1
+Holy Water | 1
+Membership Card | 1
+The Courier | 1
+Orrery | 1
+Chemical X | 1
+Frozen Eye | 1
+Gremlin Horn | 1
+Champion Belt | 1
+Charon's Ashes | 1
+Brimstone | 1
+Golden Idol | 1
+Calling Bell | 1
+
+## indie-0005 | easy | Name a boss in Terraria
+notes: Bosses and event bosses as of Terraria 1.4.4
+Moon Lord | 16
+Eye of Cthulhu | 15
+Wall of Flesh | 10
+King Slime | 8
+Skeletron | 7
+Plantera | 7
+Eater of Worlds | 6
+Brain of Cthulhu | 5
+Queen Bee | 5
+The Twins | 4
+The Destroyer | 4
+Skeletron Prime | 4
+Golem | 4
+Duke Fishron | 4
+Lunatic Cultist | 3
+Empress of Light | 3
+Queen Slime | 2
+Deerclops | 2
+Retinazer | 1
+Spazmatism | 1
+Pumpking | 2
+Mourning Wood | 1
+Ice Queen | 2
+Everscream | 1
+Santa-NK1 | 1
+Martian Saucer | 1
+Flying Dutchman | 1
+Betsy | 1
+Dark Mage | 1
+Ogre | 1
+Mothron | 1
+
+## indie-0006 | medium | Name a character in Hades (2020)
+notes: Characters from the original Hades only, not Hades II
+Zagreus | Zag | 16
+Hades | 9
+Persephone | 6
+Nyx | 5
+Cerberus | 6
+Thanatos | 6
+Megaera | Meg | 7
+Alecto | 2
+Tisiphone | 2
+Hypnos | 4
+Achilles | 5
+Patroclus | 2
+Orpheus | 3
+Eurydice | 3
+Sisyphus | 3
+Bouldy | 2
+Dusa | 4
+Charon | 4
+Skelly | 4
+Asterius | 2
+Theseus | 3
+Chaos | 2
+Zeus | 3
+Poseidon | 2
+Athena | 2
+Ares | 2
+Aphrodite | 2
+Artemis | 2
+Dionysus | 2
+Demeter | 1
+Hermes | 2
+Lernie | Bone Hydra | 1
+
+## indie-0007 | medium | Name a game published by Devolver Digital
+notes: Games released under the Devolver Digital label through 2025
+Hotline Miami | 12
+Hotline Miami 2: Wrong Number | Hotline Miami 2 | 4
+Enter the Gungeon | 8
+Cult of the Lamb | 9
+Inscryption | 6
+Katana Zero | 5
+Gris | 4
+Fall Guys | 5
+Broforce | 4
+The Talos Principle | 3
+The Talos Principle 2 | 1
+Serious Sam 3: BFE | 1
+Shadow Warrior | 2
+The Messenger | 2
+Ape Out | 1
+Carrion | 2
+My Friend Pedro | 2
+Loop Hero | 3
+Death's Door | 3
+Reigns | 1
+Minit | 1
+Downwell | 1
+Luftrausers | 1
+Absolver | 1
+Pikuniku | 1
+Disc Room | 1
+Weird West | 1
+Trek to Yomi | 1
+Exit the Gungeon | 1
+Gato Roboto | 1
+Stories Untold | 1
+Ruiner | 1
+Mother Russia Bleeds | 1
+Crossing Souls | 1
+Anger Foot | 1
+Pepper Grinder | 1
+The Plucky Squire | 1
+Baby Steps | 1
+Skate Story | 1
+
+## indie-0008 | hard | Name a melee weapon in Dead Cells
+notes: Melee weapons as of the Return to Castlevania DLC (2023)
+Rusty Sword | 8
+Balanced Blade | 6
+Broadsword | 5
+Spite Sword | 3
+Assassin's Dagger | 3
+Blood Sword | 3
+Twin Daggers | 3
+Spartan Sandals | 2
+Spiked Boots | 3
+Frantic Sword | 2
+Sadist's Stiletto | 2
+Shovel | 2
+Cursed Sword | 3
+Nutcracker | 2
+Tentacle | 2
+Valmont's Whip | 1
+Oiled Sword | 2
+Hattori's Katana | 2
+Shrapnel Axes | 1
+Impaler | 1
+Symmetrical Lance | 1
+Rapier | 2
+Flint | 1
+Vorpan | 1
+Swift Sword | 1
+War Spear | 2
+Giant Killer | 1
+Toothpick | 1
+Ferryman's Lantern | 1
+Hayabusa Gauntlets | 1
+Hayabusa Boots | 1
+Abyssal Trident | 1
+Machete and Pistol | 1
+Rhythm n' Bouzouki | Bouzouki | 1
+Queen's Rapier | 1
+Oven Axe | 1
+Hand Hook | 1
+Wrenching Whip | 1
+Snake Fangs | 1
+Pure Nail | 1
+Hard Light Sword | 1
+Iron Staff | 1
+Crowbar | 1
+Frying Pan | 1
+Scythe Claw | 1
+Bladed Tonfas | 1
+Maw of the Deep | 1
+Tombstone | 1
+Meat Skewer | 1
+
+## indie-0009 | medium | Name a playable character in The Binding of Isaac
+notes: Non-tainted characters as of Repentance
+Isaac | 16
+Magdalene | Maggy | 9
+Cain | 8
+Judas | 8
+Blue Baby | 8
+Eve | 6
+Samson | 5
+Azazel | 7
+Lazarus | 5
+Eden | 4
+The Lost | 6
+Lilith | 4
+Keeper | 3
+Apollyon | 3
+The Forgotten | 3
+Bethany | 2
+Jacob and Esau | Jacob; Esau | 2
+
+## indie-0010 | medium | Name a boss in Cuphead
+notes: Includes The Delicious Last Course DLC and King Dice's minibosses
+The Devil | 12
+King Dice | 12
+Cagney Carnation | 7
+Goopy Le Grande | 5
+The Root Pack | 5
+Hilda Berg | 4
+Ribby and Croaks | 4
+Baroness Von Bon Bon | 4
+Djimmi the Great | 3
+Beppi the Clown | 3
+Wally Warbles | 2
+Grim Matchstick | 3
+Rumor Honeybottoms | 2
+Captain Brineybeard | 2
+Sally Stageplay | 2
+Werner Werman | 2
+Dr. Kahl's Robot | 2
+Cala Maria | 3
+Phantom Express | 2
+Glumstone the Giant | 1
+The Moonshine Mob | 1
+The Howling Aces | 1
+Esther Winchester | 1
+Mortimer Freeze | 1
+Chef Saltbaker | Saltbaker | 2
+Tipsy Troop | 1
+Chips Bettigan | 1
+Mr. Wheezy | 1
+Pip and Dot | 1
+Hopus Pocus | 1
+Phear Lap | 1
+Pirouletta | 1
+Mangosteen | 1
+Mr. Chimes | 1
+
+## indie-0011 | easy | Name an indie roguelike or roguelite game
+Hades | 14
+The Binding of Isaac | 12
+Dead Cells | 9
+Slay the Spire | 9
+Enter the Gungeon | 6
+Spelunky | 5
+Spelunky 2 | 2
+Risk of Rain 2 | 6
+Risk of Rain | 2
+FTL: Faster Than Light | FTL | 5
+Rogue Legacy | 4
+Rogue Legacy 2 | 1
+Darkest Dungeon | 4
+Balatro | 6
+Vampire Survivors | 5
+Hades II | 3
+Nuclear Throne | 2
+Into the Breach | 2
+Crypt of the NecroDancer | 2
+Noita | 2
+Inscryption | 2
+Monster Train | 1
+Brotato | 2
+Cult of the Lamb | 2
+Loop Hero | 1
+Downwell | 1
+Wizard of Legend | 1
+Gunfire Reborn | 1
+Skul: The Hero Slayer | Skul | 1
+Curse of the Dead Gods | 1
+Moonlighter | 1
+Caves of Qud | 1
+Dungeon Crawl Stone Soup | 1
+Tales of Maj'Eyal | 1
+Cogmind | 1
+Darkest Dungeon II | 1
+Wildfrost | 1
+Ravenswatch | 1
+Roboquest | 1
+Children of Morta | 1
+Neon Abyss | 1
+Hand of Fate | 1
+Ring of Pain | 1
+Dicey Dungeons | 1
+Luck be a Landlord | 1
+Peglin | 1
+
+## indie-0012 | medium | Name an area in Hollow Knight
+Dirtmouth | 8
+Forgotten Crossroads | Crossroads | 10
+Greenpath | 10
+City of Tears | 10
+Deepnest | 8
+Crystal Peak | 7
+Fungal Wastes | 6
+Queen's Gardens | 5
+Kingdom's Edge | 5
+Ancient Basin | 4
+Resting Grounds | 4
+Royal Waterways | 4
+Fog Canyon | 3
+Howling Cliffs | 3
+The Abyss | 3
+The Hive | 2
+White Palace | 4
+Godhome | 2
+Colosseum of Fools | Colosseum | 2
+Path of Pain | 2
+Black Egg Temple | 1
+Hallownest's Crown | 1
+Blue Lake | 1
+Queen's Station | 1
+Soul Sanctum | 1
+Mantis Village | 1
+Distant Village | 1
+Beast's Den | 1
+Lake of Unn | 1
+Spirits' Glade | 1
+Weavers' Den | 1
+Junk Pit | 1
+Stag Nest | 1
+Hall of Gods | 1
+
+## indie-0013 | hard | Name a playable character in Don't Starve or its spin-offs
+notes: Don't Starve, Reign of Giants, Shipwrecked, Hamlet and Don't Starve Together
+Wilson | 14
+Willow | 8
+Wolfgang | 8
+Wendy | 7
+Wickerbottom | 5
+WX-78 | 5
+Woodie | 4
+Wes | 3
+Maxwell | 5
+Wigfrid | 4
+Webber | 4
+Winona | 2
+Warly | 2
+Wortox | 2
+Wormwood | 2
+Wurt | 2
+Walter | 1
+Wanda | 1
+Walani | 1
+Wilbur | 1
+Woodlegs | 1
+Wilba | 1
+Wagstaff | 1
+Warbucks | 1
+Wheeler | 1
+
+## indie-0014 | easy | Name a villager in Stardew Valley
+notes: Named NPCs in Stardew Valley up to update 1.6
+Abigail | 14
+Sebastian | 10
+Haley | 7
+Leah | 6
+Penny | 5
+Maru | 6
+Emily | 5
+Alex | 4
+Elliott | 5
+Harvey | 4
+Sam | 4
+Shane | 6
+Pierre | 5
+Lewis | Mayor Lewis | 5
+Robin | 4
+Linus | 3
+Krobus | 3
+Wizard | Rasmodius | 3
+Clint | 3
+Gus | 2
+Willy | 3
+Marnie | 2
+Caroline | 1
+Demetrius | 1
+Evelyn | 1
+George | 1
+Jas | 1
+Jodi | 1
+Kent | 1
+Pam | 1
+Vincent | 1
+Sandy | 1
+Dwarf | 1
+Leo | 1
+Gunther | 1
+Marlon | 1
+Morris | 1
+
+## indie-0015 | medium | Name a town NPC who can move into your world in Terraria
+notes: Town NPCs as of Terraria 1.4.4 (not town pets)
+Guide | 14
+Merchant | 10
+Nurse | 8
+Arms Dealer | 6
+Demolitionist | 5
+Dryad | 5
+Goblin Tinkerer | 5
+Wizard | 4
+Mechanic | 4
+Clothier | 4
+Angler | 4
+Painter | 3
+Dye Trader | 2
+Stylist | 2
+Tavernkeep | 2
+Witch Doctor | 3
+Party Girl | 3
+Tax Collector | 2
+Truffle | 2
+Pirate | 2
+Steampunker | 2
+Cyborg | 2
+Santa Claus | 2
+Princess | 1
+Zoologist | 1
+Golfer | 1
+Traveling Merchant | 1
+Skeleton Merchant | 1
+
+## indie-0016 | easy | Name an indie 2D platformer
+Celeste | 18
+Hollow Knight | 10
+Super Meat Boy | 9
+Shovel Knight | 8
+Cuphead | 8
+Braid | 4
+Fez | 4
+Limbo | 5
+Inside | 3
+Spelunky | 3
+Dead Cells | 2
+Katana Zero | 2
+The Messenger | 2
+Cave Story | 2
+N++ | 1
+VVVVVV | 2
+Owlboy | 1
+Gris | 2
+Pizza Tower | 3
+Iconoclasts | 1
+Axiom Verge | 1
+Thomas Was Alone | 1
+Hollow Knight: Silksong | Silksong | 2
+Dustforce | 1
+Ultimate Chicken Horse | 1
+Rain World | 1
+Blasphemous | 1
+Mark of the Ninja | 1
+Aquaria | 1
+The End Is Nigh | 1
+Guacamelee! | 1
+They Bleed Pixels | 1
+Teslagrad | 1
+Pepper Grinder | 1
+Animal Well | 1
+
+## indie-0017 | medium | Name a game published by Annapurna Interactive
+notes: Games released under the Annapurna Interactive label through 2025, including ports it published
+Stray | 14
+Outer Wilds | 10
+What Remains of Edith Finch | Edith Finch | 10
+Neon White | 6
+Sayonara Wild Hearts | 5
+Florence | 4
+Gorogoa | 3
+Donut County | 3
+Kentucky Route Zero | 3
+Telling Lies | 2
+Ashen | 2
+Twelve Minutes | 12 Minutes | 3
+Solar Ash | 2
+Maquette | 1
+The Artful Escape | 2
+Cocoon | 3
+Hindsight | 1
+Storyteller | 1
+Thirsty Suitors | 1
+If Found... | 1
+A Memoir Blue | 1
+I Am Dead | 1
+Open Roads | 1
+Lorelei and the Laser Eyes | Lorelei | 1
+Journey | 2
+Flower | 1
+
+## indie-0018 | hard | Name a survivor in Risk of Rain 2
+notes: Playable survivors including the Survivors of the Void and Seekers of the Storm DLCs
+Commando | 16
+Huntress | 12
+Engineer | Engi | 8
+Artificer | 8
+Mercenary | Merc | 7
+MUL-T | 6
+Acrid | 6
+Loader | 5
+Bandit | 5
+REX | 4
+Captain | 5
+Railgunner | 3
+Void Fiend | 3
+Heretic | 2
+Seeker | 2
+False Son | 2
+Chef | 2
+
+## indie-0019 | medium | Name an indie metroidvania
+Hollow Knight | 20
+Hollow Knight: Silksong | Silksong | 6
+Axiom Verge | 5
+Blasphemous | 5
+Dead Cells | 4
+Bloodstained: Ritual of the Night | Bloodstained | 4
+Guacamelee! | 3
+Hyper Light Drifter | 2
+Cave Story | 2
+Iconoclasts | 1
+Owlboy | 1
+Ender Lilies: Quietus of the Knights | Ender Lilies | 2
+Ender Magnolia: Bloom in the Mist | Ender Magnolia | 1
+Animal Well | 3
+Rabi-Ribi | 1
+Momodora: Reverie Under the Moonlight | Momodora | 2
+Environmental Station Alpha | 1
+Chasm | 1
+Grime | 1
+Nine Sols | 3
+Aeterna Noctis | 1
+Islets | 1
+Haiku, the Robot | 1
+Gato Roboto | 1
+Timespinner | 1
+Dandara | 1
+Salt and Sanctuary | 1
+La-Mulana | 1
+Afterimage | 1
+Tevi | 1
+Steamworld Dig 2 | 1
+Webbed | 1
+Rain World | 1
+
+## indie-0020 | easy | Name an indie survival or crafting game
+Terraria | 16
+Don't Starve | 10
+Don't Starve Together | 2
+Valheim | 10
+Subnautica | 9
+Subnautica: Below Zero | 1
+The Forest | 6
+Sons of the Forest | 3
+Raft | 4
+Rust | 4
+Stranded Deep | 2
+Green Hell | 2
+The Long Dark | 3
+Project Zomboid | 4
+Starbound | 2
+Core Keeper | 2
+Palworld | 4
+Enshrouded | 2
+V Rising | 2
+7 Days to Die | 3
+Unturned | 2
+Kenshi | 1
+RimWorld | 2
+Factorio | 2
+The Planet Crafter | 1
+Abiotic Factor | 1
+Craftopia | 1
+Forager | 1
+Necesse | 1
+Smalland: Survive the Wilds | Smalland | 1
+Icarus | 1
+Nightingale | 1
+Muck | 1
+
+## indie-0021 | medium | Name a Joker card in Balatro
+notes: Jokers in the 1.0 release of Balatro (2024)
+Joker | 10
+Blueprint | 8
+Brainstorm | 5
+Cavendish | 4
+Gros Michel | 5
+Baron | 4
+Mime | 3
+Perkeo | 4
+Triboulet | 3
+Yorick | 2
+Chicot | 2
+Canio | 2
+Greedy Joker | 2
+Lusty Joker | 2
+Wrathful Joker | 1
+Gluttonous Joker | 1
+Jolly Joker | 2
+Zany Joker | 1
+Mad Joker | 1
+Crazy Joker | 1
+Droll Joker | 1
+Half Joker | 1
+Banner | 1
+Mystic Summit | 1
+Misprint | 2
+Raised Fist | 1
+Fibonacci | 2
+Scary Face | 1
+Abstract Joker | 1
+Even Steven | 1
+Odd Todd | 1
+Scholar | 1
+Supernova | 1
+Ride the Bus | 1
+Blackboard | 1
+Runner | 1
+Ice Cream | 1
+DNA | 2
+Splash | 1
+Blue Joker | 1
+Sixth Sense | 1
+Constellation | 1
+Hiker | 1
+Green Joker | 1
+Superposition | 1
+To Do List | 1
+Card Sharp | 1
+Madness | 1
+Vampire | 1
+Shortcut | 1
+Hologram | 1
+Cloud 9 | 1
+Rocket | 1
+Obelisk | 1
+Midas Mask | 1
+Photograph | 1
+Erosion | 1
+Hallucination | 1
+Fortune Teller | 1
+Juggler | 1
+Drunkard | 1
+Lucky Cat | 1
+Baseball Card | 1
+Bull | 1
+Popcorn | 1
+Ramen | 1
+Walkie Talkie | 1
+Seltzer | 1
+Castle | 1
+Smiley Face | 1
+Campfire | 1
+Mr. Bones | 1
+Acrobat | 1
+Sock and Buskin | 1
+Swashbuckler | 1
+Smeared Joker | 1
+Throwback | 1
+Hanging Chad | 1
+Bloodstone | 1
+Showman | 1
+Flower Pot | 1
+Wee Joker | 1
+Oops! All 6s | 1
+The Idol | 1
+Seeing Double | 1
+Hit the Road | 1
+The Duo | 1
+The Trio | 1
+The Family | 1
+The Order | 1
+The Tribe | 1
+Stuntman | 1
+Invisible Joker | 1
+Satellite | 1
+Shoot the Moon | 1
+Driver's License | 1
+Burnt Joker | 1
+Bootstraps | 1
+Steel Joker | 1
+Glass Joker | 1
+Golden Joker | 1
+Stone Joker | 1
+
+## indie-0022 | hard | Name a charm in Hollow Knight
+notes: Charms in Hollow Knight including free DLC; fragile and unbreakable versions count separately
+Wayward Compass | 6
+Quick Slash | 5
+Shaman Stone | 6
+Soul Catcher | 3
+Soul Eater | 3
+Dashmaster | 4
+Sprintmaster | 2
+Grubsong | 3
+Grubberfly's Elegy | 3
+Fragile Heart | 2
+Unbreakable Heart | 2
+Fragile Greed | 2
+Unbreakable Greed | 1
+Fragile Strength | 3
+Unbreakable Strength | 3
+Spell Twister | 2
+Steady Body | 2
+Heavy Blow | 2
+Longnail | 3
+Mark of Pride | 4
+Fury of the Fallen | 2
+Thorns of Agony | 2
+Baldur Shell | 2
+Flukenest | 2
+Defender's Crest | 2
+Glowing Womb | 2
+Quick Focus | 3
+Deep Focus | 2
+Lifeblood Heart | 2
+Lifeblood Core | 2
+Joni's Blessing | 2
+Hiveblood | 2
+Spore Shroom | 2
+Sharp Shadow | 2
+Shape of Unn | 2
+Nailmaster's Glory | 2
+Weaversong | 1
+Dream Wielder | 1
+Kingsoul | 2
+Void Heart | 2
+Grimmchild | 3
+Carefree Melody | 1
+Gathering Swarm | 2
+Stalwart Shell | 2
+
+## indie-0023 | easy | Name an indie puzzle game
+Baba Is You | 10
+Braid | 10
+The Witness | 8
+Limbo | 6
+Inside | 5
+Fez | 5
+The Talos Principle | 5
+Return of the Obra Dinn | Obra Dinn | 6
+Superliminal | 4
+Gorogoa | 2
+Antichamber | 2
+Snakebird | 1
+Stephen's Sausage Roll | 1
+Opus Magnum | 1
+SpaceChem | 1
+Infinifactory | 1
+Human Resource Machine | 1
+World of Goo | 3
+Manifold Garden | 2
+Q.U.B.E. | 1
+The Pedestrian | 1
+Patrick's Parabox | 1
+Toki Tori | 1
+Hexcells | 1
+Viewfinder | 2
+Chants of Sennaar | 1
+Cocoon | 2
+Lorelei and the Laser Eyes | 1
+The Room | 1
+Machinarium | 2
+Samorost | 1
+Islands of Insight | 1
+Unpacking | 2
+A Monster's Expedition | 1
+Tametsi | 1
+Can of Wormholes | 1
+Hue | 1
+Mini Metro | 1
+
+## indie-0024 | medium | Name a weapon in Vampire Survivors
+notes: Base-game weapons and their evolutions as of the 1.0 release (2022), no DLC
+Whip | 14
+Magic Wand | 10
+Knife | 8
+Garlic | 9
+King Bible | 6
+Axe | 6
+Cross | 5
+Fire Wand | 5
+Santa Water | 5
+Runetracer | 4
+Lightning Ring | 4
+Pentagram | 3
+Peachone | 3
+Ebony Wings | 3
+Phiera Der Tuphello | 1
+Eight The Sparrow | 1
+Gatti Amari | 1
+Song of Mana | 2
+Shadow Pinion | 1
+Clock Lancet | 2
+Laurel | 2
+Vento Sacro | 1
+Bone | 1
+Cherry Bomb | 1
+Carrello | 1
+Celestial Dusting | 1
+La Robba | 1
+Bracelet | 1
+Victory Sword | 1
+Bloody Tear | 3
+Holy Wand | 2
+Thousand Edge | 2
+Death Spiral | 2
+Heaven Sword | 1
+Unholy Vespers | 2
+Hellfire | 1
+Soul Eater | 2
+La Borra | 1
+NO FUTURE | 1
+Thunder Loop | 1
+Gorgeous Moon | 1
+Vandalier | 1
+Phieraggi | 1
+Mannajja | 1
+Valkyrie Turner | 1
+Infinite Corridor | 1
+Crimson Shroud | 1
+
+## indie-0025 | medium | Name a character in Deltarune
+notes: Named characters appearing in Deltarune Chapters 1–4
+Kris | 14
+Susie | 14
+Ralsei | 12
+Lancer | 7
+Spamton | 9
+Jevil | 6
+Noelle | 5
+Queen | 4
+Berdly | 3
+King | 3
+Rouxls Kaard | 3
+Seam | 2
+Toriel | 3
+Asgore | 2
+Sans | 3
+Alphys | 2
+Undyne | 1
+Tenna | 2
+Rudy | 1
+Catti | 1
+Jockington | 1
+Sweet Cap'n Cakes | Sweet | 1
+Tasque Manager | 1
+Swatchling | 1
+Hathy | 1
+Rudinn | 1
+Werewire | 1
+Addison | 1
+Clover | 1
+Rabbick | 1
+Monster Kid | 1
+
+## indie-0026 | easy | Name an indie co-op or party game
+Overcooked | 14
+Overcooked 2 | 3
+Lethal Company | 10
+Gang Beasts | 6
+Human: Fall Flat | 6
+Ultimate Chicken Horse | 4
+Moving Out | 3
+Stick Fight: The Game | Stick Fight | 2
+Duck Game | 2
+TowerFall Ascension | TowerFall | 2
+Unrailed! | 1
+Pico Park | 2
+Party Animals | 3
+Golf With Your Friends | 2
+PlateUp! | 2
+Totally Reliable Delivery Service | 1
+Heave Ho | 1
+Boomerang Fu | 1
+Castle Crashers | 4
+SpeedRunners | 2
+Content Warning | 2
+R.E.P.O. | 3
+Peak | 3
+Chained Together | 2
+Biped | 1
+Keep Talking and Nobody Explodes | 3
+Pummel Party | 2
+Phasmophobia | 3
+Deep Rock Galactic | 3
+Don't Starve Together | 2
+Bopl Battle | 1
+Crawl | 1
+Cuphead | 2
+Stardew Valley | 2
+
+## indie-0027 | hard | Name an Infernal Arm or a weapon Aspect in Hades (2020)
+notes: The six Infernal Arms or any of their Aspects (e.g. "Aspect of Chiron" or just "Chiron")
+Stygian Blade | Stygius; Sword | 10
+Heart-Seeking Bow | Coronacht; Bow | 8
+Eternal Spear | Varatha; Spear | 7
+Shield of Chaos | Aegis; Shield | 6
+Twin Fists of Malphon | Malphon; Fists | 5
+Adamant Rail | Exagryph; Rail | 5
+Aspect of Zagreus | Zagreus | 4
+Aspect of Nemesis | Nemesis | 2
+Aspect of Poseidon | Poseidon | 2
+Aspect of Arthur | Arthur | 4
+Aspect of Chiron | Chiron | 2
+Aspect of Hera | Hera | 2
+Aspect of Rama | Rama | 3
+Aspect of Achilles | Achilles | 2
+Aspect of Hades | Hades | 2
+Aspect of Guan Yu | Guan Yu | 3
+Aspect of Chaos | Chaos | 2
+Aspect of Zeus | Zeus | 2
+Aspect of Beowulf | Beowulf | 3
+Aspect of Talos | Talos | 2
+Aspect of Demeter | Demeter | 1
+Aspect of Gilgamesh | Gilgamesh | 2
+Aspect of Eris | Eris | 1
+Aspect of Hestia | Hestia | 1
+Aspect of Lucifer | Lucifer | 3
+
+## indie-0028 | medium | Name a fish you can catch in Stardew Valley
+Pufferfish | 8
+Legend | 6
+Catfish | 6
+Salmon | 6
+Sardine | 5
+Tuna | 5
+Anchovy | 4
+Largemouth Bass | 3
+Smallmouth Bass | 3
+Rainbow Trout | 3
+Walleye | 2
+Perch | 2
+Carp | 4
+Pike | 2
+Sunfish | 3
+Red Mullet | 1
+Herring | 2
+Eel | 2
+Octopus | 3
+Red Snapper | 2
+Squid | 3
+Sea Cucumber | 2
+Super Cucumber | 1
+Ghostfish | 2
+Stonefish | 1
+Ice Pip | 1
+Lava Eel | 2
+Sandfish | 1
+Scorpion Carp | 1
+Flounder | 1
+Midnight Carp | 1
+Sturgeon | 2
+Tiger Trout | 1
+Bullhead | 1
+Tilapia | 1
+Chub | 1
+Dorado | 1
+Albacore | 1
+Shad | 1
+Lingcod | 1
+Halibut | 1
+Woodskip | 1
+Void Salmon | 1
+Slimejack | 1
+Crimsonfish | 2
+Angler | 2
+Glacierfish | 2
+Mutant Carp | 2
+Lionfish | 1
+Blue Discus | 1
+Stingray | 1
+Goby | 1
+Midnight Squid | 1
+Spook Fish | 1
+Blobfish | 1
+
+## indie-0029 | medium | Name an indie game where you play as an animal
+Untitled Goose Game | 14
+Stray | 12
+Cult of the Lamb | 7
+Night in the Woods | 5
+Tunic | 5
+Death's Door | 4
+A Short Hike | 4
+Goat Simulator | 7
+Donut County | 2
+Chicory: A Colorful Tale | Chicory | 2
+Little Kitty, Big City | 2
+Shelter | 1
+Spirit of the North | 1
+Ape Out | 1
+Bear and Breakfast | 1
+Lil Gator Game | 1
+Webbed | 1
+Cat Quest | 2
+Rain World | 2
+Snake Pass | 1
+
+## indie-0030 | easy | Name a weapon in Terraria
+notes: Any weapon item as of Terraria 1.4.4
+Zenith | 14
+Terra Blade | 10
+Copper Shortsword | 7
+Night's Edge | 6
+Muramasa | 5
+Megashark | 5
+Minishark | 4
+Star Wrath | 3
+Meowmere | 4
+Last Prism | 3
+Phoenix Blaster | 2
+Space Gun | 2
+Enchanted Sword | 3
+Blade of Grass | 2
+Fiery Greatsword | Volcano | 2
+Light's Bane | 2
+Blood Butcherer | 1
+Starfury | 2
+Influx Waver | 1
+Daedalus Stormbow | 2
+Vampire Knives | 2
+Bee Gun | 1
+Rainbow Rod | 1
+Magic Missile | 2
+Water Bolt | 2
+Demon Scythe | 1
+Flamelash | 1
+Sniper Rifle | 1
+Chlorophyte Shotbow | 1
+S.D.M.G. | 2
+Celebration | 1
+Solar Eruption | 2
+Daybreak | 1
+Vortex Beater | 1
+Nebula Blaze | 1
+Stardust Dragon Staff | 2
+Lunar Portal Staff | 1
+Terrarian | 2
+Kraken | 1
+Code 1 | 1
+Amarok | 1
+Cascade | 1
+Excalibur | 2
+True Excalibur | 1
+True Night's Edge | 1
+Breaker Blade | 1
+Death Sickle | 1
+Copper Broadsword | 1
+Wooden Bow | 1
+Musket | 1
+Boomstick | 1
+Handgun | 1
+Flintlock Pistol | 1
+Bee Keeper | 1
+Seedler | 1
+Flairon | 1
+Tsunami | 1
+Razorblade Typhoon | 1
+Stake Launcher | 1
+Rocket Launcher | 1
+Snowman Cannon | 1
+Flamethrower | 1
+Clockwork Assault Rifle | 1
+Uzi | 1
+Chain Gun | 1
+Xenopopper | 1
+Charged Blaster Cannon | 1
+Bat Scepter | 1
+Inferno Fork | 1
+Spectre Staff | 1
+Shadowbeam Staff | 1
+Golden Shower | 1
+Crystal Storm | 1
+Magnet Sphere | 1
+Razorpine | 1
+Blizzard Staff | 1
+Unholy Trident | 1
+Lunar Flare | 1
+Star Cannon | 1
+Super Star Cannon | 1
+Paladin's Hammer | 1
+Possessed Hatchet | 1
+Flower Pow | 1
+North Pole | 1
+Ghastly Glaive | 1
+Gungnir | 1
+Dark Lance | 1
+Sunfury | 1
+Flower of Fire | 1
+Chik | 1
+Yelets | 1
+Valor | 1
+Rally | 1
+Amazon | 1
+Wooden Yoyo | 1
+Bananarang | 1
+Enchanted Boomerang | 1
+Flamarang | 1
+Thorn Chakram | 1
+Light Disc | 1
+
+## indie-0031 | hard | Name a boss in The Binding of Isaac
+notes: Bosses (including chapter bosses and Horsemen) as of Repentance
+Mom | 12
+Mom's Heart | 6
+Monstro | 8
+Satan | 6
+Isaac | 5
+Blue Baby | 4
+The Lamb | 5
+Mega Satan | 4
+Hush | 3
+Delirium | 4
+Mother | 3
+The Beast | 3
+Ultra Greed | 2
+It Lives | 3
+Duke of Flies | 3
+Gemini | 2
+Larry Jr. | 2
+Gurdy | 3
+Gurdy Jr. | 1
+Peep | 2
+Loki | 2
+Chub | 2
+Pin | 1
+Famine | 2
+Pestilence | 1
+War | 1
+Death | 2
+Conquest | 1
+Headless Horseman | 1
+The Haunt | 1
+Dingle | 1
+Widow | 1
+Fistula | 1
+Blastocyst | 1
+Daddy Long Legs | 1
+Triachnid | 1
+Polycephalus | 1
+Steven | 1
+Scolex | 1
+Little Horn | 1
+Rag Man | 1
+Brownie | 1
+The Fallen | 1
+Monstro II | 1
+Mask of Infamy | 1
+Lokii | 1
+The Bloat | 1
+Teratoma | 1
+Dark One | 1
+Mama Gurdy | 1
+Mr. Fred | 1
+The Hollow | 1
+The Husk | 1
+The Gate | 1
+The Cage | 1
+Krampus | 1
+Ultra Pride | 1
+Gish | 1
+Carrion Queen | 1
+The Frail | 1
+Hornfel | 1
+Great Gideon | 1
+The Siren | 1
+The Heretic | 1
+Dogma | 1
+Mega Fatty | 1
+
+## indie-0032 | medium | Name a non-boss NPC in Hollow Knight
+notes: Friendly characters, merchants and quest NPCs (not those fought as bosses)
+Quirrel | 12
+Cornifer | 10
+Iselda | 6
+Sly | 6
+Elderbug | 7
+Zote | 8
+Bretta | 4
+Myla | 4
+Cloth | 4
+Tiso | 3
+Brumm | 2
+Divine | 2
+Seer | 3
+Jiji | Confessor Jiji | 2
+Salubra | 3
+Leg Eater | 3
+Lemm | 3
+Millibelle | 2
+Midwife | 1
+Bardoon | 1
+Nailsmith | 3
+Willoh | 1
+Steel Soul Jinn | Jinn | 1
+Emilitia | 1
+Mister Mushroom | 1
+Grey Mourner | 2
+Tuk | 1
+Godseeker | 2
+Little Fool | 1
+Mask Maker | 1
+Marissa | 1
+Fluke Hermit | 1
+Nymm | 1
+Moss Prophet | 1
+White Lady | 2
+Pale King | 1
+Lurien | 1
+Monomon | 1
+Herrah | 1
+Hunter | 1
+Snail Shaman | 1
+Stag | Last Stag | 1
+
+## indie-0033 | easy | Name an item in The Binding of Isaac
+notes: Passive or active collectibles (not trinkets, cards or pills) as of Repentance
+Brimstone | 14
+Mom's Knife | 10
+Sacred Heart | 6
+Godhead | 4
+Technology | 5
+Tech X | 3
+Polyphemus | 4
+The Inner Eye | 3
+Mutant Spider | 2
+Cricket's Head | 3
+Magic Mushroom | 4
+The Sad Onion | 3
+Spoon Bender | 2
+Dr. Fetus | 4
+Epic Fetus | 4
+Ipecac | 3
+Guppy's Paw | 2
+Guppy's Head | 1
+Dead Cat | 2
+The D6 | 5
+Book of Belial | 2
+The Bible | 2
+The Necronomicon | 1
+Yum Heart | 1
+The Halo | 1
+Holy Mantle | 3
+Spirit Sword | 2
+Rock Bottom | 1
+Death's Touch | 1
+Proptosis | 1
+Chocolate Milk | 2
+Cricket's Body | 1
+Glitched Crown | 1
+Brother Bobby | 1
+Sister Maggy | 1
+Lil Brimstone | 1
+Pentagram | 1
+Little Steven | 1
+Whore of Babylon | 1
+Lazarus' Rags | 1
+Anarchist Cookbook | 1
+Mom's Heels | 1
+Stop Watch | 1
+Pyromaniac | 1
+Host Hat | 1
+Soy Milk | 2
+Almond Milk | 1
+C Section | 1
+Haemolacria | 1
+Abaddon | 1
+Mega Blast | 1
+Mega Mush | 1
+Dead Sea Scrolls | 1
+Monstro's Tooth | 1
+Lemon Mishap | 1
+Mom's Bra | 1
+Kamikaze! | 1
+The Poop | 1
+Tammy's Head | 1
+Fate | 1
+Eden's Blessing | 1
+Libra | 1
+Rosary | 1
+Trisagion | 1
+Jacob's Ladder | 1
+Tiny Planet | 1
+Mysterious Liquid | 1
+Ludovico Technique | 1
+Tech.5 | 1
+Mom's Contacts | 1
+Breakfast | 1
+Dinner | 1
+Lunch | 1
+Dessert | 1
+Rotten Meat | 1
+Midnight Snack | 1
+Stem Cells | 1
+Mom's Eye | 1
+
+## indie-0034 | hard | Name a playable character in Spelunky 2
+Ana Spelunky | Ana | 14
+Margaret Tunnel | Margaret | 6
+Colin Northward | Colin | 5
+Roffy D. Sloth | Roffy | 5
+Alto Singh | Alto | 4
+Liz Mutton | Liz | 4
+Nekka the Eagle | Nekka | 4
+LISE Project | LISE | 4
+Coco Von Diamonds | Coco | 5
+Manfred Tunnel | Manfred | 3
+Little Jay | 4
+Tina Flan | Tina | 3
+Valerie Crump | Valerie | 3
+Au | 3
+Demi Von Diamonds | Demi | 3
+Pilot | 2
+Princess Airyn | Airyn | 3
+Dirk Yamaoka | Dirk | 2
+Guy Spelunky | Guy | 3
+Classic Guy | 2
+
+## indie-0035 | medium | Name an indie rhythm game
+Crypt of the NecroDancer | NecroDancer | 10
+Beat Saber | 10
+Friday Night Funkin' | FNF | 10
+Thumper | 4
+Osu! | 6
+Muse Dash | 4
+A Dance of Fire and Ice | 3
+Rhythm Doctor | 3
+Melatonin | 1
+Audiosurf | 2
+Just Shapes and Beats | 4
+Spin Rhythm XD | 1
+Beat Hazard | 1
+Sayonara Wild Hearts | 3
+BPM: Bullets Per Minute | BPM | 2
+Metal: Hellsinger | 3
+Pistol Whip | 2
+Trombone Champ | 4
+Clone Hero | 2
+Rift of the NecroDancer | 2
+Unbeatable | 1
+140 | 1
+Bit.Trip Runner | 1
+Geometry Dash | 4
+
+## indie-0036 | easy | Name a location in Stardew Valley
+notes: Areas and named buildings you can visit, up to update 1.6
+Pelican Town | 14
+The Mines | 10
+Skull Cavern | 7
+Calico Desert | Desert | 6
+Ginger Island | 7
+Cindersap Forest | 5
+The Beach | 5
+Community Center | 8
+JojaMart | 7
+Pierre's General Store | Pierre's | 5
+Stardrop Saloon | Saloon | 5
+Secret Woods | 3
+Wizard's Tower | 3
+Witch's Hut | 1
+Witch's Swamp | 1
+Bus Stop | 2
+Railroad | 1
+Quarry | 2
+Backwoods | 1
+Museum | 3
+Blacksmith | 2
+Carpenter's Shop | 2
+Marnie's Ranch | 2
+Fish Shop | Willy's Fish Shop | 2
+Volcano Dungeon | 2
+Sewers | 2
+Mutant Bug Lair | 1
+Bathhouse | Spa | 2
+Adventurer's Guild | 2
+Movie Theater | 1
+Island Field Office | 1
+Qi's Walnut Room | 1
+Leo's Treehouse | 1
+Harvey's Clinic | Clinic | 1
+Mountain Lake | Mountain | 1
+Casino | 1
+Oasis | 1
+Mastery Cave | 1
+Farm Cave | 1
+Tide Pools | 1
+Pirate Cove | 1
+
+## indie-0037 | medium | Name a biome you can explore in Terraria
+notes: Surface, underground and mini-biomes as of 1.4.4
+Forest | 8
+Corruption | 10
+Crimson | 9
+Hallow | 9
+Jungle | 9
+Underworld | Hell | 8
+Desert | 6
+Snow | Tundra; Ice | 6
+Ocean | 5
+Dungeon | 6
+Glowing Mushroom | Mushroom | 4
+Underground | 2
+Cavern | Caverns | 2
+Space | 2
+Underground Jungle | 2
+Underground Desert | 1
+Granite Cave | Granite | 1
+Marble Cave | Marble | 1
+Spider Cave | Spider Nest | 1
+Jungle Temple | Lihzahrd Temple | 2
+Bee Hive | Hive | 1
+Meteorite | 1
+Graveyard | 1
+Oasis | 1
+Floating Island | Sky Island | 2
+Aether | Shimmer | 2
+Living Tree | 1
+Underground Hallow | 1
+Underground Corruption | 1
+Underground Crimson | 1
+Gem Cave | 1
+Enchanted Sword Shrine | 1
+
+## indie-0038 | hard | Name a song from the Undertale soundtrack
+Megalovania | 20
+Hopes and Dreams | 7
+Spider Dance | 5
+Death by Glamour | 6
+Bonetrousle | 5
+Spear of Justice | 5
+Heartache | 4
+Fallen Down | 4
+Snowdin Town | 3
+Ruins | 2
+Once Upon a Time | 3
+ASGORE | 3
+Battle Against a True Hero | 3
+His Theme | 3
+Waterfall | 2
+Another Medium | 1
+CORE | 1
+Metal Crusher | 1
+Dummy! | 1
+Undertale | 2
+Nyeh Heh Heh! | 1
+Dogsong | 2
+Shop | 1
+Snowy | 1
+Home | 1
+Start Menu | 1
+Enemy Approaching | 1
+Determination | 2
+Ghost Fight | 1
+Bergentrückung | 1
+Memory | 1
+Your Best Friend | 1
+Last Goodbye | 1
+Finale | 1
+It's Raining Somewhere Else | 1
+Quiet Water | 1
+Temmie Village | 1
+Dating Start! | 1
+Power of NEO | 1
+SAVE the World | 1
+Reunited | 1
+Tem Shop | 1
+Uwa!! So Temperate | 1
+Thundersnail | 1
+Spooktune | 1
+
+## indie-0039 | medium | Name an indie deckbuilding card game
+notes: Single-player deckbuilders and card-battlers from indie studios
+Slay the Spire | 22
+Inscryption | 12
+Balatro | 12
+Monster Train | 6
+Griftlands | 3
+Wildfrost | 2
+Cobalt Core | 2
+Dicey Dungeons | 1
+Hand of Fate | 2
+Roguebook | 1
+Across the Obelisk | 1
+Ring of Pain | 1
+Dream Quest | 1
+Cultist Simulator | 1
+Night of the Full Moon | 1
+Monster Train 2 | 1
+Luck be a Landlord | 1
+Peglin | 1
+Backpack Hero | 1
+Fights in Tight Spaces | 1
+Card Shark | 1
+Neurodeck | 1
+Banners of Ruin | 1
+Trials of Fire | 1
+Floppy Knights | 1
+Loop Hero | 1
+Pirates Outlaws | 1
+Nowhere Prophet | 1
+
+## indie-0040 | easy | Name a game with Simulator in its title
+notes: Indie or small-studio games with the word Simulator in the title
+Goat Simulator | 18
+PowerWash Simulator | 12
+Surgeon Simulator | 7
+Euro Truck Simulator 2 | Euro Truck Simulator; ETS2 | 10
+American Truck Simulator | ATS | 4
+Farming Simulator | 8
+Cultist Simulator | 2
+Lawn Mowing Simulator | 1
+Car Mechanic Simulator | 4
+Job Simulator | 3
+Thief Simulator | 2
+PC Building Simulator | 3
+Bus Simulator | 2
+Gas Station Simulator | 2
+Supermarket Simulator | 4
+Bee Simulator | 1
+Totally Accurate Battle Simulator | TABS | 5
+Hunting Simulator | 1
+Ship Simulator | 1
+Firefighting Simulator | 1
+Drug Dealer Simulator | 1
+Bakery Simulator | 1
+Goat Simulator 3 | 2
+Cooking Simulator | 2
+Train Simulator | 1
+Prison Simulator | 1
+Ranch Simulator | 1
+
+## indie-0041 | hard | Name a building or item you can craft in Factorio
+notes: Base game (no Space Age-exclusive content)
+Transport Belt | Belt | 10
+Inserter | 9
+Assembling Machine | Assembler | 9
+Electric Mining Drill | Mining Drill | 6
+Stone Furnace | 5
+Steel Furnace | 2
+Electric Furnace | 2
+Boiler | 3
+Steam Engine | 4
+Solar Panel | 4
+Accumulator | 2
+Lab | 3
+Rocket Silo | 4
+Oil Refinery | 3
+Chemical Plant | 2
+Pumpjack | 2
+Offshore Pump | 2
+Splitter | 3
+Underground Belt | 3
+Roboport | 2
+Logistic Robot | 2
+Construction Robot | 2
+Radar | 2
+Gun Turret | 2
+Laser Turret | 2
+Flamethrower Turret | 1
+Nuclear Reactor | 2
+Heat Exchanger | 1
+Steam Turbine | 1
+Centrifuge | 1
+Beacon | 1
+Train Stop | 1
+Locomotive | 2
+Cargo Wagon | 1
+Fluid Wagon | 1
+Rail | 1
+Wooden Chest | 1
+Iron Chest | 1
+Steel Chest | 1
+Small Electric Pole | 1
+Medium Electric Pole | 1
+Big Electric Pole | 1
+Substation | 1
+Pipe | 1
+Pipe to Ground | 1
+Storage Tank | 1
+Pump | 1
+Burner Mining Drill | 1
+Burner Inserter | 1
+Fast Inserter | 1
+Long-Handed Inserter | 1
+Stone Wall | 1
+Gate | 1
+Iron Gear Wheel | Gear | 2
+Electronic Circuit | Green Circuit | 2
+Advanced Circuit | Red Circuit | 1
+Processing Unit | Blue Circuit | 1
+Copper Cable | 1
+Steel Plate | 1
+Plastic Bar | 1
+Battery | 1
+Engine Unit | 1
+Electric Engine Unit | 1
+Rocket Fuel | 1
+Satellite | 1
+Land Mine | 1
+Car | 1
+Tank | 1
+Spidertron | 2
+Modular Armor | 1
+Power Armor | 1
+Exoskeleton | 1
+Personal Roboport | 1
+Grenade | 1
+Submachine Gun | 1
+Pistol | 1
+Shotgun | 1
+Rocket Launcher | 1
+Flamethrower | 1
+Repair Pack | 1
+Concrete | 1
+Landfill | 1
+Speed Module | 1
+Productivity Module | 1
+Efficiency Module | 1
+Uranium Fuel Cell | 1
+Logistic Science Pack | 1
+Automation Science Pack | Red Science | 1
+Arithmetic Combinator | 1
+Decider Combinator | 1
+Constant Combinator | 1
+Lamp | 1
+
+## indie-0042 | medium | Name a farm building you can construct in Stardew Valley
+Barn | 12
+Coop | 12
+Silo | 8
+Well | 4
+Stable | 5
+Slime Hutch | 5
+Fish Pond | 5
+Shed | 6
+Mill | 4
+Cabin | 3
+Big Barn | 2
+Deluxe Barn | 3
+Big Coop | 2
+Deluxe Coop | 3
+Shipping Bin | 3
+Junimo Hut | 4
+Earth Obelisk | 2
+Water Obelisk | 2
+Desert Obelisk | 2
+Island Obelisk | 1
+Gold Clock | 2
+Big Shed | 1
+Pet Bowl | 1
+
+## indie-0043 | easy | Name an indie farming or life-sim game
+Stardew Valley | 30
+My Time at Portia | 5
+My Time at Sandrock | 2
+Graveyard Keeper | 3
+Sun Haven | 3
+Coral Island | 4
+Spiritfarer | 4
+Ooblets | 2
+Littlewood | 1
+Roots of Pacha | 1
+Fae Farm | 2
+Potion Permit | 1
+Kynseed | 1
+Moonstone Island | 1
+Cozy Grove | 1
+Dinkum | 2
+Slime Rancher | 3
+Wylde Flowers | 1
+Forager | 1
+Staxel | 1
+Garden Paws | 1
+Mineko's Night Market | 1
+Fields of Mistria | 2
+Lightyear Frontier | 1
+Paleo Pines | 1
+Kitaria Fables | 1
+Mirthwood | 1
+Everafter Falls | 1
+Rusty's Retirement | 1
+Bear and Breakfast | 1
+
+## indie-0044 | hard | Name a creature in Subnautica
+notes: Fauna from the original Subnautica (2018), not Below Zero
+Reaper Leviathan | Reaper | 16
+Peeper | 9
+Ghost Leviathan | 8
+Sea Dragon Leviathan | Sea Dragon | 6
+Sea Emperor Leviathan | Sea Emperor | 5
+Reefback Leviathan | Reefback | 4
+Stalker | 5
+Sand Shark | 3
+Bonesharks | Boneshark | 3
+Crabsquid | 3
+Warper | 3
+Crashfish | 3
+Gasopod | 3
+Cuddlefish | 3
+Sea Treader Leviathan | Sea Treader | 2
+Bladderfish | 2
+Boomerang | 2
+Garryfish | 1
+Hoopfish | 1
+Hoverfish | 1
+Spadefish | 1
+Eyeye | 1
+Red Eyeye | 1
+Rabbit Ray | 1
+Mesmer | 1
+Biter | 1
+Bleeder | 1
+Cave Crawler | 1
+Lava Lizard | 1
+River Prowler | 1
+Ampeep | 1
+Jellyray | 1
+Ghostray | 1
+Crimson Ray | 1
+Floater | 1
+Shuttlebug | 1
+Lava Larva | 1
+Magmarang | 1
+Holefish | 1
+Reginald | 1
+Oculus | 1
+Spinefish | 1
+Skyray | 1
+Rockgrub | 1
+Blighter | 1
+Crab Snake | 1
+
+## indie-0045 | medium | Name an ore or metal bar in Terraria
+notes: Ores and bars as of 1.4.4 (an ore and its bar count as one answer)
+Copper | 10
+Iron | 10
+Gold | 9
+Silver | 6
+Tin | 5
+Lead | 5
+Tungsten | 4
+Platinum | 5
+Meteorite | 4
+Demonite | 6
+Crimtane | 5
+Hellstone | 7
+Cobalt | 5
+Palladium | 4
+Mythril | 5
+Orichalcum | 4
+Adamantite | 5
+Titanium | 4
+Chlorophyte | 5
+Hallowed | Hallowed Bar | 4
+Shroomite | 2
+Spectre | 2
+Luminite | 3
+Obsidian | 1
+
+## indie-0046 | easy | Name the main playable character of an indie game
+notes: Player characters of indie games; give the character, not the game
+Madeline | 12
+The Knight | Ghost | 10
+Zagreus | 8
+Frisk | 6
+Isaac | 6
+Meat Boy | 5
+Shovel Knight | 5
+Cuphead | 6
+Mugman | 2
+Hornet | 4
+The Beheaded | 3
+The Lamb | 3
+Quote | 1
+Kris | 3
+Melinoë | 3
+Zero | 2
+Jacket | 2
+Tim | 1
+Gomez | 1
+Ana Spelunky | Ana | 2
+Spelunky Guy | Guy Spelunky | 1
+The Kid | 1
+Red | 1
+Mae Borowski | Mae | 2
+Alex | 1
+Hat Kid | 2
+Juan | 1
+The Goose | 2
+Claire | 1
+Gris | 1
+Penitent One | 2
+The Drifter | 2
+Commando | 1
+Peppino | Peppino Spaghetti | 3
+Pizza | 1
+
+## indie-0047 | hard | Name a planet, moon or location in Outer Wilds
+notes: Base game solar system (not Echoes of the Eye)
+Timber Hearth | 14
+Brittle Hollow | 10
+Giant's Deep | 9
+Dark Bramble | 9
+The Interloper | Comet | 6
+Ash Twin | 5
+Ember Twin | 5
+Hourglass Twins | 6
+The Attlerock | 4
+Hollow's Lantern | 3
+Quantum Moon | 6
+The Sun | 4
+Sun Station | 3
+White Hole Station | White Hole | 3
+Black Hole | 2
+Orbital Probe Cannon | 3
+Ash Twin Project | 2
+Eye of the Universe | 3
+The Stranger | 2
+Southern Observatory | 1
+Hanging City | 1
+
+## indie-0048 | medium | Name a monster you can fight in Stardew Valley
+Green Slime | Slime | 10
+Bat | 6
+Bug | 2
+Duggy | 4
+Rock Crab | 4
+Grub | 3
+Cave Fly | Fly | 3
+Dust Sprite | 4
+Shadow Brute | 4
+Shadow Shaman | 3
+Skeleton | 5
+Ghost | 3
+Squid Kid | 3
+Metal Head | 2
+Mummy | 4
+Serpent | 4
+Pepper Rex | 3
+Lava Crab | 2
+Iridium Crab | 1
+Haunted Skull | 2
+Carbon Ghost | 1
+Big Slime | 2
+Stone Golem | 1
+Wilderness Golem | 1
+Magma Sprite | 1
+Magma Duggy | 1
+Tiger Slime | 1
+Lava Bat | 1
+Frost Bat | 1
+Iridium Bat | 1
+Shadow Sniper | 1
+Royal Serpent | 1
+Hot Head | 1
+Spider | 1
+Blue Squid | 1
+False Magma Cap | 1
+Dwarvish Sentry | 1
+Frost Jelly | 1
+Sludge | 1
+Armored Bug | 1
+Mutant Fly | 1
+Mutant Grub | 1
+Putrid Ghost | 1
+Prismatic Slime | 1
+
+## indie-0049 | medium | Name an indie game first released in 2023
+notes: First release (including early access) in calendar year 2023
+Lethal Company | 14
+Sea of Stars | 10
+Dredge | 9
+Pizza Tower | 9
+Cocoon | 5
+Cassette Beasts | 4
+Bomb Rush Cyberfunk | 4
+Blasphemous 2 | 4
+Sons of the Forest | 5
+Party Animals | 3
+Viewfinder | 3
+Venba | 2
+Chants of Sennaar | 3
+Cobalt Core | 2
+El Paso, Elsewhere | 1
+Thirsty Suitors | 1
+Slay the Princess | 3
+Laika: Aged Through Blood | 1
+Tchia | 1
+Planet of Lana | 1
+Wildfrost | 1
+Moonstone Island | 1
+Jusant | 1
+Inkbound | 1
+Shadows of Doubt | 1
+Terra Nil | 1
+The Talos Principle 2 | 2
+Stray Gods | 1
+Goodbye Volcano High | 1
+A Space for the Unbound | 1
+Ravenswatch | 1
+Mineko's Night Market | 1
+
+## indie-0050 | medium | Name a Boss Blind in Balatro
+notes: Boss Blinds and Showdown Boss Blinds in the 1.0 release
+The Hook | 10
+The Wall | 8
+The Needle | 6
+The Psychic | 5
+The Ox | 4
+The House | 4
+The Wheel | 4
+The Arm | 4
+The Club | 3
+The Fish | 3
+The Goad | 3
+The Water | 3
+The Window | 3
+The Manacle | 3
+The Eye | 4
+The Mouth | 3
+The Plant | 3
+The Serpent | 3
+The Pillar | 3
+The Head | 3
+The Tooth | 3
+The Flint | 3
+The Mark | 2
+Amber Acorn | 2
+Verdant Leaf | 3
+Violet Vessel | 3
+Crimson Heart | 2
+Cerulean Bell | 2
+
+## indie-0051 | easy | Name an indie game with a pixel art style
+Stardew Valley | 16
+Terraria | 12
+Undertale | 10
+Celeste | 10
+Dead Cells | 5
+Shovel Knight | 6
+Hotline Miami | 4
+Enter the Gungeon | 4
+Hyper Light Drifter | 4
+Owlboy | 2
+Katana Zero | 3
+Spelunky | 2
+Deltarune | 3
+Sea of Stars | 3
+The Messenger | 2
+Blasphemous | 3
+Moonlighter | 2
+Eastward | 2
+Fez | 2
+Cave Story | 2
+Risk of Rain | 2
+Nuclear Throne | 1
+Papers, Please | 2
+Kingdom Two Crowns | 1
+Iconoclasts | 1
+Vampire Survivors | 2
+Noita | 1
+Core Keeper | 1
+Starbound | 1
+Chained Echoes | 1
+Unpacking | 1
+Animal Well | 2
+Hotline Miami 2: Wrong Number | 1
+Downwell | 1
+Minit | 1
+Pizza Tower | 2
+Crypt of the NecroDancer | 1
+Wizard of Legend | 1
+Loop Hero | 1
+Brotato | 1
+Omori | 1
+Lisa: The Painful | 1
+
+## indie-0052 | medium | Name a character you meet in Hades II
+notes: Characters in Hades II as of its 1.0 release (2025)
+Melinoë | Mel | 14
+Hecate | 10
+Odysseus | 6
+Nemesis | 6
+Moros | 4
+Eris | 4
+Dora | 4
+Schelemeus | 3
+Arachne | 3
+Narcissus | 2
+Echo | 2
+Medea | 2
+Circe | 2
+Hermes | 3
+Selene | 3
+Apollo | 3
+Hestia | 2
+Hephaestus | 3
+Hera | 2
+Zeus | 4
+Poseidon | 2
+Demeter | 2
+Aphrodite | 2
+Ares | 2
+Artemis | 3
+Athena | 1
+Dionysus | 1
+Chronos | 8
+Cerberus | 2
+Charon | 3
+Polyphemus | 2
+Scylla | 3
+Prometheus | 2
+Typhon | 2
+Icarus | 2
+Heracles | 2
+Chaos | 1
+Hypnos | 1
+Hades | 3
+Persephone | 2
+Homer | 1
+Frinos | 1
+Toula | 1
+Hecuba | 1
+
+## indie-0053 | hard | Name an accessory in Terraria
+notes: Equippable accessories as of 1.4.4 (not wings or armor)
+Hermes Boots | 10
+Cloud in a Bottle | 7
+Rocket Boots | 5
+Spectre Boots | 3
+Lightning Boots | 3
+Frostspark Boots | 2
+Terraspark Boots | 3
+Ankh Shield | 4
+Cobalt Shield | 3
+Obsidian Shield | 2
+Shiny Red Balloon | 3
+Lucky Horseshoe | 3
+Band of Regeneration | 3
+Mana Flower | 2
+Celestial Shell | 2
+Worm Scarf | 2
+Warrior Emblem | 2
+Avenger Emblem | 2
+Destroyer Emblem | 2
+Fire Gauntlet | 2
+Mechanical Glove | 1
+Feral Claws | 2
+Power Glove | 1
+Magic Quiver | 2
+Flower Boots | 1
+Frog Leg | 1
+Water Walking Boots | 1
+Lava Waders | 1
+Ice Skates | 1
+Bundle of Balloons | 1
+Fart in a Jar | 1
+Cell Phone | 2
+Shellphone | 1
+GPS | 1
+Celestial Stone | 1
+Master Ninja Gear | 2
+Tabi | 1
+Black Belt | 1
+Philosopher's Stone | 1
+Charm of Myths | 1
+Star Veil | 1
+Cross Necklace | 1
+Star Cloak | 1
+Ankh Charm | 1
+Moon Charm | 1
+Neptune's Shell | 1
+Moon Shell | 1
+Shield of Cthulhu | 3
+Brain of Confusion | 1
+Royal Gel | 1
+Hive Pack | 1
+Bone Glove | 1
+Obsidian Rose | 1
+Lava Charm | 1
+Magma Stone | 1
+Paladin's Shield | 1
+Frozen Turtle Shell | 1
+Sniper Scope | 1
+Recon Scope | 1
+Celestial Emblem | 1
+Mana Regeneration Band | 1
+Mechanical Lens | 1
+Toolbelt | 1
+Tsunami in a Bottle | 1
+Blizzard in a Bottle | 1
+Sandstorm in a Bottle | 1
+
+## indie-0054 | medium | Name a hero class in Darkest Dungeon
+notes: Hero classes from the original Darkest Dungeon including its DLCs
+Crusader | 12
+Highwayman | 10
+Plague Doctor | 12
+Vestal | 8
+Hellion | 5
+Occultist | 5
+Bounty Hunter | 4
+Grave Robber | 4
+Leper | 5
+Arbalest | 4
+Jester | 5
+Houndmaster | 4
+Man-at-Arms | 4
+Abomination | 3
+Antiquarian | 3
+Musketeer | 1
+Flagellant | 2
+Shieldbreaker | 2
+
+## indie-0055 | easy | Name a tool or weapon in Stardew Valley
+Hoe | 8
+Watering Can | 8
+Pickaxe | 10
+Axe | 8
+Scythe | 6
+Golden Scythe | 2
+Iridium Scythe | 1
+Fishing Rod | 6
+Bamboo Pole | 2
+Training Rod | 1
+Fiberglass Rod | 2
+Iridium Rod | 2
+Advanced Iridium Rod | 1
+Copper Pan | Pan | 2
+Milk Pail | 2
+Shears | 2
+Galaxy Sword | 6
+Infinity Blade | 3
+Rusty Sword | 3
+Lava Katana | 3
+Dragontooth Cutlass | 1
+Obsidian Edge | 1
+Dark Sword | 1
+Dwarf Sword | 1
+Steel Smallsword | 1
+Wooden Blade | 1
+Pirate's Sword | 1
+Claymore | 1
+Templar's Blade | 1
+Bone Sword | 1
+Galaxy Hammer | 1
+Galaxy Dagger | 1
+Infinity Dagger | 1
+Infinity Gavel | 1
+Slingshot | 2
+Master Slingshot | 1
+Galaxy Slingshot | 1
+Return Scepter | 1
+Insect Head | 1
+Neptune's Glaive | 1
+Forest Sword | 1
+Meowmere | 1
+Haley's Iron | 1
+Leah's Whittler | 1
+Elliott's Pencil | 1
+Abby's Planchette | 1
+Seb's Lost Mace | 1
+Kudgel | 1
+Wood Club | 1
+Iridium Needle | 1
+
+## indie-0056 | hard | Name a biome in Dead Cells
+notes: Biomes as of the Return to Castlevania DLC (2023)
+Prisoners' Quarters | 10
+Promenade of the Condemned | Promenade | 8
+Toxic Sewers | 6
+Ramparts | 6
+Ancient Sewers | 3
+Prison Depths | 3
+Black Bridge | 5
+Stilt Village | 3
+Insufferable Crypt | 3
+Slumbering Sanctuary | 3
+Graveyard | 3
+Clock Tower | 4
+Forgotten Sepulcher | 2
+Cavern | 2
+Clock Room | 2
+High Peak Castle | 4
+Throne Room | 4
+Ossuary | 2
+Morass of the Banished | 2
+The Nest | 1
+Fractured Shrines | 1
+Undying Shores | 1
+Mausoleum | 1
+Guardian's Haven | 1
+Astrolab | 1
+Observatory | 1
+Dilapidated Arboretum | 1
+Castle's Outskirts | 1
+Defiled Necropolis | 1
+Infested Shipwreck | 1
+Lighthouse | 1
+Corrupted Prison | 1
+Distillery | 1
+Dracula's Castle | 1
+
+## indie-0057 | medium | Name a floor or chapter in The Binding of Isaac
+notes: Floors and alternate floors as of Repentance
+Basement | 14
+Cellar | 6
+Burning Basement | 4
+Caves | 8
+Catacombs | 5
+Flooded Caves | 3
+Depths | 8
+Necropolis | 4
+Dank Depths | 3
+Womb | 8
+Utero | 4
+Scarred Womb | 3
+Blue Womb | 3
+Sheol | 5
+Cathedral | 5
+Dark Room | 5
+The Chest | 4
+The Void | 3
+Home | 2
+Downpour | 2
+Dross | 1
+Mines | 1
+Ashpit | 1
+Mausoleum | 1
+Gehenna | 1
+Corpse | 2
+
+## indie-0058 | easy | Name a sequel to an indie game
+notes: Direct sequels (numbered or subtitled) to indie games
+Hades II | 14
+Hollow Knight: Silksong | Silksong | 14
+Risk of Rain 2 | 8
+Spelunky 2 | 5
+Rogue Legacy 2 | 3
+Darkest Dungeon II | 4
+Hotline Miami 2: Wrong Number | Hotline Miami 2 | 5
+Subnautica: Below Zero | Below Zero | 4
+Oxenfree II: Lost Signals | Oxenfree 2 | 2
+Slime Rancher 2 | 3
+Monster Train 2 | 1
+Overcooked 2 | 5
+Super Meat Boy Forever | 2
+Exit the Gungeon | 1
+Kingdom Two Crowns | 1
+The Talos Principle 2 | 2
+Blasphemous 2 | 2
+Cat Quest II | 1
+Cat Quest III | 1
+Alto's Odyssey | 1
+Trine 2 | 1
+Goat Simulator 3 | 2
+SteamWorld Dig 2 | 1
+The Escapists 2 | 1
+Banner Saga 2 | 1
+Yooka-Laylee and the Impossible Lair | 1
+Wargroove 2 | 1
+Guacamelee! 2 | 1
+OlliOlli2 | 1
+Sons of the Forest | 2
+Hello Neighbor 2 | 1
+
+## indie-0059 | hard | Name an indie game made with GameMaker
+notes: Games built in GameMaker (any version)
+Undertale | 20
+Hotline Miami | 10
+Katana Zero | 6
+Spelunky Classic | Spelunky (2008) | 4
+Hyper Light Drifter | 6
+Risk of Rain | 6
+Nuclear Throne | 4
+Downwell | 3
+Gunpoint | 2
+Heat Signature | 1
+Forager | 2
+Pizza Tower | 5
+Rivals of Aether | 2
+VA-11 Hall-A | 3
+Deltarune | 6
+Hotline Miami 2: Wrong Number | Hotline Miami 2 | 3
+Super Crate Box | 1
+
+## indie-0060 | easy | Name an event in Terraria
+notes: Invasions, special events and weather events as of 1.4.4
+Blood Moon | 16
+Goblin Army | 10
+Solar Eclipse | 8
+Pumpkin Moon | 6
+Frost Moon | 6
+Pirate Invasion | 6
+Martian Madness | 5
+Frost Legion | 4
+Old One's Army | 4
+Lunar Events | Lunar Event; Celestial Pillars | 4
+Slime Rain | 4
+Party | 2
+Lantern Night | 1
+Rain | 2
+Sandstorm | 2
+Windy Day | 1
+Thunderstorm | 1
+Meteor | Meteorite Fall | 2
+Torch God | 1
+Halloween | 1
+Christmas | 1
+
+## indie-0061 | easy | Name an indie game set underwater or at sea
+Subnautica | 20
+Dredge | 12
+Abzû | 6
+Raft | 6
+Barotrauma | 4
+Subnautica: Below Zero | 3
+Stranded Deep | 2
+Beyond Blue | 1
+Iron Lung | 3
+Maneater | 3
+Aquaria | 1
+Insaniquarium | 1
+Feed and Grow: Fish | 1
+Silt | 1
+Moonglow Bay | 1
+Sunless Sea | 2
+Under the Waves | 1
+Dave the Diver | 5
+Diluvion | 1
+Windbound | 1
+World of Diving | 1
+Sail Forth | 1
+
+## indie-0062 | hard | Name an Ironclad card in Slay the Spire
+Bash | 12
+Strike | 5
+Defend | 4
+Anger | 3
+Armaments | 2
+Body Slam | 4
+Clash | 1
+Cleave | 2
+Clothesline | 1
+Flex | 2
+Havoc | 1
+Headbutt | 2
+Heavy Blade | 3
+Iron Wave | 2
+Perfected Strike | 3
+Pommel Strike | 3
+Shrug It Off | 4
+Sword Boomerang | 2
+Thunderclap | 2
+True Grit | 2
+Twin Strike | 2
+Warcry | 1
+Wild Strike | 1
+Battle Trance | 2
+Blood for Blood | 1
+Bloodletting | 1
+Burning Pact | 1
+Carnage | 1
+Combust | 1
+Dark Embrace | 2
+Disarm | 1
+Dropkick | 1
+Dual Wield | 1
+Entrench | 2
+Evolve | 1
+Feel No Pain | 2
+Fire Breathing | 1
+Flame Barrier | 2
+Ghostly Armor | 1
+Hemokinesis | 1
+Infernal Blade | 1
+Inflame | 3
+Intimidate | 1
+Metallicize | 1
+Power Through | 1
+Pummel | 1
+Rage | 1
+Rampage | 1
+Reckless Charge | 1
+Rupture | 1
+Searing Blow | 2
+Second Wind | 1
+Seeing Red | 1
+Sentinel | 1
+Sever Soul | 1
+Shockwave | 1
+Spot Weakness | 1
+Uppercut | 1
+Whirlwind | 3
+Barricade | 3
+Berserk | 1
+Bludgeon | 1
+Brutality | 1
+Corruption | 4
+Demon Form | 4
+Double Tap | 1
+Exhume | 1
+Feed | 2
+Fiend Fire | 1
+Immolate | 1
+Impervious | 1
+Juggernaut | 1
+Limit Break | 3
+Offering | 2
+Reaper | 2
+
+## indie-0063 | medium | Name a boss or creature in Valheim
+notes: As of the Ashlands update (2024)
+Eikthyr | 10
+The Elder | 8
+Bonemass | 8
+Moder | 7
+Yagluth | 6
+The Queen | Seeker Queen | 4
+Fader | 3
+Greydwarf | 8
+Troll | 8
+Draugr | 5
+Skeleton | 3
+Deathsquito | 6
+Lox | 5
+Fuling | Goblin | 4
+Wolf | 3
+Drake | 2
+Serpent | 4
+Neck | 4
+Boar | 3
+Deer | 3
+Abomination | 2
+Leech | 2
+Blob | 1
+Wraith | 2
+Surtling | 2
+Stone Golem | 2
+Fenring | 2
+Bat | 1
+Seeker | 2
+Gjall | 2
+Tick | 1
+Dvergr | 2
+Hare | 1
+Charred Warrior | Charred | 1
+Morgen | 1
+Asksvin | 1
+Volture | 1
+Fallen Valkyrie | 1
+Bonemaw Serpent | Bonemaw | 1
+Ulv | 1
+Cultist | 1
+Growth | 1
+Greyling | 1
+Seagull | 1
+
+## indie-0064 | easy | Name a story-driven indie game or walking sim
+Gone Home | 8
+Firewatch | 12
+Dear Esther | 5
+What Remains of Edith Finch | Edith Finch | 10
+The Stanley Parable | 10
+Everybody's Gone to the Rapture | 2
+Tacoma | 1
+Kentucky Route Zero | 2
+Oxenfree | 4
+The Vanishing of Ethan Carter | 2
+Night in the Woods | 4
+Virginia | 1
+Proteus | 1
+The Beginner's Guide | 1
+Her Story | 3
+Telling Lies | 1
+Journey | 4
+Abzû | 1
+Road 96 | 2
+Before Your Eyes | 1
+To the Moon | 3
+Outer Wilds | 3
+1000xResist | 1
+Citizen Sleeper | 1
+Florence | 1
+Spiritfarer | 2
+Disco Elysium | 3
+Return of the Obra Dinn | 1
+Unpacking | 1
+Venba | 1
+Wanderstop | 1
+Immortality | 1
+Inside | 1
+Gris | 1
+Papers, Please | 1
+
+## indie-0065 | hard | Name a boss in Enter the Gungeon
+notes: Includes the Advanced Gungeons and Draguns and A Farewell to Arms updates
+Gatling Gull | 10
+Bullet King | 10
+Trigger Twins | 5
+Ammoconda | 4
+Gorgun | 4
+Beholster | 6
+Treadnaught | 5
+Cannonbalrog | 3
+Mine Flayer | 3
+Kill Pillars | 3
+Wallmonger | 3
+High Dragun | Dragun | 8
+Lich | 5
+Old King | 2
+Resourceful Rat | 3
+Blobulord | 2
+Agunim | 1
+Door Lord | 1
+Advanced Dragun | 1
+Blockner | 1
+Fuselier | 1
+Ser Manuel | 1
+
+## indie-0066 | medium | Name an armor set in Terraria
+notes: Armor sets as of 1.4.4 (e.g. "Molten" for Molten armor)
+Molten | 10
+Shadow | 6
+Crimson | 5
+Jungle | 5
+Necro | 6
+Meteor | 5
+Bee | 3
+Cobalt | 3
+Mythril | 3
+Adamantite | 3
+Hallowed | 8
+Chlorophyte | 5
+Turtle | 4
+Shroomite | 3
+Spectre | 4
+Beetle | 4
+Spooky | 2
+Tiki | 2
+Solar Flare | 5
+Vortex | 3
+Nebula | 3
+Stardust | 3
+Frost | 2
+Forbidden | 2
+Spider | 2
+Ninja | 2
+Fossil | 1
+Obsidian | 1
+Copper | 2
+Iron | 2
+Gold | 2
+Silver | 1
+Platinum | 1
+Tungsten | 1
+Titanium | 1
+Palladium | 1
+Orichalcum | 1
+Squire | 1
+Monk | 1
+Huntress | 1
+Apprentice | 1
+Valhalla Knight | 1
+Shinobi Infiltrator | 1
+Red Riding | 1
+Dark Artist | 1
+Pumpkin | 1
+Wood | 1
+Cactus | 1
+Gladiator | 1
+Mining | 1
+Angler | 1
+Crystal Assassin | 1
+
+## indie-0067 | easy | Name an animal or pet you can own in Stardew Valley
+notes: Farm animals and pets up to update 1.6
+Chicken | 18
+Cow | 14
+Pig | 8
+Goat | 7
+Sheep | 7
+Duck | 6
+Rabbit | 5
+Dinosaur | 4
+Ostrich | 3
+Void Chicken | 3
+Golden Chicken | 2
+Blue Chicken | 2
+Brown Chicken | 1
+White Chicken | 1
+Brown Cow | 1
+White Cow | 1
+Cat | 6
+Dog | 6
+Turtle | 2
+Horse | 5
+Slime | 2
+
+## indie-0068 | hard | Name a boss or elite enemy in Slay the Spire
+Slime Boss | 8
+The Guardian | 7
+Hexaghost | 7
+Bronze Automaton | 4
+The Champ | 4
+The Collector | 4
+Awakened One | 6
+Time Eater | 5
+Donu and Deca | Donu; Deca | 4
+Corrupt Heart | The Heart | 8
+Spire Shield | 2
+Spire Spear | 2
+Gremlin Nob | 6
+Lagavulin | 5
+Sentries | 3
+Gremlin Leader | 2
+Book of Stabbing | 2
+Taskmaster | Slavers | 2
+Giant Head | 2
+Nemesis | 2
+Reptomancer | 2
+
+## indie-0069 | easy | Name an indie cooking or restaurant game
+Overcooked | 20
+Overcooked 2 | 5
+Cook, Serve, Delicious! | 6
+PlateUp! | 6
+Cooking Simulator | 4
+Dave the Diver | 6
+Battle Chef Brigade | 2
+Venba | 2
+Coffee Talk | 3
+Bear and Breakfast | 1
+Cuisineer | 1
+Recipe for Disaster | 1
+Kebab Chefs! | 1
+Travellers Rest | 1
+Chef Life: A Restaurant Simulator | Chef Life | 1
+Hungry Hearts Diner | 1
+Cook, Serve, Delicious! 3?! | 1
+Potion Craft | 1
+Diner Dash | 2
+Good Pizza, Great Pizza | 2
+Papa's Pizzeria | 2
+Tavern Master | 1
+
+## indie-0070 | medium | Name an indie game with a female protagonist
+notes: The main playable character is female
+Celeste | 16
+Hollow Knight: Silksong | Silksong | 8
+Hades II | 8
+Gris | 6
+Night in the Woods | 4
+Gone Home | 3
+Oxenfree | 3
+Spiritfarer | 4
+A Short Hike | 3
+Unpacking | 2
+Momodora: Reverie Under the Moonlight | Momodora | 2
+Iconoclasts | 2
+VA-11 Hall-A | 2
+Ender Lilies: Quietus of the Knights | Ender Lilies | 2
+Sable | 2
+Tchia | 1
+Lorelei and the Laser Eyes | 1
+Hellblade: Senua's Sacrifice | Hellblade | 4
+Signalis | 2
+Venba | 1
+Shantae | 3
+Florence | 1
+Ib | 1
+Wylde Flowers | 1
+Sea of Solitude | 1
+Dandara | 1
+Kena: Bridge of Spirits | Kena | 2
+Planet of Lana | 1
+Little Witch in the Woods | 1
+
+## indie-0071 | hard | Name a boss in Don't Starve or Don't Starve Together
+Deerclops | 12
+Bearger | 8
+Moose/Goose | Moose; Goose | 6
+Dragonfly | 8
+Ancient Guardian | 5
+Antlion | 4
+Bee Queen | 5
+Toadstool | 4
+Klaus | 4
+Ancient Fuelweaver | Fuelweaver | 5
+Crab King | 3
+Celestial Champion | 3
+Malbatross | 3
+Treeguard | 3
+Spider Queen | 3
+Lord of the Fruit Flies | 1
+Eye of Terror | 2
+Twins of Terror | 2
+Scrappy Werepig | 1
+Frostjaw | 1
+Shadow Knight | 1
+Shadow Bishop | 1
+Shadow Rook | 1
+Nightmare Werepig | 1
+Armored Bearger | 1
+Misery Toadstool | 1
+
+## indie-0072 | medium | Name a spell, nail art or movement ability in Hollow Knight
+Vengeful Spirit | 8
+Shade Soul | 4
+Desolate Dive | 6
+Descending Dark | 4
+Howling Wraiths | 5
+Abyss Shriek | 4
+Mothwing Cloak | Dash | 8
+Shade Cloak | 5
+Mantis Claw | Wall Jump | 7
+Crystal Heart | Super Dash | 6
+Monarch Wings | Double Jump | 8
+Isma's Tear | 3
+Dream Nail | 6
+Awoken Dream Nail | 1
+Dreamgate | 2
+Cyclone Slash | 3
+Dash Slash | 2
+Great Slash | 3
+Focus | 3
+
+## indie-0073 | easy | Name an indie game first released before 2010
+Minecraft | 12
+Braid | 10
+World of Goo | 8
+Castle Crashers | 8
+Cave Story | 6
+Spelunky Classic | Spelunky | 4
+Aquaria | 2
+Audiosurf | 3
+Dwarf Fortress | 4
+Darwinia | 2
+Uplink | 1
+Defcon | 1
+Gish | 2
+Crayon Physics Deluxe | 2
+Machinarium | 3
+Samorost | 1
+Knytt | 1
+N | 1
+Toribash | 1
+Trine | 2
+Osmos | 1
+Mount and Blade | 2
+Garry's Mod | 4
+Iji | 1
+Alien Hominid | 2
+Plants vs. Zombies | 2
+Peggle | 2
+The Path | 1
+Flow | 1
+Everyday Shooter | 1
+Torchlight | 1
+Seiklus | 1
+Facade | 1
+Passage | 1
+Within a Deep Forest | 1
+I Wanna Be the Guy | 2
+La-Mulana | 1
+Jumper | 1
+Desktop Tower Defense | 1
+
+## indie-0074 | hard | Name an item in Risk of Rain 2
+notes: Items (not equipment) as of the Seekers of the Storm DLC
+Soldier's Syringe | 8
+Tougher Times | 4
+Lens-Maker's Glasses | 5
+Bustling Fungus | 4
+Crowbar | 3
+Tri-Tip Dagger | 3
+Gasoline | 3
+Paul's Goat Hoof | 3
+Energy Drink | 2
+Monster Tooth | 2
+Bundle of Fireworks | 2
+Sticky Bomb | 3
+Stun Grenade | 1
+Topaz Brooch | 1
+Personal Shield Generator | 1
+Backup Magazine | 2
+Medkit | 2
+Cautious Slug | 1
+Focus Crystal | 2
+Armor-Piercing Rounds | 1
+Repulsion Armor Plate | 1
+Bison Steak | 1
+Warbanner | 1
+Mocha | 1
+Ukulele | 4
+AtG Missile Mk. 1 | AtG Missile | 4
+Will-o'-the-wisp | 2
+Predatory Instincts | 1
+Hopoo Feather | 2
+Kjaro's Band | 1
+Runald's Band | 1
+Harvester's Scythe | 1
+Leeching Seed | 1
+Berzerker's Pauldron | 1
+Old War Stealthkit | 1
+Red Whip | 1
+Fuel Cell | 1
+Infusion | 1
+Chronobauble | 1
+Ghor's Tome | 1
+Razorwire | 1
+Lepton Daisy | 1
+Squid Polyp | 1
+Brilliant Behemoth | 3
+57 Leaf Clover | 3
+Ceremonial Dagger | 2
+Dio's Best Friend | 2
+Frost Relic | 1
+Shattering Justice | 1
+Rejuvenation Rack | 1
+Alien Head | 2
+Soulbound Catalyst | 1
+Wake of Vultures | 1
+Unstable Tesla Coil | 1
+Hardlight Afterburner | 1
+Brainstalks | 1
+Aegis | 1
+Sentient Meat Hook | 2
+N'kuhana's Opinion | 1
+Interstellar Desk Plant | 1
+Happiest Mask | 1
+H3AD-5T v2 | 1
+Shaped Glass | 2
+Transcendence | 1
+Gesture of the Drowned | 1
+Brittle Crown | 1
+Purity | 1
+Corpsebloom | 1
+Focused Convergence | 1
+Defiant Gouge | 1
+Visions of Heresy | 1
+Titanic Knurl | 1
+Genesis Loop | 1
+Queen's Gland | 1
+Halcyon Seed | 1
+Little Disciple | 1
+Pearl | 1
+Irradiant Pearl | 1
+Planula | 1
+Empathy Cores | 1
+Molten Perforator | 1
+Charged Perforator | 1
+
+## indie-0075 | hard | Name a game published by Raw Fury
+Kingdom: New Lands | 4
+Kingdom Two Crowns | 8
+Kingdom | Kingdom Classic | 4
+Bad North | 6
+Dandara | 4
+Gonner | 2
+Sable | 5
+West of Dead | 3
+Atomicrops | 2
+Mosaic | 1
+Call of the Sea | 3
+Cassette Beasts | 6
+Norco | 3
+Townscaper | 4
+Backbone | 2
+Dome Keeper | 5
+Uurnog Uurnlimited | 1
+Kingdom Eighties | 2
+Gonner2 | 1
+
+## indie-0076 | easy | Name an indie game about digging or mining
+SteamWorld Dig | 10
+SteamWorld Dig 2 | 4
+Terraria | 14
+Dome Keeper | 6
+Motherload | 3
+Super Motherload | 1
+Deep Rock Galactic | 10
+Hydroneer | 2
+Core Keeper | 4
+Minecraft | 10
+Starbound | 2
+Stardew Valley | 4
+Dig Dog | 1
+A Game About Digging a Hole | 3
+Forager | 1
+Dig or Die | 1
+Dwarf Fortress | 2
+Spelunky | 2
+Keep Digging | 1
+Mines of Mars | 1
+Deep Rock Galactic: Survivor | 1
+Shovel Knight | 1
+
+## indie-0077 | medium | Name an artisan good or animal product in Stardew Valley
+notes: Items made in artisan machines or produced by animals, up to update 1.6
+Wine | 14
+Cheese | 8
+Goat Cheese | 3
+Mayonnaise | 6
+Duck Mayonnaise | 2
+Void Mayonnaise | 2
+Dinosaur Mayonnaise | 1
+Truffle Oil | 4
+Truffle | 4
+Pickles | 4
+Jelly | 5
+Juice | 4
+Beer | 3
+Pale Ale | 3
+Mead | 2
+Honey | 4
+Coffee | 2
+Green Tea | 1
+Cloth | 2
+Oil | 1
+Maple Syrup | 2
+Oak Resin | 1
+Pine Tar | 1
+Caviar | 1
+Roe | 1
+Aged Roe | 1
+Dried Fruit | 1
+Dried Mushrooms | 1
+Smoked Fish | 1
+Raisins | 1
+Egg | 5
+Milk | 5
+Goat Milk | 2
+Wool | 3
+Duck Egg | 1
+Duck Feather | 1
+Rabbit's Foot | 2
+Void Egg | 1
+Golden Egg | 1
+Ostrich Egg | 1
+Dinosaur Egg | 1
+Large Egg | 1
+Large Milk | 1
+
+## indie-0078 | hard | Name a creature card in Inscryption
+notes: Cards from Act 1 (Leshy's cabin) of Inscryption
+Stoat | 12
+Stinkbug | 4
+Wolf | 6
+Grizzly | 6
+Bullfrog | 5
+Raven | 3
+Mantis | 3
+Mantis God | 3
+Urayuli | 3
+Moose Buck | 2
+Cat | 4
+Ouroboros | 4
+Mole Man | 2
+Adder | 2
+Rattler | 1
+Ring Worm | 2
+Squirrel | 6
+Black Goat | 3
+Elk | 1
+Elk Fawn | 1
+Porcupine | 1
+Skunk | 1
+Sparrow | 1
+Turkey Vulture | 1
+Coyote | 1
+Bloodhound | 1
+Pack Rat | 1
+Amalgam | 2
+Hodag | 1
+Great White | 1
+Kingfisher | 1
+Corpse Maggots | 1
+Field Mice | 1
+River Otter | 1
+Wolf Cub | 1
+Warren | 1
+Cockroach | 1
+Beaver | 1
+Bat | 1
+Mole | 1
+Alpha | 1
+Rabbit | 1
+Strange Larva | 1
+Ant Queen | 1
+Worker Ant | 1
+Strange Frog | 1
+Magpie | 1
+Bee | 1
+Beehive | 1
+Child 13 | 1
+Pelt Lice | 1
+Long Elk | 1
+Ijiraq | 1
+Mothman | 1
+
+## indie-0079 | medium | Name a location in Undertale or Deltarune
+Ruins | 10
+Snowdin | 10
+Waterfall | 9
+Hotland | 8
+CORE | 4
+New Home | 4
+Temmie Village | 4
+True Lab | 3
+MTT Resort | 2
+Grillby's | 3
+Judgment Hall | Last Corridor | 3
+Mt. Ebott | Mount Ebott | 3
+Garbage Dump | 1
+Hometown | 3
+Card Castle | 3
+Field of Hopes and Dreams | 2
+Scarlet Forest | 2
+Cyber City | 3
+Queen's Mansion | 2
+Castle Town | 3
+Dark World | 2
+TV World | 1
+Toriel's Home | 1
+Dark Fountain | 2
+
+## indie-0080 | easy | Name an indie game set in space
+FTL: Faster Than Light | FTL | 14
+Outer Wilds | 10
+Kerbal Space Program | Kerbal | 10
+No Man's Sky | 8
+Starbound | 5
+Space Engineers | 3
+Everspace | 2
+Event[0] | 1
+Duskers | 1
+Heat Signature | 1
+Rebel Galaxy | 1
+Out There | 1
+Hardspace: Shipbreaker | 2
+Observation | 1
+Cosmoteer | 1
+Avorion | 1
+Starsector | 1
+Among Us | 4
+Lethal Company | 3
+Void Bastards | 1
+Citizen Sleeper | 1
+Space Haven | 1
+Astroneer | 4
+Oxygen Not Included | 2
+Spacebase DF-9 | 1
+Sunless Skies | 1
+Pulsar: Lost Colony | 1
+Space Pirates and Zombies | 1
+Breathedge | 1
+Spaceflight Simulator | 1
+
+## indie-0081 | medium | Name an indie twin-stick shooter or shoot 'em up
+Enter the Gungeon | 14
+Nuclear Throne | 8
+Brotato | 5
+Jamestown | 1
+Assault Android Cactus | 2
+Ruiner | 2
+Neon Chrome | 1
+Synthetik | 1
+Exit the Gungeon | 1
+Sky Force Anniversary | 1
+Crimsonland | 2
+Galak-Z | 1
+Steredenn | 1
+Beat Hazard | 1
+Furi | 2
+Atomicrops | 1
+The Binding of Isaac | 6
+20 Minutes Till Dawn | 2
+Tormentor X Punisher | 1
+Hotline Miami | 3
+Cuphead | 4
+Jydge | 1
+Rive | 1
+Danmaku Unlimited 3 | 1
+Monolith | 1
+Wizard of Legend | 1
+Vampire Survivors | 1
+Holocure | 1
+Touhou Project | Touhou | 4
+Nova Drift | 1
+
+## indie-0082 | medium | Name an indie game funded through Kickstarter
+Shovel Knight | 12
+Hollow Knight | 10
+Undertale | 10
+FTL: Faster Than Light | FTL | 6
+Broken Age | 4
+Darkest Dungeon | 4
+Hyper Light Drifter | 5
+Yooka-Laylee | 4
+Bloodstained: Ritual of the Night | Bloodstained | 4
+Mighty No. 9 | 4
+A Hat in Time | 3
+Banner Saga | 2
+Octodad: Dadliest Catch | Octodad | 1
+Grim Dawn | 1
+Battle Chef Brigade | 1
+Shadowrun Returns | 2
+Wasteland 2 | 2
+Pillars of Eternity | 3
+Divinity: Original Sin | 2
+Torment: Tides of Numenera | 1
+Kingdom Come: Deliverance | 2
+Shenmue III | 3
+Elite Dangerous | 2
+Star Citizen | 3
+Planetary Annihilation | 1
+Timespinner | 1
+Pillars of Eternity II: Deadfire | 1
+Eiyuden Chronicle: Hundred Heroes | Eiyuden Chronicle | 2
+Chasm | 1
+Sunless Sea | 1
+Thimbleweed Park | 2
+Kentucky Route Zero | 1
+
+## indie-0083 | hard | Name a regular enemy in Hollow Knight
+notes: Non-boss enemies listed in the Hunter's Journal
+Crawlid | 8
+Vengefly | 6
+Gruzzer | 3
+Tiktik | 4
+Husk Hornhead | 3
+Wandering Husk | 4
+Leaping Husk | 2
+Husk Bully | 2
+Husk Warrior | 2
+Husk Guard | 2
+Aspid Hunter | 3
+Primal Aspid | 4
+Aspid Mother | 1
+Mosscreep | 2
+Mossfly | 1
+Moss Knight | 2
+Squit | 1
+Obble | 1
+Baldur | 2
+Elder Baldur | 1
+Fungling | 1
+Ambloom | 1
+Shrumal Ogre | 1
+Mantis Youth | 1
+Mantis Warrior | 2
+Mantis Petra | 1
+Mantis Traitor | 1
+Husk Sentry | 2
+Lance Sentry | 1
+Winged Sentry | 1
+Great Husk Sentry | 1
+Heavy Sentry | 1
+Soul Twister | 1
+Soul Warrior | 1
+Mistake | 1
+Folly | 1
+Crystal Hunter | 1
+Crystal Crawler | 1
+Husk Miner | 1
+Glimback | 1
+Shardmite | 1
+Dirtcarver | 1
+Deepling | 1
+Stalking Devout | 1
+Little Weaver | 1
+Corpse Creeper | 1
+Garpede | 1
+Belfly | 1
+Hopper | 1
+Great Hopper | 1
+Hiveling | 1
+Hive Soldier | 1
+Hive Guardian | 1
+Kingsmould | 1
+Wingmould | 1
+Royal Retainer | 1
+Charged Lumafly | 1
+Uoma | 1
+Ooma | 1
+Flukefey | 1
+Flukemon | 1
+Flukemunga | 1
+Pilflip | 1
+Hwurmp | 1
+Bluggsac | 1
+Shadow Creeper | 1
+Lesser Mawlek | 1
+Sibling | 1
+Grimmkin Novice | 1
+Grimmkin Master | 1
+Grimmkin Nightmare | 1
+Maggot | 1
+Volatile Gruzzer | 1
+Boofly | 1
+Lightseed | 1
+
+## indie-0084 | easy | Name a gem or mineral in Stardew Valley
+Diamond | 14
+Emerald | 8
+Ruby | 8
+Amethyst | 7
+Topaz | 5
+Jade | 5
+Aquamarine | 5
+Quartz | 4
+Fire Quartz | 3
+Frozen Tear | 3
+Earth Crystal | 3
+Prismatic Shard | 8
+Opal | 1
+Obsidian | 1
+Marble | 1
+Jasper | 1
+Malachite | 1
+Tigerseye | 1
+Thunder Egg | 1
+Celestine | 1
+Neptunite | 1
+Bixite | 1
+Baryte | 1
+Calcite | 1
+Dolomite | 1
+Esperite | 1
+Fluorapatite | 1
+Geminite | 1
+Helvite | 1
+Jamborite | 1
+Jagoite | 1
+Kyanite | 1
+Lunarite | 1
+Limestone | 1
+Mudstone | 1
+Nekoite | 1
+Ocean Stone | 1
+Orpiment | 1
+Petrified Slime | 1
+Pyrite | 1
+Sandstone | 1
+Soapstone | 1
+Granite | 1
+Basalt | 1
+Hematite | 1
+Ghost Crystal | 1
+Fairy Stone | 1
+Star Shards | 1
+Lemon Stone | 1
+Alamite | 1
+Aerinite | 1
+Fire Opal | 1
+Slate | 1
+
+## indie-0085 | medium | Name an indie visual novel or dating sim
+Doki Doki Literature Club! | DDLC | 16
+VA-11 Hall-A | 6
+Monster Prom | 4
+Coffee Talk | 5
+Dream Daddy: A Dad Dating Simulator | Dream Daddy | 4
+Hatoful Boyfriend | 4
+Butterfly Soup | 2
+Katawa Shoujo | 4
+Long Live the Queen | 1
+Slay the Princess | 4
+Coffee Talk Episode 2: Hibiscus and Butterfly | Coffee Talk 2 | 1
+Boyfriend Dungeon | 2
+Arcade Spirits | 1
+Scarlet Hollow | 1
+Hustle Cat | 1
+Ladykiller in a Bind | 1
+Highway Blossoms | 1
+Our Life: Beginnings and Always | Our Life | 1
+Everlasting Summer | 1
+Analogue: A Hate Story | 1
+Digital: A Love Story | 1
+Hate Plus | 1
+Sunrider | 1
+Heaven Will Be Mine | 1
+We Know the Devil | 1
+Sucker for Love: First Date | Sucker for Love | 1
+Helltaker | 3
+Needy Streamer Overload | 2
+The House in Fata Morgana | 2
+Milk inside a bag of milk inside a bag of milk | 1
+
+## indie-0086 | easy | Name an indie game where fishing is a big part of the game
+Stardew Valley | 18
+Dredge | 14
+Webfishing | 6
+Cat Goes Fishing | 4
+Ridiculous Fishing | 4
+Dave the Diver | 5
+Moonglow Bay | 2
+A Short Hike | 2
+Ultimate Fishing Simulator | 1
+Fishing Planet | 2
+Fishing: Barents Sea | 1
+Sea of Stars | 1
+Terraria | 2
+Coral Island | 1
+Sun Haven | 1
+Cast n Chill | 1
+Dinkum | 1
+Fae Farm | 1
+Russian Fishing 4 | 1
+
+## indie-0087 | medium | Name a bullet heaven or Vampire Survivors-like game
+Vampire Survivors | 20
+Brotato | 12
+20 Minutes Till Dawn | 5
+Halls of Torment | 4
+HoloCure: Save the Fans! | HoloCure | 5
+Soulstone Survivors | 3
+Deep Rock Galactic: Survivor | 4
+Death Must Die | 1
+Army of Ruin | 1
+Boneraiser Minions | 1
+Rogue: Genesia | 1
+Nordic Ashes | 1
+Bio Prototype | 1
+Yet Another Zombie Survivors | 1
+Survivor.io | 3
+Vampire Hunters | 1
+Seraph's Last Stand | 1
+Megabonk | 4
+Spirit Hunters: Infinite Horde | 1
+Magic Survival | 1
+Jotunnslayer: Hordes of Hel | 1
+
+## indie-0088 | easy | Name an indie game released in the 2010s
+notes: First released between 2010 and 2019
+Undertale | 12
+Hollow Knight | 12
+Stardew Valley | 12
+Celeste | 10
+Terraria | 6
+Super Meat Boy | 6
+Limbo | 5
+Inside | 3
+Shovel Knight | 4
+Cuphead | 6
+Hotline Miami | 4
+The Binding of Isaac | 5
+Dead Cells | 3
+Hades | 2
+Outer Wilds | 3
+Return of the Obra Dinn | 2
+Papers, Please | 3
+FTL: Faster Than Light | FTL | 3
+Fez | 2
+Bastion | 3
+Transistor | 1
+Journey | 2
+Firewatch | 3
+Gone Home | 1
+The Stanley Parable | 3
+Slay the Spire | 3
+Enter the Gungeon | 2
+Hyper Light Drifter | 2
+Night in the Woods | 1
+Untitled Goose Game | 3
+Baba Is You | 1
+Subnautica | 2
+Don't Starve | 2
+Darkest Dungeon | 2
+Rogue Legacy | 1
+Spelunky | 1
+Risk of Rain | 1
+Risk of Rain 2 | 1
+Katana Zero | 1
+Among Us | 3
+Rocket League | 2
+Factorio | 1
+RimWorld | 1
+Kerbal Space Program | 1
+Axiom Verge | 1
+Oxenfree | 1
+Owlboy | 1
+Superhot | 2
+Thomas Was Alone | 1
+Hotline Miami 2: Wrong Number | 1
+Doki Doki Literature Club! | DDLC | 2
+Gris | 1
+Minit | 1
+Into the Breach | 1
+Dust: An Elysian Tail | 1
+
+## indie-0089 | medium | Name a key item or collectible in Hollow Knight
+notes: Upgrades, keys, relics and other inventory items (not charms or abilities)
+Mask Shard | 10
+Vessel Fragment | 6
+Pale Ore | 8
+Simple Key | 5
+Elegant Key | 2
+Love Key | 2
+Shopkeeper's Key | 2
+King's Brand | 3
+Rancid Egg | 4
+Wanderer's Journal | 3
+Hallownest Seal | 2
+King's Idol | 3
+Arcane Egg | 3
+Lumafly Lantern | 4
+City Crest | 2
+Tram Pass | 2
+Grub | 5
+Charm Notch | 4
+Map | 2
+Quill | 2
+Delicate Flower | 3
+Godtuner | 1
+Collector's Map | 1
+Hunter's Journal | 2
+Salubra's Blessing | 1
+Geo | 4
+
+## indie-0090 | easy | Name an indie game with a hand-drawn art style
+Cuphead | 20
+Hollow Knight | 16
+Gris | 6
+Don't Starve | 6
+Night in the Woods | 3
+Darkest Dungeon | 5
+Cult of the Lamb | 5
+Hades | 6
+Spiritfarer | 3
+Dust: An Elysian Tail | 1
+Ender Lilies: Quietus of the Knights | Ender Lilies | 1
+The Banner Saga | 2
+Chicory: A Colorful Tale | Chicory | 2
+Wandersong | 1
+Pyre | 1
+Transistor | 1
+Bastion | 2
+Salt and Sanctuary | 1
+Hollow Knight: Silksong | Silksong | 4
+Hades II | 2
+Cris Tales | 1
+Mark of the Ninja | 2
+Battle Chef Brigade | 1
+Gorogoa | 2
+Machinarium | 2
+Samorost | 1
+Inkulinati | 1
+
+## indie-0091 | hard | Name an item from Undertale
+notes: Consumables, weapons, armor and key items in Undertale
+Butterscotch Pie | Butterscotch-Cinnamon Pie | 10
+Monster Candy | 8
+Spider Donut | 5
+Spider Cider | 3
+Nice Cream | 4
+Bisicle | 2
+Unisicle | 1
+Cinnamon Bunny | 3
+Temmie Flakes | 3
+Instant Noodles | 3
+Legendary Hero | 2
+Sea Tea | 2
+Starfait | 1
+Glamburger | 1
+Steak in the Shape of Mettaton's Face | Face Steak | 2
+Hot Dog...? | 2
+Hot Cat | 1
+Junk Food | 1
+Dog Salad | 2
+Snowman Piece | 1
+Abandoned Quiche | 1
+Astronaut Food | 1
+Bad Memory | 1
+Crab Apple | 1
+Hush Puppy | 1
+Popato Chisps | 1
+Rock Candy | 1
+Croquet Roll | 1
+Stick | 3
+Bandage | 2
+Toy Knife | 3
+Tough Glove | 2
+Ballet Shoes | 2
+Torn Notebook | 1
+Burnt Pan | 2
+Empty Gun | 2
+Worn Dagger | 2
+Real Knife | 4
+Faded Ribbon | 2
+Manly Bandanna | 2
+Old Tutu | 1
+Cloudy Glasses | 1
+Stained Apron | 1
+Cowboy Hat | 1
+Heart Locket | 1
+The Locket | 3
+Temmie Armor | 2
+Mystery Key | 1
+Punch Card | 1
+Annoying Dog | 1
+Dog Residue | 1
+
+## indie-0092 | medium | Name a playable character in Vampire Survivors
+notes: Base-game characters (no paid DLC) as of 2024
+Antonio Belpaese | Antonio | 14
+Imelda Belpaese | Imelda | 8
+Pasqualina Belpaese | Pasqualina | 6
+Gennaro Belpaese | Gennaro | 5
+Arca Ladonna | Arca | 5
+Porta Ladonna | Porta | 4
+Lama Ladonna | Lama | 3
+Poe Ratcho | Poe | 3
+Clerici Suora | Suor Clerici; Clerici | 2
+Dommario | 2
+Krochi Freetto | Krochi | 2
+Christine Davain | Christine | 1
+Pugnala Provola | Pugnala | 2
+Giovanna Grana | Giovanna | 1
+Poppea Pecorina | Poppea | 1
+Concetta Caciotta | Concetta | 1
+Mortaccio | 3
+Yatta Cavallo | 1
+Bianca Ramba | 1
+O'Sole Meeo | O'Sole | 1
+Ambrojoe | 1
+Iguana Gallo Valletto | Iguana | 1
+Divano Thelma | 1
+Zi'Assunta Belpaese | Zi'Assunta | 1
+Queen Sigma | 2
+Exdash Exiviiq | Exdash | 2
+Toastie | 1
+Smith IV | 1
+Leda | 1
+Red Death | Mask of the Red Death | 2
+Gyorunton | 1
+Big Trouser | 1
+Peppino | 1
+
+## indie-0093 | hard | Name a playable character in Brotato
+notes: Base-game characters (no DLC)
+Well Rounded | 8
+Brawler | 4
+Crazy | 4
+Ranger | 4
+Mage | 4
+Chunky | 4
+Old | 3
+Lucky | 4
+Mutant | 3
+Generalist | 3
+Loud | 2
+Multitasker | 2
+Wildling | 2
+Pacifist | 3
+Gladiator | 2
+Saver | 2
+Sick | 2
+Farmer | 2
+Ghost | 2
+Speedy | 2
+Entrepreneur | 2
+Engineer | 3
+Explorer | 1
+Doctor | 2
+Hunter | 2
+Artificer | 1
+Arms Dealer | 1
+Streamer | 1
+Cyborg | 1
+Glutton | 1
+Jack | 1
+Lich | 1
+Apprentice | 1
+Cryptid | 1
+Fisherman | 1
+Golem | 1
+King | 1
+Renegade | 1
+One Armed | 1
+Bull | 1
+Soldier | 1
+Masochist | 1
+Knight | 1
+Demon | 1
+Baby | 1
+Vagabond | 1
+Technomage | 1
+Vampire | 1
+
+## indie-0094 | medium | Name a dish you can cook in Stardew Valley
+notes: Cooking recipes up to update 1.6
+Fried Egg | 8
+Omelet | 5
+Salad | 5
+Cheese Cauliflower | 3
+Baked Fish | 3
+Parsnip Soup | 4
+Vegetable Medley | 2
+Complete Breakfast | 4
+Fried Calamari | 2
+Strange Bun | 1
+Lucky Lunch | 2
+Fried Mushroom | 2
+Pizza | 5
+Bean Hotpot | 1
+Glazed Yams | 1
+Carp Surprise | 1
+Hashbrowns | 2
+Pancakes | 3
+Salmon Dinner | 2
+Fish Taco | 2
+Crispy Bass | 1
+Pepper Poppers | 2
+Bread | 3
+Tom Kha Soup | 1
+Trout Soup | 1
+Chocolate Cake | 3
+Pink Cake | 2
+Rhubarb Pie | 1
+Cookies | Cookie | 2
+Spaghetti | 2
+Fried Eel | 1
+Spicy Eel | 2
+Sashimi | 2
+Maki Roll | 2
+Tortilla | 1
+Red Plate | 1
+Eggplant Parmesan | 1
+Rice Pudding | 1
+Ice Cream | 2
+Blueberry Tart | 1
+Autumn's Bounty | 1
+Pumpkin Soup | 1
+Super Meal | 1
+Cranberry Sauce | 1
+Stuffing | 1
+Farmer's Lunch | 1
+Survival Burger | 2
+Dish O' The Sea | 1
+Miner's Treat | 1
+Roots Platter | 1
+Triple Shot Espresso | 2
+Seafoam Pudding | 1
+Algae Soup | 1
+Pale Broth | 1
+Plum Pudding | 1
+Artichoke Dip | 1
+Stir Fry | 1
+Roasted Hazelnuts | 1
+Pumpkin Pie | 1
+Radish Salad | 1
+Fruit Salad | 1
+Blackberry Cobbler | 1
+Cranberry Candy | 1
+Bruschetta | 1
+Coleslaw | 1
+Fiddlehead Risotto | 1
+Poppyseed Muffin | 1
+Chowder | 1
+Fish Stew | 1
+Escargot | 1
+Lobster Bisque | 1
+Maple Bar | 1
+Crab Cakes | 1
+Shrimp Cocktail | 1
+Ginger Ale | 1
+Banana Pudding | 1
+Mango Sticky Rice | 1
+Poi | 1
+Tropical Curry | 1
+Squid Ink Ravioli | 1
+Moss Soup | 1
+
+## indie-0095 | medium | Name a pickup or consumable in The Binding of Isaac
+notes: Hearts, coins, keys, bombs, chests and other pickups as of Repentance
+Penny | Coin | 8
+Nickel | 4
+Dime | 3
+Key | 8
+Bomb | 8
+Red Heart | Heart | 8
+Soul Heart | 6
+Black Heart | 5
+Eternal Heart | 3
+Golden Heart | 2
+Bone Heart | 2
+Rotten Heart | 2
+Half Heart | 1
+Blended Heart | 1
+Golden Key | 2
+Golden Bomb | 1
+Pill | 5
+Tarot Card | Card | 4
+Rune | 2
+Soul Stone | 1
+Battery | Lil' Battery | 2
+Mega Battery | 1
+Charged Key | 1
+Lucky Penny | 1
+Sticky Nickel | 1
+Golden Penny | 1
+Troll Bomb | 1
+Grab Bag | Sack | 1
+Chest | 3
+Golden Chest | Gold Chest | 1
+Red Chest | 1
+Stone Chest | 1
+Spiked Chest | 1
+Mimic Chest | Mimic | 1
+Dice Shard | 1
+Trinket | 1
+
+## indie-0096 | medium | Name an indie game with a post-apocalyptic setting
+Project Zomboid | 10
+Kenshi | 5
+Frostpunk | 8
+The Long Dark | 4
+Nuclear Throne | 3
+ATOM RPG | 3
+Encased | 1
+NEO Scavenger | 1
+Sheltered | 2
+Hyper Light Drifter | 3
+Bastion | 3
+Stray | 4
+Overland | 1
+Mutant Year Zero: Road to Eden | Mutant Year Zero | 2
+7 Days to Die | 4
+Unturned | 2
+Rust | 3
+Rain World | 1
+Wasteland 2 | 1
+Atomicrops | 1
+Broken Roads | 1
+Gunbrella | 1
+Chernobylite | 2
+Endzone: A World Apart | 1
+Surviving the Aftermath | 1
+Lethal Company | 1
+LISA: The Painful | LISA | 2
+
+## indie-0097 | medium | Name an indie RPG
+notes: Role-playing games from independent studios
+Undertale | 16
+Deltarune | 6
+Disco Elysium | 10
+Sea of Stars | 7
+Chained Echoes | 4
+Omori | 6
+OFF | 2
+LISA: The Painful | LISA | 3
+Fear and Hunger | 2
+CrossCode | 3
+Cassette Beasts | 3
+Citizen Sleeper | 2
+Kenshi | 3
+Cosmic Star Heroine | 1
+To the Moon | 2
+Bug Fables: The Everlasting Sapling | Bug Fables | 2
+Ikenfell | 1
+Temtem | 2
+Coromon | 1
+Cris Tales | 1
+Darkest Dungeon | 2
+Stardew Valley | 1
+Rakuen | 1
+Lenna's Inception | 1
+Hylics | 1
+Divinity: Original Sin II | 2
+Pillars of Eternity | 2
+Shadowrun: Dragonfall | 1
+Wasteland 2 | 1
+Battle Brothers | 1
+Caves of Qud | 1
+Mount and Blade: Warband | 2
+Clair Obscur: Expedition 33 | 4
+Eiyuden Chronicle: Hundred Heroes | 1
+Skald: Against the Black Priory | 1
+Rise of the Third Power | 1
+Hylics 2 | 1
+
+## indie-0098 | medium | Name a game published by Team17
+notes: Team17's own games and its third-party publishing label
+Overcooked | 12
+Overcooked 2 | 5
+Worms | 14
+Worms Armageddon | 4
+The Escapists | 6
+The Escapists 2 | 3
+Moving Out | 4
+Yooka-Laylee | 4
+Yooka-Laylee and the Impossible Lair | 1
+Blasphemous | 5
+Blasphemous 2 | 2
+Hell Let Loose | 3
+Sheltered | 1
+Golf With Your Friends | 3
+Dredge | 4
+Narita Boy | 1
+Greak: Memories of Azur | 1
+Thymesia | 1
+The Survivalists | 1
+Killer Frequency | 1
+Ship of Fools | 1
+Hokko Life | 1
+My Time at Portia | 1
+Alien Breed | 2
+Superfrog | 1
+
+## indie-0099 | medium | Name an indie game made with RPG Maker
+To the Moon | 10
+Omori | 8
+LISA: The Painful | LISA | 6
+OFF | 5
+Yume Nikki | 6
+Ib | 5
+Corpse Party | 4
+Rakuen | 2
+Fear and Hunger | 4
+Hylics | 1
+Space Funeral | 1
+Mad Father | 2
+The Witch's House | 3
+Aveyond | 1
+Ao Oni | 2
+OneShot | 4
+Finding Paradise | 1
+Mogeko Castle | 1
+Misao | 1
+Pocket Mirror | 1
+Hello Charlotte | 1
+Skyborn | 1
+
+## indie-0100 | medium | Name an area or world in Spelunky or Spelunky 2
+Mines | 10
+Jungle | 9
+Ice Caves | 7
+Temple | 6
+Hell | 6
+Dwelling | 6
+Volcana | 5
+Olmec's Lair | 4
+Tide Pool | 4
+Temple of Anubis | 2
+Neo Babylon | 4
+Sunken City | 4
+Cosmic Ocean | 4
+Duat | 2
+City of Gold | 4
+Abzu | 1
+Black Market | 3
+Worm | 2
+Mothership | 2
+Haunted Castle | 2
+Vlad's Castle | 2
+Eggplant World | 1

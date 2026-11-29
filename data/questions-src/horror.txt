@@ -1,0 +1,2799 @@
+## hor-0001 | easy | Name a Resident Evil game
+notes: Any Resident Evil game (mainline, remake or spin-off) released before 2027. Remakes share their original's name.
+Resident Evil | RE1; Biohazard | 12
+Resident Evil 2 | RE2 | 15
+Resident Evil 3: Nemesis | Resident Evil 3; RE3; Nemesis | 9
+Resident Evil 4 | RE4 | 17
+Resident Evil 5 | RE5 | 8
+Resident Evil 6 | RE6 | 6
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 9
+Resident Evil Village | Resident Evil 8; RE8; Village | 10
+Resident Evil Requiem | Resident Evil 9; RE9; Requiem | 3
+Resident Evil Code: Veronica | Code Veronica; Code: Veronica X | 4
+Resident Evil 0 | Resident Evil Zero; RE0 | 4
+Resident Evil: Revelations | Revelations; RE Revelations | 3
+Resident Evil: Revelations 2 | Revelations 2 | 2
+Resident Evil Outbreak | Outbreak | 2
+Resident Evil Outbreak File #2 | Outbreak File 2 | 1
+Resident Evil: The Umbrella Chronicles | Umbrella Chronicles | 1
+Resident Evil: The Darkside Chronicles | Darkside Chronicles | 1
+Resident Evil: Operation Raccoon City | Operation Raccoon City; ORC | 1
+Resident Evil Survivor | 1
+Resident Evil Dead Aim | Dead Aim | 1
+Resident Evil Gaiden | 1
+Umbrella Corps | 1
+Resident Evil Resistance | 1
+Resident Evil Re:Verse | Re:Verse | 1
+Resident Evil: The Mercenaries 3D | Mercenaries 3D | 1
+
+## hor-0002 | medium | Name a monster from any Silent Hill game
+Pyramid Head | Red Pyramid Thing | 22
+Nurse | Nurses; Bubble Head Nurse | 14
+Lying Figure | Lying Figures | 6
+Mannequin | Mannequins | 5
+Abstract Daddy | 3
+Mandarin | 2
+Flesh Lip | 2
+Valtiel | 3
+Air Screamer | 2
+Groaner | 1
+Larval Stalker | 1
+Grey Child | Grey Children | 2
+Mumbler | 1
+Split Worm | 1
+Romper | 1
+Closer | 1
+Double Head | 1
+Twin Victim | 1
+Wall Man | 1
+Insane Cancer | 1
+Bogeyman | 2
+Split Head | 1
+Creeper | Creepers | 1
+Puppet Nurse | 1
+Siam | 1
+Scarlet | 1
+Leonard Rhine | 1
+Missionary | 1
+Incubus | 1
+Butcher | 1
+Schism | 1
+Asphyxia | 1
+Smog | 1
+Sniffer Dog | 1
+
+## hor-0003 | medium | Name an animatronic from any Five Nights at Freddy's game
+Freddy Fazbear | Freddy | 20
+Bonnie | 12
+Chica | 11
+Foxy | 13
+Golden Freddy | 6
+Springtrap | 8
+Puppet | Marionette | 5
+Balloon Boy | BB | 4
+Mangle | 6
+Toy Freddy | 2
+Toy Bonnie | 2
+Toy Chica | 2
+Withered Freddy | 1
+Nightmare Freddy | 1
+Nightmare Fredbear | Fredbear | 2
+Nightmare | 1
+Plushtrap | 1
+Circus Baby | Baby | 3
+Ballora | 2
+Funtime Freddy | 2
+Funtime Foxy | 2
+Ennard | 2
+Lefty | 1
+Molten Freddy | 1
+Scrap Baby | 1
+Glamrock Freddy | 3
+Roxanne Wolf | Roxy | 2
+Montgomery Gator | Monty | 2
+Glamrock Chica | 1
+Sun | Sundrop | 2
+Moon | Moondrop | 1
+Shadow Freddy | 1
+Shadow Bonnie | RWQFSFASXC | 1
+Phantom Freddy | 1
+Phantom Foxy | 1
+Phantom Chica | 1
+Phantom BB | 1
+Phantom Mangle | 1
+Phantom Puppet | 1
+Nightmare Bonnie | 1
+Nightmare Chica | 1
+Nightmare Foxy | 1
+Jack-O-Bonnie | 1
+Jack-O-Chica | 1
+Nightmarionne | 1
+Bidybab | Bidybabs | 1
+Minireena | Minireenas | 1
+Bon-Bon | 1
+Electrobab | 1
+Rockstar Freddy | 1
+Helpy | 1
+Music Man | 1
+
+## hor-0004 | hard | Name a type of Necromorph from the Dead Space series
+Slasher | Slashers | 18
+Lurker | Lurkers | 8
+Leaper | Leapers | 7
+Brute | Brutes | 10
+Infector | Infectors | 7
+Exploder | Exploders | 6
+Pregnant | 5
+Swarmer | Swarmers | 4
+Divider | Dividers | 4
+Twitcher | Twitchers | 3
+Guardian | Guardians | 3
+Puker | Pukers | 3
+Spitter | Spitters | 2
+Stalker | Stalkers | 4
+Pack | 4
+Crawler | Crawlers | 2
+Tripod | Tripods | 1
+Nest | 1
+Cyst | Cysts | 1
+Hunter | 3
+Ubermorph | Ubermorphs | 3
+Wheezer | Wheezers | 1
+Tormentor | 1
+Leviathan | 2
+Hive Mind | 2
+Feeder | Feeders | 1
+Fodder | 1
+Waster | Wasters | 1
+Brethren Moon | 1
+
+## hor-0005 | easy | Name a survivor or Special Infected from Left 4 Dead 1 or 2
+Tank | 14
+Witch | 13
+Hunter | 9
+Boomer | 9
+Smoker | 8
+Charger | 6
+Jockey | 6
+Spitter | 5
+Francis | 4
+Bill | 4
+Zoey | 4
+Louis | 4
+Coach | 4
+Ellis | 5
+Nick | 3
+Rochelle | 3
+
+## hor-0006 | medium | Name a villain or antagonist from the Resident Evil games
+Albert Wesker | Wesker | 24
+Nemesis | 9
+Mr. X | Tyrant T-00 | 7
+William Birkin | Birkin | 5
+Ozwell E. Spencer | Spencer; Oswell Spencer | 4
+Osmund Saddler | Saddler | 5
+Ramon Salazar | Salazar | 4
+Jack Krauser | Krauser | 3
+Bitores Mendez | Mendez | 2
+Alexia Ashford | Alexia | 3
+Alfred Ashford | 2
+Lady Dimitrescu | Alcina Dimitrescu | 9
+Mother Miranda | Miranda | 5
+Karl Heisenberg | Heisenberg | 4
+Salvatore Moreau | Moreau | 2
+Donna Beneviento | Donna; Angie | 2
+Jack Baker | 5
+Marguerite Baker | 2
+Lucas Baker | 2
+Eveline | 3
+Excella Gionne | Excella | 1
+Derek Simmons | Simmons | 2
+Carla Radames | 1
+Nikolai Zinoviev | Nikolai | 2
+James Marcus | Marcus | 1
+Morgan Lansdale | 1
+Alex Wesker | 1
+Ricardo Irving | Irving | 1
+Sergei Vladimir | 1
+
+## hor-0007 | easy | Name a horror video game franchise
+Resident Evil | Biohazard | 22
+Silent Hill | 16
+Five Nights at Freddy's | FNAF | 12
+Dead Space | 9
+Amnesia | 4
+Outlast | 6
+Alan Wake | 3
+Left 4 Dead | L4D | 4
+Fatal Frame | Project Zero | 3
+The Evil Within | 3
+Dead Rising | 2
+Dying Light | 2
+Until Dawn | 1
+The Dark Pictures Anthology | Dark Pictures | 1
+Alone in the Dark | 2
+Clock Tower | 1
+Siren | Forbidden Siren | 1
+Little Nightmares | 2
+Layers of Fear | 1
+Penumbra | 1
+F.E.A.R. | 1
+Condemned | 1
+Dino Crisis | 1
+Parasite Eve | 1
+The House of the Dead | 1
+Bendy | Bendy and the Ink Machine | 1
+Poppy Playtime | 1
+Dead Island | 1
+Alien | Alien: Isolation | 1
+Corpse Party | 1
+Doki Doki Literature Club | DDLC | 1
+
+## hor-0008 | medium | Name a weapon Leon can use in Resident Evil 4 (2005 or 2023)
+notes: Original 2005 game or 2023 remake, main campaign. Ada's Separate Ways and Mercenaries-only weapons don't count.
+Red9 | 12
+Punisher | 7
+Blacktail | 6
+Matilda | 6
+Handgun | SG-09 R | 5
+Riot Gun | 6
+Striker | 5
+Shotgun | W-870 | 5
+Broken Butterfly | 6
+Killer7 | 5
+Rifle | SR M1903 | 4
+Semi-Auto Rifle | 4
+Stingray | 3
+TMP | 5
+Chicago Typewriter | Chicago Sweeper; Tommy Gun | 9
+Mine Thrower | 4
+Rocket Launcher | 8
+Infinite Rocket Launcher | 1
+Knife | Combat Knife | 6
+Hand Grenade | Grenade | 3
+Flash Grenade | Flashbang | 3
+Incendiary Grenade | 2
+Handcannon | 3
+Skull Shaker | 1
+Sentinel Nine | 1
+Bolt Thrower | 2
+CQBR Assault Rifle | 1
+Primal Knife | 1
+Fighting Knife | 1
+Kitchen Knife | 1
+Boot Knife | 1
+LE 5 | 1
+P.R.L. 412 | PRL | 1
+
+## hor-0009 | hard | Name a location in the town of Silent Hill
+notes: Places within the town itself as seen in the games (buildings, landmarks, areas).
+Brookhaven Hospital | 12
+Alchemilla Hospital | 10
+Midwich Elementary School | Midwich Elementary; Midwich | 9
+Lakeview Hotel | 9
+Toluca Lake | 10
+Rosewater Park | 4
+Wood Side Apartments | 5
+Blue Creek Apartments | 4
+Heaven's Night | 3
+Silent Hill Historical Society | Historical Society | 4
+Toluca Prison | 3
+Lakeside Amusement Park | Amusement Park | 4
+Balkan Church | 2
+Jack's Inn | 1
+Neely's Bar | 2
+Pete's Bowl-O-Rama | 2
+Annie's Bar | 1
+Green Lion Antiques | 1
+Riverside Motel | 1
+Old Silent Hill | 1
+Central Silent Hill | 1
+South Vale | 1
+
+## hor-0010 | easy | Name a playable protagonist from a Resident Evil game
+Leon S. Kennedy | Leon; Leon Kennedy | 24
+Jill Valentine | Jill | 15
+Chris Redfield | Chris | 15
+Claire Redfield | Claire | 11
+Ada Wong | Ada | 6
+Ethan Winters | Ethan | 9
+Rebecca Chambers | Rebecca | 3
+Billy Coen | Billy | 2
+Carlos Oliveira | Carlos | 2
+Sherry Birkin | Sherry | 1
+Jake Muller | Jake | 1
+Sheva Alomar | Sheva | 2
+Piers Nivans | Piers | 1
+Helena Harper | Helena | 1
+Barry Burton | Barry | 1
+Moira Burton | Moira | 1
+Steve Burnside | Steve | 1
+Grace Ashcroft | Grace | 1
+Mia Winters | Mia | 1
+Rose Winters | Rose | 1
+HUNK | 1
+Ark Thompson | 1
+Bruce McGivern | 1
+Parker Luciani | 1
+
+## hor-0011 | medium | Name a killer from Dead by Daylight
+notes: Original killers by their in-game title or licensed character name, released before 2026.
+The Trapper | Evan MacMillan | 12
+The Wraith | 5
+The Hillbilly | 6
+The Nurse | Sally Smithson | 8
+Michael Myers | The Shape | 9
+The Hag | 4
+The Doctor | 4
+The Huntress | 6
+Leatherface | The Cannibal | 4
+Freddy Krueger | The Nightmare | 5
+The Pig | Amanda Young | 4
+The Clown | 4
+The Spirit | 5
+The Legion | 4
+The Plague | 3
+Ghost Face | 6
+The Demogorgon | 3
+The Oni | 2
+The Deathslinger | 2
+Pyramid Head | The Executioner | 4
+The Blight | 3
+The Twins | 1
+The Trickster | 2
+Nemesis | 2
+Pinhead | The Cenobite | 3
+The Artist | 1
+Sadako | The Onryo | 2
+The Dredge | 1
+Albert Wesker | The Mastermind; Wesker | 2
+The Knight | 1
+The Skull Merchant | 1
+Chucky | The Good Guy | 2
+The Singularity | 1
+Xenomorph | 2
+The Unknown | 1
+Vecna | 1
+Dracula | The Dark Lord | 1
+The Houndmaster | 1
+The Lich | 1
+Ghoul | Ken Kaneki | 1
+The Animatronic | Springtrap | 1
+
+## hor-0012 | easy | Name a video game about zombies
+Resident Evil | 16
+Left 4 Dead | L4D; Left 4 Dead 2 | 14
+Dead Rising | 8
+Dying Light | 9
+Plants vs. Zombies | PvZ | 7
+State of Decay | 6
+Dead Island | 7
+Days Gone | 6
+The Last of Us | 5
+Call of Duty Zombies | CoD Zombies; Black Ops Zombies | 5
+Project Zomboid | 5
+DayZ | 4
+World War Z | 3
+The Walking Dead | Telltale's The Walking Dead | 4
+The House of the Dead | 3
+Back 4 Blood | 2
+Killing Floor | 1
+Zombi | ZombiU | 1
+Dead Nation | 1
+Zombies Ate My Neighbors | 2
+Lollipop Chainsaw | 1
+The Typing of the Dead | 1
+Undead Nightmare | Red Dead Redemption: Undead Nightmare | 2
+7 Days to Die | 2
+Unturned | 1
+Into the Dead | 1
+Dead Trigger | 1
+They Are Billions | 1
+Stubbs the Zombie | 1
+Zombie Army | Zombie Army 4 | 1
+Dead Frontier | 1
+Organ Trail | 1
+
+## hor-0013 | hard | Name a ghost type in Phasmophobia
+notes: Ghost types available as of the end of 2023 (24 types). Later additions may be approved by admins.
+Spirit | 9
+Wraith | 7
+Phantom | 7
+Poltergeist | 9
+Banshee | 7
+Jinn | 4
+Mare | 4
+Revenant | 6
+Shade | 5
+Demon | 8
+Yurei | 3
+Oni | 4
+Yokai | 3
+Hantu | 3
+Goryo | 2
+Myling | 2
+Onryo | 2
+The Twins | 2
+Raiju | 2
+Obake | 2
+The Mimic | 3
+Moroi | 2
+Deogen | 2
+Thaye | 2
+
+## hor-0014 | medium | Name a game in the Silent Hill series
+notes: Released before 2026. Remakes share their original's name. P.T. counts as the playable teaser for Silent Hills.
+Silent Hill | 14
+Silent Hill 2 | SH2 | 22
+Silent Hill 3 | SH3 | 10
+Silent Hill 4: The Room | Silent Hill 4; The Room | 8
+Silent Hill: Origins | Origins | 4
+Silent Hill: Homecoming | Homecoming | 5
+Silent Hill: Shattered Memories | Shattered Memories | 4
+Silent Hill: Downpour | Downpour | 4
+Silent Hill: Book of Memories | Book of Memories | 1
+Silent Hill: Play Novel | Play Novel | 1
+Silent Hill: Orphan | Orphan | 1
+Silent Hill: The Arcade | 1
+Silent Hill: The Escape | 1
+P.T. | Silent Hills | 6
+Silent Hill: Ascension | Ascension | 1
+Silent Hill: The Short Message | The Short Message | 2
+Silent Hill f | 4
+
+## hor-0015 | medium | Name a horror game set in space or aboard a spaceship
+Dead Space | 30
+Alien: Isolation | 18
+The Callisto Protocol | 9
+Prey | Prey 2017 | 5
+System Shock | 4
+System Shock 2 | 3
+Doom 3 | 3
+Dead Space 2 | 4
+Dead Space 3 | 2
+Dead Space: Extraction | 1
+Observation | 1
+Signalis | 2
+Moons of Madness | 1
+The Persistence | 1
+Duskers | 1
+Stasis | 1
+Lethal Company | 2
+Alien: Rogue Incursion | 1
+Routine | 1
+Aliens vs. Predator | AvP | 1
+
+## hor-0016 | hard | Name a horror game first released in 2023
+notes: Full or early-access launch during calendar year 2023 (remakes count).
+Resident Evil 4 | RE4 Remake | 18
+Dead Space | Dead Space Remake | 14
+Alan Wake 2 | 14
+Lethal Company | 12
+Amnesia: The Bunker | The Bunker | 6
+Layers of Fear | 3
+Dead Island 2 | 6
+The Outlast Trials | 5
+The Texas Chain Saw Massacre | 3
+Five Nights at Freddy's: Help Wanted 2 | Help Wanted 2 | 3
+Silent Hill: Ascension | 1
+Dredge | 3
+Killer Frequency | 1
+Bramble: The Mountain King | 1
+Fatal Frame: Mask of the Lunar Eclipse | Mask of the Lunar Eclipse | 1
+Slay the Princess | 1
+Stray Souls | 1
+Switchback VR | The Dark Pictures: Switchback VR | 1
+
+## hor-0017 | easy | Name a type of enemy or creature from Resident Evil
+Zombie | Zombies | 20
+Licker | Lickers | 14
+Hunter | Hunters | 7
+Cerberus | Zombie Dog; Zombie Dogs | 9
+Tyrant | 8
+Ganado | Ganados; Los Ganados | 6
+Regenerator | Regenerators | 5
+Iron Maiden | 2
+Garrador | 2
+Novistador | 2
+Colmillos | 1
+El Gigante | 3
+Verdugo | 1
+Majini | 2
+J'avo | 2
+Molded | 3
+Lycan | Lycans | 3
+Crimson Head | Crimson Heads | 2
+Chimera | 1
+Drain Deimos | 1
+Web Spinner | Giant Spider | 1
+Neptune | Shark | 1
+Yawn | Giant Snake | 1
+Plant 42 | 1
+Ivy | Plant 43 | 1
+Moth | Giant Moth | 1
+Sweeper | 1
+Bandersnatch | 1
+Ooze | 1
+Grave Digger | 1
+Gamma | Hunter Gamma | 1
+Cultist | Los Illuminados | 1
+Moroaica | 1
+Pale Head | 1
+G-Adult | 1
+
+## hor-0018 | medium | Name a playable character from Until Dawn or The Quarry
+Sam | Samantha Giddings | 12
+Mike | Mike Munroe | 11
+Josh | Josh Washington | 10
+Ashley | 8
+Chris | Chris Hartley | 8
+Jessica | Jessica Riley; Jess | 7
+Emily | Emily Davis | 7
+Matt | 6
+Laura | Laura Kearney | 4
+Max | Max Brinly | 3
+Abigail | 3
+Nick | Nick Furcillo | 2
+Kaitlyn | 3
+Jacob | 2
+Emma | 2
+Dylan | 3
+Ryan | 2
+
+## hor-0019 | medium | Name a horror game with the word "Dead" in its title
+Dead Space | 22
+Left 4 Dead | 16
+Dead by Daylight | 14
+Dead Rising | 10
+Dead Island | 9
+The House of the Dead | 4
+The Typing of the Dead | 1
+Dead Nation | 1
+Dead Trigger | 1
+Dead Effect | 1
+Resident Evil Dead Aim | Dead Aim | 1
+Evil Dead: The Game | Evil Dead | 2
+The Walking Dead | 5
+Dead Frontier | 1
+Dead Space 2 | 2
+Dead Island 2 | 2
+Dead Rising 2 | 1
+Dead Space 3 | 1
+Left 4 Dead 2 | 4
+Dead Rising 3 | 1
+Dead Island: Riptide | Riptide | 1
+
+## hor-0020 | hard | Name a character from Alan Wake or Alan Wake 2
+Alan Wake | Alan | 20
+Alice Wake | Alice | 10
+Barry Wheeler | Barry | 10
+Saga Anderson | Saga | 10
+Alex Casey | Casey | 6
+Thomas Zane | Zane | 6
+Barbara Jagger | 5
+Mr. Scratch | Scratch | 6
+Sarah Breaker | Sheriff Breaker | 4
+Robert Nightingale | Nightingale | 3
+Emil Hartman | Dr. Hartman; Hartman | 4
+Cynthia Weaver | Lady of the Light | 3
+Rose Marigold | Rose | 3
+Pat Maine | 1
+Odin Anderson | Odin | 2
+Tor Anderson | Tor | 2
+Ahti | 2
+Mr. Door | Warlin Door | 2
+Tim Breaker | 1
+Ilmo Koskela | 1
+Jaakko Koskela | 1
+Kiran Estevez | 1
+Carl Stucky | Stucky | 1
+
+## hor-0021 | easy | Name a horror game built around online co-op or multiplayer
+Phasmophobia | 16
+Dead by Daylight | DBD | 15
+Lethal Company | 12
+Left 4 Dead | L4D | 12
+Back 4 Blood | 3
+The Outlast Trials | 4
+Content Warning | 3
+World War Z | 2
+Killing Floor | Killing Floor 2 | 2
+Friday the 13th: The Game | Friday the 13th | 3
+The Texas Chain Saw Massacre | 2
+Evil Dead: The Game | 1
+GTFO | 2
+Devour | 2
+The Forest | 3
+Sons of the Forest | 3
+Pacify | 1
+Labyrinthine | 1
+Hunt: Showdown | 2
+Deceit | 1
+Identity V | 1
+SCP: Secret Laboratory | 1
+Aliens: Fireteam Elite | 1
+R.E.P.O. | 3
+Resident Evil Resistance | 1
+Resident Evil Outbreak | 1
+Dark Deception: Monsters and Mortals | 1
+Escape the Backrooms | 1
+Ghost Watchers | 1
+Demonologist | 1
+
+## hor-0022 | hard | Name a character from Outlast, Whistleblower or Outlast 2
+Miles Upshur | Miles | 16
+Chris Walker | Walker | 14
+Waylon Park | Waylon | 10
+Eddie Gluskin | The Groom; Gluskin | 12
+Richard Trager | Doctor Trager; Trager | 10
+Father Martin | Martin Archimbaud | 8
+Rudolf Wernicke | Wernicke | 4
+Frank Manera | 2
+Billy Hope | 2
+The Walrider | 5
+Jeremy Blaire | Blaire | 3
+The Twins | 3
+Blake Langermann | Blake | 8
+Lynn Langermann | Lynn | 4
+Sullivan Knoth | Knoth | 5
+Marta | 4
+Val | 2
+Jessica Gray | 2
+Father Loutermilch | Loutermilch | 2
+
+## hor-0023 | medium | Name a game in the Five Nights at Freddy's series
+notes: Official Scott Cawthon / Steel Wool titles released before 2026 (spin-offs included, fan games excluded).
+Five Nights at Freddy's | FNAF; FNAF 1 | 18
+Five Nights at Freddy's 2 | FNAF 2 | 14
+Five Nights at Freddy's 3 | FNAF 3 | 10
+Five Nights at Freddy's 4 | FNAF 4 | 9
+Five Nights at Freddy's: Sister Location | Sister Location | 9
+Freddy Fazbear's Pizzeria Simulator | Pizzeria Simulator; FFPS; FNAF 6 | 6
+Ultimate Custom Night | UCN | 5
+Five Nights at Freddy's: Help Wanted | Help Wanted; FNAF VR | 5
+Five Nights at Freddy's: Security Breach | Security Breach | 10
+Security Breach: Ruin | Ruin | 2
+Five Nights at Freddy's: Help Wanted 2 | Help Wanted 2 | 2
+Five Nights at Freddy's: Into the Pit | Into the Pit | 2
+Five Nights at Freddy's: Secret of the Mimic | Secret of the Mimic | 2
+Five Nights at Freddy's: Special Delivery | Special Delivery; FNAF AR | 2
+FNaF World | 3
+Freddy in Space 2 | 1
+Freddy in Space 3: Chica in Space | Chica in Space | 1
+Security Breach: Fury's Rage | Fury's Rage | 1
+
+## hor-0024 | medium | Name an enemy that stalks or chases you through a horror game
+notes: Persistent pursuers that hunt the player across an area rather than ordinary enemies.
+Nemesis | 16
+Mr. X | 15
+Pyramid Head | 10
+Xenomorph | The Alien | 12
+Jack Baker | 5
+Lady Dimitrescu | 7
+Chris Walker | 4
+Granny | 4
+Huggy Wuggy | 3
+Slender Man | 6
+Scissorman | Bobby Barrows | 3
+Ruvik | 2
+Marguerite Baker | 2
+Laura | 1
+The Gatherers | Gatherer | 1
+The Beast | 1
+Debilitas | 1
+Baldi | 2
+The Hunter | Ubermorph | 2
+Eddie Gluskin | 1
+Father Loutermilch | 1
+Lisa | 1
+Springtrap | 2
+Vanny | 1
+The Neighbor | Mr. Peterson | 2
+
+## hor-0025 | easy | Name a horror game first released between 2010 and 2019
+notes: Original release year 2010–2019 inclusive (remakes count by their own release year).
+Five Nights at Freddy's | FNAF | 12
+Outlast | 10
+Alien: Isolation | 8
+Amnesia: The Dark Descent | Amnesia | 9
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 9
+Until Dawn | 7
+P.T. | 5
+Dead Space 2 | 6
+Dead Space 3 | 2
+Alan Wake | 6
+The Evil Within | 5
+The Evil Within 2 | 2
+Outlast 2 | 4
+SOMA | 4
+Layers of Fear | 3
+Little Nightmares | 4
+Dead by Daylight | 6
+Slender: The Eight Pages | Slender | 4
+Resident Evil 2 | RE2 Remake | 6
+Resident Evil 6 | RE6 | 2
+Resident Evil: Revelations | 1
+Resident Evil: Revelations 2 | 1
+Silent Hill: Downpour | Downpour | 1
+Amnesia: A Machine for Pigs | A Machine for Pigs | 1
+Dying Light | 4
+Dead Rising 2 | 1
+Doki Doki Literature Club | DDLC | 3
+Bendy and the Ink Machine | Bendy | 3
+Hello Neighbor | 2
+Granny | 2
+Baldi's Basics | 2
+Observer | 1
+Darkwood | 1
+The Forest | 2
+Friday the 13th: The Game | 1
+Man of Medan | 1
+Daylight | 1
+Lone Survivor | 1
+Detention | 1
+Inside | 1
+
+## hor-0026 | hard | Name a boss fought in a mainline Resident Evil game
+notes: Boss encounters from numbered games, Code Veronica, Zero, Village and their remakes.
+Nemesis | 12
+Mr. X | Tyrant T-103 | 8
+William Birkin | Birkin; G-Birkin | 8
+Tyrant | T-002 | 6
+Yawn | 3
+Plant 42 | 3
+Neptune | 2
+Black Tiger | 1
+Del Lago | 5
+El Gigante | 4
+Bitores Mendez | Mendez; Chief Mendez | 4
+Ramon Salazar | Salazar | 4
+Verdugo | 3
+Jack Krauser | Krauser | 5
+Osmund Saddler | Saddler | 5
+U-3 | It | 2
+Albert Wesker | Wesker | 7
+Uroboros | 2
+Irving | Ricardo Irving | 1
+Excella Gionne | Excella | 1
+Alexia Ashford | Alexia | 3
+Nosferatu | 2
+Queen Leech | 2
+Proto Tyrant | 1
+Ustanak | 1
+Derek Simmons | Simmons | 2
+Haos | 1
+Jack Baker | 5
+Marguerite Baker | 3
+Lucas Baker | 1
+Eveline | 2
+Lady Dimitrescu | Alcina Dimitrescu | 6
+Donna Beneviento | Angie | 2
+Salvatore Moreau | Moreau | 2
+Karl Heisenberg | Heisenberg | 3
+Mother Miranda | Miranda | 3
+Urias | 1
+Sturm | 1
+Grave Digger | 1
+
+## hor-0027 | easy | Name the main protagonist of any horror game
+Leon S. Kennedy | Leon; Leon Kennedy | 14
+Isaac Clarke | Isaac | 12
+Jill Valentine | Jill | 8
+James Sunderland | James | 8
+Chris Redfield | 5
+Harry Mason | 5
+Ethan Winters | Ethan | 7
+Alan Wake | 6
+Miles Upshur | 4
+Heather Mason | Heather | 3
+Henry Townshend | 2
+Amanda Ripley | 4
+Sebastian Castellanos | Sebastian | 3
+Mike Schmidt | 3
+Daniel | 1
+Simon Jarrett | 1
+Waylon Park | 1
+Blake Langermann | 2
+Jacob Lee | 1
+Frank West | 2
+Kyle Crane | 2
+Miku Hinasaki | 1
+Mio Amakura | 1
+Six | 2
+Mono | 1
+Murphy Pendleton | 1
+Alex Shepherd | 1
+Travis Grady | 1
+Jennifer Simpson | 1
+Fiona Belli | 1
+Aya Brea | 2
+Regina | 1
+Edward Carnby | 1
+Saga Anderson | 1
+Hinako Shimizu | 1
+Grace Ashcroft | 1
+Claire Redfield | 3
+Gregory | 1
+Elster | 1
+
+## hor-0028 | medium | Name a character from the Dead Space series
+Isaac Clarke | Isaac | 30
+Nicole Brennan | Nicole | 12
+Ellie Langford | Ellie | 8
+Kendra Daniels | Kendra | 6
+Zach Hammond | Hammond | 5
+Challus Mercer | Dr. Mercer; Mercer | 5
+Terrence Kyne | Dr. Kyne; Kyne | 3
+Nolan Stross | Stross | 4
+Hans Tiedemann | Tiedemann | 3
+Daina Le Guin | Daina | 2
+Franco Delille | Franco | 1
+John Carver | Carver | 3
+Robert Norton | Norton | 1
+Jacob Danik | Danik | 2
+Earl Serrano | Serrano | 1
+Michael Altman | Altman | 3
+Nathan McNeill | 1
+Gabe Weller | 1
+Lexine Murdoch | 1
+
+## hor-0029 | hard | Name a location from any Resident Evil game
+Raccoon City | 22
+Spencer Mansion | Arklay Mansion | 14
+Raccoon City Police Department | RPD; Police Station | 12
+Arklay Mountains | 4
+Rockfort Island | 4
+Antarctic Base | Antarctica | 2
+St. Michael Clock Tower | Clock Tower | 2
+Spencer Memorial Hospital | Raccoon Hospital | 1
+Baker Estate | Baker House; Baker Mansion | 6
+Dulvey | 2
+Castle Dimitrescu | 7
+House Beneviento | 3
+Salazar Castle | 2
+Kijuju | 2
+Tall Oaks | 1
+Lanshiang | 1
+Edonia | 1
+Queen Zenobia | 1
+Ecliptic Express | 1
+NEST | 1
+Raccoon City Sewers | Sewers | 1
+Umbrella Training Facility | 1
+Heisenberg's Factory | Factory | 2
+Moreau's Reservoir | Reservoir | 1
+The Village | 4
+Raccoon Park | 1
+Terragrigia | 1
+
+## hor-0030 | medium | Name a horror movie villain who appears as a character in a video game
+Freddy Krueger | 18
+Jason Voorhees | Jason | 18
+Michael Myers | 14
+Leatherface | 12
+Pinhead | 6
+Chucky | 6
+Ghostface | 6
+Xenomorph | 6
+Predator | 3
+Sadako | Samara | 2
+Jigsaw | Billy the Puppet | 3
+Amanda Young | 1
+Dracula | 3
+Frankenstein's Monster | 1
+The Thing | 2
+Deadites | Kandarian Demon | 2
+Hitchhiker | 1
+
+## hor-0031 | easy | Name an item or key you can pick up in a Resident Evil game
+Green Herb | 18
+Red Herb | 10
+Blue Herb | 6
+Yellow Herb | 2
+Mixed Herb | Mixed Herbs | 3
+First Aid Spray | 12
+Ink Ribbon | Ink Ribbons | 10
+Gunpowder | 4
+Handgun Ammo | Handgun Bullets | 4
+Shotgun Shells | 2
+Spade Key | 3
+Heart Key | 2
+Diamond Key | 2
+Club Key | 2
+Sword Key | 1
+Lockpick | 2
+Hip Pouch | 1
+Attache Case | 1
+Chem Fluid | 1
+Fuse | 2
+Crank | Square Crank | 1
+Lighter | 1
+Bolt Cutters | 1
+Knife | Combat Knife | 3
+Hand Grenade | Grenade | 2
+Emblem | 1
+Spinel | 1
+Lion Medallion | 1
+Unicorn Medallion | 1
+Maiden Medallion | 1
+Detonator | 1
+Battery | 1
+
+## hor-0032 | medium | Name a character from Silent Hill 1, 2, 3 or 4
+notes: Human characters only (not monsters such as Pyramid Head).
+Harry Mason | Harry | 12
+James Sunderland | James | 16
+Mary Shepherd-Sunderland | Mary; Mary Sunderland | 8
+Maria | 8
+Heather Mason | Heather | 9
+Cheryl Mason | Cheryl | 5
+Alessa Gillespie | Alessa | 7
+Dahlia Gillespie | Dahlia | 4
+Cybil Bennett | Cybil | 4
+Lisa Garland | 3
+Michael Kaufmann | Kaufmann | 2
+Angela Orosco | Angela | 6
+Eddie Dombrowski | Eddie | 5
+Laura | 4
+Douglas Cartland | Douglas | 2
+Vincent Smith | Vincent | 2
+Claudia Wolf | Claudia | 3
+Leonard Wolf | 1
+Henry Townshend | Henry | 4
+Eileen Galvin | Eileen | 3
+Walter Sullivan | Walter | 4
+Frank Sunderland | 1
+Richard Braintree | 1
+Andrew DeSalvo | 1
+Joseph Schreiber | 1
+Cynthia Velasquez | Cynthia | 1
+Jasper Gein | 1
+
+## hor-0033 | easy | Name an indie horror game
+notes: Games from small independent studios or solo developers.
+Five Nights at Freddy's | FNAF | 18
+Amnesia: The Dark Descent | Amnesia | 9
+Outlast | 9
+Phasmophobia | 10
+Lethal Company | 9
+Slender: The Eight Pages | Slender | 5
+SOMA | 3
+Poppy Playtime | 6
+Bendy and the Ink Machine | Bendy | 4
+Doki Doki Literature Club | DDLC | 5
+Iron Lung | 2
+Signalis | 2
+Darkwood | 2
+Inscryption | 3
+Mouthwashing | 2
+Fears to Fathom | 1
+Devour | 1
+Content Warning | 2
+Choo-Choo Charles | 2
+Baldi's Basics | 2
+Cry of Fear | 1
+Imscared | 1
+Dredge | 1
+World of Horror | 1
+Faith | FAITH: The Unholy Trinity | 1
+Lone Survivor | 1
+Penumbra | 1
+Ib | 1
+Yume Nikki | 1
+Corpse Party | 1
+Mad Father | 1
+Detention | 1
+Layers of Fear | 1
+Visage | 1
+Home Safety Hotline | 1
+Buckshot Roulette | 1
+The Mortuary Assistant | 1
+Pacify | 1
+
+## hor-0034 | medium | Name a horror game based on a horror film franchise
+Alien: Isolation | 22
+Friday the 13th: The Game | Friday the 13th | 16
+The Texas Chain Saw Massacre | 10
+Evil Dead: The Game | Evil Dead | 9
+Saw | Saw: The Video Game | 5
+Saw II: Flesh & Blood | Saw II | 1
+The Thing | 4
+Aliens: Colonial Marines | Colonial Marines | 4
+Aliens vs. Predator | AvP | 3
+Blair Witch | 4
+A Nightmare on Elm Street | 3
+Halloween | 2
+Evil Dead: Regeneration | 1
+Evil Dead: Hail to the King | 1
+Alien: Rogue Incursion | 2
+Aliens: Fireteam Elite | 1
+Killer Klowns from Outer Space: The Game | Killer Klowns | 2
+The Exorcist: Legion VR | 1
+Alien 3 | 1
+
+## hor-0035 | hard | Name a survivor from Dead by Daylight
+notes: Playable survivors, original or licensed, released before 2026.
+Dwight Fairfield | Dwight | 14
+Meg Thomas | Meg | 10
+Claudette Morel | Claudette | 12
+Jake Park | Jake | 7
+Nea Karlsson | Nea | 6
+Laurie Strode | Laurie | 5
+Ace Visconti | Ace | 4
+Bill Overbeck | Bill | 3
+Feng Min | Feng | 6
+David King | 4
+Quentin Smith | Quentin | 2
+David Tapp | Detective Tapp | 2
+Kate Denson | Kate | 3
+Adam Francis | 1
+Jeff Johansen | Jeff | 2
+Jane Romero | Jane | 2
+Ash Williams | 4
+Nancy Wheeler | Nancy | 3
+Steve Harrington | Steve | 3
+Yui Kimura | Yui | 1
+Zarina Kassir | Zarina | 2
+Cheryl Mason | Cheryl | 2
+Felix Richter | Felix | 1
+Elodie Rakoto | Elodie | 1
+Yun-Jin Lee | Yun-Jin | 1
+Jill Valentine | Jill | 3
+Leon S. Kennedy | Leon | 3
+Mikaela Reid | Mikaela | 1
+Jonah Vasquez | Jonah | 1
+Yoichi Asakawa | Yoichi | 1
+Haddie Kaur | Haddie | 1
+Ada Wong | Ada | 2
+Rebecca Chambers | Rebecca | 1
+Vittorio Toscano | Vittorio | 1
+Thalita Lyra | Thalita | 1
+Renato Lyra | Renato | 1
+Gabriel Soma | Gabriel | 1
+Nicolas Cage | 3
+Ellen Ripley | Ripley | 2
+Alan Wake | 2
+Sable Ward | Sable | 1
+Lara Croft | 2
+Trevor Belmont | 1
+
+## hor-0036 | medium | Name a horror game released on the PlayStation 2
+notes: Horror games with a PS2 release (ports count).
+Silent Hill 2 | 20
+Silent Hill 3 | 12
+Silent Hill 4: The Room | Silent Hill 4 | 8
+Fatal Frame | Project Zero | 6
+Fatal Frame II: Crimson Butterfly | Fatal Frame 2; Crimson Butterfly | 5
+Fatal Frame III: The Tormented | Fatal Frame 3 | 2
+Siren | Forbidden Siren | 4
+Siren 2 | Forbidden Siren 2 | 1
+Resident Evil 4 | RE4 | 10
+Resident Evil Code: Veronica X | Code Veronica | 4
+Resident Evil Outbreak | Outbreak | 4
+Resident Evil Outbreak File #2 | 1
+Resident Evil Survivor 2 Code: Veronica | 1
+Resident Evil Dead Aim | Dead Aim | 1
+Clock Tower 3 | 2
+Haunting Ground | 3
+Rule of Rose | 2
+Obscure | 2
+Obscure II | 1
+Kuon | 1
+Silent Hill: Origins | 1
+Silent Hill: Shattered Memories | 1
+Manhunt | 2
+Echo Night: Beyond | 1
+Galerians: Ash | 1
+Extermination | 1
+Michigan: Report from Hell | 1
+Cold Fear | 1
+Alone in the Dark: The New Nightmare | 1
+
+## hor-0037 | easy | Name a horror game with a female lead character
+Alien: Isolation | 14
+Resident Evil 3 | RE3 | 12
+Silent Hill 3 | 9
+Clock Tower | 3
+Fatal Frame | Project Zero | 5
+Haunting Ground | 3
+Parasite Eve | 4
+Dino Crisis | 3
+Little Nightmares | 6
+Hellblade: Senua's Sacrifice | Hellblade | 4
+Rule of Rose | 1
+Silent Hill f | 3
+Signalis | 2
+Resident Evil Code: Veronica | Code Veronica | 3
+Resident Evil Requiem | 2
+Amnesia: Rebirth | 2
+Remothered | 1
+Detention | 1
+Ib | 1
+Yume Nikki | 1
+Fear Effect | 1
+Resident Evil Revelations 2 | 1
+Alice: Madness Returns | 2
+Fatal Frame II: Crimson Butterfly | Crimson Butterfly | 1
+Silent Hill: The Short Message | 1
+
+## hor-0038 | medium | Name a studio best known for making horror games
+Capcom | 18
+Konami | Team Silent | 10
+Frictional Games | Frictional | 8
+Red Barrels | 6
+Remedy Entertainment | Remedy | 7
+Bloober Team | Bloober | 6
+Supermassive Games | Supermassive | 7
+Tango Gameworks | Tango | 4
+Kinetic Games | 3
+Behaviour Interactive | Behaviour | 4
+Visceral Games | Visceral; EA Redwood Shores | 4
+Tarsier Studios | Tarsier | 2
+Striking Distance Studios | Striking Distance | 2
+Monolith Productions | Monolith | 2
+Steel Wool Studios | Steel Wool | 2
+Scott Cawthon | 4
+Mob Entertainment | Mob Games | 2
+Koei Tecmo | Tecmo | 2
+Turtle Rock Studios | Turtle Rock | 2
+Techland | 2
+Puppet Combo | 1
+Red Candle Games | 1
+Ice-Pick Lodge | 1
+Zeekerss | 1
+Joey Drew Studios | 1
+Rose-Engine | 1
+The Chinese Room | 1
+Ebb Software | 1
+
+## hor-0039 | hard | Name a monster from Lethal Company
+notes: Creatures in the game as of the end of 2024.
+Bracken | Flowerman | 12
+Coil-Head | 11
+Thumper | 6
+Hoarding Bug | Loot Bug | 9
+Snare Flea | 6
+Bunker Spider | 6
+Hygrodere | Slime; Blob | 4
+Jester | 9
+Nutcracker | 5
+Forest Keeper | Giant | 6
+Earth Leviathan | Sandworm; Worm | 5
+Eyeless Dog | Eyeless Dogs | 6
+Baboon Hawk | 4
+Spore Lizard | 2
+Ghost Girl | Little Girl | 5
+Masked | Mimic | 4
+Butler | 3
+Old Bird | 3
+Manticoil | 1
+Roaming Locust | Locusts | 1
+Circuit Bees | Bees | 2
+Barber | 2
+Kidnapper Fox | 1
+Tulip Snake | 1
+Maneater | 2
+
+## hor-0040 | medium | Name a horror game that has been remade or remastered
+notes: The original game, where a remake, reimagining or remaster released before 2026 (simple ports don't count).
+Resident Evil 2 | RE2 Remake | 22
+Resident Evil 4 | RE4 Remake | 18
+Resident Evil | REmake; RE1 Remake | 10
+Resident Evil 3 | RE3 Remake | 10
+Dead Space | Dead Space Remake | 14
+Silent Hill 2 | Silent Hill 2 Remake | 14
+System Shock | 3
+Until Dawn | 2
+Alone in the Dark | 2
+Fatal Frame II: Crimson Butterfly | Deep Crimson Butterfly; Fatal Frame 2 | 1
+Silent Hill | 4
+Layers of Fear | 1
+Dead Rising | Dead Rising Deluxe Remaster | 2
+The House of the Dead | House of the Dead Remake | 2
+Corpse Party | 1
+Ib | 1
+Resident Evil 0 | RE0 | 2
+Alan Wake | Alan Wake Remastered | 3
+Fatal Frame: Maiden of Black Water | Maiden of Black Water | 1
+Fatal Frame: Mask of the Lunar Eclipse | Mask of the Lunar Eclipse | 1
+Silent Hill 3 | 1
+Doki Doki Literature Club | DDLC; DDLC Plus | 1
+Clock Tower | Clock Tower Rewind | 1
+Night Trap | 1
+
+## hor-0041 | easy | Name an evil toy, puppet or mascot character from a horror game
+Huggy Wuggy | 18
+Freddy Fazbear | Freddy | 14
+Bendy | Ink Demon | 10
+Springtrap | 6
+Foxy | 5
+Mommy Long Legs | 6
+Kissy Missy | 3
+CatNap | 5
+The Puppet | Marionette | 3
+Mangle | 2
+Bonnie | 3
+Chica | 2
+Angie | 2
+Banban | 3
+Jumbo Josh | 1
+Opila Bird | 1
+Boxy Boo | 1
+Bunzo Bunny | 1
+PJ Pug-a-Pillar | 1
+DogDay | 2
+Boris the Wolf | Boris | 1
+Alice Angel | 1
+Glamrock Freddy | 2
+Circus Baby | 2
+Ennard | 1
+Chucky | 2
+Miss Delight | 1
+Mr. Hopp | 1
+Billy the Puppet | Billy | 1
+Doey the Doughman | Doey | 1
+
+## hor-0042 | medium | Name a character from Resident Evil 2 or Resident Evil 3
+notes: Original games or their remakes.
+Leon S. Kennedy | Leon | 18
+Claire Redfield | Claire | 14
+Ada Wong | Ada | 10
+Jill Valentine | Jill | 12
+Carlos Oliveira | Carlos | 6
+Nemesis | 8
+Mr. X | 7
+Sherry Birkin | Sherry | 5
+William Birkin | 5
+Annette Birkin | Annette | 3
+Brian Irons | Chief Irons | 3
+Marvin Branagh | Marvin | 3
+Ben Bertolucci | Ben | 1
+Robert Kendo | Kendo | 2
+Emma Kendo | 1
+HUNK | 2
+Tofu | 1
+Nikolai Zinoviev | Nikolai; Nicholai | 3
+Mikhail Victor | Mikhail | 2
+Tyrell Patrick | Tyrell | 1
+Brad Vickers | Brad | 2
+Dario Rosso | 1
+Murphy Seeker | 1
+Katherine Warren | 1
+Elliot Edward | 1
+
+## hor-0043 | hard | Name a character or enemy from the Little Nightmares series
+Six | 22
+Mono | 16
+The Janitor | 10
+The Twin Chefs | Chefs | 9
+The Lady | 9
+The Teacher | 7
+The Doctor | 5
+The Hunter | 5
+The Thin Man | 7
+Nomes | Nome | 4
+The Guests | 3
+The Viewers | 2
+The Runaway Kid | 2
+Granny | 1
+Low | 2
+Alone | 2
+Leeches | 1
+The Bullies | 1
+
+## hor-0044 | easy | Name a weapon or item from Left 4 Dead 2
+Pipe Bomb | 9
+Molotov | Molotov Cocktail | 8
+Bile Jar | Boomer Bile | 6
+First Aid Kit | Medkit | 9
+Pain Pills | Pills | 7
+Adrenaline | Adrenaline Shot | 5
+Defibrillator | Defib | 6
+Chainsaw | 7
+Frying Pan | 6
+Katana | 5
+Machete | 3
+Fire Axe | Axe | 3
+Crowbar | 3
+Cricket Bat | 2
+Baseball Bat | 2
+Electric Guitar | Guitar | 2
+Nightstick | Tonfa | 1
+Golf Club | 1
+Pistol | Pistols | 3
+Magnum | Desert Eagle | 3
+Pump Shotgun | 2
+Chrome Shotgun | 1
+Auto Shotgun | Tactical Shotgun | 2
+Combat Shotgun | SPAS-12 | 1
+SMG | Uzi | 3
+Silenced SMG | 1
+Assault Rifle | M16 | 3
+AK-47 | AK | 3
+Combat Rifle | SCAR; Desert Rifle | 1
+Hunting Rifle | 2
+Sniper Rifle | Military Sniper | 1
+Grenade Launcher | 3
+M60 | 3
+Gas Can | 2
+Propane Tank | 1
+Oxygen Tank | 1
+Fireworks | 1
+Incendiary Ammo | 1
+Explosive Ammo | 1
+Laser Sight | 1
+Gnome Chompski | Gnome | 2
+Pitchfork | 1
+Shovel | 1
+Cola | 1
+
+## hor-0045 | medium | Name a horror game that you can play in virtual reality
+notes: Official VR releases or official VR modes, released before 2026.
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 18
+Phasmophobia | 14
+Five Nights at Freddy's: Help Wanted | Help Wanted; FNAF VR | 14
+Resident Evil 4 | RE4 VR | 7
+Resident Evil Village | Village VR | 5
+Until Dawn: Rush of Blood | Rush of Blood | 5
+The Walking Dead: Saints & Sinners | Saints and Sinners | 5
+Arizona Sunshine | 4
+Five Nights at Freddy's: Help Wanted 2 | Help Wanted 2 | 3
+Alien: Rogue Incursion | 3
+The Dark Pictures: Switchback VR | Switchback VR; Switchback | 2
+The Inpatient | 2
+Arizona Sunshine 2 | 1
+Blair Witch | 1
+Dreadhalls | 1
+Wraith: The Oblivion – Afterlife | 1
+Layers of Fear | 1
+Propagation VR | Propagation | 1
+The Exorcist: Legion VR | 1
+Paranormal Activity: The Lost Soul | 1
+Affected: The Manor | 1
+Kitchen | 1
+Lies Beneath | 1
+
+## hor-0046 | medium | Name a character from Resident Evil 7 or Resident Evil Village
+notes: Base games and their DLC.
+Ethan Winters | Ethan | 18
+Mia Winters | Mia | 9
+Jack Baker | Jack | 10
+Marguerite Baker | Marguerite | 8
+Lucas Baker | Lucas | 6
+Zoe Baker | Zoe | 4
+Eveline | 7
+Joe Baker | Joe | 2
+Clancy Jarvis | Clancy | 1
+Chris Redfield | Chris | 6
+Lady Dimitrescu | Alcina Dimitrescu | 15
+Bela Dimitrescu | Bela | 2
+Cassandra Dimitrescu | Cassandra | 2
+Daniela Dimitrescu | Daniela | 2
+Karl Heisenberg | Heisenberg | 7
+Salvatore Moreau | Moreau | 4
+Donna Beneviento | Donna | 3
+Angie | 3
+Mother Miranda | Miranda | 6
+The Duke | 5
+Rose Winters | Rose | 4
+Elena | 1
+Canino | 1
+Lobo | 1
+
+## hor-0047 | hard | Name a human character from the Five Nights at Freddy's games
+William Afton | Purple Guy; Afton | 22
+Michael Afton | 10
+Mike Schmidt | 12
+Phone Guy | 10
+Jeremy Fitzgerald | Jeremy | 5
+Fritz Smith | Fritz | 3
+Henry Emily | Henry | 5
+Charlie Emily | Charlie | 4
+Elizabeth Afton | 4
+Crying Child | Evan Afton | 6
+Vanessa | 6
+Gregory | 8
+Cassie | 3
+Vanny | 4
+Oswald | 2
+Phone Dude | 2
+Tape Girl | 2
+
+## hor-0048 | medium | Name a toy or monster from Poppy Playtime
+notes: Characters from chapters 1–4.
+Huggy Wuggy | Huggy | 24
+Mommy Long Legs | 14
+Kissy Missy | 9
+Poppy | 7
+CatNap | 10
+DogDay | 7
+Bobby BearHug | 2
+Bubba Bubbaphant | 2
+Crafty Corn | 1
+Hoppy Hopscotch | 1
+KickinChicken | 1
+PickyPiggy | 1
+Bunzo Bunny | 3
+PJ Pug-a-Pillar | 2
+Boxy Boo | 2
+Miss Delight | 4
+The Prototype | Experiment 1006 | 5
+Doey the Doughman | Doey | 3
+Yarnaby | 2
+Mini Huggies | 1
+Smiling Critters | 2
+Pianosaurus | 1
+
+## hor-0049 | easy | Name a horror game set mostly in a mansion, manor or castle
+Resident Evil | Spencer Mansion | 20
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 12
+Resident Evil Village | Village; RE8 | 10
+Amnesia: The Dark Descent | Amnesia | 9
+Luigi's Mansion | 10
+Clock Tower | 3
+Haunting Ground | 3
+Fatal Frame | Project Zero | 3
+Alone in the Dark | 4
+Layers of Fear | 3
+Sweet Home | 1
+Remothered: Tormented Fathers | Remothered | 1
+Visage | 2
+P.T. | 3
+Until Dawn | 4
+Song of Horror | 1
+The 7th Guest | 2
+Phantasmagoria | 1
+Clock Tower 3 | 1
+Mad Father | 1
+
+## hor-0050 | medium | Name a horror game first released in the 1990s
+notes: Original release 1990–1999.
+Resident Evil | Biohazard | 22
+Resident Evil 2 | RE2 | 14
+Resident Evil 3: Nemesis | Resident Evil 3; RE3 | 9
+Silent Hill | 14
+Alone in the Dark | 5
+Alone in the Dark 2 | 1
+Alone in the Dark 3 | 1
+Clock Tower | 4
+Clock Tower II: The Struggle Within | 1
+Dino Crisis | 5
+Parasite Eve | 5
+Parasite Eve II | 2
+System Shock 2 | 3
+The 7th Guest | 2
+The 11th Hour | 1
+Phantasmagoria | 2
+Night Trap | 2
+Sanitarium | 1
+I Have No Mouth, and I Must Scream | 1
+D | 1
+Splatterhouse 2 | 1
+Splatterhouse 3 | 1
+The House of the Dead | 3
+Nocturne | 1
+Galerians | 1
+Koudelka | 1
+Echo Night | 1
+Blood | 1
+Harvester | 1
+Carrier | 1
+Deep Fear | 1
+Corpse Party | 1
+
+## hor-0051 | medium | Name a fictional town or city from a horror game
+Silent Hill | 28
+Raccoon City | 24
+Bright Falls | 10
+Willamette | 3
+Fortune City | 3
+Shepherd's Glen | 2
+Greenvale | 2
+Krimson City | 2
+Union | 2
+Little Hope | 2
+Temple Gate | 1
+Tall Oaks | 1
+Harran | 4
+Watery | 1
+Innsmouth | 2
+Oakmont | 1
+Yharnam | 4
+Dulvey | 1
+Hanuda | 1
+Minakami Village | All God's Village | 1
+Rapture | 3
+Kijuju | 1
+
+## hor-0052 | easy | Name a character from Resident Evil 4 (2005 or 2023)
+Leon S. Kennedy | Leon | 24
+Ashley Graham | Ashley | 18
+Ada Wong | Ada | 12
+Luis Sera | Luis | 7
+The Merchant | 10
+Ramon Salazar | Salazar | 6
+Bitores Mendez | Mendez | 4
+Osmund Saddler | Saddler | 6
+Jack Krauser | Krauser | 5
+Ingrid Hunnigan | Hunnigan | 3
+Albert Wesker | Wesker | 3
+Verdugo | 2
+Dr. Salvador | Chainsaw Ganado | 3
+Bella Sisters | 1
+El Gigante | 2
+Del Lago | 2
+Mike | 1
+HUNK | 1
+Ganado | Ganados | 1
+U-3 | 1
+Garrador | 1
+
+## hor-0053 | hard | Name a character from The Evil Within or The Evil Within 2
+Sebastian Castellanos | Sebastian | 22
+Ruvik | Ruben Victoriano | 14
+Joseph Oda | Joseph | 8
+Juli Kidman | Kidman | 8
+Laura | Laura Victoriano | 7
+Leslie Withers | Leslie | 6
+The Keeper | Boxman | 6
+Lily Castellanos | Lily | 5
+Myra Hanson | Myra | 4
+Stefano Valentini | Stefano | 5
+Father Theodore | Theodore Wallace; Theodore | 4
+Marcelo Jimenez | Jimenez | 2
+Oscar Connelly | Connelly | 1
+Esmeralda Torres | Torres | 1
+Yukiko Hoffman | Hoffman | 1
+Liam O'Neal | O'Neal | 1
+Obscura | 2
+Guardian | 1
+Anima | 1
+Harbinger | 1
+Amalgam | 1
+Sadist | 2
+
+## hor-0054 | medium | Name a horror game or experience on Roblox
+Doors | 22
+Piggy | 14
+The Mimic | 8
+Apeirophobia | 5
+Rainbow Friends | 9
+Pressure | 5
+3008 | SCP-3008 | 4
+Flee the Facility | 4
+Survive the Killer | 4
+The Rake | 2
+Guesty | 2
+Camping | 2
+Bear | Bear Alpha | 2
+Dead Silence | 1
+Nico's Nextbots | 3
+Evade | 3
+Break In | 3
+Dandy's World | 4
+Forsaken | 3
+Specter | 2
+Spider | 1
+Midnight Horrors | 1
+The Intruder | 1
+
+## hor-0055 | easy | Name a horror game available on Nintendo Switch
+notes: Official Switch releases (ports count) before 2026.
+Luigi's Mansion 3 | 14
+Five Nights at Freddy's | FNAF | 12
+Resident Evil 4 | RE4 | 6
+Resident Evil 5 | 2
+Resident Evil 6 | 2
+Resident Evil | 4
+Resident Evil 0 | 2
+Resident Evil Revelations | 2
+Resident Evil Revelations 2 | 1
+Resident Evil 7: Biohazard | Resident Evil 7 | 2
+Resident Evil Village | 3
+Resident Evil 2 | 3
+Resident Evil 3 | 1
+Little Nightmares | 7
+Little Nightmares II | 3
+Dead by Daylight | DBD | 7
+Alien: Isolation | 5
+Outlast | 4
+Outlast 2 | 2
+Amnesia: The Dark Descent | Amnesia | 3
+Layers of Fear | 2
+Bendy and the Ink Machine | Bendy | 3
+Hello Neighbor | 3
+Five Nights at Freddy's: Security Breach | Security Breach | 4
+Ultimate Custom Night | 1
+Doki Doki Literature Club Plus | DDLC | 2
+Fatal Frame: Maiden of Black Water | Maiden of Black Water | 1
+Fatal Frame: Mask of the Lunar Eclipse | Mask of the Lunar Eclipse | 1
+Alan Wake Remastered | Alan Wake | 2
+Dying Light | 2
+Darkwood | 1
+Signalis | 1
+Inscryption | 1
+Ib | 1
+Corpse Party | 1
+Luigi's Mansion 2 HD | Luigi's Mansion: Dark Moon | 2
+Little Nightmares III | 1
+
+## hor-0056 | medium | Name a horror game set in Japan
+Fatal Frame | Project Zero | 16
+Fatal Frame II: Crimson Butterfly | Crimson Butterfly; Fatal Frame 2 | 6
+Fatal Frame III: The Tormented | Fatal Frame 3 | 2
+Fatal Frame: Mask of the Lunar Eclipse | Mask of the Lunar Eclipse | 2
+Fatal Frame: Maiden of Black Water | Maiden of Black Water | 2
+Siren | Forbidden Siren | 6
+Siren 2 | Forbidden Siren 2 | 1
+Silent Hill f | 12
+Ghostwire: Tokyo | Ghostwire | 12
+Kuon | 1
+Corpse Party | 5
+Ju-On: The Grudge | Ju-On | 2
+Ao Oni | 2
+Spirit Hunter: NG | 1
+Death Mark | 1
+Paranormasight: The Seven Mysteries of Honjo | Paranormasight | 2
+Yomawari: Night Alone | Yomawari | 2
+The Exit 8 | 5
+Shadow Corridor | 1
+Higurashi When They Cry | Higurashi | 1
+Ikai | 1
+Platform 8 | 1
+Kisaragi Station | 1
+Nanashi no Game | 1
+
+## hor-0057 | hard | Name an SCP that appears in SCP – Containment Breach
+SCP-173 | 173; The Sculpture; Peanut | 26
+SCP-096 | 096; Shy Guy | 16
+SCP-106 | 106; Old Man | 14
+SCP-049 | 049; Plague Doctor | 10
+SCP-939 | 939 | 5
+SCP-079 | 079 | 3
+SCP-035 | 035 | 3
+SCP-372 | 372 | 2
+SCP-513 | 513 | 2
+SCP-895 | 895 | 2
+SCP-966 | 966 | 2
+SCP-1048 | 1048 | 1
+SCP-008 | 008 | 2
+SCP-012 | 012 | 1
+SCP-714 | 714 | 2
+SCP-500 | 500 | 2
+SCP-1499 | 1499 | 1
+SCP-860 | 860 | 1
+SCP-420-J | 420-J | 1
+SCP-294 | 294 | 1
+SCP-914 | 914 | 2
+SCP-178 | 178 | 1
+SCP-148 | 148 | 1
+SCP-1123 | 1123 | 1
+SCP-427 | 427 | 1
+SCP-205 | 205 | 1
+
+## hor-0058 | easy | Name a horror game first released in 2020 or later
+notes: Original release from 2020 through 2026 (remakes count by their own release year).
+Resident Evil Village | Village; RE8 | 14
+Phasmophobia | 12
+Lethal Company | 10
+Alan Wake 2 | 10
+Resident Evil 4 | RE4 Remake | 9
+Dead Space | Dead Space Remake | 7
+Silent Hill 2 | Silent Hill 2 Remake | 8
+Resident Evil 3 | RE3 Remake | 4
+The Callisto Protocol | 5
+Poppy Playtime | 6
+Five Nights at Freddy's: Security Breach | Security Breach | 6
+Little Nightmares II | 4
+Amnesia: Rebirth | 2
+Amnesia: The Bunker | 3
+The Outlast Trials | 3
+The Quarry | 4
+The Medium | 2
+Signalis | 3
+Mouthwashing | 3
+Content Warning | 3
+Iron Lung | 2
+Dredge | 2
+Silent Hill f | 4
+Resident Evil Requiem | 4
+Dead Island 2 | 3
+Dying Light 2 Stay Human | Dying Light 2 | 3
+R.E.P.O. | 3
+Buckshot Roulette | 2
+Inscryption | 2
+Sons of the Forest | 2
+Fears to Fathom | 1
+The Mortuary Assistant | 1
+Choo-Choo Charles | 1
+Ghostwire: Tokyo | 2
+Little Nightmares III | 1
+Cronos: The New Dawn | Cronos | 1
+Still Wakes the Deep | 1
+Until Dawn | Until Dawn Remake | 1
+The Texas Chain Saw Massacre | 1
+House of Ashes | 1
+Little Hope | 1
+The Devil in Me | 1
+Garten of Banban | 1
+
+## hor-0059 | medium | Name a game where you investigate or hunt ghosts
+Phasmophobia | 30
+Luigi's Mansion | 14
+Fatal Frame | Project Zero | 8
+Ghostbusters: The Video Game | Ghostbusters | 6
+Ghostbusters: Spirits Unleashed | Spirits Unleashed | 2
+Ghostwire: Tokyo | Ghostwire | 5
+Ghost Watchers | 3
+Demonologist | 3
+Ghost Hunters Corp | 1
+Midnight Ghost Hunt | 2
+Paranormal HK | 1
+Spirit Hunter: NG | 1
+Tokyo Twilight Ghost Hunters | 1
+Murdered: Soul Suspect | 2
+The Medium | 2
+Ghost Exorcism Inc. | 1
+Fatal Frame: Spirit Camera | Spirit Camera | 1
+Paranormasight | 1
+Specter | 1
+Luigi's Mansion 3 | 4
+Luigi's Mansion: Dark Moon | Luigi's Mansion 2 | 2
+
+## hor-0060 | hard | Name a piece of equipment you can use in Phasmophobia
+EMF Reader | EMF | 14
+Spirit Box | 12
+Ghost Writing Book | Writing Book; Book | 7
+UV Light | UV Flashlight | 7
+D.O.T.S. Projector | DOTS | 7
+Thermometer | 7
+Video Camera | Camera | 6
+Photo Camera | 5
+Crucifix | 6
+Smudge Sticks | Incense | 6
+Salt | 4
+Sanity Medication | Sanity Pills | 4
+Parabolic Microphone | 2
+Motion Sensor | 2
+Sound Sensor | 2
+Head Gear | Head Mounted Camera | 2
+Igniter | Lighter | 2
+Firelight | Candle | 2
+Flashlight | 4
+Tripod | 2
+
+## hor-0061 | medium | Name a horror game whose story centers on a cult
+Outlast 2 | 16
+Silent Hill | 10
+Silent Hill 3 | 6
+Resident Evil 4 | RE4 | 12
+Dead Space | 10
+Devour | 3
+Faith | FAITH: The Unholy Trinity | 3
+Resident Evil Village | 3
+Call of Cthulhu | 3
+Call of Cthulhu: Dark Corners of the Earth | Dark Corners of the Earth | 2
+Alan Wake 2 | 4
+Dead Space 2 | 2
+Dead Space 3 | 1
+Silent Hill: Homecoming | Homecoming | 1
+Siren | Forbidden Siren | 1
+The Blackout Club | 1
+The Sinking City | 1
+Silent Hill: Origins | 1
+Blood | 2
+
+## hor-0062 | easy | Name a type of monster that commonly appears as an enemy in horror games
+notes: Generic creature types, not named characters.
+Zombie | Zombies | 26
+Ghost | Ghosts; Spirit | 18
+Vampire | Vampires | 8
+Werewolf | Werewolves; Lycan | 7
+Demon | Demons | 8
+Skeleton | Skeletons | 3
+Mummy | Mummies | 2
+Witch | Witches | 4
+Alien | Aliens | 5
+Mutant | Mutants | 3
+Clown | Clowns | 2
+Doll | Dolls; Haunted Doll | 3
+Giant Spider | Spider; Spiders | 3
+Ghoul | Ghouls | 2
+Wendigo | 2
+Poltergeist | 1
+Animatronic | Animatronics | 3
+Parasite | Parasites | 1
+Cultist | Cultists | 1
+Mannequin | Mannequins | 1
+Banshee | 1
+Shadow Creature | Shadow People | 1
+Slime | 1
+Infected | 2
+Cyborg | 1
+Wraith | 1
+Possessed Human | Possessed | 1
+
+## hor-0063 | hard | Name a character from the Dead Rising series
+Frank West | Frank | 24
+Chuck Greene | Chuck | 14
+Nick Ramos | Nick | 6
+Isabela Keyes | Isabela | 6
+Carlito Keyes | Carlito | 6
+Brad Garrison | Brad | 4
+Jessica McCarney | Jessie | 3
+Otis Washington | Otis | 4
+Rebecca Chang | Rebecca | 3
+Stacey Forsythe | Stacey | 2
+Katey Greene | Katey | 5
+Tyrone King | TK | 4
+Raymond Sullivan | Sullivan | 2
+Adam MacIntyre | Adam the Clown | 3
+Cletus | 2
+Kent Swanson | Kent | 3
+Steven Chapman | 1
+Larry Chiang | Larry the Butcher | 2
+Cliff Hudson | 1
+Vick Chu | Vick | 1
+
+## hor-0064 | medium | Name a horror game whose protagonist is a journalist, detective or cop
+Outlast | 18
+Alan Wake 2 | 10
+The Evil Within | 10
+Resident Evil 2 | RE2 | 12
+Dead Rising | 8
+Outlast 2 | 6
+Condemned: Criminal Origins | Condemned | 5
+Deadly Premonition | 4
+Observer | 4
+Alone in the Dark | 3
+The Sinking City | 3
+Call of Cthulhu | 3
+The Vanishing of Ethan Carter | 2
+Murdered: Soul Suspect | 3
+Resident Evil | 4
+Resident Evil 3 | 2
+Dead Rising 4 | 1
+Call of Cthulhu: Dark Corners of the Earth | Dark Corners of the Earth | 2
+
+## hor-0065 | easy | Name a first-person horror game
+Amnesia: The Dark Descent | Amnesia | 14
+Outlast | 14
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 12
+Resident Evil Village | Village; RE8 | 8
+Phasmophobia | 10
+Five Nights at Freddy's | FNAF | 10
+P.T. | 6
+SOMA | 4
+Alien: Isolation | 9
+Layers of Fear | 4
+Slender: The Eight Pages | Slender | 5
+Lethal Company | 6
+Outlast 2 | 4
+Condemned: Criminal Origins | Condemned | 2
+F.E.A.R. | 3
+Dying Light | 3
+Penumbra | 1
+Visage | 2
+Poppy Playtime | 4
+Bendy and the Ink Machine | Bendy | 2
+Doom 3 | 2
+Iron Lung | 1
+Mouthwashing | 1
+Content Warning | 1
+Amnesia: The Bunker | 2
+Observer | 1
+Blair Witch | 1
+The Mortuary Assistant | 1
+Hello Neighbor | 1
+Granny | 2
+Baldi's Basics | 1
+Kholat | 1
+Daylight | 1
+MADiSON | 1
+Fears to Fathom | 1
+Devour | 1
+SCP – Containment Breach | 2
+Cry of Fear | 1
+System Shock 2 | 1
+Five Nights at Freddy's: Security Breach | Security Breach | 1
+The Outlast Trials | 1
+Amnesia: Rebirth | 1
+Dead Island | 1
+Left 4 Dead | 2
+
+## hor-0066 | medium | Name a horror game where you play as a child
+Little Nightmares | 20
+Little Nightmares II | 6
+Among the Sleep | 5
+Ib | 4
+Yomawari: Night Alone | Yomawari | 3
+Fran Bow | 4
+Inside | 4
+Limbo | 6
+Hello Neighbor | 4
+Five Nights at Freddy's 4 | FNAF 4 | 5
+Five Nights at Freddy's: Security Breach | Security Breach | 6
+Mad Father | 2
+Little Misfortune | 1
+Kindergarten | 2
+Bramble: The Mountain King | Bramble | 2
+The Witch's House | 1
+Little Nightmares III | 1
+
+## hor-0067 | medium | Name a horror game villain who is a doctor or scientist
+William Birkin | Birkin | 14
+Richard Trager | Trager | 10
+Ruvik | Ruben Victoriano | 8
+Mother Miranda | Miranda | 7
+Albert Wesker | Wesker | 8
+James Marcus | Marcus | 3
+Alexia Ashford | Alexia | 4
+Rudolf Wernicke | Wernicke | 3
+Michael Kaufmann | Kaufmann | 3
+Challus Mercer | Dr. Mercer; Mercer | 5
+Emil Hartman | Dr. Hartman; Hartman | 3
+The Doctor | Herman Carter | 3
+Annette Birkin | Annette | 2
+Ozwell E. Spencer | Spencer | 4
+Excella Gionne | Excella | 1
+Carla Radames | Carla | 1
+
+## hor-0068 | easy | Name a horror game from the 2000s
+notes: First released 2000–2009 (remakes count by their own release year).
+Resident Evil 4 | RE4 | 18
+Dead Space | 14
+Silent Hill 2 | 12
+Silent Hill 3 | 6
+Silent Hill 4: The Room | Silent Hill 4 | 4
+Left 4 Dead | L4D | 10
+F.E.A.R. | 6
+Condemned: Criminal Origins | Condemned | 4
+Dead Rising | 6
+Resident Evil 5 | RE5 | 6
+Resident Evil | REmake | 3
+Resident Evil 0 | RE0 | 2
+Resident Evil Code: Veronica | Code Veronica | 3
+Resident Evil Outbreak | 1
+Fatal Frame | Project Zero | 3
+Fatal Frame II: Crimson Butterfly | Crimson Butterfly | 2
+Siren | Forbidden Siren | 1
+Eternal Darkness: Sanity's Requiem | Eternal Darkness | 3
+Doom 3 | 3
+Penumbra: Overture | Penumbra | 1
+Call of Cthulhu: Dark Corners of the Earth | Dark Corners of the Earth | 1
+Clock Tower 3 | 1
+Haunting Ground | 1
+Rule of Rose | 1
+Obscure | 1
+Cold Fear | 1
+Condemned 2: Bloodshot | Condemned 2 | 1
+Silent Hill: Homecoming | Homecoming | 1
+Silent Hill: Origins | 1
+Silent Hill: Shattered Memories | Shattered Memories | 1
+Alone in the Dark | 1
+Dead Space: Extraction | 1
+The Suffering | 1
+BioShock | 3
+Left 4 Dead 2 | 4
+Manhunt | 1
+Siren: Blood Curse | 1
+Resident Evil: The Umbrella Chronicles | 1
+Clive Barker's Jericho | 1
+Stubbs the Zombie | 1
+
+## hor-0069 | medium | Name a franchise that has a licensed chapter in Dead by Daylight
+notes: Licensed killers or survivors added before 2026 (cosmetic-only collaborations don't count).
+Halloween | 14
+A Nightmare on Elm Street | Nightmare on Elm Street | 9
+The Texas Chain Saw Massacre | 8
+Saw | 9
+Stranger Things | 10
+Scream | 8
+Silent Hill | 9
+Resident Evil | 10
+Evil Dead | Ash vs Evil Dead | 4
+Hellraiser | 5
+Ringu | The Ring | 4
+Child's Play | Chucky | 5
+Alien | 6
+Left 4 Dead | 2
+Dungeons & Dragons | D&D | 3
+Castlevania | 3
+Alan Wake | 3
+Tomb Raider | 3
+Five Nights at Freddy's | FNAF | 4
+Tokyo Ghoul | 2
+
+## hor-0070 | hard | Name a weapon you can use in Resident Evil Village
+notes: Main campaign of the base game (Mercenaries and DLC-only weapons excluded).
+LEMI | 10
+M1911 | 7
+V61 Custom | 3
+USM-AI | 3
+M1897 | 6
+W870 TAC | W870 | 4
+SYG-12 | 4
+F2 Rifle | 6
+WCX | 4
+Dragoon | 4
+M1851 Wolfsbane | Wolfsbane | 8
+S.T.A.K.E. | 3
+GM 79 | Grenade Launcher | 5
+Rocket Pistol | 3
+Pipe Bomb | 4
+Mine | Mines | 2
+Knife | Combat Knife | 8
+
+## hor-0071 | medium | Name a horror game released on the Nintendo GameCube or Wii
+notes: GameCube or Wii releases (ports count).
+Resident Evil 4 | RE4 | 16
+Resident Evil | REmake | 12
+Resident Evil 0 | RE0 | 8
+Eternal Darkness: Sanity's Requiem | Eternal Darkness | 10
+Luigi's Mansion | 10
+Resident Evil Code: Veronica X | Code Veronica | 3
+Resident Evil 2 | 2
+Resident Evil 3: Nemesis | Resident Evil 3 | 2
+Silent Hill: Shattered Memories | Shattered Memories | 5
+Resident Evil: The Umbrella Chronicles | Umbrella Chronicles | 4
+Resident Evil: The Darkside Chronicles | Darkside Chronicles | 3
+The House of the Dead: Overkill | Overkill | 3
+The House of the Dead 2 & 3 Return | 1
+Dead Rising: Chop Till You Drop | Chop Till You Drop | 2
+Cursed Mountain | 2
+Calling | 1
+Ju-On: The Grudge | 1
+Fatal Frame II: Deep Crimson Butterfly | Deep Crimson Butterfly | 1
+Fatal Frame IV: Mask of the Lunar Eclipse | Mask of the Lunar Eclipse | 1
+Geist | 1
+Obscure: The Aftermath | 1
+
+## hor-0072 | easy | Name a third-person survival horror game
+Resident Evil 2 | RE2 | 16
+Resident Evil 4 | RE4 | 14
+Dead Space | 16
+Silent Hill 2 | 12
+The Callisto Protocol | 7
+The Evil Within | 6
+Alan Wake | 6
+Resident Evil 3 | RE3 | 5
+Until Dawn | 4
+Little Nightmares | 4
+Dead Space 2 | 4
+The Last of Us | 6
+Resident Evil 5 | RE5 | 2
+Resident Evil 6 | RE6 | 2
+Silent Hill 3 | 2
+Silent Hill f | 2
+Fatal Frame | Project Zero | 2
+Siren | Forbidden Siren | 1
+Haunting Ground | 1
+Alone in the Dark | 2
+Daymare: 1998 | Daymare | 1
+Tormented Souls | 1
+Song of Horror | 1
+The Medium | 1
+Dino Crisis | 1
+Parasite Eve | 1
+Silent Hill: Homecoming | 1
+Resident Evil Revelations | 1
+Alan Wake 2 | 3
+The Evil Within 2 | 2
+Cronos: The New Dawn | Cronos | 1
+
+## hor-0073 | hard | Name a boss from any Silent Hill game
+Pyramid Head | 24
+Split Worm | 4
+Floatstinger | 2
+Twinfeeler | 2
+Incubator | 3
+Incubus | 3
+Cybil Bennett | Cybil | 3
+Abstract Daddy | 6
+Flesh Lip | 4
+Eddie Dombrowski | Eddie | 5
+Mary | 3
+Split Head | 3
+Missionary | 3
+Leonard Wolf | Leonard | 3
+Memory of Alessa | Alessa | 3
+God | Claudia Wolf | 3
+Walter Sullivan | Walter | 4
+Scarlet | 2
+Sepulcher | 1
+Amnion | 2
+Asphyxia | 1
+The Butcher | 2
+Momma | 1
+
+## hor-0074 | medium | Name a horror game with a sanity or fear meter mechanic
+Amnesia: The Dark Descent | Amnesia | 22
+Eternal Darkness: Sanity's Requiem | Eternal Darkness | 14
+Phasmophobia | 14
+Call of Cthulhu | 6
+Call of Cthulhu: Dark Corners of the Earth | Dark Corners of the Earth | 3
+Don't Starve | 6
+Darkest Dungeon | 6
+The Sinking City | 3
+Amnesia: Rebirth | 3
+Penumbra | 2
+Dredge | 2
+World of Horror | 1
+Haunting Ground | 2
+Lethal Company | 2
+Fear & Hunger | 1
+Visage | 2
+
+## hor-0075 | easy | Name a sequel to a horror game
+notes: Any direct sequel (not the first game of its series), released before 2027.
+Resident Evil 2 | RE2 | 14
+Silent Hill 2 | SH2 | 10
+Dead Space 2 | 8
+Outlast 2 | 7
+Five Nights at Freddy's 2 | FNAF 2 | 8
+Left 4 Dead 2 | L4D2 | 8
+Alan Wake 2 | 7
+Little Nightmares II | 5
+The Evil Within 2 | 4
+Resident Evil 3: Nemesis | Resident Evil 3; RE3 | 4
+Resident Evil 4 | RE4 | 5
+Resident Evil 5 | RE5 | 2
+Resident Evil 6 | RE6 | 1
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 2
+Resident Evil Village | Village; RE8 | 3
+Resident Evil Requiem | RE9 | 1
+Silent Hill 3 | 3
+Silent Hill 4: The Room | Silent Hill 4 | 2
+Dead Space 3 | 3
+Five Nights at Freddy's 3 | FNAF 3 | 3
+Five Nights at Freddy's 4 | FNAF 4 | 2
+Dying Light 2 Stay Human | Dying Light 2 | 3
+Dead Island 2 | 3
+Dead Rising 2 | 2
+Dead Rising 3 | 1
+Dead Rising 4 | 1
+Amnesia: A Machine for Pigs | A Machine for Pigs | 2
+Amnesia: Rebirth | 1
+Layers of Fear 2 | 1
+F.E.A.R. 2: Project Origin | F.E.A.R. 2 | 1
+F.E.A.R. 3 | 1
+Condemned 2: Bloodshot | Condemned 2 | 1
+Fatal Frame II: Crimson Butterfly | Fatal Frame 2; Crimson Butterfly | 1
+Siren 2 | 1
+Killing Floor 2 | 1
+Sons of the Forest | 2
+Bendy and the Dark Revival | 1
+Hello Neighbor 2 | 1
+Little Nightmares III | 1
+Parasite Eve II | 1
+Dino Crisis 2 | 1
+Clock Tower 3 | 1
+The Last of Us Part II | The Last of Us 2 | 3
+Alone in the Dark 2 | 1
+
+## hor-0076 | medium | Name a horror game where the hero searches for a missing loved one
+Silent Hill | 16
+Silent Hill 2 | 18
+Resident Evil 7: Biohazard | Resident Evil 7; RE7 | 12
+Resident Evil Village | Village; RE8 | 8
+Alan Wake | 12
+Outlast 2 | 6
+The Evil Within 2 | 5
+Dead Space | 8
+Silent Hill: Homecoming | Homecoming | 3
+Silent Hill: Shattered Memories | Shattered Memories | 2
+Amnesia: Rebirth | 2
+Signalis | 2
+Blair Witch | 2
+The Vanishing of Ethan Carter | 1
+Resident Evil: Revelations 2 | 1
+Fran Bow | 1
+Resident Evil 2 | 2
+
+## hor-0077 | hard | Name a location from Alan Wake or Alan Wake 2
+Bright Falls | 24
+Cauldron Lake | 18
+The Dark Place | 12
+Oh Deer Diner | 6
+Watery | 5
+Bird Leg Cabin | 4
+Anderson Farm | 4
+Cauldron Lake Lodge | 3
+Elderwood National Park | Elderwood | 2
+Lover's Peak | 2
+Stucky's Gas Station | 1
+Coffee World | 4
+Valhalla Nursing Home | 3
+Oceanview Hotel | 3
+New York | New York City | 4
+Lake House | 2
+Diving Bell | 1
+
+## hor-0078 | easy | Name a game in the Dead Island, Dead Rising or Dying Light series
+notes: Released before 2026; standalone expansions count.
+Dead Island | 14
+Dead Island: Riptide | Riptide | 4
+Dead Island 2 | 10
+Escape Dead Island | 1
+Dead Island: Epidemic | 1
+Dead Rising | 14
+Dead Rising 2 | 8
+Dead Rising 2: Off the Record | Off the Record | 3
+Dead Rising 2: Case Zero | Case Zero | 2
+Dead Rising 2: Case West | Case West | 1
+Dead Rising 3 | 5
+Dead Rising 4 | 4
+Dead Rising: Chop Till You Drop | Chop Till You Drop | 1
+Dead Rising Deluxe Remaster | 2
+Dying Light | 14
+Dying Light: The Following | The Following | 4
+Dying Light: Bad Blood | Bad Blood | 1
+Dying Light 2 Stay Human | Dying Light 2 | 10
+Dying Light: The Beast | The Beast | 3
+
+## hor-0079 | medium | Name a game inspired by H. P. Lovecraft's cosmic horror
+Bloodborne | 18
+Call of Cthulhu | 14
+Call of Cthulhu: Dark Corners of the Earth | Dark Corners of the Earth | 6
+The Sinking City | 8
+Eternal Darkness: Sanity's Requiem | Eternal Darkness | 6
+Dredge | 8
+Darkest Dungeon | 6
+Alone in the Dark | 3
+Conarium | 1
+Moons of Madness | 1
+Sunless Sea | 2
+World of Horror | 2
+Stygian: Reign of the Old Ones | Stygian | 1
+Lovecraft's Untold Stories | 1
+Arkham Horror: Mother's Embrace | 1
+Dagon: by H. P. Lovecraft | Dagon | 1
+Cthulhu Saves the World | 1
+The Shore | 1
+Amnesia: The Dark Descent | Amnesia | 2
+Quake | 1
+Achtung! Cthulhu Tactics | 1
+Sunless Skies | 1
+
+## hor-0080 | hard | Name an asymmetric multiplayer horror game (killer vs. survivors)
+Dead by Daylight | DBD | 34
+Friday the 13th: The Game | Friday the 13th | 16
+The Texas Chain Saw Massacre | 10
+Evil Dead: The Game | Evil Dead | 7
+Identity V | 6
+Killer Klowns from Outer Space: The Game | Killer Klowns | 4
+Resident Evil Resistance | 3
+Last Year: The Nightmare | Last Year | 2
+Propnight | 2
+Dead Realm | 1
+Home Sweet Home: Survive | 1
+Video Horror Society | VHS | 1
+Midnight Ghost Hunt | 2
+Damned | 1
+Deceit | 1
+Dark Deception: Monsters & Mortals | Monsters and Mortals | 1
+Predator: Hunting Grounds | 2
+
+## hor-0081 | medium | Name a weapon you can use in a Silent Hill game
+Steel Pipe | Pipe | 18
+Handgun | Pistol | 12
+Shotgun | 8
+Kitchen Knife | Knife | 7
+Wooden Plank | Plank | 6
+Hunting Rifle | Rifle | 5
+Great Knife | 7
+Chainsaw | 6
+Katana | 4
+Hammer | 3
+Axe | Fire Axe | 3
+Rock Drill | 2
+Hyper Blaster | 2
+Hyper Spray | 1
+Beam Saber | 2
+Maul | 1
+Submachine Gun | SMG | 1
+Stun Gun | 1
+Golf Club | 2
+Pickaxe of Despair | 1
+Spade | Shovel | 1
+Wine Bottle | Bottle | 1
+Torch | 1
+Typewriter | 1
+TV | Television | 1
+
+## hor-0082 | easy | Name a horror game whose title is a single word
+notes: A subtitle after a colon is ignored (e.g. Amnesia: The Dark Descent counts).
+Outlast | 18
+Amnesia | Amnesia: The Dark Descent | 12
+Phasmophobia | 12
+SOMA | 7
+Visage | 4
+Signalis | 3
+Darkwood | 2
+Inscryption | 4
+Mouthwashing | 3
+Prey | 4
+Observer | 2
+Condemned | 2
+Siren | 2
+Scorn | 3
+Devour | 2
+Pacify | 1
+Kholat | 1
+Daylight | 1
+Detention | 2
+Dredge | 2
+Carrion | 2
+Granny | 4
+Inside | 2
+Limbo | 2
+Routine | 1
+Stasis | 1
+Narcosis | 1
+Madison | 1
+Penumbra | 1
+Doors | 3
+Piggy | 2
+Ib | 1
+Infliction | 1
+Hollowbody | 1
+Agony | 1
+Lunacid | 1
+Cronos | 1
+
+## hor-0083 | hard | Name a DLC or expansion for a horror game
+Resident Evil 4: Separate Ways | Separate Ways | 14
+Shadows of Rose | Resident Evil Village: Shadows of Rose | 8
+Outlast: Whistleblower | Whistleblower | 10
+Amnesia: Justine | Justine | 3
+Not a Hero | 3
+End of Zoe | 3
+Banned Footage | 3
+Lost in Nightmares | 3
+Desperate Escape | 1
+Dead Space 2: Severed | Severed | 2
+Dead Space 3: Awakened | Awakened | 2
+Alan Wake: The Signal | The Signal | 2
+Alan Wake: The Writer | The Writer | 2
+Night Springs | 3
+The Lake House | 3
+Dying Light: The Following | The Following | 6
+The Assignment | 2
+The Consequence | 2
+The Executioner | 1
+Five Nights at Freddy's: Security Breach – Ruin | Ruin | 4
+Little Nightmares: Secrets of the Maw | Secrets of the Maw | 2
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 8
+Left Behind | The Last of Us: Left Behind | 3
+Dead Island: Ryder White | Ryder White | 1
+Dead Rising 4: Frank Rising | Frank Rising | 1
+Dying Light 2: Bloody Ties | Bloody Ties | 1
+Dead Island 2: Haus | Haus | 1
+Dead Island 2: SoLA | SoLA | 1
+
+## hor-0084 | medium | Name a horror game known for its tank controls
+notes: Games using classic tank-style movement (the original releases, not later remakes).
+Resident Evil | Biohazard | 22
+Resident Evil 2 | RE2 | 16
+Resident Evil 3: Nemesis | Resident Evil 3; RE3 | 10
+Resident Evil Code: Veronica | Code Veronica | 6
+Resident Evil 0 | RE0 | 5
+Silent Hill | 8
+Silent Hill 2 | 6
+Silent Hill 3 | 3
+Alone in the Dark | 5
+Alone in the Dark: The New Nightmare | The New Nightmare | 1
+Dino Crisis | 5
+Dino Crisis 2 | 1
+Parasite Eve II | 2
+Fear Effect | 1
+Galerians | 1
+Tormented Souls | 3
+Alisa | 1
+Deep Fear | 1
+Martian Gothic: Unification | Martian Gothic | 1
+Carrier | 1
+Countdown Vampires | 1
+Resident Evil Outbreak | 1
+Fatal Frame | 1
+
+## hor-0085 | easy | Name the main villain of any horror game
+Albert Wesker | Wesker | 14
+William Afton | Purple Guy; Springtrap | 10
+Pyramid Head | 8
+Mother Miranda | Miranda | 4
+Lady Dimitrescu | Alcina Dimitrescu | 6
+Osmund Saddler | Saddler | 4
+William Birkin | Birkin | 3
+Eveline | 3
+Ruvik | 5
+Mr. Scratch | 3
+Richard Trager | Trager | 1
+Sullivan Knoth | Knoth | 2
+Walter Sullivan | 2
+Claudia Wolf | 2
+Dahlia Gillespie | 2
+Alma Wade | Alma | 4
+Hive Mind | 1
+Hans Tiedemann | Tiedemann | 1
+SHODAN | 5
+Joey Drew | 2
+Alexander of Brennenburg | Alexander | 2
+WAU | 1
+Barbara Jagger | Dark Presence | 2
+The Xenomorph | Alien | 3
+Huggy Wuggy | 2
+The Prototype | Experiment 1006 | 2
+Josh Washington | 2
+Walrider | 2
+Monika | 3
+Baldi | 2
+Granny | 2
+Slender Man | 3
+The Entity | 1
+Nemesis | 3
+Mr. X | 1
+Vanny | 1
+
+## hor-0086 | medium | Name a fictional company or corporation from a horror game
+Umbrella Corporation | Umbrella | 34
+Murkoff Corporation | Murkoff | 10
+Fazbear Entertainment | 8
+Concordance Extraction Corporation | CEC | 4
+Weyland-Yutani | 8
+Seegson | 2
+Mobius | 2
+TriCell | 3
+Playtime Co. | 5
+The Company | 4
+United Jupiter Company | UJC | 2
+H.C.F. | 1
+Blue Umbrella | 1
+Connections | 2
+TranStar | 1
+TriOptimum | 2
+Joey Drew Studios | 2
+Neo-Umbrella | 1
+Afton Robotics | 2
+
+## hor-0087 | medium | Name a horror game released on the original Xbox or Xbox 360
+notes: Original Xbox or Xbox 360 releases (ports count).
+Dead Space | 14
+Left 4 Dead | L4D | 12
+Left 4 Dead 2 | L4D2 | 6
+Dead Rising | 12
+Dead Rising 2 | 4
+Alan Wake | 12
+Condemned: Criminal Origins | Condemned | 6
+Condemned 2: Bloodshot | Condemned 2 | 2
+F.E.A.R. | 4
+Resident Evil 5 | RE5 | 5
+Resident Evil 6 | RE6 | 3
+Silent Hill 2: Restless Dreams | Silent Hill 2 | 3
+Silent Hill 4: The Room | Silent Hill 4 | 2
+Silent Hill: Homecoming | Homecoming | 2
+Silent Hill: Downpour | Downpour | 2
+Fatal Frame | Project Zero | 2
+Fatal Frame II: Crimson Butterfly | Crimson Butterfly | 1
+Dead Space 2 | 3
+Dead Space 3 | 2
+Doom 3 | 2
+Cold Fear | 1
+Obscure | 1
+The Suffering | 1
+Stubbs the Zombie | 1
+Dead Island | 2
+Clive Barker's Jericho | 1
+Deadly Premonition | 2
+Alone in the Dark | 1
+BioShock | 3
+
+## hor-0088 | easy | Name a masked killer or monster from a horror game
+Jason Voorhees | Jason | 20
+Michael Myers | 16
+Leatherface | 12
+Ghostface | 10
+The Legion | 4
+The Trapper | 4
+The Huntress | 4
+The Pig | 3
+Pyramid Head | 6
+Dr. Salvador | Chainsaw Ganado | 3
+The Masked | 2
+The Oni | 1
+Vanny | 2
+The Sadist | 1
+The Nurse | 2
+Bella Sisters | Chainsaw Sisters | 1
+
+## hor-0089 | medium | Name a female villain or antagonist from a horror game
+Lady Dimitrescu | Alcina Dimitrescu | 22
+Mother Miranda | Miranda | 8
+Alexia Ashford | Alexia | 5
+Eveline | 6
+Marguerite Baker | Marguerite | 6
+Alma Wade | Alma | 6
+Laura | Laura Victoriano | 3
+Dahlia Gillespie | Dahlia | 3
+Claudia Wolf | Claudia | 3
+Barbara Jagger | 3
+Mommy Long Legs | 6
+Granny | 5
+Circus Baby | Baby | 3
+Ballora | 1
+Vanny | 3
+Sadako | 2
+The Witch | 3
+The Nurse | 2
+The Huntress | 1
+The Hag | 1
+Excella Gionne | Excella | 2
+The Lady | 3
+Bela Dimitrescu | Bela | 1
+Cassandra Dimitrescu | Cassandra | 1
+Daniela Dimitrescu | Daniela | 1
+Donna Beneviento | Donna | 2
+Myra Hanson | Myra | 1
+Monika | 3
+Lisa | 1
+Annette Birkin | 1
+Carla Radames | 1
+Marta | 1
+
+## hor-0090 | hard | Name an actor who stars in a Supermassive Games horror title
+notes: Performers who play a credited main role in Until Dawn, The Quarry or a Dark Pictures game (released before 2026).
+Rami Malek | 22
+Hayden Panettiere | 14
+Peter Stormare | 10
+Brett Dalton | 4
+Meaghan Martin | 2
+Nichole Sakura | Nichole Bloom | 2
+Jordan Fisher | 2
+Noah Fleiss | 1
+Galadriel Stineman | 1
+Ariel Winter | 6
+Justice Smith | 5
+David Arquette | 6
+Lance Henriksen | 3
+Lin Shaye | 3
+Ted Raimi | 2
+Grace Zabriskie | 1
+Brenda Song | 4
+Siobhan Williams | 1
+Halston Sage | 2
+Skyler Gisondo | 2
+Miles Robbins | 1
+Evan Evagora | 1
+Zach Tinker | 1
+Shawn Ashmore | 3
+Will Poulter | 4
+Ashley Tisdale | 4
+Jessie Buckley | 2
+Larry Fessenden | 1
+
+## hor-0091 | medium | Name a horror game with a character's name in its title
+Five Nights at Freddy's | FNAF | 20
+Alan Wake | 16
+Poppy Playtime | 10
+Bendy and the Ink Machine | Bendy | 8
+Baldi's Basics | Baldi | 6
+Luigi's Mansion | 8
+Choo-Choo Charles | 4
+Granny | 4
+Garten of Banban | 3
+Fran Bow | 2
+Martha Is Dead | 2
+Alice: Madness Returns | 3
+American McGee's Alice | 1
+MADiSON | 1
+Ib | 1
+Hellblade: Senua's Sacrifice | Hellblade | 2
+Sally Face | 2
+Stubbs the Zombie | 1
+The Vanishing of Ethan Carter | Ethan Carter | 2
+The Suicide of Rachel Foster | 1
+Alan Wake 2 | 2
+Bendy and the Dark Revival | 1
+Mr. Hopp's Playhouse | 1
+Little Misfortune | 1
+
+## hor-0092 | easy | Name a horror game or series made by a Japanese developer
+Resident Evil | Biohazard | 28
+Silent Hill | 20
+Fatal Frame | Project Zero | 8
+Siren | Forbidden Siren | 4
+Clock Tower | 4
+Dino Crisis | 4
+Parasite Eve | 4
+Corpse Party | 3
+The Evil Within | 6
+Dead Rising | 5
+Ao Oni | 1
+Yume Nikki | 2
+Yomawari | 1
+Spirit Hunter | 1
+Echo Night | 1
+Galerians | 1
+Sweet Home | 1
+Ib | 1
+Mad Father | 1
+Haunting Ground | 2
+Rule of Rose | 1
+The Exit 8 | 3
+Ghostwire: Tokyo | Ghostwire | 2
+Deadly Premonition | 2
+The House of the Dead | 2
+Kuon | 1
+Death Mark | 1
+Paranormasight | 1
+Deep Fear | 1
+Shadow Corridor | 1
+
+## hor-0093 | hard | Name a horror game made with RPG Maker
+Ib | 14
+Yume Nikki | 12
+Mad Father | 8
+The Witch's House | 8
+Corpse Party | 8
+Ao Oni | 6
+Misao | 3
+The Crooked Man | 2
+Dreaming Mary | 1
+Paranoiac | 1
+Omori | 8
+Angels of Death | Satsuriku no Tenshi | 4
+Alice Mare | 1
+Mogeko Castle | 2
+Fear & Hunger | 6
+Fear & Hunger 2: Termina | Termina | 3
+Pocket Mirror | 1
+Hello Charlotte | 1
+Your Turn to Die | 1
+Mermaid Swamp | 1
+
+## hor-0094 | medium | Name a horror game set in a hospital, asylum or prison
+notes: A hospital, asylum or prison is the game's main setting or a major area.
+Outlast | 26
+Outlast: Whistleblower | Whistleblower | 6
+The Evil Within | 6
+The Callisto Protocol | 8
+Silent Hill | 5
+Silent Hill 2 | 5
+Silent Hill 3 | 3
+Silent Hill: Origins | 2
+Daylight | 3
+Sanitarium | 3
+Dementium: The Ward | Dementium | 2
+Dementium II | 1
+Fran Bow | 2
+The Inpatient | 2
+Alice: Madness Returns | 1
+Resident Evil 3 | RE3 | 2
+Silent Hill 4: The Room | Silent Hill 4 | 1
+Mental Hospital: Eastern Bloc Experiments | Mental Hospital | 1
+
+## hor-0095 | easy | Name an entity or monster from Doors on Roblox
+notes: Entities from the Hotel, The Rooms and The Mines.
+Rush | 18
+Seek | 18
+Figure | 16
+Ambush | 10
+Screech | 8
+Halt | 6
+Eyes | 6
+Dupe | 4
+Timothy | 4
+Jack | 3
+Glitch | 3
+Hide | 3
+Snare | 2
+Void | 1
+Giggle | 2
+Grumble | 2
+Gloombat | Gloombats | 1
+Blitz | 1
+A-60 | 2
+A-90 | 2
+A-120 | 1
+Shadow | 1
+Guiding Light | 1
+Jeff | 1
+El Goblino | 1
+
+## hor-0096 | medium | Name a horror game with "Night" or "Nightmare" in its title
+Five Nights at Freddy's | FNAF | 32
+Little Nightmares | 16
+Little Nightmares II | 4
+A Nightmare on Elm Street | 4
+Night Trap | 4
+Nightmare Creatures | 3
+Nightmare House 2 | 1
+NightCry | 1
+Alone in the Dark: The New Nightmare | The New Nightmare | 2
+Resident Evil 5: Lost in Nightmares | Lost in Nightmares | 2
+Red Dead Redemption: Undead Nightmare | Undead Nightmare | 6
+Nightmare Reaper | 1
+One Night at Flumpty's | 2
+Five Nights at Candy's | 1
+Night of the Consumers | 1
+Ultimate Custom Night | 2
+Yomawari: Night Alone | Night Alone | 1
+Last Year: The Nightmare | 1
+Little Nightmares III | 1
+
+## hor-0097 | hard | Name a horror visual novel
+Doki Doki Literature Club | DDLC | 30
+Higurashi When They Cry | Higurashi | 10
+Umineko When They Cry | Umineko | 5
+Zero Escape: Nine Hours, Nine Persons, Nine Doors | 999; Nine Hours Nine Persons Nine Doors | 6
+Slay the Princess | 6
+Spirit Hunter: NG | 2
+Death Mark | 2
+Paranormasight | 4
+The Song of Saya | Saya no Uta | 3
+Raging Loop | 2
+Fata Morgana | The House in Fata Morgana | 3
+Your Turn to Die | 2
+Silent Hill: Play Novel | Play Novel | 1
+Danganronpa: Trigger Happy Havoc | Danganronpa | 4
+Zero Escape: Virtue's Last Reward | Virtue's Last Reward | 2
+Zero Time Dilemma | 1
+Corpse Party: Book of Shadows | Book of Shadows | 1
+
+## hor-0098 | easy | Name a horror game set mostly in a forest or the woods
+Slender: The Eight Pages | Slender | 18
+The Forest | 16
+Sons of the Forest | 10
+Until Dawn | 8
+Blair Witch | 8
+Alan Wake | 8
+Friday the 13th: The Game | Friday the 13th | 6
+Outlast 2 | 4
+The Quarry | 4
+Darkwood | 3
+Kholat | 1
+The Vanishing of Ethan Carter | 1
+Through the Woods | 1
+Bramble: The Mountain King | Bramble | 2
+Evil Dead: The Game | 1
+Little Hope | The Dark Pictures: Little Hope | 2
+Alan Wake 2 | 3
+
+## hor-0099 | medium | Name a dark or horror game where vampires are central
+Vampyr | 16
+Vampire: The Masquerade – Bloodlines | Bloodlines; VtM Bloodlines | 14
+Castlevania | 12
+Resident Evil Village | Village | 8
+V Rising | 8
+Legacy of Kain: Soul Reaver | Soul Reaver | 4
+Blood Omen: Legacy of Kain | Blood Omen | 3
+BloodRayne | 5
+Redfall | 4
+Countdown Vampires | 1
+Darkwatch | 1
+Nosferatu: The Wrath of Malachi | 1
+Vampire: The Masquerade – Bloodlines 2 | Bloodlines 2 | 2
+Vampire: The Masquerade – Swansong | Swansong | 1
+Vampire: The Masquerade – Redemption | Redemption | 1
+Dracula: Resurrection | 1
+
+## hor-0100 | hard | Name a horror game made mainly by a solo developer
+Five Nights at Freddy's | FNAF | 26
+Slender: The Eight Pages | Slender | 10
+Lethal Company | 12
+Iron Lung | 6
+Baldi's Basics | Baldi | 6
+Granny | 4
+Choo-Choo Charles | 4
+Buckshot Roulette | 5
+Yume Nikki | 4
+Ib | 3
+Lone Survivor | 2
+Imscared | 1
+Anatomy | 1
+Faith | FAITH: The Unholy Trinity | 2
+The Mortuary Assistant | 2
+World of Horror | 2
+Ao Oni | 1
+Mad Father | 1
+The Witch's House | 1

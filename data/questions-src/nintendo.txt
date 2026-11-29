@@ -1,0 +1,4731 @@
+## nin-0001 | easy | Name a mainline Super Mario platformer
+notes: Mainline 2D and 3D Super Mario platformers; remakes count as the original game
+Super Mario Bros. | SMB; Super Mario Bros. 1 | 24
+Super Mario 64 | SM64; Mario 64; Super Mario 64 DS | 14
+Super Mario Odyssey | Mario Odyssey; SMO | 12
+Super Mario Bros. 3 | SMB3; Mario 3 | 10
+Super Mario World | SMW | 10
+Super Mario Galaxy | Mario Galaxy; SMG | 10
+Super Mario Sunshine | Mario Sunshine | 7
+Super Mario Bros. Wonder | Mario Wonder; Mario Bros. Wonder | 8
+Super Mario Galaxy 2 | Mario Galaxy 2; SMG2 | 5
+Super Mario 3D World | Mario 3D World; SM3DW | 5
+New Super Mario Bros. | NSMB; NSMB DS | 5
+New Super Mario Bros. Wii | NSMBW; NSMB Wii | 4
+Super Mario Bros. 2 | SMB2; Super Mario USA | 4
+Super Mario 3D Land | Mario 3D Land; SM3DL | 3
+New Super Mario Bros. U | NSMBU; New Super Mario Bros. U Deluxe | 3
+Super Mario Land | SML | 3
+Super Mario Land 2: 6 Golden Coins | Super Mario Land 2; SML2; 6 Golden Coins | 2
+New Super Mario Bros. 2 | NSMB2 | 2
+Super Mario Bros.: The Lost Levels | The Lost Levels | 1
+Super Mario World 2: Yoshi's Island | Super Mario World 2 | 1
+Bowser's Fury | 1
+
+## nin-0002 | medium | Name a boss from any Legend of Zelda game
+notes: Bosses and major mini-bosses from any Zelda game (mainline or handheld)
+Ganondorf | Demon King Ganondorf | 15
+Ganon | Calamity Ganon; Dark Beast Ganon | 12
+Ghirahim | 6
+King Dodongo | 6
+Gohma | Queen Gohma | 6
+Demise | 4
+Majora | Majora's Wrath; Majora's Incarnation; Majora's Mask | 4
+Phantom Ganon | 4
+Volvagia | 4
+Morpha | 4
+Bongo Bongo | 4
+Zant | 4
+Twinrova | Koume and Kotake | 3
+Agahnim | 3
+Dark Link | 3
+Barinade | 2
+The Imprisoned | 2
+Odolwa | 2
+Goht | 2
+Gyorg | 2
+Twinmold | 2
+Vaati | 2
+Moldorm | 2
+Aquamentus | 2
+Master Kohga | Kohga | 2
+Thunderblight Ganon | 2
+Waterblight Ganon | 2
+Fireblight Ganon | 2
+Windblight Ganon | 2
+Diababa | 1
+Fyrus | 1
+Morpheel | 1
+Stallord | 1
+Blizzeta | 1
+Armogohma | 1
+Argorok | 1
+Helmaroc King | 1
+Kalle Demos | 1
+Gohdan | 1
+Jalhalla | 1
+Molgera | 1
+Puppet Ganon | 1
+Arrghus | 1
+Helmasaur King | 1
+Mothula | 1
+Kholdstare | 1
+Vitreous | 1
+Trinexx | 1
+Koloktos | 1
+Tentalus | 1
+Scaldera | 1
+Moldarach | 1
+Bellum | 1
+Malladus | 1
+Yuga | 1
+Colgera | 1
+Mucktorok | 1
+Marbled Gohma | 1
+Manhandla | 1
+Gleeok | 1
+Digdogger | 1
+Thunderbird | 1
+
+## nin-0003 | medium | Name a copy ability Kirby can use
+notes: Any copy ability from a Kirby game (not super abilities or Mouthful Mode)
+Fire | 14
+Sword | 14
+Ice | 10
+Stone | 8
+Hammer | 8
+Cutter | 7
+Spark | 7
+Beam | 6
+Bomb | 5
+Wheel | 4
+Parasol | Umbrella | 4
+Sleep | 4
+Mike | Microphone | 4
+Needle | 3
+Fighter | 3
+Ninja | 3
+Wing | 3
+Mirror | 3
+Crash | 3
+Tornado | 3
+Yo-Yo | 2
+Jet | 2
+Plasma | 2
+Laser | 2
+Water | 2
+Whip | 2
+Leaf | 2
+Cook | 2
+Suplex | 1
+Spider | 1
+Archer | 1
+Beetle | 1
+Bell | 1
+Hi-Jump | 1
+Ball | 1
+Light | 1
+Throw | 1
+UFO | 1
+Paint | 1
+Mini | 1
+Smash Bros. | Smash | 1
+Esper | 1
+Staff | 1
+Festival | 1
+Poison | 1
+Drill | 1
+Ranger | 1
+Ghost | 1
+Circus | 1
+Doctor | 1
+Animal | 1
+Bubble | 1
+Magic | 1
+Missile | 1
+Freeze | 1
+Backdrop | 1
+Metal | 1
+Artist | 1
+
+## nin-0004 | hard | Name a mask Link can obtain in Majora's Mask
+notes: Wearable masks obtainable in The Legend of Zelda: Majora's Mask; Majora's Mask itself does not count
+Goron Mask | 14
+Zora Mask | 13
+Deku Mask | 12
+Fierce Deity's Mask | Fierce Deity Mask | 12
+Bunny Hood | 8
+Mask of Truth | 6
+Great Fairy's Mask | 5
+Keaton Mask | 5
+Stone Mask | 4
+Blast Mask | 4
+Kafei's Mask | 3
+Couple's Mask | 3
+Romani's Mask | 3
+Bremen Mask | 3
+Gibdo Mask | 3
+Giant's Mask | 3
+All-Night Mask | 2
+Mask of Scents | 2
+Don Gero's Mask | 2
+Postman's Hat | 2
+Circus Leader's Mask | 2
+Kamaro's Mask | 2
+Garo's Mask | 2
+Captain's Hat | 2
+
+## nin-0005 | easy | Name a Generation 1 Pokémon
+notes: Any of the original 151 Pokémon (Kanto Pokédex #001–#151)
+Pikachu | 20
+Charizard | 12
+Bulbasaur | 8
+Charmander | 8
+Squirtle | 8
+Mewtwo | 6
+Eevee | 6
+Mew | 5
+Gengar | 5
+Snorlax | 4
+Jigglypuff | 4
+Magikarp | 4
+Psyduck | 3
+Gyarados | 3
+Meowth | 3
+Dragonite | 3
+Blastoise | 3
+Venusaur | 2
+Charmeleon | 1
+Ivysaur | 1
+Wartortle | 1
+Caterpie | 1
+Metapod | 1
+Butterfree | 1
+Weedle | 1
+Kakuna | 1
+Beedrill | 1
+Pidgey | 1
+Pidgeotto | 1
+Pidgeot | 1
+Rattata | 1
+Raticate | 1
+Spearow | 1
+Fearow | 1
+Ekans | 1
+Arbok | 1
+Raichu | 2
+Sandshrew | 1
+Sandslash | 1
+Nidoran | 1
+Nidorina | 1
+Nidoqueen | 1
+Nidorino | 1
+Nidoking | 1
+Clefairy | 1
+Clefable | 1
+Vulpix | 2
+Ninetales | 1
+Wigglytuff | 1
+Zubat | 1
+Golbat | 1
+Oddish | 1
+Gloom | 1
+Vileplume | 1
+Paras | 1
+Parasect | 1
+Venonat | 1
+Venomoth | 1
+Diglett | 1
+Dugtrio | 1
+Persian | 1
+Golduck | 1
+Mankey | 1
+Primeape | 1
+Growlithe | 1
+Arcanine | 2
+Poliwag | 1
+Poliwhirl | 1
+Poliwrath | 1
+Abra | 1
+Kadabra | 1
+Alakazam | 1
+Machop | 1
+Machoke | 1
+Machamp | 1
+Bellsprout | 1
+Weepinbell | 1
+Victreebel | 1
+Tentacool | 1
+Tentacruel | 1
+Geodude | 1
+Graveler | 1
+Golem | 1
+Ponyta | 1
+Rapidash | 1
+Slowpoke | 1
+Slowbro | 1
+Magnemite | 1
+Magneton | 1
+Farfetch'd | 1
+Doduo | 1
+Dodrio | 1
+Seel | 1
+Dewgong | 1
+Grimer | 1
+Muk | 1
+Shellder | 1
+Cloyster | 1
+Gastly | 1
+Haunter | 1
+Onix | 1
+Drowzee | 1
+Hypno | 1
+Krabby | 1
+Kingler | 1
+Voltorb | 1
+Electrode | 1
+Exeggcute | 1
+Exeggutor | 1
+Cubone | 1
+Marowak | 1
+Hitmonlee | 1
+Hitmonchan | 1
+Lickitung | 1
+Koffing | 1
+Weezing | 1
+Rhyhorn | 1
+Rhydon | 1
+Chansey | 1
+Tangela | 1
+Kangaskhan | 1
+Horsea | 1
+Seadra | 1
+Goldeen | 1
+Seaking | 1
+Staryu | 1
+Starmie | 1
+Mr. Mime | 1
+Scyther | 1
+Jynx | 1
+Electabuzz | 1
+Magmar | 1
+Pinsir | 1
+Tauros | 1
+Lapras | 2
+Ditto | 2
+Vaporeon | 1
+Jolteon | 1
+Flareon | 1
+Porygon | 1
+Omanyte | 1
+Omastar | 1
+Kabuto | 1
+Kabutops | 1
+Aerodactyl | 1
+Articuno | 1
+Zapdos | 1
+Moltres | 1
+Dratini | 1
+Dragonair | 1
+
+## nin-0006 | medium | Name a villager from Animal Crossing: New Horizons
+notes: Regular villagers who can live on your island in New Horizons; special characters (Isabelle, Tom Nook, etc.) do not count
+Raymond | 12
+Marshal | 9
+Ankha | 6
+Judy | 6
+Sherb | 5
+Audie | 4
+Bob | 4
+Stitches | 4
+Lolly | 3
+Apollo | 3
+Fauna | 3
+Zucker | 3
+Dom | 3
+Diana | 2
+Beau | 2
+Molly | 2
+Marina | 2
+Coco | 2
+Lucky | 2
+Kid Cat | 2
+Pietro | 2
+Punchy | 2
+Rosie | 2
+Ione | 2
+Shino | 2
+Tangy | 1
+Merengue | 1
+Octavius | 1
+Sasha | 1
+Erik | 1
+Fang | 1
+Kabuki | 1
+Ruby | 1
+Bunnie | 1
+Francine | 1
+Chrissy | 1
+Tia | 1
+Cherry | 1
+Agent S | 1
+Whitney | 1
+Lobo | 1
+Goldie | 1
+Bluebear | 1
+Cyrano | 1
+Bones | 1
+Kiki | 1
+Rudy | 1
+Hamlet | 1
+Poppy | 1
+Tom | 1
+Maple | 1
+Cookie | 1
+Felicity | 1
+Moe | 1
+Olivia | 1
+Mitzi | 1
+Reneigh | 1
+Pashmina | 1
+Static | 1
+Wolfgang | 1
+Fuchsia | 1
+Ketchup | 1
+Genji | 1
+Kidd | 1
+Bea | 1
+Ken | 1
+Tammy | 1
+Flurry | 1
+
+## nin-0007 | medium | Name a game in the Metroid series
+notes: Any Metroid game released before 2026, including spin-offs
+Super Metroid | 18
+Metroid Prime | Prime | 16
+Metroid Dread | Dread | 12
+Metroid | Metroid NES; Metroid 1 | 8
+Metroid Fusion | Fusion | 7
+Metroid Prime 2: Echoes | Metroid Prime 2; Echoes | 6
+Metroid Prime 3: Corruption | Metroid Prime 3; Corruption | 5
+Metroid: Zero Mission | Zero Mission | 5
+Metroid II: Return of Samus | Metroid 2; Return of Samus | 4
+Metroid: Other M | Other M | 4
+Metroid: Samus Returns | Samus Returns | 4
+Metroid Prime 4: Beyond | Metroid Prime 4; Beyond | 5
+Metroid Prime Hunters | Prime Hunters | 2
+Metroid Prime Remastered | 3
+Metroid Prime: Federation Force | Federation Force | 2
+Metroid Prime Pinball | 1
+Metroid Prime Trilogy | 1
+
+## nin-0008 | easy | Name a common enemy from the Super Mario series
+notes: Regular enemies from Mario platformers (not named bosses)
+Goomba | 20
+Koopa Troopa | Koopa | 14
+Piranha Plant | 8
+Boo | 8
+Bullet Bill | 6
+Bob-omb | 5
+Shy Guy | 5
+Thwomp | 5
+Chain Chomp | 5
+Lakitu | 4
+Hammer Bro | Hammer Brother; Hammer Bros | 4
+Spiny | 4
+Cheep Cheep | 4
+Dry Bones | 4
+Blooper | 3
+Buzzy Beetle | 2
+Wiggler | 2
+Pokey | 2
+Magikoopa | 2
+Monty Mole | 2
+Banzai Bill | 2
+Whomp | 2
+Koopa Paratroopa | Paratroopa | 2
+Paragoomba | 2
+Podoboo | Lava Bubble | 1
+Fuzzy | 1
+Rex | 1
+Chargin' Chuck | 1
+Ninji | 1
+Bony Beetle | 1
+Snifit | 1
+Mechakoopa | 1
+Rocky Wrench | 1
+Boomerang Bro | 1
+Fire Bro | 1
+Sledge Bro | 1
+Urchin | 1
+Torpedo Ted | 1
+Amp | 1
+Fire Snake | 1
+Spike | 1
+Swoop | 1
+Stingby | 1
+Klepto | 1
+Skeeter | 1
+Huckit Crab | 1
+Goombrat | 1
+Cataquack | 1
+Bully | 1
+Mr. Blizzard | 1
+Thwimp | 1
+Grinder | 1
+Spike Top | 1
+Para-Beetle | 1
+
+## nin-0009 | hard | Name a special weapon from any Splatoon game
+notes: Specials from Splatoon, Splatoon 2 or Splatoon 3
+Kraken | 10
+Inkzooka | 8
+Killer Wail | Killer Wail 5.1 | 7
+Bubbler | 6
+Inkstrike | 6
+Baller | 6
+Ink Storm | 6
+Inkjet | 6
+Tenta Missiles | 6
+Ink Armor | 5
+Splashdown | 5
+Sting Ray | 5
+Ultra Stamp | 5
+Booyah Bomb | 5
+Trizooka | 5
+Crab Tank | 4
+Echolocator | 3
+Bomb Rush | 3
+Bubble Blower | 3
+Big Bubbler | 3
+Zipcaster | 3
+Tacticooler | 3
+Reefslider | 3
+Ink Vac | 3
+Bomb Launcher | 2
+Wave Breaker | 2
+Triple Inkstrike | 2
+Kraken Royale | 2
+Super Chump | 2
+Triple Splashdown | 1
+Splattercolor Screen | 1
+
+## nin-0010 | medium | Name a Gym Leader from a mainline Pokémon game
+notes: Gym Leaders from the mainline core series (anime-only characters do not count)
+Brock | 15
+Misty | 14
+Lt. Surge | Lieutenant Surge; Surge | 6
+Erika | 5
+Sabrina | 5
+Giovanni | 5
+Koga | 4
+Blaine | 4
+Whitney | 4
+Nessa | 3
+Raihan | 3
+Blue | 2
+Janine | 2
+Falkner | 2
+Bugsy | 2
+Morty | 2
+Jasmine | 2
+Clair | 2
+Roxanne | 2
+Flannery | 2
+Norman | 2
+Cilan | 2
+Elesa | 2
+Clemont | 2
+Kabu | 2
+Iono | 2
+Chuck | 1
+Pryce | 1
+Brawly | 1
+Wattson | 1
+Winona | 1
+Tate and Liza | Tate; Liza | 1
+Wallace | 1
+Juan | 1
+Roark | 1
+Gardenia | 1
+Maylene | 1
+Crasher Wake | 1
+Fantina | 1
+Byron | 1
+Candice | 1
+Volkner | 1
+Chili | 1
+Cress | 1
+Lenora | 1
+Burgh | 1
+Clay | 1
+Skyla | 1
+Brycen | 1
+Drayden | 1
+Iris | 1
+Cheren | 1
+Roxie | 1
+Marlon | 1
+Viola | 1
+Grant | 1
+Korrina | 1
+Ramos | 1
+Valerie | 1
+Olympia | 1
+Wulfric | 1
+Milo | 1
+Bea | 1
+Allister | 1
+Opal | 1
+Gordie | 1
+Melony | 1
+Piers | 1
+Katy | 1
+Brassius | 1
+Kofu | 1
+Larry | 1
+Ryme | 1
+Tulip | 1
+Grusha | 1
+
+## nin-0011 | easy | Name a mainline Legend of Zelda game
+notes: Mainline Zelda titles (no spin-offs like Hyrule Warriors or the CD-i games); remakes count as the original
+Breath of the Wild | BotW; The Legend of Zelda: Breath of the Wild | 18
+Ocarina of Time | OoT; The Legend of Zelda: Ocarina of Time | 18
+Tears of the Kingdom | TotK; The Legend of Zelda: Tears of the Kingdom | 12
+A Link to the Past | ALttP; LttP; The Legend of Zelda: A Link to the Past | 8
+Majora's Mask | MM; The Legend of Zelda: Majora's Mask | 8
+The Wind Waker | TWW; The Legend of Zelda: The Wind Waker | 7
+Twilight Princess | TP; The Legend of Zelda: Twilight Princess | 7
+The Legend of Zelda | Zelda 1; Legend of Zelda NES; Zelda NES | 6
+Skyward Sword | SS; The Legend of Zelda: Skyward Sword | 5
+Link's Awakening | LA; The Legend of Zelda: Link's Awakening | 5
+Echoes of Wisdom | The Legend of Zelda: Echoes of Wisdom | 4
+Zelda II: The Adventure of Link | Zelda II; The Adventure of Link | 3
+The Minish Cap | 3
+A Link Between Worlds | ALBW | 3
+Phantom Hourglass | 2
+Spirit Tracks | 2
+Oracle of Seasons | 2
+Oracle of Ages | 2
+Four Swords | 1
+Four Swords Adventures | 1
+Tri Force Heroes | 1
+
+## nin-0012 | medium | Name a game in the Kirby series
+notes: Any Kirby-titled game released before 2026, including spin-offs; remakes count as the original
+Kirby's Dream Land | Dream Land | 10
+Kirby Super Star | Super Star; Kirby Super Star Ultra | 10
+Kirby and the Forgotten Land | Forgotten Land | 12
+Kirby 64: The Crystal Shards | Kirby 64; The Crystal Shards | 8
+Kirby's Adventure | Kirby: Nightmare in Dream Land; Nightmare in Dream Land | 8
+Kirby's Epic Yarn | Epic Yarn; Kirby's Extra Epic Yarn | 7
+Kirby Air Ride | 6
+Kirby's Return to Dream Land | Return to Dream Land; Kirby's Adventure Wii; Kirby's Return to Dream Land Deluxe | 5
+Kirby Star Allies | Star Allies | 5
+Kirby: Planet Robobot | Planet Robobot | 4
+Kirby: Triple Deluxe | Triple Deluxe | 3
+Kirby & the Amazing Mirror | Amazing Mirror | 3
+Kirby's Dream Land 2 | 2
+Kirby's Dream Land 3 | 2
+Kirby: Canvas Curse | Canvas Curse | 2
+Kirby: Squeak Squad | Squeak Squad | 2
+Kirby Air Riders | 3
+Kirby Mass Attack | Mass Attack | 1
+Kirby and the Rainbow Curse | Rainbow Curse | 1
+Kirby's Pinball Land | 1
+Kirby's Dream Course | 1
+Kirby's Avalanche | 1
+Kirby's Block Ball | 1
+Kirby Tilt 'n' Tumble | 1
+Kirby's Star Stacker | 1
+Kirby Battle Royale | 1
+Kirby Fighters Deluxe | 1
+Kirby Fighters 2 | 1
+Kirby's Dream Buffet | 1
+Kirby's Blowout Blast | 1
+Team Kirby Clash Deluxe | 1
+Super Kirby Clash | 1
+
+## nin-0013 | hard | Name a boss from any Metroid game
+notes: Bosses from any Metroid game, 2D or Prime series
+Ridley | 18
+Mother Brain | 14
+Kraid | 12
+Meta Ridley | 5
+Phantoon | 5
+Dark Samus | 5
+Draygon | 4
+Crocomire | 4
+SA-X | 4
+Metroid Prime | 4
+Spore Spawn | 3
+Raven Beak | 3
+Botwoon | 2
+Golden Torizo | 2
+Omega Ridley | 2
+Thardus | 2
+Omega Pirate | 2
+Quadraxis | 2
+Nightmare | 2
+Queen Metroid | 2
+Mecha Ridley | 2
+Bomb Torizo | Torizo | 1
+Flaaghra | 1
+Sheegoth | 1
+Parasite Queen | 1
+Incinerator Drone | 1
+Chykka | 1
+Emperor Ing | 1
+Amorbis | 1
+Boost Guardian | 1
+Rundas | 1
+Ghor | 1
+Gandrayda | 1
+Mogenar | 1
+Helios | 1
+Berserker Lord | 1
+Gorea | 1
+Neo-Ridley | 1
+Yakuza | 1
+Serris | 1
+Arachnus | 1
+Diggernaut | 1
+Proteus Ridley | 1
+Corpius | 1
+Escue | 1
+Drogyga | 1
+Experiment No. Z-57 | Z-57 | 1
+Imago | 1
+
+## nin-0014 | medium | Name a course or secret level in Super Mario 64
+notes: Main painting courses, secret courses and Bowser stages of the original Super Mario 64
+Bob-omb Battlefield | 18
+Whomp's Fortress | 10
+Cool, Cool Mountain | 9
+Big Boo's Haunt | 9
+Jolly Roger Bay | 8
+Lethal Lava Land | 7
+Dire, Dire Docks | 7
+Tick Tock Clock | 7
+Hazy Maze Cave | 6
+Shifting Sand Land | 6
+Tiny-Huge Island | 5
+Rainbow Ride | 5
+Snowman's Land | 4
+Wet-Dry World | 4
+Tall, Tall Mountain | 4
+Princess's Secret Slide | Secret Slide; Peach's Secret Slide | 3
+Bowser in the Dark World | 2
+Bowser in the Fire Sea | 2
+Bowser in the Sky | 2
+Tower of the Wing Cap | 1
+Cavern of the Metal Cap | 1
+Vanish Cap Under the Moat | 1
+Wing Mario Over the Rainbow | 1
+The Secret Aquarium | 1
+
+## nin-0015 | easy | Name a starter Pokémon from a mainline game
+notes: The first-stage partner you can pick (or are given) at the start; Pikachu (Yellow/Let's Go) and Eevee (Let's Go) count
+Charmander | 16
+Bulbasaur | 14
+Squirtle | 14
+Chikorita | 6
+Cyndaquil | 6
+Totodile | 6
+Mudkip | 6
+Torchic | 5
+Piplup | 5
+Pikachu | 5
+Treecko | 4
+Froakie | 4
+Rowlet | 4
+Turtwig | 3
+Chimchar | 3
+Snivy | 3
+Tepig | 3
+Oshawott | 3
+Fennekin | 3
+Litten | 3
+Grookey | 3
+Scorbunny | 3
+Sprigatito | 3
+Fuecoco | 3
+Eevee | 3
+Chespin | 2
+Popplio | 2
+Sobble | 2
+Quaxly | 2
+
+## nin-0016 | hard | Name a partner character from a Paper Mario game
+notes: Party partners and Pixls who join Mario in a Paper Mario game
+Goombella | 10
+Vivian | 9
+Goombario | 8
+Kooper | 7
+Koops | 6
+Bombette | 6
+Admiral Bobbery | Bobbery | 6
+Flurrie | 6
+Bow | Lady Bow | 5
+Tippi | 5
+Olivia | 5
+Watt | 4
+Parakarry | 4
+Yoshi Kid | Yoshi | 4
+Bobby | 4
+Sushie | 3
+Lakilester | 3
+Ms. Mowz | 3
+Kersti | 3
+Huey | 3
+Thoreau | 2
+Boomer | 2
+Slim | 1
+Thudley | 1
+Carrie | 1
+Fleep | 1
+Cudge | 1
+Dottie | 1
+Barry | 1
+Dashell | 1
+Piccolo | 1
+Tiptron | 1
+Professor Toad | 1
+
+## nin-0017 | medium | Name a game in the Fire Emblem series
+notes: Any Fire Emblem game released before 2026, including spin-offs (Warriors, Heroes) and Tokyo Mirage Sessions #FE
+Fire Emblem: Three Houses | Three Houses | 18
+Fire Emblem Awakening | Awakening | 14
+Fire Emblem Fates | Fates; Birthright; Conquest; Revelation | 10
+Fire Emblem Engage | Engage | 9
+Fire Emblem: The Blazing Blade | Blazing Blade; Blazing Sword | 6
+Fire Emblem: Path of Radiance | Path of Radiance | 5
+Fire Emblem: The Sacred Stones | Sacred Stones | 5
+Fire Emblem Heroes | Heroes; FEH | 5
+Fire Emblem: Radiant Dawn | Radiant Dawn | 4
+Fire Emblem Echoes: Shadows of Valentia | Echoes; Shadows of Valentia | 4
+Fire Emblem: The Binding Blade | Binding Blade | 3
+Fire Emblem: Shadow Dragon and the Blade of Light | Shadow Dragon and the Blade of Light | 3
+Fire Emblem: Genealogy of the Holy War | Genealogy of the Holy War | 3
+Fire Emblem Warriors | 3
+Fire Emblem Warriors: Three Hopes | Three Hopes | 3
+Fire Emblem: Thracia 776 | Thracia 776 | 2
+Fire Emblem: Shadow Dragon | Shadow Dragon | 2
+Fire Emblem: Mystery of the Emblem | Mystery of the Emblem | 2
+Fire Emblem Gaiden | Gaiden | 2
+Tokyo Mirage Sessions #FE | Tokyo Mirage Sessions | 2
+Fire Emblem: New Mystery of the Emblem | New Mystery of the Emblem | 1
+
+## nin-0018 | easy | Name a power-up from the Super Mario series
+notes: Items that power up Mario in Super Mario platformers
+Super Mushroom | Mushroom | 18
+Fire Flower | 16
+Super Star | Starman; Star | 12
+Super Leaf | Raccoon Leaf; Leaf | 8
+Tanooki Suit | 6
+Cape Feather | Feather; Cape | 6
+Super Bell | Cat Suit; Cat Bell | 5
+1-Up Mushroom | 1-Up; Green Mushroom | 4
+Ice Flower | 4
+Mini Mushroom | 4
+Mega Mushroom | 4
+Propeller Mushroom | 4
+Frog Suit | 3
+Hammer Suit | 3
+Penguin Suit | 3
+Bee Mushroom | Bee Suit | 3
+Boo Mushroom | 2
+Boomerang Flower | 2
+Double Cherry | 2
+Gold Flower | 2
+Super Acorn | Acorn; Flying Squirrel Suit | 2
+Elephant Fruit | Elephant Mario | 2
+P-Wing | 2
+Metal Cap | 2
+Wing Cap | 2
+Wonder Flower | 2
+Spring Mushroom | 1
+Cloud Flower | 1
+Rock Mushroom | 1
+Super Crown | 1
+Bubble Flower | 1
+Drill Mushroom | 1
+Kuribo's Shoe | Goomba's Shoe | 1
+Vanish Cap | 1
+Lucky Bell | 1
+Invincibility Leaf | 1
+Blue Shell | 1
+Superball Flower | Superball | 1
+Carrot | Bunny Ears | 1
+
+## nin-0019 | medium | Name a fighter playable in Super Smash Bros. 64 or Melee
+notes: Fighters in the original Super Smash Bros. (N64) or Super Smash Bros. Melee
+Fox | Fox McCloud | 10
+Captain Falcon | 9
+Mario | 8
+Falco | Falco Lombardi | 7
+Marth | 7
+Link | 6
+Pikachu | 6
+Kirby | 5
+Jigglypuff | 5
+Samus | 5
+Sheik | 5
+Donkey Kong | DK | 4
+Ness | 4
+Yoshi | 4
+Luigi | 4
+Peach | Princess Peach | 4
+Ice Climbers | Popo; Nana | 4
+Ganondorf | 4
+Bowser | 3
+Dr. Mario | 3
+Pichu | 3
+Young Link | 3
+Mewtwo | 3
+Roy | 3
+Mr. Game & Watch | Game & Watch; G&W | 3
+Zelda | Princess Zelda | 2
+
+## nin-0020 | hard | Name a portrait ghost from the original Luigi's Mansion
+notes: Portrait ghosts from Luigi's Mansion (GameCube, 2001); King Boo does not count
+Chauncey | 10
+Boolossus | 8
+Bogmire | 8
+Madame Clairvoya | 6
+Neville | 5
+Lydia | 5
+Melody Pianissima | 4
+Mr. Luggs | 4
+Henry and Orville | Henry; Orville | 3
+The Floating Whirlindas | 3
+Shivers | 3
+Spooky | 3
+Biff Atlas | 3
+Nana | 3
+Vincent Van Gore | 3
+Slim Bankshot | 2
+Miss Petunia | 2
+Sue Pea | 2
+Jarvis | 2
+Uncle Grimmly | 2
+Sir Weston | 2
+Clockwork Soldiers | 2
+
+## nin-0021 | easy | Name a Nintendo 64 game
+notes: Any game released on the Nintendo 64
+Super Mario 64 | Mario 64; SM64 | 15
+The Legend of Zelda: Ocarina of Time | Ocarina of Time; OoT | 12
+GoldenEye 007 | GoldenEye | 12
+Mario Kart 64 | MK64 | 12
+Super Smash Bros. | Smash 64; Smash Bros 64 | 8
+Banjo-Kazooie | 8
+The Legend of Zelda: Majora's Mask | Majora's Mask | 6
+Donkey Kong 64 | DK64 | 6
+Star Fox 64 | Lylat Wars | 6
+Perfect Dark | 5
+Paper Mario | 4
+Diddy Kong Racing | 4
+Pokémon Stadium | 4
+Pokémon Snap | 4
+Conker's Bad Fur Day | 4
+Mario Party | 4
+Banjo-Tooie | 3
+Turok: Dinosaur Hunter | Turok | 3
+Mario Party 2 | 2
+Kirby 64: The Crystal Shards | Kirby 64 | 2
+Yoshi's Story | 2
+Wave Race 64 | 2
+F-Zero X | 2
+Pilotwings 64 | 2
+Star Wars: Rogue Squadron | Rogue Squadron | 2
+Star Wars: Shadows of the Empire | Shadows of the Empire | 2
+Star Wars Episode I: Racer | Star Wars Racer; Episode I Racer | 2
+Jet Force Gemini | 2
+WWF No Mercy | 2
+Mario Party 3 | 1
+1080° Snowboarding | 1
+Turok 2: Seeds of Evil | Turok 2 | 1
+Tony Hawk's Pro Skater | 1
+Excitebike 64 | 1
+Mario Tennis | 1
+Mario Golf | 1
+Pokémon Stadium 2 | 1
+Pokémon Puzzle League | 1
+Hey You, Pikachu! | 1
+Rayman 2: The Great Escape | Rayman 2 | 1
+Blast Corps | 1
+Body Harvest | 1
+Glover | 1
+Harvest Moon 64 | 1
+Resident Evil 2 | 1
+Duke Nukem 64 | 1
+Doom 64 | 1
+Mischief Makers | 1
+Sin and Punishment | 1
+Ogre Battle 64 | 1
+Castlevania 64 | 1
+Bomberman 64 | 1
+Mystical Ninja Starring Goemon | 1
+Cruis'n USA | 1
+Killer Instinct Gold | 1
+Mortal Kombat 4 | 1
+NFL Blitz | 1
+Space Station Silicon Valley | 1
+Chameleon Twist | 1
+Dr. Mario 64 | 1
+
+## nin-0022 | medium | Name a character from the Donkey Kong Country games or DK64
+notes: Kongs, animal buddies, villains and bosses from Donkey Kong Country 1–3, Returns, Tropical Freeze or Donkey Kong 64
+Donkey Kong | DK | 15
+Diddy Kong | Diddy | 13
+King K. Rool | K. Rool; Kaptain K. Rool; Baron K. Roolenstein | 12
+Dixie Kong | Dixie | 8
+Cranky Kong | Cranky | 8
+Funky Kong | Funky | 7
+Rambi | 5
+Candy Kong | Candy | 4
+Kiddy Kong | Kiddy | 4
+Wrinkly Kong | Wrinkly | 3
+Enguarde | 3
+Squawks | 3
+Swanky Kong | Swanky | 2
+Expresso | 2
+Rattly | 2
+Squitter | 2
+Kritter | 2
+Zinger | 2
+Kremling | Kremlings | 2
+Lanky Kong | Lanky | 2
+Tiny Kong | Tiny | 2
+Chunky Kong | Chunky | 2
+Winky | 1
+Ellie | 1
+Klump | 1
+Krusha | 1
+Klaptrap | 1
+Necky | 1
+Lord Fredrik | 1
+Tiki Tong | 1
+Gnawty | 1
+Kudgel | 1
+King Zing | 1
+Kleever | 1
+Krow | 1
+Belcha | 1
+Klubba | 1
+
+## nin-0023 | medium | Name a kingdom you can visit in Super Mario Odyssey
+notes: Kingdoms in Super Mario Odyssey, including post-game kingdoms
+Cap Kingdom | Bonneton | 8
+Cascade Kingdom | Fossil Falls | 7
+Sand Kingdom | Tostarena | 9
+Lake Kingdom | Lake Lamode | 5
+Wooded Kingdom | Steam Gardens | 6
+Cloud Kingdom | 3
+Lost Kingdom | Forgotten Isle | 4
+Metro Kingdom | New Donk City | 12
+Snow Kingdom | Shiveria | 6
+Seaside Kingdom | Bubblaine | 6
+Luncheon Kingdom | Mount Volbono | 6
+Ruined Kingdom | Crumbleden | 3
+Bowser's Kingdom | 6
+Moon Kingdom | Honeylune Ridge | 7
+Mushroom Kingdom | 6
+Dark Side | Rabbit Ridge | 2
+Darker Side | Culmina Crater | 2
+
+## nin-0024 | hard | Name a planet or area you fly through in Star Fox 64
+notes: Stages of Star Fox 64 (Lylat Wars)
+Corneria | 18
+Venom | 12
+Sector X | 6
+Meteo | 6
+Katina | 6
+Sector Y | 5
+Fichina | 4
+Sector Z | 4
+Solar | 4
+Macbeth | 4
+Titania | 4
+Aquas | 4
+Zoness | 4
+Area 6 | 4
+Bolse | Bolse Defense Outpost | 4
+
+## nin-0025 | easy | Name a special (non-villager) character from Animal Crossing
+notes: NPCs who are not regular villagers, from any Animal Crossing game
+Tom Nook | Nook | 20
+Isabelle | 18
+K.K. Slider | K.K.; Totakeke | 10
+Blathers | 8
+Celeste | 5
+Timmy | Timmy Nook | 5
+Tommy | Tommy Nook | 5
+Mabel | 4
+Mr. Resetti | Resetti | 4
+Sable | 3
+Redd | Crazy Redd; Jolly Redd | 3
+Daisy Mae | 3
+Gulliver | 3
+Brewster | 3
+Kapp'n | 3
+Label | 2
+Kicks | 2
+Leif | 2
+Harvey | 2
+Wisp | 2
+Pascal | 2
+C.J. | 2
+Flick | 2
+Digby | 2
+Rover | 2
+Joan | 1
+Luna | 1
+Orville | 1
+Wilbur | 1
+Lyle | 1
+Katrina | 1
+Saharah | 1
+Pelly | 1
+Phyllis | 1
+Pete | 1
+Jingle | 1
+Pavé | 1
+Zipper | Zipper T. Bunny | 1
+Franklin | 1
+Jack | 1
+Gracie | 1
+Porter | 1
+Booker | 1
+Copper | 1
+Lottie | 1
+Niko | 1
+Wardell | 1
+Cyrus | 1
+Reese | 1
+Don Resetti | 1
+
+## nin-0026 | medium | Name an upgrade or item Samus collects in a Metroid game
+notes: Suits, beams, weapons, visors and movement upgrades from any Metroid game
+Morph Ball | 12
+Screw Attack | 10
+Varia Suit | 9
+Missiles | Missile | 8
+Ice Beam | 8
+Gravity Suit | 7
+Space Jump | 7
+Power Bombs | Power Bomb | 6
+Speed Booster | 6
+Grapple Beam | 5
+Charge Beam | 5
+Bombs | Morph Ball Bombs; Bomb | 5
+Super Missiles | Super Missile | 5
+Wave Beam | 5
+Plasma Beam | 5
+Spazer | Spazer Beam | 3
+Hi-Jump Boots | High Jump Boots | 3
+Spring Ball | 3
+Spider Ball | 3
+Boost Ball | 3
+X-Ray Scope | X-Ray Visor | 3
+Thermal Visor | 2
+Phazon Suit | 2
+Dark Beam | 2
+Light Beam | 2
+Annihilator Beam | 2
+Energy Tank | E-Tank | 2
+Long Beam | 1
+Seeker Missiles | Seeker Launcher | 1
+Spin Boost | 1
+Flash Shift | 1
+Phantom Cloak | 1
+Storm Missile | 1
+Pulse Radar | 1
+Cross Bomb | 1
+Diffusion Beam | 1
+Wide Beam | 1
+Scan Visor | 1
+Echo Visor | 1
+Dark Suit | 1
+Light Suit | 1
+
+## nin-0027 | medium | Name a Nintendo series that has a fighter in Smash Ultimate
+notes: Nintendo-owned (or co-owned) series represented by at least one playable fighter in Super Smash Bros. Ultimate
+Super Mario | Mario | 14
+The Legend of Zelda | Zelda | 12
+Pokémon | 12
+Kirby | 9
+Donkey Kong | 8
+Metroid | 8
+Fire Emblem | 8
+Star Fox | 7
+Splatoon | 5
+Animal Crossing | 5
+EarthBound | Mother | 4
+F-Zero | 4
+Kid Icarus | 4
+Yoshi | 3
+Wario | WarioWare | 3
+Pikmin | 3
+Xenoblade Chronicles | Xenoblade | 3
+Ice Climber | Ice Climbers | 2
+Game & Watch | 2
+Wii Fit | 2
+Punch-Out!! | 2
+Duck Hunt | 2
+ARMS | 2
+R.O.B. | Robotic Operating Buddy | 1
+Mii | 1
+
+## nin-0028 | easy | Name a mainline Pokémon game
+notes: Core-series RPGs (Red/Blue through Legends: Z-A); each version counts separately
+Pokémon Red | Red | 12
+Pokémon Blue | Blue | 10
+Pokémon Gold | Gold | 8
+Pokémon Silver | Silver | 7
+Pokémon Yellow | Yellow | 6
+Pokémon Ruby | Ruby | 6
+Pokémon Emerald | Emerald | 6
+Pokémon Diamond | Diamond | 6
+Pokémon Sword | Sword | 6
+Pokémon Sapphire | Sapphire | 5
+Pokémon Crystal | Crystal | 5
+Pokémon Platinum | Platinum | 5
+Pokémon Black | Black | 5
+Pokémon X | X | 5
+Pokémon Shield | Shield | 5
+Pokémon Scarlet | Scarlet | 5
+Pokémon Pearl | Pearl | 4
+Pokémon FireRed | FireRed | 4
+Pokémon HeartGold | HeartGold | 4
+Pokémon SoulSilver | SoulSilver | 4
+Pokémon White | White | 4
+Pokémon Y | Y | 4
+Pokémon Sun | Sun | 4
+Pokémon Moon | Moon | 4
+Pokémon Violet | Violet | 4
+Pokémon Legends: Arceus | Legends Arceus; Arceus | 4
+Pokémon Legends: Z-A | Legends Z-A; Z-A | 4
+Pokémon LeafGreen | LeafGreen | 3
+Pokémon Black 2 | Black 2 | 2
+Pokémon White 2 | White 2 | 2
+Pokémon Omega Ruby | Omega Ruby | 2
+Pokémon Alpha Sapphire | Alpha Sapphire | 2
+Pokémon: Let's Go, Pikachu! | Let's Go Pikachu | 2
+Pokémon: Let's Go, Eevee! | Let's Go Eevee | 2
+Pokémon Brilliant Diamond | Brilliant Diamond | 2
+Pokémon Shining Pearl | Shining Pearl | 2
+Pokémon Green | Green | 2
+Pokémon Ultra Sun | Ultra Sun | 1
+Pokémon Ultra Moon | Ultra Moon | 1
+
+## nin-0029 | hard | Name a playable character in a mainline Xenoblade Chronicles game
+notes: Controllable party members in Xenoblade Chronicles (incl. Future Connected), X, 2 (incl. Torna) or 3 (incl. Future Redeemed)
+Shulk | 15
+Rex | 10
+Pyra | 9
+Reyn | 8
+Mythra | 8
+Fiora | 7
+Noah | 7
+Dunban | 6
+Riki | 6
+Melia | 6
+Nia | 6
+Mio | 6
+Tora | 4
+Zeke | 4
+Sharla | 3
+Poppi | 3
+Morag | 3
+Eunie | 3
+Taion | 3
+Lanz | 3
+Sena | 3
+Matthew | 2
+Elma | 2
+Lin | 2
+Jin | 2
+Nikol | 1
+Glimmer | 1
+Lora | 1
+Addam | 1
+Haze | 1
+Hugo | 1
+Brighid | 1
+Nene | 1
+Kino | 1
+Doug | 1
+Irina | 1
+Gwin | 1
+Lao | 1
+Phog | 1
+Celica | 1
+Nagi | 1
+Ethel | 1
+Cammuravi | 1
+Monica | 1
+Ashera | 1
+Zeon | 1
+Valdi | 1
+Miyabi | 1
+Triton | 1
+Juniper | 1
+Isurd | 1
+
+## nin-0030 | medium | Name a rival character from a mainline Pokémon game
+notes: Characters who act as the player's rival in a core-series game
+Blue | Gary; Green | 14
+Silver | 8
+Hop | 7
+Nemona | 6
+Barry | 5
+Hau | 5
+May | 4
+Wally | 4
+Bianca | 4
+N | 4
+Gladion | 4
+Bede | 4
+Marnie | 4
+Brendan | 3
+Cheren | 3
+Arven | 3
+Kieran | 3
+Hugh | 2
+Shauna | 2
+Serena | 2
+Calem | 2
+Penny | 2
+Tierno | 1
+Trevor | 1
+Carmine | 1
+Trace | 1
+Lucas | 1
+Dawn | 1
+Urbain | 1
+Taunie | 1
+
+## nin-0031 | easy | Name a character from the Legend of Zelda series
+notes: Any named character from a Zelda game (heroes, villains, allies, NPCs)
+Link | 20
+Zelda | Princess Zelda | 18
+Ganondorf | Ganon | 12
+Navi | 8
+Impa | 6
+Midna | 6
+Epona | 5
+Sheik | 5
+Skull Kid | 5
+Sidon | 5
+Tingle | 4
+Saria | 4
+Mipha | 4
+Revali | 4
+Ghirahim | 4
+Fi | 4
+Tetra | 3
+Ruto | Princess Ruto | 3
+Daruk | 3
+Urbosa | 3
+Purah | 3
+Kass | 3
+Beedle | 3
+Hestu | 3
+Groose | 3
+Malon | 3
+Happy Mask Salesman | 3
+King of Red Lions | King Daphnes | 2
+Darunia | 2
+Nabooru | 2
+Rauru | 2
+Riju | 2
+Yunobo | 2
+Teba | 2
+Paya | 2
+Demise | 2
+Vaati | 2
+Zant | 2
+Tatl | 2
+Great Deku Tree | Deku Tree | 2
+Kaepora Gaebora | 2
+Marin | 2
+Robbie | 1
+Ezlo | 1
+Agahnim | 1
+Talon | 1
+Ingo | 1
+Tael | 1
+Linebeck | 1
+Ravio | 1
+Hilda | 1
+Koume | 1
+Kotake | 1
+Mido | 1
+Dampé | 1
+Romani | 1
+Kafei | 1
+Anju | 1
+Tri | 1
+Sonia | 1
+Mineru | 1
+
+## nin-0032 | medium | Name a town or city in the Kanto or Johto region
+notes: Towns, cities and the Indigo Plateau as they appear in the Pokémon games
+Pallet Town | Pallet | 18
+Lavender Town | Lavender | 10
+Viridian City | Viridian | 8
+Cerulean City | Cerulean | 8
+Pewter City | Pewter | 6
+Celadon City | Celadon | 6
+Saffron City | Saffron | 6
+Vermilion City | Vermilion | 5
+Cinnabar Island | Cinnabar | 5
+Goldenrod City | Goldenrod | 5
+New Bark Town | New Bark | 5
+Fuchsia City | Fuchsia | 4
+Indigo Plateau | 3
+Violet City | Violet | 3
+Ecruteak City | Ecruteak | 3
+Cherrygrove City | Cherrygrove | 2
+Azalea Town | Azalea | 2
+Olivine City | Olivine | 2
+Cianwood City | Cianwood | 2
+Mahogany Town | Mahogany | 2
+Blackthorn City | Blackthorn | 2
+
+## nin-0033 | hard | Name an ocarina song from Ocarina of Time or Majora's Mask
+notes: Songs Link learns and plays on the ocarina in either game
+Song of Time | 12
+Zelda's Lullaby | 12
+Epona's Song | 10
+Saria's Song | 10
+Song of Storms | 10
+Song of Healing | 7
+Sun's Song | 5
+Minuet of Forest | 4
+Bolero of Fire | 4
+Serenade of Water | 4
+Song of Soaring | 4
+Requiem of Spirit | 3
+Nocturne of Shadow | 3
+Prelude of Light | 3
+Sonata of Awakening | 3
+Goron Lullaby | 3
+New Wave Bossa Nova | 2
+Elegy of Emptiness | 2
+Oath to Order | 2
+Inverted Song of Time | 2
+Song of Double Time | 2
+Scarecrow's Song | Scarecrow Song | 1
+
+## nin-0034 | medium | Name a GameCube game
+notes: Any game released on the Nintendo GameCube
+Super Smash Bros. Melee | Melee; Smash Melee | 15
+Super Mario Sunshine | Mario Sunshine | 10
+The Legend of Zelda: The Wind Waker | Wind Waker | 10
+Mario Kart: Double Dash!! | Double Dash; MKDD | 9
+Metroid Prime | 8
+Luigi's Mansion | 8
+Paper Mario: The Thousand-Year Door | Thousand-Year Door; TTYD | 5
+Pikmin | 5
+Resident Evil 4 | RE4 | 5
+Animal Crossing | 4
+The Legend of Zelda: Twilight Princess | Twilight Princess | 4
+Pikmin 2 | 3
+F-Zero GX | 3
+Eternal Darkness: Sanity's Requiem | Eternal Darkness | 3
+Metroid Prime 2: Echoes | Echoes | 3
+Sonic Adventure 2: Battle | Sonic Adventure 2 | 3
+Super Monkey Ball | 3
+Pokémon Colosseum | 3
+Kirby Air Ride | 3
+Tales of Symphonia | 3
+Star Fox Adventures | 3
+Resident Evil | REmake | 2
+Sonic Heroes | 2
+Pokémon XD: Gale of Darkness | Pokémon XD; Gale of Darkness | 2
+Fire Emblem: Path of Radiance | Path of Radiance | 2
+Star Wars Rogue Squadron II: Rogue Leader | Rogue Leader | 2
+Viewtiful Joe | 2
+Metal Gear Solid: The Twin Snakes | The Twin Snakes | 2
+Soulcalibur II | 2
+Super Monkey Ball 2 | 1
+Resident Evil Zero | Resident Evil 0 | 1
+Star Fox Assault | 1
+Skies of Arcadia Legends | 1
+Killer7 | 1
+Ikaruga | 1
+Baten Kaitos: Eternal Wings and the Lost Ocean | Baten Kaitos | 1
+Mario Party 4 | 1
+Mario Party 5 | 1
+Mario Party 6 | 1
+Mario Party 7 | 1
+Mario Golf: Toadstool Tour | 1
+Mario Power Tennis | 1
+Mario Superstar Baseball | 1
+Super Mario Strikers | 1
+Donkey Konga | 1
+Donkey Kong Jungle Beat | 1
+Wario World | 1
+Geist | 1
+TimeSplitters 2 | 1
+SSX Tricky | 1
+Harvest Moon: A Wonderful Life | 1
+Custom Robo | 1
+Chibi-Robo! | 1
+Wave Race: Blue Storm | 1
+1080°: Avalanche | 1
+Sonic Adventure DX | 1
+
+## nin-0035 | easy | Name a Legendary or Mythical Pokémon
+notes: Pokémon officially classed as Legendary or Mythical (Ultra Beasts and Paradox Pokémon do not count)
+Mewtwo | 16
+Mew | 12
+Rayquaza | 10
+Lugia | 8
+Articuno | 6
+Zapdos | 6
+Moltres | 6
+Ho-Oh | 6
+Groudon | 6
+Kyogre | 6
+Arceus | 6
+Dialga | 5
+Giratina | 5
+Celebi | 4
+Suicune | 4
+Jirachi | 4
+Deoxys | 4
+Palkia | 4
+Raikou | 3
+Entei | 3
+Latias | 3
+Latios | 3
+Darkrai | 3
+Reshiram | 3
+Zekrom | 3
+Koraidon | 3
+Miraidon | 3
+Regirock | 2
+Regice | 2
+Registeel | 2
+Shaymin | 2
+Victini | 2
+Kyurem | 2
+Xerneas | 2
+Yveltal | 2
+Zygarde | 2
+Solgaleo | 2
+Lunala | 2
+Necrozma | 2
+Zacian | 2
+Zamazenta | 2
+Cresselia | 1
+Heatran | 1
+Regigigas | 1
+Manaphy | 1
+Phione | 1
+Uxie | 1
+Mesprit | 1
+Azelf | 1
+Cobalion | 1
+Terrakion | 1
+Virizion | 1
+Keldeo | 1
+Meloetta | 1
+Genesect | 1
+Tornadus | 1
+Thundurus | 1
+Landorus | 1
+Diancie | 1
+Hoopa | 1
+Volcanion | 1
+Type: Null | 1
+Silvally | 1
+Cosmog | 1
+Cosmoem | 1
+Tapu Koko | 1
+Tapu Lele | 1
+Tapu Bulu | 1
+Tapu Fini | 1
+Magearna | 1
+Marshadow | 1
+Zeraora | 1
+Meltan | 1
+Melmetal | 1
+Eternatus | 1
+Kubfu | 1
+Urshifu | 1
+Zarude | 1
+Regieleki | 1
+Regidrago | 1
+Glastrier | 1
+Spectrier | 1
+Calyrex | 1
+Enamorus | 1
+Wo-Chien | 1
+Chien-Pao | 1
+Ting-Lu | 1
+Chi-Yu | 1
+Okidogi | 1
+Munkidori | 1
+Fezandipiti | 1
+Ogerpon | 1
+Terapagos | 1
+Pecharunt | 1
+
+## nin-0036 | hard | Name the main lord or protagonist of a mainline Fire Emblem game
+notes: Lords and main protagonists of the numbered/mainline games (avatars like Robin, Corrin, Byleth and Alear count)
+Marth | 14
+Ike | 12
+Roy | 9
+Chrom | 9
+Byleth | 8
+Corrin | 7
+Lyn | Lyndis | 6
+Alm | 5
+Celica | 5
+Hector | 5
+Eirika | 5
+Eliwood | 4
+Ephraim | 4
+Micaiah | 4
+Robin | 4
+Alear | 4
+Sigurd | 3
+Seliph | 3
+Leif | 3
+Edelgard | 3
+Dimitri | 3
+Claude | 3
+
+## nin-0037 | medium | Name a role-playing game starring Mario
+notes: Super Mario RPG, Paper Mario, Mario & Luigi and Mario + Rabbids games; remakes count as the original
+Super Mario RPG | Super Mario RPG: Legend of the Seven Stars | 14
+Paper Mario | Paper Mario 64; Mario Story | 14
+Paper Mario: The Thousand-Year Door | Thousand-Year Door; TTYD | 12
+Super Paper Mario | 6
+Mario & Luigi: Superstar Saga | Superstar Saga | 6
+Paper Mario: The Origami King | Origami King | 5
+Mario & Luigi: Bowser's Inside Story | Bowser's Inside Story | 5
+Paper Mario: Sticker Star | Sticker Star | 4
+Paper Mario: Color Splash | Color Splash | 3
+Mario & Luigi: Partners in Time | Partners in Time | 3
+Mario & Luigi: Dream Team | Dream Team | 3
+Mario & Luigi: Brothership | Brothership | 3
+Mario + Rabbids Kingdom Battle | Kingdom Battle | 3
+Mario & Luigi: Paper Jam | Paper Jam | 2
+Mario + Rabbids Sparks of Hope | Sparks of Hope | 2
+
+## nin-0038 | easy | Name a character from the Super Mario franchise
+notes: Named characters from Mario games (heroes, villains, allies); generic enemy species count only if listed
+Mario | 15
+Luigi | 14
+Princess Peach | Peach | 12
+Bowser | King Koopa | 12
+Yoshi | 10
+Toad | 8
+Wario | 7
+Princess Daisy | Daisy | 6
+Waluigi | 6
+Rosalina | 5
+Bowser Jr. | 5
+Donkey Kong | DK | 4
+Toadette | 3
+Birdo | 3
+King Boo | 3
+Kamek | 2
+Pauline | 2
+Toadsworth | 2
+Captain Toad | 2
+Professor E. Gadd | E. Gadd | 2
+Cappy | 2
+Diddy Kong | 2
+Nabbit | 1
+Lubba | 1
+Luma | 1
+Tiara | 1
+Larry Koopa | Larry | 1
+Morton Koopa Jr. | Morton | 1
+Wendy O. Koopa | Wendy | 1
+Iggy Koopa | Iggy | 1
+Roy Koopa | Roy | 1
+Lemmy Koopa | Lemmy | 1
+Ludwig von Koopa | Ludwig | 1
+Petey Piranha | 1
+Dry Bowser | 1
+Baby Mario | 1
+Baby Luigi | 1
+Baby Peach | 1
+Prince Florian | 1
+Foreman Spike | 1
+Boom Boom | 1
+Pom Pom | 1
+Wart | 1
+Tatanga | 1
+
+## nin-0039 | medium | Name a main weapon from any Splatoon game
+notes: Main weapons from Splatoon 1–3 (variants with a different kit count as the base weapon)
+Splattershot | 15
+Splat Roller | 10
+Splat Charger | 9
+Splat Dualies | 6
+E-liter 4K | E-liter | 5
+Aerospray | Aerospray MG | 4
+N-ZAP '85 | N-ZAP | 4
+Splattershot Jr. | 4
+Heavy Splatling | 4
+Dynamo Roller | 4
+Splattershot Pro | 3
+Mini Splatling | 3
+Hydra Splatling | 3
+Carbon Roller | 3
+Inkbrush | 3
+Octobrush | 3
+Luna Blaster | 3
+Blaster | 3
+Splat Brella | 3
+.52 Gal | 3
+Slosher | 3
+Range Blaster | 2
+Clash Blaster | 2
+Rapid Blaster | 2
+Tetra Dualies | 2
+Goo Tuber | 2
+Classic Squiffer | Squiffer | 2
+Jet Squelcher | 2
+.96 Gal | 2
+Splash-o-matic | 2
+Sploosh-o-matic | 2
+Tri-Slosher | 2
+Tri-Stringer | 2
+Splatana Stamper | 2
+Dapple Dualies | 1
+Glooga Dualies | 1
+Dualie Squelchers | 1
+Tenta Brella | 1
+Undercover Brella | 1
+Bamboozler 14 Mk I | Bamboozler | 1
+Ballpoint Splatling | 1
+Nautilus 47 | Nautilus | 1
+H-3 Nozzlenose | 1
+L-3 Nozzlenose | 1
+Squeezer | 1
+Flingza Roller | 1
+Sloshing Machine | 1
+Bloblobber | 1
+Explosher | 1
+REEF-LUX 450 | REEF-LUX | 1
+Splatana Wiper | 1
+Big Swig Roller | 1
+Splatterscope | 1
+Douser Dualies FF | 1
+Heavy Edit Splatling | 1
+Dread Wringer | 1
+Snipewriter 5H | 1
+S-BLAST '92 | 1
+Painbrush | 1
+Wellstring V | 1
+
+## nin-0040 | hard | Name a galaxy from Super Mario Galaxy or Super Mario Galaxy 2
+notes: Named galaxies (levels) in either game; the word "Galaxy" is optional
+Good Egg Galaxy | Good Egg | 12
+Gusty Garden Galaxy | Gusty Garden | 10
+Honeyhive Galaxy | Honeyhive | 6
+Battlerock Galaxy | Battlerock | 5
+Space Junk Galaxy | Space Junk | 4
+Ghostly Galaxy | Ghostly | 4
+Freezeflame Galaxy | Freezeflame | 4
+Dusty Dune Galaxy | Dusty Dune | 3
+Toy Time Galaxy | Toy Time | 3
+Beach Bowl Galaxy | Beach Bowl | 3
+Sweet Sweet Galaxy | Sweet Sweet | 3
+Melty Molten Galaxy | Melty Molten | 3
+Sky Station Galaxy | Sky Station | 3
+Rolling Green Galaxy | Rolling Green | 2
+Deep Dark Galaxy | Deep Dark | 2
+Dreadnought Galaxy | Dreadnought | 2
+Buoy Base Galaxy | Buoy Base | 2
+Gold Leaf Galaxy | Gold Leaf | 2
+Sea Slide Galaxy | Sea Slide | 2
+Bubble Breeze Galaxy | Bubble Breeze | 2
+Yoshi Star Galaxy | Yoshi Star | 2
+Supermassive Galaxy | Supermassive | 2
+Throwback Galaxy | Throwback | 2
+Clockwork Ruins Galaxy | Clockwork Ruins | 2
+Bonefin Galaxy | Bonefin | 1
+Honeyclimb Galaxy | Honeyclimb | 1
+Loopdeeloop Galaxy | Loopdeeloop | 1
+Flipswitch Galaxy | Flipswitch | 1
+Hurry-Scurry Galaxy | Hurry-Scurry | 1
+Matter Splatter Galaxy | Matter Splatter | 1
+Drip Drop Galaxy | Drip Drop | 1
+Bigmouth Galaxy | Bigmouth | 1
+Sand Spiral Galaxy | Sand Spiral | 1
+Boo's Boneyard Galaxy | Boo's Boneyard | 1
+Snow Cap Galaxy | Snow Cap | 1
+Rolling Gizmo Galaxy | Rolling Gizmo | 1
+Bubble Blast Galaxy | Bubble Blast | 1
+Loopdeeswoop Galaxy | Loopdeeswoop | 1
+Sling Pod Galaxy | Sling Pod | 1
+Grand Finale Galaxy | Grand Finale | 1
+Spin-Dig Galaxy | Spin-Dig | 1
+Fluffy Bluff Galaxy | Fluffy Bluff | 1
+Flip-Swap Galaxy | Flip-Swap | 1
+Rightside Down Galaxy | Rightside Down | 1
+Hightail Falls Galaxy | Hightail Falls | 1
+Puzzle Plank Galaxy | Puzzle Plank | 1
+Tall Trunk Galaxy | Tall Trunk | 1
+Cloudy Court Galaxy | Cloudy Court | 1
+Wild Glide Galaxy | Wild Glide | 1
+Honeybloom Galaxy | Honeybloom | 1
+Chompworks Galaxy | Chompworks | 1
+Battle Belt Galaxy | Battle Belt | 1
+Flipsville Galaxy | Flipsville | 1
+Starshine Beach Galaxy | Starshine Beach | 1
+Slipsand Galaxy | Slipsand | 1
+Shiverburn Galaxy | Shiverburn | 1
+Fleet Glide Galaxy | Fleet Glide | 1
+Haunty Halls Galaxy | Haunty Halls | 1
+Freezy Flake Galaxy | Freezy Flake | 1
+Upside Dizzy Galaxy | Upside Dizzy | 1
+Beat Block Galaxy | Beat Block | 1
+Melty Monster Galaxy | Melty Monster | 1
+Mario Squared Galaxy | Mario Squared | 1
+Grandmaster Galaxy | Grandmaster | 1
+Cosmic Cove Galaxy | Cosmic Cove | 1
+Boulder Bowl Galaxy | Boulder Bowl | 1
+Rolling Masterpiece Galaxy | Rolling Masterpiece | 1
+
+## nin-0041 | easy | Name an item or tool Link uses in a Zelda game
+notes: Equipment, weapons and key items from any Legend of Zelda game
+Master Sword | 16
+Hookshot | 12
+Boomerang | 10
+Bow | Hero's Bow; Bow and Arrow | 8
+Bombs | Bomb | 8
+Ocarina of Time | Ocarina; Fairy Ocarina | 6
+Hylian Shield | 6
+Iron Boots | 6
+Paraglider | 6
+Sheikah Slate | 5
+Lens of Truth | 4
+Megaton Hammer | 4
+Hover Boots | 4
+Mirror Shield | 4
+Slingshot | Fairy Slingshot | 4
+Pegasus Boots | 4
+Bottle | Empty Bottle | 4
+Bombchu | 3
+Magic Mirror | 3
+Clawshot | 3
+Deku Leaf | 3
+Lantern | 3
+Wind Waker | 3
+Light Arrows | 3
+Biggoron's Sword | 3
+Deku Nut | Deku Nuts | 2
+Deku Stick | Deku Sticks | 2
+Roc's Feather | 2
+Power Bracelet | 2
+Spinner | 2
+Ball and Chain | 2
+Gust Jar | 2
+Grappling Hook | 2
+Beetle | 2
+Fire Rod | 2
+Ice Rod | 2
+Cane of Somaria | 2
+Zora's Flippers | Flippers | 2
+Bug-Catching Net | Bug Net | 2
+Fishing Rod | 2
+Silver Arrows | 2
+Fire Arrows | 2
+Dominion Rod | 1
+Whip | 1
+Gust Bellows | 1
+Cane of Byrna | 1
+Sand Rod | 1
+Tornado Rod | 1
+Ice Arrows | 1
+Golden Gauntlets | 1
+Silver Gauntlets | 1
+Goron's Bracelet | 1
+Tri Rod | 1
+Mole Mitts | 1
+Magical Boomerang | 1
+
+## nin-0042 | medium | Name a boss you fight in a Kirby game
+notes: Bosses (including final and secret bosses) from any Kirby game
+King Dedede | Dedede | 18
+Meta Knight | 14
+Whispy Woods | 12
+Marx | 8
+Kracko | 6
+Magolor | 6
+Dark Matter | 5
+Galacta Knight | 4
+Zero | 4
+Nightmare | 4
+Dark Meta Knight | 3
+Queen Sectonia | Sectonia | 3
+Dyna Blade | 3
+Zero Two | 02 | 2
+Star Dream | 2
+Void Termina | 2
+Hyness | 2
+Taranza | 2
+Susie | 2
+Drawcia | 2
+Landia | 2
+Mr. Frosty | 2
+Bonkers | 2
+Lololo & Lalala | Lololo; Lalala | 2
+Mr. Shine & Mr. Bright | 2
+Dark Mind | 2
+Daroach | 2
+Masked Dedede | 2
+Morpho Knight | 2
+Miracle Matter | 1
+Kabula | 1
+Paintra | 1
+Pix | 1
+Heavy Lobster | 1
+Fatty Whale | 1
+Wham Bam Rock | 1
+Computer Virus | 1
+Kracko Jr. | 1
+Paint Roller | 1
+Fecto Forgo | 1
+Fecto Elfilis | 1
+Forgo Leon | 1
+Gorimondo | 1
+Pon & Con | 1
+Sphere Doomer | 1
+
+## nin-0043 | medium | Name a game released on the Wii U
+notes: Any retail or eShop game released on Wii U
+Mario Kart 8 | MK8 | 12
+Splatoon | 12
+Super Mario 3D World | 3D World | 10
+Super Smash Bros. for Wii U | Smash 4; Smash Wii U | 8
+Super Mario Maker | 8
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 8
+Nintendo Land | 6
+New Super Mario Bros. U | NSMBU | 6
+Donkey Kong Country: Tropical Freeze | Tropical Freeze | 5
+Pikmin 3 | 4
+The Legend of Zelda: The Wind Waker HD | Wind Waker HD | 4
+Xenoblade Chronicles X | 3
+Bayonetta 2 | 3
+The Legend of Zelda: Twilight Princess HD | Twilight Princess HD | 2
+Captain Toad: Treasure Tracker | Captain Toad | 2
+Yoshi's Woolly World | 2
+Star Fox Zero | 2
+Paper Mario: Color Splash | Color Splash | 2
+Hyrule Warriors | 2
+The Wonderful 101 | 2
+New Super Luigi U | 2
+Rayman Legends | 2
+Sonic Lost World | 2
+ZombiU | 1
+Lego City Undercover | 1
+Tokyo Mirage Sessions #FE | Tokyo Mirage Sessions | 1
+Devil's Third | 1
+Fatal Frame: Maiden of Black Water | 1
+Pokkén Tournament | 1
+Mario Party 10 | 1
+Wii Party U | 1
+Wii Fit U | 1
+Wii Sports Club | 1
+Game & Wario | 1
+Animal Crossing: amiibo Festival | 1
+Mario Tennis: Ultra Smash | 1
+Kirby and the Rainbow Curse | Rainbow Curse | 1
+Shovel Knight | 1
+Assassin's Creed III | 1
+Batman: Arkham City Armored Edition | 1
+Mass Effect 3: Special Edition | 1
+Call of Duty: Black Ops II | 1
+Minecraft: Wii U Edition | 1
+Mario & Sonic at the Sochi 2014 Olympic Winter Games | 1
+
+## nin-0044 | hard | Name an enemy or boss creature from a Pikmin game
+notes: Creatures from Pikmin 1–4 (Pikmin types themselves do not count)
+Red Bulborb | Bulborb | 12
+Emperor Bulblax | 6
+Burrowing Snagret | Snagret | 5
+Beady Long Legs | 5
+Dwarf Red Bulborb | Dwarf Bulborb | 4
+Wollywog | 4
+Puffstool | 3
+Smoky Progg | 3
+Goolix | 3
+Breadbug | 3
+Fiery Blowhog | 3
+Empress Bulblax | 3
+Waterwraith | 3
+Titan Dweevil | 3
+Sheargrub | 2
+Swooping Snitchbug | 2
+Water Dumple | 2
+Puffy Blowhog | 2
+Pearly Clamclamp | 2
+Mamuta | 2
+Iridescent Flint Beetle | 2
+Spotty Bulbear | 2
+Man-at-Legs | 2
+Fiery Bulblax | 2
+Shearwig | 1
+Wogpole | 1
+Honeywisp | 1
+Armored Cannon Beetle | Armored Cannon Beetle Larva | 1
+Withering Blowhog | 1
+Ranging Bloyster | 1
+Arachnode | 1
+Whiptongue Bulborb | 1
+Quaggled Mireclops | 1
+Sovereign Bulblax | 1
+Bloomcap Bloyster | 1
+Groovy Long Legs | 1
+Dandelfly | 1
+Ravenous Whiskerpillar | 1
+Jellyfloat | 1
+Peckish Aristocrab | 1
+Vehemoth Phosbat | 1
+Toady Bloyster | 1
+Plasm Wraith | 1
+Yellow Wollywog | 1
+Cloaking Burrow-nit | 1
+Hairy Bulborb | 1
+Snow Bulborb | 1
+Orange Bulborb | 1
+Segmented Crawbster | 1
+Raging Long Legs | 1
+Gatling Groink | 1
+Bumbling Snitchbug | 1
+Antenna Beetle | 1
+
+## nin-0045 | easy | Name a game Nintendo published for the original Switch
+notes: Games published by Nintendo for Nintendo Switch (not Switch 2 exclusives), released before 2026
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BotW | 14
+Mario Kart 8 Deluxe | MK8 Deluxe; Mario Kart 8 | 14
+Super Smash Bros. Ultimate | Smash Ultimate; Smash Bros. Ultimate | 14
+Animal Crossing: New Horizons | New Horizons; ACNH | 12
+Super Mario Odyssey | Mario Odyssey | 12
+The Legend of Zelda: Tears of the Kingdom | Tears of the Kingdom; TotK | 10
+Super Mario Bros. Wonder | Mario Wonder | 8
+Splatoon 3 | 7
+Luigi's Mansion 3 | 6
+Splatoon 2 | 5
+Kirby and the Forgotten Land | Forgotten Land | 5
+Metroid Dread | 4
+Fire Emblem: Three Houses | Three Houses | 4
+Pokémon Scarlet and Violet | Pokémon Scarlet; Pokémon Violet | 4
+Pokémon Sword and Shield | Pokémon Sword; Pokémon Shield | 3
+Pokémon Legends: Arceus | Legends Arceus | 3
+Pokémon Legends: Z-A | Legends Z-A | 3
+Super Mario Party | 3
+Mario Party Superstars | 3
+Xenoblade Chronicles 2 | 3
+Xenoblade Chronicles 3 | 3
+Pikmin 4 | 3
+The Legend of Zelda: Link's Awakening | Link's Awakening | 3
+The Legend of Zelda: Echoes of Wisdom | Echoes of Wisdom | 3
+Super Mario Maker 2 | 3
+Super Mario 3D World + Bowser's Fury | Bowser's Fury | 3
+Ring Fit Adventure | 3
+Nintendo Switch Sports | 3
+Super Mario Party Jamboree | Mario Party Jamboree | 2
+Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! | Let's Go Pikachu; Let's Go Eevee | 2
+Kirby Star Allies | 2
+Metroid Prime Remastered | 2
+Metroid Prime 4: Beyond | Metroid Prime 4 | 2
+Fire Emblem Engage | 2
+Xenoblade Chronicles: Definitive Edition | 2
+The Legend of Zelda: Skyward Sword HD | Skyward Sword HD | 2
+Super Mario 3D All-Stars | 2
+Paper Mario: The Origami King | Origami King | 2
+Paper Mario: The Thousand-Year Door | Thousand-Year Door | 2
+Super Mario RPG | 2
+Donkey Kong Country: Tropical Freeze | Tropical Freeze | 2
+ARMS | 2
+Astral Chain | 2
+Bayonetta 3 | 2
+Hyrule Warriors: Age of Calamity | Age of Calamity | 2
+Xenoblade Chronicles X: Definitive Edition | 1
+Pokémon Brilliant Diamond and Shining Pearl | Brilliant Diamond; Shining Pearl | 1
+Pikmin 3 Deluxe | 1
+New Super Mario Bros. U Deluxe | 1
+Mario & Luigi: Brothership | 1
+Donkey Kong Country Returns HD | 1
+Captain Toad: Treasure Tracker | Captain Toad | 1
+1-2-Switch | 1
+Clubhouse Games: 51 Worldwide Classics | Clubhouse Games | 1
+Game Builder Garage | 1
+Bayonetta 2 | 1
+Mario Tennis Aces | 1
+Mario Golf: Super Rush | 1
+Mario Strikers: Battle League | 1
+Princess Peach: Showtime! | 1
+Mario vs. Donkey Kong | 1
+Kirby's Return to Dream Land Deluxe | 1
+Kirby's Dream Buffet | 1
+Fire Emblem Warriors: Three Hopes | Three Hopes | 1
+Snipperclips | 1
+Nintendo Labo | 1
+Super Mario Galaxy + Super Mario Galaxy 2 | 1
+New Pokémon Snap | 1
+Pokémon Mystery Dungeon: Rescue Team DX | 1
+Detective Pikachu Returns | 1
+Advance Wars 1+2: Re-Boot Camp | 1
+Tetris 99 | 1
+Super Mario Bros. 35 | 1
+WarioWare: Get It Together! | 1
+WarioWare: Move It! | 1
+Everybody 1-2-Switch! | 1
+Big Brain Academy: Brain vs. Brain | 1
+
+## nin-0046 | medium | Name a fish you can catch in Animal Crossing: New Horizons
+notes: Fish from the New Horizons Critterpedia
+Sea Bass | 10
+Coelacanth | 8
+Great White Shark | Shark | 6
+Whale Shark | 5
+Oarfish | 4
+Barreleye | 4
+Koi | 4
+Goldfish | 4
+Stringfish | 3
+Golden Trout | 3
+Arowana | 3
+Arapaima | 3
+Dorado | 3
+Gar | 2
+Sturgeon | 2
+Salmon | 2
+King Salmon | 2
+Bluegill | 2
+Carp | 2
+Black Bass | 2
+Piranha | 2
+Clownfish | 2
+Puffer Fish | 2
+Tuna | 2
+Blue Marlin | 2
+Char | 1
+Cherry Salmon | 1
+Crucian Carp | 1
+Dace | 1
+Bitterling | 1
+Pale Chub | 1
+Loach | 1
+Pond Smelt | 1
+Sweetfish | 1
+Catfish | 1
+Giant Catfish | 1
+Giant Snakehead | 1
+Killifish | 1
+Crawfish | 1
+Soft-shelled Turtle | 1
+Snapping Turtle | 1
+Tadpole | 1
+Frog | 1
+Freshwater Goby | 1
+Yellow Perch | 1
+Tilapia | 1
+Pike | 1
+Angelfish | 1
+Betta | 1
+Neon Tetra | 1
+Rainbowfish | 1
+Guppy | 1
+Nibble Fish | 1
+Surgeonfish | 1
+Butterfly Fish | 1
+Napoleonfish | 1
+Zebra Turkeyfish | 1
+Anchovy | 1
+Horse Mackerel | 1
+Barred Knifejaw | 1
+Red Snapper | 1
+Dab | 1
+Olive Flounder | 1
+Squid | 1
+Moray Eel | 1
+Ribbon Eel | 1
+Giant Trevally | 1
+Mahi-mahi | 1
+Ocean Sunfish | 1
+Ray | 1
+Saw Shark | 1
+Hammerhead Shark | 1
+Suckerfish | 1
+Football Fish | 1
+Sea Horse | 1
+Mitten Crab | 1
+Ranchu Goldfish | 1
+Pop-eyed Goldfish | 1
+
+## nin-0047 | medium | Name a Pokémon spin-off game (not a core-series RPG)
+notes: Any Pokémon-branded game outside the mainline RPGs, released before 2026
+Pokémon GO | 12
+Pokémon Snap | 10
+Pokémon Stadium | 8
+Pokémon Mystery Dungeon | Mystery Dungeon | 6
+Pokémon Unite | 5
+Pokémon Colosseum | 4
+Pokémon Pinball | 4
+Pokkén Tournament | Pokkén | 4
+Detective Pikachu | 4
+New Pokémon Snap | 3
+Pokémon Trading Card Game | Pokémon TCG | 3
+Pokémon XD: Gale of Darkness | Pokémon XD | 2
+Pokémon Puzzle League | 2
+Pokémon Ranger | 2
+Pokémon Conquest | 2
+Pokémon Quest | 2
+Pokémon Masters EX | Pokémon Masters | 2
+Pokémon Sleep | 2
+Hey You, Pikachu! | 2
+Pokémon Café ReMix | Pokémon Café Mix | 1
+PokéPark Wii: Pikachu's Adventure | PokéPark | 1
+Pokémon Rumble | 1
+Pokémon Channel | 1
+Pokémon Dash | 1
+Pokémon Trozei! | 1
+Pokémon Battle Revolution | 1
+Pokémon Shuffle | 1
+Pokémon Picross | 1
+Pokémon Puzzle Challenge | 1
+Pokémon Smile | 1
+Pokémon Stadium 2 | 1
+Pokémon Duel | 1
+Pokémon Box: Ruby and Sapphire | Pokémon Box | 1
+
+## nin-0048 | easy | Name a Super Mario franchise game released on a Switch console
+notes: Mario-series games (incl. Luigi, Peach, Toad and spin-offs) on Switch or Switch 2, released before 2026
+Super Mario Odyssey | Mario Odyssey | 14
+Mario Kart 8 Deluxe | Mario Kart 8; MK8 Deluxe | 14
+Super Mario Bros. Wonder | Mario Wonder | 10
+Mario Kart World | 6
+Super Mario Maker 2 | 6
+Super Mario Party | 5
+Super Mario 3D World + Bowser's Fury | Bowser's Fury; Super Mario 3D World | 5
+Luigi's Mansion 3 | 5
+Mario Party Superstars | 4
+Paper Mario: The Origami King | Origami King | 4
+Super Mario Party Jamboree | Mario Party Jamboree | 3
+Mario Tennis Aces | 3
+Super Mario 3D All-Stars | 3
+New Super Mario Bros. U Deluxe | 3
+Paper Mario: The Thousand-Year Door | Thousand-Year Door; TTYD | 3
+Super Mario RPG | 3
+Mario + Rabbids Kingdom Battle | 3
+Mario Golf: Super Rush | 2
+Mario Strikers: Battle League | 2
+Captain Toad: Treasure Tracker | Captain Toad | 2
+Mario + Rabbids Sparks of Hope | 2
+Mario & Luigi: Brothership | 2
+Mario vs. Donkey Kong | 1
+Princess Peach: Showtime! | 1
+Mario Kart Live: Home Circuit | 1
+Super Mario Bros. 35 | 1
+Mario & Sonic at the Olympic Games Tokyo 2020 | 1
+Super Mario Galaxy + Super Mario Galaxy 2 | 1
+Luigi's Mansion 2 HD | 1
+
+## nin-0049 | hard | Name a pilot from the F-Zero series
+notes: Racers from any F-Zero game (SNES through GP Legend/Climax)
+Captain Falcon | 18
+Samurai Goroh | 8
+Black Shadow | 6
+Pico | 5
+Dr. Stewart | 5
+Jody Summer | 3
+Mighty Gazelle | 2
+Zoda | 2
+Baba | 2
+Octoman | 2
+Mr. EAD | 2
+Bio Rex | 2
+James McCloud | 2
+Blood Falcon | 2
+Silver Neelsen | 1
+Jack Levin | 1
+Kate Alen | 1
+Roger Buster | 1
+Michael Chain | 1
+Beastman | 1
+Leon | 1
+Super Arrow | 1
+Billy | 1
+John Tanaka | 1
+Draq | 1
+The Skull | 1
+Antonio Guster | 1
+Dr. Clash | 1
+Gomar & Shioh | 1
+PJ | 1
+Lily Flyer | 1
+Princia Ramode | 1
+Deathborn | 1
+Phoenix | 1
+Daigoro | 1
+QQQ | 1
+Spade | 1
+Digi-Boy | 1
+Don Genie | 1
+Miss Killer | 1
+
+## nin-0050 | medium | Name a Pokémon given a Mega Evolution in X/Y or ORAS
+notes: Mega Evolutions introduced in Pokémon X/Y or Omega Ruby/Alpha Sapphire (Primal Reversions and Legends: Z-A additions do not count)
+Charizard | 18
+Mewtwo | 8
+Lucario | 8
+Gengar | 7
+Rayquaza | 7
+Blaziken | 6
+Gardevoir | 5
+Blastoise | 5
+Gyarados | 5
+Garchomp | 5
+Venusaur | 4
+Tyranitar | 4
+Absol | 3
+Salamence | 3
+Metagross | 3
+Kangaskhan | 3
+Alakazam | 3
+Scizor | 3
+Sceptile | 3
+Swampert | 3
+Beedrill | 2
+Pidgeot | 2
+Altaria | 2
+Lopunny | 2
+Gallade | 2
+Ampharos | 2
+Mawile | 2
+Aggron | 2
+Heracross | 2
+Houndoom | 2
+Aerodactyl | 2
+Pinsir | 1
+Medicham | 1
+Manectric | 1
+Banette | 1
+Abomasnow | 1
+Latias | 1
+Latios | 1
+Slowbro | 1
+Steelix | 1
+Sableye | 1
+Sharpedo | 1
+Camerupt | 1
+Glalie | 1
+Audino | 1
+Diancie | 1
+
+## nin-0051 | easy | Name a game franchise owned by Nintendo
+notes: Series owned or co-owned by Nintendo (Pokémon counts); sub-series like Mario Kart count
+Super Mario | Mario | 16
+The Legend of Zelda | Zelda | 14
+Pokémon | 12
+Metroid | 8
+Kirby | 8
+Donkey Kong | 7
+Animal Crossing | 7
+Super Smash Bros. | Smash Bros. | 6
+Mario Kart | 6
+Splatoon | 6
+Fire Emblem | 6
+Star Fox | 5
+Pikmin | 4
+Mario Party | 3
+Xenoblade Chronicles | Xenoblade | 3
+Kid Icarus | 3
+EarthBound | Mother | 3
+F-Zero | 3
+Wii Sports | 3
+Yoshi | 2
+Wario | WarioWare | 2
+Punch-Out!! | 2
+Luigi's Mansion | 2
+Paper Mario | 2
+Advance Wars | 2
+Wii Fit | 1
+Golden Sun | 1
+Brain Age | 1
+Rhythm Heaven | 1
+Tomodachi Life | 1
+Chibi-Robo! | 1
+Custom Robo | 1
+Pushmo | 1
+BoxBoy! | 1
+ARMS | 1
+Ice Climber | 1
+Balloon Fight | 1
+Duck Hunt | 1
+Excite | Excitebike | 1
+Wave Race | 1
+Nintendogs | 1
+Ring Fit Adventure | 1
+Dr. Mario | 1
+Sin and Punishment | 1
+Mario & Luigi | 1
+Pilotwings | 1
+StarTropics | 1
+Fossil Fighters | 1
+Style Savvy | 1
+
+## nin-0052 | medium | Name a boss from any Super Mario game
+notes: Bosses from any Mario-branded game (platformers, RPGs, Luigi's Mansion etc.)
+Bowser | King Koopa | 20
+Bowser Jr. | 10
+King Boo | 8
+Petey Piranha | 5
+Boom Boom | 5
+King Bob-omb | Big Bob-omb | 5
+Koopalings | 5
+Wart | 4
+Kamek | 4
+Pom Pom | 3
+Whomp King | 3
+Fawful | 3
+Smithy | 3
+Shadow Queen | 3
+Tatanga | 2
+Eyerok | 2
+Big Boo | 2
+Larry Koopa | Larry | 2
+Morton Koopa Jr. | Morton | 2
+Wendy O. Koopa | Wendy | 2
+Iggy Koopa | Iggy | 2
+Roy Koopa | Roy | 2
+Lemmy Koopa | Lemmy | 2
+Ludwig von Koopa | Ludwig | 2
+Gooper Blooper | 2
+Dino Piranha | 2
+Madame Broode | 2
+Meowser | 2
+Fury Bowser | 2
+Dry Bowser | 2
+Cackletta | 2
+Count Bleck | 2
+Dimentio | 2
+Hooktail | 2
+Tubba Blubba | 2
+Sir Grodus | 2
+King Olly | 2
+Wiggler | 1
+Megaleg | 1
+Bouldergeist | 1
+Topmaniac | 1
+Chief Chilly | 1
+Kingfin | 1
+Major Burrows | 1
+Baron Brrr | 1
+Bugaboom | 1
+Topper | 1
+Rango | 1
+Spewart | 1
+Hariet | 1
+Torkdrift | 1
+Cookatiel | 1
+Knucklotec | 1
+RoboBrood | 1
+Ruined Dragon | 1
+
+## nin-0053 | hard | Name a game board from a Mario Party game
+notes: Party boards from any Mario Party game
+Yoshi's Tropical Island | 5
+Peach's Birthday Cake | 4
+DK's Jungle Adventure | 4
+Mario's Rainbow Castle | 4
+Bowser's Magma Mountain | 4
+Horror Land | 4
+Wario's Battle Canyon | 3
+Luigi's Engine Room | 3
+Eternal Star | 3
+Pirate Land | 3
+Space Land | 3
+Western Land | 2
+Mystery Land | 2
+Bowser Land | 2
+Chilly Waters | 2
+Deep Bloober Sea | 2
+Woody Woods | 2
+Waluigi's Island | 2
+Whomp's Domino Ruins | 2
+King Bob-omb's Powderkeg Mine | 2
+Megafruit Paradise | 2
+Kamek's Tantalizing Tower | 2
+Mega Wiggler's Tree Party | 2
+Rainbow Galleria | 2
+Goomba Lagoon | 2
+Spiny Desert | 1
+Creepy Cavern | 1
+Toad's Midway Madness | 1
+Goomba's Greedy Gala | 1
+Shy Guy's Jungle Jam | 1
+Boo's Haunted Bash | 1
+Koopa's Seaside Soiree | 1
+Bowser's Gnarly Party | 1
+Toy Dream | 1
+Rainbow Dream | 1
+Pirate Dream | 1
+Undersea Dream | 1
+Future Dream | 1
+Sweet Dream | 1
+Bowser's Nightmare | 1
+Towering Treetop | 1
+E. Gadd's Garage | 1
+Faire Square | 1
+Snowflake Lake | 1
+Castaway Bay | 1
+Clockwork Castle | 1
+Roll 'em Raceway | 1
+King Bowser's Keep | 1
+
+## nin-0054 | medium | Name a location in Breath of the Wild or Tears of the Kingdom
+notes: Named towns, regions and landmarks of Hyrule in BotW or TotK
+Hyrule Castle | 10
+Kakariko Village | Kakariko | 10
+Hateno Village | Hateno | 8
+Zora's Domain | 8
+Great Plateau | 8
+Goron City | 7
+Rito Village | 7
+Gerudo Town | 7
+Death Mountain | 7
+Lost Woods | 5
+Korok Forest | 5
+Lake Hylia | 4
+Tarrey Town | 4
+Gerudo Desert | 4
+Great Sky Island | 4
+Lurelin Village | Lurelin | 3
+Hyrule Field | 3
+Lookout Landing | 3
+Temple of Time | 3
+Faron | 2
+Akkala | 2
+Hebra | 2
+Lanayru | 2
+Eldin | 2
+Tabantha | 2
+Necluda | 2
+Eventide Island | 2
+Kara Kara Bazaar | 2
+Dueling Peaks | 2
+Ridgeland | 1
+Satori Mountain | 1
+Mount Lanayru | 1
+Riverside Stable | 1
+Outskirt Stable | 1
+Gerudo Highlands | 1
+Lomei Labyrinth | 1
+Typhlo Ruins | 1
+Hyrule Ridge | 1
+
+## nin-0055 | easy | Name a Wii game published by Nintendo
+notes: Games published by Nintendo for the Wii (any region)
+Wii Sports | 18
+Mario Kart Wii | 14
+Super Smash Bros. Brawl | Smash Brawl; Brawl | 12
+Super Mario Galaxy | 12
+New Super Mario Bros. Wii | NSMBW | 8
+Super Mario Galaxy 2 | 6
+Wii Sports Resort | 6
+Wii Fit | 5
+The Legend of Zelda: Skyward Sword | Skyward Sword | 5
+Wii Play | 4
+The Legend of Zelda: Twilight Princess | Twilight Princess | 4
+Donkey Kong Country Returns | 4
+Xenoblade Chronicles | 4
+Wii Party | 3
+Metroid Prime 3: Corruption | 3
+Kirby's Epic Yarn | 3
+Kirby's Return to Dream Land | 3
+Mario Party 8 | 3
+Super Paper Mario | 3
+Metroid: Other M | 2
+Mario Party 9 | 2
+Animal Crossing: City Folk | 2
+Punch-Out!! | 2
+Fire Emblem: Radiant Dawn | 2
+WarioWare: Smooth Moves | 2
+Mario Strikers Charged | 1
+Mario Super Sluggers | 1
+Wii Music | 1
+Wii Fit Plus | 1
+Wii Play: Motion | 1
+Wii Chess | 1
+Excite Truck | 1
+Excitebots: Trick Racing | 1
+Wario Land: Shake It! | 1
+Rhythm Heaven Fever | 1
+Pokémon Battle Revolution | 1
+PokéPark Wii: Pikachu's Adventure | 1
+Link's Crossbow Training | 1
+Disaster: Day of Crisis | 1
+The Last Story | 1
+Pandora's Tower | 1
+Sin and Punishment: Star Successor | 1
+Super Mario All-Stars 25th Anniversary Edition | 1
+Big Brain Academy: Wii Degree | 1
+Endless Ocean | 1
+Fortune Street | 1
+Metroid Prime Trilogy | 1
+
+## nin-0056 | hard | Name a character from the Mother / EarthBound series
+notes: Characters from Mother (EarthBound Beginnings), EarthBound or Mother 3
+Ness | 15
+Lucas | 10
+Giygas | 10
+Paula | 8
+Porky Minch | Porky; Pokey | 8
+Jeff | 7
+Poo | 6
+Mr. Saturn | 6
+Ninten | 5
+Claus | 4
+Kumatora | 4
+Duster | 3
+Boney | 3
+Flint | 3
+Buzz Buzz | 3
+Dr. Andonuts | 3
+Ana | 3
+Lloyd | 3
+Starman | 3
+Tony | 2
+Captain Strong | 2
+Apple Kid | 2
+Master Belch | 2
+Teddy | 2
+Tracy | 2
+King | 2
+Hinawa | 2
+Fassad | 2
+Masked Man | 2
+Picky Minch | Picky | 1
+Everdred | 1
+Orange Kid | 1
+Salsa | 1
+Ionia | 1
+Brickroad | 1
+Carpainter | 1
+Geldegarde Monotoli | 1
+Eve | 1
+Queen Mary | 1
+Wess | 1
+Leder | 1
+
+## nin-0057 | medium | Name a character from Fire Emblem: Three Houses
+notes: Named characters from Three Houses (including Cindered Shadows)
+Edelgard | 12
+Dimitri | 12
+Claude | 11
+Byleth | 10
+Rhea | 6
+Sothis | 6
+Felix | 6
+Hubert | 5
+Sylvain | 5
+Bernadetta | 5
+Hilda | 5
+Lysithea | 5
+Ingrid | 4
+Mercedes | 4
+Annette | 4
+Dedue | 4
+Dorothea | 4
+Ferdinand | 4
+Marianne | 4
+Seteth | 4
+Flayn | 4
+Ashe | 3
+Linhardt | 3
+Caspar | 3
+Petra | 3
+Lorenz | 3
+Raphael | 3
+Ignatz | 3
+Leonie | 3
+Jeralt | 3
+Hanneman | 2
+Manuela | 2
+Jeritza | 2
+Alois | 2
+Gilbert | 2
+Catherine | 2
+Shamir | 2
+Cyril | 2
+Yuri | 2
+Balthus | 1
+Constance | 1
+Hapi | 1
+Anna | 1
+Kronya | 1
+Solon | 1
+Thales | 1
+Cornelia | 1
+Nemesis | 1
+
+## nin-0058 | easy | Name a game released on the Nintendo 3DS
+notes: Any retail or eShop game released for the Nintendo 3DS family
+Mario Kart 7 | 10
+Super Mario 3D Land | 10
+Animal Crossing: New Leaf | New Leaf | 10
+The Legend of Zelda: A Link Between Worlds | A Link Between Worlds | 7
+Fire Emblem Awakening | Awakening | 7
+Pokémon X | 6
+The Legend of Zelda: Ocarina of Time 3D | Ocarina of Time 3D | 6
+Pokémon Y | 5
+Kid Icarus: Uprising | 5
+Luigi's Mansion: Dark Moon | Dark Moon | 5
+Super Smash Bros. for Nintendo 3DS | Smash 3DS | 5
+Pokémon Sun | 4
+Pokémon Moon | 4
+The Legend of Zelda: Majora's Mask 3D | Majora's Mask 3D | 4
+Fire Emblem Fates | 4
+New Super Mario Bros. 2 | 4
+Pokémon Omega Ruby | 3
+Kirby: Triple Deluxe | 3
+Kirby: Planet Robobot | 3
+Monster Hunter 4 Ultimate | 3
+Bravely Default | 3
+Tomodachi Life | 3
+Pokémon Alpha Sapphire | 2
+Fire Emblem Echoes: Shadows of Valentia | 2
+Metroid: Samus Returns | 2
+Monster Hunter Generations | 2
+Professor Layton and the Miracle Mask | 2
+Star Fox 64 3D | 2
+Paper Mario: Sticker Star | 2
+Mario & Luigi: Dream Team | 2
+Nintendogs + Cats | 2
+Resident Evil: Revelations | 2
+Pokémon Ultra Sun | 1
+Pokémon Ultra Moon | 1
+Xenoblade Chronicles 3D | 1
+Professor Layton vs. Phoenix Wright: Ace Attorney | 1
+Shin Megami Tensei IV | 1
+Persona Q: Shadow of the Labyrinth | 1
+Donkey Kong Country Returns 3D | 1
+Mario & Luigi: Paper Jam | 1
+Yoshi's New Island | 1
+Pokémon Super Mystery Dungeon | 1
+Pilotwings Resort | 1
+Steel Diver | 1
+Metal Gear Solid: Snake Eater 3D | 1
+Kingdom Hearts 3D: Dream Drop Distance | 1
+Miitopia | 1
+WarioWare Gold | 1
+Super Mario Maker for Nintendo 3DS | 1
+Hey! Pikmin | 1
+Ever Oasis | 1
+Poochy & Yoshi's Woolly World | 1
+Mario Party: Island Tour | 1
+Mario Party: Star Rush | 1
+Mario Tennis Open | 1
+Mario Golf: World Tour | 1
+Sonic Generations | 1
+Shovel Knight | 1
+Bravely Second: End Layer | 1
+Theatrhythm Final Fantasy | 1
+Code Name: S.T.E.A.M. | 1
+Animal Crossing: Happy Home Designer | 1
+Detective Pikachu | 1
+Fantasy Life | 1
+
+## nin-0059 | medium | Name a Pokémon introduced in Pokémon Gold and Silver
+notes: Generation 2 Pokémon (National Pokédex #152–#251)
+Lugia | 8
+Umbreon | 7
+Togepi | 6
+Espeon | 6
+Cyndaquil | 6
+Totodile | 6
+Chikorita | 5
+Typhlosion | 5
+Tyranitar | 5
+Ho-Oh | 5
+Scizor | 4
+Feraligatr | 4
+Pichu | 4
+Celebi | 4
+Suicune | 4
+Marill | 4
+Wobbuffet | 4
+Steelix | 3
+Ampharos | 3
+Mareep | 3
+Heracross | 3
+Unown | 3
+Raikou | 3
+Entei | 3
+Crobat | 3
+Meganium | 3
+Bayleef | 1
+Quilava | 1
+Croconaw | 1
+Sentret | 1
+Furret | 2
+Hoothoot | 2
+Noctowl | 1
+Ledyba | 1
+Ledian | 1
+Spinarak | 1
+Ariados | 1
+Chinchou | 1
+Lanturn | 1
+Cleffa | 1
+Igglybuff | 1
+Togetic | 1
+Natu | 1
+Xatu | 1
+Flaaffy | 1
+Bellossom | 1
+Azumarill | 1
+Sudowoodo | 2
+Politoed | 1
+Hoppip | 1
+Skiploom | 1
+Jumpluff | 1
+Aipom | 1
+Sunkern | 1
+Sunflora | 1
+Yanma | 1
+Wooper | 2
+Quagsire | 1
+Murkrow | 1
+Slowking | 1
+Misdreavus | 1
+Girafarig | 1
+Pineco | 1
+Forretress | 1
+Dunsparce | 1
+Gligar | 1
+Snubbull | 1
+Granbull | 1
+Qwilfish | 1
+Shuckle | 1
+Sneasel | 1
+Teddiursa | 1
+Ursaring | 1
+Slugma | 1
+Magcargo | 1
+Swinub | 1
+Piloswine | 1
+Corsola | 1
+Remoraid | 1
+Octillery | 1
+Delibird | 1
+Mantine | 1
+Skarmory | 1
+Houndour | 1
+Houndoom | 2
+Kingdra | 1
+Phanpy | 1
+Donphan | 1
+Porygon2 | 1
+Stantler | 1
+Smeargle | 1
+Tyrogue | 1
+Hitmontop | 1
+Smoochum | 1
+Elekid | 1
+Magby | 1
+Miltank | 1
+Blissey | 1
+Larvitar | 1
+Pupitar | 1
+
+## nin-0060 | hard | Name an Elite Four member or Champion from a Pokémon game
+notes: Elite Four members and Champions from core-series games (incl. Blueberry League in Scarlet/Violet DLC)
+Cynthia | 14
+Lance | 12
+Steven | Steven Stone | 8
+Leon | 8
+Blue | 7
+Lorelei | 5
+Bruno | 5
+Agatha | 5
+Karen | 4
+Will | 3
+Wallace | 3
+Iris | 3
+Diantha | 3
+Koga | 2
+Alder | 2
+Sidney | 2
+Phoebe | 2
+Glacia | 2
+Drake | 2
+Lucian | 2
+Grimsley | 2
+Malva | 2
+Acerola | 2
+Poppy | 2
+Larry | 2
+Geeta | 2
+Nemona | 2
+Aaron | 1
+Bertha | 1
+Flint | 1
+Shauntal | 1
+Caitlin | 1
+Marshal | 1
+Siebold | 1
+Wikstrom | 1
+Drasna | 1
+Hala | 1
+Olivia | 1
+Kahili | 1
+Molayne | 1
+Rika | 1
+Hassel | 1
+Kieran | 1
+Crispin | 1
+Amarys | 1
+Lacey | 1
+Drayton | 1
+
+## nin-0061 | easy | Name an evolved form of a starter Pokémon
+notes: Second or final stages of the starter Pokémon lines from the mainline games (Gen 1–9)
+Charizard | 15
+Blastoise | 9
+Venusaur | 8
+Greninja | 8
+Blaziken | 7
+Swampert | 5
+Incineroar | 5
+Infernape | 4
+Typhlosion | 4
+Feraligatr | 4
+Sceptile | 4
+Meganium | 3
+Cinderace | 3
+Decidueye | 3
+Empoleon | 3
+Torterra | 3
+Charmeleon | 3
+Ivysaur | 3
+Wartortle | 3
+Meowscarada | 3
+Skeledirge | 2
+Quaquaval | 2
+Rillaboom | 2
+Inteleon | 2
+Primarina | 2
+Samurott | 2
+Emboar | 2
+Serperior | 2
+Delphox | 2
+Chesnaught | 1
+Bayleef | 1
+Quilava | 1
+Croconaw | 1
+Grovyle | 1
+Combusken | 1
+Marshtomp | 1
+Grotle | 1
+Monferno | 1
+Prinplup | 1
+Servine | 1
+Pignite | 1
+Dewott | 1
+Quilladin | 1
+Braixen | 1
+Frogadier | 1
+Dartrix | 1
+Torracat | 1
+Brionne | 1
+Thwackey | 1
+Raboot | 1
+Drizzile | 1
+Floragato | 1
+Crocalor | 1
+Quaxwell | 1
+
+## nin-0062 | medium | Name a race of people from the Legend of Zelda series
+notes: Sentient peoples/races of Zelda (monster species like Bokoblins or Moblins do not count)
+Goron | Gorons | 14
+Zora | Zoras | 14
+Hylian | Hylians | 14
+Gerudo | 10
+Sheikah | 8
+Rito | 8
+Kokiri | 7
+Korok | Koroks | 7
+Deku | Deku Scrub; Deku Scrubs | 6
+Twili | 4
+Zonai | 4
+Minish | Picori | 3
+Mogma | 2
+Kikwi | 2
+Parella | 2
+Subrosian | 2
+Oocca | 2
+Lokomo | 2
+Anouki | 1
+Yook | 1
+Tokay | 1
+Yeti | 1
+
+## nin-0063 | medium | Name a Pokémon that has a regional form
+notes: Pokémon with an Alolan, Galarian, Hisuian or Paldean form
+Vulpix | 10
+Exeggutor | 10
+Ninetales | 8
+Raichu | 8
+Meowth | 7
+Ponyta | 6
+Diglett | 6
+Marowak | 5
+Growlithe | 5
+Rapidash | 4
+Sandshrew | 4
+Slowpoke | 4
+Articuno | 4
+Zapdos | 4
+Moltres | 4
+Arcanine | 4
+Wooper | 4
+Dugtrio | 3
+Typhlosion | 3
+Tauros | 3
+Zigzagoon | 3
+Muk | 3
+Geodude | 3
+Rattata | 3
+Weezing | 3
+Grimer | 2
+Golem | 2
+Raticate | 2
+Sandslash | 2
+Persian | 2
+Farfetch'd | 2
+Mr. Mime | 2
+Corsola | 2
+Darmanitan | 2
+Stunfisk | 2
+Voltorb | 2
+Zorua | 2
+Zoroark | 2
+Graveler | 1
+Linoone | 1
+Darumaka | 1
+Yamask | 1
+Slowbro | 1
+Slowking | 1
+Electrode | 1
+Qwilfish | 1
+Sneasel | 1
+Samurott | 1
+Lilligant | 1
+Braviary | 1
+Sliggoo | 1
+Goodra | 1
+Avalugg | 1
+Decidueye | 1
+
+## nin-0064 | hard | Name a character from the Splatoon series
+notes: Named characters from Splatoon 1–3 and their DLC (not weapons or species)
+Callie | 10
+Marie | 10
+Pearl | 9
+Marina | 9
+Shiver | 6
+Frye | 6
+Big Man | 6
+Captain Cuttlefish | Cap'n Cuttlefish | 5
+DJ Octavio | Octavio | 5
+Agent 3 | 4
+Agent 8 | 4
+Judd | 4
+Sheldon | 4
+Li'l Judd | 3
+Spyke | 3
+Mr. Grizz | 3
+Agent 4 | 2
+Annie | 2
+Jelonzo | 2
+Crusty Sean | 2
+Murch | 2
+Acht | 2
+Smallfry | 2
+Commander Tartar | Tartar | 2
+Moe | 1
+Harmony | 1
+
+## nin-0065 | easy | Name a Game Boy Advance game
+notes: Any game released for the Game Boy Advance
+Pokémon Emerald | 8
+Pokémon Ruby | 8
+Pokémon FireRed | 7
+Pokémon Sapphire | 6
+Pokémon LeafGreen | 5
+The Legend of Zelda: The Minish Cap | The Minish Cap | 5
+Metroid Fusion | 5
+Golden Sun | 5
+Mario Kart: Super Circuit | Super Circuit | 5
+Mario & Luigi: Superstar Saga | Superstar Saga | 5
+Metroid: Zero Mission | Zero Mission | 4
+Fire Emblem | Fire Emblem: The Blazing Blade | 4
+Advance Wars | 4
+Castlevania: Aria of Sorrow | Aria of Sorrow | 4
+Fire Emblem: The Sacred Stones | Sacred Stones | 3
+Kirby & the Amazing Mirror | Amazing Mirror | 3
+Wario Land 4 | 3
+WarioWare, Inc.: Mega Microgame$! | WarioWare, Inc. | 3
+Final Fantasy Tactics Advance | 3
+Mother 3 | 3
+Mega Man Zero | 3
+Mega Man Battle Network | 3
+Sonic Advance | 3
+Advance Wars 2: Black Hole Rising | Advance Wars 2 | 2
+Golden Sun: The Lost Age | The Lost Age | 2
+Super Mario Advance | 2
+Super Mario Advance 2: Super Mario World | Super Mario Advance 2 | 2
+Super Mario Advance 4: Super Mario Bros. 3 | Super Mario Advance 4 | 2
+Kirby: Nightmare in Dream Land | Nightmare in Dream Land | 2
+Castlevania: Circle of the Moon | Circle of the Moon | 2
+Castlevania: Harmony of Dissonance | Harmony of Dissonance | 2
+Sonic Advance 2 | 2
+Pokémon Mystery Dungeon: Red Rescue Team | 2
+Mario vs. Donkey Kong | 2
+Kingdom Hearts: Chain of Memories | Chain of Memories | 2
+F-Zero: Maximum Velocity | 2
+The Legend of Zelda: A Link to the Past & Four Swords | 2
+Super Mario Advance 3: Yoshi's Island | Super Mario Advance 3 | 1
+Sonic Battle | 1
+Tony Hawk's Pro Skater 2 | 1
+Doom | 1
+Harry Potter and the Sorcerer's Stone | 1
+Spyro: Season of Ice | 1
+Crash Bandicoot: The Huge Adventure | 1
+Drill Dozer | 1
+Mario Golf: Advance Tour | 1
+Mario Tennis: Power Tour | 1
+Mario Party Advance | 1
+Mario Pinball Land | 1
+Rhythm Tengoku | 1
+Boktai: The Sun Is in Your Hand | Boktai | 1
+Astro Boy: Omega Factor | 1
+Gunstar Super Heroes | 1
+Ninja Five-O | 1
+Metal Slug Advance | 1
+Final Fantasy I & II: Dawn of Souls | 1
+Final Fantasy IV Advance | 1
+Pokémon Pinball: Ruby & Sapphire | 1
+F-Zero: GP Legend | 1
+Fire Emblem: The Binding Blade | 1
+
+## nin-0066 | medium | Name a Pokémon revived from a fossil
+notes: Pokémon obtained by reviving a fossil in the core-series games, plus their evolutions
+Aerodactyl | 12
+Omanyte | 8
+Kabuto | 8
+Kabutops | 6
+Omastar | 5
+Tyrunt | 4
+Tyrantrum | 4
+Amaura | 3
+Aurorus | 3
+Cranidos | 3
+Rampardos | 3
+Shieldon | 3
+Lileep | 3
+Anorith | 3
+Archeops | 3
+Bastiodon | 2
+Cradily | 2
+Armaldo | 2
+Archen | 2
+Tirtouga | 2
+Carracosta | 2
+Dracozolt | 2
+Dracovish | 2
+Arctozolt | 1
+Arctovish | 1
+
+## nin-0067 | medium | Name a Mario-branded game for the Nintendo DS or 3DS
+notes: Games with Mario (or Luigi, Peach, Toad, Wario vs. Mario etc.) branding released on DS or 3DS
+New Super Mario Bros. | NSMB | 12
+Mario Kart DS | 12
+Mario Kart 7 | 10
+Super Mario 3D Land | 10
+Super Mario 64 DS | 6
+New Super Mario Bros. 2 | 5
+Mario Party DS | 4
+Luigi's Mansion: Dark Moon | Dark Moon | 4
+Mario & Luigi: Bowser's Inside Story | Bowser's Inside Story | 4
+Mario & Luigi: Partners in Time | Partners in Time | 3
+Mario & Luigi: Dream Team | Dream Team | 3
+Paper Mario: Sticker Star | Sticker Star | 3
+Mario Party: Island Tour | 2
+Mario Party: Star Rush | 2
+Mario Party: The Top 100 | 2
+Mario & Luigi: Paper Jam | Paper Jam | 2
+Mario Tennis Open | 2
+Mario Golf: World Tour | 2
+Super Mario Maker for Nintendo 3DS | 2
+Super Princess Peach | 2
+Mario & Luigi: Superstar Saga + Bowser's Minions | 1
+Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey | 1
+Mario Hoops 3-on-3 | 1
+Mario & Sonic at the Olympic Games | 1
+Mario vs. Donkey Kong 2: March of the Minis | 1
+Mario vs. Donkey Kong: Mini-Land Mayhem! | 1
+Mario and Donkey Kong: Minis on the Move | 1
+Mario vs. Donkey Kong: Tipping Stars | 1
+Luigi's Mansion | 1
+Mario Sports Superstars | 1
+Dr. Mario: Miracle Cure | 1
+Captain Toad: Treasure Tracker | 1
+Yoshi's Island DS | 1
+
+## nin-0068 | easy | Name a Pokémon based on a cat or big cat
+notes: Feline Pokémon (house cats, lions, tigers, etc.)
+Meowth | 18
+Persian | 8
+Litten | 6
+Incineroar | 6
+Sprigatito | 6
+Meowscarada | 5
+Shinx | 4
+Luxray | 5
+Espurr | 4
+Meowstic | 4
+Skitty | 4
+Glameow | 3
+Purrloin | 3
+Liepard | 3
+Torracat | 3
+Floragato | 3
+Litleo | 3
+Pyroar | 3
+Delcatty | 2
+Purugly | 2
+Luxio | 2
+Perrserker | 2
+Raikou | 2
+Zeraora | 2
+Solgaleo | 2
+Espeon | 2
+
+## nin-0069 | hard | Name a game in the Wario or WarioWare series
+notes: Wario Land, WarioWare and other games starring Wario, released before 2026
+WarioWare, Inc.: Mega Microgame$! | WarioWare, Inc.; Mega Microgames | 10
+Wario Land: Super Mario Land 3 | Wario Land; Super Mario Land 3 | 8
+WarioWare: Smooth Moves | Smooth Moves | 6
+Wario Land II | 5
+Wario Land 4 | 5
+WarioWare: Touched! | Touched! | 5
+Wario Land 3 | 4
+Wario Land: Shake It! | Shake It! | 4
+WarioWare: Twisted! | Twisted! | 4
+WarioWare Gold | 4
+WarioWare: Get It Together! | Get It Together! | 4
+Wario World | 3
+Wario's Woods | 3
+WarioWare: D.I.Y. | 3
+Game & Wario | 3
+WarioWare: Move It! | Move It! | 3
+Virtual Boy Wario Land | 2
+Wario: Master of Disguise | Master of Disguise | 2
+Wario Blast: Featuring Bomberman! | Wario Blast | 1
+Mario & Wario | 1
+WarioWare: Snapped! | 1
+
+## nin-0070 | medium | Name an animal species that villagers can be in Animal Crossing
+notes: Villager species across the Animal Crossing series (special characters' species do not count on their own)
+Cat | Cats | 10
+Dog | Dogs | 10
+Rabbit | Rabbits | 7
+Squirrel | Squirrels | 6
+Wolf | Wolves | 6
+Octopus | 6
+Bear | Bears | 5
+Duck | Ducks | 5
+Frog | Frogs | 5
+Cub | Bear cub | 4
+Penguin | Penguins | 4
+Eagle | Eagles | 4
+Bird | Birds | 4
+Horse | Horses | 4
+Deer | 4
+Sheep | 4
+Hamster | Hamsters | 4
+Mouse | Mice | 4
+Ostrich | 3
+Goat | Goats | 3
+Bull | Bulls | 3
+Pig | Pigs | 3
+Koala | 3
+Kangaroo | 3
+Gorilla | 3
+Monkey | 3
+Elephant | 3
+Lion | 3
+Tiger | 3
+Alligator | 3
+Chicken | 3
+Cow | 2
+Rhino | Rhinoceros | 2
+Hippo | Hippopotamus | 2
+Anteater | 2
+
+## nin-0071 | easy | Name an enemy from the Legend of Zelda series
+notes: Regular enemy types from any Zelda game (not unique named bosses)
+Bokoblin | 16
+Moblin | 12
+Lizalfos | 8
+Octorok | 10
+Keese | 7
+Stalfos | 7
+ReDead | 6
+Like Like | 6
+Lynel | 8
+Chuchu | 5
+Guardian | 6
+Deku Baba | 5
+Darknut | 4
+Wizzrobe | 4
+Hinox | 4
+Gibdo | 3
+Skulltula | 3
+Tektite | 3
+Peahat | 2
+Leever | 2
+Wallmaster | 3
+Floormaster | 1
+Poe | 3
+Armos | 2
+Beamos | 2
+Iron Knuckle | 3
+Dodongo | 2
+Dinolfos | 2
+Freezard | 2
+Molduga | 2
+Stone Talus | Talus | 3
+Pebblit | 1
+Yiga Footsoldier | Yiga | 2
+Gleeok | 2
+Frox | 1
+Bubble | 1
+Anti-Fairy | 1
+Rope | 1
+Ghini | 1
+Zol | 1
+Gel | 1
+Pols Voice | 1
+Vire | 1
+Goriya | 1
+Lanmola | 1
+Horriblin | 1
+Gloom Hands | 1
+Gohma Larva | 1
+Fire Keese | 1
+Ice Keese | 1
+
+## nin-0072 | medium | Name a baby Pokémon
+notes: Officially designated baby Pokémon (e.g. Pichu, Togepi)
+Pichu | 15
+Togepi | 12
+Riolu | 7
+Igglybuff | 6
+Cleffa | 6
+Munchlax | 6
+Happiny | 4
+Elekid | 4
+Magby | 4
+Smoochum | 4
+Tyrogue | 3
+Azurill | 3
+Wynaut | 3
+Bonsly | 3
+Mime Jr. | 3
+Budew | 2
+Chingling | 2
+Mantyke | 2
+Toxel | 2
+
+## nin-0073 | hard | Name a later-gen Pokémon that evolves from or into a Gen 1 Pokémon
+notes: Pokémon introduced after Gen 1 that are pre-evolutions or evolutions of an original 151 species (incl. regional-form evolutions)
+Umbreon | 9
+Espeon | 8
+Scizor | 8
+Crobat | 6
+Steelix | 6
+Sylveon | 6
+Pichu | 6
+Blissey | 4
+Magnezone | 4
+Leafeon | 4
+Glaceon | 4
+Politoed | 4
+Kingdra | 3
+Rhyperior | 3
+Electivire | 3
+Magmortar | 3
+Porygon2 | 3
+Porygon-Z | 3
+Slowking | 3
+Bellossom | 3
+Munchlax | 3
+Cleffa | 2
+Igglybuff | 2
+Smoochum | 2
+Elekid | 2
+Magby | 2
+Happiny | 2
+Tyrogue | 2
+Mime Jr. | 2
+Lickilicky | 2
+Tangrowth | 2
+Annihilape | 2
+Kleavor | 2
+Sirfetch'd | 2
+Perrserker | 1
+Mr. Rime | 1
+
+## nin-0074 | medium | Name a region from any Pokémon game
+notes: Regions from core-series and spin-off Pokémon games (anime-only regions do not count)
+Kanto | 16
+Johto | 10
+Hoenn | 10
+Sinnoh | 10
+Unova | 7
+Kalos | 7
+Alola | 7
+Galar | 7
+Paldea | 6
+Hisui | 4
+Kitakami | 2
+Orre | 2
+Sevii Islands | 1
+Fiore | 1
+Almia | 1
+Oblivia | 1
+Ransei | 1
+Ferrum | 1
+Lental | 1
+Aeos | 1
+Pasio | 1
+
+## nin-0075 | easy | Name a playable character from a Mario Party game
+notes: Characters playable on the board in any Mario Party game
+Mario | 15
+Luigi | 12
+Princess Peach | Peach | 10
+Yoshi | 9
+Wario | 8
+Waluigi | 7
+Princess Daisy | Daisy | 6
+Donkey Kong | DK | 6
+Toad | 5
+Bowser | 5
+Rosalina | 4
+Bowser Jr. | 4
+Toadette | 3
+Boo | 3
+Birdo | 3
+Diddy Kong | 3
+Dry Bones | 3
+Koopa Troopa | Koopa | 2
+Shy Guy | 2
+Goomba | 2
+Hammer Bro | 2
+Monty Mole | 1
+Pom Pom | 1
+Spike | 1
+Ninji | 1
+Pauline | 1
+Kamek | 1
+
+## nin-0076 | hard | Name an item that can appear in a Super Smash Bros. match
+notes: Usable items from any Super Smash Bros. game (Poké Ball Pokémon and Assist Trophy characters do not count individually)
+Hammer | 10
+Home-Run Bat | 10
+Smash Ball | 10
+Poké Ball | 9
+Beam Sword | 8
+Bob-omb | 7
+Assist Trophy | 6
+Maxim Tomato | 5
+Fan | 4
+Star Rod | 4
+Ray Gun | 4
+Banana Peel | 4
+Super Scope | 4
+Fire Flower | 4
+Heart Container | 4
+Motion-Sensor Bomb | 3
+Green Shell | 3
+Red Shell | 3
+Bunny Hood | 3
+Warp Star | 3
+Super Star | Starman | 3
+Dragoon | 3
+Mr. Saturn | 3
+Franklin Badge | 2
+Screw Attack | 2
+Freezie | 2
+Lip's Stick | 2
+Deku Nut | 2
+Super Mushroom | 2
+Poison Mushroom | 2
+Party Ball | 2
+Metal Box | 2
+Gooey Bomb | 2
+Golden Hammer | 2
+Spiny Shell | 2
+Bullet Bill | 2
+Super Leaf | 2
+Bombchu | 2
+Crate | 2
+Barrel Cannon | 1
+Food | 1
+Cloaking Device | 1
+Hothead | 1
+Smoke Ball | 1
+Pitfall | 1
+Unira | 1
+Boomerang | 1
+Killer Eye | 1
+Black Hole | 1
+Beehive | 1
+Boss Galaga | 1
+Rocket Belt | 1
+Ramblin' Evil Mushroom | 1
+Daybreak | 1
+Beetle | 1
+Fake Smash Ball | 1
+Ore Club | 1
+Steel Diver | 1
+Death's Scythe | 1
+Banana Gun | 1
+Staff | 1
+Killing Edge | 1
+Super Launch Star | 1
+Blast Box | 1
+Barrel | 1
+Capsule | 1
+Sandbag | 1
+Timer | 1
+Bumper | 1
+Flipper | 1
+Cracker Launcher | 1
+Lightning Bolt | 1
+Hocotate Bomb | 1
+Soccer Ball | 1
+Smart Bomb | 1
+
+## nin-0077 | medium | Name a bug you can catch in Animal Crossing: New Horizons
+notes: Insects and other critters from the New Horizons bug Critterpedia
+Tarantula | 10
+Scorpion | 8
+Common Butterfly | 6
+Monarch Butterfly | 4
+Emperor Butterfly | 3
+Agrias Butterfly | 2
+Peacock Butterfly | 2
+Tiger Butterfly | 3
+Yellow Butterfly | 3
+Common Bluebottle | 1
+Paper Kite Butterfly | 1
+Great Purple Emperor | 1
+Rajah Brooke's Birdwing | 1
+Queen Alexandra's Birdwing | 2
+Moth | 2
+Atlas Moth | 2
+Madagascan Sunset Moth | 1
+Long Locust | 1
+Migratory Locust | 1
+Rice Grasshopper | 1
+Grasshopper | 2
+Cricket | 2
+Bell Cricket | 1
+Mantis | 2
+Orchid Mantis | 2
+Honeybee | 2
+Wasp | 4
+Brown Cicada | 1
+Robust Cicada | 1
+Giant Cicada | 1
+Walker Cicada | 1
+Evening Cicada | 1
+Cicada Shell | 1
+Red Dragonfly | 1
+Darner Dragonfly | 1
+Banded Dragonfly | 1
+Damselfly | 1
+Firefly | 2
+Mole Cricket | 1
+Pondskater | 1
+Diving Beetle | 1
+Giant Water Bug | 1
+Stinkbug | 1
+Man-faced Stink Bug | 1
+Ladybug | 2
+Tiger Beetle | 1
+Jewel Beetle | 1
+Violin Beetle | 1
+Citrus Long-horned Beetle | 1
+Rosalia Batesi Beetle | 1
+Blue Weevil Beetle | 1
+Dung Beetle | 1
+Earth-boring Dung Beetle | 1
+Scarab Beetle | 2
+Drone Beetle | 1
+Goliath Beetle | 2
+Saw Stag | 1
+Miyama Stag | 1
+Giant Stag | 1
+Rainbow Stag | 1
+Cyclommatus Stag | 1
+Golden Stag | 2
+Giraffe Stag | 1
+Horned Dynastid | 1
+Horned Atlas | 1
+Horned Elephant | 1
+Horned Hercules | 1
+Walking Stick | 1
+Walking Leaf | 1
+Bagworm | 1
+Ant | 1
+Hermit Crab | 1
+Wharf Roach | 1
+Fly | 1
+Mosquito | 1
+Flea | 1
+Snail | 1
+Pill Bug | 1
+Centipede | 1
+Spider | 1
+
+## nin-0078 | easy | Name a Pokémon based on a bird
+notes: Bird-like Pokémon (including penguins and ducks)
+Pidgey | 10
+Pidgeot | 6
+Pidgeotto | 4
+Articuno | 6
+Zapdos | 5
+Moltres | 5
+Ho-Oh | 5
+Farfetch'd | 4
+Spearow | 3
+Fearow | 3
+Doduo | 3
+Dodrio | 3
+Hoothoot | 3
+Noctowl | 2
+Natu | 2
+Xatu | 2
+Murkrow | 3
+Honchkrow | 2
+Delibird | 2
+Skarmory | 2
+Taillow | 2
+Swellow | 2
+Wingull | 2
+Pelipper | 2
+Swablu | 2
+Altaria | 2
+Starly | 2
+Staravia | 1
+Staraptor | 2
+Chatot | 1
+Pidove | 1
+Tranquill | 1
+Unfezant | 1
+Ducklett | 1
+Swanna | 1
+Rufflet | 1
+Braviary | 1
+Vullaby | 1
+Mandibuzz | 1
+Fletchling | 1
+Fletchinder | 1
+Talonflame | 2
+Pikipek | 1
+Trumbeak | 1
+Toucannon | 1
+Rowlet | 4
+Dartrix | 1
+Decidueye | 2
+Oricorio | 1
+Rookidee | 1
+Corvisquire | 1
+Corviknight | 2
+Cramorant | 2
+Wattrel | 1
+Kilowattrel | 1
+Squawkabilly | 1
+Bombirdier | 1
+Flamigo | 1
+Torchic | 3
+Combusken | 1
+Blaziken | 2
+Piplup | 3
+Prinplup | 1
+Empoleon | 1
+Quaxly | 1
+Quaxwell | 1
+Quaquaval | 1
+Psyduck | 2
+Golduck | 1
+
+## nin-0079 | medium | Name a game with "Donkey Kong" in its title
+notes: Games with Donkey Kong (or DK) in the official title, released before 2026
+Donkey Kong Country | DKC | 14
+Donkey Kong | 15
+Donkey Kong 64 | DK64 | 10
+Donkey Kong Country 2: Diddy's Kong Quest | Donkey Kong Country 2; DKC2 | 8
+Donkey Kong Country Returns | DKC Returns | 6
+Donkey Kong Country: Tropical Freeze | Tropical Freeze | 6
+Donkey Kong Bananza | DK Bananza | 6
+Donkey Kong Jr. | Donkey Kong Junior | 5
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Donkey Kong Country 3; DKC3 | 4
+Mario vs. Donkey Kong | 4
+Donkey Kong Land | 3
+Donkey Konga | 3
+Donkey Kong Jungle Beat | Jungle Beat | 3
+Donkey Kong 3 | 2
+Donkey Kong (Game Boy) | Donkey Kong '94 | 2
+Donkey Kong Land 2 | 1
+Donkey Kong Land III | 1
+Donkey Konga 2 | 1
+DK: King of Swing | King of Swing | 1
+DK: Jungle Climber | Jungle Climber | 1
+Donkey Kong Barrel Blast | 1
+Mario vs. Donkey Kong 2: March of the Minis | 1
+Mario vs. Donkey Kong: Mini-Land Mayhem! | 1
+Mario vs. Donkey Kong: Tipping Stars | 1
+Mario and Donkey Kong: Minis on the Move | 1
+Donkey Kong Jr. Math | 1
+Donkey Kong Country Returns HD | 1
+Donkey Kong Hockey | 1
+Donkey Kong Circus | 1
+
+## nin-0080 | hard | Name a character from the Star Fox series
+notes: Named characters from any Star Fox game
+Fox McCloud | Fox | 18
+Falco Lombardi | Falco | 14
+Peppy Hare | Peppy | 12
+Slippy Toad | Slippy | 12
+Wolf O'Donnell | Wolf | 8
+Andross | 8
+General Pepper | 5
+Krystal | 6
+ROB 64 | ROB | 3
+Leon Powalski | Leon | 3
+Pigma Dengar | Pigma | 3
+Andrew Oikonny | Andrew | 2
+Panther Caroso | Panther | 2
+James McCloud | 3
+Bill Grey | 2
+Katt Monroe | 2
+Beltino Toad | 1
+Dash Bowman | 1
+Marcus McCloud | 1
+Lucy Hare | 1
+Amanda | 1
+Tricky | 1
+
+## nin-0081 | easy | Name a game released on the original Nintendo DS
+notes: Any game released for the original Nintendo DS family (DS, DS Lite, DSi)
+New Super Mario Bros. | NSMB | 12
+Mario Kart DS | 12
+Nintendogs | 8
+Animal Crossing: Wild World | Wild World | 7
+Pokémon Diamond | 6
+Brain Age | Dr. Kawashima's Brain Training | 6
+Pokémon Pearl | 5
+The Legend of Zelda: Phantom Hourglass | Phantom Hourglass | 5
+Super Mario 64 DS | 5
+Professor Layton and the Curious Village | 5
+Phoenix Wright: Ace Attorney | Ace Attorney | 5
+Pokémon Platinum | 4
+Pokémon HeartGold | 4
+Pokémon Black | 4
+Pokémon SoulSilver | 3
+Pokémon White | 3
+The Legend of Zelda: Spirit Tracks | Spirit Tracks | 3
+Mario & Luigi: Bowser's Inside Story | Bowser's Inside Story | 3
+Castlevania: Dawn of Sorrow | Dawn of Sorrow | 3
+The World Ends with You | TWEWY | 3
+Pokémon Black 2 | 2
+Pokémon White 2 | 2
+Mario & Luigi: Partners in Time | Partners in Time | 2
+Kirby Super Star Ultra | 2
+Kirby: Canvas Curse | Canvas Curse | 2
+Metroid Prime Hunters | 2
+Castlevania: Order of Ecclesia | Order of Ecclesia | 2
+Dragon Quest IX: Sentinels of the Starry Skies | Dragon Quest IX | 2
+Elite Beat Agents | 2
+Tetris DS | 2
+Mario Party DS | 2
+WarioWare: Touched! | 2
+Cooking Mama | 2
+Scribblenauts | 2
+Sonic Rush | 2
+Ghost Trick: Phantom Detective | Ghost Trick | 2
+Kirby: Squeak Squad | 1
+Castlevania: Portrait of Ruin | 1
+Chrono Trigger | 1
+Super Princess Peach | 1
+Yoshi's Island DS | 1
+Advance Wars: Dual Strike | 1
+Fire Emblem: Shadow Dragon | 1
+Pokémon Mystery Dungeon: Explorers of Sky | 1
+Pokémon Ranger | 1
+Picross DS | 1
+Rhythm Heaven | 1
+Big Brain Academy | 1
+Style Savvy | 1
+Mario Hoops 3-on-3 | 1
+Diddy Kong Racing DS | 1
+Star Fox Command | 1
+Clubhouse Games | 1
+Final Fantasy III | 1
+Final Fantasy IV | 1
+Kingdom Hearts 358/2 Days | 1
+Nine Hours, Nine Persons, Nine Doors | 999 | 1
+Radiant Historia | 1
+Okamiden | 1
+Hotel Dusk: Room 215 | 1
+Trauma Center: Under the Knife | 1
+Kirby Mass Attack | 1
+
+## nin-0082 | medium | Name a dungeon or temple from a Legend of Zelda game
+notes: Dungeons, temples and Divine Beasts from any Zelda game
+Water Temple | 12
+Forest Temple | 10
+Fire Temple | 8
+Shadow Temple | 7
+Spirit Temple | 6
+Temple of Time | 6
+Inside the Great Deku Tree | Great Deku Tree; Deku Tree | 6
+Dodongo's Cavern | 5
+Jabu-Jabu's Belly | 5
+Ganon's Castle | 4
+Woodfall Temple | 4
+Stone Tower Temple | 4
+Lakebed Temple | 4
+City in the Sky | 4
+Ice Cavern | 3
+Bottom of the Well | 3
+Snowhead Temple | 3
+Great Bay Temple | 3
+Tower of the Gods | 3
+Earth Temple | 3
+Wind Temple | 3
+Dragon Roost Cavern | 3
+Forsaken Fortress | 3
+Goron Mines | 3
+Arbiter's Grounds | 3
+Snowpeak Ruins | 3
+Palace of Twilight | 3
+Hyrule Castle | 3
+Skyview Temple | 3
+Ancient Cistern | 3
+Sandship | 3
+Eastern Palace | 3
+Ganon's Tower | 3
+Gerudo Training Ground | 2
+Forbidden Woods | 2
+Lanayru Mining Facility | 2
+Fire Sanctuary | 2
+Sky Keep | 2
+Desert Palace | 2
+Tower of Hera | 2
+Palace of Darkness | 2
+Swamp Palace | 2
+Skull Woods | 2
+Thieves' Town | 2
+Ice Palace | 2
+Misery Mire | 2
+Turtle Rock | 2
+Tail Cave | 2
+Divine Beast Vah Ruta | Vah Ruta | 2
+Divine Beast Vah Medoh | Vah Medoh | 2
+Divine Beast Vah Rudania | Vah Rudania | 2
+Divine Beast Vah Naboris | Vah Naboris | 2
+Lightning Temple | 2
+Bottle Grotto | 1
+Key Cavern | 1
+Angler's Tunnel | 1
+Catfish's Maw | 1
+Face Shrine | 1
+Eagle's Tower | 1
+Color Dungeon | 1
+Deepwood Shrine | 1
+Cave of Flames | 1
+Fortress of Winds | 1
+Temple of Droplets | 1
+Palace of Winds | 1
+Dark Hyrule Castle | 1
+
+## nin-0083 | hard | Name a character from the WarioWare series
+notes: Named characters from WarioWare games
+Wario | 12
+Ashley | 8
+Mona | 8
+9-Volt | 7
+Jimmy T. | 6
+Dribble | 6
+Spitz | 6
+Kat | 5
+Ana | 5
+Orbulon | 5
+Dr. Crygor | 4
+18-Volt | 4
+Mike | 3
+Penny | Penny Crygor | 3
+Red | 3
+Young Cricket | 3
+5-Volt | 3
+Master Mantis | 2
+Lulu | 2
+Pyoro | 2
+Fronk | 1
+Jimmy P. | 1
+
+## nin-0084 | medium | Name a Pokémon introduced in Ruby and Sapphire
+notes: Generation 3 Pokémon (National Pokédex #252–#386)
+Rayquaza | 8
+Blaziken | 7
+Mudkip | 7
+Gardevoir | 6
+Treecko | 5
+Torchic | 5
+Sceptile | 5
+Swampert | 5
+Groudon | 5
+Kyogre | 5
+Absol | 4
+Salamence | 4
+Metagross | 4
+Jirachi | 4
+Deoxys | 4
+Latias | 3
+Latios | 3
+Milotic | 3
+Flygon | 3
+Aggron | 3
+Wailord | 3
+Ralts | 3
+Zigzagoon | 3
+Poochyena | 2
+Mightyena | 2
+Shedinja | 2
+Sableye | 2
+Mawile | 2
+Altaria | 2
+Swablu | 2
+Bagon | 2
+Beldum | 2
+Breloom | 2
+Ludicolo | 2
+Slaking | 2
+Exploud | 2
+Plusle | 2
+Minun | 2
+Grovyle | 1
+Combusken | 1
+Marshtomp | 1
+Linoone | 1
+Wurmple | 1
+Silcoon | 1
+Beautifly | 1
+Cascoon | 1
+Dustox | 1
+Lotad | 1
+Lombre | 1
+Seedot | 1
+Nuzleaf | 1
+Shiftry | 1
+Taillow | 1
+Swellow | 1
+Wingull | 1
+Pelipper | 1
+Kirlia | 1
+Surskit | 1
+Masquerain | 1
+Shroomish | 1
+Slakoth | 1
+Vigoroth | 1
+Nincada | 1
+Ninjask | 1
+Whismur | 1
+Loudred | 1
+Makuhita | 1
+Hariyama | 1
+Azurill | 1
+Nosepass | 1
+Skitty | 1
+Delcatty | 1
+Aron | 1
+Lairon | 1
+Meditite | 1
+Medicham | 1
+Electrike | 1
+Manectric | 1
+Volbeat | 1
+Illumise | 1
+Roselia | 1
+Gulpin | 1
+Swalot | 1
+Carvanha | 1
+Sharpedo | 1
+Wailmer | 1
+Numel | 1
+Camerupt | 1
+Torkoal | 1
+Spoink | 1
+Grumpig | 1
+Spinda | 1
+Trapinch | 1
+Vibrava | 1
+Cacnea | 1
+Cacturne | 1
+Zangoose | 1
+Seviper | 1
+Lunatone | 1
+Solrock | 1
+Barboach | 1
+Whiscash | 1
+Corphish | 1
+Crawdaunt | 1
+Baltoy | 1
+Claydol | 1
+Lileep | 1
+Cradily | 1
+Anorith | 1
+Armaldo | 1
+Feebas | 1
+Castform | 1
+Kecleon | 1
+Shuppet | 1
+Banette | 1
+Duskull | 1
+Dusclops | 1
+Tropius | 1
+Chimecho | 1
+Wynaut | 1
+Snorunt | 1
+Glalie | 1
+Spheal | 1
+Sealeo | 1
+Walrein | 1
+Clamperl | 1
+Huntail | 1
+Gorebyss | 1
+Relicanth | 1
+Luvdisc | 1
+Shelgon | 1
+Metang | 1
+Regirock | 1
+Regice | 1
+Registeel | 1
+
+## nin-0085 | easy | Name a Pokémon based on a dog or wolf
+notes: Canine Pokémon (dogs, wolves, jackals)
+Growlithe | 12
+Arcanine | 10
+Lucario | 6
+Rockruff | 6
+Houndour | 5
+Houndoom | 5
+Poochyena | 5
+Mightyena | 5
+Lycanroc | 5
+Yamper | 5
+Lillipup | 4
+Snubbull | 3
+Granbull | 3
+Electrike | 3
+Manectric | 3
+Riolu | 3
+Boltund | 3
+Zacian | 3
+Greavard | 3
+Fidough | 3
+Smeargle | 2
+Herdier | 2
+Stoutland | 2
+Furfrou | 2
+Zamazenta | 2
+Maschiff | 2
+Mabosstiff | 2
+Houndstone | 2
+Dachsbun | 2
+Okidogi | 1
+
+## nin-0086 | hard | Name a game released for the Virtual Boy
+notes: Games released for Nintendo's Virtual Boy (1995–1996), Japan or North America
+Mario's Tennis | 8
+Virtual Boy Wario Land | Wario Land | 8
+Mario Clash | 6
+Red Alarm | 5
+Galactic Pinball | 4
+Teleroboxer | 4
+Panic Bomber | 3
+Vertical Force | 3
+Jack Bros. | 3
+3D Tetris | 3
+Golf | T&E Virtual Golf; Virtual Golf | 2
+Nester's Funky Bowling | 2
+Waterworld | 2
+V-Tetris | 1
+Innsmouth no Yakata | 1
+SD Gundam Dimension War | 1
+Virtual Lab | 1
+Virtual League Baseball | 1
+Virtual Fishing | 1
+Space Squash | 1
+Space Invaders Virtual Collection | 1
+Virtual Bowling | 1
+
+## nin-0087 | medium | Name a Pokémon with a Gigantamax form
+notes: Pokémon with a Gigantamax form in Sword and Shield (Eternamax Eternatus does not count)
+Charizard | 12
+Pikachu | 10
+Eevee | 6
+Snorlax | 6
+Gengar | 6
+Meowth | 5
+Lapras | 4
+Venusaur | 4
+Blastoise | 4
+Corviknight | 4
+Cinderace | 4
+Machamp | 3
+Butterfree | 3
+Rillaboom | 3
+Inteleon | 3
+Alcremie | 3
+Toxtricity | 3
+Kingler | 2
+Grimmsnarl | 2
+Hatterene | 2
+Orbeetle | 2
+Drednaw | 2
+Coalossal | 2
+Flapple | 2
+Appletun | 2
+Sandaconda | 2
+Centiskorch | 2
+Copperajah | 2
+Duraludon | 2
+Garbodor | 2
+Melmetal | 2
+Urshifu | 2
+
+## nin-0088 | easy | Name an entry in the Mario Party series
+notes: Mario Party-titled games released before 2026
+Mario Party | Mario Party 1 | 12
+Mario Party 2 | 8
+Super Mario Party | 8
+Mario Party Superstars | 7
+Super Mario Party Jamboree | Mario Party Jamboree | 6
+Mario Party 3 | 5
+Mario Party 4 | 4
+Mario Party 8 | 4
+Mario Party DS | 4
+Mario Party 5 | 3
+Mario Party 6 | 3
+Mario Party 7 | 3
+Mario Party 9 | 3
+Mario Party 10 | 2
+Mario Party: Island Tour | Island Tour | 2
+Mario Party: The Top 100 | The Top 100 | 2
+Mario Party: Star Rush | Star Rush | 1
+Mario Party Advance | 1
+Mario Party-e | 1
+
+## nin-0089 | medium | Name a leader or member of a villainous team in Pokémon
+notes: Named bosses, admins and members of evil teams in core-series or Colosseum/XD games
+Giovanni | 16
+Ghetsis | 7
+Archie | 6
+Maxie | 6
+Cyrus | 6
+Lysandre | 6
+N | 5
+Guzma | 5
+Lusamine | 5
+Chairman Rose | Rose | 4
+Jessie | 4
+James | 4
+Volo | 3
+Colress | 3
+Oleana | 2
+Penny | Cassiopeia | 2
+Archer | 2
+Ariana | 2
+Proton | 2
+Petrel | 2
+Courtney | 2
+Matt | 2
+Tabitha | 2
+Shelly | 2
+Mars | 2
+Jupiter | 2
+Saturn | 2
+Charon | 2
+Plumeria | 2
+Faba | 2
+Zinzolin | 1
+Xerosic | 1
+Aliana | 1
+Bryony | 1
+Celosia | 1
+Mable | 1
+Mela | 1
+Giacomo | 1
+Atticus | 1
+Ortega | 1
+Eri | 1
+Evice | 1
+Greevil | 1
+
+## nin-0090 | hard | Name a character from Kid Icarus: Uprising
+notes: Named characters from Kid Icarus: Uprising (3DS, 2012)
+Pit | 15
+Palutena | 12
+Dark Pit | Pittoo | 8
+Medusa | 8
+Hades | 8
+Viridi | 6
+Magnus | 4
+Phosphora | 3
+Pandora | 3
+Thanatos | 3
+Dyntos | 3
+Poseidon | 3
+Pyrrhon | 3
+Arlon | 2
+Cragalanche | 2
+Twinbellows | 2
+Gaol | 2
+Chaos Kin | 2
+Hewdraw | 2
+Centurions | 2
+Aurum Brain | 1
+Tempura Wizard | 1
+
+## nin-0091 | easy | Name a character from the Kirby series
+notes: Named characters and recurring creatures from any Kirby game
+Kirby | 18
+King Dedede | Dedede | 16
+Meta Knight | 14
+Waddle Dee | 10
+Bandana Waddle Dee | Bandana Dee | 5
+Waddle Doo | 4
+Whispy Woods | 5
+Magolor | 5
+Marx | 4
+Gooey | 3
+Adeleine | 2
+Ribbon | 2
+Dark Matter | 2
+Kracko | 2
+Susie | 2
+Taranza | 2
+Elfilin | 3
+Rick | 2
+Kine | 2
+Coo | 2
+Chuchu | 1
+Nago | 1
+Pitch | 1
+Gordo | 2
+Bronto Burt | 2
+Scarfy | 1
+Sir Kibble | 1
+Broom Hatter | 1
+Knuckle Joe | 1
+Chilly | 1
+Hot Head | 1
+Poppy Bros. Jr. | 1
+Rocky | 1
+Blade Knight | 1
+Sword Knight | 1
+Galacta Knight | 2
+Daroach | 1
+Zero | 1
+Nightmare | 1
+Queen Sectonia | 1
+Hyness | 1
+Dyna Blade | 1
+
+## nin-0092 | medium | Name a Pokémon from a pseudo-legendary evolution line
+notes: Members of the three-stage, 600-base-stat-total lines (Dratini to Frigibax lines)
+Dragonite | 12
+Garchomp | 10
+Tyranitar | 9
+Salamence | 8
+Metagross | 8
+Hydreigon | 5
+Dragapult | 5
+Goodra | 4
+Kommo-o | 3
+Baxcalibur | 3
+Dratini | 4
+Dragonair | 3
+Larvitar | 3
+Gible | 4
+Bagon | 3
+Beldum | 3
+Pupitar | 1
+Shelgon | 1
+Metang | 1
+Gabite | 1
+Deino | 1
+Zweilous | 1
+Goomy | 2
+Sliggoo | 1
+Jangmo-o | 1
+Hakamo-o | 1
+Dreepy | 2
+Drakloak | 1
+Frigibax | 1
+Arctibax | 1
+
+## nin-0093 | medium | Name a unit class from any Fire Emblem game
+notes: Character classes from Fire Emblem games (any localized English class name)
+Lord | 10
+Paladin | 8
+Swordmaster | 8
+Pegasus Knight | 8
+Mage | 7
+Cavalier | 7
+Myrmidon | 6
+Wyvern Rider | 6
+Knight | 5
+Archer | 5
+Sniper | 5
+Sage | 5
+Cleric | 5
+Hero | 5
+Mercenary | 5
+Fighter | 4
+Warrior | 4
+Berserker | 4
+Thief | 4
+Assassin | 4
+Great Knight | 4
+General | 4
+Falcon Knight | 4
+Wyvern Lord | 4
+Dancer | 4
+Troubadour | 3
+Valkyrie | 3
+Dark Mage | 3
+Sorcerer | 3
+Priest | 3
+Bishop | 3
+Pirate | 3
+Brigand | 2
+Bow Knight | 2
+Rogue | 2
+Bard | 2
+Monk | 2
+Shaman | 2
+Druid | 2
+Manakete | 2
+Tactician | 2
+Grandmaster | 2
+Dread Fighter | 2
+Dark Flier | 2
+Trickster | 2
+Ninja | 2
+Samurai | 2
+Oni Savage | 1
+Kitsune | 1
+Taguel | 1
+Mage Knight | 1
+Griffon Rider | 1
+Wyvern Knight | 1
+Halberdier | 1
+
+## nin-0094 | hard | Name a Pokémon introduced in Generation 8
+notes: New species from Sword and Shield (incl. DLC) or Legends: Arceus (National Pokédex #810–#905)
+Cinderace | 6
+Grookey | 5
+Scorbunny | 5
+Sobble | 5
+Zacian | 5
+Zamazenta | 4
+Eternatus | 4
+Wooloo | 5
+Corviknight | 4
+Dragapult | 4
+Rillaboom | 4
+Inteleon | 4
+Yamper | 3
+Toxtricity | 3
+Alcremie | 3
+Urshifu | 3
+Calyrex | 2
+Kubfu | 2
+Sirfetch'd | 2
+Cramorant | 3
+Morpeko | 2
+Kleavor | 2
+Wyrdeer | 2
+Ursaluna | 2
+Sneasler | 2
+Enamorus | 2
+Thwackey | 1
+Raboot | 1
+Drizzile | 1
+Skwovet | 1
+Greedent | 2
+Rookidee | 1
+Corvisquire | 1
+Blipbug | 1
+Dottler | 1
+Orbeetle | 1
+Nickit | 1
+Thievul | 1
+Gossifleur | 1
+Eldegoss | 1
+Dubwool | 1
+Chewtle | 1
+Drednaw | 1
+Boltund | 1
+Rolycoly | 1
+Carkol | 1
+Coalossal | 1
+Applin | 1
+Flapple | 1
+Appletun | 1
+Silicobra | 1
+Sandaconda | 1
+Arrokuda | 1
+Barraskewda | 1
+Toxel | 1
+Sizzlipede | 1
+Centiskorch | 1
+Clobbopus | 1
+Grapploct | 1
+Sinistea | 1
+Polteageist | 1
+Hatenna | 1
+Hattrem | 1
+Hatterene | 1
+Impidimp | 1
+Morgrem | 1
+Grimmsnarl | 1
+Obstagoon | 1
+Perrserker | 1
+Cursola | 1
+Mr. Rime | 1
+Runerigus | 1
+Milcery | 1
+Falinks | 1
+Pincurchin | 1
+Snom | 1
+Frosmoth | 1
+Stonjourner | 1
+Eiscue | 1
+Indeedee | 1
+Cufant | 1
+Copperajah | 1
+Dracozolt | 1
+Arctozolt | 1
+Dracovish | 1
+Arctovish | 1
+Duraludon | 1
+Dreepy | 1
+Drakloak | 1
+Zarude | 1
+Regieleki | 1
+Regidrago | 1
+Glastrier | 1
+Spectrier | 1
+Basculegion | 1
+Overqwil | 1
+
+## nin-0095 | easy | Name a Pokémon based on a plant, flower or fruit
+notes: Pokémon whose design is clearly based on a plant, flower, tree, mushroom or fruit
+Bulbasaur | 10
+Oddish | 8
+Venusaur | 5
+Ivysaur | 3
+Bellsprout | 5
+Chikorita | 4
+Exeggutor | 5
+Exeggcute | 2
+Vileplume | 3
+Gloom | 3
+Bellossom | 3
+Tangela | 3
+Weepinbell | 2
+Victreebel | 2
+Sunkern | 3
+Sunflora | 3
+Hoppip | 2
+Skiploom | 1
+Jumpluff | 1
+Bayleef | 1
+Meganium | 2
+Roselia | 3
+Roserade | 2
+Budew | 1
+Lotad | 2
+Lombre | 1
+Ludicolo | 2
+Seedot | 1
+Shroomish | 2
+Breloom | 1
+Cacnea | 2
+Cacturne | 1
+Lileep | 1
+Cradily | 1
+Tropius | 1
+Cherubi | 2
+Cherrim | 2
+Carnivine | 1
+Shaymin | 2
+Tangrowth | 1
+Petilil | 1
+Lilligant | 1
+Cottonee | 1
+Whimsicott | 1
+Foongus | 2
+Amoonguss | 2
+Maractus | 1
+Flabébé | 2
+Floette | 1
+Florges | 1
+Comfey | 1
+Fomantis | 1
+Lurantis | 1
+Morelull | 1
+Shiinotic | 1
+Bounsweet | 2
+Steenee | 1
+Tsareena | 1
+Gossifleur | 1
+Eldegoss | 1
+Applin | 2
+Flapple | 1
+Appletun | 1
+Bramblin | 1
+Brambleghast | 1
+Toedscool | 1
+Toedscruel | 1
+Capsakid | 1
+Scovillain | 1
+Smoliv | 1
+Dolliv | 1
+Arboliva | 1
+Dipplin | 1
+Hydrapple | 1
+
+## nin-0096 | medium | Name a planet or area Samus explores in a Metroid game
+notes: Planets, regions and areas from any Metroid game
+Zebes | Planet Zebes | 12
+Brinstar | 10
+Norfair | 10
+Tourian | 7
+SR388 | 7
+Crateria | 6
+Maridia | 6
+Tallon IV | 5
+Wrecked Ship | 4
+Chozo Ruins | 4
+Phendrana Drifts | 4
+Aether | 3
+ZDR | 3
+Magmoor Caverns | 3
+Phazon Mines | 3
+Tallon Overworld | 3
+Phaaze | 2
+Bryyo | 2
+Elysia | 2
+Norion | 2
+Agon Wastes | 2
+Torvus Bog | 2
+Sanctuary Fortress | 2
+Great Temple | 2
+Sky Town | 2
+Pirate Homeworld | 2
+Bottle Ship | 2
+B.S.L. Station | BSL | 2
+Artaria | 2
+Cataris | 1
+Dairon | 1
+Burenia | 1
+Ghavoran | 1
+Elun | 1
+Ferenia | 1
+Hanubia | 1
+Itorash | 1
+Chozodia | 1
+
+## nin-0097 | medium | Name a stage from Super Smash Bros. Melee
+notes: Stages in Super Smash Bros. Melee (GameCube), including unlockable and Past Stages
+Final Destination | FD | 14
+Battlefield | 12
+Pokémon Stadium | 8
+Fountain of Dreams | 7
+Yoshi's Story | 6
+Dream Land | 6
+Princess Peach's Castle | Peach's Castle | 5
+Corneria | 5
+Hyrule Temple | Temple | 5
+Brinstar | 4
+Kongo Jungle | 4
+Great Bay | 3
+Rainbow Cruise | 4
+Jungle Japes | 3
+Green Greens | 3
+Venom | 2
+Onett | 3
+Mute City | 3
+Big Blue | 2
+Fourside | 2
+Icicle Mountain | 2
+Poké Floats | 3
+Mushroom Kingdom | 2
+Mushroom Kingdom II | 1
+Flat Zone | 2
+Brinstar Depths | 2
+Yoshi's Island | 2
+Yoshi's Island (Past Stage) | 1
+Kongo Jungle (Past Stage) | 1
+
+## nin-0098 | easy | Name a Pokémon whose name starts with "Ch"
+notes: Any Pokémon species whose English name begins with the letters Ch
+Charmander | 18
+Charizard | 16
+Charmeleon | 10
+Chikorita | 8
+Chansey | 8
+Chimchar | 6
+Chespin | 4
+Chinchou | 3
+Chandelure | 4
+Chatot | 2
+Cherubi | 2
+Cherrim | 2
+Chingling | 2
+Chimecho | 2
+Chesnaught | 2
+Chewtle | 2
+Charjabug | 1
+Charcadet | 2
+Chi-Yu | 1
+Chien-Pao | 1
+
+## nin-0099 | hard | Name a character from Fire Emblem Awakening
+notes: Named characters (playable or not) from Fire Emblem Awakening
+Chrom | 14
+Lucina | 14
+Robin | 10
+Frederick | 6
+Lissa | 5
+Tharja | 5
+Cordelia | 4
+Sully | 3
+Virion | 3
+Stahl | 2
+Vaike | 3
+Miriel | 2
+Sumia | 3
+Kellam | 2
+Lon'qu | 3
+Ricken | 2
+Maribelle | 2
+Panne | 2
+Gaius | 2
+Gregor | 2
+Nowi | 3
+Libra | 2
+Anna | 2
+Olivia | 2
+Cherche | 2
+Henry | 3
+Say'ri | 1
+Tiki | 2
+Basilio | 1
+Flavia | 1
+Donnel | 2
+Owain | 2
+Inigo | 2
+Brady | 1
+Kjelle | 1
+Cynthia | 1
+Severa | 2
+Gerome | 1
+Morgan | 2
+Yarne | 1
+Laurent | 1
+Noire | 1
+Nah | 1
+Emmeryn | 3
+Walhart | 1
+Validar | 2
+Grima | 3
+Gangrel | 1
+Aversa | 1
+Priam | 1
+
+## nin-0100 | medium | Name a battle stage from any Splatoon game
+notes: Multiplayer stages (maps) from Splatoon, Splatoon 2 or Splatoon 3
+Walleye Warehouse | 6
+Saltspray Rig | 6
+Urchin Underpass | 6
+Moray Towers | 6
+The Reef | 6
+Blackbelly Skatepark | 5
+Arowana Mall | 5
+Port Mackerel | 4
+Camp Triggerfish | 4
+Kelp Dome | 4
+Bluefin Depot | 4
+Flounder Heights | 4
+Hammerhead Bridge | 4
+Museum d'Alfonsino | 3
+Mahi-Mahi Resort | 4
+Inkblot Art Academy | 4
+Starfish Mainstage | 3
+Humpback Pump Track | 3
+Musselforge Fitness | 3
+Sturgeon Shipyard | 3
+Manta Maria | 3
+Snapper Canal | 3
+MakoMart | 3
+Scorch Gorge | 4
+Eeltail Alley | 3
+Mincemeat Metalworks | 3
+Piranha Pit | 2
+Ancho-V Games | 2
+Shellendorf Institute | 2
+Goby Arena | 2
+Wahoo World | 2
+New Albacore Hotel | 2
+Skipper Pavilion | 2
+Hagglefish Market | 2
+Undertow Spillway | 2
+Brinewater Springs | 2
+Um'ami Ruins | 1
+Barnacle & Dime | 1
+Crableg Capital | 1
+Shipshape Cargo Co. | 1
+Robo ROM-en | 1
+Marlin Airport | 1
+Lemuria Hub | 1

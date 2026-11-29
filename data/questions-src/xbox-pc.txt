@@ -1,0 +1,3568 @@
+## xpc-0001 | easy | Name a hostile mob in Minecraft
+notes: Hostile mobs and bosses as of 2025; neutral mobs (Enderman, Zombified Piglin, Wolf…) do not count
+Creeper | 25
+Zombie | 18
+Skeleton | 15
+Spider | 10
+Witch | 6
+Slime | 5
+Phantom | 5
+Ghast | 6
+Blaze | 6
+Drowned | 4
+Wither Skeleton | 4
+Warden | 6
+Ender Dragon | 6
+Wither | 4
+Husk | 2
+Stray | 2
+Magma Cube | 3
+Guardian | 2
+Elder Guardian | 2
+Shulker | 2
+Silverfish | 2
+Endermite | 1
+Cave Spider | 2
+Pillager | 3
+Vindicator | 2
+Evoker | 2
+Vex | 1
+Ravager | 2
+Piglin | 2
+Piglin Brute | 1
+Hoglin | 1
+Zoglin | 1
+Zombie Villager | 2
+Breeze | 2
+Bogged | 1
+Creaking | 1
+
+## xpc-0002 | medium | Name a location in Albion from the Fable series
+notes: Towns, regions and landmarks from Fable, Fable II or Fable III (including The Lost Chapters)
+Bowerstone | Bowerstone Market; Bowerstone Old Town | 20
+Oakvale | 12
+Heroes' Guild | Guild of Heroes; Guild | 8
+Bloodstone | 8
+Brightwall | 6
+Westcliff | 5
+Oakfield | 6
+Rookridge | 4
+Wraithmarsh | 5
+Knothole Glade | 4
+Witchwood | 3
+Darkwood | 3
+Greatwood | 2
+Hook Coast | 3
+Snowspire | Snowspire Village | 2
+Northern Wastes | 2
+Necropolis | 1
+Lookout Point | 2
+Barrow Fields | 1
+Orchard Farm | 2
+Twinblade's Camp | 1
+Bower Lake | 2
+Fairfax Castle | 2
+Tattered Spire | The Spire | 3
+Brightwood | 2
+Silverpines | 2
+Mourningwood | 3
+Millfields | 2
+Mistpeak Valley | Mistpeak | 1
+Driftwood | 1
+Aurora | 2
+Temple of Light | 1
+Temple of Shadows | 1
+Hero Hill | 1
+Gypsy Camp | 1
+
+## xpc-0003 | medium | Name a game studio that Microsoft owns or has owned
+notes: Any studio owned by Microsoft at some point, including via the ZeniMax and Activision Blizzard acquisitions
+Mojang Studios | Mojang | 12
+Halo Studios | 343 Industries; 343 | 12
+Rare | 10
+Bethesda Game Studios | Bethesda | 10
+Blizzard Entertainment | Blizzard | 10
+The Coalition | 8
+Playground Games | Playground | 8
+id Software | 8
+Obsidian Entertainment | Obsidian | 7
+Turn 10 Studios | Turn 10 | 6
+Activision | 6
+Bungie | 6
+Arkane Studios | Arkane | 5
+Double Fine Productions | Double Fine | 5
+Ninja Theory | 5
+Infinity Ward | 5
+Treyarch | 5
+Lionhead Studios | Lionhead | 5
+MachineGames | 4
+King | 4
+Ensemble Studios | Ensemble | 3
+Compulsion Games | Compulsion | 3
+Undead Labs | 3
+inXile Entertainment | inXile | 3
+ZeniMax Online Studios | 3
+Sledgehammer Games | 3
+Raven Software | 3
+Tango Gameworks | 2
+World's Edge | 2
+High Moon Studios | 2
+Beenox | 2
+Toys for Bob | 1
+Twisted Pixel Games | Twisted Pixel | 1
+Press Play | 1
+FASA Studio | 1
+Digital Anvil | 1
+Roundhouse Studios | 1
+
+## xpc-0004 | easy | Name an item dropped by a mob in Minecraft
+notes: Items mobs drop when killed or give when sheared/milked/bred, as of 2025
+Bone | 12
+String | 10
+Gunpowder | 10
+Rotten Flesh | 10
+Ender Pearl | 10
+Blaze Rod | 6
+Leather | 6
+Feather | 5
+Spider Eye | 5
+Slimeball | 5
+Wool | 4
+Ghast Tear | 4
+Ink Sac | 4
+Arrow | 3
+Raw Beef | 3
+Raw Porkchop | 3
+Raw Chicken | 3
+Egg | 3
+Magma Cream | 3
+Phantom Membrane | 3
+Nether Star | 3
+Totem of Undying | 3
+Shulker Shell | 3
+Glow Ink Sac | 2
+Rabbit Hide | 2
+Rabbit's Foot | 2
+Prismarine Shard | 2
+Prismarine Crystals | 2
+Nautilus Shell | 1
+Turtle Scute | Scute | 2
+Armadillo Scute | 1
+Breeze Rod | 2
+Dragon's Breath | 1
+Raw Mutton | 2
+Raw Cod | 1
+Trident | 2
+
+## xpc-0005 | hard | Name an advancement in Minecraft
+notes: Java Edition advancement titles as of 2025
+Stone Age | 6
+Diamonds! | 6
+We Need to Go Deeper | 5
+Free the End | 5
+Getting an Upgrade | 4
+Acquire Hardware | 4
+Suit Up | 4
+Hot Stuff | 3
+Isn't It Iron Pick | 3
+Not Today, Thank You | 3
+Ice Bucket Challenge | 3
+Cover Me with Diamonds | 3
+Enchanter | 3
+Zombie Doctor | 3
+Eye Spy | 3
+The Next Generation | 3
+Monster Hunter | 3
+Adventuring Time | 3
+How Did We Get Here? | 3
+A Balanced Diet | 3
+Serious Dedication | 2
+Remote Getaway | 2
+The City at the End of the Game | 2
+Sky's the Limit | 2
+Great View From Up Here | 2
+Sniper Duel | 2
+Return to Sender | 2
+Monsters Hunted | 2
+Hired Help | 2
+Two by Two | 2
+A Seedy Place | 2
+Best Friends Forever | 2
+Hot Tourist Destinations | 2
+Those Were the Days | 2
+Oh Shiny | 2
+Subspace Bubble | 2
+A Terrible Fortress | 2
+Spooky Scary Skeleton | 2
+Withering Heights | 2
+Local Brewery | 2
+Bring Home the Beacon | 2
+Beaconator | 2
+Into Fire | 2
+Uneasy Alliance | 2
+Cover Me in Debris | 2
+Hidden in the Depths | 2
+Who is Cutting Onions? | 2
+Very Very Frightening | 2
+Postmortem | 2
+Voluntary Exile | 2
+Hero of the Village | 2
+Sweet Dreams | 2
+Sound of Music | 1
+Light as a Rabbit | 1
+Sneak 100 | 1
+Fishy Business | 1
+Tactical Fishing | 1
+Bullseye | 1
+Ol' Betsy | 1
+Total Beelocation | 1
+Bee Our Guest | 1
+Wax On | 1
+Wax Off | 1
+Whatever Floats Your Goat! | 1
+Star Trader | 1
+It Spreads | 1
+Surge Protector | 1
+Caves & Cliffs | 1
+Respecting the Remnants | 1
+Smells Interesting | 1
+Planting the Past | 1
+Crafting a New Look | 1
+Smithing with Style | 1
+Isn't It Scute? | 1
+Under Lock and Key | 1
+Over-Overkill | 1
+Who Needs Rockets? | 1
+Crafters Crafting Crafters | 1
+Lighten Up | 1
+Revaulting | 1
+Blowback | 1
+Arbalistic | 1
+Country Lode, Take Me Home | 1
+The Parrots and the Bats | 1
+The Healing Power of Friendship | 1
+Glow and Behold | 1
+You Need a Mint | 1
+The End... Again... | 1
+
+## xpc-0006 | medium | Name a character from Portal or Portal 2
+notes: Characters, cores and personalities from Valve's Portal games
+GLaDOS | 25
+Chell | 20
+Wheatley | 15
+Cave Johnson | 10
+Weighted Companion Cube | Companion Cube | 8
+Space Core | 6
+Atlas | 5
+P-body | 5
+Caroline | 4
+Turret | Turrets | 4
+Doug Rattmann | Rattmann; Rat Man | 2
+Adventure Core | Rick | 2
+Fact Core | 2
+Morality Core | 2
+Curiosity Core | 2
+Anger Core | 2
+Intelligence Core | 1
+Animal King | Animal King Turret | 1
+Oracle Turret | 1
+Defective Turret | 1
+Announcer | 1
+
+## xpc-0007 | medium | Name a playable class from the Diablo series
+notes: Diablo, Hellfire, II, III, IV and Immortal, including expansions released before 2026
+Barbarian | 20
+Necromancer | 15
+Sorceress | 10
+Paladin | 10
+Amazon | 8
+Druid | 8
+Demon Hunter | 8
+Wizard | 6
+Witch Doctor | 6
+Monk | 5
+Rogue | 6
+Sorcerer | 5
+Assassin | 5
+Warrior | 4
+Crusader | 4
+Spiritborn | 3
+Blood Knight | 1
+Tempest | 1
+Bard | 1
+
+## xpc-0008 | easy | Name a game that came bundled with Microsoft Windows
+notes: Games included with a version of Windows itself (not Entertainment Packs or Plus! packs)
+Solitaire | 25
+Minesweeper | 22
+3D Pinball Space Cadet | Space Cadet; Pinball | 12
+FreeCell | 8
+Spider Solitaire | 8
+Hearts | 6
+Chess Titans | 4
+Purble Place | 4
+Mahjong Titans | 3
+Microsoft Solitaire Collection | 3
+InkBall | 2
+Reversi | 2
+Internet Backgammon | 1
+Internet Checkers | 1
+Internet Spades | 1
+Internet Hearts | 1
+Internet Reversi | 1
+Texas Hold 'Em | Hold 'Em | 1
+Tinker | 1
+
+## xpc-0009 | medium | Name an expansion pack for any mainline The Sims game
+notes: Expansion packs (not stuff/game packs) for The Sims 1–4, released before 2026
+Seasons | 12
+Pets | 10
+University | 8
+Get to Work | 6
+Cats & Dogs | 6
+Island Living | 5
+Discover University | 4
+Get Famous | 5
+City Living | 5
+Get Together | 4
+Nightlife | 6
+Hot Date | 5
+Livin' Large | Livin' It Up | 4
+Makin' Magic | 4
+Supernatural | 4
+Late Night | 4
+World Adventures | 3
+Ambitions | 3
+Generations | 2
+Showtime | 2
+University Life | 2
+Island Paradise | 3
+Into the Future | 3
+House Party | 2
+Vacation | On Holiday | 2
+Unleashed | 2
+Superstar | 2
+Open for Business | 2
+Bon Voyage | 2
+FreeTime | 1
+Apartment Life | 2
+Eco Lifestyle | 2
+Snowy Escape | 2
+Cottage Living | 3
+High School Years | 2
+Growing Together | 2
+Horse Ranch | 2
+For Rent | 1
+Lovestruck | 1
+Life & Death | 2
+Businesses & Hobbies | 1
+Enchanted by Nature | 1
+Adventure Awaits | 1
+
+## xpc-0010 | hard | Name a world or hub area from a Banjo-Kazooie game
+notes: Banjo-Kazooie, Banjo-Tooie and Banjo-Kazooie: Nuts & Bolts
+Spiral Mountain | 10
+Mumbo's Mountain | 12
+Treasure Trove Cove | 10
+Clanker's Cavern | 8
+Bubblegloop Swamp | 6
+Freezeezy Peak | 8
+Gobi's Valley | 7
+Mad Monster Mansion | 7
+Rusty Bucket Bay | 6
+Click Clock Wood | 6
+Gruntilda's Lair | Grunty's Lair | 5
+Mayahem Temple | 4
+Glitter Gulch Mine | 4
+Witchyworld | 4
+Jolly Roger's Lagoon | 3
+Terrydactyland | 3
+Grunty Industries | 3
+Hailfire Peaks | 3
+Cloud Cuckooland | 3
+Cauldron Keep | 2
+Isle o' Hags | 2
+Showdown Town | 2
+Nutty Acres | 2
+Logbox 720 | 1
+Banjoland | 1
+Jiggosseum | 1
+Terrarium of Terror | 1
+
+## xpc-0011 | easy | Name a passive or neutral mob in Minecraft
+notes: Passive or neutral mobs as of 2025 (mobs that don't attack on sight)
+Pig | 15
+Cow | 15
+Sheep | 12
+Chicken | 12
+Villager | 10
+Enderman | 10
+Wolf | 8
+Horse | 8
+Iron Golem | 8
+Cat | 6
+Axolotl | 6
+Bee | 5
+Fox | 5
+Panda | 5
+Llama | 4
+Parrot | 4
+Rabbit | 4
+Donkey | 4
+Mooshroom | 4
+Dolphin | 4
+Turtle | 4
+Goat | 4
+Frog | 4
+Polar Bear | 4
+Zombified Piglin | Zombie Pigman | 4
+Squid | 3
+Allay | 3
+Camel | 3
+Sniffer | 3
+Armadillo | 3
+Ocelot | 3
+Bat | 3
+Snow Golem | 3
+Wandering Trader | 3
+Mule | 2
+Glow Squid | 2
+Strider | 2
+Cod | 2
+Salmon | 2
+Pufferfish | 2
+Happy Ghast | 2
+Tadpole | 1
+Trader Llama | 1
+Tropical Fish | 1
+Skeleton Horse | 1
+
+## xpc-0012 | medium | Name a game Microsoft published from 2020 to 2025
+notes: Published by Xbox Game Studios, or by Bethesda/Activision Blizzard after Microsoft acquired them; released 2020–2025
+Halo Infinite | 15
+Forza Horizon 5 | FH5 | 15
+Starfield | 12
+Indiana Jones and the Great Circle | The Great Circle | 8
+Microsoft Flight Simulator (2020) | Flight Simulator; MSFS | 6
+Hi-Fi Rush | 6
+Call of Duty: Black Ops 6 | Black Ops 6 | 6
+Doom: The Dark Ages | The Dark Ages | 6
+Senua's Saga: Hellblade II | Hellblade 2 | 5
+Avowed | 5
+The Elder Scrolls IV: Oblivion Remastered | Oblivion Remastered | 5
+Age of Empires IV | AoE4 | 4
+Psychonauts 2 | 4
+Grounded | 4
+Redfall | 4
+Forza Motorsport (2023) | Forza Motorsport | 4
+South of Midnight | 4
+The Outer Worlds 2 | 4
+Ori and the Will of the Wisps | Will of the Wisps | 4
+Minecraft Dungeons | 4
+Deathloop | 3
+Microsoft Flight Simulator 2024 | 3
+Grounded 2 | 2
+Ninja Gaiden 4 | 2
+Gears of War: Reloaded | 2
+Gears Tactics | 2
+Age of Mythology: Retold | 2
+Pentiment | 2
+Minecraft Legends | 2
+Ghostwire: Tokyo | Ghostwire | 2
+Call of Duty: Black Ops 7 | Black Ops 7 | 2
+Keeper | 1
+As Dusk Falls | 1
+Bleeding Edge | 1
+Tell Me Why | 1
+Towerborne | 1
+Ara: History Untold | 1
+Age of Empires III: Definitive Edition | 1
+
+## xpc-0013 | hard | Name a Hearthstone expansion or adventure
+notes: Card sets released before 2026 (Classic/Basic/Core sets excluded)
+Goblins vs Gnomes | GvG | 8
+Knights of the Frozen Throne | Frozen Throne | 7
+Curse of Naxxramas | Naxxramas | 6
+Mean Streets of Gadgetzan | Gadgetzan | 6
+Journey to Un'Goro | Un'Goro | 6
+The Grand Tournament | TGT | 5
+League of Explorers | 5
+Whispers of the Old Gods | Old Gods | 5
+Kobolds & Catacombs | 5
+Blackrock Mountain | 4
+One Night in Karazhan | Karazhan | 4
+The Witchwood | 4
+The Boomsday Project | Boomsday | 4
+Descent of Dragons | 4
+Rastakhan's Rumble | 3
+Rise of Shadows | 3
+Saviors of Uldum | Uldum | 3
+Ashes of Outland | 3
+Scholomance Academy | 3
+Madness at the Darkmoon Faire | Darkmoon Faire | 3
+March of the Lich King | 3
+Forged in the Barrens | 2
+United in Stormwind | 2
+Fractured in Alterac Valley | 2
+Voyage to the Sunken City | 2
+Murder at Castle Nathria | 2
+Festival of Legends | 2
+TITANS | 2
+Showdown in the Badlands | 2
+Galakrond's Awakening | 1
+Whizbang's Workshop | 1
+Perils in Paradise | 1
+The Great Dark Beyond | 1
+Into the Emerald Dream | 1
+
+## xpc-0014 | easy | Name a food item in Minecraft
+notes: Anything a player can eat as of 2025 (raw or cooked)
+Bread | 12
+Steak | Cooked Beef | 12
+Apple | 10
+Golden Apple | 10
+Cake | 8
+Cooked Porkchop | Porkchop | 6
+Cooked Chicken | 6
+Carrot | 6
+Baked Potato | 6
+Golden Carrot | 6
+Cookie | 5
+Pumpkin Pie | 5
+Mushroom Stew | 5
+Melon Slice | Melon | 5
+Rotten Flesh | 5
+Enchanted Golden Apple | Notch Apple | 4
+Sweet Berries | 4
+Potato | 3
+Rabbit Stew | 3
+Beetroot Soup | 3
+Suspicious Stew | 3
+Glow Berries | 3
+Honey Bottle | 3
+Dried Kelp | 3
+Chorus Fruit | 3
+Cooked Mutton | 3
+Cooked Cod | 3
+Cooked Salmon | 3
+Beetroot | 2
+Spider Eye | 2
+Poisonous Potato | 2
+Cooked Rabbit | 2
+Pufferfish | 2
+Raw Beef | 2
+Raw Chicken | 2
+Tropical Fish | 1
+
+## xpc-0015 | medium | Name a character from the Fable series
+notes: Fable, The Lost Chapters, Fable II or Fable III
+Reaver | 15
+Theresa | 12
+Jack of Blades | 10
+Lucien Fairfax | Lucien; Lord Lucien | 10
+Logan | 8
+Walter Beck | Walter | 8
+Hammer | Hannah Hammer | 6
+Garth | 6
+Jasper | 6
+Dog | 6
+Maze | 5
+Page | 4
+Ben Finn | 4
+Whisper | 4
+Guildmaster | 4
+Rose | 4
+Sabine | 3
+Thunder | 3
+Scythe | 3
+Twinblade | 3
+Briar Rose | 3
+The Crawler | 3
+Sparrow | 3
+Elliot | 2
+Kalin | 2
+Barnum | 2
+Major Swift | Swift | 2
+Lady Grey | 2
+Murgo | 1
+Barry Hatch | 1
+
+## xpc-0016 | hard | Name a music disc from Minecraft
+notes: Music discs obtainable as of 2025, by the name shown on the disc
+cat | 10
+Pigstep | 10
+13 | 8
+otherside | 6
+stal | 5
+11 | 5
+blocks | 4
+chirp | 4
+mall | 4
+mellohi | 4
+far | 3
+strad | 3
+ward | 3
+wait | 3
+5 | 3
+Relic | 3
+Lava Chicken | 3
+Creator | 2
+Precipice | 2
+Tears | 2
+Creator (Music Box) | 1
+
+## xpc-0017 | easy | Name a game in The Sims franchise
+notes: Base games and spin-offs released before 2026 (not expansion packs)
+The Sims 4 | 20
+The Sims | Sims 1 | 18
+The Sims 2 | 15
+The Sims 3 | 15
+The Sims Medieval | 4
+MySims | 4
+The Sims Online | 3
+The Sims FreePlay | 3
+The Sims Bustin' Out | Bustin' Out | 3
+The Sims Mobile | 2
+MySims Kingdom | 2
+The Urbz: Sims in the City | The Urbz | 2
+The Sims 2: Castaway | 2
+MySims Agents | 1
+MySims Party | 1
+MySims Racing | 1
+MySims SkyHeroes | 1
+The Sims Life Stories | 1
+The Sims Pet Stories | 1
+The Sims Castaway Stories | 1
+The Sims Social | 1
+
+## xpc-0018 | medium | Name a feature or service of Valve's Steam platform
+notes: Official Steam features, events, services and Valve hardware tied to Steam
+Steam Workshop | Workshop | 10
+Steam Deck | 8
+Steam Community Market | Community Market | 8
+Steam Summer Sale | Summer Sale | 6
+Wishlist | 6
+Achievements | Steam Achievements | 6
+Trading Cards | Steam Trading Cards | 6
+Big Picture Mode | Big Picture | 6
+Family Sharing | Steam Families | 6
+Steam Cloud | 5
+Remote Play | Remote Play Together | 5
+Steam Guard | 5
+Early Access | 5
+Steam Link | 4
+Points Shop | Steam Points | 4
+Steam Chat | 4
+Steam Overlay | 4
+Discovery Queue | 4
+User Reviews | Steam Reviews | 4
+Steam Wallet | 4
+Curators | Steam Curators | 3
+Steam Next Fest | Next Fest | 3
+Refunds | Steam Refunds | 3
+SteamVR | 3
+Steam Broadcasting | 2
+Steam Replay | 2
+Steam Greenlight | Greenlight | 2
+Steam Input | 2
+SteamOS | 2
+Steam Controller | 2
+Inventory | 2
+Badges | 2
+Steam Direct | 1
+Steam Machines | 1
+Game Recording | 1
+Steam Labs | 1
+Steam Groups | 1
+
+## xpc-0019 | medium | Name a character from the Banjo-Kazooie series
+notes: Banjo-Kazooie, Banjo-Tooie, Nuts & Bolts (and handheld entries)
+Banjo | 25
+Kazooie | 25
+Gruntilda | Grunty | 18
+Mumbo Jumbo | Mumbo | 12
+Bottles | 8
+Tooty | 6
+Jinjo | Jinjos | 6
+Klungo | 5
+Humba Wumba | 4
+Brentilda | 3
+Jamjars | 3
+Clanker | 3
+Gobi | 3
+Boggy | 3
+Conga | 3
+Lord of Games | L.O.G. | 3
+Mingella | 2
+Blobbelda | 2
+Master Jiggywiggy | Jiggywiggy | 2
+Nipper | 2
+Mr. Vile | 2
+Chilly Willy | 2
+Chilli Billi | 2
+Tiptup | 2
+Cheato | 2
+Mr. Patch | 2
+Canary Mary | 2
+Terry | 2
+Old King Coal | 2
+Dingpot | 1
+Captain Blackeye | 1
+Loggo | 1
+Trophy Thomas | 1
+Chris P. Bacon | 1
+Weldar | 1
+Lord Woo Fak Fak | 1
+Mr. Fit | 1
+
+## xpc-0020 | easy | Name a PC game launcher or digital storefront
+notes: Current or former PC game stores and launchers
+Steam | 30
+Epic Games Store | Epic; Epic Games Launcher | 20
+GOG Galaxy | GOG | 10
+Battle.net | Blizzard App | 10
+Ubisoft Connect | Uplay | 8
+Origin | 6
+EA app | EA Desktop | 6
+Xbox app | 5
+itch.io | 5
+Microsoft Store | Windows Store | 4
+Humble Store | Humble Bundle | 3
+Rockstar Games Launcher | 3
+Bethesda.net Launcher | 2
+Amazon Games | Prime Gaming | 2
+Riot Client | 2
+Games for Windows Live | GFWL | 2
+Green Man Gaming | 1
+Fanatical | 1
+Desura | 1
+GamersGate | 1
+Direct2Drive | 1
+Arc | 1
+Legacy Games | 1
+
+## xpc-0021 | medium | Name a console exclusive for the original Xbox
+notes: Original Xbox (2001–2005 era) games not on any other console at release (later PC ports are fine)
+Halo: Combat Evolved | Halo; Halo CE | 20
+Halo 2 | 15
+Fable | 10
+Ninja Gaiden (2004) | Ninja Gaiden | 6
+Project Gotham Racing | PGR | 5
+Jade Empire | 5
+Star Wars: Knights of the Old Republic | KOTOR | 5
+Forza Motorsport (2005) | Forza Motorsport | 5
+Jet Set Radio Future | 4
+Project Gotham Racing 2 | PGR2 | 3
+Dead or Alive 3 | DOA3 | 3
+Dead or Alive Xtreme Beach Volleyball | 3
+Panzer Dragoon Orta | 3
+Blinx: The Time Sweeper | Blinx | 3
+Crimson Skies: High Road to Revenge | Crimson Skies | 3
+MechAssault | 3
+Conker: Live & Reloaded | 3
+Oddworld: Stranger's Wrath | Stranger's Wrath | 3
+Voodoo Vince | 2
+Brute Force | 2
+Grabbed by the Ghoulies | 2
+Steel Battalion | 2
+Oddworld: Munch's Oddysee | Munch's Oddysee | 2
+Fuzion Frenzy | 2
+Phantom Dust | 2
+Ninja Gaiden Black | 2
+MechAssault 2: Lone Wolf | MechAssault 2 | 1
+Dead or Alive Ultimate | 1
+Azurik: Rise of Perathia | Azurik | 1
+Amped: Freestyle Snowboarding | Amped | 1
+Otogi: Myth of Demons | Otogi | 1
+Sudeki | 1
+
+## xpc-0022 | hard | Name a boss from the Diablo series
+notes: Bosses and unique boss monsters from Diablo I–IV, including expansions released before 2026
+Diablo | 25
+Baal | 12
+Mephisto | 12
+Andariel | 10
+Duriel | 10
+The Butcher | 10
+Lilith | 10
+Leoric | Skeleton King | 6
+Malthael | 6
+Azmodan | 6
+Belial | 5
+Izual | 3
+Archbishop Lazarus | Lazarus | 3
+Radament | 3
+Blood Raven | 3
+The Summoner | 3
+The Countess | 3
+Nihlathak | 2
+Griswold | 2
+Pindleskin | 2
+Zoltun Kulle | 2
+Elias | 2
+Rakanishu | 1
+Bishibosh | 1
+Treehead Woodfist | 1
+Coldcrow | 1
+Bonebreak | 1
+Lister the Tormentor | Lister | 1
+Hephasto | 1
+Cydaea | 1
+Rakanoth | 1
+Ghom | 1
+Siegebreaker | 1
+Maghda | 1
+Adria | 1
+Urzael | 1
+Na-Krul | 1
+Astaroth | 1
+Varshan | 1
+Grigoire | 1
+Echo of Lilith | 1
+Lord Zir | Zir | 1
+Beast in the Ice | 1
+
+## xpc-0023 | easy | Name a tool or weapon in Minecraft
+notes: Item types as of 2025 (any material counts as the base item, e.g. Diamond Sword = Sword)
+Sword | Diamond Sword | 20
+Pickaxe | Diamond Pickaxe | 18
+Axe | 12
+Shovel | 10
+Bow | 10
+Hoe | 8
+Crossbow | 6
+Trident | 6
+Shield | 6
+Fishing Rod | 6
+Shears | 5
+Flint and Steel | 5
+Mace | 4
+Bucket | 4
+Compass | 3
+Clock | 2
+Spyglass | 2
+Brush | 2
+Lead | 2
+Map | 2
+Recovery Compass | 1
+Carrot on a Stick | 1
+Warped Fungus on a Stick | 1
+Bundle | 1
+
+## xpc-0024 | medium | Name a game engine used to make PC games
+notes: Commercial, in-house or hobbyist engines (not physics or middleware libraries)
+Unreal Engine | Unreal | 20
+Unity | 20
+Source | Source Engine | 8
+Frostbite | 5
+Godot | 5
+id Tech | 4
+CryEngine | 4
+RE Engine | 4
+Creation Engine | 4
+GameMaker | GameMaker Studio | 4
+Source 2 | 3
+RAGE | Rockstar Advanced Game Engine | 3
+Decima | 3
+Anvil | 3
+REDengine | 3
+RPG Maker | 3
+GoldSrc | 2
+Gamebryo | 2
+Snowdrop | 2
+Fox Engine | 2
+Luminous Engine | 2
+IW Engine | 2
+Infinity Engine | 2
+Dunia | 1
+Northlight | 1
+Glacier | 1
+Build Engine | 1
+Quake Engine | 1
+Slipspace Engine | 1
+ForzaTech | 1
+Clausewitz | 1
+Lumberyard | 1
+MT Framework | 1
+Serious Engine | 1
+
+## xpc-0025 | hard | Name a character from Psychonauts or Psychonauts 2
+notes: Characters from the two main games (and Rhombus of Ruin)
+Raz | Razputin; Razputin Aquato | 25
+Lili Zanotto | Lili | 10
+Sasha Nein | Sasha | 8
+Milla Vodello | Milla | 8
+Ford Cruller | Ford | 6
+Coach Oleander | Oleander | 6
+Dr. Loboto | Loboto | 5
+Boyd Cooper | Boyd | 4
+Fred Bonaparte | 3
+Gloria Von Gouton | Gloria | 3
+Edgar Teglee | Edgar | 3
+Linda | 3
+Maligula | 3
+Truman Zanotto | 2
+Bobby Zilch | Bobby | 2
+Dogen | 2
+Mr. Pokeylope | 2
+Sheegor | 2
+Napoleon Bonaparte | 2
+Hollis Forsythe | Hollis | 2
+Otto Mentallis | Otto | 2
+Compton Boole | 2
+Cassie O'Pia | 2
+Bob Zanotto | 2
+Helmut Fullbear | 2
+Nick Johnson | 2
+Gristol Malik | 1
+Augustus Aquato | 1
+Donatella Aquato | 1
+Frazie Aquato | 1
+Nona | 1
+Elton | 1
+Chloe | 1
+Clem | 1
+Crystal | 1
+Kitty | 1
+Maloof | 1
+Mikhail | 1
+Nils | 1
+Phoebe | 1
+Quentin | 1
+Vernon | 1
+Franke | 1
+Benny | 1
+Elka | 1
+J.T. | 1
+Chops | 1
+
+## xpc-0026 | easy | Name a game franchise owned by Microsoft
+notes: Franchises Microsoft owns as of 2025, including via Bethesda/ZeniMax and Activision Blizzard
+Halo | 20
+Minecraft | 20
+Gears of War | Gears | 12
+Forza | 12
+Call of Duty | CoD | 12
+The Elder Scrolls | 10
+Fallout | 10
+Warcraft | World of Warcraft | 8
+Diablo | 8
+Doom | 8
+Overwatch | 6
+Age of Empires | 6
+Fable | 6
+Crash Bandicoot | 6
+StarCraft | 5
+Spyro | 5
+Microsoft Flight Simulator | Flight Simulator | 4
+Banjo-Kazooie | Banjo | 4
+Sea of Thieves | 4
+Wolfenstein | 4
+Starfield | 4
+Candy Crush | 4
+Tony Hawk's Pro Skater | Tony Hawk | 4
+State of Decay | 3
+Ori | 3
+Killer Instinct | 3
+Psychonauts | 3
+Hellblade | 3
+Quake | 3
+Dishonored | 3
+Guitar Hero | 3
+Hearthstone | 3
+Crackdown | 2
+Perfect Dark | 2
+Grounded | 2
+Prey | 2
+Viva Pinata | 2
+Conker | 2
+Age of Mythology | 2
+Battletoads | 2
+Pillars of Eternity | 2
+Skylanders | 2
+The Evil Within | 2
+Zoo Tycoon | 1
+Rise of Nations | 1
+Project Gotham Racing | 1
+Kameo | 1
+Jet Force Gemini | 1
+Blast Corps | 1
+Wasteland | 1
+Prototype | 1
+Commander Keen | 1
+Heretic | 1
+Rage | 1
+Ghostwire | 1
+
+## xpc-0027 | medium | Name a potion in Minecraft
+notes: Potion types brewable as of 2025 (any edition); base potions count
+Healing | Instant Health; Potion of Healing | 10
+Strength | 10
+Regeneration | 8
+Swiftness | Speed | 8
+Fire Resistance | 8
+Night Vision | 8
+Invisibility | 8
+Harming | Instant Damage | 6
+Water Breathing | 6
+Poison | 6
+Slowness | 5
+Weakness | 5
+Leaping | Jump Boost | 5
+Slow Falling | 4
+Awkward Potion | Awkward | 4
+Turtle Master | 3
+Mundane Potion | Mundane | 2
+Thick Potion | Thick | 1
+Luck | 1
+Infestation | 1
+Oozing | 1
+Weaving | 1
+Wind Charging | 1
+Decay | 1
+
+## xpc-0028 | hard | Name a game released on Xbox Live Arcade
+notes: Xbox 360-era Xbox Live Arcade releases
+Castle Crashers | 10
+Geometry Wars: Retro Evolved | Geometry Wars | 8
+Braid | 8
+Limbo | 6
+Shadow Complex | 6
+Super Meat Boy | 6
+Bastion | 5
+Fez | 5
+Minecraft: Xbox 360 Edition | 5
+Trials HD | 4
+Uno | 4
+'Splosion Man | 3
+Pac-Man Championship Edition | 3
+Battlefield 1943 | 3
+Dust: An Elysian Tail | 3
+Mark of the Ninja | 3
+Trials Evolution | 3
+Marble Blast Ultra | 2
+Hexic HD | 2
+Bejeweled 2 | 2
+Zuma | 2
+Feeding Frenzy | 2
+Alien Hominid HD | 2
+Banjo-Kazooie | 2
+Monday Night Combat | 2
+Toy Soldiers | 2
+Outland | 2
+Castlevania: Symphony of the Night | 2
+Worms | 2
+Bionic Commando Rearmed | 2
+Brothers: A Tale of Two Sons | 2
+Spelunky | 2
+Shank | 2
+Plants vs. Zombies | 2
+Joe Danger | 1
+Rez HD | 1
+Ikaruga | 1
+Small Arms | 1
+Geometry Wars: Retro Evolved 2 | 1
+Undertow | 1
+Lumines Live! | 1
+Galaga Legions | 1
+Hydro Thunder Hurricane | 1
+Fable II Pub Games | 1
+Deadlight | 1
+Fruit Ninja Kinect | 1
+Comic Jumper | 1
+Ms. Splosion Man | 1
+Peggle | 1
+
+## xpc-0029 | medium | Name a game that began as a mod of another game
+notes: Standalone games that grew out of a fan mod (or a custom map) for another game
+Counter-Strike | CS | 20
+Dota 2 | Defense of the Ancients; Dota | 18
+DayZ | 10
+Team Fortress | Team Fortress Classic; Team Fortress 2 | 8
+Garry's Mod | Gmod | 8
+PlayerUnknown's Battlegrounds | PUBG | 6
+The Stanley Parable | 5
+Day of Defeat | 4
+Black Mesa | 4
+Killing Floor | 3
+Dear Esther | 3
+Auto Chess | Dota Auto Chess | 3
+Natural Selection | 2
+Insurgency | 2
+Red Orchestra | 2
+Chivalry: Medieval Warfare | Age of Chivalry | 2
+Alien Swarm | 1
+The Ship | 1
+Sven Co-op | 1
+Fistful of Frags | 1
+
+## xpc-0030 | easy | Name a dye color in Minecraft
+notes: The 16 dye colors
+Red | 10
+Blue | 10
+Black | 8
+White | 8
+Green | 8
+Yellow | 8
+Purple | 7
+Orange | 7
+Pink | 6
+Light Blue | 5
+Lime | 5
+Cyan | 5
+Magenta | 5
+Brown | 4
+Gray | Grey | 4
+Light Gray | Light Grey | 3
+
+## xpc-0031 | medium | Name an NPC, angel or demon from the Diablo games
+notes: NPCs, heroes, angels and demons from Diablo I–IV (including expansions) released before 2026
+Deckard Cain | Cain | 25
+Tyrael | 15
+Diablo | 10
+Lilith | 8
+Leah | 5
+Inarius | 5
+Lorath | 4
+Adria | 4
+Imperius | 3
+Mephisto | 3
+Kashya | 3
+Akara | 3
+Charsi | 3
+Gheed | 3
+Auriel | 2
+Malthael | 2
+Baal | 2
+The Butcher | 2
+Leoric | 2
+Griswold | 2
+Wirt | 2
+Ormus | 2
+Anya | 2
+Neyrelle | 2
+Warriv | 2
+Ogden | 1
+Pepin | 1
+Gillian | 1
+Farnham | 1
+Lachdanan | 1
+Albrecht | 1
+Fara | 1
+Drognan | 1
+Elzix | 1
+Lysander | 1
+Greiz | 1
+Meshif | 1
+Atma | 1
+Jerhyn | 1
+Natalya | 1
+Halbu | 1
+Alkor | 1
+Hratli | 1
+Asheara | 1
+Larzuk | 1
+Malah | 1
+Qual-Kehk | 1
+Kormac | 1
+Lyndon | 1
+Eirena | 1
+Covetous Shen | 1
+Haedrig Eamon | 1
+Myriam Jahzia | 1
+Itherael | 1
+Rathma | 1
+Zoltun Kulle | 1
+Azmodan | 1
+Belial | 1
+Andariel | 1
+Izual | 1
+Prava | 1
+Donan | 1
+
+## xpc-0032 | hard | Name a track by C418 from the Minecraft soundtrack
+notes: C418 compositions from Minecraft - Volume Alpha and Volume Beta
+Sweden | 15
+Wet Hands | 10
+Subwoofer Lullaby | 6
+Minecraft | 5
+Mice on Venus | 6
+Danny | 4
+Haggstrom | 5
+Living Mice | 4
+Clark | 4
+Moog City | 4
+Aria Math | 5
+Key | 2
+Oxygene | 2
+Equinoxe | 2
+Dry Hands | 3
+Door | 2
+Death | 2
+Beginning | 2
+Droopy Likes Your Face | 2
+Mutation | 2
+Moog City 2 | 2
+Taswell | 2
+Biome Fest | 3
+Blind Spots | 3
+Haunt Muskie | 3
+Dreiton | 3
+The End | 2
+Alpha | 2
+Ki | 2
+Floating Trees | 2
+Chris | 2
+Thirteen | 1
+Cat | 1
+Excuse | 1
+Eleven | 1
+Dog | 1
+Kyoto | 1
+Ballad of the Cats | 1
+Concrete Halls | 1
+Dead Voxel | 1
+Warmth | 1
+Flake | 1
+Beginning 2 | 1
+Intro | 1
+
+## xpc-0033 | easy | Name a game in the Forza series
+notes: Released before 2026; spin-offs and mobile games count
+Forza Horizon 5 | FH5 | 15
+Forza Horizon 4 | FH4 | 14
+Forza Horizon 3 | FH3 | 10
+Forza Horizon 2 | FH2 | 8
+Forza Horizon (2012) | Forza Horizon 1 | 8
+Forza Motorsport 4 | FM4 | 6
+Forza Motorsport (2005) | Forza Motorsport 1 | 5
+Forza Motorsport 3 | FM3 | 5
+Forza Motorsport 7 | FM7 | 5
+Forza Motorsport 2 | FM2 | 4
+Forza Motorsport 5 | FM5 | 4
+Forza Motorsport 6 | FM6 | 4
+Forza Motorsport (2023) | Forza Motorsport 8 | 4
+Forza Horizon 2 Presents Fast & Furious | 2
+Forza Street | 2
+Forza Motorsport 6: Apex | 1
+Forza Customs | 1
+
+## xpc-0034 | medium | Name a naturally generated structure in Minecraft
+notes: Structures that generate in worlds as of 2025
+Village | 15
+Stronghold | 10
+Nether Fortress | Fortress | 8
+End City | 8
+Woodland Mansion | Mansion | 8
+Ocean Monument | 8
+Mineshaft | Abandoned Mineshaft | 8
+Bastion Remnant | Bastion | 6
+Desert Pyramid | Desert Temple | 6
+Ancient City | 6
+Jungle Temple | Jungle Pyramid | 5
+Pillager Outpost | 5
+Shipwreck | 5
+Witch Hut | Swamp Hut | 4
+Ocean Ruins | 4
+Buried Treasure | 4
+Dungeon | Monster Room | 4
+Igloo | 4
+Ruined Portal | 4
+Trial Chambers | 4
+Trail Ruins | 2
+Desert Well | 2
+Fossil | 2
+Amethyst Geode | Geode | 2
+Nether Fossil | 1
+
+## xpc-0035 | hard | Name a spell or Will ability from the Fable series
+notes: Spells from Fable / The Lost Chapters, Fable II or Fable III
+Fireball | 10
+Lightning | 10
+Slow Time | 8
+Force Push | 8
+Shock | 5
+Enflame | 4
+Heal Life | 4
+Blades | 4
+Chaos | 4
+Inferno | 4
+Raise Dead | 4
+Vortex | 4
+Battle Charge | 3
+Assassin Rush | 3
+Physical Shield | 3
+Ghost Sword | 3
+Summon | 3
+Turncoat | 3
+Drain Life | 3
+Multi Strike | 3
+Berserk | 3
+Time Control | 3
+Ice Storm | 3
+Divine Fury | 2
+Infernal Wrath | 2
+
+## xpc-0036 | medium | Name a console exclusive released for Xbox 360
+notes: Not released on any other console at the time (PC versions are fine)
+Halo 3 | 15
+Gears of War | 15
+Halo: Reach | 10
+Gears of War 2 | 8
+Gears of War 3 | 8
+Fable II | 8
+Halo 3: ODST | ODST | 6
+Halo 4 | 6
+Alan Wake | 6
+Mass Effect | 6
+Fable III | 5
+Crackdown | 4
+Forza Horizon (2012) | Forza Horizon | 4
+Halo Wars | 4
+Dead Rising | 4
+Banjo-Kazooie: Nuts & Bolts | Nuts & Bolts | 3
+Viva Pinata | 3
+Perfect Dark Zero | 3
+Kameo: Elements of Power | Kameo | 3
+Lost Odyssey | 3
+Forza Motorsport 4 | 3
+Crackdown 2 | 2
+Blue Dragon | 2
+Project Gotham Racing 3 | PGR3 | 2
+Shadow Complex | 2
+Too Human | 2
+Gears of War: Judgment | 2
+Kinect Sports | 2
+Dance Central | 2
+Forza Motorsport 2 | 2
+Forza Motorsport 3 | 2
+Splinter Cell: Conviction | 2
+Left 4 Dead | 2
+Left 4 Dead 2 | 1
+Ninety-Nine Nights | 1
+Project Gotham Racing 4 | 1
+Kinect Adventures! | 1
+
+## xpc-0037 | easy | Name an enchantment in Minecraft
+notes: Enchantments as of 2025
+Sharpness | 15
+Efficiency | 12
+Fortune | 12
+Mending | 12
+Unbreaking | 12
+Silk Touch | 10
+Protection | 10
+Looting | 6
+Fire Aspect | 6
+Infinity | 6
+Feather Falling | 6
+Power | 5
+Knockback | 4
+Smite | 4
+Bane of Arthropods | 4
+Depth Strider | 4
+Frost Walker | 4
+Thorns | 4
+Riptide | 4
+Respiration | 3
+Aqua Affinity | 3
+Fire Protection | 3
+Blast Protection | 3
+Projectile Protection | 3
+Punch | 3
+Flame | 3
+Luck of the Sea | 3
+Lure | 3
+Loyalty | 3
+Channeling | 3
+Multishot | 3
+Impaling | 2
+Piercing | 2
+Quick Charge | 2
+Soul Speed | 2
+Swift Sneak | 2
+Sweeping Edge | 2
+Curse of Binding | 2
+Curse of Vanishing | 2
+Density | 1
+Breach | 1
+Wind Burst | 1
+
+## xpc-0038 | medium | Name a block that generates naturally in the Nether or the End
+notes: Blocks found naturally in the Nether or End dimensions as of 2025 (not fluids)
+Netherrack | 15
+Glowstone | 10
+End Stone | 10
+Soul Sand | 8
+Ancient Debris | 8
+Nether Quartz Ore | Quartz Ore | 6
+Magma Block | 5
+Blackstone | 5
+Purpur Block | Purpur | 5
+Basalt | 4
+Nether Bricks | 4
+Chorus Plant | 4
+Dragon Egg | 4
+Soul Soil | 3
+Nether Gold Ore | 3
+Crimson Nylium | 3
+Warped Nylium | 3
+Crimson Stem | 3
+Warped Stem | 3
+Nether Wart Block | 3
+Shroomlight | 3
+Crying Obsidian | 3
+Obsidian | 3
+End Rod | 3
+Gilded Blackstone | 2
+Warped Wart Block | 2
+Chorus Flower | 2
+Bedrock | 2
+Weeping Vines | 2
+Twisting Vines | 2
+Bone Block | 2
+
+## xpc-0039 | hard | Name a character from the Monkey Island series
+notes: Any Monkey Island game released before 2026 (including Tales and Return)
+Guybrush Threepwood | Guybrush | 25
+LeChuck | 20
+Elaine Marley | Elaine | 12
+Stan | 8
+Murray | 8
+Voodoo Lady | 6
+Herman Toothrot | Herman | 4
+Wally | Wally B. Feed | 4
+Largo LaGrande | Largo | 4
+Carla | 3
+Otis | 3
+Meathook | 3
+Men of Low Moral Fiber | 2
+Captain Smirk | Smirk | 2
+Haggis McMutton | 2
+Ozzie Mandrill | 2
+Morgan LeFlay | 2
+Charles L. Charles | 2
+Lemonhead | 2
+Captain Rottingham | Rottingham | 2
+Mancomb Seepgood | 1
+Kate Capsize | 1
+Estevan | 1
+Fester Shinetop | 1
+Edward Van Helgen | 1
+Cutthroat Bill | 1
+Dinghy Dog | 1
+
+## xpc-0040 | easy | Name a classic browser Flash game
+notes: Games originally released as Adobe Flash browser games
+Bloons Tower Defense | Bloons TD; Bloons | 10
+Happy Wheels | 10
+Fireboy and Watergirl | 8
+Line Rider | 6
+Papa's Pizzeria | 6
+The Impossible Quiz | 6
+The World's Hardest Game | 6
+QWOP | 5
+Fancy Pants Adventures | Fancy Pants | 5
+Age of War | 4
+Learn to Fly | 4
+Super Smash Flash | 4
+Club Penguin | 4
+Henry Stickmin | Escaping the Prison; Breaking the Bank | 4
+Run 3 | Run | 3
+Alien Hominid | 3
+Bubble Trouble | 3
+Interactive Buddy | 3
+Raft Wars | 3
+Stick War | 3
+Strike Force Heroes | 3
+Cubefield | 3
+Helicopter Game | 3
+Riddle School | 3
+Robot Unicorn Attack | 3
+Duck Life | 3
+Moto X3M | 3
+Stick RPG | 2
+Crush the Castle | 2
+Portal: The Flash Version | 2
+Thing-Thing | 2
+Motherload | 2
+Desktop Tower Defense | 2
+Canabalt | 2
+Electric Man | 2
+Bowman | 2
+Kingdom Rush | 2
+Snail Bob | 2
+Red Ball | 2
+Yeti Sports | 2
+Dino Run | 2
+Territory War | 2
+Achievement Unlocked | 2
+Shopping Cart Hero | 2
+Super Mario 63 | 2
+Burrito Bison | 2
+Meat Boy | 2
+Wheely | 1
+Effing Worms | 1
+Sugar, Sugar | 1
+
+## xpc-0041 | medium | Name a character from the Dishonored series
+notes: Dishonored, its DLC, Dishonored 2 and Death of the Outsider
+Corvo Attano | Corvo | 20
+Emily Kaldwin | Emily | 15
+The Outsider | 12
+Daud | 10
+Billie Lurk | Meagan Foster; Billie | 6
+Delilah Copperspoon | Delilah | 6
+Jessamine Kaldwin | Jessamine | 5
+Granny Rags | 5
+Piero Joplin | Piero | 4
+Anton Sokolov | Sokolov | 4
+Hiram Burrows | Burrows | 4
+Slackjaw | 4
+Kirin Jindosh | Jindosh | 4
+Samuel Beechworth | Samuel | 3
+Callista Curnow | Callista | 3
+Admiral Havelock | Havelock | 3
+High Overseer Campbell | Campbell | 3
+Lady Boyle | 3
+Treavor Pendleton | Pendleton | 2
+Teague Martin | Martin | 2
+Breanna Ashworth | Ashworth | 2
+Duke Luca Abele | Luca Abele | 2
+Paolo | 2
+Lizzy Stride | 2
+Mortimer Ramsey | 1
+Aramis Stilton | Stilton | 1
+Geoff Curnow | 1
+Wallace | 1
+Lydia | 1
+Vera Moray | 1
+Hypatia | 1
+Mindy Blanchard | 1
+Liam Byrne | 1
+Thomas | 1
+
+## xpc-0042 | hard | Name an armor trim in Minecraft
+notes: Armor trim smithing templates as of 2025
+Silence | 6
+Eye | 5
+Spire | 5
+Ward | 4
+Snout | 4
+Rib | 4
+Wild | 3
+Coast | 3
+Dune | 3
+Sentry | 3
+Vex | 3
+Tide | 3
+Flow | 3
+Bolt | 3
+Wayfinder | 2
+Raiser | 2
+Shaper | 2
+Host | 2
+
+## xpc-0043 | medium | Name a character from Ori and the Blind Forest or Will of the Wisps
+notes: Characters from the two Ori games by Moon Studios
+Ori | 25
+Sein | 12
+Kuro | 10
+Naru | 10
+Gumo | 8
+Ku | 8
+Shriek | 6
+The Spirit Tree | 5
+Mora | 4
+Howl | 4
+Baur | 3
+Kwolok | 3
+Tokk | 3
+Lupo | 3
+Grom | 2
+Twillen | 2
+Opher | 2
+Motay | 1
+Tuley | 1
+
+## xpc-0044 | easy | Name a biome in Minecraft
+notes: Overworld, Nether and End biomes as of 2025 (old names accepted)
+Plains | 12
+Desert | 12
+Forest | 10
+Jungle | 10
+Ocean | 8
+Mushroom Fields | Mushroom Island | 8
+Taiga | 6
+Savanna | 6
+Swamp | 6
+Badlands | Mesa | 6
+Deep Dark | 6
+Snowy Plains | Snowy Tundra; Tundra | 5
+Dark Forest | Roofed Forest | 5
+Cherry Grove | 5
+Lush Caves | 5
+Birch Forest | 4
+Mangrove Swamp | 4
+Dripstone Caves | 4
+Beach | 4
+River | 4
+Ice Spikes | 4
+Flower Forest | 3
+Meadow | 3
+Windswept Hills | Extreme Hills; Mountains | 3
+Nether Wastes | 3
+Crimson Forest | 3
+Warped Forest | 3
+Soul Sand Valley | 3
+The End | 3
+Pale Garden | 3
+Grove | 2
+Snowy Slopes | 2
+Jagged Peaks | 2
+Frozen Peaks | 2
+Stony Peaks | 2
+Frozen Ocean | 2
+Warm Ocean | 2
+Deep Ocean | 2
+Bamboo Jungle | 2
+Old Growth Taiga | Giant Tree Taiga | 2
+Sunflower Plains | 2
+Basalt Deltas | 2
+Snowy Taiga | 2
+End Highlands | 1
+Stony Shore | 1
+Sparse Jungle | 1
+Eroded Badlands | 1
+Wooded Badlands | 1
+Small End Islands | 1
+
+## xpc-0045 | medium | Name a puzzle element or device from Portal or Portal 2
+notes: Test chamber elements, gels, cubes and devices from the two Portal games
+Portal Gun | ASHPD; Aperture Science Handheld Portal Device | 10
+Weighted Companion Cube | Companion Cube | 10
+Weighted Storage Cube | Storage Cube | 8
+Hard Light Bridge | Light Bridge | 6
+Repulsion Gel | Blue Gel | 6
+Propulsion Gel | Orange Gel | 6
+Material Emancipation Grill | Emancipation Grill; Fizzler | 6
+Turret | Sentry Turret | 6
+Aerial Faith Plate | Faith Plate | 5
+Excursion Funnel | 5
+Thermal Discouragement Beam | Laser | 5
+Heavy Duty Super-Colliding Super Button | Super Button | 5
+Conversion Gel | White Gel | 4
+Discouragement Redirection Cube | Redirection Cube | 4
+High Energy Pellet | Energy Pellet | 4
+Long Fall Boots | 4
+Toxic Goo | Goo | 3
+Edgeless Safety Cube | 2
+Laser Relay | 2
+Laser Catcher | 2
+Pneumatic Diversity Vent | 2
+Crusher | 2
+Pedestal Button | 2
+Unstationary Scaffold | 1
+Rocket Turret | 1
+Frankenturret | 1
+
+## xpc-0046 | hard | Name a PC game published by Microsoft before 2010
+notes: Windows/DOS games published by Microsoft (Microsoft Game Studios) released before 2010
+Age of Empires | 10
+Age of Empires II | AoE2 | 10
+Microsoft Flight Simulator | Flight Simulator | 10
+Age of Mythology | 6
+Zoo Tycoon | 5
+Midtown Madness | 4
+Rise of Nations | 4
+Dungeon Siege | 4
+Freelancer | 4
+Age of Empires III | AoE3 | 4
+Motocross Madness | 3
+Monster Truck Madness | 3
+MechWarrior 4: Vengeance | MechWarrior 4 | 3
+Halo: Combat Evolved | Halo | 3
+Fable: The Lost Chapters | The Lost Chapters | 3
+Combat Flight Simulator | 2
+Zoo Tycoon 2 | 2
+Asheron's Call | 2
+Crimson Skies | 2
+Gears of War | 2
+MechCommander 2 | 1
+Links LS | 1
+Allegiance | 1
+Halo 2 | 1
+Shadowrun | 1
+Close Combat | 1
+Hellbender | 1
+Fury3 | 1
+Microsoft Train Simulator | Train Simulator | 1
+Urban Assault | 1
+Outwars | 1
+Starlancer | 1
+Impossible Creatures | 1
+Pandora's Box | 1
+Rise of Nations: Rise of Legends | Rise of Legends | 1
+Viva Pinata | 1
+
+## xpc-0047 | medium | Name a redstone component in Minecraft
+notes: Redstone power sources, transmitters and redstone-activated blocks as of 2025
+Redstone Dust | Redstone | 15
+Redstone Torch | 10
+Redstone Repeater | Repeater | 10
+Piston | 10
+Redstone Comparator | Comparator | 8
+Sticky Piston | 8
+Lever | 8
+Observer | 6
+Button | 6
+Pressure Plate | 6
+Hopper | 6
+Dispenser | 6
+Dropper | 5
+Redstone Lamp | 5
+TNT | 5
+Daylight Detector | 4
+Note Block | 4
+Tripwire Hook | 3
+Powered Rail | 3
+Sculk Sensor | 3
+Block of Redstone | Redstone Block | 3
+Target | 2
+Detector Rail | 2
+Activator Rail | 2
+Crafter | 2
+Trapped Chest | 2
+Copper Bulb | 2
+Trapdoor | 2
+Door | 2
+Calibrated Sculk Sensor | 1
+Lectern | 1
+Fence Gate | 1
+Lightning Rod | 1
+Bell | 1
+
+## xpc-0048 | easy | Name a crop or plant you can farm in Minecraft
+notes: Plants that can be grown and harvested as of 2025
+Wheat | 15
+Carrot | Carrots | 12
+Potato | Potatoes | 12
+Melon | 8
+Pumpkin | 8
+Sugar Cane | 8
+Beetroot | 6
+Cactus | 5
+Nether Wart | 5
+Bamboo | 5
+Cocoa Beans | Cocoa | 4
+Sweet Berries | 4
+Mushroom | Red Mushroom; Brown Mushroom | 3
+Kelp | 3
+Glow Berries | 2
+Chorus Fruit | Chorus Plant | 2
+Torchflower | 2
+Pitcher Plant | 2
+Sapling | Trees | 2
+Sea Pickle | 1
+
+## xpc-0049 | medium | Name a villager profession or job site block in Minecraft
+notes: The villager professions (including Nitwit) and their job site blocks
+Librarian | 15
+Farmer | 12
+Armorer | 6
+Butcher | 6
+Cleric | 6
+Fisherman | 6
+Weaponsmith | 6
+Cartographer | 5
+Fletcher | 5
+Shepherd | 5
+Toolsmith | 5
+Leatherworker | 4
+Mason | Stone Mason | 4
+Nitwit | 4
+Lectern | 4
+Blast Furnace | 3
+Smoker | 3
+Brewing Stand | 3
+Composter | 3
+Smithing Table | 3
+Cartography Table | 2
+Barrel | 2
+Fletching Table | 2
+Cauldron | 2
+Stonecutter | 2
+Loom | 2
+Grindstone | 2
+
+## xpc-0050 | hard | Name a pre-made character from The Sims series
+notes: Townies and premade Sims from The Sims 1–4
+Bella Goth | 20
+Mortimer Goth | 10
+Don Lothario | 8
+Grim Reaper | 8
+Nina Caliente | 5
+Dina Caliente | 5
+Cassandra Goth | 5
+Bob Pancakes | 4
+Eliza Pancakes | 4
+Alexander Goth | 3
+Brandi Broke | 3
+Geoffrey Landgraab | 3
+Agnes Crumplebottom | Mrs. Crumplebottom | 3
+Bonehilda | 3
+Dustin Broke | 2
+Malcolm Landgraab | 2
+Nancy Landgraab | 2
+Daniel Pleasant | 2
+Mary-Sue Pleasant | 2
+Lazlo Curious | 2
+Pascal Curious | 2
+Vidcund Curious | 2
+Circe Beaker | 2
+Loki Beaker | 2
+Nervous Subject | 2
+Gunther Goth | 2
+Olive Specter | 2
+Social Bunny | 2
+Darren Dreamer | 1
+Jenny Smith | 1
+Johnny Smith | 1
+Lilith Pleasant | 1
+Angela Pleasant | 1
+Kaylynn Langerak | 1
+Ophelia Nigmos | 1
+Michael Bachelor | 1
+
+## xpc-0051 | easy | Name a free-to-play game on Steam
+notes: Free-to-play (base game free) on Steam as of 2025
+Dota 2 | 15
+Counter-Strike 2 | CS2 | 15
+Team Fortress 2 | TF2 | 12
+Apex Legends | 10
+Warframe | 8
+Marvel Rivals | 8
+Destiny 2 | 6
+Path of Exile | PoE | 6
+PUBG: Battlegrounds | PUBG | 6
+The Finals | 4
+Lost Ark | 4
+War Thunder | 4
+Overwatch 2 | 4
+Brawlhalla | 3
+Paladins | 3
+Halo Infinite | 3
+Naraka: Bladepoint | Naraka | 3
+Unturned | 3
+World of Tanks | 2
+Smite | 2
+Yu-Gi-Oh! Master Duel | Master Duel | 2
+Delta Force | 2
+Bongo Cat | 2
+Banana | 2
+Splitgate | 2
+Enlisted | 1
+Once Human | 1
+Dota Underlords | 1
+Aim Lab | 1
+Deadlock | 1
+Spacewar | 1
+MapleStory | 1
+Albion Online | 1
+Star Trek Online | 1
+Neverwinter | 1
+
+## xpc-0052 | medium | Name a way a Sim can die in The Sims series
+notes: Death types from The Sims 1–4 and their expansions
+Fire | 15
+Old Age | 15
+Drowning | 10
+Electrocution | 10
+Starvation | Hunger | 10
+Cowplant | 6
+Laughter | Hysteria | 4
+Meteor | Meteorite | 4
+Embarrassment | 3
+Anger | 3
+Murphy Bed | 3
+Pufferfish | 3
+Lightning | 3
+Freezing | Frozen | 3
+Overexertion | Exhaustion | 2
+Steam Room | Sauna | 2
+Killer Bees | Bees | 2
+Overheating | Heatstroke | 2
+Flies | 2
+Satellite | 2
+Disease | Illness | 2
+Guinea Pig Disease | 2
+Sunlight | 2
+Mummy's Curse | 1
+Vending Machine | 1
+Overcharge | 1
+Poison | 1
+
+## xpc-0053 | hard | Name a rune from Diablo II
+notes: The 33 runes of Diablo II: Lord of Destruction (and Resurrected)
+Ber | 4
+Jah | 4
+Zod | 4
+El | 2
+Eld | 2
+Tir | 2
+Nef | 2
+Eth | 2
+Ith | 2
+Tal | 2
+Ral | 2
+Ort | 2
+Thul | 2
+Amn | 2
+Sol | 2
+Shael | 2
+Dol | 2
+Hel | 2
+Io | 2
+Lum | 2
+Ko | 2
+Fal | 2
+Lem | 2
+Pul | 2
+Um | 3
+Mal | 2
+Ist | 3
+Gul | 2
+Vex | 2
+Ohm | 2
+Lo | 2
+Sur | 2
+Cham | 3
+
+## xpc-0054 | medium | Name an edition or spin-off of Minecraft
+notes: Official editions, ports and spin-off games released before 2026
+Java Edition | Java | 12
+Bedrock Edition | Bedrock | 12
+Minecraft Dungeons | Dungeons | 12
+Pocket Edition | Minecraft PE | 8
+Minecraft: Story Mode | Story Mode | 8
+Minecraft Legends | Legends | 6
+Education Edition | 5
+Minecraft Earth | 5
+Xbox 360 Edition | 4
+Minecraft: Story Mode - Season Two | Season Two | 3
+Minecraft Classic | 3
+Legacy Console Edition | Console Edition | 3
+Pi Edition | 2
+New Nintendo 3DS Edition | 3DS Edition | 2
+Windows 10 Edition | 2
+Wii U Edition | 2
+PlayStation 4 Edition | 1
+Minecraft China | 1
+Minecraft 4K | 1
+
+## xpc-0055 | easy | Name a stone or rock block in Minecraft
+notes: Natural or crafted stone-type blocks as of 2025
+Stone | 15
+Cobblestone | 15
+Obsidian | 8
+Granite | 6
+Diorite | 6
+Andesite | 6
+Deepslate | 6
+Sandstone | 6
+Bedrock | 6
+Netherrack | 5
+Stone Bricks | 5
+End Stone | 4
+Mossy Cobblestone | 4
+Tuff | 3
+Basalt | 3
+Blackstone | 3
+Smooth Stone | 3
+Cobbled Deepslate | 2
+Calcite | 2
+Dripstone Block | 2
+Red Sandstone | 2
+Prismarine | 2
+Terracotta | 2
+Gravel | 2
+Nether Bricks | 2
+Mud Bricks | 1
+
+## xpc-0056 | medium | Name a Hearthstone hero, default or alternate portrait
+notes: Playable class heroes (default portraits and well-known alternates)
+Jaina Proudmoore | Jaina | 12
+Thrall | 12
+Garrosh Hellscream | Garrosh | 10
+Rexxar | 8
+Uther Lightbringer | Uther | 8
+Anduin Wrynn | Anduin | 8
+Gul'dan | 8
+Malfurion Stormrage | Malfurion | 8
+Illidan Stormrage | Illidan | 8
+Valeera Sanguinar | Valeera | 6
+Arthas Menethil | Arthas; The Lich King | 6
+Medivh | 3
+Khadgar | 3
+Alleria Windrunner | Alleria | 3
+Magni Bronzebeard | Magni | 3
+Lady Liadrin | Liadrin | 3
+Morgl the Oracle | Morgl | 2
+Maiev Shadowsong | Maiev | 2
+Tyrande Whisperwind | Tyrande | 2
+Lunara | 1
+Nemsy Necrofizzle | Nemsy | 1
+Mecha-Jaraxxus | 1
+
+## xpc-0057 | hard | Name a creature from Grounded
+notes: Creatures from Grounded (2020) or Grounded 2, including bosses
+Wolf Spider | 10
+Orb Weaver | 8
+Soldier Ant | 6
+Black Widow | 6
+Ladybug | 6
+Aphid | 6
+Stinkbug | 5
+Weevil | 5
+Mosquito | 5
+Praying Mantis | Mantis | 5
+Worker Ant | 4
+Gnat | 4
+Bombardier Beetle | 4
+Bee | 4
+Wasp | 4
+Antlion | 4
+Larva | 4
+Koi Fish | Koi | 4
+Infected Broodmother | Broodmother | 4
+Lawn Mite | 3
+Water Flea | 3
+Diving Bell Spider | 3
+Termite | 3
+Firefly | 3
+Tadpole | 2
+Spiderling | 2
+Moth | 2
+Roly Poly | 2
+Water Boatman | 2
+Dust Mite | 2
+
+## xpc-0058 | easy | Name a crafting station or utility block in Minecraft
+notes: Functional blocks (workstations, storage and utility) as of 2025
+Crafting Table | Workbench | 15
+Furnace | 12
+Chest | 10
+Enchanting Table | Enchantment Table | 8
+Anvil | 6
+Bed | 6
+Brewing Stand | 5
+Ender Chest | 5
+Smithing Table | 4
+Beacon | 4
+Shulker Box | 4
+Blast Furnace | 3
+Smoker | 3
+Grindstone | 3
+Stonecutter | 3
+Loom | 3
+Campfire | 3
+Barrel | 3
+Jukebox | 3
+Hopper | 3
+Cartography Table | 2
+Fletching Table | 2
+Cauldron | 2
+Lectern | 2
+Composter | 2
+Crafter | 2
+Respawn Anchor | 2
+Lodestone | 2
+Conduit | 2
+Bell | 1
+
+## xpc-0059 | medium | Name a game that launched in Steam Early Access
+notes: Games that were sold through Steam Early Access before (or still before) their full release
+Baldur's Gate 3 | BG3 | 10
+Hades | 8
+Valheim | 8
+Palworld | 8
+Lethal Company | 6
+Rust | 6
+Subnautica | 6
+DayZ | 5
+Slay the Spire | 5
+Kerbal Space Program | KSP | 4
+Factorio | 4
+RimWorld | 4
+Satisfactory | 4
+Hades II | 4
+Phasmophobia | 4
+ARK: Survival Evolved | ARK | 4
+PUBG: Battlegrounds | PUBG | 4
+Don't Starve | 3
+Darkest Dungeon | 3
+Prison Architect | 3
+Raft | 3
+The Forest | 3
+Sons of the Forest | 3
+7 Days to Die | 3
+Deep Rock Galactic | 3
+Risk of Rain 2 | 3
+Vampire Survivors | 3
+Dead Cells | 3
+Project Zomboid | 3
+Enshrouded | 2
+Manor Lords | 2
+V Rising | 2
+Starbound | 2
+Slime Rancher | 2
+Kenshi | 2
+Grounded | 2
+Path of Exile 2 | 2
+Schedule I | 2
+R.E.P.O. | 2
+
+## xpc-0060 | medium | Name a game released for MS-DOS
+notes: Games with an MS-DOS release (original or port)
+Doom | 15
+Wolfenstein 3D | 10
+Commander Keen | 6
+Prince of Persia | 6
+Duke Nukem 3D | 6
+Quake | 6
+Lemmings | 5
+The Oregon Trail | 5
+Civilization | 5
+Jazz Jackrabbit | 4
+SimCity | 4
+SimCity 2000 | 4
+Command & Conquer | 4
+Duke Nukem | 3
+Descent | 3
+Heretic | 3
+X-COM: UFO Defense | UFO: Enemy Unknown | 3
+Dune II | 3
+Warcraft: Orcs & Humans | 3
+Warcraft II | 3
+Theme Hospital | 3
+Day of the Tentacle | 3
+The Secret of Monkey Island | 3
+Hexen | 2
+Rise of the Triad | 2
+Blood | 2
+Shadow Warrior | 2
+Master of Orion | 2
+Theme Park | 2
+Syndicate | 2
+Cannon Fodder | 2
+Alone in the Dark | 2
+Ultima Underworld | 2
+System Shock | 2
+Wing Commander | 2
+TIE Fighter | 2
+X-Wing | 2
+Raptor: Call of the Shadows | Raptor | 2
+Tyrian | 2
+One Must Fall: 2097 | 2
+Scorched Earth | 2
+Dangerous Dave | 2
+Carmageddon | 2
+Fallout | 2
+Tomb Raider | 2
+Grand Theft Auto | 2
+King's Quest | 2
+Monkey Island 2: LeChuck's Revenge | Monkey Island 2 | 2
+Star Control II | 1
+Stunts | 1
+SkyRoads | 1
+Gorillas | 1
+Jill of the Jungle | 1
+Hocus Pocus | 1
+Cosmo's Cosmic Adventure | 1
+Epic Pinball | 1
+Pinball Fantasies | 1
+Space Quest | 1
+Leisure Suit Larry | 1
+
+## xpc-0061 | easy | Name a Minecraft server or multiplayer minigame
+notes: Well-known public servers, SMPs and common multiplayer minigame modes
+Hypixel | 15
+Bed Wars | 12
+SkyWars | 8
+SkyBlock | 8
+Hunger Games | Survival Games | 6
+Mineplex | 6
+2b2t | 5
+Hermitcraft | 4
+Dream SMP | 4
+Minecraft Championship | MCC | 4
+Spleef | 4
+UHC | Ultra Hardcore | 4
+The Hive | 3
+Build Battle | 3
+Murder Mystery | 3
+Parkour | 3
+Factions | 3
+Hide and Seek | 3
+Manhunt | 3
+Wynncraft | 2
+CubeCraft | 2
+TNT Run | 2
+Prison | 2
+Capture the Flag | 2
+Duels | 2
+Lifesteal SMP | Lifesteal | 2
+Dropper | 2
+Block Party | 2
+
+## xpc-0062 | hard | Name a mental world from Psychonauts or Psychonauts 2
+notes: Minds/levels Raz enters in either game
+The Milkman Conspiracy | 10
+Basic Braining | 8
+Milla's Dance Party | 8
+Meat Circus | 8
+Lungfishopolis | 6
+Gloria's Theater | 6
+Waterloo World | 6
+Black Velvetopia | 6
+Brain Tumbler Experiment | 5
+Sasha's Shooting Gallery | 5
+Loboto's Labyrinth | 4
+Compton's Cookoff | 4
+Hollis' Classroom | 3
+Hollis' Hot Streak | 3
+Strike City | 3
+Ford's Follicles | 3
+Cassie's Collection | 3
+Bob's Bottles | 3
+PSI King's Sensorium | 3
+Lucrecia's Lament | 3
+Fatherland Follies | 3
+Cruller's Correspondence | 2
+Tomb of the Sharkophagus | 2
+
+## xpc-0063 | medium | Name a game Xbox Game Studios published from 2013 to 2019
+notes: Published by Microsoft Studios / Xbox Game Studios during the Xbox One era
+Halo 5: Guardians | Halo 5 | 12
+Forza Horizon 4 | FH4 | 12
+Gears of War 4 | Gears 4 | 10
+Gears 5 | 10
+Sea of Thieves | 10
+Forza Horizon 3 | FH3 | 8
+Ori and the Blind Forest | 8
+Halo: The Master Chief Collection | Master Chief Collection; MCC | 8
+Forza Horizon 2 | FH2 | 6
+Sunset Overdrive | 6
+Quantum Break | 6
+Ryse: Son of Rome | Ryse | 5
+State of Decay 2 | 5
+Halo Wars 2 | 5
+Forza Motorsport 5 | 4
+Forza Motorsport 6 | 4
+Forza Motorsport 7 | 4
+Crackdown 3 | 4
+Rare Replay | 4
+Killer Instinct (2013) | Killer Instinct | 4
+ReCore | 3
+Gears of War: Ultimate Edition | 3
+Super Lucky's Tale | 2
+Kinect Sports Rivals | 2
+Fable Anniversary | 2
+Age of Empires: Definitive Edition | 2
+Age of Empires II: Definitive Edition | 2
+Zoo Tycoon (2013) | 1
+Project Spark | 1
+Phantom Dust (2017) | 1
+Halo: Spartan Assault | 1
+Forza Street | 1
+
+## xpc-0064 | easy | Name a supernatural life state from The Sims series
+notes: Occult/supernatural Sim types from The Sims 1–4 and their packs
+Vampire | 15
+Alien | 12
+Ghost | 12
+Werewolf | 10
+Witch | Spellcaster | 10
+Mermaid | 8
+Zombie | 6
+Fairy | 6
+Plantsim | 5
+Genie | 4
+SimBot | Servo | 4
+Grim Reaper | 4
+Bigfoot | 3
+Mummy | 3
+Imaginary Friend | 3
+Unicorn | 3
+Plumbot | 2
+
+## xpc-0065 | medium | Name an enemy or creature type from the Fable series
+notes: Monsters and enemy types from Fable, Fable II or Fable III
+Balverine | 20
+Hobbe | 15
+Hollow Man | 12
+Troll | 10
+Bandit | 8
+Banshee | 6
+Wasp | Giant Wasp | 4
+White Balverine | 4
+Shadow | Shadows | 4
+Rock Troll | 3
+Earth Troll | 3
+Nymph | 3
+Summoner | 3
+Minion | 3
+Wraith | 3
+Sand Fury | Sand Furies | 3
+Highwayman | 3
+Wolf | 3
+Wisp | 2
+Spire Guard | 2
+Mercenary | 2
+Beetle | 2
+
+## xpc-0066 | hard | Name a move or ability from Banjo-Kazooie or Banjo-Tooie
+notes: Moves taught by Bottles or Jamjars, and other learned abilities
+Talon Trot | 8
+Beak Buster | 8
+Beak Barge | 6
+Rat-a-tat Rap | 6
+Feathery Flap | 6
+Flight | Flying | 6
+Wonderwing | 6
+Flap Flip | 5
+Shock Spring Jump | 5
+Turbo Talon Trainers | Turbo Trainers | 5
+Beak Bomb | 5
+Forward Roll | 4
+Wading Boots | 4
+Egg Firing | 4
+Stilt Stride | 3
+Breegull Blaster | 3
+Grip Grab | 3
+Split Up | 3
+Grenade Eggs | 3
+Fire Eggs | 3
+Ice Eggs | 3
+Clockwork Kazooie Eggs | 3
+Bill Drill | 3
+Pack Whack | 2
+Taxi Pack | 2
+Claw Clamber Boots | 2
+Leg Spring | 2
+Glide | 2
+Wing Whack | 2
+Sack Pack | 2
+Snooze Pack | 2
+Shack Pack | 2
+Springy Step Shoes | 2
+Egg Aim | 2
+Beak Bayonet | 2
+Talon Torpedo | 2
+Airborne Egg Aiming | 1
+Hatch | 1
+Amaze-O-Gaze | 1
+
+## xpc-0067 | medium | Name an educational PC game from the 1980s–2000s
+notes: Edutainment games for home or school computers
+The Oregon Trail | 20
+Where in the World Is Carmen Sandiego? | Carmen Sandiego | 12
+Math Blaster | 8
+Mavis Beacon Teaches Typing | Mavis Beacon | 8
+Number Munchers | 6
+Reader Rabbit | 6
+The Logical Journey of the Zoombinis | Zoombinis | 5
+Freddi Fish | 5
+Putt-Putt | 5
+JumpStart | 5
+Pajama Sam | 4
+The Magic School Bus | 4
+The Amazon Trail | 3
+Treasure Mountain! | 3
+Word Munchers | 3
+The ClueFinders | 3
+Spy Fox | 3
+Mario Teaches Typing | 3
+The Incredible Machine | 3
+Odell Down Under | 2
+Midnight Rescue! | 2
+Gizmos & Gadgets! | 2
+Operation Neptune | 2
+Lemonade Stand | 2
+Mario Is Missing! | 2
+Math Rescue | 1
+Word Rescue | 1
+Super Solvers: OutNumbered! | 1
+Granny's Garden | 1
+Encarta MindMaze | 1
+
+## xpc-0068 | easy | Name a way to travel or ride in Minecraft
+notes: Vehicles, rideable mobs and movement methods as of 2025
+Horse | 15
+Boat | 12
+Minecart | 12
+Elytra | 12
+Pig | 8
+Nether Portal | 8
+Ender Pearl | 6
+Strider | 5
+Camel | 4
+Donkey | 4
+Trident | Riptide | 4
+Firework Rocket | Fireworks | 4
+Mule | 3
+Llama | 3
+Happy Ghast | 3
+Rail | Railway | 3
+Skeleton Horse | 2
+Bamboo Raft | Raft | 2
+Chest Boat | 2
+Ice Road | Ice Boat | 2
+End Gateway | 2
+Bubble Column | Water Elevator | 2
+Furnace Minecart | 1
+Wind Charge | 1
+Zombie Horse | 1
+
+## xpc-0069 | medium | Name an idle or clicker game
+notes: Incremental/idle games on PC or browser (mobile versions count)
+Cookie Clicker | 20
+Clicker Heroes | 8
+AdVenture Capitalist | 6
+Universal Paperclips | 4
+Egg, Inc. | 4
+A Dark Room | 4
+Realm Grinder | 3
+Idle Champions of the Forgotten Realms | Idle Champions | 3
+Antimatter Dimensions | 3
+Melvor Idle | 3
+Candy Box! | 3
+Banana | 3
+Bongo Cat | 3
+Tap Titans | 3
+NGU Idle | 2
+Kittens Game | 2
+Spaceplan | 2
+Leaf Blower Revolution | 2
+Idle Slayer | 2
+Trimps | 2
+Cell to Singularity | 2
+Idle Breakout | 2
+Swarm Simulator | 1
+Unnamed Space Idle | 1
+Revolution Idle | 1
+
+## xpc-0070 | hard | Name a piñata species from Viva Piñata
+notes: Garden species from Viva Piñata or Trouble in Paradise
+Whirlm | 6
+Sparrowmint | 5
+Bunnycomb | 5
+Horstachio | 5
+Pretztail | 4
+Fudgehog | 4
+Buzzlegum | 4
+Pigxie | 4
+Elephanilla | 4
+Cluckles | 4
+Moozipan | 4
+Goobaa | 4
+Taffly | 3
+Galagoogoo | 3
+Doenut | 3
+Fizzlybear | 3
+Quackberry | 3
+Mallowolf | 3
+Cocoadile | 3
+Lickatoad | 3
+Syrupent | 3
+Roarmalade | 3
+Profitamole | 3
+Chippopotamus | 3
+Squazzil | 3
+Dragonache | 3
+Raisant | 2
+Bonboon | 2
+Badgesicle | 2
+Arocknid | 2
+Crowla | 2
+Juguar | 2
+Kittyfloss | 2
+Rashberry | 2
+Hudcake | 2
+Jameleon | 2
+Sherbat | 2
+Shellybean | 2
+Swanana | 2
+Flutterscotch | 2
+Macaraccoon | 2
+Salamango | 2
+Mousemallow | 2
+Chewnicorn | 2
+
+## xpc-0071 | medium | Name a card keyword or mechanic in Hearthstone
+notes: Keywords and keyword mechanics introduced before 2026
+Battlecry | 12
+Deathrattle | 12
+Taunt | 10
+Charge | 8
+Divine Shield | 8
+Rush | 6
+Windfury | 6
+Stealth | 6
+Discover | 6
+Lifesteal | 5
+Poisonous | 5
+Spell Damage | 5
+Freeze | 5
+Silence | 5
+Secret | 5
+Overload | 4
+Combo | 4
+Choose One | 4
+Reborn | 3
+Quest | 3
+Echo | 3
+Magnetic | 3
+Outcast | 3
+Spellburst | 3
+Enrage | 3
+Adapt | 2
+Inspire | 2
+Joust | 2
+Invoke | 2
+Twinspell | 2
+Overkill | 2
+Corrupt | 2
+Frenzy | 2
+Tradeable | 2
+Dormant | 2
+Infuse | 2
+Colossal | 2
+Dredge | 2
+Manathirst | 1
+Titan | 2
+Excavate | 2
+Forge | 1
+Quickdraw | 1
+
+## xpc-0072 | easy | Name a Microsoft-owned game released on PS5
+notes: Games owned by Microsoft (incl. Bethesda and Activision Blizzard) with a PS5 release before 2026
+Minecraft | 12
+Forza Horizon 5 | FH5 | 10
+Call of Duty: Black Ops 6 | Black Ops 6 | 8
+Diablo IV | D4 | 8
+Sea of Thieves | 8
+Indiana Jones and the Great Circle | The Great Circle | 8
+Overwatch 2 | 6
+Doom: The Dark Ages | 6
+The Elder Scrolls IV: Oblivion Remastered | Oblivion Remastered | 6
+Gears of War: Reloaded | 6
+Grounded | 4
+Hi-Fi Rush | 4
+The Outer Worlds 2 | 4
+Call of Duty: Black Ops 7 | Black Ops 7 | 4
+Senua's Saga: Hellblade II | Hellblade 2 | 3
+Fallout 4 | 3
+The Elder Scrolls V: Skyrim | Skyrim | 3
+Doom Eternal | 3
+Pentiment | 2
+Age of Empires II: Definitive Edition | 2
+Age of Mythology: Retold | 2
+Ninja Gaiden 4 | 2
+Minecraft Legends | 2
+Crash Bandicoot 4: It's About Time | Crash 4 | 2
+Tony Hawk's Pro Skater 3 + 4 | 2
+The Elder Scrolls Online | 2
+Deathloop | 2
+Ghostwire: Tokyo | 2
+Diablo II: Resurrected | 2
+
+## xpc-0073 | medium | Name an ingredient used in brewing in Minecraft
+notes: Items placed in a brewing stand (ingredients, modifiers or base) as of 2025
+Nether Wart | 15
+Blaze Powder | 10
+Glowstone Dust | 6
+Redstone Dust | Redstone | 6
+Gunpowder | 6
+Fermented Spider Eye | 6
+Glistering Melon Slice | Glistering Melon | 6
+Golden Carrot | 5
+Magma Cream | 5
+Ghast Tear | 5
+Spider Eye | 5
+Sugar | 5
+Rabbit's Foot | 4
+Pufferfish | 4
+Phantom Membrane | 4
+Dragon's Breath | 4
+Water Bottle | 4
+Turtle Shell | 3
+Breeze Rod | 2
+Slime Block | 2
+Cobweb | 2
+Stone | 1
+
+## xpc-0074 | hard | Name a painting in Minecraft
+notes: Painting titles (motives) in Java Edition as of 2025
+Donkey Kong | 4
+Kebab | 3
+Aztec | 3
+Wanderer | 3
+Creebet | 3
+Skull and Roses | 3
+Wither | 3
+Burning Skull | 3
+Alban | 2
+Bomb | 2
+Plant | 2
+Wasteland | 2
+Graham | 2
+Pool | 2
+Courbet | 2
+Sea | 2
+Sunset | 2
+Match | 2
+Bust | 2
+Stage | 2
+Void | 2
+Fighters | 2
+Pointer | 2
+Pigscene | 2
+Skeleton | 2
+Aztec2 | 1
+Earth | 1
+Wind | 1
+Water | 1
+Fire | 1
+Baroque | 1
+Humble | 1
+Meditative | 1
+Prairie Ride | 1
+Unpacked | 1
+Backyard | 1
+Bouquet | 1
+Cavebird | 1
+Changing | 1
+Cotan | 1
+Endboss | 1
+Fern | 1
+Finding | 1
+Lowmist | 1
+Orb | 1
+Owlemons | 1
+Passage | 1
+Pond | 1
+Sunflowers | 1
+Tides | 1
+
+## xpc-0075 | medium | Name a game made with the Unity engine
+notes: Games built on Unity, released before 2026
+Among Us | 10
+Hollow Knight | 10
+Cuphead | 8
+Pokemon Go | 8
+Genshin Impact | 8
+Hearthstone | 6
+Cities: Skylines | 5
+Rust | 5
+Subnautica | 5
+Ori and the Blind Forest | 5
+Beat Saber | 5
+Valheim | 5
+Fall Guys | 4
+Escape from Tarkov | 4
+Kerbal Space Program | 4
+Lethal Company | 4
+Phasmophobia | 4
+Risk of Rain 2 | 3
+Cult of the Lamb | 3
+Monument Valley | 3
+Superhot | 3
+Untitled Goose Game | 3
+Inside | 3
+Outer Wilds | 3
+Firewatch | 3
+RimWorld | 3
+Slime Rancher | 3
+Disco Elysium | 3
+Tunic | 2
+Raft | 2
+Gris | 2
+Pillars of Eternity | 2
+Sons of the Forest | 2
+The Forest | 2
+Ori and the Will of the Wisps | 2
+Wasteland 2 | 1
+Unpacking | 1
+Cities: Skylines II | 1
+
+## xpc-0076 | easy | Name an item crafted using iron in Minecraft
+notes: Items whose recipe uses iron ingots, nuggets or blocks, as of 2025
+Bucket | 12
+Iron Pickaxe | 10
+Iron Sword | 8
+Shears | 8
+Minecart | 8
+Rail | 6
+Anvil | 6
+Shield | 6
+Block of Iron | Iron Block | 6
+Iron Door | 5
+Iron Bars | 5
+Hopper | 5
+Compass | 5
+Flint and Steel | 5
+Cauldron | 4
+Piston | 4
+Iron Axe | 4
+Iron Shovel | 4
+Iron Helmet | 4
+Iron Chestplate | 4
+Iron Trapdoor | 3
+Chain | 3
+Lantern | 3
+Blast Furnace | 3
+Iron Leggings | 3
+Iron Boots | 3
+Heavy Weighted Pressure Plate | 2
+Smithing Table | 2
+Stonecutter | 2
+Tripwire Hook | 2
+Crossbow | 2
+Iron Hoe | 2
+Iron Nugget | 2
+Soul Lantern | 1
+Detector Rail | 1
+Activator Rail | 1
+Crafter | 1
+Hopper Minecart | 1
+
+## xpc-0077 | medium | Name an area or town from Diablo II
+notes: Towns, zones and dungeons from Diablo II or Lord of Destruction
+Rogue Encampment | 8
+Lut Gholein | 8
+Tristram | 8
+Secret Cow Level | Cow Level; Moo Moo Farm | 8
+Harrogath | 6
+Kurast Docks | 5
+Pandemonium Fortress | 5
+Chaos Sanctuary | 5
+Blood Moor | 4
+Catacombs | 4
+Tal Rasha's Tomb | 4
+Arcane Sanctuary | 4
+Travincal | 4
+Worldstone Keep | 4
+Den of Evil | 4
+Cold Plains | 3
+Stony Field | 3
+Dark Wood | 3
+Canyon of the Magi | 3
+Durance of Hate | 3
+River of Flame | 3
+Arreat Summit | 3
+Throne of Destruction | 3
+Forgotten Tower | 3
+Black Marsh | 2
+Tamoe Highland | 2
+Monastery Gate | 2
+Outer Cloister | 2
+Barracks | 2
+Jail | 2
+Cathedral | 2
+Rocky Waste | 2
+Dry Hills | 2
+Far Oasis | 2
+Lost City | 2
+Valley of Snakes | 2
+Spider Forest | 2
+Flayer Jungle | 2
+Lower Kurast | 2
+Kurast Bazaar | 2
+Upper Kurast | 2
+Outer Steppes | 2
+Plains of Despair | 2
+City of the Damned | 2
+Bloody Foothills | 2
+Frigid Highlands | 2
+Arreat Plateau | 2
+Nihlathak's Temple | 2
+Burial Grounds | 2
+The Pit | 2
+Harem | 1
+Great Marsh | 1
+Crystalline Passage | 1
+Glacial Trail | 1
+Frozen Tundra | 1
+Ancients' Way | 1
+Halls of Pain | 1
+Maggot Lair | 1
+
+## xpc-0078 | hard | Name a Legendary card from Hearthstone
+notes: Legendary minions, spells, weapons or hero cards released before 2026
+Leeroy Jenkins | Leeroy | 15
+Ragnaros the Firelord | Ragnaros | 8
+Reno Jackson | Reno | 6
+Deathwing | 5
+Sylvanas Windrunner | Sylvanas | 5
+Dr. Boom | 5
+C'Thun | 5
+Yogg-Saron, Hope's End | Yogg-Saron | 5
+Patches the Pirate | Patches | 5
+Ysera | 4
+Alexstrasza | 4
+Tirion Fordring | Tirion | 4
+Edwin VanCleef | VanCleef | 4
+Lord Jaraxxus | Jaraxxus | 4
+Brann Bronzebeard | Brann | 4
+Zilliax | 4
+Cairne Bloodhoof | Cairne | 3
+Malygos | 3
+Onyxia | 3
+Harrison Jones | 3
+Bloodmage Thalnos | 3
+Archmage Antonidas | Antonidas | 3
+Grommash Hellscream | Grommash | 3
+Hogger | 3
+Sir Finley Mrrgglton | Sir Finley | 3
+N'Zoth, the Corruptor | N'Zoth | 3
+Kel'Thuzad | 3
+Loatheb | 3
+Emperor Thaurissan | Thaurissan | 3
+Kazakus | 3
+Baron Geddon | 2
+Nozdormu | 2
+King Krush | 2
+Prophet Velen | Velen | 2
+Al'Akir the Windlord | Al'Akir | 2
+Cenarius | 2
+Elite Tauren Chieftain | 2
+Captain Greenskin | 2
+The Black Knight | 2
+Illidan Stormrage | 2
+Lorewalker Cho | 2
+Millhouse Manastorm | Millhouse | 2
+Nat Pagle | 2
+Old Murk-Eye | 2
+Elise Starseeker | 2
+Y'Shaarj, Rage Unbound | Y'Shaarj | 2
+Mal'Ganis | 2
+Nefarian | 2
+Majordomo Executus | 2
+Barnes | 2
+Medivh, the Guardian | 2
+Sneed's Old Shredder | 2
+Tinkmaster Overspark | 2
+Gelbin Mekkatorque | 1
+Prince Malchezaar | 1
+Aya Blackpaw | 1
+Don Han'Cho | 1
+
+## xpc-0079 | medium | Name an immersive sim
+notes: Games commonly classed as immersive sims (systemic first-person games in the Looking Glass tradition)
+Deus Ex | 15
+Dishonored | 12
+System Shock 2 | 8
+Thief: The Dark Project | Thief | 8
+Dishonored 2 | 8
+Prey (2017) | Prey | 8
+BioShock | 8
+System Shock | 6
+Deus Ex: Human Revolution | Human Revolution | 6
+Thief II: The Metal Age | Thief 2 | 4
+Deus Ex: Mankind Divided | Mankind Divided | 4
+Vampire: The Masquerade - Bloodlines | Bloodlines | 4
+Deathloop | 4
+Thief: Deadly Shadows | Deadly Shadows | 3
+Dishonored: Death of the Outsider | Death of the Outsider | 3
+Ultima Underworld | 3
+Arx Fatalis | 2
+Weird West | 2
+Gloomwood | 2
+Cruelty Squad | 2
+Deus Ex: Invisible War | Invisible War | 2
+BioShock 2 | 2
+Ultima Underworld II | 1
+Underworld Ascendant | 1
+Shadows of Doubt | 1
+Thief (2014) | 1
+Peripeteia | 1
+
+## xpc-0080 | easy | Name a career in The Sims 4
+notes: Full-time careers from the base game and packs released before 2026
+Astronaut | 10
+Criminal | 8
+Culinary | Chef | 8
+Painter | 6
+Secret Agent | 6
+Writer | 6
+Detective | 6
+Doctor | 6
+Scientist | 6
+Athlete | 6
+Business | 6
+Entertainer | 5
+Actor | 5
+Tech Guru | 4
+Politician | 4
+Style Influencer | 3
+Critic | 3
+Social Media | 3
+Military | 3
+Law | Lawyer | 3
+Education | Teacher | 3
+Gardener | 3
+Conservationist | 2
+Engineer | 2
+Interior Decorator | 2
+Freelancer | 2
+Salaryperson | 2
+Civil Designer | 2
+Reaper | 2
+Paranormal Investigator | 2
+Romance Consultant | 1
+Undertaker | 1
+
+## xpc-0081 | medium | Name a flight or space sim game on PC
+notes: Flight simulators and space flight/combat games released on PC
+Microsoft Flight Simulator | Flight Simulator | 15
+Elite Dangerous | 10
+Star Citizen | 10
+Kerbal Space Program | KSP | 8
+Freelancer | 6
+No Man's Sky | 5
+X-Plane | 5
+DCS World | 5
+Wing Commander | 5
+Star Wars: X-Wing | X-Wing | 5
+Star Wars: TIE Fighter | TIE Fighter | 5
+IL-2 Sturmovik | 4
+Descent: FreeSpace | FreeSpace | 3
+FreeSpace 2 | 3
+Star Wars: Squadrons | 3
+Falcon 4.0 | 2
+Everspace | 2
+Rebel Galaxy | 2
+X4: Foundations | 2
+Wing Commander: Privateer | Privateer | 2
+Ace Combat 7: Skies Unknown | Ace Combat 7 | 2
+Microsoft Combat Flight Simulator | 2
+Star Wars: X-Wing Alliance | X-Wing Alliance | 2
+Elite | 2
+X3: Reunion | 1
+Starlancer | 1
+Tachyon: The Fringe | 1
+Independence War | 1
+
+## xpc-0082 | hard | Name a game published by Apogee or 3D Realms
+notes: Games published under the Apogee Software or 3D Realms labels
+Commander Keen | 10
+Wolfenstein 3D | 10
+Duke Nukem 3D | 10
+Duke Nukem | 8
+Rise of the Triad | 5
+Shadow Warrior | 5
+Duke Nukem II | 4
+Cosmo's Cosmic Adventure | 3
+Secret Agent | 3
+Hocus Pocus | 3
+Raptor: Call of the Shadows | Raptor | 3
+Bio Menace | 2
+Crystal Caves | 2
+Monster Bash | 2
+Major Stryker | 2
+Halloween Harry | 2
+Blake Stone: Aliens of Gold | Blake Stone | 2
+Death Rally | 2
+Terminal Velocity | 2
+Ion Fury | 2
+Word Rescue | 1
+Math Rescue | 1
+Paganitzu | 1
+Realms of Chaos | 1
+Stargunner | 1
+Kingdom of Kroz | 1
+Pharaoh's Tomb | 1
+Arctic Adventure | 1
+Wrath: Aeon of Ruin | 1
+Bombshell | 1
+
+## xpc-0083 | medium | Name a game built on Valve's Source or Source 2 engine
+notes: Valve and third-party games using Source or Source 2, released before 2026
+Half-Life 2 | 15
+Portal | 12
+Portal 2 | 12
+Team Fortress 2 | TF2 | 10
+Counter-Strike: Global Offensive | CS:GO | 10
+Left 4 Dead | 8
+Left 4 Dead 2 | 8
+Garry's Mod | Gmod | 8
+Counter-Strike: Source | 6
+Dota 2 | 4
+Counter-Strike 2 | CS2 | 4
+Half-Life: Alyx | 4
+The Stanley Parable | 4
+Apex Legends | 4
+Black Mesa | 4
+Half-Life 2: Episode One | Episode One | 3
+Half-Life 2: Episode Two | Episode Two | 3
+Vampire: The Masquerade - Bloodlines | Bloodlines | 3
+Titanfall | 3
+Titanfall 2 | 3
+Day of Defeat: Source | 2
+Alien Swarm | 2
+Dear Esther | 2
+Insurgency | 2
+Dark Messiah of Might and Magic | Dark Messiah | 2
+Deadlock | 2
+The Beginner's Guide | 1
+Infra | 1
+Zeno Clash | 1
+SiN Episodes | 1
+Contagion | 1
+Nuclear Dawn | 1
+NEOTOKYO | 1
+Fistful of Frags | 1
+Synergy | 1
+Artifact | 1
+s&box | 1
+
+## xpc-0084 | easy | Name a flower in Minecraft
+notes: Small and tall flowers as of 2025
+Poppy | Rose | 12
+Dandelion | 12
+Sunflower | 8
+Blue Orchid | 6
+Allium | 5
+Oxeye Daisy | 5
+Cornflower | 5
+Lily of the Valley | 5
+Wither Rose | 5
+Rose Bush | 5
+Azure Bluet | 4
+Red Tulip | 4
+Lilac | 4
+Peony | 4
+Torchflower | 4
+Orange Tulip | 3
+White Tulip | 3
+Pink Tulip | 3
+Pitcher Plant | 3
+Pink Petals | 3
+Spore Blossom | 3
+Open Eyeblossom | Eyeblossom | 2
+Wildflowers | 2
+Cactus Flower | 2
+Chorus Flower | 2
+Flowering Azalea | 2
+Closed Eyeblossom | 1
+
+## xpc-0085 | medium | Name a game made with Unreal Engine
+notes: Games built on any version of Unreal Engine, released before 2026
+Fortnite | 15
+Gears of War | 10
+Rocket League | 6
+BioShock | 6
+Borderlands | 6
+Batman: Arkham Asylum | Arkham Asylum | 5
+Mass Effect | 5
+PUBG: Battlegrounds | PUBG | 5
+Valorant | 5
+Hogwarts Legacy | 5
+Unreal Tournament | 5
+Unreal | 4
+Final Fantasy VII Remake | 4
+Kingdom Hearts III | 3
+Tekken 7 | 3
+Tekken 8 | 3
+Street Fighter V | 3
+Palworld | 4
+Black Myth: Wukong | 4
+Hellblade: Senua's Sacrifice | Hellblade | 3
+Star Wars Jedi: Fallen Order | Fallen Order | 3
+Stray | 3
+Sea of Thieves | 3
+It Takes Two | 3
+Split Fiction | 2
+Days Gone | 2
+Deus Ex | 2
+Mirror's Edge | 2
+Dishonored | 2
+Lies of P | 2
+Stellar Blade | 2
+Silent Hill 2 (2024) | 2
+Hi-Fi Rush | 2
+Satisfactory | 2
+ARK: Survival Evolved | ARK | 2
+Dead by Daylight | 3
+Atomic Heart | 1
+Marvel Rivals | 3
+Clair Obscur: Expedition 33 | Expedition 33 | 3
+Infinity Blade | 1
+Thief: Deadly Shadows | 1
+Tom Clancy's Splinter Cell | Splinter Cell | 1
+Dragon Quest XI | 1
+Remnant: From the Ashes | 1
+
+## xpc-0086 | hard | Name a named update or game drop for Minecraft
+notes: Official names of Java/Bedrock major updates and drops released before 2026
+The Nether Update | 10
+Caves & Cliffs | 10
+Update Aquatic | 6
+The Wild Update | 6
+Trails & Tales | 6
+Village & Pillage | 5
+Buzzy Bees | 4
+Tricky Trials | 4
+Combat Update | 3
+Adventure Update | 3
+The Garden Awakens | 3
+Exploration Update | 2
+Frostburn Update | 2
+World of Color Update | World of Color | 2
+Pretty Scary Update | 2
+Redstone Update | 2
+Horse Update | 2
+The Update That Changed the World | 2
+Bountiful Update | 2
+Armored Paws | 2
+Bundles of Bravery | 2
+Spring to Life | 2
+Chase the Skies | 2
+The Copper Age | 2
+Halloween Update | 1
+
+## xpc-0087 | medium | Name a Minecraft mod, modpack or mod loader
+notes: Well-known Java Edition mods, modpacks and loaders
+OptiFine | 12
+Pixelmon | 8
+Forge | Minecraft Forge | 5
+Feed The Beast | FTB | 6
+Create | 6
+Sodium | 6
+Tekkit | 5
+Twilight Forest | 5
+Thaumcraft | 4
+BuildCraft | 4
+IndustrialCraft | 4
+Biomes O' Plenty | 4
+Just Enough Items | JEI | 4
+Tinkers' Construct | 4
+RLCraft | 4
+The Aether | 4
+WorldEdit | 4
+JourneyMap | 3
+Mo' Creatures | 3
+Applied Energistics | 3
+Botania | 3
+SkyFactory | 3
+Galacticraft | 3
+Mekanism | 3
+Fabric | 3
+Lucky Block | 3
+Too Many Items | 2
+Better Than Wolves | 2
+Iron Chests | 2
+Thermal Expansion | 2
+Ender IO | 2
+MineColonies | 2
+Alex's Mobs | 2
+Waystones | 2
+Origins | 2
+Iris Shaders | Iris | 2
+Xaero's Minimap | 2
+Pam's HarvestCraft | 2
+Chisel | 1
+Mystcraft | 1
+Ars Nouveau | 1
+
+## xpc-0088 | easy | Name a light-emitting block in Minecraft
+notes: Blocks (and fluids) that give off light as of 2025
+Torch | 15
+Glowstone | 10
+Lantern | 6
+Jack o'Lantern | 6
+Sea Lantern | 6
+Lava | 6
+Redstone Lamp | 4
+Campfire | 4
+Beacon | 4
+Soul Torch | 3
+Soul Lantern | 3
+Shroomlight | 3
+End Rod | 3
+Froglight | 3
+Candle | 3
+Redstone Torch | 3
+Fire | 3
+Soul Campfire | 2
+Glow Lichen | 2
+Magma Block | 2
+Sea Pickle | 2
+Crying Obsidian | 2
+Respawn Anchor | 2
+Conduit | 2
+Glow Berries | Cave Vines | 2
+Copper Bulb | 2
+Nether Portal | 2
+Brewing Stand | 1
+Ender Chest | 1
+Amethyst Cluster | 1
+Sculk Catalyst | 1
+Redstone Ore | 1
+End Portal | 1
+Light Block | 1
+Dragon Egg | 1
+
+## xpc-0089 | medium | Name a Garry's Mod gamemode
+notes: Popular official or community gamemodes for Garry's Mod
+Trouble in Terrorist Town | TTT | 15
+Prop Hunt | 12
+Murder | 8
+DarkRP | 8
+Sandbox | 8
+Deathrun | 5
+Jailbreak | 4
+Zombie Survival | 3
+Hide and Seek | 3
+Flood | 2
+Guess Who | 2
+Spacebuild | 2
+Cinema | 2
+Sledbuild | 1
+Melonbomber | 1
+Morbus | 1
+Ultimate Chimera Hunt | 1
+Stronghold | 1
+Base Wars | 1
+
+## xpc-0090 | hard | Name a status effect in Minecraft
+notes: Status effects as of 2025 (any edition)
+Speed | 8
+Strength | 6
+Regeneration | 6
+Fire Resistance | 5
+Invisibility | 5
+Night Vision | 5
+Poison | 5
+Slowness | 4
+Haste | 4
+Mining Fatigue | 4
+Instant Health | 4
+Jump Boost | 4
+Nausea | 4
+Resistance | 4
+Water Breathing | 4
+Blindness | 4
+Wither | 4
+Levitation | 4
+Instant Damage | 3
+Hunger | 3
+Weakness | 3
+Absorption | 3
+Glowing | 3
+Bad Omen | 3
+Darkness | 3
+Health Boost | 2
+Saturation | 2
+Slow Falling | 2
+Conduit Power | 2
+Dolphin's Grace | 2
+Hero of the Village | 2
+Luck | 1
+Bad Luck | 1
+Trial Omen | 1
+Raid Omen | 1
+Wind Charged | 1
+Weaving | 1
+Oozing | 1
+Infested | 1
+Fatal Poison | 1
+
+## xpc-0091 | medium | Name a digital card game playable on PC
+notes: Collectible, deckbuilding or card-battle games on PC, released before 2026
+Hearthstone | 15
+Slay the Spire | 10
+Balatro | 10
+Gwent | 8
+Magic: The Gathering Arena | MTG Arena | 8
+Legends of Runeterra | 6
+Inscryption | 6
+Marvel Snap | 6
+Yu-Gi-Oh! Master Duel | Master Duel | 5
+Artifact | 3
+Monster Train | 3
+Microsoft Solitaire Collection | 3
+Shadowverse | 2
+Eternal | 2
+The Elder Scrolls: Legends | 2
+Pokemon TCG Live | 2
+Thronebreaker: The Witcher Tales | Thronebreaker | 2
+Faeria | 1
+Duelyst | 1
+Hand of Fate | 1
+Griftlands | 1
+Card Hunter | 1
+Mythgard | 1
+Gods Unchained | 1
+Cultist Simulator | 1
+Hex: Shards of Fate | 1
+
+## xpc-0092 | easy | Name an animal you can breed in Minecraft
+notes: Mobs that can be bred as of 2025
+Cow | 12
+Pig | 12
+Sheep | 12
+Chicken | 12
+Horse | 8
+Wolf | 6
+Cat | 5
+Rabbit | 4
+Panda | 4
+Fox | 4
+Bee | 4
+Axolotl | 4
+Llama | 3
+Donkey | 3
+Turtle | 3
+Mooshroom | 3
+Goat | 3
+Frog | 3
+Villager | 3
+Hoglin | 2
+Strider | 2
+Camel | 2
+Sniffer | 2
+Armadillo | 2
+Ocelot | 2
+Trader Llama | 1
+
+## xpc-0093 | medium | Name a physics or creative sandbox game on PC
+notes: Open-ended sandbox/building/physics games released on PC before 2026
+Minecraft | 15
+Garry's Mod | Gmod | 10
+Terraria | 8
+Roblox | 8
+Teardown | 4
+Kerbal Space Program | KSP | 4
+Besiege | 3
+People Playground | 3
+Scrap Mechanic | 3
+Spore | 3
+Space Engineers | 3
+Goat Simulator | 3
+Universe Sandbox | 2
+Trailmakers | 2
+Stormworks: Build and Rescue | Stormworks | 2
+Brick Rigs | 2
+Algodoo | 2
+The Powder Toy | 2
+Townscaper | 2
+Totally Accurate Battle Simulator | TABS | 2
+Medieval Engineers | 1
+From the Depths | 1
+
+## xpc-0094 | hard | Name a region or town in Diablo IV
+notes: Regions, towns and notable places in Sanctuary in Diablo IV (incl. Vessel of Hatred)
+Fractured Peaks | 8
+Scosglen | 6
+Dry Steppes | 6
+Kehjistan | 6
+Hawezar | 5
+Kyovashad | 5
+Nahantu | 4
+Tree of Whispers | 4
+Ked Bardu | 3
+Gea Kul | 3
+Cerrigar | 3
+Kurast | 3
+Zarbinzet | 2
+Menestad | 2
+Nevesk | 2
+Caldeum | 2
+Hell | 2
+Yelesna | 1
+Jirandai | 1
+Backwater | 1
+Temple of the Primes | 1
+
+## xpc-0095 | medium | Name a game made with GameMaker
+notes: Games built with GameMaker (Game Maker / GameMaker Studio)
+Undertale | 15
+Hotline Miami | 10
+Deltarune | 8
+Pizza Tower | 6
+Katana Zero | 5
+Hyper Light Drifter | 5
+Risk of Rain | 5
+Spelunky (2008) | Spelunky Classic | 4
+Hotline Miami 2: Wrong Number | Hotline Miami 2 | 4
+Nuclear Throne | 4
+Downwell | 3
+Forager | 3
+VA-11 Hall-A | 3
+Gunpoint | 2
+Rivals of Aether | 2
+Momodora: Reverie Under the Moonlight | Momodora | 2
+Crashlands | 1
+Heartbound | 1
+Super Crate Box | 1
+
+## xpc-0096 | easy | Name a personality trait in The Sims 4
+notes: Personality traits from the base game and packs released before 2026
+Cheerful | 8
+Creative | 8
+Genius | 8
+Romantic | 8
+Evil | 8
+Lazy | 6
+Goofball | 6
+Active | 6
+Gloomy | 5
+Hot-Headed | 5
+Self-Assured | 4
+Bro | 4
+Clumsy | 5
+Good | 5
+Mean | 5
+Kleptomaniac | 5
+Loner | 4
+Neat | 4
+Slob | 5
+Snob | 3
+Glutton | 4
+Foodie | 3
+Music Lover | 3
+Geek | 4
+Bookworm | 4
+Art Lover | 3
+Ambitious | 3
+Childish | 3
+Family-Oriented | 3
+Hates Children | 3
+Erratic | Insane | 3
+Jealous | 3
+Loyal | 2
+Materialistic | 2
+Noncommittal | 2
+Outgoing | 3
+Perfectionist | 2
+Vegetarian | 2
+Lactose Intolerant | 1
+Dance Machine | 1
+Squeamish | 1
+Self-Absorbed | 1
+Paranoid | 1
+Freegan | 1
+Green Fiend | 1
+Recycle Disciple | 1
+Child of the Ocean | 1
+
+## xpc-0097 | medium | Name a full-motion video (FMV) game
+notes: Games built mainly around live-action video footage, any platform
+Night Trap | 10
+The 7th Guest | 8
+Phantasmagoria | 8
+Her Story | 8
+Dragon's Lair | 6
+Immortality | 4
+Mad Dog McCree | 4
+Wing Commander III: Heart of the Tiger | Wing Commander III | 4
+Telling Lies | 3
+Late Shift | 3
+The 11th Hour | 3
+Gabriel Knight 2: The Beast Within | The Beast Within | 3
+Under a Killing Moon | 3
+Sewer Shark | 3
+Black Mirror: Bandersnatch | Bandersnatch | 3
+The Bunker | 2
+The X-Files Game | 2
+Ripper | 2
+Wing Commander IV: The Price of Freedom | Wing Commander IV | 2
+Tex Murphy: The Pandora Directive | The Pandora Directive | 2
+Double Switch | 2
+Not For Broadcast | 2
+Harvester | 2
+Contradiction | 1
+Five Dates | 1
+Erica | 1
+The Complex | 1
+Phantasmagoria: A Puzzle of Flesh | 1
+Ground Zero: Texas | 1
+The Infectious Madness of Doctor Dekker | 1
+Night Book | 1
+
+## xpc-0098 | hard | Name a supernatural power from the Dishonored series
+notes: Outsider-granted powers and enhancements from Dishonored, its DLC, Dishonored 2 and Death of the Outsider
+Blink | 15
+Dark Vision | 8
+Bend Time | 8
+Possession | 8
+Devouring Swarm | 6
+Windblast | 6
+Domino | 6
+Far Reach | 5
+Shadow Kill | 4
+Mesmerize | 4
+Doppelganger | 4
+Shadow Walk | 4
+Agility | 3
+Vitality | 3
+Blood Thirsty | 3
+Foresight | 3
+Displace | 3
+Semblance | 3
+Summon Assassin | 3
+Pull | 2
+Void Gaze | 2
+
+## xpc-0099 | easy | Name an item that works as furnace fuel in Minecraft
+notes: Fuel items as of 2025 (wooden items count by type)
+Coal | 20
+Charcoal | 10
+Lava Bucket | Lava | 10
+Logs | Wood | 10
+Planks | Wooden Planks | 8
+Block of Coal | Coal Block | 6
+Blaze Rod | 5
+Stick | Sticks | 5
+Dried Kelp Block | 3
+Sapling | Saplings | 3
+Bamboo | 2
+Wooden Tools | Wooden Pickaxe | 2
+Crafting Table | 2
+Chest | 2
+Boat | 2
+Bookshelf | 2
+Scaffolding | 1
+Bowl | 1
+Fence | 1
+Ladder | 1
+Carpet | 1
+Wool | 1
+Banner | 1
+Barrel | 1
+Wooden Slab | 1
+Note Block | 1
+Jukebox | 1
+Mangrove Roots | 1
+Azalea | 1
+
+## xpc-0100 | easy | Name a type of armor or wearable item in Minecraft
+notes: Armor materials, armor pieces and other wearables as of 2025
+Diamond Armor | Diamond | 12
+Netherite Armor | Netherite | 10
+Iron Armor | Iron | 10
+Elytra | 10
+Leather Armor | Leather | 8
+Gold Armor | Golden Armor; Gold | 6
+Chainmail Armor | Chainmail | 6
+Helmet | 6
+Chestplate | 6
+Boots | 6
+Leggings | 5
+Turtle Shell | Turtle Helmet | 5
+Carved Pumpkin | 5
+Mob Head | Skull; Creeper Head | 4
+Wolf Armor | 2
+Horse Armor | 2

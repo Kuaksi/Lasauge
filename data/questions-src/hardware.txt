@@ -1,0 +1,2621 @@
+# Hardware (hw). Written in batches of 50.
+
+## hw-0001 | easy | Name a Nintendo home console (revisions and mini editions count)
+notes: Home/hybrid consoles made or officially licensed by Nintendo; handhelds and add-ons don't count
+Nintendo Entertainment System | NES; Famicom | 20
+Super Nintendo | SNES; Super Famicom; Super Nintendo Entertainment System | 18
+Nintendo 64 | N64 | 16
+GameCube | GCN; NGC | 12
+Wii | 12
+Nintendo Switch | Switch | 14
+Wii U | 8
+Nintendo Switch 2 | Switch 2 | 8
+Nintendo Switch OLED | Switch OLED | 3
+Wii Mini | 1
+Color TV-Game | 1
+NES Classic Edition | NES Classic; NES Mini; Nintendo Classic Mini | 3
+SNES Classic Edition | SNES Classic; SNES Mini | 2
+Super NES Jr. | SNES Model 2; New-Style Super NES | 1
+NES-101 | Top Loader NES; AV Famicom; New-Style NES | 1
+iQue Player | 1
+Twin Famicom | 1
+
+## hw-0002 | medium | Name a virtual reality headset
+notes: Consumer or developer VR/mixed-reality headsets that were actually released
+Oculus Rift | Rift | 15
+Meta Quest 2 | Quest 2; Oculus Quest 2 | 14
+PlayStation VR | PSVR | 12
+Valve Index | Index | 8
+HTC Vive | Vive | 10
+Meta Quest 3 | Quest 3 | 8
+PlayStation VR2 | PSVR2 | 6
+Oculus Quest | Quest | 5
+Apple Vision Pro | Vision Pro | 5
+Meta Quest 3S | Quest 3S | 2
+Meta Quest Pro | Quest Pro | 2
+Oculus Rift S | Rift S | 3
+Oculus Go | 2
+Samsung Gear VR | Gear VR | 3
+Google Cardboard | Cardboard | 3
+Google Daydream View | Daydream | 1
+HTC Vive Pro | Vive Pro | 2
+HTC Vive Cosmos | Vive Cosmos | 1
+HTC Vive Focus | Vive Focus | 1
+HP Reverb G2 | HP Reverb | 1
+Samsung Odyssey | 1
+Pico 4 | Pico | 1
+Pimax | 1
+Bigscreen Beyond | 1
+Varjo | 1
+Virtual Boy | 2
+Nintendo Labo VR Kit | Labo VR | 1
+Forte VFX1 | VFX1 | 1
+Oculus Rift DK1 | DK1 | 1
+
+## hw-0003 | medium | Name a company that makes or has made PC graphics cards
+notes: GPU chip designers and add-in-board partners both count
+NVIDIA | 25
+AMD | 20
+Intel | 8
+ATI | 6
+ASUS | ROG | 6
+MSI | 5
+EVGA | 5
+Gigabyte | Aorus | 4
+Zotac | 3
+Sapphire | 3
+3dfx | 4
+PowerColor | 2
+XFX | 2
+PNY | 2
+Palit | 1
+Gainward | 1
+Inno3D | 1
+ASRock | 1
+Galax | KFA2 | 1
+Colorful | 1
+VisionTek | 1
+Matrox | 2
+S3 | S3 Graphics | 1
+Diamond Multimedia | Diamond | 1
+Hercules | 1
+Creative | Creative Labs | 1
+VideoLogic | PowerVR | 1
+Rendition | 1
+Number Nine | 1
+Trident | 1
+SiS | 1
+
+## hw-0004 | hard | Name a code name used for a game console or console add-on
+notes: Public development code names; give the code name, e.g. "Dolphin"
+Revolution | Project Revolution | 18
+Dolphin | Project Dolphin | 14
+NX | 10
+Project Scorpio | Scorpio | 8
+Project Natal | Natal | 6
+Project Morpheus | Morpheus | 5
+Project Reality | 4
+Ultra 64 | 4
+Project Scarlett | Scarlett | 5
+Durango | 3
+Orbis | 3
+Neo | 3
+Xenon | 3
+Katana | 2
+Project Cafe | Cafe | 3
+Nitro | 2
+Lockhart | 2
+Anaconda | 2
+Prospero | 1
+Trinity | 1
+Project Mars | 1
+
+## hw-0005 | easy | Name a button found on an official PlayStation, Xbox or Nintendo controller
+notes: Face, shoulder, system and directional inputs on first-party controllers; sticks pressed as buttons count (L3/R3)
+A | A Button | 12
+B | B Button | 8
+X | X Button | 8
+Y | Y Button | 6
+Start | Start Button | 10
+Select | Select Button | 6
+Triangle | 8
+Circle | 6
+Square | 6
+Cross | 5
+Home | Home Button | 4
+D-pad | Directional Pad; Control Pad | 5
+L1 | 2
+L2 | 2
+R1 | 2
+R2 | 2
+L3 | 1
+R3 | 1
+L | L Button | 2
+R | R Button | 2
+Z | Z Button | 3
+ZL | 1
+ZR | 1
+LB | Left Bumper | 1
+RB | Right Bumper | 1
+LT | Left Trigger | 1
+RT | Right Trigger | 1
+C Buttons | C-Up; C Button | 2
+Options | 2
+Share | 2
+Create | 1
+Touchpad | 2
+PS Button | PlayStation Button | 2
+Xbox Button | Guide Button | 2
+View | 1
+Menu | 1
+Back | 1
+Plus | Plus Button | 1
+Minus | Minus Button | 1
+Capture | Capture Button | 1
+Mute | 1
+Analog | Analog Button | 1
+
+## hw-0006 | medium | Name a Sega console, handheld or console add-on
+notes: Sega-made hardware including regional variants and official mini consoles
+Sega Genesis | Genesis; Mega Drive | 22
+Dreamcast | 18
+Sega Saturn | Saturn | 14
+Master System | Sega Master System | 10
+Game Gear | 10
+Sega CD | Mega-CD | 6
+32X | Sega 32X; Super 32X | 6
+Sega Nomad | Nomad | 3
+SG-1000 | 2
+Sega Mark III | Mark III | 1
+Sega Pico | Pico | 1
+Advanced Pico Beena | Beena | 1
+Mega Jet | 1
+Teradrive | 1
+Sega CDX | Multi-Mega | 1
+Sega Genesis Mini | Mega Drive Mini; Genesis Mini | 2
+Mega Drive Mini 2 | Genesis Mini 2 | 1
+Game Gear Micro | 1
+Astro City Mini | 1
+Visual Memory Unit | VMU | 2
+Sega Activator | Activator | 1
+Menacer | 1
+Power Base Converter | 1
+SC-3000 | 1
+
+## hw-0007 | medium | Name a handheld gaming device not made by Nintendo or Sony
+notes: Dedicated handheld consoles or handheld gaming PCs from any other manufacturer
+Steam Deck | 22
+Game Gear | Sega Game Gear | 14
+Atari Lynx | Lynx | 8
+ROG Ally | Asus ROG Ally | 6
+Neo Geo Pocket | Neo Geo Pocket Color | 6
+WonderSwan | WonderSwan Color; SwanCrystal | 4
+N-Gage | Nokia N-Gage | 5
+Sega Nomad | Nomad | 3
+TurboExpress | PC Engine GT | 3
+Lenovo Legion Go | Legion Go | 3
+Gizmondo | 2
+Analogue Pocket | 3
+Playdate | 3
+Game.com | Tiger Game.com | 2
+Evercade | 2
+Nvidia Shield Portable | Shield Portable | 1
+Microvision | Milton Bradley Microvision | 1
+Watara Supervision | Supervision | 1
+Tapwave Zodiac | Zodiac | 1
+GP32 | 1
+GP2X | 1
+Pandora | OpenPandora | 1
+Retroid Pocket | 1
+Ayaneo | 1
+GPD Win | 1
+Logitech G Cloud | 1
+MSI Claw | 1
+Game Gear Micro | 1
+
+## hw-0008 | easy | Name a PlayStation console or handheld model
+notes: Any Sony PlayStation hardware model or revision, including handhelds and mini consoles
+PlayStation | PS1; PSX | 15
+PlayStation 2 | PS2 | 16
+PlayStation 3 | PS3 | 12
+PlayStation 4 | PS4 | 12
+PlayStation 5 | PS5 | 14
+PlayStation Portable | PSP | 10
+PlayStation Vita | PS Vita; Vita | 8
+PS one | 3
+PlayStation 2 Slim | PS2 Slim | 2
+PlayStation 3 Slim | PS3 Slim | 2
+PlayStation 3 Super Slim | PS3 Super Slim | 1
+PlayStation 4 Slim | PS4 Slim | 2
+PlayStation 4 Pro | PS4 Pro | 4
+PlayStation 5 Digital Edition | PS5 Digital | 2
+PlayStation 5 Slim | PS5 Slim | 1
+PlayStation 5 Pro | PS5 Pro | 4
+PSP Go | 2
+PSP Street | PSP E1000 | 1
+PlayStation Vita Slim | Vita Slim; PCH-2000 | 1
+PlayStation Portal | PS Portal | 2
+PocketStation | 1
+PlayStation TV | PS TV; Vita TV | 1
+PlayStation Classic | PS Classic | 2
+Net Yaroze | 1
+
+## hw-0009 | medium | Name an NVIDIA GeForce graphics card model
+notes: Desktop consumer GeForce or GeForce-era Titan cards
+GeForce RTX 4090 | RTX 4090; 4090 | 14
+GeForce GTX 1080 Ti | GTX 1080 Ti; 1080 Ti | 10
+GeForce GTX 1060 | GTX 1060; 1060 | 10
+GeForce RTX 3080 | RTX 3080; 3080 | 9
+GeForce RTX 3060 | RTX 3060; 3060 | 6
+GeForce RTX 3090 | RTX 3090; 3090 | 4
+GeForce RTX 2080 Ti | RTX 2080 Ti; 2080 Ti | 3
+GeForce RTX 5090 | RTX 5090; 5090 | 5
+GeForce GTX 1080 | GTX 1080; 1080 | 4
+GeForce GTX 970 | GTX 970; 970 | 4
+GeForce GTX 1070 | GTX 1070; 1070 | 3
+GeForce RTX 2060 | RTX 2060; 2060 | 3
+GeForce RTX 2070 | RTX 2070; 2070 | 2
+GeForce RTX 2080 | RTX 2080; 2080 | 2
+GeForce RTX 3070 | RTX 3070; 3070 | 3
+GeForce RTX 4060 | RTX 4060; 4060 | 2
+GeForce RTX 4070 | RTX 4070; 4070 | 2
+GeForce RTX 4080 | RTX 4080; 4080 | 2
+GeForce RTX 5070 | RTX 5070; 5070 | 1
+GeForce RTX 5080 | RTX 5080; 5080 | 1
+GeForce GTX 1650 | GTX 1650; 1650 | 2
+GeForce GTX 1660 Super | GTX 1660 Super; 1660 Super | 1
+GeForce GTX 980 Ti | GTX 980 Ti; 980 Ti | 1
+GeForce GTX 780 Ti | GTX 780 Ti; 780 Ti | 1
+GeForce GTX 680 | GTX 680 | 1
+GeForce GTX 580 | GTX 580 | 1
+GeForce GTX 480 | GTX 480 | 1
+GeForce GTX 280 | GTX 280 | 1
+GeForce 9800 GTX | 9800 GTX | 1
+GeForce 8800 GTX | 8800 GTX | 2
+GeForce 8800 GT | 8800 GT | 1
+GeForce 7800 GTX | 7800 GTX | 1
+GeForce 6800 Ultra | 6800 Ultra | 1
+GeForce FX 5200 | FX 5200 | 1
+GeForce4 Ti 4200 | Ti 4200 | 1
+GeForce 256 | 1
+GeForce2 | 1
+GeForce3 | 1
+GTX Titan | Titan; Titan X | 1
+
+## hw-0010 | hard | Name a CPU or GPU chip used inside a game console
+notes: Main processors or graphics chips of consoles and handhelds; the chip, not the console
+Emotion Engine | 12
+Cell | Cell Broadband Engine | 12
+Tegra X1 | Nvidia Tegra | 8
+Motorola 68000 | 68000; 68k | 6
+Zilog Z80 | Z80 | 6
+MOS 6502 | 6502; 6507 | 6
+Gekko | 4
+Flipper | 4
+Broadway | 3
+Hollywood | 3
+Xenon | 4
+Xenos | 3
+RSX | Reality Synthesizer | 4
+Graphics Synthesizer | 2
+Reality Coprocessor | RCP | 3
+NEC VR4300 | VR4300 | 2
+Espresso | 2
+Latte | 2
+Ricoh 2A03 | 2A03 | 2
+Ricoh 5A22 | 5A22 | 1
+Hitachi SH-2 | SH-2 | 2
+Hitachi SH-4 | SH-4 | 2
+PowerVR CLX2 | PowerVR | 2
+MIPS R3000 | R3000 | 2
+NV2A | 2
+Pentium III | 3
+AMD Jaguar | Jaguar | 3
+AMD Zen 2 | Zen 2 | 3
+ARM7TDMI | ARM7 | 1
+ARM11 | 1
+Sharp LR35902 | LR35902 | 1
+HuC6280 | 1
+Super FX | 2
+Nvidia T239 | T239 | 1
+
+## hw-0011 | easy | Name a Nintendo handheld (any model or revision)
+notes: Portable systems made by Nintendo, including revisions; Switch Lite counts, standard Switch doesn't
+Game Boy | Original Game Boy; DMG | 18
+Game Boy Color | GBC | 12
+Game Boy Advance | GBA | 14
+Game Boy Advance SP | GBA SP | 8
+Nintendo DS | DS | 12
+Nintendo DS Lite | DS Lite | 6
+Nintendo DSi | DSi | 4
+Nintendo DSi XL | DSi XL | 1
+Nintendo 3DS | 3DS | 12
+Nintendo 3DS XL | 3DS XL | 3
+Nintendo 2DS | 2DS | 3
+New Nintendo 3DS | New 3DS | 2
+New Nintendo 3DS XL | New 3DS XL | 1
+New Nintendo 2DS XL | New 2DS XL | 1
+Nintendo Switch Lite | Switch Lite | 6
+Game Boy Pocket | 3
+Game Boy Light | 1
+Game Boy Micro | 3
+Game & Watch | 5
+Virtual Boy | 3
+Pokemon Mini | 1
+Pokewalker | 1
+
+## hw-0012 | medium | Name an Atari game console or home computer
+notes: Hardware sold under the Atari brand, including revisions and modern re-releases
+Atari 2600 | 2600; Video Computer System | 25
+Atari 7800 | 7800 | 8
+Atari 5200 | 5200 | 7
+Atari Jaguar | Jaguar | 12
+Atari Lynx | Lynx | 8
+Atari ST | 5
+Jaguar CD | Atari Jaguar CD | 2
+Atari 400 | 2
+Atari 800 | 3
+Atari 800XL | 800XL | 1
+Atari 1200XL | 1
+Atari 65XE | 1
+Atari 130XE | 1
+Atari XE Game System | XEGS | 2
+Atari VCS | 2
+Atari 2600 Plus | 1
+Atari 7800 Plus | 1
+Home Pong | Pong | 4
+Atari Falcon | Falcon | 1
+Atari TT | 1
+Atari Mega ST | Mega ST | 1
+Atari Portfolio | 1
+Atari Flashback | 2
+Video Pinball | 1
+Atari 2600 Jr. | 2600 Jr | 1
+Lynx II | 1
+The 400 Mini | 1
+
+## hw-0013 | hard | Name a game released at the Wii's North American launch
+notes: Games available at or on the Wii's North American launch day (November 19, 2006)
+Wii Sports | 25
+The Legend of Zelda: Twilight Princess | Twilight Princess | 18
+Red Steel | 8
+Rayman Raving Rabbids | Raving Rabbids | 6
+Excite Truck | 5
+Trauma Center: Second Opinion | Trauma Center | 4
+Call of Duty 3 | 4
+Madden NFL 07 | Madden 07 | 4
+Marvel: Ultimate Alliance | Ultimate Alliance | 3
+Need for Speed: Carbon | Carbon | 3
+Super Monkey Ball: Banana Blitz | Banana Blitz | 4
+Tony Hawk's Downhill Jam | Downhill Jam | 3
+Monster 4x4: World Circuit | Monster 4x4 | 1
+Happy Feet | 1
+Cars | 2
+Barnyard | 1
+SpongeBob SquarePants: Creature from the Krusty Krab | Creature from the Krusty Krab | 1
+Open Season | 1
+GT Pro Series | 1
+Avatar: The Last Airbender | Avatar | 1
+Dragon Ball Z: Budokai Tenkaichi 2 | Budokai Tenkaichi 2 | 2
+
+## hw-0014 | hard | Name an official or licensed accessory for the Nintendo GameCube
+notes: Nintendo-made or Nintendo-licensed GameCube peripherals (any region)
+WaveBird | WaveBird Wireless Controller | 20
+Game Boy Player | 12
+Memory Card | Memory Card 59; Memory Card 251 | 12
+Memory Card 1019 | 2
+GameCube Controller | Controller | 10
+GBA Link Cable | GameCube Game Boy Advance Cable; Link Cable | 6
+DK Bongos | Bongos; Donkey Konga Bongos | 8
+Broadband Adapter | 4
+Modem Adapter | 2
+GameCube Microphone | Microphone; Mic | 3
+Component Cable | Component Video Cable | 2
+SD Card Adapter | 1
+ASCII Keyboard Controller | Keyboard Controller | 1
+Logitech Speed Force | Speed Force | 1
+Dance Pad | DDR Mario Mix Mat; Action Pad | 1
+Game Boy Advance | GBA | 2
+
+## hw-0015 | easy | Name a component you'd install inside a gaming PC
+notes: Internal parts and cooling; external peripherals like monitors or mice don't count
+Graphics Card | GPU; Video Card | 22
+CPU | Processor | 18
+RAM | Memory | 14
+Motherboard | Mobo | 10
+Power Supply | PSU | 8
+SSD | Solid State Drive; NVMe SSD; M.2 SSD | 8
+Hard Drive | HDD | 4
+Case | PC Case; Chassis | 3
+CPU Cooler | Heatsink | 3
+Case Fan | Fans | 3
+AIO Liquid Cooler | Water Cooling; Liquid Cooling; AIO | 2
+Thermal Paste | 2
+Wi-Fi Card | Wireless Card | 1
+Network Card | NIC; Ethernet Card | 1
+Sound Card | 1
+Optical Drive | DVD Drive; Blu-ray Drive | 1
+Capture Card | 1
+RGB Strip | LED Strip | 1
+
+## hw-0016 | medium | Name an Intel or AMD processor brand or product line
+notes: Consumer, workstation or server CPU lines (not individual model numbers, except as aliases)
+Intel Core i7 | Core i7; i7 | 14
+AMD Ryzen | Ryzen; Ryzen 7; Ryzen 5; Ryzen 9 | 18
+Intel Core i5 | Core i5; i5 | 10
+Intel Core i9 | Core i9; i9 | 8
+Intel Core i3 | Core i3; i3 | 4
+Pentium | Intel Pentium | 8
+Celeron | 4
+Xeon | 4
+Athlon | Athlon 64 | 4
+Threadripper | 3
+Core 2 Duo | 4
+Core 2 Quad | 2
+Intel Core Ultra | Core Ultra | 2
+Atom | Intel Atom | 2
+Phenom | Phenom II | 2
+AMD FX | FX | 2
+Epyc | 1
+Opteron | 1
+Sempron | 1
+Duron | 1
+AMD K6 | K6 | 1
+Itanium | 1
+Intel 486 | i486; 486 | 1
+Intel 386 | i386; 386 | 1
+Intel 8086 | 8086 | 1
+Ryzen X3D | X3D; 9800X3D; 7800X3D | 2
+
+## hw-0017 | medium | Name a console that can play games from its predecessor
+notes: Consoles/handhelds that run (at least some) games of the previous system in the same family, natively or via official add-on/emulation
+PlayStation 2 | PS2 | 18
+PlayStation 5 | PS5 | 12
+Wii | 14
+Wii U | 8
+Game Boy Advance | GBA | 8
+Game Boy Color | GBC | 6
+Nintendo DS | DS | 8
+Nintendo 3DS | 3DS | 6
+PlayStation 3 | PS3 | 6
+Xbox 360 | 4
+Xbox One | 4
+Xbox Series X | Series X | 5
+Xbox Series S | Series S | 2
+Nintendo Switch 2 | Switch 2 | 6
+Atari 7800 | 7800 | 2
+Sega Genesis | Mega Drive; Genesis | 1
+PlayStation Vita | PS Vita; Vita | 1
+
+## hw-0018 | easy | Name an Xbox console model
+notes: Microsoft Xbox hardware including revisions, SKUs and Xbox-branded handhelds
+Xbox 360 | 360 | 20
+Xbox | Original Xbox | 15
+Xbox One | 14
+Xbox Series X | Series X | 14
+Xbox Series S | Series S | 8
+Xbox One X | One X | 5
+Xbox One S | One S | 5
+Xbox 360 S | 360 Slim; 360 S | 3
+Xbox 360 E | 360 E | 2
+Xbox 360 Elite | 360 Elite | 2
+Xbox 360 Arcade | 360 Arcade | 1
+Xbox 360 Pro | 360 Pro; Xbox 360 Premium | 1
+Xbox 360 Core | 360 Core | 1
+Xbox One S All-Digital Edition | One S All-Digital | 1
+Xbox Series X Digital Edition | Series X Digital | 1
+ROG Xbox Ally | Xbox Ally | 2
+ROG Xbox Ally X | Xbox Ally X | 1
+
+## hw-0019 | medium | Name a motion-sensing controller or camera for gaming
+notes: Devices that track motion, body, hands or balance for game input
+Wii Remote | Wiimote | 22
+Kinect | 18
+PlayStation Move | PS Move | 10
+Joy-Con | Joy-Cons | 8
+EyeToy | 5
+PlayStation Eye | PS Eye | 3
+Wii Balance Board | Balance Board | 5
+Wii MotionPlus | MotionPlus | 3
+Power Glove | 4
+Sixaxis | 2
+Ring-Con | 2
+Oculus Touch | Touch Controllers | 2
+Valve Index Controllers | Knuckles | 1
+Vive Controller | Vive Wands | 1
+Leap Motion | 1
+Razer Hydra | 1
+U-Force | 1
+Sega Activator | Activator | 1
+Gametrak | 1
+PlayStation Camera | PS Camera | 1
+Nunchuk | 2
+
+## hw-0020 | hard | Name an NEC console, handheld, add-on or regional variant
+notes: NEC/Hudson PC Engine family hardware (any region) and NEC's PC-FX
+TurboGrafx-16 | PC Engine; TG-16 | 25
+TurboGrafx-CD | CD-ROM2; PC Engine CD | 8
+TurboDuo | PC Engine Duo | 6
+TurboExpress | PC Engine GT | 6
+SuperGrafx | 5
+PC-FX | 4
+PC Engine LT | 2
+PC Engine Shuttle | Shuttle | 2
+PC Engine CoreGrafx | CoreGrafx | 2
+CoreGrafx II | 1
+PC Engine Duo-R | Duo-R | 1
+PC Engine Duo-RX | Duo-RX | 1
+Super CD-ROM2 | Super System Card | 2
+Arcade Card | 1
+TurboGrafx-16 Mini | PC Engine Mini; PC Engine CoreGrafx Mini | 3
+TurboTap | 1
+TurboStick | 1
+TurboPad | 1
+
+## hw-0021 | easy | Name a company that has made a home video game console
+notes: Manufacturers or platform holders of home or hybrid consoles (handheld-only makers don't count)
+Nintendo | 25
+Sony | PlayStation | 22
+Microsoft | Xbox | 20
+Sega | 15
+Atari | 10
+NEC | 3
+SNK | 3
+Coleco | 2
+Mattel | 2
+Magnavox | 2
+Philips | 1
+Panasonic | 2
+The 3DO Company | 3DO | 2
+Fairchild | 1
+Commodore | 1
+Valve | 2
+Ouya | 1
+Apple | 1
+Bandai | 1
+Casio | 1
+Amstrad | 1
+Pioneer | 1
+Bally | 1
+Emerson | 1
+Epoch | 1
+Sharp | 1
+Nvidia | 1
+
+## hw-0022 | medium | Name a game that came bundled with or built into a console
+notes: Official pack-in, bundle or built-in games for a console, handheld or major peripheral (e.g. Kinect)
+Wii Sports | 20
+Super Mario Bros. | 15
+Tetris | 12
+Sonic the Hedgehog | 8
+Duck Hunt | 8
+Super Mario World | 7
+Astro's Playroom | 6
+Altered Beast | 4
+Sonic the Hedgehog 2 | Sonic 2 | 4
+Wii Sports Resort | 3
+Wii Play | 3
+Nintendo Land | 3
+Kinect Adventures! | 3
+Alex Kidd in Miracle World | Alex Kidd | 3
+Combat | 2
+Hang-On | 2
+Snail Maze | 1
+Columns | 2
+California Games | 1
+Cybermorph | 1
+World Class Track Meet | 1
+Super Mario All-Stars | 2
+Donkey Kong Country | 2
+Mario Kart 8 | 2
+Mario Kart Wii | 2
+Mario Kart World | 2
+The Playroom | 1
+Keith Courage in Alpha Zones | 1
+Super Breakout | 1
+Pole Position II | 1
+Sewer Shark | 1
+Virtua Fighter | 1
+
+## hw-0023 | hard | Name an AMD or ATI Radeon graphics card model
+notes: Desktop consumer Radeon cards from the Radeon 9700 era through the RX 9000 series
+Radeon RX 580 | RX 580 | 15
+Radeon RX 7900 XTX | RX 7900 XTX; 7900 XTX | 10
+Radeon RX 6800 XT | RX 6800 XT; 6800 XT | 6
+Radeon RX 5700 XT | RX 5700 XT; 5700 XT | 6
+Radeon RX 480 | RX 480 | 6
+Radeon RX 9070 XT | RX 9070 XT; 9070 XT | 6
+Radeon HD 7970 | HD 7970 | 4
+Radeon RX 570 | RX 570 | 3
+Radeon RX 6700 XT | RX 6700 XT; 6700 XT | 3
+Radeon RX 6900 XT | RX 6900 XT; 6900 XT | 2
+Radeon RX 6600 | RX 6600 | 3
+Radeon RX 7800 XT | RX 7800 XT; 7800 XT | 3
+Radeon RX 7900 XT | RX 7900 XT; 7900 XT | 2
+Radeon RX 7600 | RX 7600 | 1
+Radeon RX 9070 | RX 9070 | 1
+Radeon RX 9060 XT | RX 9060 XT | 1
+Radeon RX 590 | RX 590 | 1
+Radeon RX Vega 64 | Vega 64 | 3
+Radeon RX Vega 56 | Vega 56 | 2
+Radeon VII | 2
+Radeon R9 290X | R9 290X | 2
+Radeon R9 280X | R9 280X | 1
+Radeon R9 390 | R9 390 | 1
+Radeon R9 Fury X | Fury X | 2
+Radeon HD 6970 | HD 6970 | 1
+Radeon HD 5870 | HD 5870 | 2
+Radeon HD 4870 | HD 4870 | 2
+Radeon HD 2900 XT | HD 2900 XT | 1
+Radeon X1900 XTX | X1900 XTX | 1
+Radeon X800 XT | X800 | 1
+Radeon 9800 Pro | 9800 Pro | 2
+Radeon 9700 Pro | 9700 Pro | 2
+
+## hw-0024 | hard | Name an arcade system board
+notes: Arcade hardware platforms from Sega, Capcom, SNK, Namco, Taito, Konami and others
+Neo Geo MVS | MVS; Neo Geo | 18
+CPS-2 | CP System II | 10
+CPS-1 | CP System | 8
+CPS-3 | CP System III | 6
+Sega NAOMI | NAOMI | 8
+NAOMI 2 | 2
+Sega Model 2 | Model 2 | 5
+Sega Model 3 | Model 3 | 4
+Sega Model 1 | Model 1 | 3
+Sega System 16 | System 16 | 3
+Triforce | 4
+Chihiro | 2
+Lindbergh | 2
+RingEdge | 1
+Sega ST-V | ST-V; Titan | 2
+Atomiswave | 2
+Sega Hikaru | Hikaru | 1
+Sega Nu | 1
+Taito Type X | Type X | 3
+Taito F3 | F3 System | 1
+Namco System 11 | 1
+Namco System 12 | 1
+Namco System 22 | 1
+Namco System 246 | 1
+Konami System 573 | System 573 | 1
+Sony ZN-1 | ZN-1 | 1
+
+## hw-0025 | easy | Name a console that played games from CDs, DVDs or other optical discs
+notes: Home consoles or handhelds (or add-ons) whose games shipped on optical media, including UMD and GD-ROM
+PlayStation | PS1; PSX | 20
+PlayStation 2 | PS2 | 15
+PlayStation 3 | PS3 | 8
+PlayStation 4 | PS4 | 8
+PlayStation 5 | PS5 | 8
+Xbox | Original Xbox | 6
+Xbox 360 | 8
+Xbox One | 5
+Xbox Series X | Series X | 4
+GameCube | 8
+Wii | 8
+Wii U | 4
+Dreamcast | 7
+Sega Saturn | Saturn | 5
+Sega CD | Mega-CD | 4
+PlayStation Portable | PSP | 3
+3DO | 3DO Interactive Multiplayer | 3
+Philips CD-i | CD-i | 2
+Atari Jaguar CD | Jaguar CD | 1
+TurboGrafx-CD | PC Engine CD | 2
+Neo Geo CD | 2
+PC-FX | 1
+Amiga CD32 | CD32 | 1
+Apple Pippin | Pippin | 1
+Nuon | 1
+FM Towns Marty | 1
+Pioneer LaserActive | LaserActive | 1
+Playdia | 1
+
+## hw-0026 | medium | Name a home computer popular for gaming in the 8-bit or 16-bit era
+notes: Home computers launched before 1993 with a notable games library
+Commodore 64 | C64 | 22
+Amiga | Commodore Amiga; Amiga 500 | 15
+ZX Spectrum | Spectrum; Speccy | 12
+Atari ST | 8
+Apple II | 8
+MSX | 6
+Amstrad CPC | CPC | 5
+BBC Micro | 4
+Atari 800 | Atari 8-bit | 3
+Commodore VIC-20 | VIC-20 | 3
+IBM PC | PC | 3
+TRS-80 | 2
+TI-99/4A | TI-99 | 2
+Acorn Electron | 1
+Dragon 32 | 1
+Oric | Oric-1 | 1
+Sharp X68000 | X68000 | 2
+NEC PC-8801 | PC-88 | 1
+NEC PC-9801 | PC-98 | 2
+FM Towns | 1
+Commodore 16 | 1
+Commodore Plus/4 | Plus/4 | 1
+Acorn Archimedes | Archimedes | 1
+Macintosh | Mac | 2
+SAM Coupe | 1
+Sharp X1 | 1
+Thomson MO5 | 1
+
+## hw-0027 | medium | Name an instrument-style or rhythm game peripheral
+notes: Dedicated music/rhythm controllers; name the device type or its common name
+Guitar Controller | Guitar Hero Guitar; Plastic Guitar; Rock Band Guitar | 25
+Drum Kit | Rock Band Drums; Drum Controller; Drums | 16
+Dance Pad | DDR Pad; Dance Mat | 15
+Turntable | DJ Hero Turntable | 6
+Microphone | SingStar Microphone; Mic | 6
+DK Bongos | Bongos; Donkey Konga Bongos | 5
+Keyboard | Rock Band Keyboard; Keytar | 3
+Pro Guitar | Squier Stratocaster; Mustang Pro-Guitar | 2
+Taiko Drum | Tatacon; Taiko no Tatsujin Drum | 3
+Maracas | Samba de Amigo Maracas | 3
+Beatmania Controller | IIDX Controller | 2
+Pop'n Music Controller | 1
+Guitar Freaks Controller | 1
+Real Tone Cable | Rocksmith Cable | 1
+Pro Cymbals | Cymbals | 1
+Kick Pedal | Bass Pedal | 1
+Stage Kit | Rock Band Stage Kit; Fog Machine | 1
+Guitar Hero Live Guitar | 6-Button Guitar | 1
+Power Pad | 2
+
+## hw-0028 | easy | Name a brand of gaming mice, keyboards, headsets or controllers
+notes: Companies known for gaming peripherals (first-party console makers don't count)
+Razer | 22
+Logitech | Logitech G | 18
+SteelSeries | 10
+Corsair | 10
+HyperX | 8
+Turtle Beach | 8
+Astro Gaming | Astro | 4
+Mad Catz | 3
+PowerA | 3
+PDP | 2
+Hori | 2
+8BitDo | 3
+Nacon | 1
+Scuf | 2
+Roccat | 2
+Cooler Master | 2
+Thrustmaster | 2
+Fanatec | 1
+Glorious | 1
+Zowie | BenQ Zowie | 1
+Alienware | 2
+ASUS ROG | ROG; Republic of Gamers | 2
+EPOS | 1
+Sennheiser | 1
+Elgato | 1
+Wooting | 1
+Ducky | 1
+Saitek | 1
+Nyko | 1
+Hyperkin | 1
+
+## hw-0029 | medium | Name a console or handheld that sold over 50 million units
+notes: Lifetime sell-through/shipments per manufacturer or widely cited estimates, as of 2025; Game Boy and Game Boy Color count together
+PlayStation 2 | PS2 | 22
+Nintendo DS | DS | 10
+Nintendo Switch | Switch | 14
+Game Boy | Game Boy Color | 8
+PlayStation 4 | PS4 | 10
+PlayStation | PS1 | 8
+Wii | 10
+PlayStation 3 | PS3 | 5
+Xbox 360 | 6
+Game Boy Advance | GBA | 4
+PlayStation Portable | PSP | 4
+Nintendo 3DS | 3DS | 4
+Nintendo Entertainment System | NES; Famicom | 4
+PlayStation 5 | PS5 | 5
+Xbox One | 2
+
+## hw-0030 | hard | Name a light gun peripheral for a home console
+notes: Official or well-known licensed light guns and gun-shaped pointers for home consoles
+NES Zapper | Zapper | 25
+Super Scope | 10
+Wii Zapper | 6
+GunCon | Namco GunCon | 6
+GunCon 2 | 2
+GunCon 3 | 1
+Sega Light Phaser | Light Phaser | 4
+Menacer | Sega Menacer | 4
+Konami Justifier | Justifier | 3
+Virtua Gun | Stunner | 2
+Dreamcast Light Gun | Dreamcast Gun | 2
+Hyper Blaster | 1
+XG-1 | Atari XG-1 | 1
+Shooting Gallery | Magnavox Odyssey Rifle | 1
+Sinden Lightgun | Sinden | 1
+PlayStation Move Sharp Shooter | Sharp Shooter | 1
+
+## hw-0031 | easy | Name a console or handheld that debuted in the 1990s
+notes: First released in any region between January 1990 and December 1999
+PlayStation | PS1; PSX | 20
+Nintendo 64 | N64 | 18
+Super Nintendo | SNES; Super Famicom | 14
+Sega Saturn | Saturn | 10
+Dreamcast | 8
+Game Boy Color | GBC | 8
+Game Gear | 6
+Virtual Boy | 5
+Atari Jaguar | Jaguar | 5
+3DO | 3DO Interactive Multiplayer | 4
+Sega CD | Mega-CD | 3
+32X | Sega 32X | 3
+Neo Geo AES | Neo Geo | 3
+Neo Geo Pocket | Neo Geo Pocket Color | 2
+Game Boy Pocket | 2
+Philips CD-i | CD-i | 2
+Neo Geo CD | 1
+WonderSwan | 2
+Sega Nomad | Nomad | 1
+TurboDuo | 1
+Amiga CD32 | CD32 | 1
+PC-FX | 1
+Apple Pippin | Pippin | 1
+Game.com | Tiger Game.com | 1
+Casio Loopy | Loopy | 1
+Game Boy Light | 1
+Sega Pico | Pico | 1
+FM Towns Marty | 1
+Atari Lynx II | Lynx II | 1
+Playdia | 1
+PocketStation | 1
+
+## hw-0032 | medium | Name a storage medium that console or PC games have shipped on
+notes: Physical or digital formats games were distributed on (save-only media like memory cards don't count)
+Cartridge | Cart; Game Pak | 22
+CD-ROM | CD | 15
+DVD | DVD-ROM | 12
+Blu-ray | Blu-ray Disc; BD | 10
+Floppy Disk | Floppy; Diskette | 10
+Digital Download | Digital; Download | 6
+UMD | Universal Media Disc | 6
+Game Card | Switch Game Card; DS Card | 5
+GD-ROM | 4
+Cassette Tape | Cassette; Tape | 5
+HuCard | 2
+GameCube Game Disc | Mini DVD | 2
+Disk Card | Famicom Disk | 2
+Laserdisc | 1
+PS Vita Card | Vita Card | 1
+Sega Card | My Card | 1
+Game-Key Card | 1
+Wii Optical Disc | 1
+SD Card | 1
+
+## hw-0033 | medium | Name a Nintendo accessory or add-on that isn't a controller
+notes: Official Nintendo peripherals, expansions and add-ons; standard controllers don't count
+Rumble Pak | 14
+Expansion Pak | 10
+Transfer Pak | 6
+Controller Pak | Memory Pak | 5
+Game Boy Camera | 8
+Game Boy Printer | 5
+R.O.B. | Robotic Operating Buddy | 6
+64DD | Nintendo 64DD | 5
+Famicom Disk System | Disk System; FDS | 5
+Super Game Boy | 4
+Game Boy Player | 3
+e-Reader | 3
+amiibo | 6
+Nintendo Labo | Labo | 4
+Satellaview | 2
+Game Link Cable | Link Cable | 3
+Wii Wheel | 3
+Wii Speak | 1
+Poke Ball Plus | 1
+Pokewalker | 1
+Joy-Con Grip | 1
+Nintendo Switch Dock | Dock; Switch Dock | 3
+Voice Recognition Unit | VRU | 1
+Wireless Adapter | GBA Wireless Adapter | 1
+Broadband Adapter | 1
+Circle Pad Pro | 1
+NES Four Score | Four Score | 1
+Famicom 3D System | 1
+Nintendo Switch Camera | Switch 2 Camera | 1
+
+## hw-0034 | hard | Name a PlayStation 4 launch title in North America
+notes: Games released for PS4 in its North American launch window (November 2013)
+Knack | 15
+Killzone Shadow Fall | Killzone | 15
+Resogun | 6
+Call of Duty: Ghosts | Ghosts | 8
+Battlefield 4 | 8
+Assassin's Creed IV: Black Flag | Black Flag | 8
+Need for Speed: Rivals | Rivals | 5
+FIFA 14 | 4
+Madden NFL 25 | Madden 25 | 4
+NBA 2K14 | 3
+NBA Live 14 | 2
+Contrast | 3
+LEGO Marvel Super Heroes | 3
+Skylanders: Swap Force | Swap Force | 2
+Just Dance 2014 | 2
+Flower | 2
+Sound Shapes | 1
+DC Universe Online | 2
+Warframe | 3
+Angry Birds Star Wars | 1
+Super Motherload | 1
+Blacklight: Retribution | 1
+
+## hw-0035 | easy | Name a console or handheld launched in the 2000s
+notes: First released in any region between January 2000 and December 2009
+PlayStation 2 | PS2 | 18
+Xbox 360 | 15
+Wii | 15
+GameCube | 12
+PlayStation 3 | PS3 | 12
+Nintendo DS | DS | 12
+Xbox | Original Xbox | 10
+Game Boy Advance | GBA | 10
+PlayStation Portable | PSP | 10
+Game Boy Advance SP | GBA SP | 3
+Nintendo DS Lite | DS Lite | 3
+Nintendo DSi | DSi | 2
+Game Boy Micro | 2
+PSP Go | 1
+PS one | 1
+N-Gage | 2
+Gizmondo | 1
+WonderSwan Color | 1
+Tapwave Zodiac | 1
+GP32 | 1
+GP2X | 1
+Nuon | 1
+Zeebo | 1
+HyperScan | 1
+Pokemon Mini | 1
+SwanCrystal | 1
+
+## hw-0036 | medium | Name an official accessory or peripheral for the Sega Dreamcast
+notes: Sega-made Dreamcast peripherals (any region)
+Visual Memory Unit | VMU | 22
+Jump Pack | Puru Puru Pack; Rumble Pack | 8
+Dreamcast Keyboard | Keyboard | 6
+Dreamcast Mouse | Mouse | 3
+Arcade Stick | 4
+Race Controller | Racing Wheel | 3
+Fishing Controller | Fishing Rod | 4
+Dreamcast Light Gun | Light Gun | 4
+Microphone | Dreamcast Microphone | 3
+Maracas | Samba de Amigo Maracas | 4
+Broadband Adapter | BBA | 3
+Modem | Dreamcast Modem | 3
+Dreameye | 1
+VGA Box | VGA Adapter | 2
+Twin Stick | 1
+Dreamcast Controller | Controller | 2
+
+## hw-0037 | medium | Name a gaming console or handheld with a built-in touchscreen
+notes: Dedicated gaming hardware (no phones or tablets); the Wii U GamePad counts
+Nintendo DS | DS; DS Lite; DSi | 20
+Nintendo 3DS | 3DS; 2DS; New 3DS | 14
+Nintendo Switch | Switch | 14
+Wii U | Wii U GamePad; GamePad | 10
+PlayStation Vita | PS Vita; Vita | 8
+Steam Deck | 8
+Nintendo Switch Lite | Switch Lite | 3
+Nintendo Switch OLED | Switch OLED | 2
+Nintendo Switch 2 | Switch 2 | 5
+ROG Ally | 3
+Lenovo Legion Go | Legion Go | 2
+MSI Claw | 1
+PlayStation Portal | PS Portal | 2
+Tapwave Zodiac | 1
+Game.com | Tiger Game.com | 1
+Nvidia Shield Portable | 1
+Logitech G Cloud | 1
+
+## hw-0038 | easy | Name a type of game controller
+notes: Generic controller/input device categories
+Gamepad | Controller; Joypad | 20
+Joystick | 15
+Arcade Stick | Fight Stick | 10
+Steering Wheel | Racing Wheel; Wheel | 12
+Light Gun | 8
+Dance Pad | Dance Mat | 6
+Flight Stick | HOTAS | 5
+Motion Controller | Motion Control | 6
+Guitar Controller | Guitar | 5
+Keyboard and Mouse | Mouse and Keyboard; KBM | 5
+Paddle | Paddle Controller | 3
+Trackball | 2
+Drum Controller | Drums | 2
+Balance Board | 2
+Adaptive Controller | 1
+Pedals | Racing Pedals | 2
+Spinner | 1
+Touchscreen | 2
+Fishing Rod Controller | Fishing Rod | 1
+Bongos | 1
+Microphone | 1
+Power Glove | Glove | 1
+
+## hw-0039 | medium | Name an official mini or classic re-release console
+notes: Officially licensed plug-and-play or "mini" re-releases of retro hardware with built-in games
+NES Classic Edition | NES Classic; NES Mini | 22
+SNES Classic Edition | SNES Classic; SNES Mini; Super NES Classic | 15
+PlayStation Classic | PS Classic | 10
+Sega Genesis Mini | Genesis Mini; Mega Drive Mini | 10
+Sega Genesis Mini 2 | Genesis Mini 2; Mega Drive Mini 2 | 3
+TurboGrafx-16 Mini | PC Engine Mini | 3
+Neo Geo Mini | 3
+Atari Flashback | 4
+Atari 2600 Plus | 2600+ | 2
+Atari 7800 Plus | 7800+ | 1
+Game Gear Micro | 2
+Game & Watch: Super Mario Bros. | 3
+Game & Watch: The Legend of Zelda | 2
+TheC64 | C64 Mini; TheC64 Mini | 2
+TheA500 Mini | A500 Mini; Amiga Mini | 2
+The400 Mini | Atari 400 Mini | 1
+Astro City Mini | 1
+Capcom Home Arcade | 1
+ColecoVision Flashback | 1
+Intellivision Flashback | 1
+ZX Spectrum Vega | 1
+Egret II Mini | Taito Egret II Mini | 1
+
+## hw-0040 | hard | Name a gaming technology or feature from NVIDIA or AMD
+notes: Branded graphics/software features from NVIDIA or AMD (Radeon); not product names
+DLSS | Deep Learning Super Sampling | 18
+G-Sync | 10
+FreeSync | 10
+FSR | FidelityFX Super Resolution | 10
+Ray Tracing | RTX | 8
+PhysX | 6
+SLI | 6
+CrossFire | 4
+Frame Generation | Multi Frame Generation | 4
+Reflex | Nvidia Reflex | 4
+ShadowPlay | 3
+Ansel | 1
+HairWorks | 2
+CUDA | 2
+Mantle | 1
+TressFX | 1
+Eyefinity | 1
+Smart Access Memory | SAM | 1
+Radeon Anti-Lag | Anti-Lag | 1
+Radeon Chill | Chill | 1
+Radeon Super Resolution | RSR | 1
+Fluid Motion Frames | AFMF | 1
+GameWorks | 1
+NVENC | 1
+ReLive | Radeon ReLive | 1
+Radeon Image Sharpening | RIS | 1
+Nvidia Surround | 1
+GeForce Experience | 2
+Adrenalin | AMD Adrenalin | 1
+
+## hw-0041 | easy | Name a home console whose games came on cartridges
+notes: Home consoles (not handhelds) whose main game format was ROM cartridges or game cards
+Nintendo Entertainment System | NES; Famicom | 22
+Super Nintendo | SNES; Super Famicom | 16
+Nintendo 64 | N64 | 16
+Atari 2600 | 2600 | 12
+Sega Genesis | Genesis; Mega Drive | 12
+Master System | Sega Master System | 5
+Nintendo Switch | Switch | 6
+Nintendo Switch 2 | Switch 2 | 2
+Atari 5200 | 5200 | 2
+Atari 7800 | 7800 | 3
+Atari Jaguar | Jaguar | 3
+ColecoVision | 4
+Intellivision | 4
+Neo Geo AES | Neo Geo | 3
+32X | Sega 32X | 2
+Magnavox Odyssey 2 | Odyssey 2; Videopac | 2
+Vectrex | 2
+Fairchild Channel F | Channel F | 2
+TurboGrafx-16 | PC Engine | 2
+SG-1000 | 1
+Bally Astrocade | Astrocade | 1
+Atari XE Game System | XEGS | 1
+RCA Studio II | 1
+Emerson Arcadia 2001 | Arcadia 2001 | 1
+Super Cassette Vision | 1
+Casio Loopy | 1
+Amstrad GX4000 | GX4000 | 1
+
+## hw-0042 | medium | Name an official PlayStation accessory that isn't a controller
+notes: Sony-made peripherals and add-ons for any PlayStation console or handheld
+PlayStation VR | PSVR | 15
+Memory Card | 15
+EyeToy | 10
+PlayStation Camera | PS Camera | 6
+PlayStation Eye | PS Eye | 5
+PlayStation VR2 | PSVR2 | 6
+PlayStation Portal | PS Portal | 5
+Multitap | 4
+PocketStation | 2
+Link Cable | 2
+Pulse 3D | 3
+Pulse Elite | 1
+Pulse Explore | 1
+DualSense Charging Station | Charging Station | 2
+Network Adapter | PS2 Network Adapter | 2
+PS2 Hard Drive | PS2 HDD | 1
+Wonderbook | 1
+Go!Cam | PSP Camera | 1
+PSP GPS Receiver | 1
+Vertical Stand | 2
+Media Remote | Blu-ray Remote | 1
+Memory Stick Duo | Memory Stick | 1
+PS Vita Memory Card | 1
+Wireless Keypad | 1
+Gold Wireless Headset | Gold Headset | 1
+Platinum Wireless Headset | 1
+PS5 Disc Drive | Disc Drive | 2
+PlayStation Mouse | 1
+PSone LCD Screen | 1
+
+## hw-0043 | medium | Name an official Xbox controller or Xbox accessory
+notes: Microsoft-made controllers and peripherals for any Xbox console
+Kinect | 18
+Duke | Duke Controller | 10
+Xbox Elite Controller | Elite Controller; Elite | 10
+Xbox Adaptive Controller | Adaptive Controller | 5
+Elite Series 2 | Elite Series 2 Controller | 4
+Xbox 360 Controller | 360 Controller | 6
+Controller S | 3
+Xbox Wireless Controller | 3
+HD DVD Player | HD DVD | 3
+Memory Unit | 2
+Xbox 360 Hard Drive | Hard Drive | 2
+Xbox Live Vision Camera | Live Vision | 1
+Wireless Racing Wheel | 2
+Big Button Pad | 1
+Chatpad | 2
+Play and Charge Kit | Play & Charge | 2
+Xbox Wireless Headset | 2
+Steel Battalion Controller | 2
+Xbox Live Communicator | Communicator | 1
+DVD Playback Kit | DVD Remote | 1
+Wireless Network Adapter | 1
+Media Remote | 1
+Storage Expansion Card | Expansion Card | 2
+Xbox Wireless Adapter | Wireless Adapter for Windows | 1
+Kinect Adapter | 1
+Xbox Stereo Headset | 1
+
+## hw-0044 | hard | Name an Xbox 360 launch title in North America
+notes: Games released in the Xbox 360 North American launch window (November–December 2005), including launch Xbox Live Arcade titles
+Call of Duty 2 | 15
+Perfect Dark Zero | 12
+Project Gotham Racing 3 | PGR3 | 10
+Kameo: Elements of Power | Kameo | 8
+Condemned: Criminal Origins | Condemned | 5
+Quake 4 | 4
+Peter Jackson's King Kong | King Kong | 4
+Need for Speed: Most Wanted | Most Wanted | 5
+Madden NFL 06 | Madden 06 | 3
+FIFA 06: Road to FIFA World Cup | FIFA 06 | 2
+NBA 2K6 | 2
+NBA Live 06 | 2
+NHL 2K6 | 1
+Tony Hawk's American Wasteland | American Wasteland | 2
+Gun | 2
+Ridge Racer 6 | 2
+Amped 3 | 1
+Geometry Wars: Retro Evolved | Geometry Wars | 3
+Hexic HD | 1
+
+## hw-0045 | easy | Name an official Nintendo controller
+notes: First-party Nintendo controllers for any home console or hybrid
+Wii Remote | Wiimote | 16
+Joy-Con | Joy-Cons | 14
+GameCube Controller | GC Controller | 14
+N64 Controller | Nintendo 64 Controller | 12
+SNES Controller | Super Nintendo Controller | 10
+NES Controller | Famicom Controller | 10
+Switch Pro Controller | Pro Controller | 8
+Nunchuk | 6
+WaveBird | 5
+Wii U GamePad | GamePad | 6
+Classic Controller | 3
+Classic Controller Pro | 1
+Wii Remote Plus | 1
+Wii U Pro Controller | 2
+Joy-Con 2 | 2
+Switch 2 Pro Controller | 1
+NES Advantage | 2
+NES Max | 1
+NES Dogbone Controller | Dogbone | 1
+Power Pad | 2
+Super Scope | 2
+Zapper | NES Zapper | 3
+Wii Balance Board | Balance Board | 2
+Ring-Con | 1
+SNES Mouse | Super NES Mouse | 2
+
+## hw-0046 | medium | Name an official Sony PlayStation controller
+notes: Sony-made controllers for PlayStation consoles, including motion and VR controllers
+DualShock 4 | DS4 | 18
+DualSense | 18
+DualShock 2 | 10
+DualShock | DualShock Controller | 10
+DualShock 3 | DS3 | 8
+Sixaxis | 5
+DualSense Edge | 4
+PlayStation Controller | Original PlayStation Controller | 4
+Dual Analog Controller | Dual Analog | 3
+PlayStation Move | Move Motion Controller | 5
+Move Navigation Controller | Navigation Controller | 1
+Access Controller | 2
+PS VR Aim Controller | Aim Controller | 1
+PS VR2 Sense Controller | Sense Controller | 1
+PlayStation Analog Joystick | Analog Joystick | 1
+Buzz! Buzzers | Buzzers | 1
+PlayStation Mouse | 1
+
+## hw-0047 | medium | Name a console or handheld released in the 2010s
+notes: First released in any region between January 2010 and December 2019; revisions count
+PlayStation 4 | PS4 | 18
+Nintendo Switch | Switch | 18
+Xbox One | 15
+Wii U | 10
+Nintendo 3DS | 3DS | 10
+PlayStation Vita | PS Vita; Vita | 6
+PlayStation 4 Pro | PS4 Pro | 3
+PlayStation 4 Slim | PS4 Slim | 1
+Xbox One X | One X | 3
+Xbox One S | One S | 2
+Nintendo Switch Lite | Switch Lite | 3
+Nintendo 2DS | 2DS | 2
+New Nintendo 3DS | New 3DS | 1
+New Nintendo 2DS XL | New 2DS XL | 1
+Nintendo 3DS XL | 3DS XL | 1
+Ouya | 2
+Nvidia Shield | Shield TV; Shield Portable | 1
+PlayStation TV | PS TV | 1
+NES Classic Edition | NES Classic | 2
+SNES Classic Edition | SNES Classic | 1
+PlayStation Classic | 1
+Sega Genesis Mini | Genesis Mini; Mega Drive Mini | 1
+Wii Mini | 1
+Xbox 360 S | 1
+Xbox 360 E | 1
+PlayStation 3 Super Slim | PS3 Super Slim | 1
+Steam Machine | 1
+Steam Link | 1
+
+## hw-0048 | easy | Name an item that came in the box with a game console
+notes: Standard retail box contents of a major console at some point (bundled games are a separate question)
+Controller | Gamepad | 25
+Power Cable | Power Adapter; AC Adapter; Power Cord | 15
+HDMI Cable | HDMI | 12
+AV Cable | Composite Cable; RCA Cables | 6
+Instruction Manual | Manual | 6
+USB Cable | Charging Cable; USB-C Cable | 5
+Joy-Con Grip | 2
+Joy-Con Straps | Wrist Strap | 2
+Dock | 4
+Stand | Vertical Stand | 2
+Sensor Bar | 3
+Nunchuk | 2
+Headset | Chat Headset | 2
+RF Switch | RF Adapter | 2
+Batteries | 2
+Memory Card | 1
+Ethernet Cable | LAN Cable | 1
+Stylus | 2
+Charging Cradle | 1
+
+## hw-0049 | medium | Name a brand of gaming laptops or prebuilt gaming PCs
+notes: Brands or product lines known for gaming laptops or prebuilt gaming desktops
+Alienware | 22
+ASUS ROG | ROG; Republic of Gamers; ASUS | 12
+MSI | 10
+Razer Blade | Razer | 10
+Acer Predator | Predator; Acer | 6
+HP Omen | Omen | 6
+Lenovo Legion | Legion; Lenovo | 6
+Dell G Series | Dell | 2
+Origin PC | Origin | 2
+CyberPowerPC | CyberPower | 3
+iBuyPower | 2
+NZXT | 2
+Corsair | 2
+Maingear | 1
+Falcon Northwest | 1
+Gigabyte Aorus | Aorus; Gigabyte | 2
+Medion Erazer | Medion | 1
+Digital Storm | 1
+Velocity Micro | 1
+Clevo | 1
+Eurocom | 1
+PCSpecialist | 1
+ASUS TUF | TUF Gaming | 2
+Acer Nitro | Nitro | 1
+HP Victus | Victus | 1
+Alienware Aurora | Aurora | 1
+
+## hw-0050 | hard | Name a sound chip or sound card famous in gaming
+notes: Audio chips in consoles/home computers or PC sound cards used by games
+Sound Blaster | Creative Sound Blaster | 18
+AdLib | 8
+Roland MT-32 | MT-32 | 5
+SID | MOS 6581; Commodore SID | 6
+Yamaha YM2612 | YM2612 | 5
+SPC700 | S-SMP | 4
+Gravis Ultrasound | GUS | 3
+Paula | 3
+POKEY | 2
+TIA | 1
+SN76489 | 2
+Yamaha OPL | OPL2; OPL3; YM3812 | 3
+Yamaha YM2151 | YM2151; OPM | 1
+Yamaha YM2610 | YM2610 | 1
+AY-3-8910 | 2
+Ricoh 2A03 APU | 2A03 | 2
+Konami VRC6 | VRC6 | 1
+Namco 163 | N163 | 1
+Covox Speech Thing | Covox | 1
+Disney Sound Source | 1
+Aureal Vortex | Aureal | 1
+Creative Audigy | Audigy | 1
+Sound Blaster AWE32 | AWE32 | 1
+PC Speaker | Beeper | 2
+Roland Sound Canvas | Sound Canvas | 1
+
+## hw-0051 | easy | Name a game system first sold during the 1980s
+notes: Home consoles, handhelds or major console add-ons first released in any region between 1980 and 1989
+Nintendo Entertainment System | NES; Famicom | 25
+Game Boy | 18
+Sega Master System | Master System; Mark III | 10
+Sega Genesis | Genesis; Mega Drive | 10
+Atari 7800 | 7800 | 6
+Atari 5200 | 5200 | 4
+ColecoVision | 5
+TurboGrafx-16 | PC Engine | 4
+Atari Lynx | Lynx | 4
+Vectrex | 3
+Game & Watch | 4
+SG-1000 | 2
+Atari XE Game System | XEGS | 1
+Famicom Disk System | Disk System | 2
+Emerson Arcadia 2001 | 1
+Super Cassette Vision | 1
+Casio PV-1000 | 1
+Epoch Game Pocket Computer | 1
+Intellivision II | 1
+
+## hw-0052 | medium | Name a game available at the PlayStation 5's launch in November 2020
+notes: Games playable natively on PS5 during its launch week (November 12–19, 2020)
+Marvel's Spider-Man: Miles Morales | Miles Morales; Spider-Man Miles Morales | 22
+Demon's Souls | 15
+Astro's Playroom | 12
+Sackboy: A Big Adventure | Sackboy | 8
+Call of Duty: Black Ops Cold War | Black Ops Cold War; Cold War | 8
+Assassin's Creed Valhalla | Valhalla | 6
+Godfall | 5
+Bugsnax | 5
+Marvel's Spider-Man Remastered | Spider-Man Remastered | 3
+Watch Dogs: Legion | 3
+NBA 2K21 | 3
+Dirt 5 | 2
+Devil May Cry 5: Special Edition | DMC5 Special Edition | 2
+Fortnite | 3
+No Man's Sky | 2
+Borderlands 3 | 2
+The Pathless | 1
+Observer: System Redux | 1
+Planet Coaster: Console Edition | Planet Coaster | 1
+Maneater | 1
+
+## hw-0053 | hard | Name a Sega Dreamcast launch title in North America
+notes: Games released on or around the Dreamcast's US launch, September 9, 1999
+Sonic Adventure | 25
+Soulcalibur | 15
+NFL 2K | 8
+Power Stone | 5
+Hydro Thunder | 5
+Ready 2 Rumble Boxing | Ready 2 Rumble | 5
+The House of the Dead 2 | 5
+Mortal Kombat Gold | 4
+Blue Stinger | 2
+Flag to Flag | 1
+Monaco Grand Prix | 1
+Pen Pen TriIcelon | Pen Pen | 1
+TrickStyle | 1
+Sega Bass Fishing | 2
+Tokyo Xtreme Racer | 1
+Virtua Fighter 3tb | 1
+Expendable | 1
+Aerowings | 1
+Air Force Delta | 1
+
+## hw-0054 | hard | Name a Nintendo 3DS launch title in North America
+notes: Retail or built-in software available at the 3DS North American launch (March 27, 2011)
+Pilotwings Resort | 12
+Nintendogs + Cats | Nintendogs | 12
+Super Street Fighter IV: 3D Edition | Street Fighter IV 3D | 10
+Steel Diver | 6
+Ridge Racer 3D | 5
+Face Raiders | 4
+AR Games | 4
+Lego Star Wars III: The Clone Wars | Lego Star Wars III | 4
+Madden NFL Football | 3
+Rayman 3D | 3
+Tom Clancy's Ghost Recon: Shadow Wars | Ghost Recon Shadow Wars | 3
+Tom Clancy's Splinter Cell 3D | Splinter Cell 3D | 2
+Asphalt 3D | 2
+Pro Evolution Soccer 2011 3D | PES 2011 3D | 2
+Combat of Giants: Dinosaurs 3D | 1
+Bust-a-Move Universe | 1
+Samurai Warriors Chronicles | 1
+StreetPass Mii Plaza | 2
+
+## hw-0055 | easy | Name a gaming device first released in 2020 or later
+notes: Consoles, handhelds, handheld PCs and VR headsets first released from January 2020 onward
+PlayStation 5 | PS5 | 22
+Xbox Series X | Series X | 15
+Xbox Series S | Series S | 8
+Nintendo Switch 2 | Switch 2 | 12
+Steam Deck | 12
+Nintendo Switch OLED | Switch OLED | 6
+PlayStation 5 Pro | PS5 Pro | 4
+PlayStation 5 Slim | PS5 Slim | 2
+PlayStation Portal | PS Portal | 3
+Steam Deck OLED | 2
+ROG Ally | 3
+Lenovo Legion Go | Legion Go | 2
+MSI Claw | 1
+ROG Xbox Ally | Xbox Ally | 2
+Meta Quest 2 | Quest 2 | 3
+Meta Quest 3 | Quest 3 | 2
+PlayStation VR2 | PSVR2 | 2
+Apple Vision Pro | 1
+Playdate | 2
+Analogue Pocket | 2
+Analogue Duo | 1
+Analogue 3D | 1
+Evercade VS | 1
+Atari VCS | 1
+Atari 2600 Plus | 2600+ | 1
+Logitech G Cloud | 1
+
+## hw-0056 | medium | Name a Commodore computer or console
+notes: Hardware sold under the Commodore brand (including Amiga models)
+Commodore 64 | C64 | 25
+Amiga 500 | A500 | 12
+VIC-20 | Commodore VIC-20 | 6
+Amiga 1200 | A1200 | 6
+Commodore 128 | C128 | 4
+Amiga 600 | A600 | 2
+Amiga 2000 | A2000 | 2
+Amiga 3000 | A3000 | 1
+Amiga 4000 | A4000 | 1
+Amiga 1000 | A1000 | 2
+Amiga CD32 | CD32 | 4
+CDTV | Commodore CDTV | 1
+Commodore PET | PET | 3
+Commodore 16 | C16 | 1
+Commodore Plus/4 | Plus/4 | 1
+C64 Games System | C64GS | 1
+SX-64 | Executive 64 | 1
+Amiga 500 Plus | 1
+
+## hw-0057 | medium | Name a manufacturer of PC cases
+notes: Companies known for desktop PC cases/chassis
+NZXT | 20
+Corsair | 18
+Lian Li | 12
+Fractal Design | Fractal | 10
+Cooler Master | 10
+Phanteks | 5
+be quiet! | 5
+Thermaltake | 5
+Antec | 3
+SilverStone | 2
+HYTE | 3
+InWin | 2
+Deepcool | 2
+Montech | 1
+Jonsbo | 1
+Cougar | 1
+Rosewill | 1
+Zalman | 1
+
+## hw-0058 | easy | Name a physical part of a modern game controller
+notes: Hardware components or features on current gamepads (buttons by letter go in another question)
+Analog Stick | Thumbstick; Joystick; Stick | 20
+D-pad | Directional Pad | 14
+Trigger | Triggers | 12
+Bumper | Shoulder Button | 10
+Face Buttons | Buttons | 6
+Rumble Motor | Rumble; Vibration | 6
+Touchpad | 5
+Gyroscope | Gyro; Motion Sensor | 4
+Speaker | 2
+Light Bar | 3
+Battery | 4
+Back Paddles | Paddles | 3
+Microphone | Mic | 2
+Headphone Jack | Audio Jack | 3
+USB Port | USB-C Port; Charging Port | 3
+Adaptive Triggers | 2
+Haptic Feedback | HD Rumble; Haptics | 2
+Home Button | Guide Button | 2
+Share Button | Create Button; Capture Button | 2
+
+## hw-0059 | medium | Name a manufacturer of PC motherboards
+notes: Companies that make or have made consumer desktop motherboards
+ASUS | 25
+MSI | 20
+Gigabyte | Aorus | 18
+ASRock | 12
+EVGA | 5
+Biostar | 4
+NZXT | 2
+Supermicro | 2
+Intel | 3
+Foxconn | 1
+DFI | 1
+Abit | 2
+ECS | Elitegroup | 1
+Zotac | 1
+Colorful | 1
+Tyan | 1
+
+## hw-0060 | hard | Name a mechanical keyboard switch type or switch brand
+notes: Switch families/colors or manufacturers used in mechanical gaming keyboards
+Cherry MX Red | MX Red; Red Switch | 18
+Cherry MX Blue | MX Blue; Blue Switch | 14
+Cherry MX Brown | MX Brown; Brown Switch | 14
+Cherry MX Black | MX Black | 4
+Cherry MX Speed Silver | MX Silver; Speed Silver | 3
+Cherry MX Clear | MX Clear | 1
+Cherry | Cherry MX | 6
+Gateron | 6
+Kailh | 4
+Razer Green | 3
+Razer Yellow | 2
+Razer Orange | 1
+Topre | 3
+Logitech Romer-G | Romer-G | 1
+Logitech GX | GX Blue | 1
+Alps | 2
+Buckling Spring | 2
+Holy Panda | 2
+Optical Switch | Optical | 2
+Hall Effect | Magnetic Switch; Lekker | 2
+Outemu | 1
+Akko | 1
+TTC | 1
+Box Jade | Kailh Box | 1
+
+## hw-0061 | easy | Name a peripheral you might plug into a gaming PC
+notes: External devices used for PC gaming or streaming
+Mouse | Gaming Mouse | 22
+Keyboard | Gaming Keyboard; Mechanical Keyboard | 20
+Headset | Headphones | 15
+Monitor | Display | 12
+Controller | Gamepad | 8
+Webcam | Camera | 4
+Microphone | Mic | 4
+Mousepad | Mouse Mat | 3
+Joystick | Flight Stick; HOTAS | 3
+Racing Wheel | Steering Wheel; Wheel | 3
+VR Headset | VR | 3
+Speakers | 2
+Capture Card | 1
+Stream Deck | 1
+Pedals | 1
+USB Hub | 1
+Drawing Tablet | Graphics Tablet | 1
+External Hard Drive | External SSD | 1
+
+## hw-0062 | medium | Name a game that used the Kinect sensor
+notes: Kinect-required or Kinect-enhanced games on Xbox 360 or Xbox One
+Kinect Adventures! | 15
+Kinect Sports | Kinect Sports Season Two; Kinect Sports Rivals | 15
+Dance Central | Dance Central 2; Dance Central 3 | 12
+Kinect Star Wars | 6
+Fruit Ninja Kinect | Fruit Ninja | 5
+Kinectimals | 5
+Just Dance | 5
+Child of Eden | 2
+The Gunstringer | 2
+Your Shape: Fitness Evolved | Your Shape | 2
+Kinect Disneyland Adventures | Disneyland Adventures | 3
+Rise of Nightmares | 1
+Steel Battalion: Heavy Armor | 1
+Fable: The Journey | 2
+Kinect Joy Ride | Joy Ride | 2
+Kinect Rush: A Disney-Pixar Adventure | Kinect Rush | 1
+Sonic Free Riders | 1
+Kinect Party | 1
+Zumba Fitness | 2
+Double Fine Happy Action Theater | 1
+Rabbids Alive & Kicking | 1
+Fighters Uncaged | 1
+Xbox Fitness | 1
+Harry Potter for Kinect | 1
+
+## hw-0063 | hard | Name a modern clone, FPGA or multi-system console for retro games
+notes: Third-party hardware that plays original retro cartridges/discs (clones, FPGA systems and multi-format consoles), plus famous unlicensed clones
+Analogue Pocket | 18
+MiSTer | MiSTer FPGA | 8
+RetroN 5 | 8
+Super Nt | Analogue Super Nt | 6
+Mega Sg | Analogue Mega Sg | 4
+Analogue 3D | 4
+Analogue Nt | Nt mini | 3
+Analogue Duo | 2
+Polymega | 4
+RetroN 77 | 2
+RetroN Sq | 1
+Dendy | 3
+Micro Genius | 1
+PolyStation | 1
+Hyperkin Supaboy | Supaboy | 1
+FC Twin | 1
+Retro Duo | 1
+Generation NEX | 1
+Super Retro Trio | 1
+
+## hw-0064 | hard | Name a racing wheel model for consoles or PC
+notes: Specific wheel products (brand + model) from any manufacturer
+Logitech G29 | G29 | 20
+Logitech G920 | G920 | 10
+Logitech G923 | G923 | 10
+Logitech G27 | G27 | 6
+Logitech G25 | G25 | 4
+Logitech Driving Force GT | Driving Force GT | 3
+Logitech Driving Force Pro | Driving Force Pro | 2
+Logitech PRO Racing Wheel | 1
+Thrustmaster T300 RS | T300 | 8
+Thrustmaster T150 | T150 | 4
+Thrustmaster T248 | T248 | 3
+Thrustmaster TX | 2
+Thrustmaster TMX | TMX | 2
+Thrustmaster T-GT | T-GT | 1
+Thrustmaster T818 | T818 | 1
+Fanatec CSL DD | CSL DD | 4
+Fanatec Podium | Podium | 2
+Fanatec ClubSport | ClubSport | 2
+Fanatec Gran Turismo DD Pro | GT DD Pro | 2
+Moza R5 | 2
+Moza R9 | 1
+Simucube 2 | Simucube | 1
+Xbox 360 Wireless Racing Wheel | Microsoft Wireless Racing Wheel | 2
+Wii Wheel | 3
+Hori Racing Wheel Apex | Hori Apex | 1
+
+## hw-0065 | easy | Name a TV brand gamers plug their consoles into
+notes: Television manufacturers/brands, past or present
+Samsung | 22
+LG | 20
+Sony | Bravia | 18
+TCL | 8
+Hisense | 6
+Vizio | 6
+Panasonic | 5
+Philips | 4
+Sharp | 3
+Toshiba | 3
+Insignia | 2
+Roku | 2
+Element | 1
+Westinghouse | 1
+JVC | 1
+Sanyo | 1
+Pioneer | Kuro | 1
+Mitsubishi | 1
+Zenith | 1
+RCA | 1
+Magnavox | 1
+Sceptre | 1
+Funai | 1
+Grundig | 1
+Xiaomi | 1
+
+## hw-0066 | medium | Name a smaller or slimmer redesign of a console
+notes: Official revised models that shrank the original hardware (name the redesigned model)
+PlayStation 2 Slim | PS2 Slim | 15
+PlayStation 3 Slim | PS3 Slim | 10
+PlayStation 4 Slim | PS4 Slim | 8
+PlayStation 5 Slim | PS5 Slim | 6
+Xbox 360 S | 360 Slim; Xbox 360 Slim | 8
+Xbox One S | One S | 6
+Nintendo DS Lite | DS Lite | 8
+Nintendo Switch Lite | Switch Lite | 8
+PS one | 5
+Wii Mini | 2
+Game Boy Pocket | 5
+PSP Slim & Lite | PSP 2000; PSP Slim | 3
+PS Vita Slim | PCH-2000 | 2
+Super NES Jr. | SNES Model 2 | 2
+NES-101 | Top Loader NES; NES Top Loader | 2
+Sega Genesis Model 2 | Genesis 2; Mega Drive II | 2
+Master System II | 2
+Atari 2600 Jr. | 2600 Jr | 1
+PlayStation 3 Super Slim | PS3 Super Slim | 3
+Xbox 360 E | 360 E | 1
+
+## hw-0067 | medium | Name a channel from the Nintendo Wii's Wii Menu
+notes: Official Wii channels (built-in or downloadable, any region); WiiWare games don't count
+Wii Shop Channel | Shop Channel | 18
+Mii Channel | 15
+Photo Channel | 6
+Forecast Channel | Weather Channel | 6
+News Channel | 6
+Internet Channel | Opera | 4
+Everybody Votes Channel | 4
+Check Mii Out Channel | Mii Contest Channel | 3
+Nintendo Channel | 3
+Disc Channel | 4
+Netflix | Netflix Channel | 3
+YouTube | YouTube Channel | 2
+Wii Speak Channel | 1
+Wii no Ma | 1
+Today and Tomorrow Channel | 1
+Digicam Print Channel | 1
+Demae Channel | 1
+BBC iPlayer | 1
+Hulu Plus | 1
+Amazon Instant Video | 1
+Wii Fit Channel | 1
+Mario Kart Channel | 2
+Homebrew Channel | 2
+
+## hw-0068 | easy | Name a brand of gaming monitors
+notes: Brands selling PC gaming monitors, past or present
+ASUS | ROG | 20
+Acer | Predator | 15
+Samsung | Odyssey | 15
+LG | UltraGear | 14
+Dell | 6
+Alienware | 8
+BenQ | Zowie | 8
+MSI | 5
+AOC | 4
+ViewSonic | 3
+Gigabyte | Aorus | 3
+HP | Omen | 3
+Lenovo | Legion | 2
+Philips | 2
+Sony | Inzone | 1
+Corsair | Xeneon | 1
+Eizo | 1
+iiyama | 1
+Sceptre | 1
+Pixio | 1
+Cooler Master | 1
+Xiaomi | 1
+Razer | Raptor | 1
+
+## hw-0069 | medium | Name a built-in app or system feature of the Nintendo DS or 3DS
+notes: Built-in software and system features of the DS, DSi and 3DS families
+PictoChat | 18
+StreetPass | StreetPass Mii Plaza | 12
+Download Play | DS Download Play | 8
+Mii Maker | 5
+Face Raiders | 4
+AR Games | 4
+Nintendo eShop | eShop | 6
+DSi Shop | 3
+DSi Camera | 3
+DSi Sound | 2
+Flipnote Studio | Flipnote | 4
+Nintendo 3DS Camera | 3DS Camera | 2
+Nintendo 3DS Sound | 3DS Sound | 2
+Activity Log | 3
+SpotPass | 3
+Swapnote | 2
+Miiverse | 3
+Internet Browser | Browser | 1
+Nintendo Video | 1
+Friend List | Friend Code | 2
+Game Notes | 1
+Health and Safety Information | 1
+Theme Shop | Themes | 1
+Play Coins | 2
+
+## hw-0070 | hard | Name a GPU microarchitecture from NVIDIA, AMD or Intel
+notes: Graphics architecture names (not card names), any era
+Pascal | 10
+Turing | 10
+Ampere | 10
+Ada Lovelace | Ada; Lovelace | 8
+Blackwell | 6
+Maxwell | 6
+Kepler | 6
+Fermi | 5
+RDNA | RDNA 1 | 5
+RDNA 2 | 5
+RDNA 3 | 4
+RDNA 4 | 3
+GCN | Graphics Core Next | 5
+Polaris | 3
+Vega | 3
+Navi | 3
+TeraScale | 2
+Tesla | 3
+Volta | 2
+Hopper | 2
+Curie | 1
+Rankine | 1
+Kelvin | 1
+Celsius | 1
+CDNA | 1
+Alchemist | 2
+Battlemage | 2
+Xe | Intel Xe | 1
+
+## hw-0071 | easy | Name a keyboard key commonly used to play PC games
+notes: Keys with common default bindings in PC games (movement, actions, menus, quicksave etc.)
+W | W Key | 18
+A | A Key | 8
+S | S Key | 8
+D | D Key | 8
+Spacebar | Space | 14
+Shift | Left Shift | 8
+Ctrl | Control | 6
+E | E Key | 6
+R | R Key | 4
+Q | Q Key | 3
+F | F Key | 3
+Tab | 4
+Esc | Escape | 5
+Alt | 2
+Enter | Return | 2
+Arrow Keys | Arrows | 3
+F5 | Quicksave | 2
+F9 | Quickload | 1
+C | C Key | 2
+Z | Z Key | 1
+X | X Key | 1
+G | G Key | 1
+M | Map Key | 1
+I | Inventory Key | 1
+Tilde | Console Key | 1
+1 | Number Keys | 2
+
+## hw-0072 | medium | Name a port, slot or connector found on a game console
+notes: Physical ports/slots on any console or handheld (not on controllers)
+HDMI | HDMI Port | 20
+USB | USB Port; USB-A | 15
+Ethernet | LAN Port | 8
+Power Port | AC In; DC In | 6
+Controller Port | Controller Socket | 8
+Cartridge Slot | Cart Slot | 6
+Memory Card Slot | 5
+Optical Audio | TOSLINK; S/PDIF | 3
+AV Multi Out | Multi AV Out; A/V Out | 4
+Composite | RCA | 3
+Component | 2
+S-Video | 1
+RF Out | Coaxial; RF | 3
+USB-C | USB Type-C | 3
+Expansion Port | EXT Port | 2
+Link Port | Link Cable Port | 2
+SD Card Slot | microSD Slot | 3
+Headphone Jack | 3
+Serial I/O | Serial Port | 1
+Parallel I/O | 1
+Kinect Port | 1
+Sensor Bar Port | 1
+Modem Port | 1
+
+## hw-0073 | hard | Name a CPU microarchitecture or codename from Intel or AMD
+notes: Desktop/mobile CPU microarchitectures or core codenames (not product line names like Core i7)
+Sandy Bridge | 10
+Zen | 8
+Zen 2 | 4
+Zen 3 | 4
+Zen 4 | 3
+Zen 5 | 2
+Haswell | 7
+Skylake | 7
+Ivy Bridge | 5
+Coffee Lake | 5
+Alder Lake | 5
+Raptor Lake | 4
+Kaby Lake | 3
+Nehalem | 4
+Bulldozer | 4
+Broadwell | 2
+Comet Lake | 2
+Rocket Lake | 1
+Meteor Lake | 1
+Arrow Lake | 2
+Lunar Lake | 1
+Westmere | 1
+Conroe | 2
+Penryn | 1
+Prescott | 2
+Northwood | 1
+NetBurst | 2
+Coppermine | 1
+Tualatin | 1
+Piledriver | 2
+Excavator | 1
+Steamroller | 1
+K8 | Hammer | 1
+K10 | 1
+
+## hw-0074 | hard | Name an enhancement or mapper chip used inside game cartridges
+notes: Co-processors, mappers and memory controllers built into NES, SNES, Genesis or Game Boy cartridges
+Super FX | GSU | 20
+SA-1 | 8
+DSP-1 | 5
+Cx4 | C4 | 4
+Super FX 2 | GSU-2 | 4
+MMC1 | 4
+MMC3 | 5
+MMC5 | 3
+MMC2 | 1
+Konami VRC6 | VRC6 | 2
+Konami VRC7 | VRC7 | 1
+Sunsoft FME-7 | FME-7; Sunsoft 5B | 1
+Namco 163 | N163 | 1
+S-DD1 | 2
+SPC7110 | 1
+OBC-1 | 1
+ST010 | 1
+Sega Virtua Processor | SVP | 3
+MBC1 | 2
+MBC3 | 1
+MBC5 | 1
+
+## hw-0075 | easy | Name a common accessory people buy for a game console
+notes: Popular add-on purchases for home consoles or handhelds (official or third-party)
+Extra Controller | Controller; Second Controller | 22
+Headset | Gaming Headset | 15
+Charging Station | Charging Dock; Charger | 10
+External Hard Drive | External Storage; External SSD | 8
+Carrying Case | Case | 6
+Screen Protector | 5
+Vertical Stand | Stand | 4
+Memory Card | 6
+Battery Pack | Rechargeable Battery; Power Bank | 4
+Steering Wheel | Racing Wheel | 4
+Camera | 3
+VR Headset | 3
+Media Remote | Remote | 2
+Keyboard | 2
+Controller Skin | Skin | 2
+Thumb Grips | Thumbstick Caps | 2
+Arcade Stick | Fight Stick | 2
+Cooling Fan | 2
+HDMI Cable | 1
+Dance Mat | Dance Pad | 1
+Light Gun | 1
+Joy-Con Grip | 1
+
+## hw-0076 | medium | Name a brand of gaming chairs
+notes: Companies known for gaming chairs (gaming lines from office-chair makers count)
+Secretlab | 25
+DXRacer | 15
+Noblechairs | 6
+AKRacing | 6
+Corsair | 6
+Razer | Razer Iskur | 6
+Herman Miller | 6
+Vertagear | 2
+Andaseat | 3
+Cougar | 2
+Arozzi | 2
+X Rocker | 3
+Respawn | 2
+GT Racing | 2
+Homall | 1
+Steelcase | 1
+ThunderX3 | 1
+Fractal Design | 1
+Boulies | 1
+Mavix | 1
+
+## hw-0077 | medium | Name a graphics API used by games
+notes: Low-level or high-level 3D graphics APIs on PC, Mac, mobile or consoles
+DirectX | Direct3D; DirectX 12; DX12 | 25
+OpenGL | 18
+Vulkan | 15
+Metal | Apple Metal | 6
+Glide | 3dfx Glide | 4
+Mantle | AMD Mantle | 3
+WebGL | 3
+WebGPU | 1
+OpenGL ES | 2
+GNM | 1
+NVN | 1
+GX | 1
+GX2 | 1
+libgcm | 1
+PSGL | 1
+QuickDraw 3D | 1
+DirectDraw | 1
+
+## hw-0078 | easy | Name a game console or handheld with a number in its name
+notes: Official console/handheld names containing digits (or a number word like "One")
+PlayStation 2 | PS2 | 18
+Nintendo 64 | N64 | 16
+Xbox 360 | 14
+PlayStation 3 | PS3 | 10
+PlayStation 4 | PS4 | 10
+PlayStation 5 | PS5 | 12
+Nintendo 3DS | 3DS | 8
+Atari 2600 | 2600 | 6
+Xbox One | 6
+Nintendo Switch 2 | Switch 2 | 6
+Nintendo 2DS | 2DS | 2
+32X | Sega 32X | 3
+Atari 5200 | 5200 | 2
+Atari 7800 | 7800 | 2
+3DO | 3
+TurboGrafx-16 | TG-16 | 2
+SG-1000 | 1
+Magnavox Odyssey 2 | Odyssey 2 | 1
+Emerson Arcadia 2001 | Arcadia 2001 | 1
+Amiga CD32 | CD32 | 1
+GP32 | 1
+GP2X | 1
+C64 Games System | C64GS | 1
+PlayStation 5 Pro | PS5 Pro | 1
+
+## hw-0079 | medium | Name a storage interface, slot or drive form factor used in gaming PCs or consoles
+notes: Connection standards and form factors for drives and storage cards
+SATA | Serial ATA | 18
+NVMe | 15
+M.2 | 15
+PCIe | PCI Express | 6
+IDE | PATA; Parallel ATA | 5
+USB | 6
+SCSI | 2
+mSATA | 1
+U.2 | 1
+Thunderbolt | 2
+eSATA | 1
+2.5-inch Drive | 2.5 inch | 3
+3.5-inch Drive | 3.5 inch | 2
+SD Card | SD | 3
+microSD | 3
+microSD Express | 2
+CFexpress | 1
+Memory Stick | 1
+
+## hw-0080 | hard | Name a Nintendo hardware model-code prefix (like DMG for the Game Boy)
+notes: Three/four-letter product code prefixes printed on Nintendo hardware; give the code
+DMG | DMG-01 | 20
+CGB | 8
+AGB | 6
+AGS | 4
+OXY | 2
+NTR | 5
+USG | 3
+TWL | 3
+UTL | 1
+CTR | 5
+SPR | 1
+FTR | 1
+KTR | 1
+RED | 1
+JAN | 1
+RVL | 5
+WUP | 3
+HAC | 6
+HDH | 2
+HEG | 2
+BEE | 1
+DOL | 4
+NUS | 5
+SHVC | 2
+SNS | 2
+HVC | 3
+VUE | 1
+
+## hw-0081 | easy | Name a way games have stored your save data
+notes: Media or methods used to keep game progress (system-level or cartridge-level)
+Memory Card | 22
+Cloud Save | Cloud; Cloud Storage | 14
+Hard Drive | HDD | 10
+Password | Password System | 10
+Battery Save | Battery Backup; SRAM | 8
+Save State | Save States | 4
+Flash Memory | Internal Storage; Flash | 4
+SD Card | microSD | 4
+Controller Pak | Memory Pak | 4
+Visual Memory Unit | VMU | 3
+Memory Unit | Xbox Memory Unit | 2
+Memory Stick | Memory Stick Duo | 2
+Cassette Tape | Cassette | 2
+Floppy Disk | Floppy | 3
+EEPROM | 1
+USB Drive | USB Stick; Flash Drive | 2
+SSD | Solid State Drive | 2
+PocketStation | 1
+Backup Memory Cartridge | Saturn Backup RAM | 1
+
+## hw-0082 | medium | Name a type of RAM or memory used in PCs, GPUs or consoles
+notes: Memory technologies/generations (system RAM, video RAM, embedded memory)
+DDR4 | 18
+DDR5 | 15
+DDR3 | 10
+GDDR6 | 10
+GDDR6X | 5
+GDDR5 | 6
+GDDR7 | 4
+DDR2 | 4
+DDR | DDR SDRAM | 3
+SDRAM | 3
+HBM | HBM2; HBM3 | 4
+GDDR3 | 2
+LPDDR5 | LPDDR | 2
+RDRAM | Rambus | 3
+eDRAM | 2
+ESRAM | 2
+SRAM | 2
+VRAM | 3
+EDO RAM | EDO | 1
+1T-SRAM | 1
+
+## hw-0083 | medium | Name a specific desktop CPU model popular with gamers
+notes: Individual Intel or AMD desktop processor models (with model number)
+Ryzen 7 9800X3D | 9800X3D | 15
+Ryzen 7 7800X3D | 7800X3D | 14
+Ryzen 7 5800X3D | 5800X3D | 8
+Ryzen 5 3600 | 3600 | 6
+Ryzen 5 5600X | 5600X | 6
+Ryzen 5 7600X | 7600X | 3
+Ryzen 9 5900X | 5900X | 3
+Ryzen 9 5950X | 5950X | 2
+Ryzen 9 7950X | 7950X | 2
+Ryzen 9 9950X3D | 9950X3D | 1
+Ryzen 7 1700 | 1700 | 1
+Core i9-9900K | 9900K | 5
+Core i9-13900K | 13900K | 4
+Core i9-14900K | 14900K | 4
+Core i7-14700K | 14700K | 3
+Core i5-12400F | 12400F | 3
+Core i5-13600K | 13600K | 3
+Core i7-8700K | 8700K | 4
+Core i7-4790K | 4790K | 3
+Core i5-2500K | 2500K | 3
+Core i7-2600K | 2600K | 2
+Core i7-920 | i7 920 | 1
+Core 2 Quad Q6600 | Q6600 | 2
+FX-8350 | AMD FX-8350 | 2
+Athlon XP 2500+ | 1
+Celeron 300A | 1
+Pentium 4 | 2
+Core i7-12700K | 12700K | 1
+
+## hw-0084 | hard | Name a game that supports the PlayStation Move controller
+notes: PS3, PS4 or PS VR games playable with PlayStation Move motion controllers
+Sports Champions | 12
+Beat Saber | 10
+Job Simulator | 4
+Until Dawn: Rush of Blood | Rush of Blood | 4
+Killzone 3 | 4
+Heavy Rain | Heavy Rain Move Edition | 3
+Time Crisis: Razing Storm | Razing Storm | 3
+Start the Party! | 2
+EyePet | 2
+The Shoot | 2
+Kung Fu Rider | 1
+Echochrome II | 1
+LittleBigPlanet 2 | 2
+Resident Evil 5: Gold Edition | Resident Evil 5 | 1
+Child of Eden | 1
+Medieval Moves | 1
+Dead Space: Extraction | 1
+Tumble | 1
+Move Fitness | 1
+Sorcery | 2
+Carnival Island | 1
+Wonderbook: Book of Spells | Book of Spells | 1
+PlayStation Move Heroes | Move Heroes | 1
+Sports Champions 2 | 1
+SOCOM 4 | 1
+Batman: Arkham VR | Arkham VR | 2
+Blood & Truth | 2
+Superhot VR | 2
+
+## hw-0085 | easy | Name an official controller or accessory for the Nintendo Wii
+notes: Nintendo-made Wii controllers, attachments and peripherals
+Wii Remote | Wiimote | 22
+Nunchuk | 16
+Wii Balance Board | Balance Board | 12
+Wii Wheel | Wheel | 10
+Wii MotionPlus | MotionPlus | 6
+Wii Zapper | Zapper | 6
+Classic Controller | 6
+Sensor Bar | 6
+Classic Controller Pro | 2
+Wii Remote Plus | 2
+Wii Speak | 2
+Wii Remote Jacket | Jacket | 1
+Wii LAN Adapter | LAN Adapter | 1
+Wrist Strap | Wii Strap | 1
+GameCube Controller | 2
+
+## hw-0086 | medium | Name an official or third-party NES or SNES peripheral
+notes: Add-ons, controllers and devices for the NES/Famicom or SNES/Super Famicom
+Game Genie | 15
+Power Glove | 14
+NES Zapper | Zapper | 12
+R.O.B. | Robotic Operating Buddy | 8
+Super Scope | 6
+Power Pad | 5
+NES Advantage | 4
+Super Game Boy | 5
+SNES Mouse | Super NES Mouse | 4
+NES Four Score | Four Score | 2
+NES Satellite | 1
+NES Max | 1
+U-Force | 2
+Super Multitap | Multitap | 2
+XBAND | 1
+Satellaview | 2
+Super Advantage | 1
+Pro Action Replay | Action Replay | 2
+Konami LaserScope | LaserScope | 1
+Roll 'n Rocker | 1
+Miracle Piano Teaching System | Miracle Piano | 1
+Famicom Disk System | Disk System | 3
+Famicom Data Recorder | 1
+Famicom 3D System | 1
+Super Game Boy 2 | 1
+Turbo Touch 360 | 1
+
+## hw-0087 | medium | Name an operating system or Windows version people have gamed on
+notes: PC/desktop operating systems and Windows releases used for gaming
+Windows 10 | Win 10 | 18
+Windows XP | XP | 15
+Windows 7 | Win 7 | 14
+Windows 11 | Win 11 | 10
+Windows 98 | 6
+Windows 95 | 5
+Windows Vista | Vista | 4
+Windows 8 | 2
+Windows ME | Millennium Edition | 2
+Windows 2000 | 1
+Windows 3.1 | 1
+MS-DOS | DOS | 6
+macOS | Mac OS X; OS X | 5
+Linux | Ubuntu | 5
+SteamOS | 5
+ChromeOS | 1
+AmigaOS | Workbench | 1
+Classic Mac OS | Mac OS 9 | 1
+
+## hw-0088 | easy | Name a brand of SSDs or hard drives
+notes: Companies selling PC storage drives, past or present
+Samsung | 22
+Western Digital | WD; WD Black | 18
+Seagate | 15
+Crucial | 10
+Kingston | 8
+SanDisk | 6
+Sabrent | 3
+Corsair | 3
+Intel | 3
+SK Hynix | Hynix | 2
+Kioxia | 1
+Toshiba | 3
+ADATA | XPG | 2
+Team Group | 1
+PNY | 1
+Lexar | 1
+Micron | 1
+HGST | Hitachi | 1
+Maxtor | 2
+Quantum | 1
+Silicon Power | 1
+Transcend | 1
+OCZ | 1
+Patriot | 1
+Verbatim | 1
+
+## hw-0089 | medium | Name a chip family used in phones or handhelds for gaming
+notes: System-on-chip or mobile GPU families found in phones, tablets and handheld consoles/PCs
+Snapdragon | Qualcomm Snapdragon | 20
+Apple A-series | A17 Pro; A18 | 10
+Tegra | Nvidia Tegra; Tegra X1 | 10
+Exynos | 6
+Dimensity | MediaTek Dimensity | 5
+Helio | MediaTek Helio | 2
+Google Tensor | Tensor | 4
+Kirin | 2
+Apple M-series | M1; M2 | 4
+Adreno | 3
+Mali | 2
+PowerVR | 1
+AMD Z1 Extreme | Z1 Extreme; Z1 | 3
+Van Gogh | Aerith; Steam Deck APU | 2
+Nvidia T239 | T239 | 1
+Snapdragon G3x | 1
+Ryzen Z2 Extreme | Z2 Extreme | 1
+
+## hw-0090 | hard | Name an N64 game that required or was enhanced by the Expansion Pak
+notes: Games that needed the 4MB Expansion Pak or used it for extra features/high resolution
+Donkey Kong 64 | DK64 | 20
+The Legend of Zelda: Majora's Mask | Majora's Mask | 20
+Perfect Dark | 15
+Turok 2: Seeds of Evil | Turok 2 | 5
+Turok 3: Shadow of Oblivion | Turok 3 | 2
+Star Wars: Rogue Squadron | Rogue Squadron | 5
+Star Wars: Episode I: Battle for Naboo | Battle for Naboo | 2
+Star Wars Episode I: Racer | Episode I Racer | 2
+Indiana Jones and the Infernal Machine | Infernal Machine | 2
+Shadow Man | 2
+Hybrid Heaven | 1
+Duke Nukem: Zero Hour | Zero Hour | 1
+South Park | 1
+Quake II | 1
+Resident Evil 2 | 2
+Excitebike 64 | 1
+Top Gear Overdrive | 1
+Castlevania: Legacy of Darkness | Legacy of Darkness | 1
+Gauntlet Legends | 1
+Rayman 2: The Great Escape | Rayman 2 | 1
+
+## hw-0091 | easy | Name a company that has designed CPUs or GPUs used in PCs or consoles
+notes: Processor or graphics chip designers/makers whose chips ended up in PCs, consoles or handhelds
+Nvidia | 22
+AMD | 22
+Intel | 20
+IBM | 6
+ATI | 6
+Qualcomm | 3
+Apple | 4
+ARM | 3
+Motorola | 3
+Zilog | 2
+MOS Technology | MOS | 2
+Hitachi | 2
+NEC | 2
+Ricoh | 2
+Sony | 3
+Toshiba | 2
+MIPS | MIPS Technologies | 1
+Sharp | 1
+Hudson Soft | Hudson | 1
+Silicon Graphics | SGI | 2
+Imagination Technologies | PowerVR | 1
+ArtX | 1
+Texas Instruments | TI | 1
+General Instrument | 1
+Fairchild | 1
+Cyrix | 1
+VIA | 1
+MediaTek | 1
+Samsung | 1
+3dfx | 2
+Matrox | 1
+Broadcom | 1
+Western Design Center | WDC | 1
+
+## hw-0092 | medium | Name a benchmarking or hardware-monitoring tool PC gamers use
+notes: Software for benchmarking, stress testing or monitoring PC hardware
+3DMark | Time Spy; Fire Strike; Port Royal | 18
+Cinebench | 12
+MSI Afterburner | Afterburner | 12
+Prime95 | 5
+FurMark | 5
+HWMonitor | 4
+CPU-Z | 6
+GPU-Z | 4
+HWiNFO | 4
+AIDA64 | 2
+Unigine Heaven | Heaven | 3
+Unigine Superposition | Superposition | 2
+PCMark | 1
+UserBenchmark | 3
+Geekbench | 2
+OCCT | 1
+CapFrameX | 1
+FRAPS | 2
+PresentMon | 1
+Nvidia FrameView | FrameView | 1
+RivaTuner Statistics Server | RivaTuner; RTSS | 2
+CrystalDiskMark | 2
+PassMark | 1
+Blender Benchmark | 1
+
+## hw-0093 | medium | Name a graphics card product line from a board partner
+notes: Branded GPU board series from add-in-board partners (plus NVIDIA Founders Edition)
+ASUS ROG Strix | ROG Strix; Strix | 15
+ASUS TUF Gaming | TUF | 10
+NVIDIA Founders Edition | Founders Edition | 10
+MSI Gaming X Trio | Gaming X Trio; Gaming X | 6
+MSI Suprim | Suprim | 4
+MSI Ventus | Ventus | 4
+Gigabyte Aorus | Aorus | 6
+Gigabyte Eagle | Eagle | 3
+Gigabyte Gaming OC | Gaming OC | 3
+Gigabyte Windforce | Windforce | 2
+EVGA FTW3 | FTW3; FTW | 4
+EVGA XC | 2
+EVGA Kingpin | Kingpin | 2
+Sapphire Nitro+ | Nitro+ | 4
+Sapphire Pulse | Pulse | 2
+PowerColor Red Devil | Red Devil | 3
+PowerColor Hellhound | Hellhound | 2
+PowerColor Fighter | 1
+Zotac AMP | AMP | 2
+Zotac Trinity | Trinity | 2
+Zotac Twin Edge | Twin Edge | 1
+XFX Speedster | Speedster; MERC | 2
+ASUS Dual | 1
+PNY XLR8 | XLR8 | 1
+Palit GameRock | GameRock | 1
+Galax Hall of Fame | HOF | 1
+Inno3D iChill | iChill | 1
+
+## hw-0094 | hard | Name a 3D graphics card or chip from 1995–2000
+notes: Consumer 3D accelerators/graphics chips released 1995 through 2000
+3dfx Voodoo | Voodoo; Voodoo Graphics; Voodoo1 | 20
+Voodoo2 | 12
+Voodoo3 | 8
+Voodoo5 | Voodoo5 5500 | 4
+Voodoo4 | 1
+Voodoo Banshee | Banshee | 2
+Voodoo Rush | 1
+Riva TNT | TNT | 6
+Riva TNT2 | TNT2 | 4
+Riva 128 | 3
+GeForce 256 | 6
+GeForce2 | 3
+ATI Rage Pro | Rage Pro | 2
+Rage 128 | 2
+Rage Fury MAXX | 1
+ATI Radeon | Radeon 7200; Radeon DDR | 2
+Matrox Millennium | 1
+Matrox Mystique | 1
+Matrox G200 | G200 | 1
+Matrox G400 | G400 | 2
+S3 ViRGE | ViRGE | 2
+S3 Savage3D | Savage3D | 1
+Savage 4 | 1
+PowerVR PCX2 | PCX2 | 1
+Rendition Verite | Verite | 1
+Intel i740 | i740 | 1
+Diamond Monster 3D | Monster 3D | 2
+Creative 3D Blaster | 3D Blaster | 1
+
+## hw-0095 | easy | Name a graphics setting you can change in PC games
+notes: Common options found in PC games' graphics/video settings menus
+Resolution | 15
+Anti-Aliasing | AA | 12
+V-Sync | VSync; Vertical Sync | 10
+Texture Quality | Textures | 8
+Shadows | Shadow Quality | 8
+Field of View | FOV | 8
+Motion Blur | 6
+Ray Tracing | RTX | 5
+Ambient Occlusion | SSAO | 4
+Anisotropic Filtering | 3
+Draw Distance | View Distance | 4
+Brightness | Gamma | 3
+Frame Rate Limit | FPS Cap; Frame Cap | 3
+DLSS | Upscaling; FSR | 3
+Depth of Field | 2
+Bloom | 2
+HDR | 2
+Render Scale | Resolution Scale | 1
+Tessellation | 1
+Post-Processing | 1
+Reflections | Screen Space Reflections | 1
+Volumetric Fog | Volumetrics | 1
+Film Grain | 1
+Chromatic Aberration | 1
+Vegetation Detail | Foliage | 1
+Particle Quality | Particles | 1
+Lighting Quality | Lighting | 1
+Display Mode | Fullscreen; Windowed; Borderless | 2
+
+## hw-0096 | medium | Name a cloud game streaming service
+notes: Services that run games on remote servers and stream them to your device (past or present)
+GeForce Now | Nvidia GeForce Now; GRID | 20
+Xbox Cloud Gaming | xCloud | 18
+Google Stadia | Stadia | 18
+PlayStation Now | PS Now | 8
+PlayStation Plus Premium | PS Plus Premium | 4
+Amazon Luna | Luna | 6
+Shadow | Shadow PC | 4
+OnLive | 4
+Gaikai | 2
+Boosteroid | 3
+Blacknut | 1
+Netflix Games | Netflix | 2
+Nintendo Switch Cloud Version | Cloud Version | 1
+Vortex | 1
+Antstream Arcade | Antstream | 1
+LiquidSky | 1
+Playkey | 1
+Tencent Start | 1
+
+## hw-0097 | medium | Name a handheld gaming PC
+notes: x86 handheld PCs running Windows, SteamOS or Linux (any model)
+Steam Deck | 25
+ROG Ally | Asus ROG Ally | 15
+Steam Deck OLED | 4
+ROG Ally X | 4
+ROG Xbox Ally | Xbox Ally | 5
+ROG Xbox Ally X | Xbox Ally X | 3
+Lenovo Legion Go | Legion Go | 8
+Legion Go S | 2
+Legion Go 2 | 1
+MSI Claw | 4
+Ayaneo | Ayaneo Air; Ayaneo 2S | 3
+GPD Win | GPD Win 4; GPD Win Mini | 3
+GPD Win Max | 1
+OneXPlayer | OneXFly | 2
+Zotac Zone | 1
+Anbernic Win600 | 1
+
+## hw-0098 | easy | Name a way to cool a gaming PC or its parts
+notes: Cooling hardware, materials or techniques for CPUs, GPUs and cases
+Liquid Cooling | Water Cooling | 20
+Case Fans | Fans; Fan | 18
+Air Cooling | Air Cooler | 12
+AIO | All-in-One Cooler | 8
+Heatsink | 8
+Thermal Paste | 8
+Custom Loop | 4
+Heat Pipes | 2
+Vapor Chamber | 2
+Liquid Metal | 2
+Thermal Pads | 2
+Radiator | 2
+Passive Cooling | Fanless | 2
+Undervolting | 2
+Laptop Cooling Pad | Cooling Pad | 2
+Liquid Nitrogen | LN2 | 2
+Peltier | TEC | 1
+Phase Change | 1
+Immersion Cooling | Mineral Oil | 1
+Blower Cooler | Blower | 1
+
+## hw-0099 | medium | Name a brand of CPU coolers
+notes: Companies selling air or liquid CPU coolers (stock cooler makers count)
+Noctua | 22
+Cooler Master | 14
+Corsair | 12
+NZXT | 10
+be quiet! | 6
+Arctic | 5
+Deepcool | 5
+Thermaltake | 3
+Lian Li | 3
+EKWB | EK | 3
+Thermalright | 3
+Scythe | 2
+Zalman | 2
+Alphacool | 1
+ID-Cooling | 1
+Phanteks | 1
+Intel | Intel Stock Cooler | 1
+AMD | Wraith | 1
+
+## hw-0100 | hard | Name an official accessory or peripheral for the Sega Saturn
+notes: Sega-made Saturn controllers, cartridges and add-ons (any region)
+3D Control Pad | 3D Pad | 15
+Saturn Control Pad | Saturn Controller | 8
+Virtua Stick | 6
+Virtua Gun | Stunner | 6
+Arcade Racer | Racing Wheel | 5
+Backup Memory Cartridge | Backup RAM; Memory Cartridge | 5
+4MB RAM Cartridge | 4MB RAM | 4
+1MB RAM Cartridge | 1MB RAM | 2
+NetLink | Saturn Modem | 5
+Multiplayer Adapter | 6 Player Adapter; Multitap | 3
+Saturn Mouse | Shuttle Mouse | 2
+Saturn Keyboard | 2
+Mission Stick | 2
+Twin Stick | 2
+Video CD Card | Video CD | 1
+Floppy Disk Drive | 1
