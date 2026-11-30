@@ -68,3 +68,56 @@ So if most of us play daily, the boss dies Friday–Saturday.
 ### Bosses (`RAID_BOSSES`, rotating weekly)
 Lord Lagspike (Lag Breath charges), The Patch Note Lich (switching weakness), Mega Mimic (enrage),
 The Final Respawn (roots).
+
+## Phase 2 — 1v1 Arena (asynchronous duels)
+
+The **Arena** tab lists every player with their hero portrait, class, level, both arena ratings, rank, your
+head-to-head record and a **RIVAL** badge on the person you've fought most. Tap **Challenge**, pick a mode, and
+they get a red badge on their Arena tab. Challenges expire after 24 hours (wagers are refunded).
+
+**All tunable numbers are in `src/lib/arena/config.ts`** (+ the fitted `pvp-tuning.json`).
+
+### Mode A — Hero Battle
+- You fight the opponent's **ghost**: their real hero (gear, talents, ability loadout; captured pets stay home)
+  played by an AI that heals when low, braces with a defensive skill when your capstone is ready, and otherwise
+  uses its strongest abilities (`ghostChoice` in `src/lib/combat/pvp.ts`).
+- Then they fight *your* ghost — after accepting, and they can **Watch** the replay of your attack once they've
+  fought. Best of two; at 1–1 the faster win (fewer turns) takes it.
+- Both fights are recorded as seed + inputs on a server snapshot of both heroes and replayed by the server.
+- PvP scaling (`PVP`): damage ×0.6, HP ×3, healing ×0.7, crit chance capped at 35% and crit damage at 175%,
+  ±25% damage rolls, 30-round limit (then most HP % left wins), Mortal Wounds for warriors (−15% healing).
+- **Fair Fight** toggle: both heroes at the higher of the two levels with the same standard Rare gear — only
+  class, talents and abilities matter.
+
+**Class balance** — `pnpm pvp-sim [--level=20] [--n=600]` plays every class against every class with equal
+gear (random specs, each side moving first half the time). `pnpm pvp-sim --fit` re-fits the per-class damage
+multipliers in `pvp-tuning.json`. Current worst matchup per level (600 duels each):
+
+| Level | 5 | 8 | 12 | 20 | 30 | 45 |
+|---|---|---|---|---|---|---|
+| worst | 66/34 | 62/38 | 56/44 | 60/40 | 59/41 | 61/39 |
+
+Levels 12–30 sit inside 40–60%. Below level 10 heroes only have 1–2 abilities and a few matchups still lean
+(up to 66/34); Fair Fight pulls both heroes to the higher level, which is the recommended way for a new player
+to duel a veteran.
+
+### Mode B — Trivia Duel
+- Both players get the same 5 questions (never today's daily set, never a question either player saw in the
+  last 30 days), 20 seconds each, retries allowed until the timer runs out (like the daily quest).
+- Each round: a correct answer beats a wrong one; between two correct answers the rarer one wins (higher tier,
+  then fewer all-time picks); same rarity → faster wins. Best of 5; a tie goes to the faster total time.
+- After both finish you see a round-by-round comparison of both answers.
+
+### Ratings and rewards
+- Elo (K = 32, start 1000) per mode; ranks 🥉 Bronze < 950 ≤ 🥈 Silver < 1100 ≤ 🥇 Gold < 1250 ≤ 💎 Diamond;
+  👑 **Lasauge Champion** for #1 in each mode. Arena leaderboard on the Arena tab.
+- Each win: +20 Essence; the first win of the day also opens a small loot chest (an item rolled at Rare odds).
+- Optional **wager**: both stake the same Essence (up to 500); the winner takes the pot; draws, declines and
+  expiries refund it.
+- Head-to-head records ("Alex 7 – 4 Theo") and the Rival badge show on every profile page.
+
+### Tests
+- `tests/unit/arena.integration.test.ts` — full hero battle (Fair Fight, ghosts, replay verification, Elo,
+  wager pot, rivalries), decline/expiry refunds, trivia duel resolution.
+- `tests/e2e/raid-arena.spec.ts` — raid support skill + raid fight damage; two players play a Hero Battle and
+  a Trivia Duel in the browser and the head-to-head appears on the profile.

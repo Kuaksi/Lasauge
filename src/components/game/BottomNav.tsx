@@ -10,8 +10,9 @@ const TABS = [
   { href: "/quest", label: "Quest", icon: "📜" },
   { href: "/battle", label: "Battle", icon: "⚔" },
   { href: "/raid", label: "Raid", icon: "🐉" },
+  { href: "/arena", label: "Arena", icon: "🤺" },
   { href: "/bag", label: "Bag", icon: "🎒" },
-  { href: "/ranks", label: "Ranks", icon: "🏆" },
+  { href: "/ranks", label: "Ranks", icon: "🏆", pcOnly: true },
 ];
 
 export function BottomNav() {
@@ -25,7 +26,7 @@ export function BottomNav() {
         {TABS.map((t) => {
           const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/"));
           return (
-            <li key={t.href}>
+            <li key={t.href} className={cn("pcOnly" in t && "hidden lg:block")}>
               <Link
                 href={t.href}
                 aria-current={active ? "page" : undefined}
@@ -38,6 +39,9 @@ export function BottomNav() {
                 {t.label}
                 {t.href === "/hero" && hero.abilityPoints > 0 && (
                   <span className="absolute right-2 top-0.5 min-w-4 border-2 border-[#1d2224] bg-[#1f5fb8] px-0.5 text-[10px] leading-3 text-white" aria-label={`${hero.abilityPoints} ability points to spend`}>{hero.abilityPoints}</span>
+                )}
+                {t.href === "/arena" && hero.arenaPending > 0 && (
+                  <span className="absolute right-2 top-0.5 min-w-4 border-2 border-[#1d2224] bg-[#d6453c] px-0.5 text-[10px] leading-3 text-white" aria-label={`${hero.arenaPending} duels waiting for you`}>{hero.arenaPending}</span>
                 )}
                 {t.href === "/quest" && questAvailable && (
                   <span className="absolute right-3 top-1 h-3 w-3 animate-pulse border-2 border-[#1d2224] bg-[#ff4d5e]" aria-label="Daily quest available" />

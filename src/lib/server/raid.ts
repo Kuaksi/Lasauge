@@ -205,12 +205,16 @@ export async function startRaidFight(c: Character, now = new Date()) {
   const seed = randomInt(1, 2 ** 31 - 1);
   const fight = await db.$transaction(async (tx) => {
     await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`raidfight:${c.id}`}))`;
+    // resume an unfinished fight (page reloads / double mounts don't burn attempts or re-roll the seed)
+    const pending = await tx.raidFight.findFirst({ where: { raidId: raid.id, characterId: c.id, dayKey: today, status: "pending" }, orderBy: { createdAt: "desc" } });
+    if (pending) return pending;
     const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId: c.id, dayKey: today } });
     if (used >= RAID.fightsPerDay) throw new HttpError(400, `You've used your ${RAID.fightsPerDay} raid fights today. Come back after the reset!`);
     return tx.raidFight.create({ data: { raidId: raid.id, characterId: c.id, dayKey: today, seed, setup: { ...setup } } });
   });
-  const profile = raidProfile(await heroProfile(c), setup);
-  return { fightId: fight.id, seed, stage: raidStage(setup), profile, setup };
+  const used = fight.setup as unknown as RaidSetup;
+  const profile = raidProfile(await heroProfile(c), used);
+  return { fightId: fight.id, seed: fight.seed, stage: raidStage(used), profile, setup: used };
 }
 
 export async function finishRaidFight(c: Character, fightId: string, inputs: InputLog) {

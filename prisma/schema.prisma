@@ -440,3 +440,43 @@ model RaidLog {
 
   @@index([raidId, createdAt])
 }
+
+// ───────────── 1v1 arena ─────────────
+
+/// Elo rating per arena mode ("hero" | "trivia").
+model ArenaRating {
+  characterId String
+  mode        String
+  rating      Int    @default(1000)
+  wins        Int    @default(0)
+  losses      Int    @default(0)
+
+  @@id([characterId, mode])
+  @@index([mode, rating])
+}
+
+/// An asynchronous duel. Hero Battle: each side fights the other's ghost once (best of two, faster win breaks
+/// a 1–1). Trivia Duel: both answer the same 5 questions; the rarer correct answer wins each round.
+model Duel {
+  id           String    @id @default(cuid())
+  mode         String
+  challengerId String
+  opponentId   String
+  fair         Boolean   @default(false)
+  wager        Int       @default(0)
+  /// "open" (waiting for the opponent) | "done" | "declined" | "expired"
+  status       String    @default("open")
+  accepted     Boolean   @default(false)
+  /// per-mode state: fights / questions / answers (see src/lib/server/arena.ts)
+  data         Json      @default("{}")
+  winnerId     String?
+  ratingDelta  Int?
+  createdAt    DateTime  @default(now())
+  expiresAt    DateTime
+  finishedAt   DateTime?
+  seenByChallenger Boolean @default(false)
+  seenByOpponent   Boolean @default(false)
+
+  @@index([opponentId, status])
+  @@index([challengerId, status])
+}

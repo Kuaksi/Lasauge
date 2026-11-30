@@ -47,6 +47,21 @@ export default async function ProfilePage({ params }: { params: Promise<{ name: 
         )}
         {p.titles.length > 0 && <p className="mt-2 text-[13px]">🏅 Titles: {p.titles.join(", ")}</p>}
       </Panel>
+      <Panel title="Arena" className="mt-10">
+        <p className="text-[14px]">⚔ Hero Battle: <b className="font-pixel">{p.arena.hero?.rating ?? 1000}</b> ({p.arena.hero?.wins ?? 0}W–{p.arena.hero?.losses ?? 0}L) · 🧠 Trivia: <b className="font-pixel">{p.arena.trivia?.rating ?? 1000}</b> ({p.arena.trivia?.wins ?? 0}W–{p.arena.trivia?.losses ?? 0}L)</p>
+        {p.h2h.length > 0 ? (
+          <ul className="mt-2 space-y-0.5 text-[14px]">
+            {p.h2h.map((r) => (
+              <li key={r.id} className="flex justify-between border-b border-[#3a3448]">
+                <span>{p.name} {r.w} – {r.l} {r.name}</span>
+                {r.rival && <span className="rounded bg-[#d6453c] px-1 font-pixel text-[10px] text-white">RIVAL</span>}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-1 text-[13px] text-[#c9c3b6]">No duels yet.</p>
+        )}
+      </Panel>
       <Panel title="Gear" className="mt-10">
         <div className="space-y-3">{p.items.map((it) => <ItemCard key={it.id} item={it} cls={p.cls} />)}</div>
       </Panel>

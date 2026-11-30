@@ -64,6 +64,9 @@ export async function startBattle(character: Character, stageId: number) {
   const today = dayKeyFor();
   const seed = randomInt(1, 2 ** 31 - 1);
   const attempt = await db.$transaction(async (tx) => {
+    // resume an unfinished attempt at this stage (reloads / double mounts don't cost stamina or re-roll the seed)
+    const pending = await tx.battleAttempt.findFirst({ where: { characterId: character.id, stageId, result: "pending", createdAt: { gt: new Date(Date.now() - 25 * 60_000) } }, orderBy: { createdAt: "desc" } });
+    if (pending) return pending;
     const c = await tx.character.findUniqueOrThrow({ where: { id: character.id } });
     const st = staminaFor(c, today);
     if (st.remaining < 1) throw new HttpError(400, "Out of stamina for today. It refills at midnight Eastern — or score more trivia points for bonus attempts.");
@@ -75,7 +78,7 @@ export async function startBattle(character: Character, stageId: number) {
   });
   // Boss raids are solo, so friends can compare how far each of them gets on their own.
   const profile = await serverProfile(character);
-  return { attemptId: attempt.id, seed, stageId, profile, echoes: [] };
+  return { attemptId: attempt.id, seed: attempt.seed, stageId, profile, echoes: [] };
 }
 
 const MAX_INPUTS = 200;

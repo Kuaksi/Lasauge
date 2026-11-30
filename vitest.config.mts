@@ -6,5 +6,7 @@ export default defineConfig({
     environment: "node",
     include: ["src/**/*.test.ts", "scripts/**/*.test.ts", "tests/unit/**/*.test.ts"],
     setupFiles: ["tests/unit/setup.ts"],
+    // integration tests share one test database
+    fileParallelism: false,
   },
 });

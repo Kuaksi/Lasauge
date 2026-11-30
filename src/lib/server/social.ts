@@ -1,4 +1,5 @@
 import "server-only";
+import { rivalries } from "./arena";
 import { TOTAL_STAGES } from "@/lib/combat/stages";
 import { createDrop } from "./drops";
 import { parseAppearance } from "@/lib/character/appearance";
@@ -95,7 +96,10 @@ export async function publicProfile(name: string) {
       ORDER BY s."estimatedShare" ASC LIMIT 1`,
     db.run.count({ where: { characterId: c.id, finishedAt: { not: null } } }),
   ]);
+  const [h2h, ratings] = await Promise.all([rivalries(c.id), db.arenaRating.findMany({ where: { characterId: c.id } })]);
   return {
+    h2h,
+    arena: { hero: ratings.find((r) => r.mode === "hero") ?? null, trivia: ratings.find((r) => r.mode === "trivia") ?? null },
     name: c.name,
     cls,
     level: c.level,

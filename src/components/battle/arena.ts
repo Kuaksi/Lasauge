@@ -39,6 +39,8 @@ export interface ArenaOptions {
   echoes: (HeroLook & { name: string })[];
   reducedMotion: boolean;
   onBanner: (text: string, big?: boolean) => void;
+  /** PvP: draw this hero (facing left) where the boss usually stands */
+  opponentLook?: HeroLook;
 }
 
 export interface ArenaController {
@@ -55,7 +57,8 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
   const heroSheet = await composeHero({ ...opts.heroLook, view: "side" });
   const echoSheets = await Promise.all(opts.echoes.slice(0, 18).map((e) => composeHero({ ...e, view: "side" }).catch(() => null)));
   const bossDef = opts.stage.enemies[0].def;
-  const bossSize = MONSTER_SIZE(bossDef.sprite);
+  const opponentSheet = opts.opponentLook ? await composeHero({ ...opts.opponentLook, view: "side" }) : null;
+  const bossSize = opponentSheet ? 32 : MONSTER_SIZE(bossDef.sprite);
   const R = opts.reducedMotion;
   // hunters' wolf first, then captured pets (max 3 in total)
   const petSprites = [...(opts.profile.cls === "hunter" ? ["beast-wolf"] : []), ...opts.profile.pets.map((p) => p.sprite)].slice(0, 3);
@@ -84,7 +87,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       const bg = opts.stage.zone.bg;
       this.load.spritesheet("floor", `/sprites/arena/floor-${bg}.png`, { frameWidth: 32, frameHeight: 32 });
       this.load.spritesheet("props", `/sprites/arena/props-${bg}.png`, { frameWidth: 32, frameHeight: 48 });
-      this.load.spritesheet("boss", `/sprites/monsters/${bossDef.sprite}.png`, { frameWidth: bossSize, frameHeight: bossSize });
+      if (!opponentSheet) this.load.spritesheet("boss", `/sprites/monsters/${bossDef.sprite}.png`, { frameWidth: bossSize, frameHeight: bossSize });
       petSprites.forEach((sp, i) => this.load.spritesheet(`pet-${i}`, `/sprites/monsters/${sp}.png`, { frameWidth: MONSTER_SIZE(sp), frameHeight: MONSTER_SIZE(sp) }));
       this.load.image("glow", "/sprites/fx/glow.png");
       this.load.image("spark", "/sprites/fx/spark.png");
@@ -116,9 +119,15 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
         this.echoes.push(spr);
       });
 
-      const scale = displayScale(bossDef.sprite, opts.stage.isBoss);
+      if (opponentSheet) {
+        // boss frames 0/1 idle, 2 attack, 3 hurt → the opponent hero's poses
+        const tex = this.textures.addCanvas("boss", opponentSheet)!;
+        (["idle0", "idle1", "attack1", "hurt"] as PoseName[]).forEach((p, i) => tex.add(i, 0, POSE_INDEX[p] * FRAME, 0, FRAME, FRAME));
+      }
+      const scale = opponentSheet ? 2 : displayScale(bossDef.sprite, opts.stage.isBoss);
       this.bossShadow = this.add.ellipse(BOSS_POS.x, BOSS_POS.y + 2, bossSize * scale * 0.7, bossSize * scale * 0.16, 0x000000, 0.38).setDepth(BOSS_POS.y - 300);
       this.boss = this.add.sprite(BOSS_POS.x, BOSS_POS.y, "boss", 0).setOrigin(0.5, 0.95).setScale(scale).setDepth(BOSS_POS.y);
+      if (opponentSheet) this.boss.setFlipX(true);
       this.add.ellipse(HERO_POS.x, HERO_POS.y + 2, 46, 12, 0x000000, 0.35).setDepth(HERO_POS.y - 300);
       this.hero = this.add.sprite(HERO_POS.x, HERO_POS.y, "hero", 0).setOrigin(0.5, 0.95).setScale(2).setDepth(HERO_POS.y); // 32-px chibi hero drawn 2×
       this.pets = petSprites.map((sp, i) => {
