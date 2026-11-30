@@ -13,7 +13,10 @@ import { CLASS_IDS, type ClassId } from "../src/lib/character/classes";
 import { autoPlay } from "../src/lib/combat/engine";
 import { buildProfile } from "../src/lib/combat/profile";
 import { BOSS_FIRST_CLEAR_TIER, CURVE, REF, TOTAL_STAGES, stageSpec } from "../src/lib/combat/stages";
-import { TALENT_TREES, canSpend, type TalentRanks } from "../src/lib/combat/talents";
+import { TALENT_TREES, canSpend, learnedAbilities, type TalentRanks } from "../src/lib/combat/talents";
+import { ABILITIES } from "../src/lib/combat/abilities";
+import { PET_BY_ID, petPower } from "../src/lib/game/pets";
+import { addBlessing, blessingsFor, captureChance, rollBlessing } from "../src/lib/game/blessings";
 import { GEAR, PROGRESSION, SLOTS, STAMINA, TIERS, TRIVIA_SLOTS, TIER_BY_ID, rollDropTier, unlockedSlots, type Slot, type Tier } from "../src/lib/game/config";
 import { generateItem, powerScore, type GeneratedItem } from "../src/lib/gear/items";
 
@@ -81,24 +84,43 @@ function simulate(cls: ClassId, avgScore: number, days: number, seed: number) {
       equipped.set(it.slot, it);
     } else essence += GEAR.salvageValue[it.tier];
   };
-  const profile = () => buildProfile("Sim", cls, level, [...equipped.values()], talents);
+  const MAIN_SPEC: Record<ClassId, string> = { wizard: "fire", rogue: "assassin", warrior: "arms", shaman: "storm", hunter: "marksman" };
+  const captured = new Set<string>();
+  // loadout: the counter ability + the 3 strongest learned abilities (capstone > spec abilities > base)
+  const loadout = () => {
+    const learned = learnedAbilities(cls, talents).map((id) => ABILITIES[id]);
+    const rank = { capstone: 0, b: 1, a: 2, base: 3 } as const;
+    const counter = learned.find((a) => a.counter);
+    const rest = learned.filter((a) => a !== counter).sort((a, b) => rank[a.tier] - rank[b.tier]);
+    return [...(counter ? [counter] : []), ...rest].slice(0, 4).map((a) => a.id);
+  };
+  const party = () => [...captured].sort((a, b) => petPower(PET_BY_ID[b]).strike - petPower(PET_BY_ID[a]).strike).slice(0, cls === "hunter" ? 2 : 3);
+  let blessings: unknown = null;
+  let simDay = "";
+  const profile = () => buildProfile("Sim", cls, level, [...equipped.values()], talents, { party: party(), loadout: loadout(), blessings: blessingsFor(blessings, simDay) });
 
   for (let day = 1; day <= days; day++) {
     let points = 0;
+    simDay = `d${day}`;
     for (const slot of TRIVIA_SLOTS) {
       let r = rand();
       let tier: Tier | null = null;
       for (const [t, p] of dist) if ((r -= p) < 0) { tier = t; break; }
       if (!tier) { essence += 5; continue; }
       points += TIER_BY_ID[tier].points;
+      const bl = rollBlessing(tier, rand);
+      if (bl) blessings = addBlessing(blessings, simDay, bl);
       offer({ ...generateItem({ cls, slot, tier: rollDropTier(tier, rand), itemLevel: level, rand }), upgradeLevel: 0 });
     }
     gainXp(points);
-    // spend ability points greedily: lowest row first, branch with most damage first
+    // spend talent points: main spec toward its abilities, then notables, closest to the center first
+    const typeRank = { capstone: 0, ability: 1, notable: 2, minor: 3 } as const;
     for (let guard = 0; guard < 80; guard++) {
-      const node = TALENT_TREES[cls].filter((n) => !canSpend(cls, level, talents, n.id)).sort((a, b) => a.row - b.row || a.branch - b.branch)[0];
+      const node = TALENT_TREES[cls]
+        .filter((n) => !canSpend(cls, level, talents, n.id))
+        .sort((a, b) => Number(a.spec !== MAIN_SPEC[cls]) - Number(b.spec !== MAIN_SPEC[cls]) || a.r - b.r || typeRank[a.type] - typeRank[b.type])[0];
       if (!node) break;
-      talents[node.id] = (talents[node.id] ?? 0) + 1;
+      talents[node.id] = 1;
     }
     // upgrades: cheapest first
     for (let guard = 0; guard < 50; guard++) {
@@ -123,6 +145,7 @@ function simulate(cls: ClassId, avgScore: number, days: number, seed: number) {
           offer({ ...generateItem({ cls, slot: slots[Math.floor(rand() * slots.length)], tier: TIERS[Math.min(4, Math.floor(rand() * (1 + stage.zone.id)))], itemLevel: level, rand }), upgradeLevel: 0 });
         }
         highest = target;
+        if (rand() < captureChance(stage.id, stage.isBoss)) captured.add(stage.enemies[0].def.id);
       } else {
         halves -= 1;
         // farm the last cleared stage with what's left

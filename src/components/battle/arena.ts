@@ -7,6 +7,7 @@
 import type Phaser from "phaser";
 import type { BattleEvent, HeroProfile } from "@/lib/combat/engine";
 import type { StageSpec } from "@/lib/combat/stages";
+import { ABILITIES, specOf } from "@/lib/combat/abilities";
 import { composeHero, type HeroLook } from "@/lib/client/hero-compositor";
 import { play } from "@/lib/client/sfx";
 import { FRAME, POSE_INDEX, type PoseName } from "@/lib/sprites/hero-manifest";
@@ -56,7 +57,9 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
   const bossDef = opts.stage.enemies[0].def;
   const bossSize = MONSTER_SIZE(bossDef.sprite);
   const R = opts.reducedMotion;
-  const petSprite = opts.profile.pet?.sprite ?? (opts.profile.cls === "hunter" ? "beast-wolf" : null);
+  // hunters' wolf first, then captured pets (max 3 in total)
+  const petSprites = [...(opts.profile.cls === "hunter" ? ["beast-wolf"] : []), ...opts.profile.pets.map((p) => p.sprite)].slice(0, 3);
+  const PET_SPOTS = [{ dx: -46, dy: 14 }, { dx: -30, dy: -26 }, { dx: -78, dy: -8 }];
 
   let ready!: (s: ArenaScene) => void;
   const sceneReady = new Promise<ArenaScene>((r) => (ready = r));
@@ -65,7 +68,8 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
     hero!: Phaser.GameObjects.Sprite;
     boss!: Phaser.GameObjects.Sprite;
     bossShadow!: Phaser.GameObjects.Ellipse;
-    pet?: Phaser.GameObjects.Sprite;
+    pets: Phaser.GameObjects.Sprite[] = [];
+    nextPet = 0;
     shieldBubble?: Phaser.GameObjects.Ellipse;
     telegraph?: Phaser.GameObjects.Container;
     echoes: Phaser.GameObjects.Sprite[] = [];
@@ -81,7 +85,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.load.spritesheet("floor", `/sprites/arena/floor-${bg}.png`, { frameWidth: 32, frameHeight: 32 });
       this.load.spritesheet("props", `/sprites/arena/props-${bg}.png`, { frameWidth: 32, frameHeight: 48 });
       this.load.spritesheet("boss", `/sprites/monsters/${bossDef.sprite}.png`, { frameWidth: bossSize, frameHeight: bossSize });
-      if (petSprite) this.load.spritesheet("pet", `/sprites/monsters/${petSprite}.png`, { frameWidth: MONSTER_SIZE(petSprite), frameHeight: MONSTER_SIZE(petSprite) });
+      petSprites.forEach((sp, i) => this.load.spritesheet(`pet-${i}`, `/sprites/monsters/${sp}.png`, { frameWidth: MONSTER_SIZE(sp), frameHeight: MONSTER_SIZE(sp) }));
       this.load.image("glow", "/sprites/fx/glow.png");
       this.load.image("spark", "/sprites/fx/spark.png");
     }
@@ -117,7 +121,12 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.boss = this.add.sprite(BOSS_POS.x, BOSS_POS.y, "boss", 0).setOrigin(0.5, 0.95).setScale(scale).setDepth(BOSS_POS.y);
       this.add.ellipse(HERO_POS.x, HERO_POS.y + 2, 46, 12, 0x000000, 0.35).setDepth(HERO_POS.y - 300);
       this.hero = this.add.sprite(HERO_POS.x, HERO_POS.y, "hero", 0).setOrigin(0.5, 0.95).setScale(2).setDepth(HERO_POS.y); // 32-px chibi hero drawn 2×
-      if (petSprite) this.pet = this.add.sprite(HERO_POS.x - 42, HERO_POS.y + 14, "pet", 0).setOrigin(0.5, 0.95).setScale(44 / MONSTER_SIZE(petSprite)).setFlipX(true).setDepth(HERO_POS.y + 14);
+      this.pets = petSprites.map((sp, i) => {
+        const spot = PET_SPOTS[i];
+        const y = HERO_POS.y + spot.dy;
+        this.add.ellipse(HERO_POS.x + spot.dx, y + 2, 30, 8, 0x000000, 0.3).setDepth(y - 300);
+        return this.add.sprite(HERO_POS.x + spot.dx, y, `pet-${i}`, 0).setOrigin(0.5, 0.95).setScale(40 / MONSTER_SIZE(sp)).setFlipX(true).setDepth(y);
+      });
       this.cameras.main.flash(300, 255, 255, 255);
       ready(this);
     }
@@ -127,7 +136,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.hero.setFrame(POSE_INDEX[this.time.now < this.heroPoseUntil ? this.heroPose : idle]);
       const bf = this.boss.frame.name;
       if (bf === "0" || bf === "1") this.boss.setFrame(Math.floor(this.time.now / 420) % 2);
-      this.pet?.setFrame(Math.floor(this.time.now / 320) % 2);
+      this.pets.forEach((p, i) => p.setFrame(Math.floor((this.time.now + i * 140) / 320) % 2));
     }
 
     // ───────── effects ─────────
@@ -211,22 +220,24 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
             break;
           }
           const isSkill = ev.action.startsWith("s");
-          const i = isSkill ? Number(ev.action[1]) : -1;
-          const tint = [0xff7a1f, 0x8fd3ff, 0xb45cff, 0xffe066][i] ?? 0xffffff;
-          if (isSkill) {
-            this.magicCircle(this.hero.x, this.hero.y, tint, 30 + i * 6);
-            this.floatText(ht.x, ht.y - 18, ev.name, "#fff3c4", 13, 26);
-            play(cls === "wizard" || cls === "shaman" ? "spell" : "hit");
-            this.pose(cls === "wizard" || cls === "shaman" ? "cast1" : "attack1", 520);
-            if (i === 3) {
+          const ab = isSkill ? ABILITIES[opts.profile.abilities[Number(ev.action[1])]] : undefined;
+          if (ab) {
+            const color = specOf(cls, ab.spec)?.color ?? "#ffffff";
+            const tint = parseInt(color.slice(1), 16);
+            const big = ab.tier === "capstone";
+            const selfOnly = !ab.ops.some((o) => o.op === "hit" || o.op === "dot" || o.op === "stun" || o.op === "slow");
+            this.magicCircle(this.hero.x, this.hero.y, tint, big ? 48 : 34);
+            this.floatText(ht.x, ht.y - 18, `${ab.icon} ${ev.name}`, "#fff3c4", 13, 26);
+            play(ab.kind === "magic" ? "spell" : "hit");
+            this.pose(ab.kind === "magic" ? "cast1" : "attack1", 520);
+            if (big) {
               this.shake(0.012);
               this.cameras.main.flash(220, 255, 230, 160);
               opts.onBanner(ev.name);
             }
             await wait(this, 180);
-            const selfBuff = (cls === "warrior" && (i === 1 || i === 2)) || (cls === "rogue" && (i === 2 || i === 3)) || (cls === "hunter" && i === 2) || (cls === "shaman" && i === 1);
-            if (cls === "shaman" && i === 0) this.lightning(ht.x, ht.y, bt.x, bt.y);
-            else if (!selfBuff) await this.projectile(ht.x, ht.y, bt.x, bt.y, tint, i === 3 ? 2.5 : 1);
+            if (ab.spec === "storm" || ab.id === "chain-lightning") this.lightning(ht.x, ht.y, bt.x, bt.y);
+            else if (!selfOnly) await this.projectile(ht.x, ht.y, bt.x, bt.y, tint, big ? 2.5 : 1);
           } else {
             this.pose("attack1", 380);
             play("hit");
@@ -239,7 +250,10 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
             this.boss.setFrame(2);
             await this.lunge(this.boss, -22);
             this.time.delayedCall(220, () => this.boss.setFrame(0));
-          } else if (ev.source === "pet" && this.pet) await this.lunge(this.pet, 34);
+          } else if (ev.source === "pet" && this.pets.length) {
+            const p = this.pets[this.nextPet++ % this.pets.length];
+            await this.lunge(p, 34);
+          }
           break;
         case "dmg":
           if (ev.target === "hero") {

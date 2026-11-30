@@ -1,4 +1,6 @@
 import "server-only";
+import { dayKeyFor } from "@/lib/time/day";
+import { blessingsFor } from "@/lib/game/blessings";
 import { parseAppearance } from "@/lib/character/appearance";
 import { SLOT_META, type Slot } from "@/lib/game/config";
 import type { Character } from "@/generated/prisma/client";
@@ -33,7 +35,7 @@ export async function inventory(character: Character) {
   const cls = fromDbClass(character.class);
   const items = await db.item.findMany({ where: { characterId: character.id }, orderBy: [{ equipped: "desc" }, { createdAt: "desc" }] });
   const equipped = items.filter((i) => i.equipped);
-  const stats = buildProfile(character.name, cls, character.level, equipped, character.talents, character.activePetId, parseAppearance(character.appearance).race).stats;
+  const stats = buildProfile(character.name, cls, character.level, equipped, character.talents, { race: parseAppearance(character.appearance).race, party: character.party, loadout: character.loadout, blessings: blessingsFor(character.blessings, dayKeyFor()) }).stats;
   return {
     cls,
     level: character.level,

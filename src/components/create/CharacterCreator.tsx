@@ -16,6 +16,7 @@ import {
 } from "@/lib/character/appearance";
 import { CLASSES, CLASS_IDS, type ClassId } from "@/lib/character/classes";
 import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
+import { SPECS } from "@/lib/combat/abilities";
 import { NAME_MAX, suggestName, validateName } from "@/lib/character/names";
 import { play } from "@/lib/client/sfx";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
@@ -233,6 +234,12 @@ export function CharacterCreator() {
                   <span className="font-pixel text-[#8fd3ff]">Passive · {def.passive.name}</span> — {def.passive.desc}
                 </li>
               </ul>
+              <p className="mt-3 font-pixel text-[12px] text-[#c9c3b6]">5 specializations to grow into:</p>
+              <div className="mt-1 flex flex-wrap gap-1">
+                {SPECS[cls].map((sp) => (
+                  <span key={sp.id} title={sp.blurb} className="border-2 border-[#1d2224] px-1.5 py-0.5 font-pixel text-[11px] text-[#1d2224]" style={{ background: sp.color }}>{sp.icon} {sp.name}</span>
+                ))}
+              </div>
             </Panel>
           </div>
         )}
@@ -257,6 +264,7 @@ export function CharacterCreator() {
             </div>
             <p className="mt-2 text-[13px]">{RACES[look.race].blurb}</p>
             <p className="text-[13px] text-[#9fe0a0]">✦ {RACES[look.race].perk}</p>
+            <p className="mt-1 text-[11px] text-[#ffb3a8]">Choose carefully: your race can&apos;t be changed later.</p>
           </Panel>
           <Panel title="Appearance" className="mt-8">
             <div className="space-y-3">

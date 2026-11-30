@@ -10,7 +10,7 @@ import { createRng, type Rng } from "./rng";
 import type { EnemySpec, StageSpec } from "./stages";
 import type { CombatStats } from "./stats";
 import { damageReduction } from "./stats";
-import type { SkillMods } from "./talents";
+import { ABILITIES, type AbilityDef, type AbilityOp, type BuffId } from "./abilities";
 
 export const MAX_TURNS = 60;
 export const POTIONS_PER_FIGHT = 3;
@@ -22,64 +22,27 @@ export type Action = "attack" | "s0" | "s1" | "s2" | "s3" | "defend" | "potion";
 export const ACTIONS: Action[] = ["attack", "s0", "s1", "s2", "s3", "defend", "potion"];
 /** The hero's actions in order — that's the whole input log. */
 export type InputLog = Action[];
-export type DamageKind = "physical" | "magic";
+export type { DamageKind } from "./abilities";
+import type { DamageKind } from "./abilities";
 
 export interface HeroProfile {
   name: string;
   cls: ClassId;
   level: number;
   stats: CombatStats;
-  mods: SkillMods[];
-  ultimate: boolean;
+  /** abilities taken into battle (slots s0–s3), ids from ABILITIES */
+  abilities: string[];
+  /** extra damage per spec id from the talent tree */
+  specDmg: Record<string, number>;
   uniqueEffects: string[];
-  /** active companion pet (any class) */
-  pet?: { id: string; name: string; sprite: string; strike: number } | null;
+  /** companion pets brought to the fight (max 3) */
+  pets: { id: string; name: string; sprite: string; strike: number }[];
 }
 
-export interface SkillDef {
-  name: string;
-  /** cooldown in turns */
-  cd: number;
-  mana: number;
-  kind: DamageKind;
-  icon: string;
-  desc: string;
-  /** defensive skill that answers a charged boss attack */
-  counter?: "interrupt" | "dodge" | "reduce" | "taunt";
+/** Ability definitions for a profile's loadout (UI + engine). */
+export function loadoutDefs(profile: Pick<HeroProfile, "abilities">): AbilityDef[] {
+  return profile.abilities.map((id) => ABILITIES[id]).filter(Boolean);
 }
-
-export const SKILLS: Record<ClassId, [SkillDef, SkillDef, SkillDef, SkillDef]> = {
-  wizard: [
-    { name: "Fireball", cd: 2, mana: 18, kind: "magic", icon: "🔥", desc: "Heavy fire damage." },
-    { name: "Frost Nova", cd: 4, mana: 22, kind: "magic", icon: "❄", desc: "Damage + slow. Interrupts a charging boss.", counter: "interrupt" },
-    { name: "Arcane Barrage", cd: 3, mana: 20, kind: "magic", icon: "✨", desc: "Five quick arcane bolts." },
-    { name: "Meteor", cd: 7, mana: 40, kind: "magic", icon: "☄", desc: "Massive fire damage." },
-  ],
-  rogue: [
-    { name: "Backstab", cd: 2, mana: 12, kind: "physical", icon: "🗡", desc: "Big hit with +50% crit chance." },
-    { name: "Poison Blade", cd: 3, mana: 15, kind: "physical", icon: "🧪", desc: "Poison damage every turn for 4 turns." },
-    { name: "Smoke Bomb", cd: 4, mana: 15, kind: "physical", icon: "💨", desc: "Dodge most attacks for 2 turns.", counter: "dodge" },
-    { name: "Death Mark", cd: 7, mana: 35, kind: "physical", icon: "☠", desc: "All your hits crit for 2 turns." },
-  ],
-  warrior: [
-    { name: "Cleave", cd: 2, mana: 10, kind: "physical", icon: "🪓", desc: "A heavy cleaving strike." },
-    { name: "Shield Wall", cd: 4, mana: 12, kind: "physical", icon: "🛡", desc: "−60% damage taken for 2 turns.", counter: "reduce" },
-    { name: "Battle Cry", cd: 5, mana: 15, kind: "physical", icon: "📯", desc: "+40% damage for 3 turns." },
-    { name: "Bladestorm", cd: 7, mana: 30, kind: "physical", icon: "🌀", desc: "Spin for 4 hits." },
-  ],
-  shaman: [
-    { name: "Chain Lightning", cd: 2, mana: 18, kind: "magic", icon: "⚡", desc: "Lightning that strikes several times." },
-    { name: "Healing Totem", cd: 4, mana: 25, kind: "magic", icon: "🌿", desc: "Heal 10% HP each turn for 4 turns." },
-    { name: "Earthbind", cd: 4, mana: 15, kind: "magic", icon: "🪨", desc: "Damage + slow. Interrupts a charging boss.", counter: "interrupt" },
-    { name: "Thunderstorm", cd: 7, mana: 40, kind: "magic", icon: "⛈", desc: "Huge damage, heals you for 30% of it." },
-  ],
-  hunter: [
-    { name: "Aimed Shot", cd: 2, mana: 15, kind: "physical", icon: "🎯", desc: "A precise, powerful shot." },
-    { name: "Multi-Shot", cd: 3, mana: 18, kind: "physical", icon: "🏹", desc: "A volley of arrows." },
-    { name: "Call Pet", cd: 4, mana: 15, kind: "physical", icon: "🐺", desc: "Pet frenzy for 2 turns; it takes charged breath attacks.", counter: "taunt" },
-    { name: "Stampede", cd: 7, mana: 35, kind: "physical", icon: "🐾", desc: "Your pack tramples the boss." },
-  ],
-};
 
 export type BattleEvent =
   | { t: "turn"; who: "hero" | "boss"; turn: number; extra?: boolean }
@@ -133,7 +96,7 @@ export interface HeroState {
   potions: number;
   defending: boolean;
   stunned: boolean;
-  buffs: { shieldWall: number; smoke: number; battleCry: number; totem: number; deathMark: number; petFrenzy: number };
+  buffs: Record<BuffId, number>;
   spells: number;
   secondWindUsed: boolean;
   /** Mythic "Revive once" already used */
@@ -149,14 +112,12 @@ export class Battle {
   boss: BossState;
   weakness: DamageKind | null = null;
   result: "win" | "loss" | null = null;
-  readonly skills: SkillDef[];
-  private readonly hasPet: boolean;
+  readonly skills: AbilityDef[];
 
   constructor(readonly seed: number, readonly stage: StageSpec, readonly profile: HeroProfile) {
     this.rng = createRng(seed);
     const s = profile.stats;
-    this.skills = SKILLS[profile.cls];
-    this.hasPet = profile.cls === "hunter" || !!profile.pet;
+    this.skills = loadoutDefs(profile);
     this.hero = {
       hp: s.hp,
       maxHp: s.hp,
@@ -167,7 +128,7 @@ export class Battle {
       potions: POTIONS_PER_FIGHT + (profile.uniqueEffects.includes("+1 potion per fight") ? 1 : 0),
       defending: false,
       stunned: false,
-      buffs: { shieldWall: 0, smoke: 0, battleCry: 0, totem: 0, deathMark: 0, petFrenzy: 0 },
+      buffs: { guard: 0, dodge: 0, damageUp: 0, allCrit: 0, petFrenzy: 0, regen: 0 },
       spells: 0,
       secondWindUsed: false,
       reviveUsed: false,
@@ -199,11 +160,11 @@ export class Battle {
   }
 
   manaCost(i: number) {
-    return Math.round(this.skills[i].mana * (1 - this.profile.mods[i].manaPct));
+    return this.skills[i]?.mana ?? 0;
   }
 
   cooldownTurns(i: number) {
-    return Math.max(1, Math.round((this.skills[i].cd * (1 - this.profile.mods[i].cdPct)) / (1 + this.profile.stats.hastePct * 0.5)));
+    return Math.max(1, Math.round(this.skills[i].cd / (1 + this.profile.stats.hastePct * 0.5)));
   }
 
   canUse(a: Action): boolean {
@@ -211,7 +172,7 @@ export class Battle {
     if (a === "attack" || a === "defend") return true;
     if (a === "potion") return this.hero.potions > 0 && this.hero.hp < this.hero.maxHp;
     const i = Number(a[1]);
-    if (i === 3 && !this.profile.ultimate) return false;
+    if (!this.skills[i]) return false;
     return this.hero.cooldowns[i] === 0 && this.hero.mp >= this.manaCost(i);
   }
 
@@ -222,14 +183,14 @@ export class Battle {
     if (b.hp <= 0) return 0;
     const s = this.profile.stats;
     let dmg = s.attack * mult * (0.9 + this.rng() * 0.2);
-    let crit = !!opts.forceCrit || this.hero.buffs.deathMark > 0 || this.rng() < s.critChance + (opts.critBonus ?? 0);
+    let crit = !!opts.forceCrit || this.hero.buffs.allCrit > 0 || this.rng() < s.critChance + (opts.critBonus ?? 0);
     if (!opts.dot && !this.hero.firstHitDone) {
       this.hero.firstHitDone = true;
       if (this.has("Your first attack each fight always crits")) crit = true;
     }
     if (opts.dot) crit = false;
     if (crit) dmg *= s.critMult;
-    if (this.hero.buffs.battleCry > 0) dmg *= 1.4;
+    if (this.hero.buffs.damageUp > 0) dmg *= 1.4;
     if (this.profile.cls === "rogue" && (b.slowTurns > 0 || b.poisonTurns > 0)) dmg *= 1.2; // Opportunist
     if (this.weakness) dmg *= kind === this.weakness ? 1.5 : 0.6;
     if (!opts.ignoreArmor) dmg *= 1 - damageReduction(b.spec.armor, this.profile.level);
@@ -263,7 +224,7 @@ export class Battle {
     h.hp += real;
     if (real > 0) out.push({ t: "heal", target: "hero", amount: real });
     if (this.profile.cls === "shaman" && amount > 0) {
-      const sh = Math.round(amount * 0.3 * (1 + this.profile.mods[1].effectPct));
+      const sh = Math.round(amount * 0.3);
       h.shield = Math.min(h.maxHp * 0.5, h.shield + sh); // Ancestral Guard
       out.push({ t: "shield", amount: sh });
     }
@@ -272,12 +233,12 @@ export class Battle {
   private hurtHero(mult: number, out: BattleEvent[], source: string, charged = false) {
     const h = this.hero;
     const b = this.boss;
-    if (h.buffs.smoke > 0 && this.rng() < 0.8) return void out.push({ t: "dodge", target: "hero" });
+    if (h.buffs.dodge > 0 && this.rng() < 0.8) return void out.push({ t: "dodge", target: "hero" });
     let dmg = b.spec.attack * mult * (0.9 + this.rng() * 0.2) * (b.enraged ? 1.5 : 1) * (b.slowTurns > 0 ? 0.7 : 1);
     dmg *= 1 - damageReduction(this.profile.stats.armor, b.spec.level);
     if (h.defending) dmg *= charged ? DEFEND_VS_CHARGED : DEFEND_REDUCTION;
     if (charged && this.has("Take 30% less damage from charged attacks")) dmg *= 0.7;
-    if (h.buffs.shieldWall > 0) {
+    if (h.buffs.guard > 0) {
       dmg *= 0.4;
       if (this.has("Shield Wall reflects damage")) this.hit(0.5, "physical", "reflect", out);
     }
@@ -305,106 +266,115 @@ export class Battle {
 
   // ───────────── hero actions ─────────────
 
+  /** The ability's ops with Mythic/set effects applied. */
+  private opsFor(ab: AbilityDef): AbilityOp[] {
+    const ops = ab.ops.map((o) => ({ ...o })) as AbilityOp[];
+    const patchHit = (f: (o: Extract<AbilityOp, { op: "hit" }>) => void) => ops.forEach((o) => o.op === "hit" && f(o));
+    switch (ab.id) {
+      case "fireball":
+        if (this.has("Fireball chains to 1 extra target")) ops.push({ op: "hit", mult: 1.2 });
+        break;
+      case "frost-nova":
+        if (this.has("Frost Nova also deals heavy damage")) patchHit((o) => (o.mult = 2.5));
+        break;
+      case "arcane-barrage":
+        if (this.has("Arcane Barrage fires 2 extra bolts")) patchHit((o) => (o.times = (o.times ?? 1) + 2));
+        break;
+      case "backstab":
+        if (this.has("Backstab always crits")) patchHit((o) => (o.critBonus = 1));
+        break;
+      case "smoke-bomb":
+        if (this.has("Smoke Bomb lasts twice as long")) ops.forEach((o) => o.op === "buff" && (o.turns *= 2));
+        break;
+      case "cleave":
+        if (this.has("Cleave hits twice")) patchHit((o) => (o.times = (o.times ?? 1) * 2));
+        break;
+      case "battle-cry":
+        if (this.has("Battle Cry heals 15% HP")) ops.push({ op: "heal", pct: 0.15 });
+        break;
+      case "chain-lightning":
+        if (this.has("Chain Lightning jumps 2 extra times")) patchHit((o) => (o.times = (o.times ?? 1) + 2));
+        break;
+      case "earthbind":
+        if (this.has("Earthbind also stuns")) ops.unshift({ op: "stun", turns: 1 });
+        break;
+      case "aimed-shot":
+        if (this.has("Aimed Shot ignores armor")) patchHit((o) => (o.ignoreArmor = true));
+        break;
+      case "multi-shot":
+        if (this.has("Multi-Shot fires twice")) patchHit((o) => (o.times = (o.times ?? 1) * 2));
+        break;
+    }
+    if (this.has("Poison stacks twice as fast")) ops.forEach((o) => o.op === "dot" && (o.mult *= 2));
+    return ops;
+  }
+
   private cast(i: number, out: BattleEvent[]) {
     const h = this.hero;
     const b = this.boss;
-    const sk = this.skills[i];
-    const m = this.profile.mods[i];
+    const ab = this.skills[i];
     h.mp -= this.manaCost(i);
     h.cooldowns[i] = this.cooldownTurns(i) + 1; // +1 because the end of this round ticks once
-    out.push({ t: "action", action: `s${i}` as Action, name: sk.name });
-    const dmg = 1 + m.dmgPct;
-    const eff = 1 + m.effectPct;
+    out.push({ t: "action", action: `s${i}` as Action, name: ab.name });
+    const power = 1 + (this.profile.specDmg[ab.spec] ?? 0);
     let forceCrit = false;
     if (this.profile.cls === "wizard") {
       h.spells++;
       if (h.spells % 4 === 0) forceCrit = true; // Mana Surge
     }
-    const interrupt = () => {
-      if (b.charging && b.charging !== "slam") {
-        b.charging = null;
-        out.push({ t: "interrupt" });
-      }
-    };
-    switch (`${this.profile.cls}:${i}`) {
-      case "wizard:0":
-        this.hit(2.6 * dmg, "magic", sk.name, out, { forceCrit });
-        if (this.has("Fireball chains to 1 extra target")) this.hit(1.2 * dmg, "magic", sk.name, out);
-        break;
-      case "wizard:1":
-        this.hit((this.has("Frost Nova also deals heavy damage") ? 2.5 : 1.2) * dmg, "magic", sk.name, out, { forceCrit });
-        b.slowTurns = Math.round(2 * eff);
-        interrupt();
-        break;
-      case "wizard:2":
-        for (let k = 0; k < (this.has("Arcane Barrage fires 2 extra bolts") ? 7 : 5); k++) this.hit(0.62 * dmg * eff, "magic", sk.name, out, { forceCrit: forceCrit && k === 0 });
-        break;
-      case "wizard:3":
-        this.hit(6 * dmg, "magic", sk.name, out, { forceCrit });
-        break;
-      case "rogue:0":
-        this.hit(2.4 * dmg, "physical", sk.name, out, { critBonus: 0.5, forceCrit: this.has("Backstab always crits") });
-        break;
-      case "rogue:1":
-        b.poisonTurns = 4;
-        b.poisonDmg = 0.7 * dmg * eff * (this.has("Poison stacks twice as fast") ? 2 : 1);
-        this.hit(0.9 * dmg, "physical", sk.name, out);
-        break;
-      case "rogue:2":
-        h.buffs.smoke = Math.round(2 * eff) * (this.has("Smoke Bomb lasts twice as long") ? 2 : 1) + 1;
-        out.push({ t: "banner", text: "Vanished in smoke!" });
-        break;
-      case "rogue:3":
-        h.buffs.deathMark = Math.round(2 * eff) + 1;
-        break;
-      case "warrior:0":
-        for (let k = 0; k < (this.has("Cleave hits twice") ? 2 : 1); k++) this.hit(2.1 * dmg, "physical", sk.name, out);
-        break;
-      case "warrior:1":
-        h.buffs.shieldWall = Math.round(2 * eff) + 1;
-        break;
-      case "warrior:2":
-        h.buffs.battleCry = Math.round(3 * eff) + 1;
-        if (this.has("Battle Cry heals 15% HP")) this.heal(h.maxHp * 0.15, out);
-        break;
-      case "warrior:3":
-        for (let k = 0; k < 4; k++) this.hit(1.3 * dmg, "physical", sk.name, out);
-        break;
-      case "shaman:0": {
-        let mult = 1.8 * dmg;
-        for (let k = 0; k < 3 + (this.has("Chain Lightning jumps 2 extra times") ? 2 : 0); k++) {
-          this.hit(mult, "magic", sk.name, out);
-          mult *= 0.6;
+    let dealt = 0;
+    for (const o of this.opsFor(ab)) {
+      switch (o.op) {
+        case "hit": {
+          let mult = o.mult * power;
+          if (o.execute && b.hp < b.maxHp * 0.35) mult *= 2;
+          if (o.vsSlowed && b.slowTurns > 0) mult *= 2;
+          for (let k = 0; k < (o.times ?? 1); k++) {
+            dealt += this.hit(mult, ab.kind, ab.name, out, { critBonus: o.critBonus, ignoreArmor: o.ignoreArmor, forceCrit: forceCrit && k === 0 });
+            mult *= o.decay ?? 1;
+          }
+          break;
         }
-        break;
-      }
-      case "shaman:1":
-        h.buffs.totem = 5;
-        break;
-      case "shaman:2":
-        b.slowTurns = Math.round(2 * eff);
-        if (this.has("Earthbind also stuns")) {
-          b.stunTurns = 1;
-          out.push({ t: "stunned", target: "boss" });
+        case "dot":
+          // the strongest poison/burn wins; stacking refreshes the duration
+          b.poisonDmg = Math.max(b.poisonTurns > 0 ? b.poisonDmg : 0, o.mult * power);
+          b.poisonTurns = Math.max(b.poisonTurns, o.turns);
+          break;
+        case "slow":
+          b.slowTurns = Math.max(b.slowTurns, o.turns);
+          break;
+        case "stun":
+          if (b.hp > 0) {
+            b.stunTurns = Math.max(b.stunTurns, o.turns);
+            out.push({ t: "stunned", target: "boss" });
+          }
+          break;
+        case "interrupt":
+          if (b.charging && b.charging !== "slam") {
+            b.charging = null;
+            out.push({ t: "interrupt" });
+          }
+          break;
+        case "buff":
+          h.buffs[o.buff] = Math.max(h.buffs[o.buff], o.turns + 1);
+          if (o.buff === "dodge") out.push({ t: "banner", text: "Vanished!" });
+          break;
+        case "heal":
+          this.heal(h.maxHp * o.pct, out);
+          break;
+        case "lifesteal":
+          this.heal(dealt * o.pct, out);
+          break;
+        case "shield": {
+          const amount = Math.round(h.maxHp * o.pct);
+          h.shield = Math.min(h.maxHp, h.shield + amount);
+          out.push({ t: "shield", amount });
+          break;
         }
-        this.hit(0.8 * dmg, "magic", sk.name, out);
-        interrupt();
-        break;
-      case "shaman:3":
-        this.heal(this.hit(4.2 * dmg, "magic", sk.name, out) * 0.3 * eff, out);
-        break;
-      case "hunter:0":
-        this.hit(3 * dmg, "physical", sk.name, out, { ignoreArmor: this.has("Aimed Shot ignores armor") });
-        break;
-      case "hunter:1":
-        for (let k = 0; k < (this.has("Multi-Shot fires twice") ? 6 : 3); k++) this.hit(0.75 * dmg, "physical", sk.name, out);
-        break;
-      case "hunter:2":
-        h.buffs.petFrenzy = Math.round(2 * eff) + 1;
-        break;
-      case "hunter:3":
-        this.hit(5 * dmg, "physical", sk.name, out);
-        break;
+        case "mana":
+          h.mp = Math.min(h.maxMp, h.mp + h.maxMp * o.pct);
+          break;
+      }
     }
   }
 
@@ -428,14 +398,17 @@ export class Battle {
   }
 
   private petTurn(out: BattleEvent[]) {
-    if (!this.hasPet || this.boss.hp <= 0) return;
-    const hunter = this.profile.cls === "hunter";
-    const frenzy = hunter && this.hero.buffs.petFrenzy > 0;
-    // Hunters' class pet scales with Pack Bond; other classes' companions hit by pet rarity.
-    const base = hunter ? Math.max(0.45, this.profile.pet?.strike ?? 0) * (1 + this.profile.level * 0.02) : (this.profile.pet?.strike ?? 0);
+    if (this.boss.hp <= 0) return;
+    const frenzy = this.hero.buffs.petFrenzy > 0;
     const hits = (frenzy ? 2 : 1) * (this.has("Pet attacks twice") ? 2 : 1);
-    out.push({ t: "attack", source: "pet" });
-    for (let k = 0; k < hits; k++) this.hit(base * (frenzy ? 1 + this.profile.mods[2].effectPct : 1), "physical", "pet", out);
+    // Hunters always fight beside their class companion; captured monster pets join every class.
+    const strikes = this.profile.pets.map((p) => p.strike);
+    if (this.profile.cls === "hunter") strikes.unshift(0.45 * (1 + this.profile.level * 0.02));
+    for (const strike of strikes) {
+      if (this.boss.hp <= 0) return;
+      out.push({ t: "attack", source: "pet" });
+      for (let k = 0; k < hits; k++) this.hit(strike, "physical", "pet", out);
+    }
   }
 
   private bossTurn(out: BattleEvent[]) {
@@ -465,7 +438,7 @@ export class Battle {
       b.charging = null;
       out.push({ t: "unleash", kind });
       if (kind === "root") {
-        if (h.defending || h.buffs.smoke > 0) out.push({ t: "dodge", target: "hero" });
+        if (h.defending || h.buffs.dodge > 0) out.push({ t: "dodge", target: "hero" });
         else {
           h.stunned = true;
           out.push({ t: "stunned", target: "hero" });
@@ -492,7 +465,7 @@ export class Battle {
   private endRound(out: BattleEvent[]) {
     const h = this.hero;
     const b = this.boss;
-    if (h.buffs.totem > 0 && h.hp > 0) this.heal(h.maxHp * 0.1 * (this.has("Healing Totem heals twice as fast") ? 2 : 1) * (1 + this.profile.mods[1].effectPct), out);
+    if (h.buffs.regen > 0 && h.hp > 0) this.heal(h.maxHp * 0.1 * (this.has("Healing Totem heals twice as fast") ? 2 : 1), out);
     for (const k of Object.keys(h.buffs) as (keyof HeroState["buffs"])[]) if (h.buffs[k] > 0) h.buffs[k]--;
     h.cooldowns = h.cooldowns.map((c) => Math.max(0, c - 1));
     h.mp = Math.min(h.maxMp, h.mp + h.maxMp * 0.06 + 2);
@@ -552,19 +525,21 @@ export function replay(seed: number, stage: StageSpec, profile: HeroProfile, act
 
 /** A sensible player policy (balance sim + tests): answer charges, heal when low, use the strongest ready skill. */
 export function choose(b: Battle): Action {
-  const counter = b.skills.findIndex((s) => s.counter);
+  const slots = b.skills.map((s, i) => ({ s, a: `s${i}` as Action }));
   if (b.boss.charging) {
-    const c = b.skills[counter];
-    const works = c && (c.counter !== "interrupt" || b.boss.charging !== "slam") && (c.counter !== "taunt" || b.boss.charging === "breath");
-    if (works && b.canUse(`s${counter}` as Action)) return `s${counter}` as Action;
-    return "defend";
+    const charging = b.boss.charging;
+    const c = slots.find(({ s, a }) => s.counter && (s.counter !== "interrupt" || charging !== "slam") && (s.counter !== "taunt" || charging === "breath") && b.canUse(a));
+    return c ? c.a : "defend";
   }
-  if (b.hero.hp < b.hero.maxHp * 0.4 && b.canUse("potion")) return "potion";
-  for (const a of ["s3", "s0", "s2", "s1"] as Action[]) {
-    if (a === `s${counter}`) continue; // save the counter
-    if (b.canUse(a)) return a;
+  if (b.hero.hp < b.hero.maxHp * 0.4) {
+    const heal = slots.find(({ s, a }) => s.ops.some((o) => o.op === "heal" && o.pct >= 0.25) && b.canUse(a));
+    if (heal) return heal.a;
+    if (b.canUse("potion")) return "potion";
   }
-  return "attack";
+  // strongest ready ability first, keeping counters for charges
+  const value = (s: AbilityDef) => s.ops.reduce((v, o) => v + (o.op === "hit" ? o.mult * (o.times ?? 1) : o.op === "dot" ? o.mult * o.turns : o.op === "buff" && o.buff !== "guard" && o.buff !== "dodge" ? 1.5 : 0), 0) / Math.max(1, s.cd);
+  const ready = slots.filter(({ s, a }) => !s.counter && b.canUse(a)).sort((x, y) => value(y.s) - value(x.s));
+  return ready[0]?.a ?? "attack";
 }
 
 export function autoPlay(seed: number, stage: StageSpec, profile: HeroProfile): { result: "win" | "loss"; turns: number; inputs: InputLog } {

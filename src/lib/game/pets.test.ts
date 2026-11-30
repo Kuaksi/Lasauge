@@ -1,27 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { ANSWER_TIERS as TIERS } from "./config";
-import { EGG_CHANCE, PETS, PET_DROP, hatch, rollPet } from "./pets";
-
-let s = 99;
-const rand = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+import { ZONES } from "@/lib/combat/stages";
+import { PETS, petPower } from "./pets";
 
 describe("pets", () => {
-  it("has 12 pets with 2 per rarity and valid drop tables", () => {
-    expect(PETS).toHaveLength(12);
-    for (const t of TIERS) {
-      expect(PETS.filter((p) => p.rarity === t)).toHaveLength(2);
-      expect(Object.values(PET_DROP[t]).reduce((a, b) => a + b, 0)).toBe(100);
-    }
+  it("every campaign monster and boss can become a pet", () => {
+    expect(PETS).toHaveLength(ZONES.reduce((n, z) => n + z.monsters.length + 1, 0));
+    expect(new Set(PETS.map((p) => p.id)).size).toBe(PETS.length);
   });
-  it("common answers never find eggs; rarer answers find more", () => {
-    expect(EGG_CHANCE.common).toBe(0);
-    for (let i = 1; i < TIERS.length; i++) expect(EGG_CHANCE[TIERS[i]]).toBeGreaterThan(EGG_CHANCE[TIERS[i - 1]]);
-    for (let i = 0; i < 2000; i++) expect(rollPet("common", rand)).toBeNull();
-  });
-  it("keeps Mythic pets super rare", () => {
-    let mythic = 0;
-    for (let i = 0; i < 20000; i++) if (hatch("mythic", rand).rarity === "mythic") mythic++;
-    expect(mythic / 20000).toBeLessThan(0.08);
-    for (let i = 0; i < 3000; i++) expect(hatch("epic", rand).rarity).not.toBe("mythic");
+  it("later zones and bosses make stronger pets", () => {
+    expect(petPower({ zone: 2, boss: false }).strike).toBeGreaterThan(petPower({ zone: 1, boss: false }).strike);
+    expect(petPower({ zone: 1, boss: true }).strike).toBeGreaterThan(petPower({ zone: 1, boss: false }).strike);
   });
 });

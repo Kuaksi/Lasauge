@@ -140,7 +140,7 @@ export function stopMusic() {
 
 /** Recorded sound clips in /public/sounds (ogg + mp3 so every browser can play one). */
 const clipCache = new Map<string, HTMLAudioElement>();
-export function playClip(name: "epic-answer", volume = 0.5) {
+export function playClip(name: "epic-answer" | "ph-burger", volume = 0.5) {
   if (getPrefs().muted || typeof Audio === "undefined") return;
   try {
     let a = clipCache.get(name);

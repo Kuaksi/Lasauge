@@ -7,7 +7,8 @@ import { PetSprite } from "@/components/game/PetSprite";
 import { anchors as LEON } from "@/lib/sprites/leon-anchors";
 import { useGame } from "@/components/game/GameContext";
 import { Button, cn } from "@/components/ui";
-import { startMusic, stopMusic } from "@/lib/client/sfx";
+import { playClip, startMusic, stopMusic } from "@/lib/client/sfx";
+import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
 
 /** scene size in pixels and the x the view centres on (just right of the cathedral, so phones see the shop + quest board) */
 const SCENE = { w: 400, h: 96, focusX: 212 };
@@ -86,8 +87,21 @@ function useWalk() {
   return { x, facing, moving, walkTo };
 }
 
+/** the burger on the PH Burgers sign (scene px) — a secret */
+const SECRET_BURGER = { x: 239, y: 43, w: 11, h: 11 };
+
 export function HubScene() {
-  const { hero } = useGame();
+  const { hero, refresh } = useGame();
+  const [burger, setBurger] = useState<"new" | "had" | null>(null);
+  async function secretBurger() {
+    playClip("ph-burger", 0.6);
+    const res = await fetch("/api/secret/burger", { method: "POST" });
+    if (!res.ok) return;
+    const data = (await res.json()) as { item: { name: string } | null };
+    setBurger(data.item ? "new" : "had");
+    if (data.item) void refresh();
+    setTimeout(() => setBurger((b) => (b === "had" ? null : b)), 2500);
+  }
   const S = useSceneScale();
   const walk = useWalk();
   // phones see ~100 scene px: the camera follows the hero (PC shows the whole plaza)
@@ -145,6 +159,17 @@ export function HubScene() {
               <span className="bob absolute -top-9 left-1/2 -translate-x-1/2 rounded-md bg-k-yellow px-2 py-0.5 font-pixel text-[14px] text-ink shadow-[0_3px_0_#d9a400]">!</span>
             )}
           </Link>
+          {/* 🍔 shh */}
+          <button
+            type="button"
+            aria-label="PH Burgers sign"
+            onClick={(e) => { e.stopPropagation(); void secretBurger(); }}
+            className="absolute block cursor-default"
+            style={{ left: SECRET_BURGER.x * S, top: SECRET_BURGER.y * S, width: SECRET_BURGER.w * S, height: SECRET_BURGER.h * S }}
+          />
+          {burger === "had" && (
+            <span className="pop-in pointer-events-none absolute font-pixel text-[13px] text-white [text-shadow:2px_2px_0_#000]" style={{ left: SECRET_BURGER.x * S - 20, top: SECRET_BURGER.y * S - 24 }}>🍔 Still delicious.</span>
+          )}
           {/* hero (front view), feet on the plaza */}
           <div className={cn("absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * 3, top: LEON.heroFeet.y * S - 61 * 3 }}>
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
@@ -160,6 +185,7 @@ export function HubScene() {
         <span aria-hidden className="pointer-events-none absolute bottom-1.5 right-2 rounded bg-black/35 px-1.5 py-0.5 font-pixel text-[11px] text-white/85">
           {S === 3 ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}
         </span>
+        {burger === "new" && <LasaugeCelebration itemName="PH Burger Hat" />}
         {banner && (
           <div role="status" className="pop-in absolute inset-x-3 top-3 rounded-[10px] bg-k-green px-3 py-2 text-center text-[14px] font-bold text-white shadow-[0_4px_0_#4a9e2a]">
             {banner}

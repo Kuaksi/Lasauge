@@ -1,4 +1,5 @@
 "use client";
+import { BLESSING_INFO } from "@/lib/game/blessings";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
@@ -333,6 +334,11 @@ function Reveal({ result, cls, onNext, busy, nextLabel }: { result: AnswerResult
         </div>
       )}
       {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
+      {result.blessing && (
+        <p className="pop-in mt-3 rounded border-2 border-[#1d2224] bg-[#3a2f5a] px-2 py-1.5 text-center font-pixel text-[14px] text-[#ffe066]">
+          ✨ {BLESSING_INFO[result.blessing.kind].icon} {BLESSING_INFO[result.blessing.kind].name}: +{Math.round(result.blessing.pct * 100)}% {BLESSING_INFO[result.blessing.kind].what} until the daily reset!
+        </p>
+      )}
       {opened && result.pet && (
         <div className="pop-in mt-3 flex items-center gap-3 border-[3px] border-[#1d2224] bg-[#3a4447] p-2">
           <PetSprite sprite={result.pet.sprite} size={56} label={result.pet.name} />

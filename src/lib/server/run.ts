@@ -11,8 +11,8 @@ import { HttpError } from "./api";
 import { ensureDailySet, yesterdayOf } from "./daily";
 import { db } from "./db";
 import { applyXp, nextStreak, streakMilestone } from "./progression";
-import { grantPet, type PetDrop } from "./pets";
-import { hatch, rollPet } from "@/lib/game/pets";
+import type { PetDrop } from "./pets";
+import { addBlessing, rollBlessing, type Blessing } from "@/lib/game/blessings";
 
 type Tx = Parameters<Parameters<typeof db.$transaction>[0]>[0];
 
@@ -84,6 +84,8 @@ export interface AnswerResult {
   levelUp: { from: number; to: number } | null;
   runFinished: boolean;
   pet: PetDrop | null;
+  /** a blessing for the rest of the day, sometimes granted by correct answers */
+  blessing?: Blessing | null;
 }
 
 export type QuestState = {
@@ -255,7 +257,8 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
     let item: Item | null = null;
     let equipped: Item | null = null;
     let essenceGained = 0;
-    let petDrop: PetDrop | null = null;
+    const petDrop: PetDrop | null = null;
+    let blessing: Blessing | null = null;
 
     if (answer) {
       const [{ count }] = await tx.$queryRaw<{ count: number }[]>`
@@ -271,8 +274,9 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       const slots = unlockedSlots(fresh.level);
       item = await createDrop(tx, { characterId: fresh.id, cls, slot: slots[Math.floor(Math.random() * slots.length)], tier: rollDropTier(tier), itemLevel: fresh.level, source: "trivia" });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });
-      const egg = rollPet(tier);
-      if (egg) petDrop = await grantPet(tx, fresh.id, egg, "daily");
+      // rarer answers have a better chance at a stronger blessing for the rest of the day
+      blessing = rollBlessing(tier);
+      if (blessing) await tx.character.update({ where: { id: fresh.id }, data: { blessings: JSON.parse(JSON.stringify(addBlessing(fresh.blessings, dayKey, blessing))) } });
       if (elapsed < TRIVIA.suspiciousFastMs && rawText.length >= TRIVIA.suspiciousMinLength) {
         await tx.suspiciousEvent.create({ data: { characterId: fresh.id, kind: "fast_correct", detail: { dayKey, questionId: question.id, elapsed, rawText } } });
       }
@@ -331,6 +335,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       levelUp: xp.levelsGained > 0 ? { from: fresh.level, to: xp.level } : null,
       runFinished: isLast,
       pet: petDrop,
+      blessing,
     } satisfies AnswerResult;
   });
   return result;
@@ -360,7 +365,6 @@ async function finishRun(tx: Tx, runId: string, characterId: string, now: Date) 
       titles: milestone?.title && !c.titles.includes(milestone.title) ? { push: milestone.title } : undefined,
     },
   });
-  if (milestone) await grantPet(tx, characterId, hatch(streak >= 28 ? "legendary" : streak >= 14 ? "epic" : "rare"), "streak");
 }
 
 /** Another player's answer to the same question (shown once you've finished your own quest). */

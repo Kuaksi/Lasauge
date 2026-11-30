@@ -33,3 +33,14 @@ Target (avg 200): ~10 stages by day 14, ~20 by day 28. Got 12.2 and 19.4.
 Reading it: at avg 200 a player clears ~1 zone every 2 weeks; at 300 they're roughly a zone ahead by day 60;
 at 100 they're about a zone behind. Bosses are a short wall (a few days of gearing), not a hard stop.
 Re-run `pnpm sim --fit` after changing gear budgets, XP or skills, then `pnpm sim` to check.
+
+## Talent trees, pets and blessings (Dec 2026)
+
+- Each class has a radial talent tree: 5 specializations × 16 nodes (80 nodes), 1 point per level from level 1.
+  Spec abilities come at 2 and 5 points into a wedge; the capstone needs 8 points and level 10.
+  Abilities are data in `src/lib/combat/abilities.ts`; heroes equip 4.
+- Pets: each win has a `captureChance(stage)` chance to capture the monster (≈55% stage 1 → 6% stage 50, bosses half).
+  Pet power by zone in `src/lib/game/pets.ts`; max 3 per fight (hunters 2 + wolf).
+- Blessings: correct daily answers may grant a day-long +% damage / HP / rewards (`src/lib/game/blessings.ts`).
+- `RAMP_PER_STAGE` (stages.ts) makes each stage ~1.2% tougher than the fitted curve, so the late game gets harder.
+- Sim after this change (avg 200 pts/day): ~11.8 stages by day 14, ~21 by day 28.

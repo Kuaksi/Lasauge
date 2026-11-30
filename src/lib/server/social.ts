@@ -85,7 +85,7 @@ export async function publicProfile(name: string) {
   const c = await db.character.findUnique({ where: { nameKey: name.trim().toLowerCase() }, include: { items: { where: { equipped: true } } } });
   if (!c) return null;
   const cls = fromDbClass(c.class);
-  const profile = buildProfile(c.name, cls, c.level, c.items, c.talents, c.activePetId, parseAppearance(c.appearance).race);
+  const profile = buildProfile(c.name, cls, c.level, c.items, c.talents, { race: parseAppearance(c.appearance).race, party: c.party, loadout: c.loadout });
   const [best, rarest, runs] = await Promise.all([
     db.run.findFirst({ where: { characterId: c.id, finishedAt: { not: null } }, orderBy: { finalScore: "desc" }, select: { finalScore: true, dayKey: true } }),
     db.$queryRaw<{ canonical: string; share: number; dayKey: string; prompt: string }[]>`

@@ -2,20 +2,31 @@ import type { ClassId } from "@/lib/character/classes";
 import { sumStats, type ItemLike } from "@/lib/gear/items";
 import type { HeroProfile } from "./engine";
 import { deriveStats } from "./stats";
-import { skillMods, talentBonuses } from "./talents";
-import { PET_BY_ID, PET_POWER } from "@/lib/game/pets";
+import { resolveLoadout, specBonuses, talentBonuses } from "./talents";
+import { MAX_PETS, PET_BY_ID, petPower } from "@/lib/game/pets";
+import { blessingPct, type Blessing } from "@/lib/game/blessings";
 import { activeSetBonuses } from "@/lib/gear/sets";
 import { DEFAULT_RACE, RACES, type RaceId } from "@/lib/character/races";
 
-/** Build the combat profile from class, level, equipped items and talents (same on client and server). */
-export function buildProfile(name: string, cls: ClassId, level: number, equipped: (ItemLike & { uniqueEffect?: string | null })[], talents: unknown, petId?: string | null, race: RaceId = DEFAULT_RACE): HeroProfile {
-  const petDef = petId ? PET_BY_ID[petId] : undefined;
-  const petPower = petDef ? PET_POWER[petDef.rarity] : null;
+export interface ProfileExtras {
+  race?: RaceId;
+  /** pet ids brought to the fight (captured monsters) */
+  party?: unknown;
+  /** saved ability loadout */
+  loadout?: unknown;
+  /** today's blessings from daily answers */
+  blessings?: Blessing[];
+}
+
+/** Build the combat profile from class, level, equipped items, talents, pets and loadout (same on client and server). */
+export function buildProfile(name: string, cls: ClassId, level: number, equipped: (ItemLike & { uniqueEffect?: string | null })[], talents: unknown, extras: ProfileExtras = {}): HeroProfile {
+  const race = extras.race ?? DEFAULT_RACE;
+  const party = partyPets(cls, extras.party);
   const bonus = talentBonuses(cls, talents);
-  if (petPower) {
-    bonus.hpPct = (bonus.hpPct ?? 0) + petPower.hpPct;
-    bonus.crit = (bonus.crit ?? 0) + petPower.crit;
-  }
+  for (const p of party) bonus.hpPct = (bonus.hpPct ?? 0) + petPower(p).hpPct;
+  const blessings = extras.blessings ?? [];
+  bonus.attackPct = (bonus.attackPct ?? 0) + blessingPct(blessings, "might");
+  bonus.hpPct = (bonus.hpPct ?? 0) + blessingPct(blessings, "vigor");
   const setEffects: string[] = [];
   const b = bonus as typeof bonus & { armorPct?: number; critMult?: number; mpPct?: number };
   // racial bonus
@@ -39,15 +50,20 @@ export function buildProfile(name: string, cls: ClassId, level: number, equipped
       if (sb.effect) setEffects.push(sb.effect);
     }
   const stats = deriveStats(cls, level, sumStats(equipped), b);
-  const { mods, ultimate } = skillMods(cls, talents);
   return {
     name,
     cls,
     level,
     stats,
-    mods,
-    ultimate,
+    abilities: resolveLoadout(cls, talents, extras.loadout),
+    specDmg: specBonuses(cls, talents),
     uniqueEffects: [...equipped.map((i) => i.uniqueEffect).filter((x): x is string => !!x), ...setEffects],
-    pet: petDef && petPower ? { id: petDef.id, name: petDef.name, sprite: petDef.sprite, strike: petPower.strike } : null,
+    pets: party.map((p) => ({ id: p.id, name: p.name, sprite: p.sprite, strike: petPower(p).strike })),
   };
+}
+
+/** Valid pets from a saved party (unknown ids dropped; hunters bring one fewer, their wolf takes a spot). */
+export function partyPets(cls: ClassId, raw: unknown) {
+  const ids = Array.isArray(raw) ? [...new Set(raw.filter((x): x is string => typeof x === "string"))] : [];
+  return ids.map((id) => PET_BY_ID[id]).filter(Boolean).slice(0, MAX_PETS - (cls === "hunter" ? 1 : 0));
 }

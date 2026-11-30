@@ -11,14 +11,14 @@ import { LASAUGE_ITEMS, uniquesFor } from "@/lib/gear/uniques";
  */
 export async function createDrop(
   tx: Prisma.TransactionClient,
-  opts: { characterId: string; cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; source: string },
+  opts: { characterId: string; cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; source: string; lasaugeId?: string },
 ) {
   let tier = opts.tier;
   let unique;
   let slot = opts.slot;
   if (tier === "lasauge") {
     // one of the 5 cosmetic LASAUGE! items (anyone can get any of them), whatever slot the question was for
-    unique = LASAUGE_ITEMS[Math.floor(Math.random() * LASAUGE_ITEMS.length)];
+    unique = LASAUGE_ITEMS.find((u) => u.id === opts.lasaugeId) ?? LASAUGE_ITEMS[Math.floor(Math.random() * LASAUGE_ITEMS.length)];
     slot = unique.slot;
   }
   if (tier === "mythic") {

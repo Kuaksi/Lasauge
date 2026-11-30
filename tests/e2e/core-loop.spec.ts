@@ -25,7 +25,7 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
   // 7 questions (a day's set created before the switch to 7 may have fewer — stop at the results)
   for (let i = 0; i < 7; i++) {
     const input = page.getByLabel("Your answer");
-    const drops = page.getByText("Your Drops");
+    const drops = page.getByRole("heading", { name: /^Results/ });
     await expect(input.or(drops)).toBeVisible({ timeout: 15_000 });
     if (await drops.isVisible().catch(() => false)) break;
     await input.fill(i % 2 ? "France" : "zzzz not an answer");
@@ -39,7 +39,7 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
     if (await page.getByRole("dialog").isVisible().catch(() => false)) await page.getByRole("button", { name: "Equip" }).click();
     await next.click();
   }
-  await expect(page.getByText("Your Drops")).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^Results/ })).toBeVisible();
   await expect(page.getByText(/LASAUGE —/)).toBeVisible();
 
   // bag: equip whatever is there

@@ -11,7 +11,8 @@ import type { Character, Item } from "@/generated/prisma/client";
 import { Prisma } from "@/generated/prisma/client";
 import { db } from "./db";
 import { parseTalents, pointsSpent, pointsTotal } from "@/lib/combat/talents";
-import { PET_BY_ID } from "@/lib/game/pets";
+import { partyPets } from "@/lib/combat/profile";
+import { blessingsFor } from "@/lib/game/blessings";
 import { HttpError } from "./api";
 
 export async function isNameTaken(name: string): Promise<boolean> {
@@ -88,8 +89,12 @@ export async function heroSummary(character: Character) {
     highestStage: character.highestStage,
     gear: equippedTiers(items),
     activeTitle: character.activeTitle,
-    pet: character.activePetId && PET_BY_ID[character.activePetId] ? { id: character.activePetId, name: PET_BY_ID[character.activePetId].name, sprite: PET_BY_ID[character.activePetId].sprite } : null,
+    pet: (() => {
+      const first = partyPets(fromDbClass(character.class), character.party)[0];
+      return first ? { id: first.id, name: first.name, sprite: first.sprite } : null;
+    })(),
     abilityPoints: pointsTotal(character.level) - pointsSpent(parseTalents(character.talents)),
+    blessings: blessingsFor(character.blessings, today),
     dayKey: today,
     msUntilReset: msUntilReset(),
     quest: { started: !!run, finished: !!run?.finishedAt, score: run?.totalScore ?? 0 },

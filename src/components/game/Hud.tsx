@@ -1,4 +1,5 @@
 "use client";
+import { BLESSING_INFO } from "@/lib/game/blessings";
 import Link from "next/link";
 import { CLASSES } from "@/lib/character/classes";
 import { StatBar } from "@/components/ui";
@@ -31,6 +32,11 @@ export function Hud() {
         <span title="Gold">🪙 {hero.gold}</span>
         <span title="Essence" className="text-essence">💠 {hero.essence}</span>
         <span title="Daily streak">🔥 {hero.streak}</span>
+        {hero.blessings.map((b) => (
+          <span key={b.kind} title={`${BLESSING_INFO[b.kind].name}: +${Math.round(b.pct * 100)}% ${BLESSING_INFO[b.kind].what} today`} className="text-[#ffe066]">
+            {BLESSING_INFO[b.kind].icon}+{Math.round(b.pct * 100)}%
+          </span>
+        ))}
         <span title="Battle stamina" className="text-[#8fc3ff]">⚡ {hero.stamina.remaining}/{hero.stamina.max}</span>
         <span className="text-[#c9c3b6]" title="New quests in">
           ⏳ <Countdown msUntil={hero.msUntilReset} fetchedAt={fetchedAt} onDone={() => setTimeout(refresh, 1500)} />

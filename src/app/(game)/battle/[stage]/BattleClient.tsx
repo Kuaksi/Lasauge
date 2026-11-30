@@ -5,11 +5,13 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createArena, type ArenaController } from "@/components/battle/arena";
 import { ItemCard } from "@/components/game/ItemCard";
 import { PaperDoll } from "@/components/game/PaperDoll";
+import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { Button, cn } from "@/components/ui";
 import type { Appearance } from "@/lib/character/appearance";
 import type { ClassId } from "@/lib/character/classes";
-import { Battle, POTIONS_PER_FIGHT, SKILLS, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
+import { Battle, POTIONS_PER_FIGHT, loadoutDefs, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
+import { BUFFS, type AbilityDef, type BuffId } from "@/lib/combat/abilities";
 import { stageSpec } from "@/lib/combat/stages";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { play, startMusic, stopMusic } from "@/lib/client/sfx";
@@ -30,6 +32,7 @@ interface FinishResponse {
   drops: ItemView[];
   levelUp: { from: number; to: number } | null;
   firstClear: boolean;
+  pet: { id: string; name: string; sprite: string } | null;
 }
 interface Snapshot {
   turn: number;
@@ -38,7 +41,6 @@ interface Snapshot {
   boss: { name: string; hp: number; maxHp: number; charging: string | null; enraged: boolean };
 }
 
-const BUFF_ICONS: Record<string, string> = { shieldWall: "🛡", smoke: "💨", battleCry: "📯", totem: "🌿", deathMark: "☠", petFrenzy: "🐺" };
 const KEYS: Record<string, Action> = { KeyA: "attack", Digit1: "s0", Digit2: "s1", Digit3: "s2", Digit4: "s3", KeyD: "defend", KeyQ: "potion" };
 
 function snapshot(b: Battle): Snapshot {
@@ -65,9 +67,8 @@ export function BattleClient({ stageId }: { stageId: number }) {
   const [error, setError] = useState<string | null>(null);
   const [banner, setBanner] = useState<{ text: string; big: boolean; id: number } | null>(null);
   const [end, setEnd] = useState<FinishResponse | "verifying" | null>(null);
-  const [ultimate, setUltimate] = useState(false);
+  const [skills, setSkills] = useState<AbilityDef[]>([]);
   const stage = stageSpec(stageId);
-  const skills = SKILLS[hero.cls];
 
   useEffect(() => {
     let destroyed = false;
@@ -78,7 +79,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
       void refresh();
       if (destroyed || !mount.current) return;
       attemptId.current = data.attemptId;
-      setUltimate(data.profile.ultimate);
+      setSkills(loadoutDefs(data.profile));
       battle.current = new Battle(data.seed, stage, data.profile);
       startMusic("battle");
       arena.current = await createArena(mount.current, {
@@ -171,7 +172,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
             <Meter label="HP" value={snap?.hp ?? 0} max={snap?.maxHp ?? 1} color="#e0403f" />
             <Meter label="MP" value={snap?.mp ?? 0} max={snap?.maxMp ?? 1} color="#3f7bff" />
             <div className="flex gap-0.5 text-[13px] [text-shadow:1px_1px_0_#000]" aria-label="Active buffs">
-              {snap?.buffs.map((b) => <span key={b} title={b}>{BUFF_ICONS[b]}</span>)}
+              {snap?.buffs.map((b) => <span key={b} title={`${BUFFS[b as BuffId].name}: ${BUFFS[b as BuffId].desc}`}>{BUFFS[b as BuffId].icon}</span>)}
             </div>
           </div>
         </div>
@@ -217,9 +218,10 @@ export function BattleClient({ stageId }: { stageId: number }) {
             {!snap ? "Entering the arena…" : charging ? `⚠ ${snap.boss.name} is charging! Defend or counter!` : busy ? "…" : "Your turn — choose an action"}
           </p>
           <div className="grid grid-cols-4 gap-1.5">
-            {skills.map((sk, i) => {
+            {[0, 1, 2, 3].map((i) => {
+              const sk = skills[i];
               const a = `s${i}` as Action;
-              if (i === 3 && !ultimate) return <div key={sk.name} className="flex items-center justify-center rounded border-2 border-dashed border-[#1d2224] text-center font-pixel text-[9px] leading-tight text-[#8a6a4a]">🔒 Learn in<br />Ability Tree</div>;
+              if (!sk) return <div key={i} className="flex items-center justify-center rounded border-2 border-dashed border-[#1d2224] text-center font-pixel text-[9px] leading-tight text-[#8a6a4a]">Empty slot<br />· Talents ·</div>;
               const cd = snap?.cooldowns[i] ?? 0;
               const ok = !busy && !!snap?.canUse[a];
               const counter = !!sk.counter && !!charging;
@@ -269,6 +271,12 @@ export function BattleClient({ stageId }: { stageId: number }) {
                       {end.firstClear && <p className="text-[13px] text-[#7be38a]">First clear!</p>}
                       <p className="font-pixel text-[15px]">+{end.rewards.xp} XP · +{end.rewards.essence} 💠 · +{end.rewards.gold} 🪙</p>
                       {end.levelUp && <p className="font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {end.levelUp.to}</p>}
+                      {end.pet && (
+                        <div className="pop-in flex items-center justify-center gap-2 rounded border-2 border-[#1d2224] bg-[#2a3f2a] p-2">
+                          <PetSprite sprite={end.pet.sprite} size={48} />
+                          <p className="text-left font-pixel text-[13px] text-[#9fe0a0]">🐾 {end.pet.name} joined you as a pet!<br /><span className="text-[11px] text-[#c9c3b6]">Choose your pets on the Hero page.</span></p>
+                        </div>
+                      )}
                       {end.drops.map((d) => <ItemCard key={d.id} item={d} cls={hero.cls} className="pop-in text-left" />)}
                       {end.drops.filter((d) => d.tier === "lasauge").map((d) => <LasaugeCelebration key={`c-${d.id}`} itemName={d.name} />)}
                     </>

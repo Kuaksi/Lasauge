@@ -111,6 +111,8 @@ export const CURVE = {
 };
 /** New-player easing: the first bosses are softer so day 1 always ends with a win (stage 1, 2, 3). */
 export const EARLY_EASE = [0.7, 0.82, 0.92];
+/** Difficulty ramp on top of the fitted curve: every stage is a bit tougher than the last (×1.6 by stage 50). */
+export const RAMP_PER_STAGE = 0.012;
 export const REF: { atk: number; hp: number; level: number }[] = (curveData as { ref: { atk: number; hp: number; level: number }[] }).ref;
 
 export interface EnemySpec {
@@ -142,7 +144,7 @@ export function stageSpec(id: number): StageSpec {
   const isBoss = index === STAGES_PER_ZONE;
   const ref = REF[id - 1] ?? { atk: 20 * id, hp: 150 * id, level: id };
   const level = Math.max(1, Math.round(ref.level));
-  const ease = EARLY_EASE[id - 1] ?? 1;
+  const ease = (EARLY_EASE[id - 1] ?? 1) * (1 + RAMP_PER_STAGE * Math.max(0, id - 4));
   const hp = ref.atk * CURVE.hpK * ease;
   const atk = ref.hp * CURVE.atkK * ease;
   const armor = 10 + level * CURVE.armorPerLevel;

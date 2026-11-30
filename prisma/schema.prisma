@@ -117,6 +117,12 @@ model Character {
   /// ability tree: { nodeId: rank }. Points available = level - 1 - spent.
   talents          Json      @default("{}")
   activePetId      String?
+  /// captured monster pets brought to fights (max 3)
+  party            Json      @default("[]")
+  /// equipped battle abilities (null = automatic)
+  loadout          Json?
+  /// today's blessings from daily answers: { day, list: [{ kind, pct }] }
+  blessings        Json?
   activeTitle      String?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt

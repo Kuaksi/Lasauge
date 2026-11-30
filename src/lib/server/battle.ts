@@ -1,4 +1,5 @@
 import "server-only";
+import { blessingPct, blessingsFor, captureChance } from "@/lib/game/blessings";
 import { parseAppearance } from "@/lib/character/appearance";
 import { RACES } from "@/lib/character/races";
 import { createDrop } from "./drops";
@@ -13,6 +14,7 @@ import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { staminaFor } from "./character";
 import { db } from "./db";
+import { capturePet } from "./pets";
 import { applyXp } from "./progression";
 import { itemView } from "./run";
 
@@ -22,7 +24,7 @@ const DROP_CHANCE = 0.25;
 
 async function serverProfile(character: Character) {
   const equipped = await db.item.findMany({ where: { characterId: character.id, equipped: true } });
-  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents, character.activePetId, parseAppearance(character.appearance).race);
+  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents, { race: parseAppearance(character.appearance).race, party: character.party, loadout: character.loadout, blessings: blessingsFor(character.blessings, dayKeyFor()) });
 }
 
 export async function battleMap(character: Character) {
@@ -100,7 +102,7 @@ export async function finishBattle(character: Character, attemptId: string, inpu
     if (sim.result === "loss") {
       // a loss only costs half an attempt: refund one half
       if (c.staminaDay === today && c.staminaSpentHalves > 0) await tx.character.update({ where: { id: c.id }, data: { staminaSpentHalves: { decrement: 1 } } });
-      return { result: "loss" as const, verified: true, turns: sim.turns, rewards: null, drops: [], levelUp: null, firstClear: false };
+      return { result: "loss" as const, verified: true, turns: sim.turns, rewards: null, drops: [], levelUp: null, firstClear: false, pet: null };
     }
 
     const firstClear = !(await tx.stageProgress.findUnique({ where: { characterId_stageId: { characterId: c.id, stageId: stage.id } } }));
@@ -110,7 +112,8 @@ export async function finishBattle(character: Character, attemptId: string, inpu
       update: {},
     });
     if (!firstClear) await tx.stageProgress.updateMany({ where: { characterId: c.id, stageId: stage.id, bestTicks: { gt: sim.turns } }, data: { bestTicks: sim.turns, clearedAt: new Date() } });
-    const mult = firstClear ? 1 : 0.5;
+    const fortune = 1 + blessingPct(blessingsFor(c.blessings, today), "fortune");
+    const mult = (firstClear ? 1 : 0.5) * fortune;
     const rewards = { xp: Math.round(stage.rewards.xp * mult), essence: Math.round(stage.rewards.essence * mult), gold: Math.round(stage.rewards.gold * mult * (1 + (RACES[parseAppearance(c.appearance).race].bonus.goldPct ?? 0))) };
     const xp = applyXp(c.level, c.xp, rewards.xp);
     await tx.character.update({
@@ -136,6 +139,8 @@ export async function finishBattle(character: Character, attemptId: string, inpu
       const tier = rollDropTier(ZONE_DROP_BASE[zoneIdx]);
       drops.push(await createDrop(tx, { characterId: c.id, cls, slot, tier: TIERS.includes(tier) ? tier : "common", itemLevel: xp.level, source: "battle" }));
     }
+    // chance for the defeated monster to join as a pet — rarer the further into the campaign
+    const pet = Math.random() < captureChance(stage.id, stage.isBoss) ? await capturePet(tx, c, stage.enemies[0].def.id) : null;
     return {
       result: "win" as const,
       verified: true,
@@ -144,6 +149,7 @@ export async function finishBattle(character: Character, attemptId: string, inpu
       drops: drops.map((d) => itemView(d, cls)),
       levelUp: xp.levelsGained ? { from: c.level, to: xp.level } : null,
       firstClear,
+      pet,
     };
   });
 }
