@@ -1,7 +1,7 @@
 ## sport-0001 | easy | Name a sport in the Summer Olympics
 notes: Sports and disciplines on the Paris 2024 program.
 Swimming | C
-Athletics | Track and field | C
+Athletics | Track and field; Running | C
 Gymnastics | C
 Basketball | C
 Football | Soccer | C
@@ -22,8 +22,8 @@ Table tennis | Ping pong | R
 Badminton | R
 Weightlifting | R
 Sailing | R
-Equestrian | Show jumping; Dressage | R
-Shooting | R
+Equestrian | Show jumping; Dressage; Jumping; Horse riding | R
+Shooting | Shooting sport | R
 Skateboarding | R
 Taekwondo | E
 Triathlon | E
@@ -31,6 +31,20 @@ Handball | E
 Canoeing | Kayaking; Canoe | E
 Field hockey | Hockey | E
 Surfing | E
+BMX | BMX racing; BMX freestyle | R
+Mountain biking | Mountain bike | R
+Rhythmic gymnastics | R
+Trampoline | Trampolining | R
+3x3 basketball | 3x3 | E
+Marathon swimming | Open water swimming | E
+Canoe slalom | E
+Canoe sprint | E
+Track cycling | E
+Road cycling | E
+Eventing | E
+Artistic gymnastics | E
+Greco-Roman wrestling | E
+Freestyle wrestling | E
 Rugby sevens | Rugby | L
 Sport climbing | Climbing | L
 Breaking | Breakdancing | L
@@ -38,148 +52,186 @@ Modern pentathlon | Pentathlon | M
 Artistic swimming | Synchronized swimming | M
 
 ## sport-0002 | easy | Name an NBA basketball team, past or present
-Los Angeles Lakers | Lakers; LA Lakers | C
-Boston Celtics | Celtics | C
-Chicago Bulls | Bulls | C
-Golden State Warriors | Warriors | C
-Miami Heat | Heat | C
-New York Knicks | Knicks | C
-San Antonio Spurs | Spurs | C
-Brooklyn Nets | Nets; New Jersey Nets | U
-Dallas Mavericks | Mavericks; Mavs | U
-Houston Rockets | Rockets | U
-Philadelphia 76ers | 76ers; Sixers | U
-Cleveland Cavaliers | Cavaliers; Cavs | U
-Los Angeles Clippers | Clippers; LA Clippers | U
-Phoenix Suns | Suns | U
-Toronto Raptors | Raptors | U
-Oklahoma City Thunder | Thunder; OKC | R
-Denver Nuggets | Nuggets | R
-Milwaukee Bucks | Bucks | R
-Detroit Pistons | Pistons | R
-Orlando Magic | Magic | R
-Portland Trail Blazers | Trail Blazers; Blazers | R
-Utah Jazz | Jazz | R
-Indiana Pacers | Pacers | R
-Atlanta Hawks | Hawks | E
-Minnesota Timberwolves | Timberwolves; Wolves | E
-Sacramento Kings | Kings | E
-New Orleans Pelicans | Pelicans | E
-Memphis Grizzlies | Grizzlies; Vancouver Grizzlies | E
-Washington Wizards | Wizards; Washington Bullets | E
-Charlotte Hornets | Hornets; Charlotte Bobcats | L
-Seattle SuperSonics | SuperSonics; Sonics | L
+Los Angeles Lakers | Lakers; LA Lakers; Minneapolis Lakers; Los Angeles | C
+Boston Celtics | Celtics; Boston | C
+Chicago Bulls | Bulls; Chicago | C
+Golden State Warriors | Warriors; Golden State; Philadelphia Warriors; San Francisco Warriors; Dubs | C
+Miami Heat | Heat; Miami | C
+New York Knicks | Knicks; New York; Knickerbockers | C
+San Antonio Spurs | Spurs; San Antonio; Dallas Chaparrals | C
+Brooklyn Nets | Nets; New Jersey Nets; Brooklyn; New York Nets | U
+Dallas Mavericks | Mavericks; Mavs; Dallas | U
+Houston Rockets | Rockets; Houston; San Diego Rockets | U
+Philadelphia 76ers | 76ers; Sixers; Philadelphia; Philly; Syracuse Nationals | U
+Cleveland Cavaliers | Cavaliers; Cavs; Cleveland | U
+Los Angeles Clippers | Clippers; LA Clippers; San Diego Clippers | U
+Phoenix Suns | Suns; Phoenix | U
+Toronto Raptors | Raptors; Toronto | U
+Oklahoma City Thunder | Thunder; OKC; Oklahoma City | R
+Denver Nuggets | Nuggets; Denver; Denver Rockets | R
+Milwaukee Bucks | Bucks; Milwaukee | R
+Detroit Pistons | Pistons; Detroit; Fort Wayne Pistons | R
+Orlando Magic | Magic; Orlando | R
+Portland Trail Blazers | Trail Blazers; Blazers; Portland | R
+Utah Jazz | Jazz; Utah; New Orleans Jazz | R
+Indiana Pacers | Pacers; Indiana | R
+Atlanta Hawks | Hawks; Atlanta; St. Louis Hawks; Milwaukee Hawks; Tri-Cities Blackhawks | E
+Minnesota Timberwolves | Timberwolves; Wolves; Minnesota; T-Wolves | E
+Sacramento Kings | Kings; Sacramento; Kansas City Kings; Cincinnati Royals; Rochester Royals | E
+New Orleans Pelicans | Pelicans; New Orleans; New Orleans Hornets | E
+Memphis Grizzlies | Grizzlies; Vancouver Grizzlies; Memphis | E
+Washington Wizards | Wizards; Washington Bullets; Washington; Baltimore Bullets; Capital Bullets; Chicago Zephyrs; Chicago Packers | E
+Anderson Packers | E
+Chicago Stags | E
+Indianapolis Olympians | E
+Sheboygan Red Skins | E
+Waterloo Hawks | E
+Washington Capitols | E
+St. Louis Bombers | E
+Providence Steamrollers | E
+Cleveland Rebels | E
+Detroit Falcons | E
+Pittsburgh Ironmen | E
+Toronto Huskies | E
+Indianapolis Jets | E
+Charlotte Hornets | Hornets; Charlotte Bobcats; Charlotte | L
+Seattle SuperSonics | SuperSonics; Sonics; Seattle | L
 Buffalo Braves | M
 
 ## sport-0003 | easy | Name an NFL football team, past or present
-Dallas Cowboys | Cowboys | C
-New England Patriots | Patriots; Pats | C
-Green Bay Packers | Packers | C
-Kansas City Chiefs | Chiefs | C
-Pittsburgh Steelers | Steelers | C
-San Francisco 49ers | 49ers; Niners | C
-New York Giants | Giants | C
-Philadelphia Eagles | Eagles | C
-Chicago Bears | Bears | U
-Denver Broncos | Broncos | U
-Miami Dolphins | Dolphins | U
+Dallas Cowboys | Cowboys; Dallas; America's Team | C
+New England Patriots | Patriots; Pats; New England; Boston Patriots | C
+Green Bay Packers | Packers; Green Bay | C
+Kansas City Chiefs | Chiefs; Kansas City | C
+Pittsburgh Steelers | Steelers; Pittsburgh | C
+San Francisco 49ers | 49ers; Niners; San Francisco; Forty Niners | C
+New York Giants | Giants; G-Men; Big Blue | C
+Philadelphia Eagles | Eagles; Philadelphia; Philly | C
+Chicago Bears | Bears; Chicago; Decatur Staleys; Chicago Staleys | U
+Denver Broncos | Broncos; Denver | U
+Miami Dolphins | Dolphins; Miami; Fins | U
 New York Jets | Jets | U
-Seattle Seahawks | Seahawks | U
-Las Vegas Raiders | Raiders; Oakland Raiders; Los Angeles Raiders | U
-Buffalo Bills | Bills | U
-Baltimore Ravens | Ravens | U
-Detroit Lions | Lions | U
-Minnesota Vikings | Vikings | R
-New Orleans Saints | Saints | R
-Los Angeles Rams | Rams; St. Louis Rams | R
-Cleveland Browns | Browns | R
-Washington Commanders | Commanders; Washington Redskins; Redskins | R
-Atlanta Falcons | Falcons | R
-Indianapolis Colts | Colts; Baltimore Colts | R
-Tampa Bay Buccaneers | Buccaneers; Bucs | R
-Cincinnati Bengals | Bengals | E
-Carolina Panthers | Panthers | E
-Los Angeles Chargers | Chargers; San Diego Chargers | E
-Arizona Cardinals | Cardinals | E
-Houston Texans | Texans | E
-Tennessee Titans | Titans | L
-Jacksonville Jaguars | Jaguars; Jags | L
-Houston Oilers | Oilers | M
+Seattle Seahawks | Seahawks; Seattle | U
+Las Vegas Raiders | Raiders; Oakland Raiders; Los Angeles Raiders; Las Vegas | U
+Buffalo Bills | Bills; Buffalo | U
+Baltimore Ravens | Ravens; Baltimore | U
+Detroit Lions | Lions; Detroit; Portsmouth Spartans | U
+Minnesota Vikings | Vikings; Minnesota | R
+New Orleans Saints | Saints; New Orleans | R
+Los Angeles Rams | Rams; St. Louis Rams; Cleveland Rams | R
+Cleveland Browns | Browns; Cleveland | R
+Washington Commanders | Commanders; Washington Redskins; Redskins; Washington; Washington Football Team; Boston Redskins | R
+Atlanta Falcons | Falcons; Atlanta | R
+Indianapolis Colts | Colts; Baltimore Colts; Indianapolis | R
+Tampa Bay Buccaneers | Buccaneers; Bucs; Tampa Bay; Tampa | R
+Cincinnati Bengals | Bengals; Cincinnati | E
+Carolina Panthers | Panthers; Carolina | E
+Los Angeles Chargers | Chargers; San Diego Chargers; Bolts | E
+Arizona Cardinals | Cardinals; Arizona; St. Louis Cardinals; Phoenix Cardinals; Chicago Cardinals | E
+Houston Texans | Texans; Houston | E
+Frankford Yellow Jackets | E
+Canton Bulldogs | E
+Duluth Eskimos | E
+Pottsville Maroons | E
+Providence Steam Roller | E
+Boston Yanks | E
+Brooklyn Dodgers football | E
+Staten Island Stapletons | E
+Akron Pros | E
+Rock Island Independents | E
+Tennessee Titans | Titans; Tennessee | L
+Jacksonville Jaguars | Jaguars; Jags; Jacksonville | L
+Houston Oilers | Oilers; Tennessee Oilers | M
 
 ## sport-0004 | easy | Name an MLB baseball team, past or present
-New York Yankees | Yankees | C
-Boston Red Sox | Red Sox | C
-Los Angeles Dodgers | Dodgers; Brooklyn Dodgers | C
+New York Yankees | Yankees; Bronx Bombers; New York Highlanders; Highlanders | C
+Boston Red Sox | Red Sox; Boston; Boston Americans | C
+Los Angeles Dodgers | Dodgers; Brooklyn Dodgers; Brooklyn Robins | C
 Chicago Cubs | Cubs | C
-St. Louis Cardinals | Cardinals | C
-San Francisco Giants | Giants; New York Giants | C
+St. Louis Cardinals | Cardinals; St. Louis; Cards | C
+San Francisco Giants | Giants; New York Giants; San Francisco | C
 New York Mets | Mets | C
-Atlanta Braves | Braves | U
+Atlanta Braves | Braves; Atlanta; Boston Braves; Milwaukee Braves | U
 Chicago White Sox | White Sox | U
-Houston Astros | Astros | U
-Philadelphia Phillies | Phillies | U
-Detroit Tigers | Tigers | U
-Texas Rangers | Rangers | U
-Seattle Mariners | Mariners | U
-Toronto Blue Jays | Blue Jays | U
-Los Angeles Angels | Angels; Anaheim Angels | U
-Cleveland Guardians | Guardians; Cleveland Indians | R
-Baltimore Orioles | Orioles | R
-Athletics | Oakland Athletics; A's; Oakland A's | R
-San Diego Padres | Padres | R
-Cincinnati Reds | Reds | R
-Pittsburgh Pirates | Pirates | R
-Minnesota Twins | Twins | R
-Milwaukee Brewers | Brewers | R
-Kansas City Royals | Royals | E
-Colorado Rockies | Rockies | E
-Arizona Diamondbacks | Diamondbacks; D-backs | E
-Tampa Bay Rays | Rays; Tampa Bay Devil Rays | E
-Miami Marlins | Marlins; Florida Marlins | E
-Washington Nationals | Nationals; Nats | E
-Montreal Expos | Expos | L
+Houston Astros | Astros; Houston; Houston Colt .45s; Colt 45s | U
+Philadelphia Phillies | Phillies; Philadelphia; Phils | U
+Detroit Tigers | Tigers; Detroit | U
+Texas Rangers | Rangers; Texas | U
+Seattle Mariners | Mariners; Seattle | U
+Toronto Blue Jays | Blue Jays; Toronto; Jays | U
+Los Angeles Angels | Angels; Anaheim Angels; California Angels; Halos; Los Angeles Angels of Anaheim | U
+Cleveland Guardians | Guardians; Cleveland Indians; Cleveland; Tribe | R
+Baltimore Orioles | Orioles; Baltimore; O's | R
+Athletics | Oakland Athletics; A's; Oakland A's; Philadelphia Athletics; Kansas City Athletics; Oakland; Las Vegas Athletics | R
+San Diego Padres | Padres; San Diego; Friars | R
+Cincinnati Reds | Reds; Cincinnati | R
+Pittsburgh Pirates | Pirates; Pittsburgh; Bucs | R
+Minnesota Twins | Twins; Minnesota | R
+Milwaukee Brewers | Brewers; Milwaukee | R
+Kansas City Royals | Royals; Kansas City | E
+Colorado Rockies | Rockies; Colorado | E
+Arizona Diamondbacks | Diamondbacks; D-backs; Arizona | E
+Tampa Bay Rays | Rays; Tampa Bay Devil Rays; Tampa Bay | E
+Miami Marlins | Marlins; Florida Marlins; Miami | E
+Washington Nationals | Nationals; Nats; Washington | E
+Cleveland Spiders | E
+Louisville Colonels | E
+Montreal Expos | Expos; Montreal | L
 Washington Senators | Senators | L
 Seattle Pilots | M
 St. Louis Browns | M
 
 ## sport-0005 | easy | Name an NHL hockey team, past or present
 notes: Current teams as of the 2025-26 season, plus former teams.
-Toronto Maple Leafs | Maple Leafs; Leafs | C
-Montreal Canadiens | Canadiens; Habs | C
-Boston Bruins | Bruins | C
-Detroit Red Wings | Red Wings | C
-New York Rangers | C
-Chicago Blackhawks | Blackhawks | C
-Pittsburgh Penguins | Penguins; Pens | C
-Edmonton Oilers | Oilers | C
-Philadelphia Flyers | Flyers | U
-Washington Capitals | Capitals; Caps | U
-Colorado Avalanche | Avalanche; Avs | U
-Tampa Bay Lightning | Lightning; Bolts | U
-Vancouver Canucks | Canucks | U
-Calgary Flames | Flames | U
-Los Angeles Kings | LA Kings | U
-Vegas Golden Knights | Golden Knights | U
-New Jersey Devils | Devils | U
+Toronto Maple Leafs | Maple Leafs; Leafs; Toronto; Toronto St. Patricks; Toronto Arenas | C
+Montreal Canadiens | Canadiens; Habs; Montreal | C
+Boston Bruins | Bruins; Boston | C
+Detroit Red Wings | Red Wings; Detroit; Detroit Cougars; Detroit Falcons | C
+New York Rangers | Rangers; Blueshirts | C
+Chicago Blackhawks | Blackhawks; Chicago | C
+Pittsburgh Penguins | Penguins; Pens; Pittsburgh | C
+Edmonton Oilers | Oilers; Edmonton | C
+Philadelphia Flyers | Flyers; Philadelphia | U
+Washington Capitals | Capitals; Caps; Washington | U
+Colorado Avalanche | Avalanche; Avs; Colorado | U
+Tampa Bay Lightning | Lightning; Bolts; Tampa Bay | U
+Vancouver Canucks | Canucks; Vancouver | U
+Calgary Flames | Flames; Calgary | U
+Los Angeles Kings | LA Kings; Kings; Los Angeles | U
+Vegas Golden Knights | Golden Knights; Vegas | U
+New Jersey Devils | Devils; New Jersey | U
 New York Islanders | Islanders | U
-Buffalo Sabres | Sabres | R
-Ottawa Senators | Senators; Sens | R
-Winnipeg Jets | R
-Florida Panthers | Panthers | R
-Dallas Stars | Stars | R
-San Jose Sharks | Sharks | R
-Anaheim Ducks | Ducks; Mighty Ducks of Anaheim | R
-St. Louis Blues | Blues | R
-Minnesota Wild | Wild | E
-Carolina Hurricanes | Hurricanes; Canes | E
-Nashville Predators | Predators; Preds | E
-Seattle Kraken | Kraken | E
-Columbus Blue Jackets | Blue Jackets | E
-Utah Mammoth | Mammoth; Utah Hockey Club | L
-Hartford Whalers | Whalers | L
-Quebec Nordiques | Nordiques | L
+Buffalo Sabres | Sabres; Buffalo | R
+Ottawa Senators | Senators; Sens; Ottawa | R
+Winnipeg Jets | Winnipeg; Jets | R
+Florida Panthers | Panthers; Florida | R
+Dallas Stars | Stars; Dallas | R
+San Jose Sharks | Sharks; San Jose | R
+Anaheim Ducks | Ducks; Mighty Ducks of Anaheim; Anaheim | R
+St. Louis Blues | Blues; St. Louis | R
+Minnesota Wild | Wild; Minnesota | E
+Carolina Hurricanes | Hurricanes; Canes; Carolina | E
+Nashville Predators | Predators; Preds; Nashville | E
+Seattle Kraken | Kraken; Seattle | E
+Columbus Blue Jackets | Blue Jackets; Columbus | E
+Arizona Coyotes | Phoenix Coyotes; Coyotes | E
+Atlanta Flames | E
+Kansas City Scouts | E
+Colorado Rockies | E
+Cleveland Barons | E
+California Golden Seals | Oakland Seals; Golden Seals | E
+Montreal Maroons | E
+Montreal Wanderers | E
+Hamilton Tigers | E
+Quebec Bulldogs | E
+Pittsburgh Pirates | E
+Philadelphia Quakers | E
+New York Americans | Brooklyn Americans | E
+Utah Mammoth | Mammoth; Utah Hockey Club; Utah | L
+Hartford Whalers | Whalers; Hartford | L
+Quebec Nordiques | Nordiques; Quebec | L
 Minnesota North Stars | North Stars | M
-Atlanta Thrashers | Thrashers | M
+Atlanta Thrashers | Thrashers; Atlanta | M
 
 ## sport-0006 | easy | Name a sport played with a ball
 Football | Soccer | C
@@ -213,6 +265,54 @@ Petanque | Boules | E
 Gaelic football | E
 Australian rules football | Aussie rules; AFL | E
 Hurling | E
+Rugby union | R
+Rugby league | R
+Beach volleyball | R
+Futsal | R
+Rounders | R
+Mini golf | Miniature golf; Putt-putt | R
+Padel | R
+Flag football | R
+Lawn bowls | Bowls | R
+Beach soccer | E
+Wiffle ball | E
+Stickball | E
+Gaelic handball | E
+Pesapallo | E
+Lapta | E
+Bandy | E
+Floorball | E
+Shinty | E
+Camogie | E
+Skittles | E
+Basque pelota | Pelota | E
+Real tennis | E
+Fives | E
+Footvolley | E
+Footgolf | E
+Teqball | E
+Canoe polo | E
+Bicycle polo | E
+Horseball | E
+Cycle ball | E
+Canadian football | E
+Touch rugby | Touch football | E
+Four square | E
+Tetherball | E
+Roundnet | Spikeball | E
+Calcio storico | E
+Chinlone | E
+Throwball | E
+Kin-Ball | E
+Underwater rugby | E
+Rugby sevens | E
+Stoolball | E
+Paddle tennis | E
+Carom billiards | E
+Wheelchair basketball | E
+Wheelchair rugby | E
+Sitting volleyball | E
+Arena football | E
 Sepak takraw | L
 Korfball | L
 Jai alai | L
@@ -221,15 +321,15 @@ Tchoukball | M
 
 ## sport-0007 | easy | Name a club that has played in the English Premier League
 notes: Any club that has played at least one Premier League season, as of 2025-26.
-Manchester United | Man United; Man Utd | C
-Liverpool | C
-Arsenal | C
+Manchester United | Man United; Man Utd; Red Devils | C
+Liverpool | LFC | C
+Arsenal | Gunners | C
 Chelsea | C
 Manchester City | Man City | C
-Tottenham Hotspur | Tottenham; Spurs | C
-Newcastle United | Newcastle | U
+Tottenham Hotspur | Tottenham; Spurs; Hotspur | C
+Newcastle United | Newcastle; Toon; Magpies | U
 Everton | U
-West Ham United | West Ham | U
+West Ham United | West Ham; Hammers | U
 Aston Villa | Villa | U
 Leicester City | Leicester | U
 Leeds United | Leeds | U
@@ -237,17 +337,36 @@ Southampton | U
 Crystal Palace | Palace | R
 Brighton & Hove Albion | Brighton | R
 Fulham | R
-Wolverhampton Wanderers | Wolves | R
-Nottingham Forest | Forest | R
+Wolverhampton Wanderers | Wolves; Wolverhampton | R
+Nottingham Forest | Forest; Nottm Forest | R
 Sunderland | R
 Brentford | R
 Bournemouth | AFC Bournemouth | R
 Blackburn Rovers | Blackburn | E
 Burnley | E
-West Bromwich Albion | West Brom | E
+West Bromwich Albion | West Brom; Baggies | E
 Middlesbrough | Boro | E
 Norwich City | Norwich | E
 Stoke City | Stoke | E
+Bolton Wanderers | Bolton | R
+Portsmouth | Pompey | R
+Watford | R
+Ipswich Town | Ipswich | R
+Queens Park Rangers | QPR | R
+Sheffield United | Sheff Utd; Blades | R
+Swansea City | Swansea | R
+Wigan Athletic | Wigan | R
+Derby County | Derby | R
+Hull City | Hull | R
+Birmingham City | Birmingham | E
+Cardiff City | Cardiff | E
+Charlton Athletic | Charlton | E
+Coventry City | Coventry | E
+Huddersfield Town | Huddersfield | E
+Luton Town | Luton | E
+Reading | E
+Sheffield Wednesday | Sheff Wed; Wednesday | E
+Wimbledon | Wimbledon FC | E
 Barnsley | L
 Blackpool | L
 Swindon Town | Swindon | L
@@ -255,16 +374,16 @@ Oldham Athletic | Oldham | M
 Bradford City | Bradford | M
 
 ## sport-0008 | medium | Name a football club from Spain
-Real Madrid | C
+Real Madrid | Madrid; Los Blancos | C
 Barcelona | FC Barcelona; Barca | C
-Atletico Madrid | Atletico; Atleti | C
-Sevilla | C
-Valencia | C
-Villarreal | U
+Atletico Madrid | Atletico; Atleti; Atletico de Madrid | C
+Sevilla | Sevilla FC | C
+Valencia | Valencia CF | C
+Villarreal | Villarreal CF | U
 Real Betis | Betis | U
-Athletic Bilbao | Athletic Club | U
-Real Sociedad | U
-Espanyol | U
+Athletic Bilbao | Athletic Club; Bilbao | U
+Real Sociedad | La Real | U
+Espanyol | RCD Espanyol | U
 Celta Vigo | Celta | U
 Deportivo La Coruna | Deportivo; Depor | R
 Malaga | R
@@ -278,8 +397,42 @@ Granada | E
 Real Valladolid | Valladolid | E
 Las Palmas | E
 Levante | E
-Alaves | E
+Alaves | Deportivo Alaves | E
 Cadiz | E
+Almeria | UD Almeria | R
+Elche | R
+Leganes | CD Leganes | R
+Tenerife | CD Tenerife | R
+Hercules | Hercules CF | E
+Recreativo Huelva | Recreativo; Recre | E
+Numancia | E
+Xerez | E
+Real Murcia | Murcia | E
+Albacete | E
+Cordoba | E
+Logrones | E
+Compostela | E
+Merida | E
+Extremadura | E
+Salamanca | UD Salamanca | E
+Lleida | E
+Burgos | E
+Castellon | E
+Sabadell | E
+Gimnastic de Tarragona | Nastic | E
+Ponferradina | E
+Cartagena | FC Cartagena | E
+Mirandes | E
+Lugo | E
+Alcorcon | E
+Fuenlabrada | E
+Racing Ferrol | E
+Amorebieta | E
+Real Union | E
+Cultural Leonesa | E
+Real Jaen | E
+Atletico Baleares | E
+Unionistas de Salamanca | E
 Racing Santander | Racing | L
 Sporting Gijon | Sporting | L
 Real Oviedo | Oviedo | L
@@ -287,12 +440,12 @@ Eibar | SD Eibar | M
 Huesca | SD Huesca | M
 
 ## sport-0009 | medium | Name a football club from Italy
-Juventus | Juve | C
+Juventus | Juve; Juventus FC; Old Lady | C
 AC Milan | Milan | C
-Inter Milan | Inter; Internazionale | C
+Inter Milan | Inter; Internazionale; Inter Milano | C
 Roma | AS Roma | C
-Napoli | C
-Lazio | U
+Napoli | SSC Napoli | C
+Lazio | SS Lazio | U
 Fiorentina | U
 Atalanta | U
 Torino | U
@@ -301,7 +454,7 @@ Sampdoria | R
 Genoa | R
 Bologna | R
 Udinese | R
-Hellas Verona | Verona | R
+Hellas Verona | Verona; Hellas | R
 Cagliari | R
 Palermo | R
 Sassuolo | E
@@ -310,6 +463,46 @@ Lecce | E
 Bari | E
 Brescia | E
 Venezia | E
+Monza | R
+Spezia | R
+Frosinone | R
+Pisa | R
+Ascoli | E
+Avellino | E
+Catania | E
+Catanzaro | E
+Cesena | E
+Livorno | E
+Modena | E
+Novara | E
+Padova | E
+Perugia | E
+Pescara | E
+Piacenza | E
+Reggina | E
+Siena | Robur Siena | E
+Ternana | E
+Treviso | E
+Triestina | E
+Vicenza | Lanerossi Vicenza | E
+Carpi | E
+Benevento | E
+Crotone | E
+Foggia | E
+Ancona | E
+Reggiana | E
+SPAL | E
+Lucchese | E
+Messina | E
+Alessandria | E
+Casale | E
+Varese | E
+Mantova | E
+Pistoiese | E
+Cosenza | E
+Taranto | E
+Juve Stabia | E
+Sudtirol | E
 Chievo Verona | Chievo | L
 Como | L
 Salernitana | L
@@ -320,7 +513,7 @@ Cremonese | M
 Bayern Munich | Bayern; FC Bayern; Bayern Munchen | C
 Borussia Dortmund | Dortmund; BVB | C
 Schalke 04 | Schalke | C
-Bayer Leverkusen | Leverkusen | C
+Bayer Leverkusen | Leverkusen; Bayer 04 | C
 Hamburger SV | Hamburg; HSV | C
 Werder Bremen | Bremen | U
 RB Leipzig | Leipzig | U
@@ -341,6 +534,43 @@ Hannover 96 | Hannover; Hanover | E
 VfL Bochum | Bochum | E
 St. Pauli | FC St. Pauli | E
 Fortuna Dusseldorf | Dusseldorf | E
+MSV Duisburg | Duisburg | R
+Karlsruher SC | Karlsruhe | R
+1860 Munich | TSV 1860 Munchen; 1860 Munchen | R
+Holstein Kiel | Kiel | R
+Eintracht Braunschweig | Braunschweig | E
+Greuther Furth | SpVgg Greuther Furth; Furth | E
+SC Paderborn | Paderborn | E
+Alemannia Aachen | Aachen | E
+Rot-Weiss Essen | Essen | E
+Kickers Offenbach | Offenbach | E
+Dynamo Dresden | Dresden | E
+SSV Ulm | Ulm | E
+Stuttgarter Kickers | E
+SG Wattenscheid 09 | Wattenscheid | E
+KFC Uerdingen | Bayer Uerdingen; Uerdingen | E
+Waldhof Mannheim | Mannheim | E
+FC 08 Homburg | Homburg | E
+1. FC Saarbrucken | Saarbrucken | E
+Preussen Munster | Munster | E
+SpVgg Unterhaching | Unterhaching | E
+FC Ingolstadt | Ingolstadt | E
+1. FC Magdeburg | Magdeburg | E
+Jahn Regensburg | Regensburg | E
+Tasmania Berlin | E
+BFC Dynamo | Dynamo Berlin | E
+Lokomotive Leipzig | E
+Erzgebirge Aue | Aue | E
+Carl Zeiss Jena | Jena | E
+SV Sandhausen | Sandhausen | E
+Hallescher FC | E
+Wuppertaler SV | Wuppertal | E
+Rot-Weiss Oberhausen | Oberhausen | E
+Fortuna Koln | E
+Borussia Neunkirchen | E
+Blau-Weiss Berlin | E
+Tennis Borussia Berlin | E
+VfB Leipzig | E
 1. FC Heidenheim | Heidenheim | L
 Darmstadt 98 | Darmstadt | L
 Arminia Bielefeld | Bielefeld | L
@@ -350,9 +580,9 @@ Hansa Rostock | Rostock | M
 ## sport-0011 | easy | Name a Winter Olympic sport or event
 notes: Sports, disciplines and events on the Winter Olympic program as of 2026.
 Alpine skiing | Skiing | C
-Ice hockey | C
-Figure skating | C
-Snowboarding | C
+Ice hockey | Hockey | C
+Figure skating | Skating | C
+Snowboarding | Snowboard | C
 Bobsleigh | Bobsled | C
 Speed skating | C
 Curling | C
@@ -374,6 +604,13 @@ Big air | E
 Aerials | E
 Ski cross | E
 Snowboard cross | E
+Pairs skating | Pair skating | R
+Alpine combined | Combined | R
+Team pursuit | R
+Parallel giant slalom | Parallel slalom | E
+Doubles luge | E
+Dual moguls | E
+Mixed doubles curling | E
 Super-G | L
 Giant slalom | L
 Ski mountaineering | L
@@ -407,6 +644,18 @@ Mile | Mile run | R
 400m hurdles | 400 metres hurdles | E
 4x400m relay | 4x400 | E
 Race walk | Race walking | E
+3000 metres | 3000m; 3000 meters | E
+Half marathon | E
+Distance medley relay | Medley relay | E
+Standing long jump | E
+Standing high jump | E
+Ultramarathon | E
+1000 metres | 1000m | E
+60m hurdles | 60 metres hurdles | E
+Cross country running | Cross country | E
+20km race walk | E
+50km race walk | E
+4x200m relay | E
 100m hurdles | 100 metres hurdles | L
 60 metres | 60m; 60 meters | L
 Pentathlon | L
@@ -442,6 +691,51 @@ Eskrima | Kali; Arnis | E
 Systema | E
 Sanda | Sanshou | E
 Iaido | E
+Boxing | R
+Wushu | R
+Kalaripayattu | R
+Tang Soo Do | R
+Fencing | R
+Shaolin kung fu | Shaolin | R
+Hung Gar | E
+Choy Li Fut | E
+Bajiquan | E
+Baguazhang | Bagua | E
+Xingyiquan | E
+Shuai jiao | E
+Gatka | E
+Silambam | E
+Kenpo | Kempo; American Kenpo | E
+Shotokan | E
+Goju-ryu | E
+Kobudo | E
+Vale tudo | E
+Catch wrestling | E
+Luta Livre | E
+Kenjutsu | E
+Taekkyon | E
+Hwa Rang Do | E
+Kuk Sool Won | E
+Ssireum | E
+Muay Boran | E
+Krabi-krabong | E
+Pradal serey | Kun Khmer | E
+Vovinam | E
+Kajukenbo | E
+Pankration | E
+Naginata | E
+Dambe | E
+Laamb | Senegalese wrestling | E
+Canne de combat | E
+Kushti | Pehlwani | E
+Oil wrestling | Yagli gures | E
+Shorinji Kempo | E
+Jojutsu | E
+Bojutsu | E
+Wado-ryu | E
+Shito-ryu | E
+Combat sambo | E
+Kudo | E
 Bartitsu | L
 Lethwei | L
 Kyudo | L
@@ -465,9 +759,14 @@ Frontenis | R
 Speedminton | Crossminton | R
 Rackets | Racquets | E
 Frescobol | E
-Matkot | E
+Matkot | Kadima | E
 Paddle tennis | POP tennis | E
 Basque pelota | Pelota; Pala | E
+Racketlon | E
+Xare | E
+Stick tennis | Stické | E
+Wheelchair tennis | E
+Short tennis | E
 Squash 57 | Racketball | L
 Tamburello | L
 Swingball | Totem tennis | M
@@ -478,13 +777,13 @@ Surfing | C
 Diving | C
 Water polo | C
 Water skiing | C
-Sailing | C
+Sailing | Yachting | C
 Kayaking | C
 Rowing | C
 Snorkeling | Snorkelling | C
 Canoeing | U
 Wakeboarding | U
-Windsurfing | U
+Windsurfing | Boardsailing | U
 Kitesurfing | Kiteboarding | U
 Scuba diving | Scuba | U
 Paddleboarding | Stand-up paddleboarding; SUP | U
@@ -499,10 +798,29 @@ Dragon boat racing | Dragon boating | R
 Parasailing | R
 Kneeboarding | E
 Skimboarding | E
-Canoe polo | E
+Canoe polo | Kayak polo | E
 Wakesurfing | E
 Finswimming | E
 Underwater hockey | E
+Powerboat racing | Powerboating | R
+Tubing | R
+High diving | R
+Canoe slalom | Slalom canoeing | E
+Barefoot skiing | E
+Bodysurfing | E
+Hydrofoiling | Foiling | E
+Wing foiling | E
+Coasteering | E
+Surf lifesaving | Lifesaving | E
+Outrigger canoeing | Va'a | E
+Wakeskating | E
+Sea kayaking | E
+Synchronised diving | E
+Cable skiing | E
+Jet boating | E
+Ice swimming | E
+River surfing | E
+Tow-in surfing | E
 Underwater rugby | L
 Flyboarding | L
 Spearfishing | L
@@ -510,16 +828,16 @@ Bog snorkelling | M
 Underwater orienteering | M
 
 ## sport-0016 | easy | Name a tennis player who has won a Grand Slam singles title
-Roger Federer | Federer | C
-Rafael Nadal | Nadal; Rafa | C
-Novak Djokovic | Djokovic | C
+Roger Federer | Federer; FedEx | C
+Rafael Nadal | Nadal; Rafa; King of Clay | C
+Novak Djokovic | Djokovic; Nole; Djoker | C
 Serena Williams | Serena | C
 Andy Murray | Murray | C
 Venus Williams | Venus | C
 Pete Sampras | Sampras | C
 Andre Agassi | Agassi | C
 Carlos Alcaraz | Alcaraz | C
-Steffi Graf | Graf | U
+Steffi Graf | Graf; Steffi | U
 Martina Navratilova | Navratilova | U
 Bjorn Borg | Borg | U
 John McEnroe | McEnroe | U
@@ -528,7 +846,7 @@ Maria Sharapova | Sharapova | U
 Boris Becker | Becker | U
 Jannik Sinner | Sinner | U
 Chris Evert | Evert | U
-Billie Jean King | R
+Billie Jean King | BJK | R
 Ivan Lendl | Lendl | R
 Monica Seles | Seles | R
 Naomi Osaka | Osaka | R
@@ -542,6 +860,152 @@ Stan Wawrinka | Wawrinka | E
 Arthur Ashe | Ashe | E
 Lleyton Hewitt | Hewitt | E
 Andy Roddick | Roddick | E
+Margaret Court | Court | R
+Ashleigh Barty | Ash Barty; Barty | R
+Coco Gauff | Gauff | R
+Aryna Sabalenka | Sabalenka | R
+Daniil Medvedev | Medvedev | R
+Simona Halep | Halep | R
+Petra Kvitova | Kvitova | R
+Victoria Azarenka | Azarenka | R
+Caroline Wozniacki | Wozniacki | R
+Emma Raducanu | Raducanu | R
+Juan Martin del Potro | Del Potro; Delpo | R
+Dominic Thiem | Thiem | R
+Lindsay Davenport | Davenport | R
+Jennifer Capriati | Capriati | R
+Pat Cash | R
+Michael Chang | Chang | R
+Jim Courier | Courier | R
+Mats Wilander | Wilander | R
+Patrick Rafter | Rafter | R
+Marat Safin | Safin | R
+Gabriela Sabatini | Sabatini | R
+Arantxa Sanchez Vicario | Sanchez Vicario | R
+Bill Tilden | Tilden | R
+Fred Perry | R
+Evonne Goolagong | Goolagong; Evonne Goolagong Cawley | R
+Virginia Wade | R
+Tracy Austin | R
+Madison Keys | R
+Elena Rybakina | Rybakina | R
+Marin Cilic | Cilic | R
+Ana Ivanovic | Ivanovic | R
+Angelique Kerber | Kerber | R
+Ken Rosewall | Rosewall | E
+Roy Emerson | Emerson | E
+John Newcombe | Newcombe | E
+Stan Smith | E
+Ilie Nastase | Nastase | E
+Jan Kodes | Kodes | E
+Manuel Orantes | Orantes | E
+Guillermo Vilas | Vilas | E
+Adriano Panatta | Panatta | E
+Vitas Gerulaitis | Gerulaitis | E
+Roscoe Tanner | E
+Johan Kriek | Kriek | E
+Brian Teacher | E
+Mark Edmondson | E
+Yannick Noah | Noah | E
+Andres Gomez | E
+Michael Stich | Stich | E
+Richard Krajicek | Krajicek | E
+Sergi Bruguera | Bruguera | E
+Yevgeny Kafelnikov | Kafelnikov | E
+Petr Korda | Korda | E
+Carlos Moya | Moya | E
+Gaston Gaudio | Gaudio | E
+Albert Costa | E
+Thomas Johansson | E
+Juan Carlos Ferrero | Ferrero | E
+Andres Gimeno | E
+Hana Mandlikova | Mandlikova | E
+Jana Novotna | Novotna | E
+Mary Pierce | E
+Conchita Martinez | E
+Amelie Mauresmo | Mauresmo | E
+Svetlana Kuznetsova | Kuznetsova | E
+Anastasia Myskina | Myskina | E
+Francesca Schiavone | Schiavone | E
+Marion Bartoli | Bartoli | E
+Samantha Stosur | Stosur | E
+Flavia Pennetta | Pennetta | E
+Garbine Muguruza | Muguruza | E
+Jelena Ostapenko | Ostapenko | E
+Sloane Stephens | E
+Bianca Andreescu | Andreescu | E
+Sofia Kenin | Kenin | E
+Barbora Krejcikova | Krejcikova | E
+Marketa Vondrousova | Vondrousova | E
+Sue Barker | E
+Mima Jausovec | Jausovec | E
+Virginia Ruzici | Ruzici | E
+Kerry Melville Reid | Kerry Reid | E
+Chris O'Neil | E
+Ann Jones | Ann Haydon-Jones | E
+Nancy Richey | E
+Lesley Turner Bowrey | Lesley Turner | E
+Darlene Hard | E
+Christine Truman | E
+Karen Susman | Karen Hantze Susman | E
+Angela Mortimer | E
+Maria Bueno | Bueno | E
+Althea Gibson | E
+Maureen Connolly | Little Mo | E
+Doris Hart | E
+Shirley Fry | E
+Louise Brough | E
+Pauline Betz | E
+Alice Marble | E
+Helen Jacobs | E
+Helen Wills Moody | Helen Wills | E
+Suzanne Lenglen | Lenglen | E
+Molla Mallory | E
+Dorothy Round | E
+Sarah Palfrey | E
+Simonne Mathieu | E
+Daphne Akhurst | E
+Lottie Dod | E
+Charlotte Cooper | E
+May Sutton | E
+Dorothea Lambert Chambers | E
+Hazel Wightman | Hazel Hotchkiss | E
+Margaret Osborne duPont | E
+Don Budge | Budge | E
+Jack Kramer | E
+Pancho Gonzales | Pancho Gonzalez | E
+Henri Cochet | Cochet | E
+Rene Lacoste | Lacoste | E
+Jean Borotra | Borotra | E
+Jack Crawford | E
+Ellsworth Vines | E
+Tony Trabert | Trabert | E
+Lew Hoad | Hoad | E
+Ashley Cooper | E
+Neale Fraser | E
+Alex Olmedo | E
+Chuck McKinley | E
+Manuel Santana | E
+Fred Stolle | E
+Tony Roche | E
+Nicola Pietrangeli | Pietrangeli | E
+Jaroslav Drobny | E
+Budge Patty | E
+Frank Sedgman | Sedgman | E
+Bobby Riggs | Riggs | E
+Vic Seixas | E
+Ted Schroeder | E
+Frank Parker | E
+Gottfried von Cramm | Von Cramm | E
+Bill Johnston | E
+William Renshaw | E
+Ernest Renshaw | E
+Laurence Doherty | E
+Reginald Doherty | E
+Norman Brookes | E
+Anthony Wilding | E
+Richard Sears | E
+William Larned | E
 Gustavo Kuerten | Kuerten; Guga | L
 Goran Ivanisevic | Ivanisevic | L
 Li Na | L
@@ -550,19 +1014,19 @@ Iva Majoli | Majoli | M
 
 ## sport-0017 | easy | Name a boxer who has held a world heavyweight title
 Muhammad Ali | Ali; Cassius Clay | C
-Mike Tyson | Tyson | C
-George Foreman | Foreman | C
-Joe Frazier | Frazier | C
-Tyson Fury | Fury | C
-Evander Holyfield | Holyfield | C
-Lennox Lewis | C
+Mike Tyson | Tyson; Iron Mike | C
+George Foreman | Foreman; Big George | C
+Joe Frazier | Frazier; Smokin' Joe | C
+Tyson Fury | Fury; Gypsy King | C
+Evander Holyfield | Holyfield; The Real Deal | C
+Lennox Lewis | Lewis | C
 Anthony Joshua | Joshua | U
 Oleksandr Usyk | Usyk | U
-Wladimir Klitschko | U
-Vitali Klitschko | U
+Wladimir Klitschko | Dr. Steelhammer | U
+Vitali Klitschko | Dr. Ironfist | U
 Larry Holmes | Holmes | U
 Rocky Marciano | Marciano | U
-Joe Louis | U
+Joe Louis | Brown Bomber | U
 Deontay Wilder | Wilder | U
 Jack Dempsey | Dempsey | R
 Sonny Liston | Liston | R
@@ -570,13 +1034,63 @@ Floyd Patterson | Patterson | R
 Riddick Bowe | Bowe | R
 Jack Johnson | R
 Ken Norton | Norton | R
-Buster Douglas | R
+Buster Douglas | James Buster Douglas | R
 Leon Spinks | Spinks | E
 Gene Tunney | Tunney | E
 Max Schmeling | Schmeling | E
 James J. Braddock | Braddock; Cinderella Man | E
 Andy Ruiz Jr. | Andy Ruiz | E
 Michael Moorer | Moorer | E
+Jersey Joe Walcott | Walcott | R
+Frank Bruno | Bruno | R
+Michael Spinks | R
+Max Baer | R
+David Haye | Haye | R
+John L. Sullivan | R
+Daniel Dubois | Dubois | R
+Joseph Parker | R
+James J. Corbett | Gentleman Jim; Jim Corbett; Corbett | R
+Bob Fitzsimmons | Fitzsimmons | E
+James J. Jeffries | Jim Jeffries; Jeffries | E
+Marvin Hart | E
+Tommy Burns | E
+Jack Sharkey | Sharkey | E
+Ernie Terrell | Terrell | E
+Jimmy Ellis | E
+John Tate | E
+Mike Weaver | E
+Michael Dokes | Dokes | E
+Gerrie Coetzee | Coetzee | E
+Tim Witherspoon | Witherspoon | E
+Pinklon Thomas | E
+Greg Page | E
+Tony Tubbs | E
+Trevor Berbick | Berbick | E
+James Smith | Bonecrusher Smith | E
+Tony Tucker | E
+Herbie Hide | E
+Tommy Morrison | E
+Oliver McCall | McCall | E
+Bruce Seldon | E
+Frans Botha | Francois Botha | E
+Michael Bentt | E
+Henry Akinwande | E
+Shannon Briggs | Briggs | E
+Chris Byrd | E
+John Ruiz | E
+Corrie Sanders | E
+Lamon Brewster | E
+Sergei Liakhovich | E
+Oleg Maskaev | E
+Nikolai Valuev | Valuev | E
+Ruslan Chagaev | E
+Sultan Ibragimov | E
+Samuel Peter | E
+Alexander Povetkin | Povetkin | E
+Bermane Stiverne | E
+Charles Martin | E
+Francesco Damiani | E
+Ray Mercer | E
 Ingemar Johansson | Johansson | L
 Primo Carnera | Carnera | L
 Hasim Rahman | Rahman | L
@@ -584,21 +1098,21 @@ Jess Willard | Willard | M
 Ezzard Charles | M
 
 ## sport-0018 | medium | Name a male golfer who has won a major championship
-Tiger Woods | Tiger; Woods | C
-Jack Nicklaus | Nicklaus | C
-Arnold Palmer | Palmer | C
-Phil Mickelson | Mickelson | C
+Tiger Woods | Tiger; Woods; Eldrick Woods | C
+Jack Nicklaus | Nicklaus; Golden Bear | C
+Arnold Palmer | Palmer; Arnie; The King | C
+Phil Mickelson | Mickelson; Lefty | C
 Rory McIlroy | McIlroy; Rory | C
 Gary Player | Player | U
 Tom Watson | U
-Seve Ballesteros | Ballesteros; Seve | U
+Seve Ballesteros | Ballesteros; Seve; Severiano Ballesteros | U
 Scottie Scheffler | Scheffler | U
 Jordan Spieth | Spieth | U
 Brooks Koepka | Koepka | U
 Nick Faldo | Faldo | U
-Ernie Els | Els | U
+Ernie Els | Els; Big Easy | U
 Ben Hogan | Hogan | R
-Greg Norman | Norman | R
+Greg Norman | Norman; Great White Shark | R
 Dustin Johnson | R
 Bubba Watson | R
 Jon Rahm | Rahm | R
@@ -611,6 +1125,130 @@ Payne Stewart | E
 Adam Scott | E
 Fred Couples | Couples | E
 Padraig Harrington | Harrington | E
+Collin Morikawa | Morikawa | R
+Xander Schauffele | Schauffele | R
+Justin Thomas | R
+Bryson DeChambeau | DeChambeau | R
+Shane Lowry | Lowry | R
+Justin Rose | R
+Jason Day | R
+Zach Johnson | R
+Jim Furyk | Furyk | R
+Retief Goosen | Goosen | R
+Davis Love III | Davis Love | R
+John Daly | Daly | R
+Nick Price | R
+Bernhard Langer | Langer | R
+Raymond Floyd | R
+Byron Nelson | R
+Harry Vardon | Vardon | R
+Ben Crenshaw | Crenshaw | R
+Francesco Molinari | Molinari | E
+Martin Kaymer | Kaymer | E
+Graeme McDowell | McDowell | E
+Louis Oosthuizen | Oosthuizen | E
+Charl Schwartzel | Schwartzel | E
+Darren Clarke | E
+Jimmy Walker | E
+Danny Willett | Willett | E
+Henrik Stenson | Stenson | E
+Gary Woodland | Woodland | E
+Matt Fitzpatrick | Fitzpatrick | E
+Cameron Smith | E
+Wyndham Clark | E
+Brian Harman | Harman | E
+J.J. Spaun | Spaun | E
+Patrick Reed | E
+Webb Simpson | E
+Keegan Bradley | E
+Jason Dufner | Dufner | E
+Y.E. Yang | E
+Lucas Glover | E
+Stewart Cink | Cink | E
+Angel Cabrera | Cabrera | E
+Trevor Immelman | Immelman | E
+Geoff Ogilvy | Ogilvy | E
+Michael Campbell | E
+Mike Weir | E
+Shaun Micheel | E
+Rich Beem | E
+David Toms | E
+David Duval | Duval | E
+Mark O'Meara | O'Meara | E
+Paul Lawrie | E
+Justin Leonard | E
+Steve Elkington | E
+Mark Brooks | E
+Tom Lehman | Lehman | E
+Corey Pavin | Pavin | E
+Steve Jones | E
+Jose Maria Olazabal | Olazabal | E
+Ian Woosnam | Woosnam | E
+Sandy Lyle | E
+Larry Mize | E
+Curtis Strange | E
+Hale Irwin | E
+Lee Janzen | E
+Wayne Grady | E
+Mark Calcavecchia | Calcavecchia | E
+Jeff Sluman | E
+Bob Tway | E
+Hal Sutton | E
+Fuzzy Zoeller | Zoeller | E
+Larry Nelson | E
+Craig Stadler | Stadler | E
+Tom Kite | E
+Scott Simpson | E
+Andy North | E
+David Graham | E
+Bill Rogers | E
+Johnny Miller | E
+Tom Weiskopf | Weiskopf | E
+Paul Azinger | Azinger | E
+Ian Baker-Finch | E
+Hubert Green | E
+John Mahaffey | E
+Lanny Wadkins | E
+Jerry Pate | E
+Dave Stockton | E
+Lou Graham | E
+Tommy Aaron | E
+Charles Coody | E
+George Archer | E
+Orville Moody | E
+Bob Goalby | E
+Roberto De Vicenzo | E
+Gay Brewer | E
+Billy Casper | Casper | E
+Tony Jacklin | Jacklin | E
+Julius Boros | E
+Ken Venturi | E
+Tony Lema | E
+Bob Charles | E
+Kel Nagle | E
+Peter Thomson | E
+Bobby Locke | E
+Cary Middlecoff | E
+Jimmy Demaret | E
+Lloyd Mangrum | E
+Tommy Bolt | E
+Dow Finsterwald | E
+Doug Ford | E
+Jack Fleck | E
+Henry Cotton | E
+Old Tom Morris | E
+Young Tom Morris | E
+James Braid | E
+J.H. Taylor | E
+Ted Ray | E
+Francis Ouimet | Ouimet | E
+Tommy Armour | E
+Craig Wood | E
+Ralph Guldahl | E
+Denny Shute | E
+Paul Runyan | E
+Horton Smith | E
+Lawson Little | E
 Walter Hagen | Hagen | L
 Gene Sarazen | Sarazen | L
 Hideki Matsuyama | Matsuyama | L
@@ -619,39 +1257,39 @@ Todd Hamilton | M
 
 ## sport-0019 | medium | Name an NBA MVP award winner
 notes: Regular-season MVP, as of the 2024-25 season.
-Michael Jordan | Jordan | C
-LeBron James | LeBron | C
-Kobe Bryant | Kobe | C
-Stephen Curry | Steph Curry; Curry | C
-Magic Johnson | Magic | C
-Larry Bird | Bird | C
-Shaquille O'Neal | Shaq | C
-Kareem Abdul-Jabbar | Kareem; Lew Alcindor | C
-Tim Duncan | Duncan | C
-Kevin Durant | Durant | U
-Giannis Antetokounmpo | Giannis | U
-Nikola Jokic | Jokic | U
-Wilt Chamberlain | Wilt | U
+Michael Jordan | Jordan; MJ; Air Jordan | C
+LeBron James | LeBron; King James | C
+Kobe Bryant | Kobe; Black Mamba; Bryant | C
+Stephen Curry | Steph Curry; Curry; Chef Curry | C
+Magic Johnson | Magic; Earvin Johnson | C
+Larry Bird | Bird; Larry Legend | C
+Shaquille O'Neal | Shaq; O'Neal; Shaq O'Neal | C
+Kareem Abdul-Jabbar | Kareem; Lew Alcindor; Abdul-Jabbar | C
+Tim Duncan | Duncan; Big Fundamental | C
+Kevin Durant | Durant; KD | U
+Giannis Antetokounmpo | Giannis; Greek Freak; Antetokounmpo | U
+Nikola Jokic | Jokic; Joker | U
+Wilt Chamberlain | Wilt; Chamberlain; Wilt the Stilt | U
 Bill Russell | U
-Allen Iverson | Iverson | U
+Allen Iverson | Iverson; AI; The Answer | U
 James Harden | Harden | U
-Russell Westbrook | Westbrook | U
+Russell Westbrook | Westbrook; Russ | U
 Dirk Nowitzki | Dirk; Nowitzki | U
-Charles Barkley | Barkley | U
-Steve Nash | Nash | R
-Hakeem Olajuwon | Hakeem; Olajuwon | R
-Karl Malone | R
-Derrick Rose | R
-Kevin Garnett | Garnett | R
-Joel Embiid | Embiid | R
+Charles Barkley | Barkley; Sir Charles | U
+Steve Nash | Nash; Steven Nash | R
+Hakeem Olajuwon | Hakeem; Olajuwon; The Dream; Akeem Olajuwon | R
+Karl Malone | The Mailman | R
+Derrick Rose | D-Rose | R
+Kevin Garnett | Garnett; KG | R
+Joel Embiid | Embiid; The Process | R
 Shai Gilgeous-Alexander | SGA; Gilgeous-Alexander | R
-David Robinson | R
-Moses Malone | E
+David Robinson | The Admiral; Robinson | R
+Moses Malone | Chairman of the Boards | E
 Julius Erving | Dr. J; Erving | E
-Oscar Robertson | E
+Oscar Robertson | Big O; Robertson | E
 Bill Walton | Walton | E
 Bob Cousy | Cousy | E
-Willis Reed | E
+Willis Reed | Reed | E
 Bob Pettit | Pettit | L
 Wes Unseld | Unseld | L
 Dave Cowens | Cowens | L
@@ -659,10 +1297,10 @@ Bob McAdoo | McAdoo | M
 
 ## sport-0020 | medium | Name a quarterback who has won a Super Bowl as a starter
 notes: Through Super Bowl LIX (February 2025).
-Tom Brady | Brady | C
-Patrick Mahomes | Mahomes | C
+Tom Brady | Brady; TB12; Tom Terrific | C
+Patrick Mahomes | Mahomes; Pat Mahomes | C
 Peyton Manning | Peyton | C
-Joe Montana | Montana | C
+Joe Montana | Montana; Joe Cool | C
 John Elway | Elway | C
 Eli Manning | Eli | C
 Aaron Rodgers | Rodgers | C
@@ -671,44 +1309,45 @@ Terry Bradshaw | Bradshaw | C
 Brett Favre | Favre | U
 Troy Aikman | Aikman | U
 Ben Roethlisberger | Roethlisberger; Big Ben | U
-Russell Wilson | U
-Steve Young | U
+Russell Wilson | Wilson | U
+Steve Young | Young | U
 Jalen Hurts | Hurts | U
 Kurt Warner | Warner | U
-Joe Namath | Namath | U
-Roger Staubach | Staubach | U
+Joe Namath | Namath; Broadway Joe | U
+Roger Staubach | Staubach; Roger the Dodger | U
 Nick Foles | Foles | R
 Joe Flacco | Flacco | R
-Matthew Stafford | Stafford | R
+Matthew Stafford | Stafford; Matt Stafford | R
 Bart Starr | Starr | R
 Jim McMahon | McMahon | R
 Phil Simms | Simms | R
 Trent Dilfer | Dilfer | E
 Brad Johnson | E
-Doug Williams | E
+Doug Williams | Williams | E
 Jim Plunkett | Plunkett | E
 Bob Griese | Griese | E
 Joe Theismann | Theismann | E
-Ken Stabler | Stabler | L
+Johnny Unitas | Unitas; Johnny U | E
+Ken Stabler | Stabler; Snake | L
 Mark Rypien | Rypien | L
 Len Dawson | Dawson | L
 Jeff Hostetler | Hostetler | M
 
 ## sport-0021 | medium | Name a footballer who has won the men's Ballon d'Or
 notes: As of the 2025 award.
-Lionel Messi | Messi | C
+Lionel Messi | Messi; Leo Messi | C
 Cristiano Ronaldo | Ronaldo; CR7; Cristiano | C
 Ronaldinho | C
 Zinedine Zidane | Zidane | C
-Kaka | C
+Kaka | Ricardo Kaka | C
 Luka Modric | Modric | C
-Ronaldo Nazario | R9; Brazilian Ronaldo | C
+Ronaldo Nazario | R9; Brazilian Ronaldo; Ronaldo Luis Nazario de Lima; O Fenomeno | C
 Karim Benzema | Benzema | U
 Johan Cruyff | Cruyff | U
 Michel Platini | Platini | U
 Franz Beckenbauer | Beckenbauer | U
 Marco van Basten | Van Basten | U
-Rodri | U
+Rodri | Rodrigo Hernandez | U
 Ousmane Dembele | Dembele | U
 Luis Figo | Figo | U
 Michael Owen | Owen | U
@@ -721,12 +1360,23 @@ Pavel Nedved | Nedved | R
 Andriy Shevchenko | Shevchenko | R
 Fabio Cannavaro | Cannavaro | R
 Ruud Gullit | Gullit | R
-Eusebio | E
+Eusebio | Eusebio da Silva Ferreira | E
 Gerd Muller | Muller | E
 Kevin Keegan | Keegan | E
 Paolo Rossi | Rossi | E
 Lothar Matthaus | Matthaus | E
 George Weah | Weah | E
+Raymond Kopa | Kopa | E
+Luis Suarez | Luisito Suarez | E
+Omar Sivori | Sivori | E
+Denis Law | Law | E
+Florian Albert | Albert Florian | E
+Gianni Rivera | Rivera | E
+Oleg Blokhin | Blokhin | E
+Allan Simonsen | Simonsen | E
+Karl-Heinz Rummenigge | Rummenigge | E
+Jean-Pierre Papin | Papin | E
+Matthias Sammer | Sammer | E
 Alfredo Di Stefano | Di Stefano | L
 Stanley Matthews | Matthews | L
 Lev Yashin | Yashin | L
@@ -735,25 +1385,25 @@ Josef Masopust | Masopust | M
 
 ## sport-0022 | easy | Name a Formula One world drivers' champion
 notes: As of the end of the 2025 season.
-Lewis Hamilton | Hamilton | C
-Michael Schumacher | Schumacher | C
-Ayrton Senna | Senna | C
-Max Verstappen | Verstappen | C
-Sebastian Vettel | Vettel | C
-Fernando Alonso | Alonso | C
+Lewis Hamilton | Hamilton; Lewis | C
+Michael Schumacher | Schumacher; Schumi | C
+Ayrton Senna | Senna; Ayrton | C
+Max Verstappen | Verstappen; Max | C
+Sebastian Vettel | Vettel; Seb Vettel | C
+Fernando Alonso | Alonso; Nando | C
 Niki Lauda | Lauda | C
 Alain Prost | Prost | U
-Kimi Raikkonen | Raikkonen; Kimi | U
+Kimi Raikkonen | Raikkonen; Kimi; Iceman | U
 Jenson Button | Button | U
 Nigel Mansell | Mansell | U
 James Hunt | Hunt | U
 Mika Hakkinen | Hakkinen | U
-Damon Hill | U
-Nico Rosberg | U
-Lando Norris | Norris | U
-Jackie Stewart | R
+Damon Hill | Damon | U
+Nico Rosberg | Nico | U
+Lando Norris | Norris; Lando | U
+Jackie Stewart | Stewart | R
 Juan Manuel Fangio | Fangio | R
-Jim Clark | R
+Jim Clark | Clark | R
 Jacques Villeneuve | Villeneuve | R
 Nelson Piquet | Piquet | R
 Emerson Fittipaldi | Fittipaldi | R
@@ -761,7 +1411,7 @@ Graham Hill | R
 Jack Brabham | Brabham | R
 Mario Andretti | Andretti | E
 Keke Rosberg | E
-Alan Jones | E
+Alan Jones | Jones | E
 Jody Scheckter | Scheckter | E
 Jochen Rindt | Rindt | E
 John Surtees | Surtees | E
@@ -775,33 +1425,84 @@ Phil Hill | M
 notes: Constructors past or present, as of 2025.
 Ferrari | Scuderia Ferrari | C
 McLaren | C
-Mercedes | C
-Red Bull Racing | Red Bull | C
+Mercedes | Mercedes-AMG | C
+Red Bull Racing | Red Bull; Oracle Red Bull Racing | C
 Williams | C
-Aston Martin | U
-Alpine | U
+Aston Martin | Aston Martin Aramco | U
+Alpine | BWT Alpine | U
 Renault | U
-Lotus | Team Lotus | U
-Haas | U
+Lotus | Team Lotus; Lotus F1; Lotus Racing | U
+Haas | Haas F1 | U
 Brawn GP | Brawn | U
 Alfa Romeo | U
 Benetton | U
-Sauber | R
+Sauber | Kick Sauber; Stake | R
 Toro Rosso | R
 AlphaTauri | R
-Racing Bulls | RB; Visa Cash App RB | R
+Racing Bulls | RB; Visa Cash App RB; Visa Cash App Racing Bulls | R
 Jordan | R
 Toyota | R
 Honda | R
-Force India | R
+Force India | Sahara Force India | R
 Brabham | E
 Tyrrell | E
 BMW Sauber | E
 Minardi | E
 Jaguar | E
 Racing Point | E
+BAR | British American Racing | R
+Maserati | R
+Cooper | R
+BRM | R
+Prost | Prost Grand Prix | R
+Caterham | R
+Marussia | R
+Manor | R
+Virgin | Virgin Racing | R
+March | E
+Matra | E
+Vanwall | E
+Lancia | E
+Gordini | E
+Talbot-Lago | Talbot | E
+Porsche | E
+Eagle | Anglo American Racers | E
+Shadow | E
+Penske | E
+Parnelli | E
+Wolf | Walter Wolf Racing | E
+Ensign | E
+Surtees | E
+Fittipaldi | Copersucar | E
+Theodore | E
+ATS | E
+Osella | E
+Toleman | E
+Spirit | E
+RAM | E
+Zakspeed | E
+AGS | E
+Lola | E
+Larrousse | E
+Coloni | E
+EuroBrun | E
+Rial | E
+Dallara | BMS Scuderia Italia | E
+Onyx | E
+Life | E
+Leyton House | E
+Fondmetal | E
+Andrea Moda | E
+Pacific | E
+Simtek | E
+Forti | E
+Midland | MF1 | E
+Spyker | E
+HRT | Hispania | E
+Connaught | E
+Tecno | E
 Ligier | L
-Arrows | L
+Arrows | Footwork | L
 Stewart Grand Prix | Stewart | L
 Super Aguri | M
 Hesketh | M
@@ -811,20 +1512,20 @@ notes: As of 2024.
 London | C
 Paris | C
 Tokyo | C
-Beijing | C
+Beijing | Peking | C
 Los Angeles | LA | C
-Athens | C
+Athens | Athina | C
 Rio de Janeiro | Rio | C
 Sydney | U
 Barcelona | U
 Atlanta | U
-Moscow | U
+Moscow | Moskva | U
 Seoul | U
 Berlin | U
 Montreal | R
-Mexico City | R
-Munich | R
-Rome | R
+Mexico City | Ciudad de Mexico | R
+Munich | Munchen | R
+Rome | Roma | R
 Amsterdam | E
 Melbourne | E
 Helsinki | E
@@ -863,6 +1564,76 @@ Hooker | E
 Libero | E
 Setter | E
 Designated hitter | DH | E
+Second baseman | Second base | R
+Third baseman | Third base | R
+Defensive end | R
+Safety | R
+Fullback | R
+Punter | R
+Centre-back | Center back | R
+Defenseman | Defenceman | R
+Lock | Second row | R
+Flanker | R
+Batsman | Batter | R
+Bowler | R
+All-rounder | R
+Offensive lineman | Lineman | R
+Center fielder | Centre fielder | E
+Left fielder | E
+Right fielder | E
+Relief pitcher | Reliever | E
+Closer | E
+Guard | E
+Offensive tackle | Tackle | E
+Defensive tackle | E
+Nose tackle | E
+Halfback | E
+Long snapper | E
+Kick returner | Returner | E
+Left back | E
+Right back | E
+Defensive midfielder | Holding midfielder | E
+Attacking midfielder | E
+Playmaker | E
+Centre-forward | Center forward | E
+False nine | E
+Number eight | Number 8 | E
+Loose forward | E
+Opener | Opening batsman | E
+Slip | E
+Gully | E
+Mid-on | E
+Mid-off | E
+Cover | Cover point | E
+Fine leg | E
+Square leg | E
+Third man | E
+Long on | E
+Long off | E
+Midwicket | E
+Short leg | E
+Outside hitter | E
+Middle blocker | E
+Opposite hitter | Opposite | E
+Goal shooter | E
+Goal defence | Goal defense | E
+Wing attack | E
+Wing defence | Wing defense | E
+Attackman | E
+Pivot | E
+Ruckman | Ruck | E
+Slot receiver | E
+Pinch hitter | E
+Starting pitcher | Starter | E
+Left wing | E
+Right wing | E
+Inside centre | E
+Outside centre | E
+Free safety | E
+Strong safety | E
+Nickelback | E
+Edge rusher | E
+Middle linebacker | E
 Sweeper | L
 Prop | L
 Wing-back | L
@@ -896,6 +1667,69 @@ Walker Cup | E
 Copa Libertadores | E
 Ballon d'Or | E
 Conn Smythe Trophy | E
+Champions League trophy | European Cup | R
+Green jacket | R
+Copa America | R
+Copa del Rey | R
+Laver Cup | R
+Melbourne Cup | R
+Golden Boot | R
+Vezina Trophy | E
+Norris Trophy | James Norris Memorial Trophy | E
+Art Ross Trophy | E
+Calder Trophy | Calder Memorial Trophy | E
+Presidents' Trophy | E
+Lady Byng Trophy | E
+Cy Young Award | E
+Border-Gavaskar Trophy | E
+Champions Trophy | E
+Heineken Cup | Champions Cup | E
+Challenge Cup | E
+Currie Cup | E
+Ranfurly Shield | E
+League Cup | Carabao Cup; EFL Cup | E
+DFB-Pokal | E
+Coppa Italia | E
+Coupe de France | E
+Scottish Cup | E
+Community Shield | Charity Shield | E
+Club World Cup | E
+Gold Cup | CONCACAF Gold Cup | E
+Africa Cup of Nations | AFCON | E
+Asian Cup | E
+Henri Delaunay Trophy | Euro trophy | E
+Norman Brookes Challenge Cup | E
+Coupe des Mousquetaires | E
+Hopman Cup | E
+MLS Cup | E
+Cheltenham Gold Cup | E
+Lonsdale Belt | E
+Sid Waddell Trophy | E
+Wisden Trophy | E
+Frank Worrell Trophy | E
+Naismith Trophy | E
+Maurice Richard Trophy | E
+George Halas Trophy | E
+Lamar Hunt Trophy | E
+Gold Glove | E
+Thomas Cup | E
+Uber Cup | E
+Sudirman Cup | E
+Corbillon Cup | E
+Calder Cup | E
+Memorial Cup | E
+Spengler Cup | E
+Little Brown Jug | E
+Paul Bunyan's Axe | E
+Prince of Wales Trophy | E
+Clarence Campbell Bowl | E
+Ted Lindsay Award | E
+Bill Russell Trophy | E
+Jack Adams Award | E
+UEFA Cup | Europa League trophy | E
+Cup Winners' Cup | E
+Super Cup | UEFA Super Cup | E
+Chappell-Hadlee Trophy | E
 Hart Trophy | L
 Curtis Cup | L
 Sam Maguire Cup | L
@@ -910,7 +1744,7 @@ Dressage | C
 Rodeo | C
 Eventing | Three-day eventing | U
 Steeplechase | U
-Harness racing | U
+Harness racing | Trotting | U
 Barrel racing | U
 Bronc riding | Bronco riding | U
 Endurance riding | R
@@ -925,7 +1759,30 @@ Team penning | E
 Tent pegging | E
 Cutting | E
 Carriage driving | Combined driving | E
-Buzkashi | L
+Horseback riding | Horse riding; Riding | R
+Flat racing | R
+Gymkhana | Mounted games | R
+Steer wrestling | Bulldogging | R
+Show hunter | Hunter | E
+Western pleasure | E
+Point-to-point | E
+Hurdling | Hurdle racing | E
+Quarter horse racing | E
+Pole bending | E
+Bareback riding | E
+Team roping | E
+Breakaway roping | E
+TREC | E
+Skijoring | E
+Pony racing | E
+Charreada | Charreria | E
+Working equitation | E
+Para-dressage | Para equestrian | E
+Cowboy mounted shooting | E
+Ranch sorting | E
+Chariot racing | E
+Trail riding | E
+Buzkashi | Kokpar; Kok-boru | L
 Campdrafting | L
 Mounted archery | L
 Pato | M
@@ -954,6 +1811,49 @@ Tour of Britain | E
 Omloop Het Nieuwsblad | E
 Paris-Tours | E
 Itzulia Basque Country | Tour of the Basque Country | E
+Tour de Romandie | Romandie | E
+Tour de Pologne | Tour of Poland | E
+Benelux Tour | Renewi Tour | E
+UAE Tour | E
+Eschborn-Frankfurt | E
+E3 Saxo Classic | E3 Harelbeke | E
+Dwars door Vlaanderen | E
+Brabantse Pijl | E
+Grand Prix de Quebec | GP Quebec | E
+Grand Prix de Montreal | GP Montreal | E
+Hamburg Cyclassics | Cyclassics Hamburg | E
+Bretagne Classic | GP Plouay | E
+Milano-Torino | E
+Giro dell'Emilia | E
+Tour of Turkey | E
+Tour of Qatar | E
+Tour of Utah | E
+Tour de Langkawi | E
+Peace Race | E
+Tour of Austria | E
+Arctic Race of Norway | E
+Deutschland Tour | E
+Volta ao Algarve | Tour of Algarve | E
+Paris-Brussels | E
+World Championships road race | Road World Championships | E
+Criterium International | E
+Grand Prix des Nations | E
+Tour de l'Avenir | E
+Giro d'Italia Women | Giro Rosa | E
+Tour de France Femmes | E
+Race Across America | RAAM | E
+Herald Sun Tour | E
+Tour of Guangxi | E
+Tour of the Alps | E
+Tour de Yorkshire | E
+Paris-Brest-Paris | E
+Tour of Oman | E
+Ruta del Sol | E
+Tre Valli Varesine | E
+Gran Piemonte | E
+Coppa Bernocchi | E
+Tour de Wallonie | E
+Tour of Norway | E
 Clasica San Sebastian | L
 Tour of California | L
 Kuurne-Brussels-Kuurne | L
@@ -984,6 +1884,61 @@ Pegasus World Cup | E
 Saudi Cup | E
 Champion Hurdle | E
 The Everest | E
+Royal Ascot | R
+Ascot Gold Cup | R
+Irish Grand National | R
+Scottish Grand National | E
+Welsh Grand National | E
+Coronation Cup | E
+Eclipse Stakes | E
+Sussex Stakes | E
+Juddmonte International | E
+Champion Stakes | E
+Queen Elizabeth II Stakes | E
+Ebor | E
+Golden Slipper | E
+Queen Mother Champion Chase | Champion Chase | E
+King George VI Chase | E
+Santa Anita Handicap | E
+Travers Stakes | E
+Arlington Million | E
+Hambletonian | E
+Prix du Jockey Club | French Derby | E
+Prix de Diane | E
+Hong Kong Derby | E
+Tokyo Yushun | Japan Derby | E
+Arima Kinen | E
+Tenno Sho | E
+Kentucky Oaks | E
+Durban July | E
+Gran Premio Carlos Pellegrini | E
+Grand Prix de Paris | E
+Prix d'Amerique | E
+Elitloppet | E
+Irish Oaks | E
+Stayers' Hurdle | E
+Haskell Invitational | Haskell | E
+Hennessy Gold Cup | Ladbrokes Trophy | E
+Cesarewitch | E
+Lincoln Handicap | E
+Stewards' Cup | E
+Goodwood Cup | E
+Gold Coast Magic Millions | Magic Millions | E
+Doncaster Mile | E
+Breeders' Cup Turf | E
+Breeders' Cup Mile | E
+Breeders' Cup Distaff | E
+Whitney Stakes | E
+Florida Derby | E
+Santa Anita Derby | E
+Blue Grass Stakes | E
+Wood Memorial | E
+Japan Cup Dirt | E
+Champions Cup | E
+Hong Kong Mile | E
+Hong Kong Sprint | E
+Hong Kong Vase | E
+Queen Elizabeth Stakes | E
 Hong Kong Cup | L
 King's Plate | Queen's Plate | L
 Grand Steeple-Chase de Paris | L
@@ -1020,6 +1975,108 @@ Eden Gardens | E
 Murrayfield | E
 Bird's Nest | Beijing National Stadium | E
 Celtic Park | E
+Parc des Princes | R
+Stadio Olimpico | R
+Estadio da Luz | Da Luz | R
+Johan Cruyff Arena | Amsterdam Arena | R
+Metropolitano | Wanda Metropolitano | R
+Emirates Stadium | Emirates | R
+Etihad Stadium | Etihad | R
+Stamford Bridge | R
+St James' Park | R
+MetLife Stadium | MetLife | R
+Arrowhead Stadium | Arrowhead | R
+SoFi Stadium | SoFi | R
+Superdome | Caesars Superdome; Mercedes-Benz Superdome | R
+Michigan Stadium | The Big House | R
+LA Coliseum | Los Angeles Memorial Coliseum | R
+Astrodome | R
+Shea Stadium | R
+Ebbets Field | R
+Camden Yards | Oriole Park at Camden Yards | R
+Crypto.com Arena | Staples Center | R
+United Center | R
+TD Garden | Boston Garden | R
+Arthur Ashe Stadium | R
+Centre Court | R
+Principality Stadium | Millennium Stadium | R
+Stade Velodrome | Velodrome | E
+Allianz Stadium | Juventus Stadium | E
+Tottenham Hotspur Stadium | E
+Goodison Park | E
+Villa Park | E
+Highbury | E
+Mestalla | E
+Veltins-Arena | E
+Olympiastadion | Olympic Stadium Berlin | E
+Mercedes-Benz Stadium | E
+Gillette Stadium | E
+Levi's Stadium | E
+Lucas Oil Stadium | E
+Allegiant Stadium | E
+Hard Rock Stadium | E
+Ohio Stadium | The Horseshoe | E
+Neyland Stadium | E
+Beaver Stadium | E
+Notre Dame Stadium | E
+Kingdome | E
+Polo Grounds | E
+Tiger Stadium | E
+Comiskey Park | E
+Busch Stadium | E
+Oracle Park | E
+Petco Park | E
+Citi Field | E
+Kauffman Stadium | E
+Coors Field | E
+PNC Park | E
+Chase Center | E
+Barclays Center | E
+Bell Centre | E
+Montreal Forum | The Forum | E
+Maple Leaf Gardens | E
+Scotiabank Arena | E
+Rogers Centre | SkyDome | E
+Rod Laver Arena | E
+Stade Roland Garros | Roland Garros | E
+The Oval | Kia Oval | E
+Headingley | E
+Edgbaston | E
+Wankhede Stadium | Wankhede | E
+Narendra Modi Stadium | Motera | E
+Sydney Cricket Ground | SCG | E
+The Gabba | E
+Adelaide Oval | E
+WACA | E
+Aviva Stadium | Lansdowne Road | E
+Eden Park | E
+Ellis Park | E
+FNB Stadium | Soccer City | E
+Luzhniki Stadium | Luzhniki | E
+Ataturk Olympic Stadium | E
+Stadio Diego Armando Maradona | San Paolo | E
+Philips Stadion | E
+De Kuip | Feijenoord Stadion | E
+Morumbi | E
+Lusail Stadium | E
+Tokyo Dome | E
+Stadium Australia | Accor Stadium | E
+Optus Stadium | E
+Wimbledon | E
+Oracle Arena | E
+Spectrum Center | E
+Bank of America Stadium | E
+Lincoln Financial Field | E
+Heinz Field | Acrisure Stadium | E
+Estadio Nacional | E
+Red Star Stadium | Marakana | E
+Puskas Arena | E
+Ernst Happel Stadium | E
+Stade Louis II | E
+King Baudouin Stadium | Heysel | E
+Stadio Artemio Franchi | E
+Stadio Olimpico Grande Torino | E
+Volksparkstadion | E
 Hampden Park | L
 Estadio Monumental | El Monumental | L
 Ibrox | L
@@ -1052,18 +2109,86 @@ Big Bash League | Big Bash | E
 Saudi Pro League | E
 Scottish Premiership | E
 J1 League | J.League | E
-Primeira Liga | L
+EFL Championship | Championship | R
+Top 14 | R
+NPB | Nippon Professional Baseball | R
+PGA Tour | R
+LIV Golf | R
+ATP Tour | ATP | R
+WTA Tour | WTA | R
+NBA G League | G League | R
+Women's Super League | WSL | R
+Super Lig | E
+Brasileirao | Campeonato Brasileiro | E
+Argentine Primera Division | Liga Profesional | E
+A-League | E
+Chinese Super League | E
+K League | E
+Belgian Pro League | Jupiler Pro League | E
+Swiss Super League | E
+Austrian Bundesliga | E
+Russian Premier League | E
+Eliteserien | E
+Danish Superliga | E
+Ekstraklasa | E
+USL Championship | USL | E
+XFL | E
+USFL | E
+UFL | United Football League | E
+Arena Football League | E
+AHL | American Hockey League | E
+ECHL | E
+SHL | Swedish Hockey League | E
+Liiga | E
+DEL | E
+NBL | National Basketball League | E
+Liga ACB | ACB | E
+CBA | Chinese Basketball Association | E
+Premiership Rugby | Gallagher Premiership | E
+United Rugby Championship | URC; Pro14 | E
+KBO League | KBO | E
+CPBL | E
+Mexican League | LMB | E
+Pakistan Super League | PSL | E
+Caribbean Premier League | CPL | E
+The Hundred | E
+County Championship | E
+Sheffield Shield | E
+Major League Cricket | E
+NLL | National Lacrosse League | E
+PLL | Premier Lacrosse League | E
+AUDL | E
+Major League Rugby | MLR | E
+LPGA Tour | LPGA | E
+PFL | Professional Fighters League | E
+Liga F | E
+Serie B | E
+Segunda Division | LaLiga 2; LaLiga Hypermotion | E
+Ligue 2 | E
+League One | E
+League Two | E
+2. Bundesliga | E
+Scottish Championship | E
+Frauen-Bundesliga | E
+Champions Hockey League | E
+Basketball Champions League | E
+EuroCup | E
+BBL | Basketball Bundesliga | E
+Greek Super League | E
+Ukrainian Premier League | E
+SA20 | E
+Primeira Liga | Liga Portugal | L
 Indian Super League | L
 Pro Kabaddi League | L
 PWHL | M
 Allsvenskan | M
 
 ## sport-0032 | easy | Name a piece of sports equipment
-Ball | C
+Ball | Basketball; Football; Soccer ball; Tennis ball; Baseball; Golf ball; Volleyball; Rugby ball; Cricket ball | C
 Bat | C
 Racket | Racquet | C
 Helmet | C
-Golf club | C
+Golf club | Putter; Driver; Iron; Wedge | C
 Hockey stick | C
 Glove | Baseball glove; Mitt | C
 Net | C
@@ -1079,7 +2204,7 @@ Javelin | R
 Discus | R
 Paddle | R
 Dumbbell | R
-Mouthguard | R
+Mouthguard | Gum shield; Mouthpiece | R
 Snowboard | R
 Surfboard | R
 Frisbee | R
@@ -1089,6 +2214,106 @@ Balance beam | E
 Hurdle | E
 Starting blocks | E
 Kettlebell | E
+Shoulder pads | R
+Knee pads | R
+Goalposts | Goal | R
+Hoop | Basket; Basketball hoop | R
+Tee | Golf tee | R
+Skates | Ice skates | R
+Ski poles | Poles | R
+Bicycle | Bike | R
+Jump rope | Skipping rope | R
+Barbell | R
+Oar | R
+Bow | Bow and arrow | R
+Punching bag | Heavy bag | R
+Wicket | Stumps | R
+Whistle | R
+Darts | Dart | R
+Cue | Pool cue; Snooker cue | R
+Jersey | Kit; Uniform | R
+Trainers | Sneakers; Running shoes | R
+Elbow pads | E
+Roller skates | E
+Inline skates | Rollerblades | E
+Treadmill | E
+Kayak | E
+Canoe | E
+Wetsuit | E
+Swimsuit | Swimming costume | E
+Swim cap | E
+Flippers | Fins | E
+Snorkel | E
+Arrow | E
+Target | E
+Quiver | E
+Rifle | E
+Foil | E
+Sabre | Saber | E
+Fencing mask | E
+Hand wraps | E
+Headgear | Headguard | E
+Athletic cup | Jockstrap | E
+Chest protector | E
+Catcher's mask | E
+Bails | E
+Starting pistol | E
+Stopwatch | E
+Cones | Cone | E
+Medicine ball | E
+Yoga mat | Mat | E
+Resistance band | E
+Trampoline | E
+Parallel bars | E
+Rings | Still rings | E
+Uneven bars | E
+Vaulting horse | Vault; Vaulting table | E
+Springboard | E
+Diving board | E
+Harness | E
+Carabiner | E
+Chalk | E
+Crampons | E
+Ice axe | E
+Sled | Sledge; Toboggan | E
+Lacrosse stick | E
+Curling broom | Broom | E
+Hammer | E
+Dartboard | E
+Bowling pin | Pins | E
+Golf bag | E
+Sweatband | Headband | E
+Spikes | Running spikes | E
+Saddle | E
+Bridle | E
+Stirrups | E
+Riding crop | Whip | E
+Wakeboard | E
+Water skis | E
+Bodyboard | E
+Paddleboard | E
+Sail | E
+Fishing rod | Rod | E
+Bobsled | E
+Skeleton sled | E
+Luge sled | E
+Bowling ball | E
+Batting gloves | E
+Batting helmet | E
+Face mask | E
+Goalie pads | E
+Kick tee | E
+Tackle bag | E
+Scrum machine | E
+Pole vault pole | Vaulting pole | E
+Climbing rope | E
+Climbing shoes | E
+Life jacket | E
+Wristband | E
+Weight plates | E
+Bench press | E
+Rowing machine | E
+Exercise bike | E
 Hurley | L
 Epee | L
 Curling stone | L
@@ -1120,6 +2345,117 @@ Kosuke Kitajima | Kitajima | E
 Aaron Peirsol | Peirsol | E
 Alexander Popov | Popov | E
 Sun Yang | E
+Dara Torres | Torres | R
+Jenny Thompson | R
+Amy Van Dyken | Van Dyken | R
+Gary Hall Jr. | Gary Hall | R
+Lilly King | R
+Simone Manuel | Manuel | R
+Federica Pellegrini | Pellegrini | R
+Sarah Sjostrom | Sjostrom | R
+Kaylee McKeown | R
+Kyle Chalmers | Chalmers | R
+Cate Campbell | R
+Leisel Jones | R
+Stephanie Rice | R
+Murray Rose | R
+Tom Dean | R
+Inge de Bruijn | De Bruijn | R
+Katinka Hosszu | Hosszu; Iron Lady | R
+Tom Dolan | E
+Lenny Krayzelburg | Krayzelburg | E
+Brendan Hansen | E
+Jason Lezak | Lezak | E
+Nathan Adrian | E
+Cullen Jones | E
+Ryan Murphy | E
+Chase Kalisz | Kalisz | E
+Bobby Finke | Finke | E
+Allison Schmitt | Schmitt | E
+Dana Vollmer | Vollmer | E
+Rebecca Soni | Soni | E
+Mollie O'Callaghan | O'Callaghan | E
+Bronte Campbell | E
+Libby Trickett | Libby Lenton | E
+Susie O'Neill | E
+Petria Thomas | E
+Jodie Henry | E
+Michael Klim | Klim | E
+Duncan Armstrong | E
+Jon Sieben | E
+Ranomi Kromowidjojo | Kromowidjojo | E
+Femke Heemskerk | E
+Florent Manaudou | E
+Laure Manaudou | E
+Yannick Agnel | Agnel | E
+Camille Muffat | E
+Alain Bernard | E
+Fabien Gilot | E
+Gregorio Paltrinieri | Paltrinieri | E
+Nicolo Martinenghi | Martinenghi | E
+Thomas Ceccon | Ceccon | E
+Britta Steffen | E
+Michael Gross | E
+Duncan Goodhew | Goodhew | E
+David Wilkie | E
+Adrian Moorhouse | E
+Duncan Scott | E
+James Guy | E
+Matt Richards | E
+Ye Shiwen | E
+Pan Zhanle | E
+Zhang Yufei | E
+Wang Shun | E
+Daichi Suzuki | E
+Yui Ohashi | E
+Kosuke Hagino | Hagino | E
+Tamas Darnyi | Darnyi | E
+Kristof Milak | Milak | E
+Daniel Gyurta | Gyurta | E
+Vladimir Salnikov | Salnikov | E
+Yevgeny Sadovyi | E
+Evgeny Rylov | Rylov | E
+Ruta Meilutyte | Meilutyte | E
+Ahmed Hafnaoui | E
+Oussama Mellouli | E
+Joseph Schooling | Schooling | E
+Kirsty Coventry | Coventry | E
+Penny Oleksiak | Oleksiak | E
+Maggie Mac Neil | E
+Mark Tewksbury | E
+Alex Baumann | E
+Victor Davis | E
+Anthony Nesty | E
+Cesar Cielo | Cielo | E
+Tom Jager | E
+Rowdy Gaines | E
+Pablo Morales | E
+Mike Barrowman | E
+John Naber | E
+Don Schollander | Schollander | E
+Debbie Meyer | E
+Tracy Caulkins | Caulkins | E
+Mary T. Meagher | Mary Meagher | E
+Brooke Bennett | E
+Anthony Ervin | E
+Peter Vanderkaay | E
+Klete Keller | E
+Tyler Clary | E
+Matt Grevers | E
+Conor Dwyer | E
+Regan Smith | E
+Torri Huske | E
+Kate Douglass | E
+Gretchen Walsh | E
+Ryan Held | E
+Ian Crocker | E
+Nancy Hogshead | E
+Summer Sanders | E
+Park Tae-hwan | E
+Mireia Belmonte | Belmonte | E
+Buster Crabbe | E
+Eleanor Holm | E
+Adolph Kiefer | E
 Duke Kahanamoku | Kahanamoku | L
 Krisztina Egerszegi | Egerszegi | L
 Kristin Otto | L
@@ -1152,6 +2488,96 @@ Li Ning | E
 Daiki Hashimoto | Hashimoto | E
 Jade Carey | E
 Alexei Nemov | Nemov | E
+McKayla Maroney | Maroney | R
+Jordyn Wieber | Wieber | R
+Laurie Hernandez | Hernandez | R
+Dominique Moceanu | Moceanu | R
+Bart Conner | Conner | R
+Alina Kabaeva | Kabaeva | R
+Carlos Yulo | Yulo | R
+Kyla Ross | E
+Madison Kocian | E
+Hezly Rivera | E
+Amanda Borden | E
+Amy Chow | E
+Jaycie Phelps | E
+Peter Vidmar | Vidmar | E
+Tim Daggett | E
+Mitch Gaylord | E
+Kenzo Shirai | E
+Shinnosuke Oka | E
+Mitsuo Tsukahara | Tsukahara | E
+Takashi Ono | E
+Yukio Endo | E
+Akinori Nakayama | E
+Koji Gushiken | E
+Hiroyuki Tomita | E
+Alexander Dityatin | Dityatin | E
+Dmitry Bilozerchev | E
+Valeri Liukin | E
+Polina Astakhova | E
+Ludmilla Tourischeva | Tourischeva | E
+Nellie Kim | E
+Elena Shushunova | E
+Svetlana Boginskaya | E
+Tatiana Gutsu | E
+Aliya Mustafina | Mustafina | E
+Angelina Melnikova | E
+Vladislava Urazova | E
+Viktoria Listunova | E
+Nikita Nagornyy | E
+Artur Dalaloyan | E
+David Belyavskiy | E
+Ecaterina Szabo | Szabo | E
+Simona Amanar | Amanar | E
+Andreea Raducan | Raducan | E
+Catalina Ponor | Ponor | E
+Sandra Izbasa | Izbasa | E
+Daniela Silivas | Silivas | E
+Lavinia Milosovici | E
+Eva Bosakova | E
+Lou Yun | E
+Li Xiaoshuang | E
+Yang Wei | E
+Zou Kai | E
+Li Xiaopeng | E
+Teng Haibin | E
+Feng Zhe | E
+Deng Linlin | E
+He Kexin | E
+Cheng Fei | E
+Zou Jingyuan | E
+Liu Yang | E
+Zhou Yaqin | E
+Fabian Hambuchen | Hambuchen | E
+Andreas Wecker | E
+Rhys McClenaghan | E
+Arthur Zanetti | E
+Sanne Wevers | E
+Nina Derwael | E
+Kaylia Nemour | E
+Oleg Verniaiev | E
+Artem Dolgopyat | E
+Dimosthenis Tampakos | E
+Eleftherios Petrounias | E
+Ioannis Melissanidis | E
+Gervasio Deferr | E
+Marius Urzica | E
+Jury Chechi | E
+Igor Cassina | E
+Kyle Shewfelt | E
+Yevgeniya Kanayeva | Kanayeva | E
+Margarita Mamun | E
+Yulia Barsukova | E
+Linoy Ashram | E
+Darja Varfolomeev | E
+Marina Lobatch | E
+Ekaterina Serebrianskaya | E
+Rosie MacLennan | E
+Dong Dong | E
+Lu Chunlong | E
+Ivan Litvinovich | E
+Bryony Page | E
 Nikolai Andrianov | Andrianov | L
 Vitaly Scherbo | Scherbo | L
 Epke Zonderland | Zonderland | L
@@ -1160,33 +2586,33 @@ Lilia Podkopayeva | Podkopayeva | M
 
 ## sport-0035 | hard | Name a member of MLB's 500 home run club
 notes: As of the end of the 2025 season.
-Babe Ruth | Ruth | C
+Babe Ruth | Ruth; Babe; Bambino; Sultan of Swat | C
 Barry Bonds | Bonds | C
-Hank Aaron | Aaron | C
+Hank Aaron | Aaron; Hammerin' Hank; Hammering Hank | C
 Alex Rodriguez | A-Rod | C
-Ken Griffey Jr. | Ken Griffey; Griffey | C
-Mickey Mantle | Mantle | C
-Willie Mays | Mays | C
+Ken Griffey Jr. | Ken Griffey; Griffey; Junior; Griffey Jr | C
+Mickey Mantle | Mantle; The Mick | C
+Willie Mays | Mays; Say Hey Kid | C
 Albert Pujols | Pujols | U
 Sammy Sosa | Sosa | U
 Mark McGwire | McGwire | U
 David Ortiz | Big Papi; Ortiz | U
-Ted Williams | U
-Reggie Jackson | U
-Miguel Cabrera | Cabrera | U
+Ted Williams | Williams; Splendid Splinter; Teddy Ballgame | U
+Reggie Jackson | Mr. October; Jackson | U
+Miguel Cabrera | Cabrera; Miggy | U
 Jim Thome | Thome | R
-Manny Ramirez | R
-Frank Thomas | R
-Mike Schmidt | Schmidt | R
+Manny Ramirez | Manny; Ramirez | R
+Frank Thomas | Big Hurt; Thomas | R
+Mike Schmidt | Schmidt; Michael Jack Schmidt | R
 Rafael Palmeiro | Palmeiro | R
-Frank Robinson | R
-Ernie Banks | Banks | R
+Frank Robinson | Robinson | R
+Ernie Banks | Banks; Mr. Cub | R
 Harmon Killebrew | Killebrew | E
-Jimmie Foxx | Foxx | E
-Willie McCovey | McCovey | E
-Gary Sheffield | Sheffield | E
-Eddie Mathews | L
-Eddie Murray | L
+Jimmie Foxx | Foxx; Double X; Jimmy Foxx | E
+Willie McCovey | McCovey; Stretch | E
+Gary Sheffield | Sheffield; Sheff | E
+Eddie Mathews | Mathews | L
+Eddie Murray | Murray; Steady Eddie | L
 Mel Ott | Ott | M
 
 ## sport-0036 | easy | Name an extreme sport
@@ -1217,6 +2643,39 @@ Sandboarding | E
 Zorbing | E
 Aggressive inline skating | Inline skating | E
 Slacklining | Highlining | E
+Bouldering | R
+Mountaineering | R
+Freestyle motocross | FMX | R
+Caving | Spelunking | R
+Free solo | Free soloing | R
+Longboarding | Downhill longboarding | R
+Snowkiting | E
+Freeskiing | Freestyle skiing | E
+Extreme skiing | Big mountain skiing | E
+Downhill mountain biking | Downhill biking | E
+Supercross | E
+Paramotoring | Paramotor | E
+Ziplining | E
+Whitewater kayaking | Extreme kayaking | E
+Scootering | Freestyle scootering | E
+Mountainboarding | E
+Buildering | E
+Abseiling | Rappelling | E
+Aerobatics | E
+Snowmobiling | Snocross | E
+Ultramarathon | Ultra running | E
+Adventure racing | E
+Skyrunning | E
+Obstacle course racing | Tough Mudder; Spartan Race | E
+Shark cage diving | E
+Hydrospeed | Riverboarding | E
+Coasteering | E
+Trials | Trial biking | E
+Dirt jumping | E
+Speed skiing | E
+Proximity flying | E
+Tow-in surfing | E
+Cliff jumping | E
 Volcano boarding | L
 Speed flying | L
 Canyoning | L
@@ -1227,10 +2686,10 @@ Skysurfing | M
 notes: As of the 2025 final.
 Pep Guardiola | Guardiola | C
 Carlo Ancelotti | Ancelotti | C
-Alex Ferguson | Ferguson; Sir Alex Ferguson; Fergie | C
-Jose Mourinho | Mourinho | C
-Jurgen Klopp | Klopp | C
-Zinedine Zidane | Zidane | C
+Alex Ferguson | Ferguson; Sir Alex Ferguson; Fergie; Sir Alex | C
+Jose Mourinho | Mourinho; Special One | C
+Jurgen Klopp | Klopp; Kloppo | C
+Zinedine Zidane | Zidane; Zizou | C
 Rafael Benitez | Benitez | U
 Luis Enrique | U
 Johan Cruyff | Cruyff | U
@@ -1241,8 +2700,8 @@ Hansi Flick | Flick | U
 Thomas Tuchel | Tuchel | U
 Louis van Gaal | Van Gaal | U
 Bob Paisley | Paisley | R
-Brian Clough | Clough | R
-Matt Busby | Busby | R
+Brian Clough | Clough; Cloughie | R
+Matt Busby | Busby; Sir Matt Busby | R
 Arrigo Sacchi | Sacchi | R
 Fabio Capello | Capello | R
 Marcello Lippi | Lippi | R
@@ -1254,6 +2713,15 @@ Guus Hiddink | Hiddink | E
 Joe Fagan | Fagan | E
 Helenio Herrera | Herrera | E
 Miguel Munoz | Munoz | E
+Giovanni Trapattoni | Trapattoni; Trap | R
+Jock Stein | Stein | R
+Jose Villalonga | Villalonga | E
+Luis Carniglia | Carniglia | E
+Stefan Kovacs | Kovacs | E
+Emerich Jenei | Jenei | E
+Artur Jorge | E
+Ljupko Petrovic | Petrovic | E
+Raymond Goethals | Goethals | E
 Bela Guttmann | Guttmann | L
 Udo Lattek | Lattek | L
 Nereo Rocco | Rocco | L
@@ -1290,6 +2758,163 @@ Dick Fosbury | Fosbury | E
 Paavo Nurmi | Nurmi | E
 Linford Christie | Christie | E
 Steve Ovett | Ovett | E
+Justin Gatlin | Gatlin | U
+Maurice Greene | R
+Donovan Bailey | Bailey | U
+Wilma Rudolph | Rudolph | U
+Gail Devers | Devers | U
+Yohan Blake | Blake | R
+Faith Kipyegon | Kipyegon | R
+Sifan Hassan | Hassan | R
+Hicham El Guerrouj | El Guerrouj | U
+David Rudisha | Rudisha | R
+Jakob Ingebrigtsen | Ingebrigtsen | R
+Jan Zelezny | Zelezny | R
+Neeraj Chopra | Chopra | R
+Ryan Crouser | Crouser | R
+Javier Sotomayor | Sotomayor | R
+Sergey Bubka | Bubka | U
+Yelena Isinbayeva | Isinbayeva | U
+Jonathan Edwards | U
+Ashton Eaton | Eaton | R
+Bruce Jenner | Caitlyn Jenner; Jenner | U
+Jim Thorpe | Thorpe | U
+Liu Xiang | U
+Valerie Adams | R
+Christian Taylor | R
+Asafa Powell | Powell | R
+Veronica Campbell-Brown | Campbell-Brown | R
+Julien Alfred | R
+Letsile Tebogo | Tebogo | R
+Andre De Grasse | De Grasse | R
+Marcell Jacobs | Jacobs | R
+Harold Abrahams | Abrahams | R
+Eric Liddell | Liddell | R
+Allan Wells | E
+Valeriy Borzov | Borzov | E
+Jim Hines | E
+Bob Hayes | E
+Tommie Smith | E
+Lee Evans | E
+Wyomia Tyus | Tyus | E
+Sanya Richards-Ross | Sanya Richards | E
+Shericka Jackson | E
+Gabby Thomas | E
+Marileidy Paulino | Paulino | E
+Femke Bol | Bol | E
+Beatrice Chebet | Chebet | E
+Vivian Cheruiyot | E
+Tirunesh Dibaba | Dibaba | E
+Meseret Defar | Defar | E
+Derartu Tulu | Tulu | E
+Joan Benoit | Joan Benoit Samuelson | E
+Rosa Mota | E
+Naoko Takahashi | E
+Mizuki Noguchi | E
+Samuel Wanjiru | Wanjiru | E
+Stephen Kiprotich | E
+Tamirat Tola | E
+Frank Shorter | Shorter | E
+Waldemar Cierpinski | E
+Gelindo Bordin | E
+Hwang Young-cho | E
+Josiah Thugwane | E
+Stefano Baldini | E
+Lasse Viren | Viren | E
+Noureddine Morceli | Morceli | E
+Said Aouita | Aouita | E
+Kip Keino | Kipchoge Keino | E
+Herb Elliott | E
+Peter Snell | Snell | E
+Cole Hocker | E
+Emmanuel Wanyonyi | E
+Taoufik Makhloufi | E
+Matthew Centrowitz | Centrowitz | E
+Asbel Kiprop | E
+Ezekiel Kemboi | Kemboi | E
+Conseslus Kipruto | E
+Soufiane El Bakkali | E
+Andreas Thorkildsen | E
+Arshad Nadeem | E
+Thomas Rohler | E
+Keshorn Walcott | E
+Parry O'Brien | E
+Tomasz Majewski | E
+Ulf Timmermann | E
+Daniel Stahl | E
+Robert Harting | Harting | E
+Virgilijus Alekna | Alekna | E
+Mac Wilkins | E
+Anita Wlodarczyk | Wlodarczyk | E
+Yuriy Sedykh | Sedykh | E
+Koji Murofushi | E
+Ethan Katzberg | E
+Gong Lijiao | E
+Sandra Perkovic | Perkovic | E
+Valarie Allman | E
+Barbora Spotakova | Spotakova | E
+Haruka Kitaguchi | E
+Mutaz Barshim | Barshim | E
+Gianmarco Tamberi | Tamberi | E
+Hamish Kerr | E
+Charles Austin | E
+Stefan Holm | E
+Mariya Lasitskene | E
+Yaroslava Mahuchikh | E
+Ruth Beitia | E
+Renaud Lavillenie | Lavillenie | E
+Thiago Braz | E
+Stacy Dragila | E
+Katerina Stefanidi | E
+Katie Moon | Katie Nageotte | E
+Nina Kennedy | E
+Dwight Phillips | E
+Greg Rutherford | Rutherford | E
+Jeff Henderson | E
+Miltiadis Tentoglou | Tentoglou | E
+Ralph Boston | E
+Lynn Davies | E
+Mary Rand | E
+Heike Drechsler | Drechsler | E
+Brittney Reese | E
+Tianna Bartoletta | E
+Malaika Mihambo | Mihambo | E
+Tara Davis-Woodhall | E
+Pedro Pichardo | E
+Viktor Saneyev | E
+Yulimar Rojas | Rojas | E
+Thea LaFond | E
+Caterine Ibarguen | Ibarguen | E
+Kenny Harrison | E
+Bryan Clay | E
+Dan O'Brien | E
+Rafer Johnson | E
+Damian Warner | E
+Roman Sebrle | E
+Erki Nool | E
+Nafissatou Thiam | Thiam | E
+Denise Lewis | E
+Mary Peters | E
+Ghada Shouaa | E
+Carolina Kluft | Kluft | E
+Kevin Young | E
+Felix Sanchez | E
+Angelo Taylor | E
+Rai Benjamin | E
+Dalilah Muhammad | E
+Sally Gunnell | Gunnell | E
+Nawal El Moutawakel | E
+Kirani James | R
+Grant Holloway | Holloway | R
+Caster Semenya | Semenya | R
+Shaunae Miller-Uibo | Miller-Uibo | R
+Christine Ohuruogu | Ohuruogu | R
+Marie-Jose Perec | Perec | R
+Athing Mu | R
+Keely Hodgkinson | Hodgkinson | R
+Joshua Cheptegei | Cheptegei | R
+Jeremy Wariner | Wariner | R
+Sha'Carri Richardson | R
 Al Oerter | Oerter | L
 Wayde van Niekerk | Van Niekerk | L
 Karsten Warholm | Warholm | L
@@ -1298,34 +2923,67 @@ Bob Mathias | M
 
 ## sport-0039 | medium | Name a wrestler who has held a WWE world championship
 notes: WWF/WWE Championship or World Heavyweight Championship, as of 2025.
-Hulk Hogan | Hogan | C
+Hulk Hogan | Hogan; Hulkster; Terry Bollea | C
 The Rock | Dwayne Johnson | C
-Stone Cold Steve Austin | Steve Austin; Stone Cold | C
+Stone Cold Steve Austin | Steve Austin; Stone Cold; Austin | C
 John Cena | Cena | C
-The Undertaker | C
-Triple H | HHH | C
-Randy Orton | Orton | U
-Shawn Michaels | HBK | U
-Bret Hart | U
-Ric Flair | Flair | U
-Randy Savage | Macho Man | U
+The Undertaker | Taker; Deadman | C
+Triple H | HHH; Hunter Hearst Helmsley; Paul Levesque | C
+Randy Orton | Orton; Viper | U
+Shawn Michaels | HBK; Heartbreak Kid | U
+Bret Hart | Hitman; Bret Hitman Hart | U
+Ric Flair | Flair; Nature Boy | U
+Randy Savage | Macho Man; Macho Man Randy Savage | U
 Brock Lesnar | Lesnar | U
-Roman Reigns | Reigns | U
-Ultimate Warrior | U
+Roman Reigns | Reigns; Tribal Chief | U
+Ultimate Warrior | Warrior | U
 Kurt Angle | Angle | R
-Edge | R
+Edge | Adam Copeland | R
 Batista | Dave Bautista | R
 CM Punk | Punk | R
-Cody Rhodes | Cody | R
+Cody Rhodes | Cody; American Nightmare | R
 Seth Rollins | Rollins | R
-Kane | R
-Big Show | R
-Daniel Bryan | Bryan Danielson | E
+Kane | Glenn Jacobs | R
+Big Show | Paul Wight | R
+Daniel Bryan | Bryan Danielson; Bryan | E
 AJ Styles | E
 Chris Jericho | Jericho | E
 Eddie Guerrero | Guerrero | E
-Rey Mysterio | Mysterio | E
+Rey Mysterio | Mysterio; Rey | E
 Mick Foley | Mankind; Foley | E
+Andre the Giant | Andre | R
+Goldberg | Bill Goldberg | R
+Booker T | King Booker | R
+Sheamus | R
+The Miz | R
+Kofi Kingston | Kofi | R
+Drew McIntyre | R
+Bobby Lashley | Lashley | R
+Jeff Hardy | R
+Diesel | Kevin Nash | R
+Iron Sheik | R
+Sgt. Slaughter | Sergeant Slaughter | R
+Dean Ambrose | Jon Moxley | R
+Bray Wyatt | R
+JBL | John Bradshaw Layfield | R
+Buddy Rogers | E
+Ivan Koloff | E
+Stan Stasiak | E
+Superstar Billy Graham | Billy Graham | E
+Sycho Sid | Sid; Sid Justice | E
+Vince McMahon | Mr. McMahon | E
+Rob Van Dam | RVD | E
+Alberto Del Rio | Del Rio | E
+Jinder Mahal | E
+Big E | E
+Chris Benoit | Benoit | E
+Mark Henry | E
+The Great Khali | Khali | E
+Christian | E
+Dolph Ziggler | Ziggler | E
+Damian Priest | E
+Gunther | E
+Jey Uso | E
 Bruno Sammartino | Sammartino | L
 Bob Backlund | Backlund | L
 Yokozuna | L
@@ -1335,18 +2993,18 @@ Jack Swagger | M
 ## sport-0040 | hard | Name a circuit that has hosted a Formula One Grand Prix
 Monaco | Circuit de Monaco; Monte Carlo | C
 Silverstone | C
-Monza | C
+Monza | Autodromo Nazionale Monza | C
 Spa-Francorchamps | Spa | C
-Suzuka | C
-Interlagos | U
+Suzuka | Japan | C
+Interlagos | Sao Paulo; Brazil | U
 Circuit of the Americas | COTA; Austin | U
-Hungaroring | U
+Hungaroring | Budapest | U
 Albert Park | Melbourne | U
 Yas Marina | Abu Dhabi | U
 Marina Bay | Singapore | U
 Circuit Gilles Villeneuve | Montreal | U
-Zandvoort | R
-Imola | R
+Zandvoort | Netherlands | R
+Imola | Enzo e Dino Ferrari | R
 Red Bull Ring | Osterreichring; A1-Ring | R
 Baku City Circuit | Baku | R
 Bahrain International Circuit | Sakhir; Bahrain | R
@@ -1354,11 +3012,56 @@ Las Vegas Strip Circuit | Las Vegas | R
 Miami International Autodrome | Miami | R
 Circuit de Barcelona-Catalunya | Catalunya | R
 Hockenheim | Hockenheimring | E
-Nurburgring | E
-Sepang | E
+Nurburgring | Nordschleife | E
+Sepang | Malaysia | E
 Shanghai International Circuit | Shanghai | E
 Jeddah Corniche Circuit | Jeddah | E
 Indianapolis Motor Speedway | Indianapolis | E
+Adelaide | Adelaide Street Circuit | R
+Estoril | R
+Istanbul Park | Istanbul | R
+Magny-Cours | R
+Paul Ricard | Le Castellet | R
+Losail | Lusail; Qatar | R
+Fuji Speedway | Fuji | R
+Long Beach | R
+TI Circuit Aida | Aida; Okayama | E
+Anderstorp | Scandinavian Raceway | E
+AVUS | E
+Boavista | Porto | E
+Bremgarten | E
+Buenos Aires | Autodromo Oscar Galvez | E
+Caesars Palace | E
+Clermont-Ferrand | Charade | E
+Dallas | Fair Park | E
+Detroit | E
+Dijon-Prenois | Dijon | E
+Donington Park | Donington | E
+Jacarepagua | E
+Jarama | E
+Jerez | E
+Korea International Circuit | Yeongam | E
+Le Mans | Bugatti Circuit | E
+Mont-Tremblant | E
+Monsanto | E
+Montjuic | E
+Mosport | E
+Mugello | E
+Nivelles | E
+Phoenix | E
+Portimao | Algarve International Circuit | E
+Reims | Reims-Gueux | E
+Riverside | E
+Rouen | Rouen-Les-Essarts | E
+Sebring | E
+Sochi | Sochi Autodrom | E
+Valencia Street Circuit | Valencia | E
+Zeltweg | E
+Zolder | E
+Buddh International Circuit | Buddh; India | E
+Ain-Diab | Morocco | E
+Pedralbes | E
+Prince George Circuit | East London | E
 Kyalami | L
 Brands Hatch | L
 Watkins Glen | L
