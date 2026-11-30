@@ -139,6 +139,66 @@ Kingdom of Kush | Kush; Nubians; Kushites | L
 Akkadian Empire | Akkadians; Akkad | L
 Norte Chico | Caral | M
 Elam | Elamites | M
+Harappan civilization | Harappa; Harappans | E
+Kingdom of Judah | Judah | E
+Lycians | Lycia | E
+Carians | Caria | E
+Luwians | E
+Samnites | E
+Latins | E
+Sabines | E
+Iberians | E
+Celtiberians | E
+Lusitanians | E
+Garamantes | E
+Numidia | Numidians | E
+Kerma | Kerma culture | E
+Himyarite Kingdom | Himyar; Himyarites | E
+Qataban | E
+Chimú | E
+Paracas | Paracas culture | E
+Muisca | E
+Great Zimbabwe | E
+Yayoi | E
+Xia Dynasty | Xia | E
+Han Dynasty | E
+Qin Dynasty | E
+Liangzhu culture | Liangzhu | E
+Yangshao culture | Yangshao | E
+Sanxingdui | E
+Dong Son culture | Dong Son | E
+Funan | E
+Champa | E
+Totonac | Totonacs | E
+Purépecha | Tarascans | E
+Hallstatt culture | Hallstatt | E
+La Tène culture | La Tene | E
+Villanovan culture | Villanovans | E
+Trojans | Troy | E
+Sarmatians | E
+Cimmerians | E
+Ugarit | E
+Arameans | Aramaeans | E
+Chaldeans | Chaldea | E
+Ammonites | E
+Moabites | Moab | E
+Edomites | Edom | E
+Gutians | E
+Kingdom of Armenia | Ancient Armenia | E
+Colchis | E
+Sogdiana | Sogdians | E
+Oxus civilization | Bactria-Margiana Archaeological Complex; BMAC | E
+Kushan Empire | Kushans | E
+Saka | Sakas | E
+Chola dynasty | Cholas | E
+Pandya dynasty | Pandyas | E
+Anuradhapura Kingdom | Anuradhapura | E
+Hohokam | E
+Mogollon | E
+D'mt | E
+Mauretania | E
+Germanic peoples | Germanic tribes; Germans | E
+Ancient Britons | Britons | E
 
 ## hist-0003 | easy | Name a country that fought in World War II
 Germany | Nazi Germany; Third Reich | C
@@ -206,6 +266,8 @@ Thailand | L
 Mexico | L
 Mongolia | M
 Ethiopia | M
+Southern Rhodesia | Rhodesia | E
+Burma | Myanmar | E
 
 ## hist-0004 | easy | Name a famous inventor
 Thomas Edison | Edison | C
@@ -343,6 +405,137 @@ Elisha Otis | Otis | L
 Charles Babbage | Babbage | L
 Garrett Morgan | M
 Philo Farnsworth | Farnsworth | M
+Charles Wheatstone | Wheatstone | E
+William Fothergill Cooke | E
+Elisha Gray | E
+Antonio Meucci | Meucci | E
+Zénobe Gramme | E
+Émile Gagnan | E
+Edwin Budding | E
+Walter Frederick Morrison | E
+Ruth Wakefield | E
+Patricia Bath | E
+Marie Van Brittan Brown | E
+Sarah Boone | E
+Bette Nesmith Graham | E
+Ruth Handler | E
+Mary Phelps Jacob | E
+Theodore Maiman | E
+Gordon Gould | E
+Seymour Cray | E
+Shuji Nakamura | E
+Nick Holonyak | E
+Momofuku Ando | E
+Gunpei Yokoi | E
+Sakichi Toyoda | E
+Mikhail Kalashnikov | Kalashnikov | E
+Alexander Popov | E
+Léon Theremin | E
+Pavel Yablochkov | E
+Konstantin Tsiolkovsky | Tsiolkovsky | E
+Wallace Carothers | E
+Roy Plunkett | E
+Spencer Silver | E
+Art Fry | E
+Harry Coover | E
+John Pemberton | E
+Jacob Davis | E
+Earl Tupper | E
+George de Mestral | E
+László Bíró | Biro | E
+Lewis Waterman | E
+Otto Rohwedder | E
+Charles Strite | E
+John Harvey Kellogg | E
+Hubert Cecil Booth | E
+James Murray Spangler | E
+Jesse W. Reno | E
+Alexander Parkes | E
+John Wesley Hyatt | E
+Gail Borden | E
+Jethro Tull | E
+John Fitch | E
+Charles Parsons | E
+Henry Bessemer | Bessemer | E
+John Browning | E
+Ottmar Mergenthaler | E
+William Painter | E
+Ole Evinrude | E
+Melitta Bentz | E
+Walter Diemer | E
+Frank Epperson | E
+Chester Greenwood | E
+Charles Fey | E
+James Ritty | E
+Herman Hollerith | E
+Konrad Zuse | E
+John Mauchly | E
+J. Presper Eckert | E
+John Vincent Atanasoff | E
+Tommy Flowers | E
+Federico Faggin | E
+Ted Hoff | E
+Robert Metcalfe | E
+Bob Kahn | E
+Ray Tomlinson | E
+Frank J. Sprague | E
+Charles F. Brush | E
+George Pullman | E
+Eli Terry | E
+Jan Ernst Matzeliger | E
+Alexander Miles | E
+Frederick McKinley Jones | E
+Mark Dean | E
+Gerald Lawson | Jerry Lawson | E
+James West | E
+Valerie Thomas | E
+Norbert Rillieux | E
+Thomas L. Jennings | E
+Wilson Greatbatch | E
+Godfrey Hounsfield | E
+Raymond Damadian | E
+René Laennec | E
+Willem Kolff | E
+Robert Bunsen | E
+Zacharias Janssen | E
+Abbas ibn Firnas | E
+Su Song | E
+Robert Moog | Bob Moog | E
+Les Paul | E
+Leo Fender | E
+Adolphe Sax | E
+Bartolomeo Cristofori | E
+Thomas Midgley Jr. | Thomas Midgley | E
+Nils Bohlin | E
+John Peake Knight | E
+Robert William Thomson | E
+Kirkpatrick Macmillan | E
+John Kemp Starley | E
+Étienne Lenoir | E
+Wilhelm Maybach | E
+Felix Wankel | E
+Montgolfier brothers | Montgolfier | E
+Otto Lilienthal | E
+George Cayley | E
+Alberto Santos-Dumont | Santos-Dumont | E
+Glenn Curtiss | E
+Juan de la Cierva | E
+John Philip Holland | E
+Cornelis Drebbel | E
+Robert Whitehead | E
+Sergei Korolev | E
+Jacques Cousteau | E
+Otis Boykin | E
+Thomas Crapper | E
+Hans Geiger | E
+Ányos Jedlik | E
+Hiram Percy Maxim | E
+Benjamin Holt | E
+Lester Pelton | E
+Arthur Wynne | E
+Walter Brattain | E
+John Bardeen | E
+Charles Townes | E
 
 ## hist-0005 | easy | Name a famous explorer
 Christopher Columbus | Columbus | C
@@ -443,6 +636,98 @@ Zheng He | L
 Bartolomeu Dias | Dias | L
 Abel Tasman | Tasman | M
 Matthew Henson | Henson | M
+John Smith | E
+Pánfilo de Narváez | E
+Estevanico | Esteban the Moor | E
+Lope de Aguirre | E
+Pedro de Valdivia | E
+Diego de Almagro | E
+Étienne Brûlé | E
+Pierre-Esprit Radisson | E
+Samuel Hearne | E
+Sacagawea | Sacajawea | E
+Kit Carson | E
+John Wesley Powell | E
+Willem Janszoon | E
+Dirk Hartog | E
+Luis Váez de Torres | E
+Joseph Banks | E
+John McDouall Stuart | E
+Edward John Eyre | E
+Heinrich Barth | E
+René Caillié | E
+Pierre Savorgnan de Brazza | E
+Samuel Baker | E
+James Bruce | E
+Mary Kingsley | E
+Sven Hedin | E
+Aurel Stein | E
+Nikolay Przhevalsky | Przhevalsky | E
+Francis Younghusband | E
+Alexandra David-Néel | E
+Faxian | Fa-Hien | E
+William of Rubruck | E
+Giovanni da Pian del Carpine | E
+Afanasy Nikitin | E
+Semyon Dezhnev | E
+Fabian Gottlieb von Bellingshausen | Bellingshausen | E
+Tom Crean | E
+Lawrence Oates | E
+Edward Wilson | E
+Richard E. Byrd | Richard Byrd | E
+Umberto Nobile | E
+Frederick Cook | E
+Knud Rasmussen | E
+Vilhjalmur Stefansson | E
+Adrien de Gerlache | E
+Otto Sverdrup | E
+George Mallory | E
+Don Walsh | E
+Sylvia Earle | E
+William Beebe | E
+Auguste Piccard | E
+Alan Shepard | E
+Michael Collins | E
+Alexei Leonov | E
+Sally Ride | E
+Thorfinn Karlsefni | E
+Ingólfr Arnarson | Ingolf Arnarson | E
+Nearchus | E
+Harkhuf | E
+Kupe | E
+Tupaia | E
+Juan de Fuca | E
+Juan Díaz de Solís | E
+Alonso de Ojeda | E
+Vicente Yáñez Pinzón | E
+Sebastián Vizcaíno | E
+Juan Bautista de Anza | E
+Bartholomew Gosnold | E
+John Davis | E
+Humphrey Gilbert | E
+Thomas Cavendish | E
+George Bass | E
+Jacob Roggeveen | E
+Nicolas Baudin | E
+Antoine Bruni d'Entrecasteaux | E
+Gaspar Corte-Real | E
+Antonio Pigafetta | E
+Fernão Mendes Pinto | E
+Pêro da Covilhã | E
+Gil Eanes | E
+Juan de Grijalva | E
+Jean Ribault | E
+Louis Hennepin | E
+Pierre Gaultier de La Vérendrye | La Vérendrye | E
+Jean Nicolet | E
+John Rae | E
+William Edward Parry | E
+Francis Leopold McClintock | E
+Robert McClure | E
+John Ross | E
+Jeanne Baret | E
+Hernando de Alarcón | E
+Gaspar de Portolá | E
 
 ## hist-0006 | easy | Name an empire from history
 Roman Empire | Rome; Romans | C
@@ -549,6 +834,52 @@ Assyrian Empire | Assyria | L
 Khmer Empire | L
 Songhai Empire | M
 Maurya Empire | Mauryan Empire | M
+Median Empire | E
+Avar Khaganate | E
+Khazar Khaganate | E
+Uyghur Khaganate | E
+Rouran Khaganate | E
+Xiongnu Empire | E
+Liao Dynasty | E
+Jin Dynasty | E
+Toungoo Empire | E
+Pagan Empire | E
+Sokoto Caliphate | E
+Mutapa Empire | Monomotapa | E
+Wassoulou Empire | E
+Toucouleur Empire | E
+Kaabu Empire | E
+Jolof Empire | E
+Lunda Empire | E
+Luba Empire | E
+Rozvi Empire | E
+Adal Sultanate | E
+Almoravid Empire | Almoravids | E
+Almohad Caliphate | Almohads | E
+Ayyubid Sultanate | Ayyubids | E
+Caliphate of Córdoba | Cordoba Caliphate | E
+Ghurid Empire | E
+Chalukya Empire | E
+Satavahana Empire | E
+Afsharid Empire | E
+Sultanate of Rum | E
+Northern Yuan | E
+Empire of Nicaea | E
+Western Roman Empire | E
+Gallic Empire | E
+North Sea Empire | E
+Second French Empire | E
+Central African Empire | E
+Empire of Haiti | E
+Chimú Empire | E
+Purépecha Empire | Tarascan Empire | E
+Tiwanaku Empire | E
+Comanche Empire | Comancheria | E
+Mitanni | E
+Elamite Empire | E
+Habsburg Empire | E
+Empire of Vietnam | E
+Manchukuo | E
 
 ## hist-0007 | easy | Name a famous queen from history
 Queen Elizabeth II | Elizabeth II | C
@@ -663,6 +994,102 @@ Christina of Sweden | Queen Christina; Christina | L
 Empress Wu | Wu Zetian | L
 Zenobia | M
 Njinga | Queen Nzinga; Nzinga | M
+Henrietta Maria | E
+Anne of Denmark | E
+Catherine of Valois | E
+Matilda of Flanders | E
+Mary Tudor, Queen of France | E
+Berengaria of Navarre | E
+Eleanor of Provence | E
+Anne of Bohemia | E
+Joan of Navarre | E
+Mary of Modena | E
+Elizabeth of Bohemia | Winter Queen | E
+Hortense de Beauharnais | Queen Hortense | E
+Marie Louise of Austria | Empress Marie Louise | E
+Empress Eugénie | Eugénie de Montijo; Eugenie | E
+Catherine I of Russia | E
+Elizabeth of Russia | Empress Elizabeth | E
+Anna of Russia | Empress Anna | E
+Maria Feodorovna | E
+Queen Sirikit | Sirikit | E
+Queen Sonja | E
+Queen Mathilde | E
+Queen Paola | E
+Queen Fabiola | E
+Astrid of Sweden | Queen Astrid | E
+Empress Michiko | E
+Empress Masako | E
+Farah Pahlavi | Farah Diba | E
+Ranavalona II | E
+Sālote Tupou III | Queen Salote | E
+Queen Emma of Hawaii | E
+Kapiʻolani | Queen Kapiolani | E
+Empress Jingū | E
+Empress Suiko | E
+Empress Lü | Lü Zhi | E
+Irene of Athens | E
+Empress Zoe | E
+Pulcheria | E
+Cleopatra Selene II | E
+Berenice II | E
+Arsinoe IV | E
+Ahmose-Nefertari | E
+Puabi | E
+Kubaba | E
+Athaliah | E
+Bathsheba | E
+Vashti | E
+Salome Alexandra | E
+Cartimandua | E
+Teuta | E
+Amalasuntha | E
+Brunhilda of Austrasia | Brunhild | E
+Fredegund | E
+Clotilde | E
+Theodelinda | E
+Adelaide of Italy | E
+Theophanu | E
+Olga of Kiev | Saint Olga | E
+Urraca of León and Castile | Urraca | E
+Petronilla of Aragon | E
+Elisabeth of Valois | E
+Bona Sforza | E
+Anna Jagiellon | E
+Marie Leszczyńska | E
+Marguerite de Navarre | Margaret of Navarre | E
+Jeanne d'Albret | E
+Joanna I of Naples | E
+Désirée Clary | Queen Desideria | E
+Hedvig Eleonora | E
+Maud of Wales | Queen Maud | E
+Victoria Eugenie of Battenberg | Queen Ena | E
+Marie of Romania | Queen Marie | E
+Elisabeth of Wied | Carmen Sylva | E
+Geraldine of Albania | Queen Geraldine | E
+Olga Constantinovna of Russia | Queen Olga of Greece | E
+Frederica of Hanover | Queen Frederica | E
+Margherita of Savoy | Queen Margherita | E
+Maria II of Portugal | E
+Begum Hazrat Mahal | E
+Rani Durgavati | E
+Rani Padmini | Padmavati | E
+Ahilyabai Holkar | E
+Kittur Chennamma | Rani Chennamma | E
+Velu Nachiyar | E
+Rudrama Devi | E
+Queen Jindeok | E
+Queen Suriyothai | Suriyothai | E
+Taytu Betul | Empress Taytu | E
+Zewditu | Empress Zewditu | E
+Pōmare IV | Queen Pomare | E
+Gudit | Yodit | E
+Moremi | E
+Hetepheres I | E
+Mariamne | E
+Queen Alexandrine | E
+Ingrid of Sweden | Queen Ingrid | E
+Elena of Montenegro | Queen Elena | E
 
 ## hist-0008 | easy | Name a famous king from history
 Henry VIII | King Henry VIII | C
@@ -831,6 +1258,256 @@ Kamehameha I | Kamehameha the Great; Kamehameha | L
 Hammurabi | L
 Leopold II of Belgium | Leopold II | L
 Mansa Musa | Musa I of Mali | M
+Edward II | E
+Edward V | E
+George I | E
+George II | E
+George IV | E
+William IV | E
+Edmund Ironside | E
+Edward the Elder | E
+Edgar the Peaceful | E
+Egbert of Wessex | E
+Harthacnut | E
+Penda of Mercia | E
+Edwin of Northumbria | E
+Raedwald | E
+Malcolm III | Malcolm Canmore | E
+David I of Scotland | E
+James IV of Scotland | E
+James V of Scotland | E
+Kenneth MacAlpin | Kenneth I | E
+Duncan I | E
+William the Lion | E
+Alexander III of Scotland | E
+Llywelyn the Great | E
+Hywel Dda | E
+Louis XI | E
+Louis XII | E
+Charles VI of France | E
+Charles VII of France | E
+Charles VIII of France | E
+Charles IX of France | E
+Henry II of France | E
+Henry III of France | E
+Philip II Augustus | Philip Augustus | E
+Philip VI of France | E
+John II of France | John the Good | E
+Louis VII | E
+Louis the Pious | E
+Charles the Bald | E
+Dagobert I | E
+Philip V of Spain | E
+Philip III of Spain | E
+Philip IV of Spain | E
+Charles II of Spain | E
+Charles III of Spain | E
+Ferdinand VII | E
+Alfonso X | Alfonso the Wise | E
+Alfonso XII | E
+Pelagius of Asturias | Pelayo | E
+Ferdinand III of Castile | E
+Peter of Castile | Peter the Cruel | E
+James I of Aragon | James the Conqueror | E
+Afonso I of Portugal | Afonso Henriques | E
+Manuel I of Portugal | E
+Sebastian of Portugal | E
+Carlos I of Portugal | E
+Rudolf I of Germany | Rudolf of Habsburg | E
+Maximilian I | E
+Frederick William I of Prussia | E
+Frederick William III | E
+Frederick I of Prussia | E
+Augustus the Strong | E
+Ludwig I of Bavaria | E
+Otto of Greece | E
+George I of Greece | E
+Constantine I of Greece | E
+Paul of Greece | E
+Umberto II | E
+Charles Albert of Sardinia | E
+Joachim Murat | E
+Roger II of Sicily | E
+Matthias Corvinus | E
+Béla IV | E
+Louis I of Hungary | Louis the Great | E
+Ottokar II of Bohemia | E
+George of Poděbrady | E
+Bolesław I the Brave | E
+Sigismund III Vasa | E
+Stephen Báthory | E
+Stanisław August Poniatowski | E
+Gustav III | E
+Charles XIV John | Bernadotte | E
+Oscar II | E
+Gustaf V | E
+Christian II | E
+Christian IX | E
+Frederik IX | E
+Valdemar the Great | E
+Gorm the Old | E
+Harald Bluetooth | E
+Olaf Tryggvason | E
+Harald Fairhair | E
+Sverre of Norway | E
+Olav V | E
+Eric XIV | E
+Ivan III | Ivan the Great | E
+Nicholas II | Tsar Nicholas II | E
+Nicholas I of Russia | E
+Alexander II of Russia | E
+Alexander III of Russia | E
+Michael I of Russia | Michael Romanov | E
+Boris Godunov | E
+Stefan Dušan | E
+Tvrtko I | E
+Alexander I of Yugoslavia | E
+Peter I of Serbia | E
+Nicholas I of Montenegro | E
+Simeon I of Bulgaria | Simeon the Great | E
+Ferdinand I of Bulgaria | E
+Ivan Asen II | E
+Ferdinand I of Romania | E
+Carol II | E
+Menelaus | E
+Lysimachus | E
+Cassander | E
+Antigonus I Monophthalmus | E
+Seleucus I Nicator | E
+Ptolemy I Soter | E
+Hiero II of Syracuse | E
+Dionysius I of Syracuse | E
+Romulus | E
+Numa Pompilius | E
+Servius Tullius | E
+Tarquinius Superbus | Tarquin the Proud | E
+Lars Porsena | E
+Decebalus | E
+Burebista | E
+Cunobeline | Cunobelinus | E
+Agrippa I | E
+Hezekiah | E
+Josiah | E
+Ahab | E
+Jeroboam I | E
+Rehoboam | E
+Hiram I | E
+Sennacherib | E
+Tiglath-Pileser III | E
+Sargon II | E
+Esarhaddon | E
+Nabonidus | E
+Ur-Nammu | E
+Naram-Sin | E
+Cambyses II | E
+Artaxerxes I | E
+Shapur I | E
+Shapur II | E
+Khosrow I | E
+Ardashir I | E
+Antiochus IV Epiphanes | E
+Qin Shi Huang | E
+Emperor Wu of Han | E
+Kangxi Emperor | Kangxi | E
+Qianlong Emperor | Qianlong | E
+Puyi | E
+Kublai Khan | E
+Hirohito | Emperor Showa | E
+Akihito | E
+Naruhito | E
+Emperor Jimmu | E
+Taejo of Joseon | E
+Gwanggaeto the Great | E
+Jeongjo of Joseon | E
+Gojong of Korea | E
+Gia Long | E
+Bảo Đại | Bao Dai | E
+Ramkhamhaeng | E
+Naresuan | E
+Taksin | E
+Rama I | E
+Vajiralongkorn | Rama X | E
+Jayavarman VII | E
+Suryavarman II | E
+Norodom Sihamoni | E
+Anawrahta | E
+Bayinnaung | E
+Thibaw Min | E
+Bindusara | E
+Samudragupta | E
+Chandragupta II | E
+Harsha | Harshavardhana | E
+Krishnadevaraya | E
+Rajaraja Chola I | E
+Rajendra Chola I | E
+Porus | E
+Prithviraj Chauhan | E
+Babur | E
+Humayun | E
+Jahangir | E
+Aurangzeb | E
+Bahadur Shah Zafar | E
+Shivaji | E
+Ranjit Singh | E
+Maharana Pratap | E
+Prithvi Narayan Shah | E
+Birendra of Nepal | E
+Gyanendra | E
+Songtsen Gampo | E
+Nader Shah | E
+Abbas the Great | Shah Abbas | E
+Ismail I | E
+Mohammad Reza Pahlavi | E
+Reza Shah | E
+Faisal of Saudi Arabia | E
+Salman of Saudi Arabia | King Salman | E
+Fahd of Saudi Arabia | King Fahd | E
+Abdullah of Saudi Arabia | E
+Abdullah I of Jordan | E
+Idris of Libya | E
+Fuad I | E
+Mohammed Zahir Shah | Zahir Shah | E
+Askia Muhammad I | Askia the Great | E
+Sonni Ali | E
+Dingane | E
+Moshoeshoe I | E
+Mswati III | E
+Sobhuza II | E
+Lobengula | E
+Mzilikazi | E
+Osei Tutu | E
+Prempeh I | E
+Afonso I of Kongo | E
+Ezana of Axum | E
+Tewodros II | E
+Yohannes IV | E
+Lalibela | E
+Jugurtha | E
+Juba I | E
+Mohammed V of Morocco | E
+Moulay Ismail | E
+Radama I | E
+Kamehameha III | E
+Kalākaua | E
+George Tupou I | E
+Cuauhtémoc | E
+Ahuitzotl | E
+Nezahualcoyotl | E
+Huayna Capac | E
+Huáscar | E
+Manco Inca | E
+Túpac Amaru | E
+Manco Cápac | E
+K'inich Janaab Pakal | Pakal the Great | E
+Pedro I of Brazil | E
+Pedro II of Brazil | E
+Maximilian I of Mexico | E
+Henri Christophe | E
+Philippe of Belgium | E
+Leopold I of Belgium | E
+Leopold III | E
+Frederik X | E
+Goodwill Zwelithini | E
 
 ## hist-0009 | medium | Name a Roman emperor
 Augustus | Octavian; Caesar Augustus | C
@@ -944,6 +1621,60 @@ Elagabalus | Heliogabalus | L
 Aurelian | L
 Pertinax | M
 Romulus Augustulus | M
+Gordian III | E
+Philip II | Philip the Younger | E
+Postumus | E
+Tetricus I | E
+Carausius | E
+Constantine III | E
+Priscus Attalus | E
+Magnentius | E
+Vetranio | E
+Procopius | E
+Leo II | E
+Basiliscus | E
+Leo VI the Wise | E
+Constantine VII Porphyrogennetos | Constantine VII | E
+Romanos I Lekapenos | E
+Michael III | E
+Theophilos | E
+Constantine VI | E
+Leo IV the Khazar | E
+Nikephoros I | E
+Leo V the Armenian | E
+Michael II | E
+Romanos II | E
+Constantine VIII | E
+Romanos III Argyros | E
+Michael IV the Paphlagonian | E
+Michael V | E
+Empress Zoe | Zoë Porphyrogenita | E
+Theodora Porphyrogenita | E
+Constantine IX Monomachos | E
+Isaac I Komnenos | E
+Constantine X Doukas | E
+Michael VII Doukas | E
+Nikephoros III Botaneiates | E
+Andronikos I Komnenos | E
+Isaac II Angelos | E
+Alexios III Angelos | E
+Alexios IV Angelos | E
+Alexios V Doukas | E
+Andronikos II Palaiologos | E
+Andronikos III Palaiologos | E
+John V Palaiologos | E
+John VI Kantakouzenos | E
+Manuel II Palaiologos | E
+John VIII Palaiologos | E
+Alexios II Komnenos | E
+Theodore I Laskaris | E
+John III Doukas Vatatzes | E
+Leontios | E
+Tiberios III | E
+Philippikos | E
+Anastasios II | E
+Theodosius III | E
+Heraklonas | E
 
 ## hist-0010 | medium | Name an Egyptian pharaoh
 Tutankhamun | King Tut; Tutankhamen | C
@@ -1052,6 +1783,50 @@ Psamtik I | Psammetichus I | L
 Pepi II | L
 Hor-Aha | M
 Nectanebo II | M
+Ramesses V | E
+Ramesses VII | E
+Ramesses VIII | E
+Ramesses X | E
+Amenmesse | E
+Setnakhte | E
+Smendes | E
+Psusennes I | E
+Psusennes II | E
+Amenemope | E
+Osorkon I | E
+Osorkon II | E
+Takelot II | E
+Shoshenq III | E
+Tefnakht | E
+Bakenranef | Bocchoris | E
+Shebitku | E
+Necho I | E
+Cambyses II | E
+Darius I | E
+Xerxes I | E
+Philip III Arrhidaeus | E
+Alexander IV | E
+Ptolemy VII | E
+Ptolemy IX Soter II | E
+Ptolemy X Alexander I | E
+Ptolemy XI | E
+Berenice III | E
+Khyan | E
+Apepi | Apophis | E
+Intef I | E
+Intef III | E
+Mentuhotep IV | E
+Amenemhat IV | E
+Sobekhotep IV | E
+Neferhotep I | E
+Sanakht | E
+Khaba | E
+Iry-Hor | E
+Ka | E
+Wahkare Khety | Khety | E
+Userkare | E
+Merykare | E
+Artaxerxes III | E
 
 ## hist-0011 | easy | Name a famous battle
 Battle of Waterloo | Waterloo | C
@@ -1215,6 +1990,358 @@ Battle of Austerlitz | Austerlitz | L
 Battle of Cannae | Cannae | L
 Battle of Bosworth Field | Bosworth | M
 Battle of Lepanto | Lepanto | M
+Battle of Sluys | E
+Battle of Lewes | E
+Battle of Evesham | E
+Battle of Towton | E
+Battle of Tewkesbury | E
+Battle of Barnet | E
+Battle of Edgehill | E
+Battle of Marston Moor | E
+Battle of Worcester | E
+Battle of Sedgemoor | E
+Battle of Killiecrankie | E
+Battle of Prestonpans | E
+Battle of Stirling Bridge | E
+Battle of Falkirk | E
+Battle of Otterburn | E
+Battle of Clontarf | E
+Battle of Maldon | E
+Battle of Brunanburh | E
+Battle of Edington | E
+Battle of Fulford | E
+Battle of Mons Graupius | E
+Battle of Watling Street | E
+Battle of Bouvines | E
+Battle of the Golden Spurs | E
+Battle of Las Navas de Tolosa | E
+Battle of Covadonga | E
+Battle of Roncevaux Pass | E
+Battle of Lechfeld | E
+Battle of Legnano | E
+Battle of Kulikovo | E
+Battle of Nicopolis | E
+Battle of Varna | E
+Battle of Ankara | E
+Battle of Chaldiran | E
+Battle of Marj Dabiq | E
+Battle of Pavia | E
+Battle of Nördlingen | E
+Battle of Fontenoy | E
+Battle of Rossbach | E
+Battle of Leuthen | E
+Battle of Minden | E
+Battle of Quiberon Bay | E
+Battle of Fleurus | E
+Battle of the Pyramids | E
+Battle of Eylau | E
+Battle of Friedland | E
+Battle of Aspern-Essling | E
+Battle of Talavera | E
+Battle of Salamanca | E
+Battle of Vitoria | E
+Battle of Ligny | E
+Battle of Bailén | E
+Battle of Solferino | E
+Battle of Magenta | E
+Battle of Gravelotte | E
+Battle of Inkerman | E
+Battle of the Alma | E
+Battle of Mukden | E
+Battle of Spion Kop | E
+Battle of Majuba Hill | E
+Battle of Blood River | E
+Battle of Ulundi | E
+Battle of Tel el-Kebir | E
+Battle of Caporetto | E
+Battle of Vittorio Veneto | E
+Battle of Cambrai | E
+Battle of Arras | E
+Battle of Amiens | E
+Battle of Loos | E
+Battle of Mons | E
+Battle of Beersheba | E
+Battle of Messines | E
+Battle of the Frontiers | E
+Battle of Coronel | E
+Battle of the Falkland Islands | E
+Battle of Dogger Bank | E
+Battle of the River Plate | E
+Battle of the Denmark Strait | E
+Battle of Cape Matapan | E
+Battle of Taranto | E
+Battle of France | E
+Battle of Kiev | E
+Battle of Smolensk | E
+Battle of Gazala | E
+Battle of Kasserine Pass | E
+Battle of Hürtgen Forest | E
+Battle of Aachen | E
+Battle of the Scheldt | E
+Battle of Remagen | E
+Battle of Warsaw | E
+Battle of Westerplatte | E
+Battle of Narvik | E
+Battle of Singapore | E
+Battle of Hong Kong | E
+Battle of Bataan | E
+Battle of Corregidor | E
+Battle of Wake Island | E
+Battle of the Java Sea | E
+Battle of Savo Island | E
+Battle of Milne Bay | E
+Battle of Imphal | E
+Battle of Kohima | E
+Battle of Manila | E
+Battle of Shanghai | E
+Battle of Khalkhin Gol | E
+Battle of the Pusan Perimeter | E
+Battle of Heartbreak Ridge | E
+Battle of Pork Chop Hill | E
+Battle of the Imjin River | E
+Battle of Hue | E
+Battle of Hamburger Hill | E
+Battle of Long Tan | E
+Battle of Goose Green | E
+Battle of Mount Tumbledown | E
+Battle of 73 Easting | E
+Battle of Mosul | E
+Battle of Aleppo | E
+Battle of Bakhmut | E
+Battle of Mariupol | E
+Battle of Kyiv | E
+Battle of Grozny | E
+Battle of Vukovar | E
+Battle of Cynoscephalae | E
+Battle of Pydna | E
+Battle of Magnesia | E
+Battle of Raphia | E
+Battle of Ipsus | E
+Battle of Heraclea | E
+Battle of Asculum | E
+Battle of the Trebia | E
+Battle of the Metaurus | E
+Battle of Philippi | E
+Battle of Munda | E
+Battle of Carrhae | E
+Battle of Arausio | E
+Battle of Aquae Sextiae | E
+Battle of Vercellae | E
+Battle of the Allia | E
+Battle of the Milvian Bridge | E
+Battle of Ctesiphon | E
+Battle of al-Qadisiyyah | E
+Battle of Nahavand | E
+Battle of Badr | E
+Battle of Uhud | E
+Battle of the Trench | E
+Battle of Karbala | E
+Battle of Talas | E
+Battle of Guadalete | E
+Battle of Mohi | E
+Battle of Legnica | E
+Battle of the Kalka River | E
+Battle of Myriokephalon | E
+Battle of Arsuf | E
+Battle of Montgisard | E
+Battle of Dorylaeum | E
+Battle of Changping | E
+Battle of Gaixia | E
+Battle of Fei River | E
+Battle of Myeongnyang | E
+Battle of Hansan Island | E
+Battle of Nagashino | E
+Battle of Okehazama | E
+Battle of Dan-no-ura | E
+Battle of Kawanakajima | E
+Battle of Shiroyama | E
+Battle of Buxar | E
+Battle of Haldighati | E
+Battle of Talikota | E
+Battle of Tarain | E
+Battle of Assaye | E
+Battle of Saragarhi | E
+Battle of Longewala | E
+Battle of Otumba | E
+Battle of Pichincha | E
+Battle of Maipú | E
+Battle of Chacabuco | E
+Battle of Junín | E
+Battle of Riachuelo | E
+Battle of Curupayty | E
+Battle of Celaya | E
+Battle of Zacatecas | E
+Battle of Buena Vista | E
+Battle of Palo Alto | E
+Battle of Cerro Gordo | E
+Battle of Goliad | E
+Battle of Horseshoe Bend | E
+Battle of Fallen Timbers | E
+Battle of the Wabash | E
+Battle of the Rosebud | E
+Battle of the Washita | E
+Battle of Fort Necessity | E
+Battle of the Monongahela | E
+Battle of Lake George | E
+Battle of Long Island | E
+Battle of White Plains | E
+Battle of Monmouth | E
+Battle of Camden | E
+Battle of Kings Mountain | E
+Battle of Guilford Court House | E
+Battle of Germantown | E
+Battle of Bennington | E
+Battle of Oriskany | E
+Battle of the Chesapeake | E
+Battle of Bladensburg | E
+Battle of Queenston Heights | E
+Battle of the Thames | E
+Battle of Lundy's Lane | E
+Battle of Plattsburgh | E
+Battle of Seven Pines | E
+Battle of Stones River | E
+Battle of Chattanooga | E
+Battle of Lookout Mountain | E
+Battle of Missionary Ridge | E
+Battle of Franklin | E
+Battle of Nashville | E
+Battle of Atlanta | E
+Battle of Kennesaw Mountain | E
+Battle of Pea Ridge | E
+Battle of Wilson's Creek | E
+Battle of Fort Donelson | E
+Battle of Perryville | E
+Battle of Glorieta Pass | E
+Battle of the Crater | E
+Battle of Five Forks | E
+Battle of Cedar Creek | E
+Battle of Brice's Cross Roads | E
+Battle of Ball's Bluff | E
+Battle of Champion Hill | E
+Battle of New Market | E
+Battle of Gaines' Mill | E
+Battle of Malvern Hill | E
+Battle of South Mountain | E
+Battle of Brandy Station | E
+Battle of Mylae | E
+Battle of Ecnomus | E
+Battle of the Aegates Islands | E
+Battle of Sphacteria | E
+Battle of Mantinea | E
+Battle of Aegospotami | E
+Battle of Arginusae | E
+Battle of Delium | E
+Battle of Amphipolis | E
+Battle of Cunaxa | E
+Battle of Mycale | E
+Battle of Artemisium | E
+Battle of Eurymedon | E
+Battle of Thapsus | E
+Battle of Dyrrhachium | E
+Battle of Dara | E
+Battle of Taginae | E
+Battle of Vouillé | E
+Battle of Tolbiac | E
+Battle of Stiklestad | E
+Battle of Svolder | E
+Battle of Kircholm | E
+Battle of Klushino | E
+Battle of Orsha | E
+Battle of Khotyn | E
+Battle of Fehrbellin | E
+Battle of Lesnaya | E
+Battle of Gangut | E
+Battle of Kunersdorf | E
+Battle of Zorndorf | E
+Battle of Kolin | E
+Battle of Mollwitz | E
+Battle of Dettingen | E
+Battle of Malplaquet | E
+Battle of Ramillies | E
+Battle of Oudenarde | E
+Battle of Turin | E
+Battle of Almansa | E
+Battle of Neerwinden | E
+Battle of the Dunes | E
+Battle of Gravelines | E
+Battle of Nieuwpoort | E
+Battle of the Downs | E
+Battle of Lowestoft | E
+Battle of Texel | E
+Battle of Beachy Head | E
+Battle of Barfleur | E
+Battle of Cape St. Vincent | E
+Battle of Camperdown | E
+Battle of the Saintes | E
+Battle of Chesma | E
+Battle of Lissa | E
+Battle of Sinop | E
+Battle of Manila Bay | E
+Battle of Santiago de Cuba | E
+Battle of San Juan Hill | E
+Battle of the Yalu River | E
+Battle of Weihaiwei | E
+Battle of Liaoyang | E
+Battle of Edessa | E
+Battle of Qarqar | E
+Battle of Lake Peipus | Battle on the Ice | E
+Battle of Shrewsbury | E
+Battle of Nájera | E
+Battle of Aljubarrota | E
+Battle of Ourique | E
+Battle of Alcácer Quibir | E
+Battle of Lutter | E
+Battle of Wittstock | E
+Battle of Jankau | E
+Battle of Zenta | E
+Battle of Peterwardein | E
+Battle of Belgrade | E
+Battle of Kahlenberg | E
+Battle of Gumbinnen | E
+Battle of Masurian Lakes | E
+Battle of Gorlice-Tarnów | E
+Siege of Masada | E
+Siege of Jerusalem | E
+Siege of Carthage | E
+Siege of Syracuse | E
+Siege of Acre | E
+Siege of Antioch | E
+Siege of Baghdad | E
+Siege of Tenochtitlan | E
+Siege of Malta | E
+Siege of Rhodes | E
+Siege of Paris | E
+Siege of La Rochelle | E
+Siege of Gibraltar | E
+Siege of Lucknow | E
+Siege of Khartoum | E
+Siege of Mafeking | E
+Siege of Ladysmith | E
+Siege of Port Arthur | E
+Siege of Tobruk | E
+Siege of Sarajevo | E
+Siege of Leiden | E
+Siege of Derry | E
+Siege of Seringapatam | E
+Siege of Port Hudson | E
+Siege of Kut | E
+Siege of Tyre | E
+Siege of Candia | E
+Second Battle of Bull Run | Second Manassas | E
+Seven Days Battles | E
+Brusilov Offensive | E
+Spring Offensive | E
+Hundred Days Offensive | E
+Warsaw Uprising | E
+Fall of Singapore | E
+Rape of Nanking | E
+Battle of Kokoda Track | Kokoda Track campaign | E
+La Noche Triste | E
+Glorious First of June | E
+Four Days' Battle | E
+Raid on the Medway | E
+Battle of the Isonzo | E
+Second Battle of the Marne | E
 
 ## hist-0012 | easy | Name a war from history
 World War II | WWII; Second World War; WW2 | C
@@ -1347,6 +2474,170 @@ Seven Years' War | L
 Falklands War | L
 Eighty Years' War | M
 Opium Wars | M
+First Crusade | E
+Second Crusade | E
+Third Crusade | E
+Fourth Crusade | E
+Albigensian Crusade | E
+Northern Crusades | E
+Wars of the Three Kingdoms | E
+Bishops' Wars | E
+Jacobite risings | Jacobite rebellion | E
+Williamite War in Ireland | E
+Anglo-Scottish Wars | E
+War of the Sicilian Vespers | E
+War of Chioggia | E
+War of the Polish Succession | E
+War of the Bavarian Succession | E
+War of the League of Cambrai | E
+War of Devolution | E
+Franco-Dutch War | E
+War of the Quadruple Alliance | E
+War of the Reunions | E
+Livonian War | E
+Polish-Soviet War | E
+Northern Seven Years' War | E
+Kalmar War | E
+Torstenson War | E
+Scanian War | E
+Great Turkish War | E
+Ottoman-Habsburg wars | E
+Russo-Persian Wars | E
+Russo-Swedish War | E
+Caucasian War | E
+Peninsular War | E
+Carlist Wars | E
+First Schleswig War | E
+Second Schleswig War | E
+Second Italian War of Independence | E
+Taiping Rebellion | E
+Boxer Rebellion | E
+Indian Rebellion of 1857 | Indian Mutiny; Sepoy Mutiny | E
+Anglo-Burmese Wars | E
+Anglo-Maratha Wars | E
+Anglo-Mysore Wars | E
+Anglo-Ashanti Wars | E
+Mahdist War | E
+Anglo-Egyptian War | E
+Xhosa Wars | E
+First Boer War | E
+Herero Wars | E
+Maji Maji Rebellion | E
+Rif War | E
+First Italo-Ethiopian War | E
+Second Italo-Ethiopian War | E
+Italo-Turkish War | E
+Mexican Revolution | E
+Texas Revolution | E
+Cristero War | E
+Thousand Days' War | E
+Ten Years' War | E
+Cuban War of Independence | E
+Haitian Revolution | E
+Spanish American wars of independence | E
+Mexican War of Independence | E
+Salvadoran Civil War | E
+Guatemalan Civil War | E
+Contra War | E
+Invasion of Grenada | E
+United States invasion of Panama | E
+Bay of Pigs Invasion | E
+Dirty War | E
+Laotian Civil War | E
+Cambodian Civil War | E
+Cambodian-Vietnamese War | E
+Sino-Vietnamese War | E
+Sino-Indian War | E
+Indo-Pakistani War of 1947 | E
+Indo-Pakistani War of 1965 | E
+Bangladesh Liberation War | E
+Malayan Emergency | E
+Indonesian National Revolution | E
+Indonesia-Malaysia confrontation | Konfrontasi | E
+Mau Mau Uprising | E
+Congo Crisis | E
+Rhodesian Bush War | E
+South African Border War | E
+Ogaden War | E
+Uganda-Tanzania War | E
+Western Sahara War | E
+Chadian-Libyan War | Toyota War | E
+Sierra Leone Civil War | E
+First Liberian Civil War | E
+Burundian Civil War | E
+War in Darfur | E
+Tigray War | E
+Algerian Civil War | E
+Afghan Civil War | E
+War against the Islamic State | E
+2006 Lebanon War | E
+1982 Lebanon War | E
+War of Attrition | E
+Transnistria War | E
+War in Abkhazia | E
+Tajik Civil War | E
+Ten-Day War | E
+Turkish War of Independence | E
+Estonian War of Independence | E
+Latvian War of Independence | E
+Messenian Wars | E
+Lelantine War | E
+Corinthian War | E
+Sacred Wars | E
+Lamian War | E
+Wars of the Diadochi | E
+Pyrrhic War | E
+Macedonian Wars | E
+Syrian Wars | E
+Mithridatic Wars | E
+Social War | E
+Jugurthine War | E
+Cimbrian War | E
+Third Servile War | Spartacus revolt | E
+Caesar's Civil War | E
+Sertorian War | E
+Marcomannic Wars | E
+Roman-Persian Wars | E
+Dacian Wars | E
+Byzantine-Sasanian War | E
+Byzantine-Arab wars | E
+Genpei War | E
+Ōnin War | E
+Chu-Han Contention | E
+An Lushan Rebellion | E
+War of the Bucket | E
+War of the Golden Stool | E
+Anglo-Zanzibar War | E
+Honey War | E
+Dakota War of 1862 | E
+Great Sioux War | E
+Nez Perce War | E
+Apache Wars | E
+Modoc War | E
+Creek War | E
+Red Cloud's War | E
+Comanche Wars | E
+Anglo-Powhatan Wars | E
+Tuscarora War | E
+Yamasee War | E
+Pontiac's War | E
+Tecumseh's War | E
+Lord Dunmore's War | E
+Northwest Indian War | E
+Beaver Wars | E
+King William's War | E
+Queen Anne's War | E
+King George's War | E
+Father Le Loutre's War | E
+War in Donbas | E
+Second Nagorno-Karabakh War | E
+Second Opium War | E
+First Opium War | E
+First Anglo-Afghan War | E
+Polish-Lithuanian-Teutonic War | E
+Thirteen Years' War | E
+Muscovite-Lithuanian Wars | E
+Swedish-Norwegian War | E
 
 ## hist-0013 | medium | Name a US First Lady
 Michelle Obama | C
@@ -1404,6 +2695,7 @@ Bess Truman | L
 Lou Hoover | Lou Henry Hoover | L
 Grace Coolidge | M
 Frances Cleveland | M
+Mary Abigail Fillmore | E
 
 ## hist-0014 | medium | Name a British prime minister
 notes: Prime ministers through 2025
@@ -1552,6 +2844,70 @@ Pyrrho | L
 Theophrastus | L
 Anaximenes | M
 Leucippus | M
+Eudoxus of Cnidus | E
+Philo of Alexandria | E
+Diogenes Laërtius | E
+Aeschines of Sphettus | E
+Crito | E
+Hierocles | E
+Diogenes of Babylon | E
+Antipater of Tarsus | E
+Clitomachus | E
+Lacydes | E
+Numenius of Apamea | E
+Dio Chrysostom | E
+Favorinus | E
+Celsus | E
+Alcinous | E
+Olympiodorus the Younger | E
+Syrianus | E
+Hermias | E
+Ammonius Hermiae | E
+John Philoponus | E
+Themistius | E
+Demonax | E
+Teles of Megara | E
+Monimus | E
+Metrocles | E
+Onesicritus | E
+Colotes | E
+Zeno of Sidon | E
+Dicaearchus | E
+Clearchus of Soli | E
+Lyco of Troas | E
+Critolaus | E
+Arete of Cyrene | E
+Theodorus the Atheist | E
+Anniceris | E
+Menedemus of Eretria | E
+Eubulides | E
+Philo the Dialectician | E
+Epimenides | E
+Hippo | E
+Ion of Chios | E
+Simmias of Thebes | E
+Cebes | E
+Persaeus | E
+Herillus | E
+Dionysius the Renegade | E
+Sphaerus | E
+Boethus of Sidon | E
+Zeno of Tarsus | E
+Apollodorus of Seleucia | E
+Mnesarchus | E
+Hecato of Rhodes | E
+Musonius Rufus | E
+Arius Didymus | E
+Agrippa the Skeptic | E
+Nausiphanes | E
+Polystratus | E
+Apollodorus the Epicurean | E
+Leontion | E
+Diotima of Mantinea | E
+Bias of Priene | E
+Pittacus of Mytilene | E
+Chilon of Sparta | E
+Cleobulus | E
 
 ## hist-0016 | medium | Name a famous military general or commander
 Napoleon Bonaparte | Napoleon | C
@@ -1698,6 +3054,255 @@ Khalid ibn al-Walid | L
 Isoroku Yamamoto | Yamamoto | L
 Belisarius | M
 Subutai | M
+Scipio Aemilianus | E
+Fabius Maximus | E
+Lucullus | E
+Marcus Licinius Crassus | Crassus | E
+Quintus Sertorius | E
+Narses | E
+Tariq ibn Ziyad | E
+Amr ibn al-As | E
+Mehmed the Conqueror | Mehmed II | E
+Jebe | E
+Muqali | E
+Batu Khan | E
+Hulagu Khan | E
+Han Xin | E
+Bai Qi | E
+Wu Qi | E
+Xiang Yu | E
+Wei Qing | E
+Huo Qubing | E
+Li Jing | E
+Guo Ziyi | E
+Qi Jiguang | E
+Koxinga | Zheng Chenggong | E
+Zeng Guofan | E
+Zuo Zongtang | E
+Lin Biao | E
+Zhu De | E
+Peng Dehuai | E
+Minamoto no Yoshitsune | E
+Takeda Shingen | E
+Uesugi Kenshin | E
+Date Masamune | E
+Sanada Yukimura | E
+Saigō Takamori | E
+Kusunoki Masashige | E
+Yamagata Aritomo | E
+Nogi Maresuke | E
+Tadamichi Kuribayashi | E
+Eulji Mundeok | E
+Gang Gam-chan | E
+Trần Hưng Đạo | Tran Hung Dao | E
+Lê Lợi | E
+Bertrand du Guesclin | E
+John Talbot | E
+Albrecht von Wallenstein | Wallenstein | E
+Count of Tilly | Tilly | E
+Great Condé | Louis de Bourbon, Prince of Condé; Condé | E
+Vauban | E
+Maurice of Nassau | E
+Duke of Alba | E
+Gonzalo Fernández de Córdoba | El Gran Capitán | E
+Don John of Austria | E
+Andrea Doria | E
+Raimondo Montecuccoli | E
+Charles XII of Sweden | E
+Prince Rupert of the Rhine | Prince Rupert | E
+Thomas Fairfax | E
+George Monck | E
+Maurice de Saxe | E
+James Wolfe | E
+Marquis de Montcalm | Montcalm | E
+Robert Clive | E
+Charles Cornwallis | Lord Cornwallis; Cornwallis | E
+William Howe | E
+John Burgoyne | E
+Nathanael Greene | E
+Daniel Morgan | E
+Anthony Wayne | Mad Anthony Wayne | E
+Horatio Gates | E
+Ethan Allen | E
+Francis Marion | Swamp Fox | E
+Friedrich Wilhelm von Steuben | Baron von Steuben | E
+Tadeusz Kościuszko | Kosciuszko | E
+Casimir Pulaski | E
+Comte de Rochambeau | Rochambeau | E
+John Bell Hood | E
+James Longstreet | E
+George Meade | E
+George B. McClellan | McClellan | E
+Ambrose Burnside | E
+Joseph Hooker | E
+Joseph E. Johnston | E
+Albert Sidney Johnston | E
+P. G. T. Beauregard | Beauregard | E
+Nathan Bedford Forrest | E
+Braxton Bragg | E
+A. P. Hill | E
+George Pickett | E
+Joshua Chamberlain | E
+George Henry Thomas | E
+Louis-Nicolas Davout | Davout | E
+André Masséna | Massena | E
+Jean-de-Dieu Soult | Soult | E
+Jean Lannes | E
+Louis-Alexandre Berthier | Berthier | E
+Jean-Baptiste Bernadotte | E
+Jean-Baptiste Kléber | E
+Louis Desaix | E
+Jean Victor Moreau | E
+Lazare Hoche | E
+Archduke Charles | E
+Gerhard von Scharnhorst | E
+August von Gneisenau | E
+Michael Andreas Barclay de Tolly | E
+Pyotr Bagration | E
+Helmuth von Moltke the Elder | E
+Helmuth von Moltke the Younger | E
+Alfred von Schlieffen | E
+Joseph Joffre | E
+Robert Nivelle | E
+Edmund Allenby | E
+John French | E
+John Monash | E
+Arthur Currie | E
+Aleksei Brusilov | E
+Erich von Falkenhayn | E
+August von Mackensen | E
+Paul von Lettow-Vorbeck | E
+Luigi Cadorna | E
+Armando Diaz | E
+Enver Pasha | E
+Walter Model | E
+Albert Kesselring | E
+Friedrich Paulus | E
+Wilhelm Keitel | E
+Alfred Jodl | E
+Kurt Student | E
+Semyon Timoshenko | E
+Aleksandr Vasilevsky | E
+Vasily Chuikov | E
+Rodion Malinovsky | E
+Fyodor Tolbukhin | E
+Semyon Budyonny | E
+Harold Alexander | E
+Claude Auchinleck | E
+Archibald Wavell | E
+Alan Brooke | E
+Louis Mountbatten | E
+Hugh Dowding | E
+Arthur Harris | Bomber Harris | E
+Philippe Leclerc | E
+Jean de Lattre de Tassigny | E
+Alphonse Juin | E
+Władysław Anders | E
+Hap Arnold | E
+Curtis LeMay | E
+Joseph Stilwell | E
+Jonathan Wainwright | E
+Raymond Spruance | E
+Ernest King | E
+Matthew Ridgway | E
+Maxwell Taylor | E
+Courtney Hodges | E
+Lucian Truscott | E
+Claire Chennault | E
+Jimmy Doolittle | E
+Chūichi Nagumo | E
+Rodolfo Graziani | E
+Pietro Badoglio | E
+Ariel Sharon | E
+Yitzhak Rabin | E
+Tommy Franks | E
+Wesley Clark | E
+Mark Milley | E
+Geronimo | E
+Sitting Bull | E
+Red Cloud | E
+Chief Joseph | E
+Black Hawk | E
+Pontiac | E
+Jean-Jacques Dessalines | E
+Antonio José de Sucre | E
+Bernardo O'Higgins | E
+Antonio López de Santa Anna | Santa Anna | E
+Sam Houston | E
+Agustín de Iturbide | E
+Samori Touré | E
+Ras Alula | E
+Muhammad Ahmad | The Mahdi | E
+Abdelkader | Abd al-Qadir | E
+Abd el-Krim | E
+Omar Mukhtar | E
+Pericles | E
+Alcibiades | E
+Lysander | E
+Brasidas | E
+Xenophon | E
+Agesilaus II | E
+Pelopidas | E
+Parmenion | E
+Antigonus I Monophthalmus | E
+Seleucus I Nicator | E
+Craterus | E
+Philopoemen | E
+Cincinnatus | E
+Marcus Furius Camillus | Camillus | E
+Marcus Claudius Marcellus | E
+Titus Labienus | E
+Gnaeus Julius Agricola | Agricola | E
+Gnaeus Domitius Corbulo | Corbulo | E
+Vespasian | E
+Trajan | E
+Constantine the Great | E
+Mago Barca | E
+Surena | E
+Boudica | E
+Alaric I | Alaric | E
+Theodoric the Great | E
+Brennus | E
+Caratacus | E
+William the Conqueror | E
+Godfrey of Bouillon | E
+Bohemond of Taranto | E
+Tancred | E
+Simon de Montfort | E
+Stephen the Great | E
+John III Sobieski | Jan Sobieski | E
+Bohdan Khmelnytsky | E
+Dmitry Pozharsky | E
+Dmitry Donskoy | E
+Sviatoslav I | E
+Yermak Timofeyevich | Yermak | E
+Grigory Potemkin | E
+Pyotr Rumyantsev | E
+Fyodor Ushakov | E
+Francis Drake | E
+John Hawkins | E
+Robert Blake | E
+Michiel de Ruyter | E
+Maarten Tromp | E
+Hayreddin Barbarossa | E
+John Jervis | E
+Cuthbert Collingwood | E
+George Rodney | E
+George Anson | E
+Edward Hawke | E
+John Jellicoe | E
+David Beatty | E
+Alfred von Tirpitz | E
+Reinhard Scheer | E
+Maximilian von Spee | E
+Karl Dönitz | E
+Erich Raeder | E
+George Dewey | E
+Andrew Cunningham | E
+Pavel Nakhimov | E
+Stepan Makarov | E
+Zheng He | E
+Hyman Rickover | E
 
 ## hist-0017 | easy | Name a Founding Father of the United States
 George Washington | Washington | C
@@ -1811,6 +3416,45 @@ Elbridge Gerry | L
 Charles Carroll | L
 Button Gwinnett | M
 Caesar Rodney | M
+James Otis Jr. | E
+Nathanael Greene | E
+Haym Salomon | E
+Fisher Ames | E
+Timothy Pickering | E
+Albert Gallatin | E
+Jonathan Trumbull | E
+Philip Schuyler | E
+Silas Deane | E
+Arthur Lee | E
+Elias Boudinot | E
+Cyrus Griffin | E
+Arthur St. Clair | E
+John Hanson | E
+Henry Middleton | E
+Henry Marchant | E
+Daniel Roberdeau | E
+Jonathan Bayard Smith | E
+Nathaniel Scudder | E
+John Banister | E
+Cornelius Harnett | E
+John Mathews | E
+William Henry Drayton | E
+Edward Telfair | E
+John Walton | E
+Andrew Adams | E
+Titus Hosmer | E
+Samuel Holten | E
+James Duane | E
+William Duer | E
+Francis Dana | E
+James Lovell | E
+Robert Yates | E
+John Lansing Jr. | E
+William Houstoun | E
+William Churchill Houston | E
+William Pierce | E
+James McClurg | E
+William Jackson | E
 
 ## hist-0018 | easy | Name a Greek god or goddess
 Zeus | C
@@ -1926,6 +3570,67 @@ Selene | L
 Morpheus | L
 Tyche | M
 Eos | M
+Typhon | E
+Pallas | E
+Perses | E
+Lelantos | E
+Menoetius | E
+Clymene | E
+Eurybia | E
+Geras | E
+Oizys | E
+Moros | E
+Keres | E
+Apate | E
+Philotes | E
+Aglaea | E
+Euphrosyne | E
+Eunomia | E
+Ganymede | E
+Castor and Pollux | Dioscuri | E
+Pheme | E
+Elpis | E
+Aidos | E
+Kairos | E
+Aion | E
+Phanes | E
+Thalassa | E
+Despoina | E
+Achlys | E
+Iacchus | E
+Silenus | E
+Charon | E
+Macaria | E
+Melinoë | E
+Zagreus | E
+Phorcys | E
+Ceto | E
+Thaumas | E
+Doris | E
+Galene | E
+Eosphorus | Phosphorus | E
+Cybele | E
+Ophion | E
+Eurynome | E
+Oneiroi | E
+Phobetor | E
+Phantasos | E
+Panacea | E
+Iaso | E
+Aceso | E
+Comus | E
+Enyalius | E
+Adrasteia | E
+Ate | E
+Kymopoleia | E
+Alpheus | E
+Scamander | E
+Maia | E
+Semele | E
+Telesphorus | E
+Alecto | E
+Megaera | E
+Tisiphone | E
 
 ## hist-0019 | easy | Name a civil rights leader or activist
 Martin Luther King Jr. | Martin Luther King; MLK | C
@@ -2029,6 +3734,122 @@ A. Philip Randolph | L
 Diane Nash | L
 Stokely Carmichael | Kwame Ture | M
 Dorothy Height | M
+H. Rap Brown | E
+Assata Shakur | E
+Bobby Hutton | E
+Elaine Brown | E
+James Forman | E
+Robert F. Williams | E
+Gloria Richardson | E
+Constance Baker Motley | E
+Charles Evers | E
+Vernon Dahmer | E
+Harry T. Moore | E
+Wyatt Tee Walker | E
+Dorothy Cotton | E
+James Bevel | E
+Bernard Lafayette | E
+Jim Zwerg | E
+Joan Trumpauer Mulholland | E
+Bob Zellner | E
+Roy Innis | E
+Floyd McKissick | E
+Dick Gregory | E
+Harry Belafonte | E
+Alicia Garza | E
+Patrisse Cullors | E
+Opal Tometi | E
+DeRay Mckesson | E
+Frank Kameny | E
+Barbara Gittings | E
+Edith Windsor | E
+Jim Obergefell | E
+Cleve Jones | E
+Audre Lorde | E
+Del Martin | E
+Phyllis Lyon | E
+Harry Hay | E
+Bella Abzug | E
+Alice Paul | E
+Lucretia Mott | E
+Carrie Chapman Catt | E
+Ed Roberts | E
+Judith Heumann | E
+Helen Keller | E
+Leonard Peltier | E
+Wilma Mankiller | E
+Vine Deloria Jr. | E
+John Trudell | E
+Clyde Bellecourt | E
+Zitkala-Ša | E
+Elizabeth Peratrovich | E
+Sylvia Mendez | E
+Reies Tijerina | E
+Rodolfo Gonzales | Corky Gonzales | E
+Grace Lee Boggs | E
+Philip Vera Cruz | E
+Gordon Hirabayashi | E
+Minoru Yasui | E
+Mitsuye Endo | E
+Theodore Weld | E
+Angelina Grimké | E
+Sarah Grimké | E
+Levi Coffin | E
+William Still | E
+David Walker | E
+Henry Highland Garnet | E
+Lech Wałęsa | Lech Walesa | E
+Václav Havel | E
+Chris Hani | E
+Ahmed Kathrada | E
+Govan Mbeki | E
+Robert Sobukwe | E
+Albertina Sisulu | E
+Ruth First | E
+Joe Slovo | E
+Bram Fischer | E
+Trevor Huddleston | E
+Beyers Naudé | E
+Óscar Romero | E
+Wangari Maathai | E
+Ken Saro-Wiwa | E
+Charles Perkins | E
+Vincent Lingiari | E
+Eddie Mabo | E
+Faith Bandler | E
+Viola Desmond | E
+Paul Stephenson | E
+Olive Morris | E
+Claudia Jones | E
+Darcus Howe | E
+Doreen Lawrence | E
+John Hume | E
+Bernadette Devlin | E
+Jyotirao Phule | E
+Savitribai Phule | E
+Periyar | E. V. Ramasamy | E
+Raja Ram Mohan Roy | E
+Natan Sharansky | E
+Alexei Navalny | E
+Joshua Wong | E
+James Weldon Johnson | E
+Carter G. Woodson | E
+Anna Julia Cooper | E
+Fred Gray | E
+Clara Luper | E
+Marion Barry | E
+Unita Blackwell | E
+James Reeb | E
+Jonathan Daniels | E
+Betty Shabazz | E
+Ernest Green | E
+Melba Pattillo Beals | E
+Autherine Lucy | E
+Vivian Malone | E
+Walter Fauntroy | E
+Benjamin Chavis | E
+Mary White Ovington | E
+Moorfield Storey | E
 
 ## hist-0020 | easy | Name a national leader during World War II
 notes: Heads of state or government during the war
@@ -2119,6 +3940,98 @@ Miklós Horthy | Horthy | L
 Ion Antonescu | Antonescu | L
 Getúlio Vargas | Vargas | M
 Risto Ryti | Ryti | M
+Kiichirō Hiranuma | Hiranuma | E
+Nobuyuki Abe | E
+Naruhiko Higashikuni | Prince Higashikuni | E
+Pope Pius XII | Pius XII | E
+Lázaro Cárdenas | E
+Roberto María Ortiz | E
+Pedro Pablo Ramírez | E
+Juan Antonio Ríos | E
+Pedro Aguirre Cerda | E
+Alfredo Baldomir | E
+Higinio Morínigo | E
+Manuel Prado Ugarteche | E
+Eduardo Santos | E
+Alfonso López Pumarejo | E
+Isaías Medina Angarita | E
+Enrique Peñaranda | E
+Carlos Arroyo del Río | E
+Rafael Ángel Calderón Guardia | E
+Maximiliano Hernández Martínez | E
+Tiburcio Carías Andino | E
+Élie Lescot | E
+Sténio Vincent | E
+Ricardo Adolfo de la Guardia | E
+Arnulfo Arias | E
+Mostafa el-Nahhas | Nahas Pasha | E
+Nuri al-Said | E
+Rashid Ali al-Gaylani | E
+Abdullah I of Jordan | E
+Shukri al-Quwatli | E
+Bechara El Khoury | E
+Edwin Barclay | E
+William Tubman | E
+Lord Linlithgow | E
+Archibald Wavell | E
+Arthur Fadden | E
+Frank Forde | E
+Godfrey Huggins | E
+Hubert Pierlot | E
+Dirk Jan de Geer | E
+Pieter Gerbrandy | E
+Johan Nygaardsvold | E
+Thorvald Stauning | E
+Erik Scavenius | E
+Grand Duchess Charlotte | Charlotte of Luxembourg | E
+Pierre Dupong | E
+Stanisław Mikołajczyk | E
+Felicjan Sławoj Składkowski | E
+Milan Nedić | E
+Dragiša Cvetković | E
+Dušan Simović | E
+Prince Paul of Yugoslavia | E
+Bogdan Filov | E
+Georgi Kyoseivanov | E
+Kimon Georgiev | E
+László Bárdossy | E
+Pál Teleki | E
+Miklós Kállay | E
+Döme Sztójay | E
+Constantin Sănătescu | E
+Alexandros Koryzis | E
+Emmanouil Tsouderos | E
+Georgios Papandreou | E
+Georgios Tsolakoglou | E
+Şükrü Saracoğlu | E
+Refik Saydam | E
+Mohammed Zahir Shah | E
+Juddha Shumsher Jang Bahadur Rana | E
+Tribhuvan of Nepal | E
+Ananda Mahidol | E
+Ba Maw | E
+Subhas Chandra Bose | E
+Bảo Đại | Bao Dai | E
+Norodom Sihanouk | E
+Sisavang Vong | E
+Lin Sen | E
+Salchak Toka | E
+Imam Yahya | E
+Mohammed V of Morocco | E
+François Darlan | E
+Joseph Goebbels | E
+Douglas Hyde | E
+Sveinn Björnsson | E
+Jukka Rangell | E
+Edwin Linkomies | E
+Konstantin Päts | E
+Kārlis Ulmanis | E
+Antanas Smetona | E
+Óscar Carmona | E
+Simeon II | E
+Pridi Banomyong | E
+Khuang Aphaiwong | E
+Marcel Pilet-Golaz | E
 
 ## hist-0021 | medium | Name a castle anywhere in the world
 Windsor Castle | Windsor | C
@@ -2258,6 +4171,266 @@ Bamburgh Castle | L
 Kronborg | L
 Urquhart Castle | M
 Wawel Castle | M
+Château de Pau | E
+Château de Foix | E
+Château de Montségur | E
+Château de Peyrepertuse | E
+Château de Josselin | E
+Château de Fougères | E
+Château de Brissac | E
+Château d'Ussé | E
+Château de Chaumont | E
+Château de Langeais | E
+Château d'Azay-le-Rideau | E
+Château de Cheverny | E
+Château de Loches | E
+Château de Chinon | E
+Château de Castelnaud | E
+Château de Beynac | E
+Château des ducs de Bretagne | E
+Château de Falaise | E
+Marksburg | E
+Reichsburg Cochem | Cochem Castle | E
+Rheinfels Castle | E
+Pfalzgrafenstein Castle | E
+Moritzburg Castle | E
+Wernigerode Castle | E
+Meersburg Castle | E
+Burghausen Castle | E
+Nuremberg Castle | E
+Colditz Castle | E
+Wewelsburg | E
+Frankenstein Castle | E
+Mespelbrunn Castle | E
+Drachenburg Castle | E
+Rheinstein Castle | E
+Burg Katz | E
+Burg Maus | E
+Kreuzenstein Castle | E
+Hohenwerfen Castle | E
+Liechtenstein Castle | E
+Castelgrande | E
+Château de Gruyères | Gruyères Castle | E
+Lenzburg Castle | E
+Habsburg Castle | E
+Castel dell'Ovo | E
+Fénis Castle | E
+Scaliger Castle | E
+Castello di Amorosa | E
+Aragonese Castle | E
+Castello Orsini-Odescalchi | E
+Rocca Calascio | E
+Gradara Castle | E
+Castillo de Coca | Coca Castle | E
+Peñafiel Castle | E
+Butrón Castle | E
+Loarre Castle | E
+Castle of Manzanares el Real | E
+Alcazaba of Málaga | E
+Gibralfaro Castle | E
+Belmonte Castle | E
+Palace of the Kings of Navarre | Olite Castle | E
+Castillo de la Mota | E
+Almodóvar del Río Castle | E
+Montjuïc Castle | E
+Alcázar of Toledo | E
+Óbidos Castle | E
+Almourol Castle | E
+Marvão Castle | E
+Raby Castle | E
+Lindisfarne Castle | E
+Dunstanburgh Castle | E
+Warkworth Castle | E
+Skipton Castle | E
+Richmond Castle | E
+Pontefract Castle | E
+Conisbrough Castle | E
+Scarborough Castle | E
+Pevensey Castle | E
+Orford Castle | E
+Framlingham Castle | E
+Colchester Castle | E
+Norwich Castle | E
+Tamworth Castle | E
+Berkeley Castle | E
+Powderham Castle | E
+Pendennis Castle | E
+St Michael's Mount | E
+Restormel Castle | E
+Launceston Castle | E
+Lewes Castle | E
+Hastings Castle | E
+Herstmonceux Castle | E
+Deal Castle | E
+Walmer Castle | E
+Carisbrooke Castle | E
+Portchester Castle | E
+Old Wardour Castle | E
+Farnham Castle | E
+Lowther Castle | E
+Carlisle Castle | E
+Muncaster Castle | E
+Bolton Castle | E
+Helmsley Castle | E
+Clifford's Tower | York Castle | E
+Nottingham Castle | E
+Newark Castle | E
+Tattershall Castle | E
+Oxford Castle | E
+Berkhamsted Castle | E
+Eastnor Castle | E
+Goodrich Castle | E
+Stokesay Castle | E
+Chirk Castle | E
+Powis Castle | E
+Raglan Castle | E
+Carreg Cennen Castle | E
+Kidwelly Castle | E
+Rhuddlan Castle | E
+Criccieth Castle | E
+Penrhyn Castle | E
+Castell Coch | E
+Denbigh Castle | E
+Flint Castle | E
+Manorbier Castle | E
+Craigmillar Castle | E
+Tantallon Castle | E
+Caerlaverock Castle | E
+Doune Castle | E
+Culzean Castle | E
+Floors Castle | E
+Blackness Castle | E
+Kilchurn Castle | E
+Castle Stalker | E
+Duart Castle | E
+Brodick Castle | E
+Crathes Castle | E
+Fyvie Castle | E
+Drum Castle | E
+Dunstaffnage Castle | E
+Rothesay Castle | E
+Dumbarton Castle | E
+Bothwell Castle | E
+Hermitage Castle | E
+Slains Castle | E
+Castle Fraser | E
+Drumlanrig Castle | E
+Braemar Castle | E
+Dunguaire Castle | E
+Malahide Castle | E
+Johnstown Castle | E
+Lismore Castle | E
+Birr Castle | E
+Belfast Castle | E
+Dromoland Castle | E
+Leap Castle | E
+Ross Castle | E
+Howth Castle | E
+Enniskillen Castle | E
+Vianden Castle | E
+Château de Bouillon | E
+Beersel Castle | E
+Bourscheid Castle | E
+Loevestein Castle | E
+Walzin Castle | E
+Rosenborg Castle | E
+Gripsholm Castle | E
+Vadstena Castle | E
+Läckö Castle | E
+Örebro Castle | E
+Akershus Fortress | E
+Häme Castle | E
+Vyborg Castle | E
+Turaida Castle | E
+Toompea Castle | E
+Hermann Castle | Narva Castle | E
+Cēsis Castle | E
+Ogrodzieniec Castle | E
+Czocha Castle | E
+Niedzica Castle | E
+Lublin Castle | E
+Kórnik Castle | E
+Royal Castle, Warsaw | Royal Castle in Warsaw | E
+Łańcut Castle | E
+Pieskowa Skała | E
+Pernštejn Castle | E
+Kokořín Castle | E
+Bouzov Castle | E
+Lednice Castle | E
+Křivoklát Castle | E
+Konopiště Castle | E
+Orlík Castle | E
+Loket Castle | E
+Trenčín Castle | E
+Devín Castle | E
+Čachtice Castle | E
+Eger Castle | E
+Visegrád Castle | E
+Vajdahunyad Castle | E
+Poenari Castle | E
+Făgăraș Fortress | E
+Ljubljana Castle | E
+Trakošćan Castle | E
+Golubac Fortress | E
+Baba Vida | E
+Kamianets-Podilskyi Castle | E
+Swallow's Nest | E
+Palanok Castle | E
+Lutsk Castle | E
+Khotyn Fortress | E
+Mir Castle | E
+Nesvizh Castle | E
+Kolossi Castle | E
+Kyrenia Castle | E
+St. Hilarion Castle | E
+Montfort Castle | E
+Nimrod Fortress | E
+Citadel of Aleppo | E
+Citadel of Salah Ed-Din | Saladin Castle | E
+Ajloun Castle | E
+Shobak Castle | E
+Margat | E
+Bodrum Castle | Castle of St. Peter | E
+Rumeli Hisarı | E
+Inuyama Castle | E
+Matsuyama Castle | E
+Kōchi Castle | E
+Hiroshima Castle | E
+Okayama Castle | E
+Edo Castle | E
+Shuri Castle | E
+Kanazawa Castle | E
+Hirosaki Castle | E
+Tsuruga Castle | Aizuwakamatsu Castle | E
+Odawara Castle | E
+Azuchi Castle | E
+Fushimi Castle | E
+Bitchū Matsuyama Castle | E
+Marugame Castle | E
+Gifu Castle | E
+Takeda Castle | E
+Hamamatsu Castle | E
+Kokura Castle | E
+Hwaseong Fortress | E
+Mehrangarh Fort | E
+Amber Fort | E
+Chittorgarh Fort | E
+Golconda Fort | E
+Gwalior Fort | E
+Jaisalmer Fort | E
+Bishop's Castle | E
+Castillo San Cristóbal | E
+Belvedere Castle | E
+Craigdarroch Castle | E
+Gillette Castle | E
+Castillo San Felipe de Barajas | E
+Morro Castle | E
+Hatley Castle | E
+Cape Coast Castle | E
+Elmina Castle | E
+Fasil Ghebbi | E
+Larnach Castle | E
+Gediminas Tower | E
 
 ## hist-0022 | easy | Name an English or British monarch
 Elizabeth II | Queen Elizabeth II | C
@@ -2320,6 +4493,7 @@ Edward the Confessor | L
 Harold Godwinson | Harold II | L
 Lady Jane Grey | M
 Stephen | King Stephen | M
+Egbert | E
 
 ## hist-0023 | easy | Name a real pirate from history
 Blackbeard | Edward Teach; Edward Thatch | C
@@ -2394,6 +4568,43 @@ William Dampier | Dampier | L
 Black Caesar | L
 Olivier Levasseur | La Buse | M
 Howell Davis | M
+Thomas Anstis | E
+John Taylor | E
+Richard Worley | E
+Simon Danziker | E
+Diego Grillo | E
+Pierre Le Grand | E
+Alexandre Exquemelin | E
+Bartolomeu Português | Bartholomew the Portuguese | E
+Daniel Montbars | E
+Nicholas van Hoorn | E
+John Coxon | E
+Edward Davis | E
+Basil Ringrose | E
+John Bowen | E
+Nathaniel North | E
+Joseph Bannister | E
+Kanhoji Angre | E
+Kunjali Marakkar | E
+Rahmah ibn Jabir al-Jalahimah | E
+Kemal Reis | E
+Piri Reis | E
+Walter Raleigh | E
+Martin Frobisher | E
+Mary Killigrew | Lady Killigrew | E
+Anne Dieu-le-Veut | E
+Charles Gibbs | E
+Samuel Mason | E
+Albert Hicks | E
+Bully Hayes | E
+Hendrick Lucifer | E
+Cornelis Jol | E
+Abraham Blauvelt | E
+Dixie Bull | E
+John Quelch | E
+John Gow | E
+George Booth | E
+Uluç Ali | Occhiali | E
 
 ## hist-0024 | easy | Name a famous ship from history
 Titanic | RMS Titanic | C
@@ -2504,6 +4715,143 @@ Andrea Doria | SS Andrea Doria | L
 Amistad | La Amistad | L
 Essex | Whaleship Essex | M
 Batavia | M
+La Belle | E
+Le Griffon | E
+Trinidad | E
+São Gabriel | E
+HMS Pandora | E
+Nimrod | E
+Gjøa | E
+Belgica | E
+James Caird | E
+USS Jeannette | E
+Hermione | E
+Bonhomme Richard | E
+HMS Serapis | E
+USS Chesapeake | E
+HMS Shannon | E
+HMS Guerriere | E
+USS Kearsarge | E
+CSS Shenandoah | E
+USS Olympia | E
+USS Texas | E
+USS Oklahoma | E
+USS Franklin | E
+USS Juneau | E
+USS Intrepid | E
+USS Iowa | E
+USS New Jersey | E
+USS Wisconsin | E
+USS Alabama | E
+USS Massachusetts | E
+USS North Carolina | E
+USS Ward | E
+USS Panay | E
+USS Thresher | E
+USS Scorpion | E
+USS Gerald R. Ford | E
+USS Nimitz | E
+USS Vincennes | E
+USS Stark | E
+USS Reuben James | E
+USS Housatonic | E
+USS Kitty Hawk | E
+USS Saratoga | E
+USS Wasp | E
+HMS Prince of Wales | E
+HMS Repulse | E
+HMS Royal Oak | E
+HMS Glorious | E
+HMS Invincible | E
+HMS Queen Elizabeth | E
+HMS Warspite | E
+HMS Rodney | E
+HMS Exeter | E
+HMS Ajax | E
+HMS Cossack | E
+HMS Amethyst | E
+HMS Conqueror | E
+HMS Hermes | E
+HMS Bellerophon | E
+HMS Birkenhead | E
+Prinz Eugen | E
+Gneisenau | E
+SMS Emden | Emden | E
+Blücher | E
+Nagato | E
+Shinano | E
+Kaga | E
+Sōryū | E
+Hiryū | E
+Zuikaku | E
+Shōkaku | E
+Varyag | E
+Moskva | E
+Charles de Gaulle | E
+RMS Mauretania | Mauretania | E
+RMS Aquitania | Aquitania | E
+RMS Queen Elizabeth | E
+SS France | E
+SS Rex | E
+SS Eastland | E
+General Slocum | E
+SS Morro Castle | E
+Goya | E
+Cap Arcona | E
+Exodus 1947 | Exodus | E
+MS St. Louis | E
+MV Sewol | Sewol | E
+Herald of Free Enterprise | E
+SS Mont-Blanc | E
+SS Grandcamp | E
+Andrea Gail | E
+El Faro | E
+Ever Given | E
+SS Californian | E
+Torrey Canyon | E
+Amoco Cadiz | E
+Carroll A. Deering | E
+Baychimo | E
+Charles W. Morgan | E
+Clermont | North River Steamboat | E
+SS Savannah | E
+SS Great Western | E
+Turbinia | E
+Santísima Trinidad | E
+L'Orient | E
+Redoutable | E
+Sovereign of the Seas | E
+Grace Dieu | E
+White Ship | E
+Oseberg ship | E
+Gokstad ship | E
+Sutton Hoo ship | E
+Khufu ship | E
+Kronan | E
+Turtle ship | Geobukseon | E
+Ra II | E
+Hōkūleʻa | Hokulea | E
+Suhaili | E
+Gipsy Moth IV | E
+Alvin | E
+Trieste | E
+Australia II | E
+HMY Britannia | Royal Yacht Britannia | E
+Empire Windrush | HMT Empire Windrush | E
+Komagata Maru | E
+Zong | E
+Brookes | E
+Henrietta Marie | E
+Astrolabe | E
+Boussole | E
+Duyfken | E
+Heemskerck | E
+Arbella | E
+Sea Venture | E
+SS Mayaguez | E
+Achille Lauro | E
+Maersk Alabama | E
+Princess Alice | E
 
 ## hist-0025 | medium | Name a world leader who was assassinated
 Abraham Lincoln | Lincoln; Abe Lincoln | C
@@ -2612,6 +4960,87 @@ Ngo Dinh Diem | Diem | L
 Liaquat Ali Khan | L
 Jovenel Moïse | M
 Domitian | M
+Empress Elisabeth of Austria | Sisi | E
+Sadi Carnot | E
+Paul Doumer | E
+Kurt Eisner | E
+Gabriel Narutowicz | E
+Armand Călinescu | E
+Ion G. Duca | E
+Pyotr Stolypin | E
+Ahmed Maher Pasha | E
+Mahmoud an-Nukrashi Pasha | E
+Hazza' Majali | E
+Wasfi al-Tal | E
+Hassan Ali Mansur | E
+Haj Ali Razmara | E
+Mohammad-Javad Bahonar | E
+Abdirashid Ali Shermarke | E
+Marien Ngouabi | E
+Johnson Aguiyi-Ironsi | E
+Ibrahim Baré Maïnassara | E
+François Tombalbaye | E
+Laurent-Désiré Kabila | E
+João Bernardo Vieira | E
+Louis Rwagasore | E
+Mohammed Nadir Shah | E
+Habibullah Khan | E
+Hamaguchi Osachi | E
+Empress Myeongseong | E
+Anastasio Somoza Debayle | E
+Ulises Heureaux | E
+Vilbrun Guillaume Sam | E
+Juan Idiarte Borda | E
+Venancio Flores | E
+Manuel Pardo | E
+Luis Miguel Sánchez Cerro | E
+Eloy Alfaro | E
+Carlos Delgado Chalbaud | E
+Pedro Eugenio Aramburu | E
+Ivan VI of Russia | E
+Karađorđe | E
+Mihailo Obrenović | E
+Danilo I of Montenegro | E
+Stefan Stambolov | E
+Aleksandar Stamboliyski | E
+Osman II | E
+Selim III | E
+Nader Shah | E
+Agha Mohammad Khan Qajar | E
+Severus Alexander | E
+Maximinus Thrax | E
+Probus | E
+Balbinus | E
+Majorian | E
+Geta | E
+Vitellius | E
+Maurice | E
+Phocas | E
+Nikephoros II Phokas | E
+Leo V the Armenian | E
+Michael III | E
+Constans II | E
+Andronikos I Komnenos | E
+Edward the Martyr | E
+Edward II of England | E
+James III of Scotland | E
+Albert I of Germany | E
+Philip of Swabia | E
+Wenceslaus I, Duke of Bohemia | Saint Wenceslas | E
+Edmund I | E
+Artaxerxes III | E
+Hipparchus | E
+Amenemhat I | E
+Sennacherib | E
+Al-Mutawakkil | E
+Emperor Sushun | E
+Ashikaga Yoshinori | E
+Minamoto no Sanetomo | E
+Farrukhsiyar | E
+Burhanuddin Rabbani | E
+Riad Al Solh | E
+Akhmad Kadyrov | E
+Dzhokhar Dudayev | E
 
 ## hist-0026 | easy | Name a dictator from the 20th or 21st century
 Adolf Hitler | Hitler | C
@@ -2714,6 +5143,84 @@ Rafael Trujillo | Trujillo | L
 Enver Hoxha | Hoxha | L
 François Duvalier | Papa Doc | M
 Suharto | M
+Nicolás Maduro | Maduro | E
+Daniel Ortega | E
+Vladimir Putin | Putin | E
+Ruhollah Khomeini | Ayatollah Khomeini; Khomeini | E
+Ali Khamenei | Khamenei | E
+Miklós Horthy | E
+Józef Piłsudski | E
+Kārlis Ulmanis | E
+Antanas Smetona | E
+Konstantin Päts | E
+Alexander I of Yugoslavia | E
+Carol II of Romania | E
+Zog I | King Zog | E
+Sidónio Pais | E
+Óscar Carmona | E
+Marcelo Caetano | E
+Georgios Papadopoulos | E
+Dimitrios Ioannidis | E
+Kenan Evren | E
+Gamal Abdel Nasser | Nasser | E
+Ahmed Hassan al-Bakr | E
+Abd al-Karim Qasim | E
+Ali Abdullah Saleh | E
+Habib Bourguiba | E
+Houari Boumédiène | E
+Milton Obote | E
+Yoweri Museveni | E
+Félix Houphouët-Boigny | E
+Kwame Nkrumah | E
+Jerry Rawlings | E
+Ibrahim Babangida | E
+Muhammadu Buhari | E
+Moussa Traoré | E
+Mathieu Kérékou | E
+Daniel arap Moi | E
+Pierre Nkurunziza | E
+Idriss Déby | E
+François Tombalbaye | E
+Sukarno | E
+Lon Nol | E
+Ngo Dinh Diem | E
+Syngman Rhee | E
+Chiang Ching-kuo | E
+Sarit Thanarat | E
+Thanom Kittikachorn | E
+Prayut Chan-o-cha | E
+Mohammad Reza Pahlavi | E
+Mullah Omar | E
+Gustáv Husák | E
+Klement Gottwald | E
+János Kádár | E
+Bolesław Bierut | E
+Władysław Gomułka | E
+Gheorghe Gheorghiu-Dej | E
+Leonid Brezhnev | E
+Nikita Khrushchev | E
+Juan Perón | E
+Juan Carlos Onganía | E
+Luis García Meza | E
+René Barrientos | E
+Manuel Odría | E
+Juan Velasco Alvarado | E
+Gerardo Machado | E
+Tiburcio Carías Andino | E
+Omar Torrijos | E
+Cipriano Castro | E
+Manuel Estrada Cabrera | E
+Carlos Castillo Armas | E
+Emílio Garrastazu Médici | E
+Humberto de Alencar Castelo Branco | E
+Plutarco Elías Calles | E
+Victoriano Huerta | E
+Jozef Tiso | E
+Vidkun Quisling | E
+Philippe Pétain | E
+Kurt Schuschnigg | E
+Emomali Rahmon | E
+Ilham Aliyev | E
 
 ## hist-0027 | hard | Name an ancient Greek city-state
 Athens | C
@@ -2830,6 +5337,89 @@ Sicyon | L
 Halicarnassus | L
 Massalia | M
 Tegea | M
+Pellene | E
+Aegium | Aigion | E
+Patrae | Patras | E
+Dyme | E
+Helike | E
+Pallantium | E
+Heraea | E
+Kleitor | E
+Stymphalos | E
+Psophis | E
+Gortyn | E
+Knossos | E
+Kydonia | E
+Lyttos | E
+Phaistos | E
+Itanos | E
+Hierapytna | E
+Eleutherna | E
+Polyrrhenia | E
+Aptera | E
+Lato | E
+Myus | E
+Lebedos | E
+Kyme | Cyme | E
+Pitane | E
+Assos | E
+Magnesia on the Maeander | E
+Iasos | E
+Karystos | E
+Histiaea | E
+Coronea | E
+Haliartus | E
+Lebadea | E
+Elateia | E
+Amphissa | E
+Pharsalus | E
+Crannon | E
+Calydon | E
+Stratos | E
+Maroneia | E
+Ainos | E
+Scione | E
+Siphnos | E
+Ioulis | E
+Tenos | E
+Samothrace | E
+Myrina | E
+Tauromenion | E
+Megara Hyblaea | E
+Kamarina | E
+Akrai | E
+Heraclea Minoa | E
+Tyndaris | E
+Thurii | E
+Heraclea Lucania | E
+Hipponion | E
+Caulonia | E
+Siris | E
+Pithekoussai | E
+Agathe Tyche | E
+Rhode | E
+Barca | E
+Euesperides | E
+Taucheira | E
+Amisos | E
+Phasis | E
+Dioscurias | E
+Tanais | E
+Phanagoria | E
+Theodosia | E
+Tomis | E
+Kallatis | E
+Odessos | E
+Mesembria | E
+Tyras | E
+Parion | E
+Ilion | E
+Salamis | E
+Kourion | E
+Paphos | E
+Kition | E
+Soloi | E
+Amathus | E
 
 ## hist-0028 | easy | Name a famous revolution from history
 French Revolution | C
@@ -2905,6 +5495,29 @@ Russian Revolution of 1905 | 1905 Revolution; Revolution of 1905 | L
 Rose Revolution | L
 Revolutions of 1848 | Spring of Nations | M
 Sandinista Revolution | Nicaraguan Revolution | M
+Meiji Restoration | E
+Umbrella Revolution | E
+Glorious Revolution of 1868 | Spanish Revolution of 1868 | E
+French Revolution of 1848 | February Revolution of 1848 | E
+German Revolutions of 1848–1849 | E
+Liberal Revolution of 1820 | E
+Grenada Revolution | E
+Revolución Libertadora | E
+Mongolian Revolution of 1921 | E
+Mongolian Revolution of 1911 | E
+April Revolution | E
+Siamese Revolution of 1932 | E
+North Yemen Revolution | E
+Syrian Revolution | E
+14 July Revolution | E
+1969 Libyan Revolution | Al Fateh Revolution | E
+Aster Revolution | E
+Bavarian Revolution | E
+Revolution of Ayutla | E
+Bolivarian Revolution | E
+White Revolution | E
+Atlantic Revolutions | E
+Puritan Revolution | E
 
 ## hist-0029 | easy | Name a Renaissance artist
 Leonardo da Vinci | Leonardo; da Vinci | C
@@ -3021,6 +5634,103 @@ Lorenzo Ghiberti | Ghiberti | L
 Giovanni Bellini | Bellini | L
 Paolo Uccello | Uccello | M
 Sofonisba Anguissola | Anguissola | M
+Benedetto da Maiano | E
+Bernardo Rossellino | E
+Antonio Rossellino | E
+Mino da Fiesole | E
+Agostino di Duccio | E
+Nanni di Banco | E
+Francesco di Giorgio Martini | E
+Sassetta | E
+Giovanni di Paolo | E
+Vecchietta | E
+Matteo di Giovanni | E
+Domenico Beccafumi | E
+Baldassare Peruzzi | E
+Antonio da Sangallo the Younger | E
+Giuliano da Sangallo | E
+Michele Sanmicheli | E
+Bernardo Buontalenti | E
+Giulio Clovio | E
+Giovanni Antonio Boltraffio | E
+Marco d'Oggiono | E
+Andrea Solari | E
+Cesare da Sesto | E
+Gaudenzio Ferrari | E
+Giovanni Girolamo Savoldo | E
+Moretto da Brescia | E
+Romanino | E
+Jacopo Bassano | E
+Alessandro Allori | E
+Francesco Salviati | E
+Daniele da Volterra | E
+Perino del Vaga | E
+Polidoro da Caravaggio | E
+Taddeo Zuccari | E
+Federico Zuccari | E
+Pellegrino Tibaldi | E
+Niccolò dell'Abbate | E
+Ercole de' Roberti | E
+Francesco del Cossa | E
+Lorenzo Costa | E
+Bartolomeo Montagna | E
+Cima da Conegliano | E
+Alvise Vivarini | E
+Bartolomeo Vivarini | E
+Antonio Vivarini | E
+Hans Burgkmair | E
+Martin Schongauer | E
+Veit Stoss | E
+Tilman Riemenschneider | E
+Michael Pacher | E
+Stefan Lochner | E
+Konrad Witz | E
+Bernard van Orley | E
+Jan van Scorel | E
+Maarten van Heemskerck | E
+Frans Floris | E
+Anthonis Mor | E
+Pieter Aertsen | E
+Marinus van Reymerswaele | E
+Joos van Cleve | E
+Lucas Cranach the Younger | E
+Jean Bourdichon | E
+Jean Goujon | E
+Germain Pilon | E
+Jean Hey | E
+Enguerrand Quarton | E
+Simon Marmion | E
+Limbourg brothers | E
+Alonso Berruguete | E
+Pedro Berruguete | E
+Luis de Morales | E
+Juan de Juanes | E
+Fernando Gallego | E
+Alejo Fernández | E
+Piero di Cosimo | E
+Raffaellino del Garbo | E
+Francesco Granacci | E
+Mariotto Albertinelli | E
+Ridolfo Ghirlandaio | E
+Davide Ghirlandaio | E
+Cosimo Rosselli | E
+Andrea della Robbia | E
+Giovanni della Robbia | E
+Antonio Lombardo | E
+Pietro Lombardo | E
+Bartolomeo Bon | E
+Mauro Codussi | E
+Andrea Riccio | E
+Antico | E
+Guido Mazzoni | E
+Marietta Robusti | E
+Plautilla Nelli | E
+Diana Scultori | E
+Gerard Horenbout | E
+Simon Bening | E
+Jan Provoost | E
+Bartolomeo Veneto | E
+Jacopo de' Barbari | E
 
 ## hist-0030 | medium | Name a country that was once part of the British Empire
 notes: Former colonies, protectorates, dominions or mandates
@@ -3091,6 +5801,7 @@ Guyana | British Guiana | L
 Botswana | Bechuanaland | L
 Gambia | M
 Fiji | M
+Namibia | E
 
 ## hist-0031 | medium | Name a figure from the American Civil War
 Abraham Lincoln | Lincoln | C
@@ -3200,6 +5911,119 @@ P. G. T. Beauregard | Beauregard | L
 Robert Gould Shaw | L
 John S. Mosby | Mosby | M
 Mary Chesnut | M
+Montgomery Blair | E
+Edward Bates | E
+Simon Cameron | E
+Stephen Mallory | E
+John H. Reagan | E
+James Seddon | E
+Christopher Memminger | E
+Robert Toombs | E
+Don Carlos Buell | E
+William B. Franklin | E
+Fitz John Porter | E
+Joseph K. Mansfield | E
+Edwin Vose Sumner | E
+Franz Sigel | E
+Carl Schurz | E
+John A. McClernand | E
+James B. McPherson | E
+John A. Logan | E
+Lew Wallace | E
+George Crook | E
+Alfred Pleasonton | E
+George Stoneman | E
+Judson Kilpatrick | E
+Wesley Merritt | E
+Emory Upton | E
+Henry Jackson Hunt | E
+Strong Vincent | E
+David Hunter | E
+Quincy Gillmore | E
+Alfred Terry | E
+Edward Ord | E
+John Schofield | E
+Jacob Dolson Cox | E
+Daniel Butterfield | E
+Nathaniel Lyon | E
+John C. Frémont | E
+Henry Slocum | E
+Andrew A. Humphreys | E
+David Dixon Porter | E
+Andrew Hull Foote | E
+John L. Worden | E
+John A. Dahlgren | E
+Samuel Francis Du Pont | E
+William B. Cushing | E
+Charles Wilkes | E
+Richard Taylor | E
+John B. Magruder | E
+D. H. Hill | E
+Lafayette McLaws | E
+John Brown Gordon | E
+William Mahone | E
+Robert E. Rodes | E
+Joseph Wheeler | E
+John C. Pemberton | E
+William J. Hardee | E
+Gideon Pillow | E
+John B. Floyd | E
+Henry Heth | E
+J. Johnston Pettigrew | E
+Isaac R. Trimble | E
+Richard B. Garnett | E
+Stephen D. Lee | E
+Fitzhugh Lee | E
+W. H. F. Lee | Rooney Lee | E
+Thomas L. Rosser | E
+Dabney H. Maury | E
+Bushrod Johnson | E
+Ben McCulloch | E
+Albert Pike | E
+Henry Hopkins Sibley | E
+Josiah Gorgas | E
+Franklin Buchanan | E
+James Iredell Waddell | E
+John Newland Maffitt | E
+Catesby ap Roger Jones | E
+Bloody Bill Anderson | E
+Jesse James | E
+Frank James | E
+Cole Younger | E
+Champ Ferguson | E
+Sarah Emma Edmonds | Franklin Thompson | E
+Loreta Janeta Velázquez | E
+Mary Ann Bickerdyke | E
+Elizabeth Keckley | E
+Harriet Beecher Stowe | E
+Julia Ward Howe | E
+John L. Burns | E
+Jennie Wade | E
+Robert Todd Lincoln | E
+Wilmer McLean | E
+Boston Corbett | E
+David Herold | E
+George Atzerodt | E
+Samuel Mudd | E
+John Surratt | E
+Christian Fleetwood | E
+Alexander Gardner | E
+Timothy H. O'Sullivan | E
+Thomas Nast | E
+Ambrose Bierce | E
+Sullivan Ballou | E
+John Hay | E
+John George Nicolay | E
+Horace Greeley | E
+Charles Francis Adams Sr. | E
+Benjamin Wade | E
+Howell Cobb | E
+John Slidell | E
+James Murray Mason | E
+William Lloyd Garrison | E
+Kit Carson | E
+Edward Porter Alexander | E
+Gustavus W. Smith | E
 
 ## hist-0032 | medium | Name a pope of the Catholic Church
 notes: Popes through 2025
@@ -3342,6 +6166,132 @@ Boniface VIII | L
 Gregory VII | L
 Celestine V | M
 Formosus | M
+Sixtus III | E
+Felix IV | E
+Boniface II | E
+John II | E
+Agapetus I | E
+Silverius | E
+Vigilius | E
+Pelagius I | E
+John III | E
+Benedict I | E
+Pelagius II | E
+Sabinian | E
+Boniface III | E
+Boniface IV | E
+Adeodatus I | E
+Boniface V | E
+Severinus | E
+John IV | E
+Theodore I | E
+Eugene I | E
+Vitalian | E
+Adeodatus II | E
+Donus | E
+Agatho | E
+Leo II | E
+Benedict II | E
+John V | E
+Conon | E
+John VI | E
+John VII | E
+Sisinnius | E
+Pope Constantine | E
+Paul I | E
+Stephen III | E
+Stephen IV | E
+Paschal I | E
+Eugene II | E
+Valentine | E
+Gregory IV | E
+Sergius II | E
+Benedict III | E
+Adrian II | E
+John VIII | E
+Marinus I | E
+Adrian III | E
+Stephen V | E
+Boniface VI | E
+Stephen VI | E
+Romanus | E
+Theodore II | E
+John IX | E
+Benedict IV | E
+Leo V | E
+Sergius III | E
+Anastasius III | E
+Lando | E
+John X | E
+Leo VI | E
+Stephen VII | E
+John XI | E
+Leo VII | E
+Stephen VIII | E
+Marinus II | E
+Agapetus II | E
+Leo VIII | E
+Benedict V | E
+John XIII | E
+Benedict VI | E
+Benedict VII | E
+John XIV | E
+John XV | E
+Gregory V | E
+John XVII | E
+John XVIII | E
+Sergius IV | E
+Benedict VIII | E
+John XIX | E
+Sylvester III | E
+Gregory VI | E
+Clement II | E
+Damasus II | E
+Victor II | E
+Stephen IX | E
+Nicholas II | E
+Alexander II | E
+Victor III | E
+Gelasius II | E
+Honorius II | E
+Innocent II | E
+Celestine II | E
+Lucius II | E
+Eugene III | E
+Anastasius IV | E
+Lucius III | E
+Urban III | E
+Gregory VIII | E
+Clement III | E
+Celestine III | E
+Celestine IV | E
+Alexander IV | E
+Urban IV | E
+Clement IV | E
+Gregory X | E
+Innocent V | E
+Adrian V | E
+John XXI | E
+Nicholas III | E
+Martin IV | E
+Honorius IV | E
+Nicholas IV | E
+Benedict XII | E
+Innocent VI | E
+Urban V | E
+Boniface IX | E
+Innocent VII | E
+Pius III | E
+Pius IV | E
+Gregory XIV | E
+Innocent IX | E
+Leo XI | E
+Clement IX | E
+Clement X | E
+Alexander VIII | E
+Innocent XII | E
+Innocent XIII | E
+Clement XII | E
 
 ## hist-0033 | easy | Name a famous historical document
 Declaration of Independence | C
@@ -3472,6 +6422,155 @@ Edict of Nantes | L
 Peace of Westphalia | Treaty of Westphalia | L
 Twelve Tables | M
 Edict of Milan | M
+Lend-Lease Act | E
+Gulf of Tonkin Resolution | E
+Jay Treaty | E
+Adams–Onís Treaty | E
+Oregon Treaty | E
+Alaska Purchase | E
+Dawes Act | E
+Chinese Exclusion Act | E
+Sherman Antitrust Act | E
+Social Security Act | E
+GI Bill | E
+Patriot Act | E
+Treaty of Lisbon | E
+Treaties of Tilsit | Treaty of Tilsit | E
+Treaty of Campo Formio | E
+Treaty of San Stefano | E
+Treaty of Berlin | E
+Treaty of Frankfurt | E
+Treaty of Vereeniging | E
+Treaty of London | E
+Treaty of Saint-Germain-en-Laye | Treaty of Saint-Germain | E
+Treaty of Neuilly-sur-Seine | Treaty of Neuilly | E
+Treaty of Rapallo | E
+Locarno Treaties | Treaty of Locarno | E
+Treaty of San Francisco | E
+Treaty on the Non-Proliferation of Nuclear Weapons | Nuclear Non-Proliferation Treaty | E
+NPT | E
+Outer Space Treaty | E
+Antarctic Treaty | E
+SALT I | E
+INF Treaty | E
+Act of Supremacy | E
+Statute of Westminster | E
+Government of India Act | E
+Twenty-One Demands | E
+Cairo Declaration | E
+Freedom Charter | E
+Lahore Resolution | E
+Israeli Declaration of Independence | E
+Proclamation of the Irish Republic | Easter Proclamation | E
+Royal Proclamation of 1763 | Proclamation of 1763 | E
+Quebec Act | E
+Tea Act | E
+Navigation Acts | E
+Fugitive Slave Act | E
+Morrill Act | E
+Fourteenth Amendment | E
+Fifteenth Amendment | E
+First Amendment | E
+Second Amendment | E
+Eighteenth Amendment | E
+Platt Amendment | E
+Roosevelt Corollary | E
+I Have a Dream | E
+Washington's Farewell Address | E
+Sinews of Peace | Iron Curtain speech | E
+We shall fight on the beaches | E
+Edict of Worms | E
+Augsburg Confession | E
+Thirty-nine Articles | E
+King James Bible | E
+Book of Common Prayer | E
+Malleus Maleficarum | E
+Unam Sanctam | E
+Inter caetera | E
+Dictatus papae | E
+Concordat of Worms | E
+Edict of Fontainebleau | E
+Edict of Thessalonica | E
+Nicene Creed | E
+Salic law | E
+Russkaya Pravda | E
+Res Gestae Divi Augusti | E
+Codex Theodosianus | Theodosian Code | E
+Edict on Maximum Prices | E
+Treaty of Troyes | E
+Treaty of Brétigny | E
+Treaty of Zaragoza | E
+Peace of Cateau-Cambrésis | E
+Act of Abjuration | E
+Treaty of the Pyrenees | E
+Treaties of Nijmegen | E
+Peace of Ryswick | E
+Treaty of Karlowitz | E
+Treaty of Nystad | E
+Treaty of Küçük Kaynarca | E
+Constitution of 3 May 1791 | Polish Constitution of 1791 | E
+Spanish Constitution of 1812 | E
+Meiji Constitution | E
+Charter Oath | E
+Weimar Constitution | E
+Basic Law for the Federal Republic of Germany | E
+Nuremberg Laws | E
+Enabling Act of 1933 | E
+Anti-Comintern Pact | E
+Tripartite Pact | E
+Pact of Steel | E
+Declaration by United Nations | E
+Bretton Woods Agreement | E
+General Agreement on Tariffs and Trade | GATT | E
+Treaty of Brussels | E
+Élysée Treaty | E
+Simla Agreement | E
+Shanghai Communiqué | E
+Sino-British Joint Declaration | E
+Dayton Agreement | E
+Minsk agreements | E
+Abraham Accords | E
+Fundamental Orders of Connecticut | E
+Virginia Plan | E
+Albany Plan | E
+Lee Resolution | E
+Kentucky and Virginia Resolutions | E
+Alien and Sedition Acts | E
+Wilmot Proviso | E
+Confederate Constitution | E
+Ain't I a Woman? | E
+Port Huron Statement | E
+McMahon–Hussein Correspondence | E
+White Paper of 1939 | E
+United Nations Partition Plan for Palestine | E
+UN Security Council Resolution 242 | E
+Taif Agreement | E
+Belovezha Accords | E
+Budapest Memorandum | E
+Peace of Riga | E
+Montreal Protocol | E
+Rome Statute | E
+Treaty of Edinburgh–Northampton | E
+Statute of Kilkenny | E
+Reform Act 1832 | E
+Corn Laws | E
+Slavery Abolition Act 1833 | E
+People's Charter | E
+Beveridge Report | E
+Anglo-Irish Treaty | E
+Ulster Covenant | E
+Mesha Stele | E
+Merneptah Stele | E
+Amarna letters | E
+Florentine Codex | E
+Dresden Codex | E
+Waldseemüller map | E
+Piri Reis map | E
+The Diary of a Young Girl | Diary of Anne Frank | E
+Anne Frank's diary | E
+Day of Infamy speech | E
+Einstein–Szilard letter | E
+NSC 68 | E
 
 ## hist-0034 | medium | Name a famous Native American from history
 Sitting Bull | Tatanka Iyotake | C
@@ -3564,6 +6663,87 @@ Manuelito | L
 Metacom | King Philip; Metacomet | L
 Hiawatha | M
 Ohiyesa | Charles Eastman | M
+Deganawida | Great Peacemaker | E
+Popé | E
+Tamanend | E
+Attakullakulla | E
+Oconostota | E
+Junaluska | E
+Elias Boudinot | E
+Stand Watie | E
+John Ridge | E
+Pushmataha | E
+Menawa | E
+William Weatherford | Red Eagle | E
+Coacoochee | Wild Cat | E
+Micanopy | E
+Opothleyahola | E
+Luther Standing Bear | E
+Carlos Montezuma | E
+Barboncito | E
+Juh | E
+Nana | E
+Alchesay | E
+Looking Glass | E
+Ollokot | E
+White Bird | E
+Toohoolhoolzote | E
+Smohalla | E
+Kamiakin | E
+Leschi | E
+Peopeo Moxmox | E
+Maquinna | E
+Short Bull | E
+Young Man Afraid of His Horses | E
+Inkpaduta | E
+Peta Nocona | E
+Buffalo Hump | E
+Isatai | E
+Chipeta | E
+Pocatello | E
+Jean Baptiste Charbonneau | E
+Wapello | E
+Mahaska | E
+Molly Brant | E
+Hendrick Theyanoguin | E
+Guyasuta | E
+Buckongahelas | E
+White Eyes | E
+Captain Pipe | E
+Neolin | E
+Teedyuscung | E
+Kateri Tekakwitha | E
+Awashonks | E
+Wamsutta | E
+Hobbamock | E
+Canonchet | E
+Miantonomoh | E
+Ninigret | E
+Sassacus | E
+Manteo | E
+Wanchese | E
+Tomochichi | E
+Mary Musgrove | E
+Doublehead | E
+Billy Mills | E
+N. Scott Momaday | E
+Vine Deloria Jr. | E
+Leonard Peltier | E
+Louis Sockalexis | E
+Joe Medicine Crow | E
+Annie Dodge Wauneka | E
+Elouise Cobell | E
+Billy Frank Jr. | E
+Clyde Bellecourt | E
+John Trudell | E
+Mary Golda Ross | E
+Maria Martinez | E
+White Antelope | E
+Tall Bull | E
+Petalesharo | E
+Susette La Flesche | E
+Francis La Flesche | E
+Numaga | E
 
 ## hist-0035 | medium | Name a pioneer of early aviation
 Wright brothers | Orville Wright; Wilbur Wright; Wright | C
@@ -3673,6 +6853,124 @@ Beryl Markham | L
 Harriet Quimby | L
 George Cayley | Sir George Cayley | M
 Samuel Langley | Langley | M
+Frank Hawks | E
+Roscoe Turner | E
+Arch Hoxsey | E
+John Moisant | E
+Marjorie Stinson | E
+Neta Snook | E
+Ruth Elder | E
+Phoebe Omlie | E
+Bobbi Trout | E
+Laura Ingalls | E
+Jim Mollison | E
+Nancy Bird Walton | E
+Lores Bonney | E
+Hilda Hewlett | E
+Melli Beese | E
+Lydia Zvereva | E
+Eugenie Shakhovskaya | E
+Marina Raskova | E
+Valentina Grizodubova | E
+Polina Osipenko | E
+Léon Delagrange | E
+Ferdinand Ferber | E
+Alphonse Pénaud | E
+Félix du Temple | E
+Jean-Marie Le Bris | E
+Armand Deperdussin | E
+Louis Béchereau | E
+Édouard Nieuport | E
+Raymond Saulnier | E
+Léon Morane | E
+Marcel Dassault | E
+Jules Védrines | E
+Adolphe Pégoud | E
+Dieudonné Costes | E
+Charles Nungesser | E
+François Coli | E
+Henri Guillaumet | E
+Didier Daurat | E
+Pierre-Georges Latécoère | E
+Hélène Boucher | E
+Maryse Bastié | E
+Adrienne Bolland | E
+August Euler | E
+Hans Grade | E
+Karl Jatho | E
+Ernst Heinkel | E
+Willy Messerschmitt | E
+Oswald Boelcke | E
+Max Immelmann | E
+Thea Rasche | E
+Short Brothers | E
+John William Dunne | E
+William Samuel Henson | E
+John Stringfellow | E
+Claude Grahame-White | E
+Robert Blackburn | E
+Harry Hawker | E
+R. J. Mitchell | Reginald Mitchell | E
+Alan Cobham | E
+Lady Mary Bailey | E
+Lady Mary Heath | E
+Gianni Caproni | E
+Italo Balbo | E
+Francesco de Pinedo | E
+Mario Calderara | E
+Giulio Gavotti | E
+Francesco Baracca | E
+Pyotr Nesterov | E
+Andrei Tupolev | E
+Nikolay Zhukovsky | E
+Valery Chkalov | E
+Mikhail Gromov | E
+Jacob Ellehammer | E
+Wilhelm Kress | E
+Richard Pearse | E
+Lawrence Hargrave | E
+Keith Smith | E
+Hudson Fysh | E
+Charles Ulm | E
+P. G. Taylor | E
+J. A. D. McCurdy | E
+Casey Baldwin | E
+Alexander Graham Bell | E
+Billy Bishop | E
+Wop May | E
+Charles M. Manly | E
+Thomas Scott Baldwin | E
+Thomas Selfridge | E
+Frank Purdy Lahm | E
+Benjamin Foulois | E
+Hap Arnold | E
+Juan Trippe | E
+Eddie Stinson | E
+Clarence Chamberlin | E
+Bert Acosta | E
+Lowell Smith | E
+John A. Macready | E
+Oakley G. Kelly | E
+Cornelius Coffey | E
+John C. Robinson | E
+Hubert Julian | E
+Eugene Bullard | E
+Charles Alfred Anderson | E
+Bessica Raiche | E
+Julia Clark | E
+Chikuhei Nakajima | E
+Yoshitoshi Tokugawa | E
+Ninomiya Chūhachi | E
+Feng Ru | E
+J. R. D. Tata | E
+Jorge Newbery | E
+Emilio Carranza | E
+Sabiha Gökçen | E
+Vecihi Hürkuş | E
+Jan Kašpar | E
+Oskar Bider | E
+Carl Cederström | E
+Tryggve Gran | E
 
 ## hist-0036 | hard | Name a suffragist or women's rights pioneer
 Susan B. Anthony | Susan Anthony | C
@@ -3790,6 +7088,127 @@ Victoria Woodhull | L
 Amelia Bloomer | L
 Annie Kenney | M
 Matilda Joslyn Gage | M
+Harriet Martineau | E
+Helen Taylor | E
+Frances Power Cobbe | E
+Ethel Smyth | E
+Kitty Marion | E
+Lilian Lenton | E
+Mary Leigh | E
+Hannah Mitchell | E
+Selina Cooper | E
+Cicely Hamilton | E
+Muriel Matters | E
+Elsie Inglis | E
+Chrystal Macmillan | E
+Marie Stopes | E
+Mary Ann M'Clintock | E
+Isabella Beecher Hooker | E
+Clarina Nichols | E
+Frances Dana Gage | E
+Anna Julia Cooper | E
+Adella Hunt Logan | E
+Ida Husted Harper | E
+Olympia Brown | E
+Laura Clay | E
+Abigail Scott Duniway | E
+Emmeline B. Wells | E
+Martha Hughes Cannon | E
+Alva Belmont | E
+Crystal Eastman | E
+Rose Schneiderman | E
+Florence Kelley | E
+Jane Addams | E
+Jovita Idar | E
+Hallie Quinn Brown | E
+Fannie Barrier Williams | E
+Nannie Helen Burroughs | E
+Mabel Vernon | E
+Hazel Hunkins | E
+Harriet Taylor Upton | E
+Henry Browne Blackwell | E
+Alice Stone Blackwell | E
+Mary Putnam Jacobi | E
+Myra Bradwell | E
+Arabella Mansfield | E
+Tennessee Claflin | E
+Pauli Murray | E
+Dorothy Pitman Hughes | E
+Flo Kennedy | E
+Robin Morgan | E
+Shulamith Firestone | E
+Susan Brownmiller | E
+Gerda Lerner | E
+Martha Griffiths | E
+Patsy Mink | E
+Maria Deraismes | E
+Marguerite Durand | E
+Madeleine Pelletier | E
+Jeanne Deroin | E
+Flora Tristan | E
+Gisèle Halimi | E
+Simone Veil | E
+Louise Otto-Peters | E
+Helene Lange | E
+Minna Cauer | E
+Lida Gustava Heymann | E
+Marie Juchacz | E
+Rosa Mayreder | E
+Auguste Fickert | E
+Wilhelmina Drucker | E
+Gina Krog | E
+Camilla Collett | E
+Ellen Key | E
+Lucina Hagman | E
+Bríet Bjarnhéðinsdóttir | E
+Anna Maria Mozzoni | E
+Concepción Arenal | E
+Carolina Beatriz Ângelo | E
+Ana de Castro Osório | E
+Alexandra Kollontai | E
+Františka Plamínková | E
+Rosika Schwimmer | E
+Anna Haslam | E
+Mary Ann Müller | E
+Meri Te Tai Mangakāhia | E
+Rose Scott | E
+Mary Lee | E
+Louisa Lawson | E
+Jessie Street | E
+Henrietta Muir Edwards | E
+Louise McKinney | E
+Irene Parlby | E
+Emily Stowe | E
+Thérèse Casgrain | E
+Alicia Moreau de Justo | E
+Julieta Lanteri | E
+Eva Perón | E
+Paulina Luisi | E
+Elvia Carrillo Puerto | E
+Hermila Galindo | E
+Amanda Labarca | E
+Elena Caffarena | E
+Matilde Hidalgo | E
+Tang Qunying | E
+Begum Rokeya | E
+Kamaladevi Chattopadhyay | E
+Muthulakshmi Reddy | E
+Kishida Toshiko | E
+Kusunose Kita | E
+Doria Shafik | E
+Nabawiyya Musa | E
+Qasim Amin | E
+Malak Hifni Nasif | E
+Táhirih | E
+Funmilayo Ransome-Kuti | E
+Charlotte Maxeke | E
+Lilian Ngoyi | E
+Nawal El Saadawi | E
+Fatima Mernissi | E
+Pura Villanueva Kalaw | E
+Emma Goldman | E
+Charlotte Perkins Gilman | E
+Marquis de Condorcet | Condorcet | E
 
 ## hist-0037 | hard | Name a historical ruler known as "the Great"
 Alexander the Great | Alexander; Alexander III of Macedon | C
@@ -3844,6 +7263,17 @@ Antiochus the Great | Antiochus III | L
 Theodoric the Great | Theodoric | L
 Shapur the Great | Shapur II | M
 Llywelyn the Great | Llywelyn ab Iorwerth | M
+Tiridates III | E
+Askia Muhammad I | Askia the Great | E
+Sonni Ali | E
+Alexander I of Georgia | E
+Vytautas the Great | E
+Mstislav the Great | E
+Pope Nicholas I | Nicholas the Great | E
+Xerxes the Great | E
+Rama I | E
+Narai the Great | E
+Moshoeshoe I | E
 
 ## hist-0038 | medium | Name a US Supreme Court justice
 notes: Justices through 2025
@@ -4055,6 +7485,63 @@ Ike Clanton | Joseph Isaac Clanton | L
 Pearl Hart | L
 Black Jack Ketchum | M
 Tom Horn | M
+Ben Kilpatrick | E
+Elzy Lay | E
+Frank Stilwell | E
+Warren Earp | E
+James Earp | E
+Mysterious Dave Mather | E
+Dave Rudabaugh | E
+John Tunstall | E
+Alexander McSween | E
+Charlie Bowdre | E
+Tom O'Folliard | E
+Bob Dalton | E
+Grat Dalton | E
+Bill Dalton | E
+Jim Younger | E
+Bob Younger | E
+Charley Ford | E
+Bitter Creek Newcomb | E
+Ned Christie | E
+Blue Duck | E
+Eleanor Dumont | Madame Moustache | E
+Mattie Silks | E
+Tom Smith | E
+Frank Canton | E
+Jeff Milton | E
+Jack Slade | E
+Henry Plummer | E
+Pawnee Bill | E
+Frank E. Butler | E
+Lonesome Charley Reynolds | E
+Bloody Knife | E
+Sitting Bull | E
+Red Cloud | E
+Chief Joseph | E
+Quanah Parker | E
+Charles M. Russell | E
+Frederic Remington | E
+John C. Frémont | E
+Joe Meek | E
+Bigfoot Wallace | E
+Rip Ford | E
+Richard King | E
+Jesse Chisholm | E
+Nat Love | Deadwood Dick | E
+Bill Pickett | E
+Bose Ikard | E
+Isom Dart | E
+Cathay Williams | E
+Juan Cortina | E
+Three-Fingered Jack | E
+Phil Coe | E
+Bob Olinger | E
+Jack McCall | E
+Al Swearengen | E
+Charlie Utter | E
+George Maledon | E
+Frank Eaton | E
 
 ## hist-0040 | easy | Name a city from the ancient world
 Rome | C
@@ -4185,6 +7672,154 @@ Palmyra | L
 Assur | Ashur | L
 Harappa | M
 Çatalhöyük | M
+Avaris | E
+Tanis | E
+Sais | E
+Bubastis | E
+Elephantine | E
+Hermopolis | E
+Edfu | E
+Naukratis | E
+Pi-Ramesses | E
+Kerma | E
+Larsa | E
+Isin | E
+Umma | E
+Shuruppak | E
+Sippar | E
+Borsippa | E
+Nuzi | E
+Arbela | E
+Dur-Sharrukin | E
+Kanesh | E
+Alalakh | E
+Carchemish | E
+Emar | E
+Qatna | E
+Hamath | E
+Arwad | E
+Dura-Europos | E
+Apamea | E
+Emesa | E
+Edessa | E
+Nisibis | E
+Harran | E
+Anshan | E
+Bactra | E
+Maracanda | Samarkand | E
+Merv | E
+Nisa | E
+Ai-Khanoum | E
+Rakhigarhi | E
+Kalibangan | E
+Ujjain | E
+Mathura | E
+Ayodhya | E
+Vaishali | E
+Rajagriha | Rajgir | E
+Kaushambi | E
+Madurai | E
+Kanchipuram | E
+Purushapura | E
+Xianyang | E
+Linzi | E
+Erlitou | E
+Gyeongju | E
+Tula | E
+Cholula | E
+El Mirador | E
+Calakmul | E
+Uxmal | E
+Yaxchilan | E
+Caracol | E
+La Venta | E
+San Lorenzo Tenochtitlán | E
+Machu Picchu | E
+Huari | E
+Chavín de Huántar | E
+Pueblo Bonito | E
+Great Zimbabwe | E
+Jenne-Jeno | E
+Volubilis | E
+Dougga | Thugga | E
+Hippo Regius | E
+Cirta | E
+Timgad | E
+Eleusis | E
+Phaistos | E
+Gortyn | E
+Pella | E
+Aigai | Vergina | E
+Amphipolis | E
+Philippi | E
+Delos | E
+Epidaurus | E
+Olynthus | E
+Veii | E
+Tarquinia | E
+Caere | Cerveteri | E
+Clusium | E
+Alba Longa | E
+Brundisium | E
+Cumae | E
+Rhegium | E
+Messana | E
+Agrigentum | Akragas | E
+Segesta | E
+Selinus | E
+Gela | E
+Motya | E
+Panormus | E
+Numantia | E
+Saguntum | E
+Tarraco | E
+Emerita Augusta | E
+Corduba | E
+Italica | E
+Lugdunum | E
+Nemausus | E
+Arelate | E
+Narbo | E
+Burdigala | E
+Alesia | E
+Bibracte | E
+Gergovia | E
+Camulodunum | E
+Verulamium | E
+Deva Victrix | E
+Lindum | E
+Moguntiacum | E
+Augusta Vindelicorum | E
+Carnuntum | E
+Aquincum | E
+Sirmium | E
+Singidunum | E
+Serdica | E
+Naissus | E
+Aphrodisias | E
+Hierapolis | E
+Xanthos | E
+Perge | E
+Aspendos | E
+Priene | E
+Ancyra | E
+Iconium | E
+Chalcedon | E
+Hazor | E
+Lachish | E
+Shechem | E
+Beersheba | E
+Ashkelon | E
+Ashdod | E
+Joppa | Jaffa | E
+Ptolemais | Acre | E
+Sepphoris | E
+Bostra | E
+Baalbek | E
+Mecca | E
+Yathrib | Medina | E
+Ma'rib | E
+Hegra | E
 
 ## hist-0041 | easy | Name a Roman god or goddess
 notes: Gods, goddesses and deified figures of ancient Roman religion
@@ -4234,6 +7869,66 @@ Laverna | E
 Terminus | L
 Mithras | L
 Robigus | M
+Aesculapius | E
+Pales | E
+Fauna | E
+Bona Dea | E
+Consus | E
+Fides | E
+Pax | E
+Spes | E
+Concordia | E
+Salus | E
+Pietas | E
+Virtus | E
+Honos | E
+Libertas | E
+Juventas | E
+Feronia | E
+Carmenta | E
+Egeria | E
+Picus | E
+Angerona | E
+Volturnus | E
+Tiberinus | E
+Fons | E
+Juturna | E
+Veiovis | E
+Vertumnus | E
+Sancus | E
+Summanus | E
+Furrina | E
+Larunda | E
+Mania | E
+Genius | E
+Cardea | E
+Magna Mater | Cybele | E
+Febris | E
+Cloacina | E
+Mefitis | E
+Lucina | E
+Trivia | E
+Rumina | E
+Anna Perenna | E
+Mater Matuta | E
+Discordia | E
+Fama | E
+Clementia | E
+Mens | E
+Invidia | E
+Pudicitia | E
+Securitas | E
+Abundantia | E
+Annona | E
+Aequitas | E
+Parcae | E
+Nona | E
+Decima | E
+Morta | E
+Divus Julius | Julius Caesar | E
+Divus Augustus | Augustus | E
+Antinous | E
+Castor and Pollux | E
 
 ## hist-0042 | easy | Name a Norse god or goddess
 notes: Gods, goddesses and other deities of Norse mythology (Aesir, Vanir and jotun deities)
@@ -4276,6 +7971,39 @@ Magni | E
 Modi | L
 Hoenir | L
 Lofn | M
+Lóðurr | Lodur | E
+Vili | E
+Vé | E
+Buri | E
+Borr | Bor | E
+Ymir | E
+Bestla | E
+Fjörgyn | E
+Gerðr | Gerd | E
+Snotra | E
+Sjöfn | E
+Vár | E
+Vör | E
+Syn | E
+Hlín | E
+Gná | E
+Hnoss | E
+Gersemi | E
+Þrúðr | Thrud | E
+Rindr | Rind | E
+Gullveig | E
+Kári | E
+Logi | E
+Surtr | Surt | E
+Angrboða | Angrboda | E
+Dellingr | Delling | E
+Dagr | Dag | E
+Nerthus | E
+Urðr | Urd | E
+Verðandi | Verdandi | E
+Skuld | E
+Meili | E
+Hlóðyn | E
 
 ## hist-0043 | medium | Name an ancient Egyptian god or goddess
 Ra | Re; Amun-Ra | C
@@ -4317,6 +8045,61 @@ Heka | E
 Meretseger | L
 Hedetet | L
 Ammit | M
+Anhur | Onuris | E
+Andjety | E
+Aker | E
+Amunet | E
+Anuket | E
+Babi | E
+Bat | E
+Banebdjedet | E
+Heqet | E
+Hu | E
+Sia | E
+Iah | E
+Imhotep | E
+Imsety | E
+Duamutef | E
+Qebehsenuef | E
+Kek | E
+Kauket | E
+Heh | E
+Hauhet | E
+Nun | Nu | E
+Naunet | E
+Mafdet | E
+Mehen | E
+Mehet-Weret | E
+Menhit | E
+Meskhenet | E
+Nefertem | E
+Pakhet | E
+Renenutet | E
+Reshep | E
+Satet | E
+Seshat | E
+Shai | E
+Sopdet | E
+Sopdu | E
+Tatenen | E
+Tayet | E
+Wepwawet | E
+Werethekau | E
+Wosret | E
+Kebechet | E
+Ihy | E
+Nehebkau | E
+Neper | E
+Raet-Tawy | E
+Sah | E
+Sokar | Seker | E
+Serapis | E
+Harpocrates | E
+Apis | E
+Mnevis | E
+Buchis | E
+Wadj-wer | E
+Unut | E
 
 ## hist-0044 | easy | Name a play by William Shakespeare
 notes: Plays in the First Folio plus Pericles and The Two Noble Kinsmen
@@ -4388,6 +8171,25 @@ American Notes | E
 A Child's History of England | L
 The Uncommercial Traveller | L
 Pictures from Italy | M
+Hunted Down | E
+George Silverman's Explanation | E
+Mrs. Lirriper's Lodgings | E
+Doctor Marigold | E
+No Thoroughfare | E
+The Lazy Tour of Two Idle Apprentices | E
+Mugby Junction | E
+Somebody's Luggage | E
+Tom Tiddler's Ground | E
+The Holly-Tree | E
+The Seven Poor Travellers | E
+The Haunted House | E
+The Perils of Certain English Prisoners | E
+Master Humphrey's Clock | E
+The Life of Our Lord | E
+A Holiday Romance | E
+The Wreck of the Golden Mary | E
+A House to Let | E
+Mrs. Lirriper's Legacy | E
 
 ## hist-0046 | medium | Name a country that was part of the Soviet Union or Yugoslavia
 notes: Present-day countries that were Soviet republics or Yugoslav republics/provinces

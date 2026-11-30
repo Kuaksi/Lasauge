@@ -226,6 +226,108 @@ Iron Fist | L
 Black Bolt | L
 Squirrel Girl | M
 Speedball | M
+Blue Marvel | E
+Black Cat | E
+Silver Sable | E
+Spider-Man 2099 | E
+Spider-Ham | E
+Scarlet Spider | E
+Anya Corazon | Araña | E
+Spider-Girl | Mayday Parker | E
+Rescue | Pepper Potts | E
+U.S. Agent | E
+Speed | E
+Stature | E
+Red Hulk | E
+Amadeus Cho | E
+Longshot | E
+Blink | E
+Armor | E
+Pixie | E
+Hope Summers | E
+Rachel Summers | E
+Strong Guy | E
+Husk | E
+Siryn | E
+Karma | E
+Magma | E
+Cypher | E
+Warlock | E
+Boom-Boom | E
+Rictor | E
+Shatterstar | E
+Fantomex | E
+Deathlok | E
+Sage | E
+Prodigy | E
+Surge | E
+Elixir | E
+Guardian | E
+Puck | E
+Aurora | E
+Sasquatch | E
+Snowbird | E
+Shaman | E
+Moondragon | E
+Starfox | E
+Jocasta | E
+Quasar | E
+Hyperion | E
+Nighthawk | E
+Songbird | E
+Union Jack | E
+Spitfire | E
+Meggan | E
+Nico Minoru | E
+Karolina Dean | E
+Molly Hayes | E
+Viv Vision | E
+Medusa | E
+Crystal | E
+Gorgon | E
+Karnak | E
+Triton | E
+Lockjaw | E
+Yondu | E
+Bug | E
+Phyla-Vell | E
+Ikaris | E
+Thena | E
+Kingo | E
+Makkari | E
+Phastos | E
+Druig | E
+Ajak | E
+Gilgamesh | E
+Sprite | E
+Genis-Vell | E
+White Tiger | E
+Prowler | E
+Madame Web | E
+Man-Thing | E
+Son of Satan | Daimon Hellstrom | E
+Elsa Bloodstone | E
+Ka-Zar | E
+Shanna the She-Devil | E
+Machine Man | E
+Iron Lad | E
+Sleepwalker | E
+Franklin Richards | E
+Sif | E
+Fandral | E
+Hogun | E
+Volstagg | E
+Heimdall | E
+Angela | E
+Captain Carter | E
+Red Guardian | E
+Venom | E
+Goliath | E
+Marvel Boy | E
+Gravity | E
+Baymax | E
+Honey Lemon | E
+GoGo Tomago | E
 
 ## film-0004 | easy | Name a Harry Potter character
 Harry Potter | Harry | C
@@ -385,6 +487,81 @@ Viktor Krum | Krum | L
 Fleur Delacour | Fleur | L
 Xenophilius Lovegood | M
 Bathilda Bagshot | M
+Regulus Black | E
+Andromeda Tonks | E
+Ted Tonks | E
+Walburga Black | E
+Phineas Nigellus Black | E
+Frank Longbottom | E
+Alice Longbottom | E
+Augusta Longbottom | E
+Thorfinn Rowle | E
+Rabastan Lestrange | E
+Scabior | E
+Demelza Robins | E
+Jimmy Peakes | E
+Roger Davies | E
+Penelope Clearwater | E
+Anthony Goldstein | E
+Theodore Nott | E
+Daphne Greengrass | E
+Astoria Greengrass | E
+The Fat Lady | E
+Sir Cadogan | E
+Borgin | E
+Florean Fortescue | E
+Madam Malkin | E
+Madam Rosmerta | E
+Kendra Dumbledore | E
+Percival Dumbledore | E
+Auntie Muriel | Muriel | E
+Victoire Weasley | E
+Hermes | E
+Pigwidgeon | E
+Trevor | E
+Arnold | E
+Ronan | E
+Magorian | E
+The Sorting Hat | E
+Bogrod | E
+Silvanus Kettleburn | E
+Aurora Sinistra | E
+Septima Vector | E
+Bathsheda Babbling | E
+Armando Dippet | E
+Dilys Derwent | E
+Amelia Bones | E
+Reg Cattermole | E
+Mary Cattermole | E
+Albert Runcorn | E
+John Dawlish | E
+Frank Bryce | E
+Mrs. Cole | E
+Piers Polkiss | E
+Ripper | E
+Hestia Jones | E
+Sturgis Podmore | E
+Emmeline Vance | E
+Marlene McKinnon | E
+Dorcas Meadowes | E
+Fabian Prewett | E
+Gideon Prewett | E
+Irma Pince | Madam Pince | E
+Delphini | Delphi | E
+Tina Goldstein | E
+Queenie Goldstein | E
+Jacob Kowalski | E
+Credence Barebone | Aurelius Dumbledore | E
+Leta Lestrange | E
+Theseus Scamander | E
+Percival Graves | E
+Seraphina Picquery | E
+Yusuf Kama | E
+Vinda Rosier | E
+Pickett | E
+Mary Lou Barebone | E
+Bunty | E
+Lally Hicks | E
 
 ## film-0005 | easy | Name a Star Wars character
 Luke Skywalker | Luke | C
@@ -544,6 +721,124 @@ Lobot | L
 Wicket | L
 Salacious Crumb | M
 Max Rebo | M
+Tarfful | E
+Raymus Antilles | Captain Antilles | E
+Jan Dodonna | E
+General Rieekan | E
+Crix Madine | E
+Garven Dreis | Red Leader | E
+Wes Janson | E
+Dak Ralter | E
+Admiral Ozzel | E
+Captain Needa | E
+EV-9D9 | E
+Ponda Baba | E
+Dr. Evazan | E
+Figrin D'an | E
+Wuher | E
+Chief Chirpa | E
+Sio Bibble | E
+Captain Typho | E
+Cordé | E
+Sabé | E
+Rune Haako | E
+Wat Tambor | E
+San Hill | E
+Poggle the Lesser | E
+Tion Medon | E
+Lama Su | E
+Taun We | E
+Dexter Jettster | E
+Cliegg Lars | E
+Jocasta Nu | E
+Saesee Tiin | E
+Eeth Koth | E
+Even Piell | E
+Adi Gallia | E
+Agen Kolar | E
+Quinlan Vos | E
+Mas Amedda | E
+Finis Valorum | Chancellor Valorum | E
+Ric Olié | E
+Commander Bly | E
+Commander Gree | E
+Commander Fox | E
+Commander Wolffe | E
+Fives | E
+Pong Krell | E
+Aurra Sing | E
+Lux Bonteri | E
+Riyo Chuchi | E
+Gar Saxon | E
+Feral | E
+Almec | E
+Agent Kallus | Alexsandr Kallus | E
+AP-5 | E
+Fenn Rau | E
+Ketsu Onyo | E
+The Bendu | E
+Gregor | E
+Paz Vizsla | E
+Koska Reeves | E
+Axe Woves | E
+Black Krrsantan | E
+Garsa Fwip | E
+Doctor Pershing | E
+Elia Kane | E
+Captain Teva | E
+Q9-0 | Zero | E
+Toro Calican | E
+Omera | E
+The Client | E
+Huyang | E
+Jacen Syndulla | E
+Kino Loy | E
+Maarva Andor | E
+Brasso | E
+Vel Sartha | E
+Cinta Kaz | E
+Arvel Skeen | E
+Lonni Jung | E
+Major Partagaz | E
+Kleya Marki | E
+Perrin Fertha | E
+Eedy Karn | E
+Wilmon Paak | E
+Tala Durith | E
+Haja Estree | E
+Admiral Raddus | E
+Rio Durant | E
+Lady Proxima | E
+Kaydel Ko Connix | E
+Paige Tico | E
+Snap Wexley | E
+D-O | E
+Cid | E
+Jecki Lon | E
+Yord Fandar | E
+Vernestra Rwoh | E
+Wim | E
+Neel | E
+Fern | E
+KB | E
+Jod Na Nawood | E
+SM-33 | E
+Starkiller | Galen Marek | E
+Kyle Katarn | E
+Mara Jade | E
+Darth Revan | Revan | E
+Darth Malak | E
+Bastila Shan | E
+HK-47 | E
+Jacen Solo | E
+Jaina Solo | E
+Dash Rendar | E
+Prince Xizor | E
+Darth Nihilus | E
+R5-D4 | E
+2-1B | E
+Tarpals | E
+Droopy McCool | E
 
 ## film-0006 | medium | Name a James Bond film
 notes: Official Eon films as of 2025, plus Never Say Never Again
@@ -666,6 +961,21 @@ Charlie Wheeler | Charlie | L
 Kathy | L
 Mr. Treeger | Treeger | M
 Eddie Menuek | Eddie | M
+Jack Bing | E
+Chandler Buffay | E
+Chloe | E
+Kristen Leigh | E
+Nana | E
+Julio | E
+Dr. Roger | E
+Precious | E
+Benjamin Hobart | E
+Ginger | E
+Stephanie Schiffer | E
+Steven Waltham | E
+Andrea Waltham | E
+Cecilia Monroe | E
+Doug | E
 
 ## film-0008 | easy | Name a character from The Simpsons
 Homer Simpson | Homer | C
@@ -806,6 +1116,39 @@ Disco Stu | L
 Cletus | L
 Gil Gunderson | Gil | M
 Lionel Hutz | M
+Gina Vendetti | E
+Francine | E
+Coach Krupt | E
+Dr. Marvin Monroe | E
+Sam and Larry | E
+Mindy Simmons | E
+Blue Haired Lawyer | E
+Roger Meyers Jr. | E
+Shelbyville Manhattan | E
+Mr. Bergstrom | E
+Leon Kompowsky | E
+Kumiko Albertson | E
+Lucius Sweet | E
+Karl | E
+Laddie | E
+Snowball I | E
+Mojo the Helper Monkey | Mojo | E
+Belle | E
+Jacques | E
+Chazz Busby | E
+Mr. Costington | E
+Ms. Albright | E
+Declan Desmond | E
+Francesca Terwilliger | E
+Gino Terwilliger | E
+Radioactive Man | E
+Fallout Boy | E
+Chester J. Lampwick | E
+Hyman Krustofski | Rabbi Krustofski | E
+Beatrice Simmons | E
+Mrs. Muntz | E
+Lunchlady Dora | E
+Ms. Botz | Babysitter Bandit | E
 
 ## film-0009 | easy | Name a horror movie villain
 Freddy Krueger | Freddy | C
@@ -914,6 +1257,57 @@ Pumpkinhead | L
 The Tall Man | L
 Victor Crowley | M
 Cropsy | M
+Brahms | E
+La Llorona | E
+Mrs. Loomis | E
+Roman Bridger | E
+Jill Roberts | E
+Mickey Altieri | E
+Charlie Walker | E
+Richie Kirsch | E
+Amber Freeman | E
+Minnie Castevet | E
+Roman Castevet | E
+Critters | E
+Blade | E
+Madman Marz | E
+Billy Chapman | E
+Frank Zito | E
+John Ryder | E
+Conal Cochran | E
+Graboids | E
+Margaret White | E
+Grady Twins | E
+Isaac Chroner | E
+Malachai | E
+He Who Walks Behind the Rows | E
+Richard Straker | E
+Paimon | E
+Rose Armitage | E
+Red | E
+Jean Jacket | E
+The Mother | E
+Freddy Fazbear | E
+William Afton | E
+Longlegs | E
+Evil Ash | E
+Lamia | E
+Three Finger | E
+Papa Jupiter | E
+Krug Stillo | E
+Mother Firefly | E
+Nubbins Sawyer | E
+Mark Lewis | E
+Carmilla | E
+Lestat | E
+Blacula | E
+Count Yorga | E
+Barnabas Collins | E
+The Phantom of the Opera | Erik | E
+Diana | E
+Mary Shaw | E
+Jennifer Check | E
+Reverend Kane | E
 
 ## film-0010 | medium | Name a film that won the Oscar for Best Picture
 notes: As of the 2025 ceremony
@@ -1196,6 +1590,187 @@ Newhart | L
 Night Court | L
 Car 54, Where Are You? | M
 The Phil Silvers Show | M
+Kenan & Kel | E
+Moesha | E
+The Parkers | E
+Girlfriends | E
+The Steve Harvey Show | E
+The Bernie Mac Show | E
+Hangin' with Mr. Cooper | E
+A Different World | E
+227 | E
+Amen | E
+Benson | E
+Soap | E
+Alice | E
+One Day at a Time | E
+The Facts of Life | E
+Gimme a Break! | E
+Webster | E
+Mr. Belvedere | E
+Small Wonder | E
+Punky Brewster | E
+Silver Spoons | E
+Charles in Charge | E
+Kate & Allie | E
+Designing Women | E
+Empty Nest | E
+Coach | E
+Major Dad | E
+Evening Shade | E
+Dinosaurs | E
+Blossom | E
+Dharma & Greg | E
+Ellen | E
+Grace Under Fire | E
+Cybill | E
+Caroline in the City | E
+Suddenly Susan | E
+Just Shoot Me! | E
+NewsRadio | E
+The Drew Carey Show | E
+Becker | E
+Yes, Dear | E
+According to Jim | E
+Still Standing | E
+Rules of Engagement | E
+Samantha Who? | E
+Cougar Town | E
+Raising Hope | E
+The New Adventures of Old Christine | E
+Better Off Ted | E
+Suburgatory | E
+Don't Trust the B---- in Apartment 23 | E
+Episodes | E
+Louie | E
+Workaholics | E
+Speechless | E
+Superior Donuts | E
+Life in Pieces | E
+Bob Hearts Abishola | E
+Man with a Plan | E
+The Neighborhood | E
+Georgie & Mandy's First Marriage | E
+Shrinking | E
+Reservation Dogs | E
+Grace and Frankie | E
+Santa Clarita Diet | E
+The Kominsky Method | E
+Fuller House | E
+The Ranch | E
+BoJack Horseman | E
+Rick and Morty | E
+South Park | E
+The Cleveland Show | E
+The Flintstones | E
+The Jetsons | E
+The Thick of It | E
+Green Wing | E
+Gimme Gimme Gimme | E
+Two Pints of Lager and a Packet of Crisps | E
+Early Doors | E
+Him & Her | E
+Toast of London | E
+Plebs | E
+Fresh Meat | E
+Bad Education | E
+Citizen Khan | E
+Still Game | E
+Rab C. Nesbitt | E
+Count Arthur Strong | E
+Upstart Crow | E
+Peter Kay's Car Share | Car Share | E
+Motherland | E
+Stath Lets Flats | E
+This Country | E
+People Just Do Nothing | E
+Man Like Mobeen | E
+The Thin Blue Line | E
+Drop the Dead Donkey | E
+Goodnight Sweetheart | E
+Ever Decreasing Circles | E
+To the Manor Born | E
+Butterflies | E
+Some Mothers Do 'Ave 'Em | E
+On the Buses | E
+Till Death Us Do Part | E
+Citizen Smith | E
+The Brittas Empire | E
+2point4 Children | E
+Benidorm | E
+Max and Paddy's Road to Nowhere | E
+Trailer Park Boys | E
+Workin' Moms | E
+Little Mosque on the Prairie | E
+Kath & Kim | E
+Mother and Son | E
+Hey Dad..! | E
+Upper Middle Bogan | E
+Fisk | E
+Please Like Me | E
+The Donna Reed Show | E
+Father Knows Best | E
+Make Room for Daddy | E
+Our Miss Brooks | E
+The Many Loves of Dobie Gillis | E
+My Three Sons | E
+Gomer Pyle, U.S.M.C. | E
+Petticoat Junction | E
+Green Acres | E
+McHale's Navy | E
+F Troop | E
+Mister Ed | E
+My Favorite Martian | E
+The Flying Nun | E
+The Odd Couple | E
+Chico and the Man | E
+Welcome Back, Kotter | E
+Maude | E
+Rhoda | E
+What's Happening!! | E
+Too Close for Comfort | E
+It's Garry Shandling's Show | E
+The Comeback | E
+Entourage | E
+Flight of the Conchords | E
+Eastbound & Down | E
+Party Down | E
+Enlightened | E
+The Righteous Gemstones | E
+Victorious | E
+Zoey 101 | E
+Ned's Declassified School Survival Guide | E
+Sam & Cat | E
+Henry Danger | E
+The Thundermans | E
+Big Time Rush | E
+True Jackson, VP | E
+Lizzie McGuire | E
+Even Stevens | E
+Good Luck Charlie | E
+Jessie | E
+Austin & Ally | E
+Shake It Up | E
+Liv and Maddie | E
+Girl Meets World | E
+K.C. Undercover | E
+Sonny with a Chance | E
+The Suite Life on Deck | E
+Phil of the Future | E
+Unhappily Ever After | E
+Titus | E
+Grounded for Life | E
+8 Simple Rules | E
+George Lopez | E
+The Hughleys | E
+The Jamie Foxx Show | E
+The Wayans Bros. | E
+Kevin Can Wait | E
+The Conners | E
+Better Things | E
+Bored to Death | E
+Crazy Ex-Girlfriend | E
+A.P. Bio | E
 
 ## film-0012 | easy | Name a Disney villain
 notes: Villains from Walt Disney animated films
@@ -1276,6 +1851,25 @@ Chernabog | L
 Stromboli | L
 Madam Mim | M
 Honest John | M
+Roscoe and DeSoto | E
+Nutsy and Trigger | E
+King Louie | E
+The Rat | E
+Aunt Sarah | E
+Diablo | E
+Man | E
+The Ringmaster | E
+Brom Bones | E
+The Weasels | E
+Joanna | E
+Felicia | E
+Hayabusa | E
+Jumba Jookiba | E
+Rico | E
+Namaari | E
+Nalo | E
+King Runeard | E
+Sabor | E
 
 ## film-0013 | easy | Name a DC Comics superhero
 Superman | Clark Kent | C
@@ -1407,6 +2001,74 @@ Doctor Fate | L
 Black Lightning | L
 Elongated Man | M
 Metamorpho | M
+Jon Kent | E
+Signal | E
+Bluebird | E
+Catwoman | E
+Hawk and Dove | E
+Nubia | E
+Artemis | E
+Black Condor | E
+The Ray | E
+Phantom Lady | E
+Uncle Sam | E
+Doll Man | E
+Human Bomb | E
+Johnny Thunder | E
+Liberty Belle | E
+Commander Steel | E
+Alan Scott | E
+Jakeem Thunder | E
+Max Mercury | E
+XS | E
+Terra | E
+Jericho | E
+Negative Man | E
+Elasti-Girl | E
+Crazy Jane | E
+Flex Mentallo | E
+Vibe | E
+Gypsy | E
+Zatara | E
+Firehawk | E
+Lightray | E
+Tomar-Re | E
+Abin Sur | E
+Ganthet | E
+Arisia | E
+Ch'p | E
+Mogo | E
+Soranik Natu | E
+Cosmic Boy | E
+Lightning Lad | E
+Saturn Girl | E
+Brainiac 5 | E
+Mon-El | E
+Timber Wolf | E
+Ultra Boy | E
+Ace the Bat-Hound | E
+Bat-Mite | E
+Looker | E
+The Creeper | E
+Shade the Changing Man | E
+Judomaster | E
+Thunderbolt | E
+Rocket | E
+Hardware | E
+Captain Marvel Jr. | E
+Freddy Freeman | E
+Ryan Choi | E
+Connor Hawke | E
+Lady Blackhawk | E
+Blackhawk | E
+Midnighter | E
+Apollo | E
+Jenny Sparks | E
+Grifter | E
+Kamandi | E
+S.T.R.I.P.E. | E
+Naomi | E
+Dreamer | E
 
 ## film-0014 | medium | Name a Batman villain
 The Joker | C
@@ -1497,6 +2159,51 @@ Killer Moth | L
 Hugo Strange | L
 Kite Man | M
 Condiment King | M
+Deacon Blackfire | E
+Tally Man | E
+Jane Doe | E
+Prometheus | E
+Lincoln March | E
+Ubu | E
+Doctor Hurt | Simon Hurt | E
+Black Glove | E
+Flamingo | E
+Jackanapes | E
+Le Bossu | E
+The Wrath | E
+Night-Slayer | E
+Orca | E
+Ten-Eyed Man | E
+Punchline | E
+Amygdala | E
+Doctor Double X | E
+Tony Zucco | E
+Lew Moxon | E
+Olga, Queen of the Cossacks | E
+Marsha, Queen of Diamonds | E
+Lord Ffogg | E
+Chandell | E
+Ma Parker | E
+Roland Daggett | E
+Red Claw | E
+Kyodai Ken | E
+Shriek | E
+The Jokerz | E
+Max Shreck | E
+Carl Grissom | E
+The Phantasm | E
+Fish Mooney | E
+Jerome Valeska | E
+Jeremiah Valeska | E
+Theo Galavan | E
+Sofia Falcone | E
+Arkham Knight | E
+Blockbuster | E
+Malcolm Merlyn | E
+Crime Doctor | E
+Sterling Silversmith | E
+Catman | E
+Cornelius Stirk | E
 
 ## film-0015 | easy | Name a character from Shrek
 notes: Shrek films, including the Puss in Boots spin-offs
@@ -1561,6 +2268,8 @@ Cookie | L
 Brogan | L
 Thelonious | M
 Kitty Softpaws | M
+Seven Dwarfs | E
+Headless Horseman | E
 
 ## film-0016 | easy | Name a Toy Story character
 Woody | C
@@ -1637,6 +2346,16 @@ Buttercup | L
 Chatter Telephone | L
 Scud | M
 Combat Carl | M
+Mo Morrison | E
+Darby Steel | E
+Commander Burnside | E
+I.V.A.N. | E
+The Monkey | E
+Daisy | E
+Emily | E
+Reptillus Maximus | E
+Legs | E
+Knifey | E
 
 ## film-0017 | easy | Name a Game of Thrones character
 Jon Snow | C
@@ -1802,6 +2521,61 @@ Podrick Payne | Podrick | L
 Grey Worm | L
 Hot Pie | M
 Edmure Tully | Edmure | M
+Jon Arryn | E
+Ser Pounce | E
+Dontos Hollard | E
+Mord | E
+Shagga | E
+Timett | E
+Chella | E
+Vardis Egen | E
+Mycah | E
+Hugh of the Vale | E
+Pyat Pree | E
+Kovarro | E
+Qotho | E
+Haggo | E
+Cohollo | E
+Jhiqui | E
+Mago | E
+Khal Moro | E
+Alton Lannister | E
+Martyn Lannister | E
+Willem Lannister | E
+Amory Lorch | E
+Mossador | E
+Razdal mo Eraz | E
+Yezzan zo Qaggaz | E
+Tycho Nestoris | E
+Illyrio Mopatis | E
+Brother Ray | E
+The Kindly Man | E
+Kinvara | E
+Dagmer Cleftjaw | E
+Maester Wolkan | E
+Archmaester Ebrose | E
+Loboda | E
+Karsi | E
+Lord of Bones | E
+Matthos Seaworth | E
+Salladhor Saan | E
+Rickard Stark | E
+Gerold Hightower | E
+Elia Martell | E
+Boros Blount | E
+Mandon Moore | E
+Talla Tarly | E
+Melessa Tarly | E
+Smalljon Umber | E
+Greatjon Umber | E
+Robett Glover | E
+Spice King | E
+Olyvar | E
+High Septon | E
+Little Sam | E
+Othell Yarwyck | E
+Satin | E
+Malko | E
 
 ## film-0018 | easy | Name a Lord of the Rings character
 notes: The Lord of the Rings books or films
@@ -1924,6 +2698,45 @@ Rosie Cotton | L
 Gothmog | L
 Ghân-buri-Ghân | M
 Farmer Maggot | M
+Lúthien | E
+Beren | E
+Gildor Inglorion | E
+Erestor | E
+Lindir | E
+Galdor | E
+Old Took | E
+Harry Goatleaf | E
+Rúmil | E
+Orophin | E
+Landroval | E
+Skinbark | E
+Leaflock | E
+Helm Hammerhand | E
+Eorl the Young | E
+Déorwine | E
+Guthláf | E
+Windfola | E
+Firefoot | E
+Anborn | E
+Húrin of the Keys | E
+Targon | E
+Ecthelion II | E
+Anárion | E
+Gilraen | E
+Arathorn | E
+Eldarion | E
+Óin | E
+Esmeralda Brandybuck | E
+Daddy Twofoot | E
+Otho Sackville-Baggins | E
+Angelica Baggins | E
+Fatty Lumpkin | E
+Celebrimbor | E
+Nimrodel | E
+Amroth | E
+Eärendil | E
+Elbereth | Varda | E
+King of the Dead | E
 
 ## film-0019 | easy | Name a Marvel Cinematic Universe film
 notes: As of 2025 (through The Fantastic Four: First Steps)
@@ -2079,6 +2892,27 @@ Janice | L
 Zoe | L
 Sweetums | M
 Lew Zealand | M
+Skeeter | E
+Nanny | E
+Little Jerry and the Monotones | E
+Gonger | E
+Ji-Young | E
+Radar | E
+Professor Hastings | E
+Harvey Kneeslapper | E
+Sam the Robot | E
+Placido Flamingo | E
+Meryl Sheep | E
+Timmy Monster | E
+Doglion | E
+Droop | E
+Seymour | E
+Yolanda Rat | E
+80s Robot | E
+Rubber Duckie | E
+Bernice | E
+Rocco | E
+Curly Bear | E
 
 ## film-0021 | medium | Name a Tom Hanks movie
 notes: Films he acted in, including voice roles
@@ -2144,6 +2978,7 @@ The Money Pit | L
 The 'Burbs | L
 Joe Versus the Volcano | M
 Larry Crowne | M
+The Great Buck Howard | E
 
 ## film-0022 | medium | Name a film directed by Steven Spielberg
 Jaws | C
@@ -2181,6 +3016,8 @@ Duel | L
 The Adventures of Tintin | Tintin | L
 The Sugarland Express | M
 Always | M
+Something Evil | E
+Firelight | E
 
 ## film-0023 | easy | Name an animated TV series
 The Simpsons | C
@@ -2363,6 +3200,312 @@ He-Man and the Masters of the Universe | He-Man | L
 Johnny Bravo | L
 Rocko's Modern Life | M
 The Ren & Stimpy Show | Ren and Stimpy | M
+As Told by Ginger | E
+The Angry Beavers | E
+ChalkZone | E
+My Life as a Teenage Robot | E
+El Tigre: The Adventures of Manny Rivera | El Tigre | E
+Back at the Barnyard | E
+Fanboy & Chum Chum | E
+Harvey Beaks | E
+Breadwinners | E
+Sanjay and Craig | E
+The Mighty B! | E
+Kung Fu Panda: Legends of Awesomeness | E
+Catscratch | E
+Sheep in the Big City | E
+Time Squad | E
+Camp Lazlo | E
+My Gym Partner's a Monkey | E
+Class of 3000 | E
+The Marvelous Misadventures of Flapjack | Flapjack | E
+Uncle Grandpa | E
+Clarence | E
+We Bare Bears | E
+OK K.O.! Let's Be Heroes | OK K.O. | E
+Infinity Train | E
+Summer Camp Island | E
+Apple & Onion | E
+Victor and Valentino | E
+Mao Mao: Heroes of Pure Heart | E
+Generator Rex | E
+Sym-Bionic Titan | E
+Megas XLR | E
+Duck Dodgers | E
+Pepper Ann | E
+The Weekenders | E
+House of Mouse | E
+Lilo & Stitch: The Series | E
+American Dragon: Jake Long | E
+The Emperor's New School | E
+The Replacements | E
+Fish Hooks | E
+Wander Over Yonder | E
+Big City Greens | E
+The Ghost and Molly McGee | E
+Moon Girl and Devil Dinosaur | E
+Kiff | E
+Bonkers | E
+The Lion King's Timon & Pumbaa | Timon & Pumbaa | E
+Quack Pack | E
+Mighty Ducks | E
+Adventures of the Gummi Bears | Gummi Bears | E
+The New Adventures of Winnie the Pooh | E
+The Critic | E
+Dr. Katz, Professional Therapist | Dr. Katz | E
+Home Movies | E
+Sealab 2021 | E
+Harvey Birdman, Attorney at Law | Harvey Birdman | E
+Space Ghost Coast to Coast | E
+Squidbillies | E
+The Venture Bros. | E
+Moral Orel | E
+Solar Opposites | E
+Central Park | E
+Tuca & Bertie | E
+Inside Job | E
+Final Space | E
+Primal | E
+Undone | E
+Hazbin Hotel | E
+Helluva Boss | E
+Velma | E
+Clone High | E
+Mission Hill | E
+The Oblongs | E
+Undergrads | E
+Duckman | E
+The Maxx | E
+Todd McFarlane's Spawn | Spawn | E
+The Spectacular Spider-Man | E
+Ultimate Spider-Man | E
+Spider-Man and His Amazing Friends | E
+The Avengers: Earth's Mightiest Heroes | E
+X-Men: Evolution | E
+Wolverine and the X-Men | E
+Biker Mice from Mars | E
+Street Sharks | E
+SWAT Kats: The Radical Squadron | SWAT Kats | E
+Exosquad | E
+ReBoot | E
+Transformers: Prime | E
+The Batman | E
+Batman: The Brave and the Bold | E
+Justice League Unlimited | E
+Green Lantern: The Animated Series | E
+Super Friends | E
+The Huckleberry Hound Show | E
+Quick Draw McGraw | E
+The Magilla Gorilla Show | Magilla Gorilla | E
+Secret Squirrel | E
+Space Ghost | E
+The Herculoids | E
+Jabberjaw | E
+Captain Caveman and the Teen Angels | Captain Caveman | E
+The Snorks | E
+Dastardly and Muttley in Their Flying Machines | E
+The Perils of Penelope Pitstop | E
+I Am Weasel | E
+2 Stupid Dogs | E
+The Sylvester & Tweety Mysteries | E
+Histeria! | E
+Loonatics Unleashed | E
+The Looney Tunes Show | E
+New Looney Tunes | E
+Baby Looney Tunes | E
+BraveStarr | E
+The Archie Show | E
+Star Trek: The Animated Series | E
+Star Trek: Lower Decks | E
+Star Trek: Prodigy | E
+Jem | E
+Dungeons & Dragons | E
+SilverHawks | E
+M.A.S.K. | E
+Rainbow Brite | E
+Strawberry Shortcake | E
+Pound Puppies | E
+Mighty Mouse: The New Adventures | E
+The Adventures of Teddy Ruxpin | E
+The Wuzzles | E
+Count Duckula | E
+Bananaman | E
+SuperTed | E
+Roobarb | E
+Mr Benn | E
+Henry's Cat | E
+Ben and Holly's Little Kingdom | E
+Charlie and Lola | E
+Noddy | E
+The Raggy Dolls | E
+Ivor the Engine | E
+Noggin the Nog | E
+Clangers | E
+Bagpuss | E
+The Wombles | E
+Camberwick Green | E
+Trumpton | E
+Chorlton and the Wheelies | E
+Jamie and the Magic Torch | E
+Mr. Men | E
+Go, Diego, Go! | E
+Little Einsteins | E
+Handy Manny | E
+Special Agent Oso | E
+Octonauts | E
+Peg + Cat | E
+Wild Kratts | E
+WordGirl | E
+Cyberchase | E
+Martha Speaks | E
+Sid the Science Kid | E
+Super Why! | E
+Dinosaur Train | E
+The Cat in the Hat Knows a Lot About That! | E
+Max & Ruby | E
+Rolie Polie Olie | E
+The Backyardigans | E
+Wonder Pets! | E
+Ni Hao, Kai-Lan | E
+Team Umizoomi | E
+Bubble Guppies | E
+Blaze and the Monster Machines | E
+CoComelon | E
+Pocoyo | E
+Oswald | E
+The Berenstain Bears | E
+Bleach | E
+Hunter × Hunter | E
+One-Punch Man | E
+Spy × Family | E
+Chainsaw Man | E
+Mob Psycho 100 | E
+Fairy Tail | E
+Sword Art Online | E
+Tokyo Ghoul | E
+JoJo's Bizarre Adventure | E
+Dragon Ball Super | E
+Dragon Ball GT | E
+Inuyasha | E
+Ranma ½ | E
+Cardcaptor Sakura | E
+Yu Yu Hakusho | E
+Rurouni Kenshin | E
+Mobile Suit Gundam | Gundam | E
+Code Geass | E
+Haikyu!! | E
+Black Clover | E
+Fruits Basket | E
+Beyblade | E
+Hamtaro | E
+Captain Tsubasa | E
+Slam Dunk | E
+Detective Conan | Case Closed | E
+Lupin III | E
+Crayon Shin-chan | E
+Chibi Maruko-chan | E
+Sazae-san | E
+Anpanman | E
+Frieren: Beyond Journey's End | Frieren | E
+Dandadan | E
+Solo Leveling | E
+Bocchi the Rock! | E
+Cyberpunk: Edgerunners | E
+Samurai Champloo | E
+Trigun | E
+Hellsing | E
+Berserk | E
+Vinland Saga | E
+The Legend of Vox Machina | E
+Blood of Zeus | E
+Kipo and the Age of Wonderbeasts | E
+The Dragon Prince | E
+Trollhunters: Tales of Arcadia | Trollhunters | E
+Carmen Sandiego | E
+Where on Earth Is Carmen Sandiego? | E
+Human Resources | E
+Blue Eye Samurai | E
+Scott Pilgrim Takes Off | E
+What If...? | E
+Star Wars: The Bad Batch | E
+Batman: Caped Crusader | E
+My Adventures with Superman | E
+All Grown Up! | E
+Earthworm Jim | E
+Mighty Max | E
+Captain N: The Game Master | E
+The Legend of Zelda | E
+The Tick | E
+Bobby's World | E
+Eek! The Cat | E
+The Mask: Animated Series | E
+Men in Black: The Series | E
+Extreme Ghostbusters | E
+Godzilla: The Series | E
+Jackie Chan Adventures | E
+Mummies Alive! | E
+Sabrina: The Animated Series | E
+PB&J Otter | E
+101 Dalmatians: The Series | E
+Jungle Cubs | E
+Buzz Lightyear of Star Command | E
+The Proud Family | E
+Dave the Barbarian | E
+Fillmore! | E
+W.I.T.C.H. | E
+Yin Yang Yo! | E
+Kick Buttowski: Suburban Daredevil | Kick Buttowski | E
+Tron: Uprising | E
+6teen | E
+Braceface | E
+Atomic Betty | E
+Martin Mystery | E
+Sonic Boom | E
+Mona the Vampire | E
+Angela Anaconda | E
+What's with Andy? | E
+Oggy and the Cockroaches | E
+Zig & Sharko | E
+Miraculous: Tales of Ladybug & Cat Noir | Miraculous | E
+Ulysses 31 | E
+The Mysterious Cities of Gold | E
+Once Upon a Time... Life | E
+Barbapapa | E
+The World of David the Gnome | E
+Around the World with Willy Fog | E
+La Linea | E
+Calimero | E
+Alfred J. Kwak | E
+Maya the Bee | E
+Heidi, Girl of the Alps | Heidi | E
+Vicky the Viking | E
+Kimba the White Lion | E
+Battle of the Planets | E
+Robotech | E
+Star Blazers | E
+Candy Candy | E
+Space Pirate Captain Harlock | Captain Harlock | E
+UFO Robot Grendizer | Grendizer | E
+Mazinger Z | E
+Nu, pogodi! | E
+Kikoriki | Smeshariki | E
+Pleasant Goat and Big Big Wolf | E
+Pororo the Little Penguin | E
+Larva | E
+Tayo the Little Bus | E
+Robocar Poli | E
+Blinky Bill | E
+Thomas & Friends | E
+Paddington | E
+Rupert | E
+Spot | E
+Dennis the Menace | E
+Heathcliff | E
+Madeline | E
+Babar | E
+Franklin | E
+Little Bear | E
+Maisy | E
 
 ## film-0024 | easy | Name a reality TV show
 Survivor | C
@@ -2504,6 +3647,139 @@ The Simple Life | L
 Too Hot to Handle | L
 An American Family | M
 The Joe Schmo Show | M
+The Real Housewives of Beverly Hills | E
+The Real Housewives of Atlanta | E
+The Real Housewives of New Jersey | E
+The Real Housewives of Orange County | E
+The Real Housewives of New York City | E
+The Real Housewives of Salt Lake City | E
+The Real Housewives of Potomac | E
+The Real Housewives of Miami | E
+The Girls Next Door | E
+The Anna Nicole Show | E
+Celebrity Rehab with Dr. Drew | E
+I Love New York | E
+A Shot at Love with Tila Tequila | E
+Road Rules | E
+The Mole | E
+Hunted | E
+Race Across the World | E
+The Island with Bear Grylls | E
+SAS: Who Dares Wins | E
+The Block | E
+Grand Designs | E
+Location, Location, Location | E
+A Place in the Sun | E
+Escape to the Country | E
+Homes Under the Hammer | E
+Changing Rooms | E
+What Not to Wear | E
+Ten Years Younger | E
+The Swan | E
+Botched | E
+Dr. Pimple Popper | E
+Embarrassing Bodies | E
+24 Hours in A&E | E
+One Born Every Minute | E
+My Big Fat Gypsy Wedding | E
+Don't Tell the Bride | E
+Four Weddings | E
+Bridezillas | E
+Take Me Out | E
+Blind Date | E
+First Dates | E
+Naked Attraction | E
+Singles Inferno | E
+Terrace House | E
+Indian Matchmaking | E
+Bachelor Pad | E
+The Golden Bachelor | E
+FBoy Island | E
+Dating Naked | E
+Love on the Spectrum | E
+Farmer Wants a Wife | E
+Celebrity Apprentice | E
+MasterChef Junior | E
+The Great American Baking Show | E
+Blown Away | E
+Next in Fashion | E
+Making the Cut | E
+The Boulet Brothers' Dragula | Dragula | E
+Forged in Fire | E
+Lego Masters | E
+Floor Is Lava | E
+Holey Moley | E
+Lip Sync Battle | E
+Rhythm + Flow | E
+Rock Star: INXS | E
+Star Academy | E
+Operación Triunfo | E
+Dancing on Ice | E
+The Ultimate Fighter | E
+Hard Knocks | E
+Last Chance U | E
+The Contender | E
+Gordon Ramsay's 24 Hours to Hell and Back | E
+Diners, Drive-Ins and Dives | E
+Guy's Grocery Games | E
+Beat Bobby Flay | E
+Iron Chef America | Iron Chef | E
+Food Network Star | E
+Worst Cooks in America | E
+Cutthroat Kitchen | E
+Restaurant: Impossible | E
+Hotel Hell | E
+Ax Men | E
+Moonshiners | E
+Mountain Men | E
+Life Below Zero | E
+Alaska: The Last Frontier | E
+Bering Sea Gold | E
+Wicked Tuna | E
+American Chopper | E
+Overhaulin' | E
+Counting Cars | E
+Fast N' Loud | E
+Monster Garage | E
+Street Outlaws | E
+Wheeler Dealers | E
+Ace of Cakes | E
+OutDaughtered | E
+My Big Fat Fabulous Life | E
+1000-lb Sisters | E
+Breaking Amish | E
+Long Island Medium | E
+Hoarding: Buried Alive | E
+Extreme Couponing | E
+My Strange Addiction | E
+The Little Couple | E
+Trading Spaces | E
+Flip This House | E
+House Hunters International | E
+Tiny House Nation | E
+Selling the OC | E
+Run's House | E
+Kathy Griffin: My Life on the D-List | E
+Chrisley Knows Best | E
+The Family Chantel | E
+Love & Hip Hop | E
+Basketball Wives | E
+Mob Wives | E
+Married to Medicine | E
+Celebs Go Dating | E
+Survivorman | E
+Dual Survival | E
+Room Raiders | E
+Parental Control | E
+Date My Mom | E
+My Super Sweet 16 | E
+Rob Dyrdek's Fantasy Factory | E
+Buckwild | E
+Jersey Shore: Family Vacation | E
+Floribama Shore | E
+Bling Empire | E
+Queer Eye for the Straight Guy | E
+Tidying Up with Marie Kondo | E
 
 ## film-0025 | easy | Name a Christmas movie
 Home Alone | C
@@ -2598,6 +3874,63 @@ Black Christmas | L
 Ernest Saves Christmas | L
 Santa Claus Conquers the Martians | M
 The Shop Around the Corner | M
+The Year Without a Santa Claus | E
+Santa Claus Is Comin' to Town | E
+The Little Drummer Boy | E
+Rise of the Guardians | E
+The Ref | E
+Love the Coopers | E
+The Nutcracker and the Four Realms | E
+Mixed Nuts | E
+The Best Man Holiday | E
+This Christmas | E
+Almost Christmas | E
+The Perfect Holiday | E
+A Madea Christmas | E
+Nothing Like the Holidays | E
+The Christmas Shoes | E
+The Search for Santa Paws | E
+Santa Buddies | E
+Christmas Inheritance | E
+A Castle for Christmas | E
+The Knight Before Christmas | E
+The Princess Switch: Switched Again | E
+A Christmas Prince: The Royal Wedding | E
+Shrek the Halls | E
+Prep & Landing | E
+Olaf's Frozen Adventure | E
+Mickey's Twice Upon a Christmas | E
+An American Christmas Carol | E
+Beauty and the Beast: The Enchanted Christmas | E
+Home Sweet Home Alone | E
+Holiday Affair | E
+Remember the Night | E
+We're No Angels | E
+The Man Who Came to Dinner | E
+The Lemon Drop Kid | E
+The Holly and the Ivy | E
+The Homecoming: A Christmas Story | E
+One Magic Christmas | E
+Emmet Otter's Jug-Band Christmas | E
+A Muppet Family Christmas | E
+It's a Very Merry Muppet Christmas Movie | E
+Christmas Eve on Sesame Street | E
+A Garfield Christmas | E
+'Twas the Night Before Christmas | E
+Christmas Evil | E
+Hot Frosty | E
+Our Little Secret | E
+That Christmas | E
+The Best Christmas Pageant Ever | E
+Christmas on the Square | E
+The Holiday Calendar | E
+A Very Harold & Kumar 3D Christmas | E
+Nativity 2: Danger in the Manger! | E
+Nativity 3: Dude, Where's My Donkey?! | E
+The Snowman and the Snowdog | E
+Father Christmas | E
+Robbie the Reindeer | E
+A Christmas Tale | E
 
 ## film-0026 | medium | Name a Netflix original series
 notes: Shows that premiered as Netflix originals, as of 2025
@@ -2765,6 +4098,110 @@ Lilyhammer | L
 Marco Polo | L
 Sense8 | M
 Godless | M
+The Ranch | E
+One Day at a Time | E
+Dear White People | E
+After Life | E
+Insatiable | E
+The Chair | E
+Feel Good | E
+My Name | E
+D.P. | E
+Single's Inferno | E
+Money Heist: Korea – Joint Economic Area | Money Heist: Korea | E
+Cable Girls | E
+Berlin | E
+How to Sell Drugs Online (Fast) | E
+Barbarians | E
+Biohackers | E
+Kleo | E
+Vikings: Valhalla | E
+Cursed | E
+The Letter for the King | E
+Warrior Nun | E
+Jupiter's Legacy | E
+Sweet Tooth | E
+Another Life | E
+The Midnight Club | E
+Hilda | E
+Kid Cosmic | E
+The Cuphead Show! | E
+Kipo and the Age of Wonderbeasts | E
+Blood of Zeus | E
+Sonic Prime | E
+Devilman Crybaby | E
+Pluto | E
+Cyberpunk: Edgerunners | E
+Scott Pilgrim Takes Off | E
+Terminator Zero | E
+Tomb Raider: The Legend of Lara Croft | E
+Twilight of the Gods | E
+Masters of the Universe: Revelation | E
+Jurassic World: Camp Cretaceous | E
+Carmen Sandiego | E
+Green Eggs and Ham | E
+Gabby's Dollhouse | E
+Spirit Riding Free | E
+The Boss Baby: Back in Business | E
+Kung Fu Panda: The Dragon Knight | E
+Friends from College | E
+Lady Dynamite | E
+Haters Back Off | E
+Everything Sucks! | E
+Alexa & Katie | E
+Wormwood | E
+The Keepers | E
+Our Planet | E
+Ugly Delicious | E
+Salt Fat Acid Heat | E
+Queer Eye | E
+Tidying Up with Marie Kondo | E
+The Ultimatum: Marry or Move On | E
+Perfect Match | E
+Indian Matchmaking | E
+Bling Empire | E
+Floor Is Lava | E
+Blown Away | E
+Next in Fashion | E
+Squid Game: The Challenge | E
+Break Point | E
+Full Swing | E
+Quarterback | E
+Last Chance U | E
+Don't F**k with Cats | E
+Toxic Town | E
+Dept. Q | E
+The Four Seasons | E
+Missing You | E
+The Waterfront | E
+Wayward | E
+Black Rabbit | E
+Wu Assassins | E
+Teenage Bounty Hunters | E
+Julie and the Phantoms | E
+Tiny Pretty Things | E
+Anatomy of a Scandal | E
+The Empress | E
+Sintonia | E
+3% | E
+The House of Flowers | E
+Ghoul | E
+Kota Factory | E
+Heeramandi | E
+The Naked Director | E
+Yu Yu Hakusho | E
+Suburra: Blood on Rome | E
+The Protector | E
+The Woods | E
+The Rain | E
+The Chestnut Man | E
+Ragnarok | E
+Quicksand | E
+Young Royals | E
+Bodies | E
+Tidelands | E
+Heartbreak High | E
+Mr. Iglesias | E
 
 ## film-0027 | hard | Name an Alfred Hitchcock film
 Psycho | C
@@ -2819,6 +4256,11 @@ Foreign Correspondent | L
 The Trouble with Harry | L
 The Lodger | M
 Jamaica Inn | M
+Elstree Calling | E
+Always Tell Your Wife | E
+Bon Voyage | E
+Aventure Malgache | E
+Mary | E
 
 ## film-0028 | medium | Name a Star Trek character
 Captain Kirk | James T. Kirk; Kirk | C
@@ -2983,6 +4425,75 @@ Tasha Yar | L
 Christopher Pike | Pike | L
 Gul Dukat | Dukat | M
 Harry Kim | M
+Lieutenant Kyle | E
+Gary Mitchell | E
+Edith Keeler | E
+Gary Seven | E
+Trelane | E
+Balok | E
+The Horta | E
+Kodos the Executioner | E
+Admiral Marcus | E
+Valeris | E
+Gillian Taylor | E
+Clark Terrell | E
+Ilia | E
+Will Decker | E
+Demora Sulu | E
+John Harriman | E
+Lursa | E
+B'Etor | E
+Duras | E
+Kurn | E
+Professor Moriarty | E
+Leah Brahms | E
+Vash | E
+Alyssa Ogawa | E
+Molly O'Brien | E
+Tomalak | E
+Gul Madred | E
+B-4 | E
+Ru'afo | E
+Anij | E
+Lily Sloane | E
+Tora Ziyal | E
+Shakaar Edon | E
+Vedek Bareil | E
+Female Changeling | E
+Luther Sloan | E
+Rudy Ransom | E
+Culluh | E
+Shran | E
+Silik | E
+Daniels | E
+Soval | E
+Maxwell Forrest | E
+Kovich | E
+Nhan | E
+Airiam | E
+R.A. Bryce | E
+Katrina Cornwell | E
+Laris | E
+Zhaban | E
+Narek | E
+Narissa Rizzo | E
+Kore Soong | E
+Vadic | E
+Gwyndala | E
+Jankom Pog | E
+Rok-Tahk | E
+Murf | E
+Jaylah | E
+Keenser | E
+Elizabeth Dehner | E
+Kevin Riley | E
+Arex | E
+M'Ress | E
+Matt Decker | E
+Marla McGivers | E
+Kahless | E
+Annika Hansen | E
+Lieutenant Leslie | E
 
 ## film-0029 | easy | Name a famous dog from film, TV or cartoons
 Lassie | C
@@ -3111,6 +4622,34 @@ Wishbone | L
 Snowy | L
 Krypto | M
 K-9 | M
+Rowlf | E
+Buster | E
+Scud | E
+Penny | E
+Freckles | E
+Colonel | E
+Skip | E
+Fluke | E
+Bailey | E
+Enzo | E
+Lulu | E
+Mr. Peanutbutter | E
+Jake the Dog | E
+Cosmo the Spacedog | E
+Everest | E
+Tracker | E
+Vinny Griffin | E
+Murray | E
+Roly | E
+Sweep | E
+Shep | E
+Petra | E
+Pops | E
+Rooster | E
+Snuffles | E
+Gaspode | E
+Biscuit | E
+Spot | E
 
 ## film-0030 | medium | Name a famous cartoon or movie cat
 Garfield | C
@@ -3209,6 +4748,29 @@ Heathcliff | L
 Crookshanks | L
 Dinah | M
 Si and Am | M
+Fancy-Fancy | E
+Spook | E
+Sonja | E
+Hobbes | E
+Bill the Cat | E
+Chi | E
+Happy | E
+Kirara | E
+Jibanyan | E
+Nyan Cat | E
+Monty | E
+Kitty Galore | E
+Claude Cat | E
+Pussyfoot | E
+Penelope Pussycat | E
+The Cat | E
+Princess Carolyn | E
+Talking Tom | E
+Battle Cat | Cringer | E
+Klondike Kat | E
+Mr. Blik | E
+Riff Raff | E
+Bob | E
 
 ## film-0031 | easy | Name a character from The Office (US)
 Michael Scott | Michael | C

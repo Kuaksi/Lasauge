@@ -174,6 +174,479 @@ Wooper | L
 Spheal | L
 Stunfisk | M
 Dhelmise | M
+Nidorina | E
+Nidorino | E
+Weepinbell | E
+Victreebel | E
+Dodrio | E
+Kingler | E
+Exeggcute | E
+Rhyhorn | E
+Tangela | E
+Seadra | E
+Seaking | E
+Pinsir | E
+Omastar | E
+Kabutops | E
+Venomoth | E
+Parasect | E
+Slowking | E
+Chikorita | R
+Bayleef | E
+Meganium | E
+Cyndaquil | R
+Quilava | E
+Typhlosion | E
+Totodile | R
+Croconaw | E
+Feraligatr | E
+Sentret | E
+Furret | E
+Hoothoot | E
+Noctowl | E
+Crobat | E
+Chinchou | E
+Lanturn | E
+Cleffa | E
+Igglybuff | E
+Togetic | E
+Natu | E
+Xatu | E
+Mareep | E
+Flaaffy | E
+Bellossom | E
+Azumarill | E
+Politoed | E
+Aipom | E
+Quagsire | E
+Murkrow | E
+Misdreavus | E
+Unown | E
+Dunsparce | E
+Gligar | E
+Steelix | E
+Snubbull | E
+Granbull | E
+Shuckle | E
+Sneasel | E
+Teddiursa | E
+Ursaring | E
+Slugma | E
+Magcargo | E
+Swinub | E
+Piloswine | E
+Corsola | E
+Delibird | E
+Mantine | E
+Skarmory | E
+Houndour | E
+Houndoom | E
+Kingdra | E
+Phanpy | E
+Donphan | E
+Porygon2 | E
+Smeargle | E
+Hitmontop | E
+Elekid | E
+Miltank | E
+Raikou | E
+Entei | E
+Suicune | E
+Larvitar | E
+Treecko | R
+Torchic | R
+Mudkip | R
+Mightyena | E
+Zigzagoon | E
+Linoone | E
+Ludicolo | E
+Shiftry | E
+Swellow | E
+Pelipper | E
+Ralts | E
+Kirlia | E
+Shroomish | E
+Breloom | E
+Slakoth | E
+Vigoroth | E
+Slaking | E
+Ninjask | E
+Shedinja | E
+Hariyama | E
+Azurill | E
+Skitty | E
+Sableye | E
+Mawile | E
+Aron | E
+Lairon | E
+Aggron | E
+Medicham | E
+Manectric | E
+Plusle | E
+Minun | E
+Roselia | E
+Carvanha | E
+Sharpedo | E
+Wailmer | E
+Wailord | E
+Numel | E
+Camerupt | E
+Torkoal | E
+Spinda | E
+Trapinch | E
+Vibrava | E
+Flygon | E
+Cacturne | E
+Swablu | E
+Altaria | E
+Zangoose | E
+Seviper | E
+Crawdaunt | E
+Feebas | E
+Milotic | E
+Castform | E
+Kecleon | E
+Banette | E
+Dusclops | E
+Snorunt | E
+Glalie | E
+Walrein | E
+Relicanth | E
+Bagon | E
+Beldum | E
+Regirock | E
+Regice | E
+Registeel | E
+Latias | E
+Latios | E
+Kyogre | R
+Groudon | R
+Jirachi | E
+Deoxys | E
+Turtwig | R
+Torterra | E
+Chimchar | R
+Piplup | R
+Empoleon | E
+Starly | E
+Staraptor | E
+Bibarel | E
+Shinx | E
+Luxray | E
+Roserade | E
+Cranidos | E
+Rampardos | E
+Shieldon | E
+Bastiodon | E
+Vespiquen | E
+Pachirisu | E
+Buizel | E
+Floatzel | E
+Ambipom | E
+Drifloon | E
+Drifblim | E
+Buneary | E
+Lopunny | E
+Mismagius | E
+Honchkrow | E
+Bronzong | E
+Mime Jr. | E
+Happiny | E
+Spiritomb | E
+Gible | E
+Munchlax | E
+Hippowdon | E
+Drapion | E
+Croagunk | E
+Toxicroak | E
+Snover | E
+Abomasnow | E
+Weavile | E
+Magnezone | E
+Rhyperior | E
+Tangrowth | E
+Electivire | E
+Magmortar | E
+Yanmega | E
+Leafeon | R
+Glaceon | R
+Gliscor | E
+Mamoswine | E
+Porygon-Z | E
+Gallade | E
+Dusknoir | E
+Froslass | E
+Rotom | E
+Uxie | E
+Mesprit | E
+Azelf | E
+Dialga | E
+Palkia | E
+Heatran | E
+Regigigas | E
+Giratina | E
+Cresselia | E
+Phione | E
+Manaphy | E
+Darkrai | E
+Shaymin | E
+Arceus | E
+Victini | E
+Snivy | E
+Serperior | E
+Tepig | E
+Emboar | E
+Oshawott | E
+Samurott | E
+Lillipup | E
+Purrloin | E
+Liepard | E
+Drilbur | E
+Excadrill | E
+Audino | E
+Timburr | E
+Conkeldurr | E
+Cottonee | E
+Whimsicott | E
+Sandile | E
+Krookodile | E
+Darmanitan | E
+Scraggy | E
+Scrafty | E
+Yamask | E
+Cofagrigus | E
+Trubbish | E
+Garbodor | E
+Zorua | E
+Minccino | E
+Cinccino | E
+Vanillite | E
+Vanilluxe | E
+Emolga | E
+Amoonguss | E
+Joltik | E
+Galvantula | E
+Ferrothorn | E
+Eelektross | E
+Litwick | E
+Chandelure | E
+Axew | E
+Haxorus | E
+Druddigon | E
+Golurk | E
+Pawniard | E
+Bisharp | E
+Bouffalant | E
+Braviary | E
+Deino | E
+Hydreigon | E
+Volcarona | E
+Cobalion | E
+Terrakion | E
+Virizion | E
+Tornadus | E
+Thundurus | E
+Reshiram | E
+Zekrom | E
+Landorus | E
+Kyurem | E
+Keldeo | E
+Meloetta | E
+Genesect | E
+Chespin | E
+Chesnaught | E
+Fennekin | E
+Delphox | E
+Froakie | E
+Talonflame | E
+Vivillon | E
+Pyroar | E
+Flabébé | E
+Florges | E
+Pancham | E
+Pangoro | E
+Espurr | E
+Meowstic | E
+Honedge | E
+Doublade | E
+Aegislash | E
+Inkay | E
+Malamar | E
+Tyrunt | E
+Tyrantrum | E
+Hawlucha | E
+Dedenne | E
+Carbink | E
+Goomy | E
+Goodra | E
+Klefki | E
+Trevenant | E
+Gourgeist | E
+Avalugg | E
+Noibat | E
+Noivern | E
+Xerneas | E
+Yveltal | E
+Zygarde | E
+Diancie | E
+Hoopa | E
+Volcanion | E
+Rowlet | R
+Litten | R
+Popplio | R
+Primarina | E
+Toucannon | E
+Vikavolt | E
+Oricorio | E
+Rockruff | E
+Lycanroc | E
+Wishiwashi | E
+Toxapex | E
+Mudsdale | E
+Araquanid | E
+Salazzle | E
+Stufful | E
+Bewear | E
+Tsareena | E
+Comfey | E
+Wimpod | E
+Golisopod | E
+Pyukumuku | E
+Type: Null | E
+Silvally | E
+Minior | E
+Komala | E
+Turtonator | E
+Togedemaru | E
+Bruxish | E
+Drampa | E
+Jangmo-o | E
+Kommo-o | E
+Tapu Koko | E
+Cosmog | E
+Solgaleo | E
+Lunala | E
+Nihilego | E
+Buzzwole | E
+Pheromosa | E
+Xurkitree | E
+Celesteela | E
+Kartana | E
+Guzzlord | E
+Necrozma | E
+Magearna | E
+Marshadow | E
+Poipole | E
+Naganadel | E
+Zeraora | E
+Meltan | E
+Melmetal | E
+Grookey | R
+Rillaboom | E
+Scorbunny | R
+Sobble | R
+Inteleon | E
+Greedent | E
+Rookidee | E
+Nickit | E
+Thievul | E
+Wooloo | E
+Dubwool | E
+Drednaw | E
+Yamper | E
+Boltund | E
+Coalossal | E
+Applin | E
+Flapple | E
+Appletun | E
+Sandaconda | E
+Cramorant | E
+Barraskewda | E
+Toxel | E
+Toxtricity | E
+Centiskorch | E
+Sinistea | E
+Polteageist | E
+Hatterene | E
+Impidimp | E
+Grimmsnarl | E
+Obstagoon | E
+Perrserker | E
+Sirfetch'd | E
+Mr. Rime | E
+Runerigus | E
+Alcremie | E
+Snom | E
+Frosmoth | E
+Eiscue | E
+Morpeko | E
+Copperajah | E
+Dracovish | E
+Duraludon | E
+Dreepy | E
+Dragapult | E
+Zacian | E
+Zamazenta | E
+Eternatus | E
+Kubfu | E
+Urshifu | E
+Calyrex | E
+Wyrdeer | E
+Kleavor | E
+Ursaluna | E
+Sneasler | E
+Enamorus | E
+Sprigatito | R
+Meowscarada | E
+Fuecoco | R
+Skeledirge | E
+Quaxly | R
+Quaquaval | E
+Lechonk | E
+Oinkologne | E
+Pawmi | E
+Pawmot | E
+Tandemaus | E
+Maushold | E
+Dachsbun | E
+Nacli | E
+Garganacl | E
+Charcadet | E
+Armarouge | E
+Ceruledge | E
+Wattrel | E
+Kilowattrel | E
+Mabosstiff | E
+Grafaiai | E
+Tinkatink | E
+Tinkaton | E
+Wugtrio | E
+Finizen | E
+Palafin | E
+Cyclizar | E
+Gimmighoul | E
+Gholdengo | E
+Annihilape | E
+Clodsire | E
+Farigiraf | E
+Dudunsparce | E
+Kingambit | E
+Dondozo | E
+Tatsugiri | E
+Baxcalibur | E
+Great Tusk | E
+Iron Valiant | E
+Flutter Mane | E
+Roaring Moon | E
+Koraidon | E
+Miraidon | E
+Ogerpon | E
+Terapagos | E
+Pecharunt | E
+Hydrapple | E
+Archaludon | E
+Poltchageist | E
+Sinistcha | E
 
 ## game-0002 | easy | Name a character from the Super Mario games
 Mario | C
@@ -296,6 +769,158 @@ Mummy Me | E
 Petey Piranha | L
 Nabbit | L
 Wart | M
+Peachette | E
+Stella | E
+Grape | Madame Grape | E
+Boomerang Bro | Boomerang Bros | E
+Fire Bro | Fire Bros | E
+Sledge Bro | Sledge Bros | E
+Ice Bro | Ice Bros | E
+Banzai Bill | E
+Big Boo | E
+Mechakoopa | E
+Paragoomba | E
+Galoomba | E
+Spike Top | E
+Fuzzy | E
+Bony Beetle | E
+Podoboo | Lava Bubble | E
+Urchin | E
+Torpedo Ted | E
+Amp | E
+Thwimp | E
+Swooper | E
+Rocky Wrench | E
+Ptooie | E
+Mega Mole | E
+Broozer | E
+Angry Sun | E
+Porcupuffer | E
+Boss Bass | Big Bertha | E
+Pidgit | E
+Tweeter | E
+Beezo | E
+Cobrat | E
+Panser | E
+Hoopster | E
+Albatoss | E
+Autobomb | E
+King Totomesu | E
+Biokinton | E
+Dragonzamasu | E
+Hiyoihoi | E
+Booster | E
+Croco | E
+Exor | E
+Bowyer | E
+Yaridovich | E
+Valentina | E
+Belome | E
+Culex | E
+Axem Rangers | E
+Punchinello | E
+Frogfucius | E
+Kammy Koopa | Kammy | E
+Tutankoopa | E
+Tubba Blubba | E
+General Guy | E
+Huff N. Puff | E
+Crystal King | E
+Jr. Troopa | E
+Merlon | E
+Twink | E
+Kolorado | E
+Lady Bow | Bow | E
+Watt | E
+Sushie | E
+Goompa | E
+Doopliss | E
+Hooktail | E
+Gloomtail | E
+Bonetail | E
+Grubba | E
+Rawk Hawk | E
+Lord Crump | E
+Sir Grodus | Grodus | E
+Beldam | E
+Marilyn | E
+Shadow Queen | E
+Professor Frankly | Frankly | E
+Nastasia | E
+O'Chunks | E
+Mimi | E
+Mr. L | E
+King Olly | Olly | E
+Bobby | E
+Professor Toad | E
+Popple | E
+Bowletta | E
+Queen Bean | E
+Lady Lima | E
+Princess Shroob | E
+Elder Princess Shroob | E
+Antasma | E
+Dreambert | E
+Midbus | E
+Dark Star | E
+Kylie Koopa | E
+Shadow Mario | E
+F.L.U.D.D. | E
+Il Piantissimo | E
+Gooper Blooper | E
+Mecha-Bowser | E
+Eely-Mouth | E
+Phantamanta | E
+Bully | E
+Big Bully | E
+Eyerok | E
+Klepto | E
+Ukiki | E
+Mips | E
+Dorrie | E
+Unagi | E
+Whomp King | King Whomp | E
+Koopa the Quick | E
+Gearmo | E
+Toad Brigade | E
+Bouldergeist | E
+Megaleg | E
+Topmaniac | E
+Kamella | E
+Kingfin | E
+Major Burrows | E
+Plessie | E
+Hisstocrat | E
+Sprixie Princess | Sprixies | E
+Meowser | E
+Fury Bowser | E
+Broodals | E
+Topper | E
+Hariet | E
+Rango | E
+Spewart | E
+Madame Broode | E
+Knucklotec | E
+Cookatiel | E
+Mechawiggler | E
+Ruined Dragon | E
+Poplin | E
+Talking Flower | E
+Koopa Kid | E
+Millennium Star | E
+MC Ballyhoo | E
+Raphael the Raven | E
+Burt the Bashful | E
+Naval Piranha | E
+Prince Froggy | E
+Hookbill the Koopa | E
+Salvo the Slime | E
+Giga Bowser | E
+Polterpup | E
+Hellen Gravely | E
+Gold Mario | E
+Cat Mario | E
+Tanooki Mario | E
 
 ## game-0003 | easy | Name a Nintendo game console
 Nintendo Switch | Switch | C
@@ -330,7 +955,7 @@ Game Boy Light | E
 Pokémon Mini | E
 64DD | Nintendo 64DD | E
 Famicom Disk System | E
-NES Classic Edition | NES Classic; NES Mini | E
+NES Classic Edition | NES Classic; NES Mini; Nintendo Classic Mini | E
 Super NES Classic Edition | SNES Classic; SNES Mini | E
 Game & Watch: Super Mario Bros. | E
 Satellaview | E
@@ -338,6 +963,11 @@ Game & Watch | L
 Super Famicom | L
 Game Boy Micro | M
 Color TV-Game | M
+iQue Player | iQue | E
+Game & Watch: The Legend of Zelda | E
+Wii Family Edition | E
+NES Top Loader | NES-101 | E
+Super Famicom Jr. | SNES Jr.; New-Style Super NES | E
 
 ## game-0004 | easy | Name a video game console not made by Nintendo
 PlayStation 5 | PS5 | C
@@ -413,6 +1043,45 @@ Atari Lynx | Lynx | L
 Ouya | L
 Vectrex | M
 N-Gage | Nokia N-Gage | M
+PSP Go | PlayStation Portable Go | E
+PlayStation Portal | PS Portal | E
+PocketStation | E
+PlayStation Classic | PS Classic | E
+Sega Genesis Mini | Mega Drive Mini; Genesis Mini | E
+Sega Mark III | Mark III | E
+Sega Genesis Nomad | E
+Neo Geo X | E
+Neo Geo AES | Neo Geo Advanced Entertainment System | E
+Emerson Arcadia 2001 | Arcadia 2001 | E
+Entex Adventure Vision | Adventure Vision | E
+Epoch Cassette Vision | Cassette Vision | E
+Mattel HyperScan | HyperScan | E
+Microvision | Milton Bradley Microvision | E
+RCA Studio II | Studio II | E
+APF Imagination Machine | APF MP1000 | E
+NEC SuperGrafx | SuperGrafx | E
+TurboDuo | PC Engine Duo | E
+Pioneer LaserActive | LaserActive | E
+Bandai Playdia | Playdia | E
+Commodore CDTV | CDTV | E
+Atari Flashback | E
+Polymega | E
+ROG Xbox Ally | Xbox Ally; Xbox Ally X | E
+MSI Claw | E
+Ayaneo | E
+Logitech G Cloud | E
+Nvidia Shield Portable | E
+Tiger R-Zone | R-Zone | E
+V.Smile | VTech V.Smile | E
+Leapster | E
+Xavix | XaviXPORT | E
+PlayStation 2 Slim | PS2 Slim | E
+PlayStation 3 Slim | PS3 Slim | E
+Xbox 360 S | E
+Xbox Series X Digital Edition | E
+Sega Mega Jet | E
+Sega Multi-Mega | Sega CDX | E
+Panasonic FZ-1 | Panasonic 3DO | E
 
 ## game-0005 | easy | Name a mob in Minecraft
 Creeper | C
@@ -504,6 +1173,14 @@ Vex | L
 Hoglin | L
 Zoglin | M
 Elder Guardian | M
+Nautilus | E
+Zombie Nautilus | E
+Camel Husk | E
+Parched | E
+Killer Bunny | E
+Skeleton Horseman | Skeleton Trap | E
+Agent | E
+NPC | E
 
 ## game-0006 | medium | Name a video game published by Rockstar Games
 Grand Theft Auto V | GTA V | C
@@ -552,6 +1229,10 @@ Rockstar Games Presents Table Tennis | Table Tennis; Rockstar Table Tennis | L
 State of Emergency | L
 Grand Theft Auto: London 1969 | London 1969; GTA London | L
 Smuggler's Run | M
+Smuggler's Run: Warzones | E
+Austin Powers: Oh, Behave! | E
+Austin Powers: Welcome to My Underground Lair! | E
+Monster Truck Madness 64 | E
 
 ## game-0007 | easy | Name a Call of Duty game
 Call of Duty: Modern Warfare | Modern Warfare; Call of Duty 4; MW; COD 4 | C
@@ -596,6 +1277,8 @@ Call of Duty: United Offensive | United Offensive | L
 Call of Duty 2: Big Red One | Big Red One | L
 Call of Duty: Black Ops Declassified | Black Ops Declassified | L
 Call of Duty: Roads to Victory | Roads to Victory | M
+Call of Duty: Modern Warfare II (2022) | Modern Warfare II 2022; MW2 2022; MWII | E
+Call of Duty: Modern Warfare III (2023) | Modern Warfare III 2023; MW3 2023; MWIII | E
 
 ## game-0008 | medium | Name an item from The Legend of Zelda games
 Master Sword | C
@@ -746,6 +1429,221 @@ Gale Boomerang | L
 Roc's Feather | L
 Spinner | L
 Bug-Catching Net | Bug Net | M
+Arrow | Arrows | E
+Silver Arrow | Silver Arrows | E
+Bomb Arrow | Bomb Arrows | E
+Shock Arrow | Shock Arrows | E
+Ancient Arrow | Ancient Arrows | E
+Longshot | E
+Goddess Sword | E
+Goddess Longsword | E
+Goddess White Sword | E
+True Master Sword | E
+Four Sword | E
+Picori Blade | E
+Phantom Sword | E
+Lokomo Sword | E
+Gilded Sword | E
+Razor Sword | E
+Great Fairy's Sword | E
+Ordon Sword | E
+Fighter's Sword | E
+Tempered Sword | E
+Golden Sword | E
+Fighter's Shield | E
+Hero's Shield | E
+Ordon Shield | E
+Sacred Shield | E
+Blue Mail | E
+Red Mail | E
+Kokiri Tunic | E
+Hero's Clothes | E
+Magic Armor | E
+Zora Armor | E
+Snowquill Tunic | E
+Flamebreaker Armor | E
+Climbing Gear | E
+Stealth Armor | E
+Barbarian Armor | E
+Royal Broadsword | E
+Royal Claymore | E
+Savage Lynel Sword | E
+Guardian Sword | E
+Ancient Bladesaw | E
+Boko Club | E
+Traveler's Sword | E
+Soldier's Broadsword | E
+Knight's Broadsword | E
+Lightscale Trident | E
+Scimitar of the Seven | E
+Daybreaker | E
+Great Eagle Bow | E
+Boulder Breaker | E
+Sea-Breeze Boomerang | E
+Mipha's Grace | E
+Revali's Gale | E
+Daruk's Protection | E
+Urbosa's Fury | E
+Captain's Hat | E
+Garo's Mask | E
+Gibdo Mask | E
+Couple's Mask | E
+Postman's Hat | E
+Kamaro's Mask | E
+Mask of Scents | E
+Giant's Mask | E
+Don Gero's Mask | E
+Circus Leader's Mask | E
+Bremen Mask | E
+Spooky Mask | E
+Skull Mask | E
+Gerudo Mask | E
+Forest Medallion | E
+Fire Medallion | E
+Water Medallion | E
+Shadow Medallion | E
+Spirit Medallion | E
+Light Medallion | E
+Pendant of Courage | E
+Pendant of Power | E
+Pendant of Wisdom | E
+Weird Egg | E
+Zelda's Letter | E
+Poacher's Saw | E
+Broken Goron's Sword | E
+Prescription | E
+Eyeball Frog | E
+Eye Drops | E
+Claim Check | E
+Pocket Egg | E
+Pocket Cucco | E
+Cojiro | E
+Odd Mushroom | E
+Odd Potion | E
+Gold Skulltula Token | Skulltula Token | E
+Din's Fire | E
+Farore's Wind | E
+Nayru's Love | E
+Powder Keg | E
+Room Key | E
+Moon's Tear | E
+Land Title Deed | E
+Letter to Kafei | E
+Pendant of Memories | E
+Chateau Romani | E
+Bombers' Notebook | E
+Telescope | E
+Spoils Bag | E
+Bait Bag | E
+Delivery Bag | E
+Power Bracelets | E
+Hero's Charm | E
+Din's Pearl | E
+Farore's Pearl | E
+Nayru's Pearl | E
+Triforce Shard | E
+Triforce of Power | E
+Triforce of Wisdom | E
+Hawkeye | E
+Horse Call | E
+Fused Shadow | E
+Mirror of Twilight | E
+Shadow Crystal | E
+Coral Earring | E
+Ilia's Charm | E
+Clawshots | E
+Digging Mitts | E
+Goddess's Harp | Goddess Harp | E
+Water Dragon's Scale | E
+Fireshield Earrings | E
+Stone of Trials | E
+Life Tree Seedling | E
+Cane of Pacci | E
+Flame Lantern | E
+Kinstone | E
+Ocarina of Wind | E
+Grip Ring | E
+Salvage Arm | E
+Sea Chart | E
+Whirlwind | E
+Sand Wand | E
+Ravio's Bracelet | E
+Magic Boomerang | E
+Red Ring | E
+Blue Ring | E
+Magic Key | E
+Secret Seashell | Seashell | E
+Sleepy Toadstool | E
+Yoshi Doll | E
+Ribbon | E
+Pineapple | E
+Magnifying Lens | E
+Full Moon Cello | E
+Conch Horn | E
+Sea Lily's Bell | E
+Surf Harp | E
+Wind Marimba | E
+Coral Triangle | E
+Organ of Evening Calm | E
+Thunder Drum | E
+Switch Hook | E
+Magnetic Gloves | E
+Seed Shooter | E
+Ember Seeds | Ember Seed | E
+Mystery Seeds | Mystery Seed | E
+Pegasus Seeds | Pegasus Seed | E
+Gale Seeds | Gale Seed | E
+Scent Seeds | Scent Seed | E
+Giant's Wallet | E
+Adult's Wallet | E
+Magic Jar | E
+Blue Fire | E
+Autobuild | E
+Zonai Device | Zonai Devices | E
+Zonai Fan | E
+Zonai Wheel | E
+Zonai Battery | E
+Zonaite | E
+Zonai Charge | E
+Bomb Flower | E
+Muddle Bud | E
+Puffshroom | E
+Brightbloom Seed | E
+Fire Fruit | E
+Ice Fruit | E
+Shock Fruit | E
+Splash Fruit | E
+Light of Blessing | E
+Ancient Core | E
+Lynel Hoof | E
+Bokoblin Horn | E
+Moblin Horn | E
+Octorok Tentacle | E
+Chuchu Jelly | E
+Keese Eyeball | E
+Amber | E
+Opal | E
+Ruby | E
+Sapphire | E
+Topaz | E
+Diamond | E
+Luminous Stone | E
+Flint | E
+Apple | E
+Hylian Shroom | E
+Hearty Durian | E
+Mighty Bananas | E
+Spicy Pepper | E
+Hearty Radish | E
+Endura Carrot | E
+Silent Princess | E
+Swift Violet | E
+Hyrule Herb | E
+Courser Bee Honey | E
+Fairy Tonic | E
+Elixir | E
+Dubious Food | E
+Rock-Hard Food | E
 
 ## game-0009 | easy | Name a character from The Legend of Zelda games
 Link | C
@@ -854,6 +1752,177 @@ Vaati | L
 Kaepora Gaebora | L
 Happy Mask Salesman | M
 Groose | M
+King Harkinian | King of Hyrule | E
+Hylia | Goddess Hylia | E
+Gohma | Queen Gohma | E
+King Dodongo | E
+Barinade | E
+Volvagia | E
+Morpha | E
+Bongo Bongo | E
+Odolwa | E
+Goht | E
+Gyorg | E
+Twinmold | E
+Helmaroc King | E
+Gohdan | E
+Puppet Ganon | E
+Diababa | E
+Fyrus | E
+Morpheel | E
+Stallord | E
+Blizzeta | E
+Armogohma | E
+Argorok | E
+The Imprisoned | E
+Koloktos | E
+Moldarach | E
+Tentalus | E
+Scaldera | E
+Waterblight Ganon | E
+Fireblight Ganon | E
+Thunderblight Ganon | E
+Windblight Ganon | E
+Master Kohga | Kohga | E
+Monk Maz Koshia | Maz Koshia | E
+Terrako | E
+Astor | E
+Sooga | E
+Hudson | E
+Kilton | E
+Muzu | E
+Bludo | E
+Buliara | E
+Tulin | E
+Penn | E
+Josha | E
+Hoz | E
+Addison | E
+Demon King Ganondorf | E
+Uli | E
+Mayor Bo | Bo | E
+Jaggle | E
+Pergie | E
+Sera | E
+Hanch | E
+Talo | E
+Malo | E
+Beth | E
+Renado | E
+Luda | E
+Barnes | E
+Gor Coron | E
+Ralis | E
+Queen Rutela | Rutela | E
+Yeta | E
+Yeto | E
+Auru | E
+Fyer | E
+Falbi | E
+Jovani | E
+Purlo | E
+Coro | E
+Ooccoo Jr. | E
+Gonzo | E
+Senza | E
+Mako | E
+Zuko | E
+Nudge | E
+Grandma | E
+Orca | E
+Sturgeon | E
+Mesa | E
+Zill | E
+Quill | E
+Laruto | E
+Ankle | E
+Knuckle | E
+Zunari | E
+Doc Bandam | E
+Salvatore | E
+Alfonzo | E
+Chancellor Cole | Cole | E
+Anjean | E
+Oshus | E
+Bellum | E
+Jolene | E
+Astrid | E
+Eddo | E
+Gentari | E
+Levias | E
+Faron | E
+Eldin | E
+Lanayru | E
+Scrapper | E
+Gondo | E
+Peatrice | E
+Batreaux | E
+Cawlin | E
+Strich | E
+Karane | E
+Horwell | E
+Deku King | E
+Darmani | E
+Mikau | E
+Lulu | E
+Japas | E
+Evan | E
+Tijo | E
+Captain Keeta | E
+Igos du Ikana | E
+Mayor Dotour | E
+Madame Aroma | E
+Gorman | E
+Guru-Guru | E
+Kamaro | E
+Pamela | E
+Sakon | E
+The Giants | Four Giants | E
+Know-It-All Brothers | E
+Poe Collector | E
+Mutoh | E
+Grog | E
+Sharp | E
+Flat | E
+Link's Uncle | Uncle | E
+Blind the Thief | E
+Aginah | E
+Error | E
+Thunderbird | E
+Barba | E
+Ulrira | E
+BowWow | E
+Madam MeowMeow | E
+Grandma Yahoo | E
+Crazy Tracy | E
+Schule Donavitch | E
+Mr. Write | E
+Christine | E
+Papahl | E
+Richard | E
+Maku Tree | E
+Ralph | E
+Rosa | E
+Moosh | E
+Ricky | E
+Dimitri | E
+Maple | E
+Shadow Link | E
+Lueberry | E
+Tri | E
+Null | E
+Madame Couture | E
+King Tuft | E
+Lady Maud | E
+Princess Styla | E
+Irene | E
+Gulley | E
+Seres | E
+Osfala | E
+Rosso | E
+Queen Oren | Oren | E
+Lord Jabu-Jabu | Jabu-Jabu | E
+Harbinger Ganon | E
 
 ## game-0010 | easy | Name a Street Fighter character
 Ryu | C
@@ -945,10 +2014,30 @@ Gen | L
 Rolento | L
 Makoto | L
 Necalli | M
+Akira Kazama | Akira | E
+Ingrid | E
+Maki | Maki Genryusai | E
+Kairi | E
+Skullomania | E
+Darun Mister | E
+Hokuto | E
+Pullum Purna | E
+Doctrine Dark | E
+Allen Snider | E
+Blair Dame | E
+Cracker Jack | E
+Garuda | E
+Sharon | E
+Vulcano Rosso | E
+Area | E
+Nanase | E
+Goutetsu | E
+Violent Ken | E
+Shin Akuma | Shin Gouki | E
 
 ## game-0011 | easy | Name a Mortal Kombat character
-Scorpion | C
-Sub-Zero | C
+Scorpion | Hanzo Hasashi | C
+Sub-Zero | Bi-Han; Kuai Liang | C
 Raiden | Rayden | C
 Liu Kang | C
 Sonya Blade | Sonya | C
@@ -1044,6 +2133,8 @@ Shinnok | L
 Kotal Kahn | L
 D'Vorah | L
 Stryker | M
+Janet Cage | E
+Madam Bo | E
 
 ## game-0012 | easy | Name a Sonic the Hedgehog character
 Sonic | Sonic the Hedgehog | C
@@ -1133,6 +2224,85 @@ Mighty | Mighty the Armadillo | L
 Orbot | L
 Ray the Flying Squirrel | Ray | M
 Cubot | M
+Classic Sonic | E
+Sonic the Werehog | Werehog | E
+Hyper Sonic | E
+Super Shadow | E
+Dark Sonic | E
+Biolizard | E
+Finalhazard | E
+Egg Emperor | E
+Egg Dragoon | E
+Death Egg Robot | E
+Egg Robo | E
+Egg Pawn | E
+Motobug | E
+Buzz Bomber | E
+Crabmeat | E
+Chopper | E
+Caterkiller | E
+Newtron | E
+Burrobot | E
+Orbinaut | E
+Hard Boiled Heavies | E
+Heavy King | E
+Heavy Gunner | E
+Heavy Shinobi | E
+Heavy Magician | E
+Heavy Rider | E
+Heavy and Bomb | E
+Neo Metal Sonic | E
+Metal Overlord | E
+E-100 Alpha | ZERO | E
+E-101 Beta | E
+E-103 Delta | E
+E-104 Epsilon | E
+E-105 Zeta | E
+Shadow Android | Shadow Androids | E
+Nine | E
+Maddie Wachowski | Maddie | E
+Agent Stone | E
+Surge the Tenrec | Surge | E
+Kit the Fennec | Kit | E
+Belle the Tinkerer | Belle | E
+Dr. Starline | Starline | E
+Mimic | E
+Jewel the Beetle | Jewel | E
+Uncle Chuck | Sir Charles Hedgehog | E
+King Acorn | Maximillian Acorn | E
+Nicole | E
+Scourge the Hedgehog | Scourge | E
+Mina Mongoose | Mina | E
+Snively | E
+Geoffrey St. John | E
+Fiona Fox | Fiona | E
+Julie-Su | E
+Manic the Hedgehog | Manic | E
+Sonia the Hedgehog | Sonia | E
+Queen Aleena | Aleena | E
+Duke of Soleanna | E
+Captain Whisker | E
+Johnny | E
+King Arthur | E
+Lancelot | E
+Gawain | E
+Percival | E
+Lamorak | E
+Galahad | E
+Nimue | Lady of the Lake | E
+Giganto | E
+Wyvern | E
+Supreme | E
+The End | E
+Professor Pickle | E
+Yacker | E
+Wisp | Wisps | E
+Ix | E
+Dave the Intern | E
+Comedy Chimp | E
+Mecha Knuckles | E
+Super Knuckles | E
+Hyper Knuckles | E
 
 ## game-0013 | medium | Name a classic arcade game
 Pac-Man | C
@@ -1275,6 +2445,216 @@ Tempest | L
 Robotron: 2084 | Robotron | L
 BurgerTime | L
 Berzerk | M
+Dragon Spirit | E
+Splatterhouse | E
+Rolling Thunder | E
+Sky Kid | E
+Tank Battalion | E
+Dig Dug II | E
+Mr. Do's Castle | E
+Rainbow Islands | E
+The NewZealand Story | E
+Front Line | E
+Carnival | E
+Head On | E
+Sea Wolf | E
+Gun Fight | E
+Computer Space | E
+Tank | E
+Sprint 2 | E
+Death Race | E
+Canyon Bomber | E
+Super Breakout | E
+Warlords | E
+Red Baron | E
+The Empire Strikes Back | E
+Gauntlet II | E
+Xybots | E
+Rampart | E
+Klax | E
+Hard Drivin' | E
+S.T.U.N. Runner | E
+Pit-Fighter | E
+Primal Rage | E
+Toobin' | E
+APB | E
+Vindicators | E
+Cyberball | E
+Baraduke | E
+Metro-Cross | E
+Final Lap | E
+Soulcalibur | E
+Soul Edge | E
+Alpine Racer | E
+Vulgus | E
+Exed Exes | E
+Section Z | E
+Trojan | E
+Legendary Wings | E
+Bionic Commando | E
+Black Tiger | E
+Forgotten Worlds | E
+Mercs | E
+Knights of the Round | E
+Captain Commando | E
+The King of Dragons | E
+Cadillacs and Dinosaurs | E
+The Punisher | E
+Alien vs. Predator | E
+Saturday Night Slam Masters | E
+1941 | E
+19XX | E
+Ghouls 'n Ghosts | E
+UN Squadron | E
+Marvel Super Heroes | E
+X-Men: Children of the Atom | E
+Street Fighter III: 3rd Strike | 3rd Strike | E
+Super Cobra | E
+Roc'n Rope | E
+Juno First | E
+Tutankham | E
+Gradius | Nemesis | E
+Salamander | Life Force | E
+TwinBee | E
+Haunted Castle | E
+Vendetta | E
+Sunset Riders | E
+Bucky O'Hare | E
+G.I. Joe | E
+Asterix | E
+Lethal Enforcers | E
+Silent Scope | E
+Beatmania | E
+Congo Bongo | E
+Turbo | E
+Monaco GP | E
+Super Zaxxon | E
+Tac/Scan | E
+Flicky | E
+Choplifter | E
+Wonder Boy | E
+Fantasy Zone | E
+Super Hang-On | E
+Thunder Blade | E
+Power Drift | E
+E-Swat | E
+Alien Storm | E
+Alien Syndrome | E
+Michael Jackson's Moonwalker | Moonwalker | E
+Virtua Racing | E
+Fighting Vipers | E
+Last Bronx | E
+Spikeout | E
+18 Wheeler | E
+Ferrari F355 Challenge | F355 Challenge | E
+Star Wars Trilogy Arcade | E
+Jurassic Park | E
+Manx TT Super Bike | Manx TT | E
+Virtua Striker | E
+Zombie Revenge | E
+Chack'n Pop | E
+Darius | E
+Operation Wolf | E
+Chase H.Q. | E
+Kiki Kaikai | E
+Bubble Symphony | E
+The Ninja Warriors | E
+Elevator Action Returns | E
+Stargate | Defender II | E
+Joust 2 | E
+Bubbles | E
+Blaster | E
+Splat! | E
+NFL Blitz | E
+Total Carnage | E
+Terminator 2: Judgment Day | E
+Revolution X | E
+War Gods | E
+Ironman Ivan Stewart's Super Off Road | Super Off Road | E
+Satan's Hollow | E
+Discs of Tron | E
+Kickman | E
+Journey | E
+Timber | E
+Spy Hunter II | E
+Sarge | E
+Xenophobe | E
+Super Punch-Out!! | E
+Sheriff | E
+Radar Scope | E
+Vs. Super Mario Bros. | E
+Frenzy | E
+Mad Planets | E
+Krull | E
+Reactor | E
+Omega Race | E
+Space Panic | E
+Exerion | E
+Moon Cresta | E
+Star Force | E
+Terra Cresta | E
+Ninja Gaiden | Shadow Warriors | E
+Tecmo Bowl | E
+Solomon's Key | E
+Yie Ar Kung-Fu | E
+Renegade | E
+Karnov | E
+Lock 'n' Chase | E
+Bump 'n' Jump | E
+Heavy Barrel | E
+RoboCop | E
+Midnight Resistance | E
+Caveman Ninja | Joe & Mac | E
+Blood Bros. | E
+Raiden | E
+Truxton | Tatsujin | E
+Zero Wing | E
+Twin Cobra | E
+Flying Shark | E
+Tiger Heli | E
+Neo Turf Masters | E
+Windjammers | E
+Art of Fighting | E
+World Heroes | E
+Garou: Mark of the Wolves | Garou | E
+The Last Blade | E
+Shock Troopers | E
+Blazing Star | E
+Pulstar | E
+Baseball Stars | E
+Magician Lord | E
+Super Sidekicks | E
+Guerrilla War | E
+P.O.W. | E
+Athena | E
+Psycho Soldier | E
+Vanguard | E
+Alpha Mission | E
+Gran Trak 10 | E
+Blockade | E
+Space Wars | E
+Rip Off | E
+Armor Attack | E
+Tail Gunner | E
+Solar Quest | E
+Wacko | E
+Domino Man | E
+Mortal Kombat 3 | E
+Ultimate Mortal Kombat 3 | E
+Street Fighter Alpha 3 | E
+Pac-Man Plus | E
+Jr. Pac-Man | E
+Professor Pac-Man | E
+Ms. Pac-Man/Galaga Class of 1981 | E
+Gaiapolis | E
+Dodonpachi | E
+Battle Garegga | E
+Ikaruga | E
+Radiant Silvergun | E
+Puyo Puyo | E
+Wonder Boy in Monster Land | E
+Shadow Dancer | E
+Golden Axe: The Revenge of Death Adder | E
 
 ## game-0014 | easy | Name a video game company
 Nintendo | C
@@ -1413,6 +2793,206 @@ id Software | L
 Supercell | L
 Treyarch | L
 Atlus | M
+Bandai | E
+Sega Sammy | E
+Sammy | E
+Irem | E
+Data East | E
+Jaleco | E
+Technōs Japan | Technos | E
+Toaplan | E
+Cave | E
+Treasure | E
+Compile | E
+Nihon Falcom | Falcom | E
+Grasshopper Manufacture | E
+Clover Studio | E
+Vanillaware | E
+Marvelous | E
+Natsume | E
+Kemco | E
+Camelot Software Planning | Camelot | E
+Nd Cube | E
+Next Level Games | E
+Good-Feel | E
+Sora Ltd. | E
+Bandai Namco Studios | E
+Dimps | E
+CyberConnect2 | E
+Tose | E
+Ganbarion | E
+Q Entertainment | E
+Sonic Team | E
+Ryu Ga Gotoku Studio | E
+Epyx | E
+Brøderbund | E
+Infocom | E
+MicroProse | E
+Accolade | E
+Mindscape | E
+Ocean Software | Ocean | E
+Gremlin Interactive | Gremlin Graphics | E
+Bullfrog Productions | Bullfrog | E
+Lionhead Studios | Lionhead | E
+DMA Design | E
+Rockstar North | E
+Rockstar San Diego | E
+Looking Glass Studios | E
+Ion Storm | E
+Ensemble Studios | E
+Relic Entertainment | Relic | E
+Monolith Productions | Monolith | E
+Dynamix | E
+Spectrum HoloByte | E
+Cyan | E
+Irrational Games | E
+Visual Concepts | E
+Big Huge Games | E
+Harmonix | E
+Neversoft | E
+Toys for Bob | E
+Vicarious Visions | E
+High Moon Studios | E
+Bluepoint Games | E
+Firesprite | E
+Nixxes | E
+Zipper Interactive | E
+Evolution Studios | E
+Japan Studio | SCE Japan Studio | E
+Team Asobi | E
+Quantic Dream | E
+Don't Nod | E
+Amplitude Studios | E
+Spiders | E
+Cyanide | E
+Kylotonn | E
+Nacon | E
+Asobo Studio | E
+Microids | E
+Infogrames | E
+Cryo Interactive | E
+Delphine Software | E
+Ankama | E
+Gameloft | E
+Starbreeze | E
+Hazelight Studios | Hazelight | E
+Embark Studios | E
+Fatshark | E
+Tarsier Studios | E
+Coffee Stain Studios | Coffee Stain | E
+Embracer Group | Embracer | E
+Saber Interactive | E
+Deep Silver | E
+Koch Media | E
+Plaion | E
+Piranha Bytes | E
+Crytek | E
+Yager | E
+Daedalic Entertainment | Daedalic | E
+Blue Byte | E
+Kalypso Media | E
+Sports Interactive | E
+Free Radical Design | E
+Splash Damage | E
+Bizarre Creations | E
+Core Design | E
+Mediatonic | E
+Supermassive Games | Supermassive | E
+inXile Entertainment | inXile | E
+Black Isle Studios | Black Isle | E
+Visceral Games | E
+EA Vancouver | E
+Motive Studio | E
+Daybreak Game Company | Sony Online Entertainment | E
+Turbine | E
+Cryptic Studios | E
+ArenaNet | E
+Studio Wildcard | Wildcard | E
+Klei Entertainment | Klei | E
+Supergiant Games | Supergiant | E
+Team Cherry | E
+Mega Crit | E
+Mossmouth | E
+Nicalis | E
+Chucklefish | E
+Scopely | E
+Playtika | E
+Glu Mobile | E
+Kabam | E
+Niantic | E
+Moon Studios | E
+Perfect World | E
+Lilith Games | E
+Game Science | E
+Kuro Games | E
+Hypergryph | E
+Yostar | E
+Smilegate | E
+Pearl Abyss | E
+Shift Up | E
+Netmarble | E
+Com2uS | E
+Gravity | E
+Neowiz | E
+Cygames | E
+GungHo Online Entertainment | GungHo | E
+DeNA | E
+Gree | E
+The Pokémon Company | E
+Creatures Inc. | E
+Genius Sonority | E
+tri-Ace | E
+Mistwalker | E
+Omega Force | E
+Gust | E
+Idea Factory | E
+Banpresto | E
+Sunsoft | E
+Human Entertainment | E
+Imagineer | E
+D3 Publisher | E
+Coleco | E
+Mattel Electronics | Mattel | E
+Imagic | E
+Parker Brothers | E
+Exidy | E
+Cinematronics | E
+Stern Electronics | Stern | E
+Gottlieb | E
+Bally Midway | E
+Williams Electronics | Williams | E
+LJN | E
+Tengen | E
+SSI | Strategic Simulations | E
+Ritual Entertainment | E
+Volition | E
+Majesco Entertainment | Majesco | E
+Troika Games | E
+Gas Powered Games | E
+Working Designs | E
+Tradewest | E
+Disney Interactive | E
+Lucasfilm Games | E
+Psyonix | E
+Unknown Worlds | E
+The Coalition | E
+Undead Labs | E
+Compulsion Games | E
+Bethesda Game Studios | E
+Tango Gameworks | E
+Behaviour Interactive | Behaviour | E
+Eidos-Montréal | E
+Beenox | E
+Cloud Imperium Games | E
+Funcom | E
+CCP Games | CCP | E
+Flying Wild Hog | E
+Bloober Team | E
+CI Games | E
+Media.Vision | E
+Squaresoft | E
+Riot Forge | E
+Twisted Pixel | E
 
 ## game-0015 | easy | Name a popular mobile game
 Candy Crush | Candy Crush Saga | C
@@ -1555,6 +3135,202 @@ Monument Valley | L
 Hill Climb Racing | L
 Royal Match | L
 Mobile Legends | Mobile Legends: Bang Bang | M
+Pokémon Sleep | E
+Pokémon Café Mix | E
+Pokémon Shuffle | E
+Pokémon Quest | E
+Pokémon Magikarp Jump | E
+Dragalia Lost | E
+Miitomo | E
+Dr. Mario World | E
+Pikmin Bloom | E
+Monster Hunter Now | E
+Ingress | E
+Peridot | E
+Words of Wonders | E
+Word Cookies | E
+Lily's Garden | E
+June's Journey | E
+Matchington Mansion | E
+Project Makeover | E
+Merge Mansion | E
+EverMerge | E
+Love Nikki | E
+Shining Nikki | E
+Cookie Run: Kingdom | Cookie Run | E
+Cookie Run: OvenBreak | E
+Onmyoji | E
+Identity V | E
+State of Survival | E
+Call of Dragons | E
+Age of Origins | E
+Puzzles & Survival | E
+Top War | E
+Empires & Puzzles | E
+Summoners War | E
+Seven Knights | E
+Epic Seven | E
+AFK Arena | E
+AFK Journey | E
+Idle Heroes | E
+Goddess of Victory: Nikke | Nikke | E
+Blue Archive | E
+Girls' Frontline | E
+Punishing: Gray Raven | E
+Wuthering Waves | E
+Zenless Zone Zero | E
+Honkai Impact 3rd | E
+Tower of Fantasy | E
+Reverse: 1999 | E
+Granblue Fantasy | E
+Princess Connect! Re:Dive | Princess Connect | E
+BanG Dream! Girls Band Party | E
+Hatsune Miku: Colorful Stage! | Project Sekai | E
+Love Live! School Idol Festival | E
+Dragon Ball Legends | E
+One Piece Bounty Rush | E
+One Piece Treasure Cruise | E
+Bleach: Brave Souls | E
+Marvel Future Fight | E
+Marvel Puzzle Quest | E
+Mortal Kombat Mobile | E
+WWE SuperCard | E
+WWE Champions | E
+Madden NFL Mobile | E
+NBA 2K Mobile | E
+EA Sports FC Mobile | FIFA Mobile | E
+Top Eleven | E
+Head Ball 2 | E
+Soccer Stars | E
+Carrom Pool | E
+Ludo King | E
+UNO! | E
+Scrabble Go | E
+Microsoft Solitaire Collection | E
+Bingo Blitz | E
+Slotomania | E
+Zynga Poker | E
+Heads Up! | E
+HQ Trivia | E
+Rise Up | E
+Aquapark.io | E
+Snake.io | E
+Mr Bullet | E
+Fun Race 3D | E
+Run Race 3D | E
+Johnny Trigger | E
+Brain Out | E
+Brain Test | E
+Woodoku | E
+Water Sort Puzzle | E
+Ball Sort Puzzle | E
+Rolling Sky | E
+Dancing Line | E
+Magic Tiles 3 | E
+Tiles Hop | E
+Going Balls | E
+Ball Blast | E
+Snake | Snake II | E
+Space Impact | E
+Bounce | E
+Angry Birds Space | E
+Angry Birds Rio | E
+Angry Birds Star Wars | E
+Angry Birds Epic | E
+Angry Birds Evolution | E
+Angry Birds Friends | E
+Angry Birds Seasons | E
+Where's My Water? | E
+Cut the Rope 2 | E
+Tiny Tower | E
+Pocket Frogs | E
+Doodle God | E
+Bejeweled Blitz | E
+Words With Friends 2 | E
+Temple Run 2 | E
+Talking Tom Hero Dash | E
+My Talking Angela | Talking Angela | E
+My Talking Tom 2 | E
+Minion Rush | Despicable Me: Minion Rush | E
+Jetpack Joyride 2 | E
+Hill Climb Racing 2 | E
+Asphalt 8: Airborne | Asphalt 8 | E
+Need for Speed: No Limits | E
+CSR Racing 2 | E
+Traffic Rider | E
+Traffic Racer | E
+Extreme Car Driving Simulator | E
+Car Parking Multiplayer | E
+Plants vs. Zombies Heroes | E
+Kingdom Rush | E
+Bloons TD Battles | E
+Rebel Inc. | E
+Monument Valley 2 | E
+Florence | E
+The Room | E
+Reigns | E
+Lifeline | E
+Badland | E
+Oceanhorn | E
+Dead Trigger | E
+Into the Dead | E
+Shadowgun | E
+Modern Combat 5 | Modern Combat | E
+N.O.V.A. Legacy | N.O.V.A. | E
+Pixel Gun 3D | E
+Standoff 2 | E
+Critical Ops | E
+Hitman GO | E
+Lara Croft GO | E
+Hitman Sniper | E
+Sniper 3D | E
+Shadow Fight 3 | E
+Vector | E
+Gangstar Vegas | E
+Legends of Runeterra | E
+Yu-Gi-Oh! Duel Links | Duel Links | E
+Shadowverse | E
+Alto's Odyssey | E
+Mekorama | E
+Swing Copters | E
+Disney Crossy Road | E
+Smashy Road | E
+Pac-Man 256 | E
+1010! | E
+Blockudoku | E
+Royal Kingdom | E
+Gossip Harbor | E
+Travel Town | E
+Board Kings | E
+Dice Dreams | E
+Bingo Bash | E
+Solitaire Grand Harvest | E
+Harry Potter: Puzzles & Spells | E
+Harry Potter: Magic Awakened | E
+The Elder Scrolls: Blades | E
+Diablo Immortal | E
+Warcraft Rumble | E
+Apex Legends Mobile | E
+PUBG: New State | E
+Free Fire MAX | E
+Farlight 84 | E
+Sausage Man | E
+Rules of Survival | E
+Knives Out | E
+Seven Deadly Sins: Grand Cross | E
+Dragon Quest Walk | E
+Final Fantasy Brave Exvius | E
+Final Fantasy Record Keeper | E
+Pokémon Duel | E
+Clash Mini | E
+Brawlhalla | E
+Battlegrounds Mobile India | BGMI | E
+Eggy Party | E
+Sky Force | E
+Grow Castle | E
+Survivor.io | E
+Archero 2 | E
+Pokémon Rumble Rush | E
 
 ## game-0016 | hard | Name a battle royale video game
 Fortnite | C
@@ -1607,6 +3383,17 @@ Rumbleverse | L
 Darwin Project | L
 Ring of Elysium | L
 Islands of Nyne | M
+Free Fire MAX | E
+Battlegrounds Mobile India | BGMI | E
+Game for Peace | Peacekeeper Elite | E
+PUBG Lite | E
+PUBG Mobile Lite | E
+Battlerite Royale | E
+Zooba | E
+Counter-Strike: Global Offensive Danger Zone | Danger Zone | E
+Dying Light: Bad Blood | Bad Blood | E
+The Culling 2 | E
+Survivor Royale | E
 
 ## game-0017 | easy | Name a racing video game series
 Mario Kart | C
@@ -1683,6 +3470,35 @@ Excite Truck | L
 Sonic Racing | Sonic & Sega All-Stars Racing; Team Sonic Racing | L
 Real Racing | L
 Initial D Arcade Stage | Initial D | M
+Lotus | Lotus Turbo Challenge | E
+Rallisport Challenge | E
+Rally Championship | E
+Dakar | E
+SnowRunner | MudRunner; Spintires | E
+Star Wars Episode I: Racer | Star Wars Racer | E
+Extreme-G | E
+Rollcage | E
+Redout | E
+Fast Racing | Fast Racing Neo; Fast RMX | E
+Sonic Riders | E
+Top Gear Rally | E
+Riptide GP | E
+Super Monaco GP | E
+Ferrari Challenge | E
+Grand Prix | Geoff Crammond's Grand Prix | E
+IndyCar Racing | E
+Automobilista | E
+Death Rally | E
+Wreckfest | E
+Full Auto | E
+Test Drive Unlimited | E
+Gear.Club | E
+SBK | Superbike World Championship | E
+Trials | E
+Garfield Kart | E
+Nickelodeon Kart Racers | E
+KartRider | Crazyracing KartRider; KartRider: Drift | E
+Lego Racers | E
 
 ## game-0018 | easy | Name a sports video game series
 FIFA | EA Sports FC; EA FC | C
@@ -1760,6 +3576,56 @@ NFL Blitz | L
 Virtua Tennis | L
 EA Sports UFC | UFC | L
 Backyard Baseball | M
+FIFA Manager | E
+Rugby Challenge | E
+Don Bradman Cricket | E
+Ashes Cricket | E
+International Cricket Captain | E
+World Snooker Championship | E
+Virtual Pool | E
+PDC World Championship Darts | E
+Tennis World Tour | E
+Smash Court Tennis | E
+Links | E
+Leaderboard | E
+Jack Nicklaus Golf | E
+NFL Fever | E
+NFL GameDay | E
+NFL Quarterback Club | NFL QB Club | E
+Joe Montana Football | E
+Backyard Football | E
+Backyard Basketball | E
+Backyard Soccer | E
+NBA ShootOut | E
+NBA Inside Drive | E
+College Hoops | NCAA Basketball | E
+NCAA March Madness | E
+NHL 2K | E
+Blades of Steel | E
+High Heat Baseball | E
+All-Star Baseball | E
+World Series Baseball | E
+Hardball! | E
+Baseball Stars | E
+Bases Loaded | E
+Power Pros | Jikkyō Powerful Pro Yakyū | E
+MLB Slugfest | E
+Captain Tsubasa | E
+Inazuma Eleven | E
+Super Sidekicks | E
+Actua Soccer | E
+LMA Manager | E
+Premier Manager | E
+UFC Undisputed | E
+Legends of Wrestling | E
+OlliOlli | E
+Deca Sports | E
+Brunswick Pro Bowling | E
+Rapala Fishing | E
+Tour de France | E
+G1 Jockey | E
+Dead or Alive Xtreme | Dead or Alive Xtreme Beach Volleyball | E
+Victorious Boxers | Hajime no Ippo | E
 
 ## game-0019 | easy | Name a famous video game character
 Mario | C
@@ -1894,6 +3760,429 @@ Sackboy | L
 Bayonetta | L
 Aloy | L
 Sly Cooper | M
+Princess Daisy | Daisy | E
+Rosalina | E
+Bowser Jr. | E
+Dixie Kong | E
+Funky Kong | E
+Cranky Kong | E
+King K. Rool | K. Rool | E
+Wolf O'Donnell | Wolf | E
+Falco | Falco Lombardi | E
+Slippy Toad | Slippy | E
+Peppy Hare | Peppy | E
+Ridley | E
+Dark Samus | E
+Mother Brain | E
+Captain Toad | E
+Toadette | E
+Birdo | E
+Koopa Troopa | E
+Goomba | E
+Boo | E
+Shy Guy | E
+King Boo | E
+Kamek | E
+Petey Piranha | E
+Navi | E
+Midna | E
+Epona | E
+Impa | E
+Sheik | E
+Tingle | E
+Skull Kid | E
+Fi | E
+Lucario | E
+Greninja | E
+Eevee | E
+Snorlax | E
+Mew | E
+Meowth | E
+Gengar | E
+Ash Ketchum | Ash | E
+Red | E
+Professor Oak | E
+Lucas | E
+Palutena | E
+Ike | E
+Roy | E
+Lucina | E
+Byleth | E
+Corrin | E
+Robin | E
+Chrom | E
+Shulk | E
+Pyra | E
+Mythra | E
+K.K. Slider | E
+Wii Fit Trainer | E
+Mii | E
+R.O.B. | E
+Mr. Game & Watch | E
+Duck Hunt Dog | E
+Blinky | E
+Inky | E
+Pinky | E
+Clyde | E
+Dig Dug | Taizo Hori | E
+Bonk | E
+Master Higgins | E
+Alex Kidd | E
+Opa-Opa | E
+Ristar | E
+Ecco the Dolphin | Ecco | E
+Vectorman | E
+NiGHTS | E
+Ulala | E
+Beat | E
+Akira Yuki | E
+Kazuma Kiryu | Kiryu | E
+Ichiban Kasuga | E
+Goro Majima | Majima | E
+Ryo Hazuki | E
+AiAi | E
+Big Daddy | E
+Andrew Ryan | E
+Booker DeWitt | E
+Elizabeth | E
+Handsome Jack | E
+Arbiter | E
+Sergeant Johnson | E
+Dom Santiago | E
+Kait Diaz | E
+Kazooie | E
+Joanna Dark | E
+Rash | E
+Zitz | E
+Pimple | E
+Gex | E
+Croc | E
+Coco Bandicoot | E
+Aku Aku | E
+Neo Cortex | Dr. Neo Cortex | E
+Bentley | E
+Murray | E
+Freya | E
+Mimir | E
+Zeus | E
+Victor Sullivan | Sully | E
+Elena Fisher | E
+Chloe Frazer | E
+Abby | E
+Tess | E
+Jin Sakai | E
+Deacon St. John | E
+Cole MacGrath | E
+Delsin Rowe | E
+Kat | E
+Astro | E
+Sam Porter Bridges | Sam Bridges | E
+Kara | E
+Connor | E
+Markus | E
+Spider-Man | Peter Parker | E
+Miles Morales | E
+Vergil | E
+Nero | E
+Claire Redfield | E
+Ada Wong | E
+Nemesis | E
+Mr. X | E
+Lady Dimitrescu | E
+Ethan Winters | E
+Dr. Wily | E
+Proto Man | E
+Zero | E
+Roll | E
+Rush | E
+Sir Arthur | Arthur | E
+Strider Hiryu | Hiryu | E
+Miles Edgeworth | Edgeworth | E
+Maya Fey | E
+Viewtiful Joe | E
+Amaterasu | E
+Frank West | E
+Guile | E
+Blanka | E
+Zangief | E
+M. Bison | E
+Akuma | E
+Cammy | E
+Sakura | E
+Morrigan | E
+Felicia | E
+Raiden | E
+Revolver Ocelot | Ocelot | E
+Liquid Snake | E
+Psycho Mantis | E
+Otacon | E
+Gray Fox | E
+Meryl | E
+The Boss | E
+Quiet | E
+Dracula | E
+Richter Belmont | E
+James Sunderland | E
+Harry Mason | E
+Heather Mason | E
+Goemon | E
+Sparkster | E
+Barret | E
+Red XIII | E
+Cid | E
+Vincent Valentine | E
+Zack Fair | Zack | E
+Yuffie | E
+Rinoa | E
+Zidane | E
+Vivi | E
+Tidus | E
+Yuna | E
+Auron | E
+Lightning | E
+Clive Rosfield | E
+Terra Branford | E
+Kefka | E
+Cecil | E
+Kain | E
+Chocobo | E
+Moogle | E
+Cactuar | E
+Tonberry | E
+Riku | E
+Kairi | E
+Roxas | E
+Slime | E
+Yennefer | E
+Triss | E
+Dandelion | Jaskier | E
+Johnny Silverhand | E
+Corvo Attano | Corvo | E
+Emily Kaldwin | E
+Garrett | E
+Adam Jensen | E
+JC Denton | E
+Dovahkiin | Dragonborn | E
+Dogmeat | E
+Nick Valentine | E
+Garrus | E
+Liara | E
+Tali | E
+Wrex | E
+Mordin | E
+Legion | E
+Hawke | E
+Varric | E
+Minsc | E
+Astarion | E
+Shadowheart | E
+Karlach | E
+Lae'zel | E
+Gale | E
+Wyll | E
+Wheatley | E
+Companion Cube | E
+Heavy | Heavy Weapons Guy | E
+Pyro | E
+Scout | E
+Engineer | E
+Medic | E
+Demoman | E
+Sniper | E
+Spy | E
+Mercy | E
+Reinhardt | E
+Genji | E
+Widowmaker | E
+Reaper | E
+Hanzo | E
+Winston | E
+Junkrat | E
+Roadhog | E
+Lúcio | E
+Ana | E
+Mei | E
+Bastion | E
+Soldier: 76 | E
+Ahri | E
+Jinx | E
+Vi | E
+Teemo | E
+Yasuo | E
+Lux | E
+Ezreal | E
+Garen | E
+Thresh | E
+Zed | E
+Katarina | E
+Ashe | E
+Akali | E
+Caitlyn | E
+Ekko | E
+Jett | E
+Reyna | E
+Sova | E
+Omen | E
+Wraith | E
+Bloodhound | E
+Pathfinder | E
+Lifeline | E
+Octane | E
+Mirage | E
+Jonesy | E
+Peely | E
+Fishstick | E
+Midas | E
+Pudge | E
+Invoker | E
+Arthas | Lich King; Arthas Menethil | E
+Thrall | E
+Sylvanas | Sylvanas Windrunner | E
+Illidan | Illidan Stormrage | E
+Jaina | Jaina Proudmoore | E
+Anduin | E
+Deathwing | E
+Garrosh | E
+Leeroy Jenkins | E
+Sarah Kerrigan | Kerrigan | E
+Jim Raynor | Raynor | E
+Zeratul | E
+Diablo | E
+Tyrael | E
+Deckard Cain | E
+Lilith | E
+Mugman | E
+King Dice | E
+Papyrus | E
+Frisk | E
+Chara | E
+Flowey | E
+Toriel | E
+Undyne | E
+Asgore | E
+Alphys | E
+Mettaton | E
+Asriel | E
+Kris | E
+Susie | E
+Ralsei | E
+Spamton | E
+The Knight | Hollow Knight | E
+Hornet | E
+Zote | E
+Quirrel | E
+Grimm | E
+Zagreus | E
+Hades | E
+Melinoë | E
+Megaera | E
+Badeline | E
+Isaac | E
+Super Meat Boy | Meat Boy | E
+Ori | E
+Herobrine | E
+Enderman | E
+Ender Dragon | E
+Springtrap | E
+Foxy | E
+Bonnie | E
+Chica | E
+Golden Freddy | E
+Huggy Wuggy | E
+Kissy Missy | E
+Mommy Long Legs | E
+Bendy | E
+Baldi | E
+Granny | E
+Slender Man | E
+Globox | E
+Rabbids | E
+Connor Kenway | E
+Edward Kenway | E
+Bayek | E
+Alexios | E
+Eivor | E
+Basim | E
+Naoe | E
+Yasuke | E
+Arno Dorian | Arno | E
+Jacob Frye | E
+Evie Frye | E
+Desmond Miles | Desmond | E
+Aiden Pearce | E
+Jason Brody | E
+Vaas | Vaas Montenegro | E
+Pagan Min | E
+Joseph Seed | E
+Prince of Persia | E
+Alan Wake | E
+Jesse Faden | E
+Serious Sam | E
+Lo Wang | E
+Dutch van der Linde | Dutch | E
+Sadie Adler | E
+Micah Bell | E
+Big Smoke | E
+Ryder | E
+Lance Vance | E
+Claude | E
+Michael De Santa | E
+Franklin Clinton | E
+Lester Crest | E
+Jimmy Hopkins | E
+Cole Phelps | E
+Kitana | E
+Mileena | E
+Shao Kahn | E
+Goro | E
+Johnny Cage | E
+Sonya Blade | E
+Jax | E
+Kano | E
+Heihachi | E
+Jin Kazama | E
+Paul Phoenix | E
+King | E
+Nina Williams | E
+Yoshimitsu | E
+Eddy Gordo | E
+Hwoarang | E
+Terry Bogard | E
+Mai Shiranui | E
+Kyo Kusanagi | E
+Iori Yagami | E
+Sol Badguy | E
+Ky Kiske | E
+Mitsurugi | E
+Sophitia | E
+Nightmare | E
+Ivy | E
+Kasumi | E
+Ayane | E
+Morgana | E
+Yu Narukami | E
+Teddie | E
+Luke Triton | E
+Waddle Dee | E
+Bandana Waddle Dee | E
+Magolor | E
+Marx | E
+Captain Syrup | E
+Pikmin | E
+Ice Climbers | Popo; Nana | E
+Silver the Hedgehog | Silver | E
+Rouge the Bat | Rouge | E
+Big the Cat | E
+Cream the Rabbit | Cream | E
+Metal Sonic | E
+Blaze the Cat | Blaze | E
+PaRappa | E
+Lammy | E
+Klonoa | E
+Tomba | E
+Raz | Razputin | E
+Hat Kid | E
+Madotsuki | E
 
 ## game-0020 | medium | Name a human character from Pokémon
 Ash Ketchum | Ash | C
@@ -2072,6 +4361,148 @@ Clemont | L
 Lillie | L
 Professor Kukui | Kukui | L
 Delia Ketchum | Delia | M
+Leaf | E
+Nate | E
+Rosa | E
+Florian | E
+Juliana | E
+Rei | E
+Akari | E
+Chase | E
+Elaine | E
+Trace | E
+Professor Laventon | Laventon | E
+Samson Oak | E
+Professor Ivy | Ivy | E
+Kurt | E
+Chili | E
+Cress | E
+Roxie | E
+Marlon | E
+Ilima | E
+Mina | E
+Nanu | E
+Hapu | E
+Molayne | E
+Kahili | E
+Klara | E
+Avery | E
+Peony | E
+Mustard | E
+Sordward | E
+Shielbert | E
+Katy | E
+Brassius | E
+Kofu | E
+Larry | E
+Ryme | E
+Tulip | E
+Grusha | E
+Rika | E
+Poppy | E
+Hassel | E
+Giacomo | E
+Mela | E
+Atticus | E
+Ortega | E
+Eri | E
+Clavell | E
+Jacq | E
+Dendra | E
+Saguaro | E
+Raifort | E
+Tyme | E
+Miriam | E
+Briar | E
+Drayton | E
+Lacey | E
+Crispin | E
+Amarys | E
+Perrin | E
+Glacia | E
+Shauntal | E
+Marshal | E
+Malva | E
+Siebold | E
+Wikstrom | E
+Drasna | E
+Volo | E
+Cogita | E
+Adaman | E
+Irida | E
+Kamado | E
+Faba | E
+Tabitha | E
+Courtney | E
+Matt | E
+Shelly | E
+Mars | E
+Jupiter | E
+Saturn | E
+Charon | E
+Xerosic | E
+Aliana | E
+Bryony | E
+Celosia | E
+Mable | E
+Zinzolin | E
+Dot | E
+Murdock | E
+Trip | E
+Alain | E
+Sawyer | E
+Tierno | E
+Trevor | E
+Stephan | E
+Virgil | E
+Harley | E
+Drew | E
+Zoey | E
+Kenny | E
+Conway | E
+Nando | E
+Ursula | E
+Morrison | E
+Tyson | E
+Harrison | E
+Duplica | E
+Pokémon Hunter J | Hunter J | E
+Damian | E
+Casey | E
+Wes | E
+Michael | E
+Rui | E
+Ingo | E
+Emmet | E
+Cheryl | E
+Riley | E
+Buck | E
+Marley | E
+Mira | E
+Palmer | E
+Darach | E
+Argenta | E
+Thorton | E
+Dahlia | E
+Noland | E
+Greta | E
+Tucker | E
+Lucy | E
+Spenser | E
+Brandon | E
+Anabel | E
+Scott | E
+Zinnia | E
+Lisia | E
+AZ | E
+Mr. Stone | E
+Mr. Briney | E
+Eusine | E
+Mr. Pokémon | E
+Oleana | E
+Mohn | E
+Lear | E
+Professor Cerise | Cerise | E
 
 ## game-0021 | medium | Name a starter Pokémon
 notes: First partner Pokémon from the main-series games, base forms (plus Pikachu and Eevee from Yellow / Let's Go)
@@ -2202,6 +4633,81 @@ Dino Crisis | L
 Clock Tower | L
 Condemned | Condemned: Criminal Origins | L
 Siren | Forbidden Siren | M
+Resident Evil 2 | E
+Resident Evil 3: Nemesis | Resident Evil 3 | E
+Resident Evil 4 | E
+Resident Evil 5 | E
+Resident Evil 6 | E
+Resident Evil Zero | E
+Resident Evil – Code: Veronica | Code Veronica | E
+Resident Evil Revelations | E
+Resident Evil Requiem | E
+Silent Hill 3 | E
+Silent Hill 4: The Room | E
+Silent Hill f | E
+Silent Hill: Shattered Memories | E
+Silent Hill: Homecoming | E
+Silent Hill: Downpour | E
+Silent Hill: Origins | E
+Dead Space 2 | E
+Dead Space 3 | E
+Outlast 2 | E
+The Outlast Trials | E
+Alan Wake 2 | E
+The Evil Within 2 | E
+Little Nightmares II | E
+Little Nightmares III | E
+Five Nights at Freddy's: Sister Location | Sister Location | E
+Five Nights at Freddy's: Security Breach | Security Breach | E
+Five Nights at Freddy's: Help Wanted | E
+Dead Rising | E
+Left 4 Dead 2 | E
+Killing Floor | E
+State of Decay | E
+The Last of Us | E
+Dying Light 2 | E
+Dead Island 2 | E
+Back 4 Blood | E
+Doom 3 | E
+Clive Barker's Jericho | E
+Manhunt | E
+Kuon | E
+Deadly Premonition | E
+Lone Survivor | E
+The Suffering | E
+Cold Fear | E
+Echo Night | E
+Galerians | E
+Nocturne | E
+Realms of the Haunting | E
+Amnesia: A Machine for Pigs | E
+Daylight | E
+The Park | E
+Kholat | E
+MADiSON | E
+Martha Is Dead | E
+Little Hope | E
+House of Ashes | E
+The Devil in Me | E
+Killer Klowns from Outer Space: The Game | E
+Identity V | E
+R.E.P.O. | E
+Bendy and the Dark Revival | E
+Doors | E
+Piggy | E
+World of Horror | E
+Faith: The Unholy Trinity | Faith | E
+Crow Country | E
+Tormented Souls | E
+Sally Face | E
+Omori | E
+Mad Father | E
+Paranormasight | E
+Slender: The Arrival | E
+The Coffin of Andy and Leyley | E
+Darq | E
+Afraid of Monsters | E
+Lost in Vivo | E
 
 ## game-0023 | easy | Name a video game series published by Nintendo
 The Legend of Zelda | Zelda | C
@@ -2271,6 +4777,38 @@ Advance Wars | L
 Golden Sun | L
 Ice Climber | Ice Climbers | L
 Excitebike | M
+Pokémon Ranger | E
+Pokémon Snap | E
+Pokémon Stadium | E
+Pokémon Trading Card Game | E
+Pokémon Rumble | E
+Pokémon Pinball | E
+Pokkén Tournament | Pokkén | E
+Pokémon Colosseum | E
+Ring Fit Adventure | E
+Wii Party | E
+Nintendo Labo | Labo | E
+1-2-Switch | E
+Arms | E
+Starfy | The Legendary Starfy; Densetsu no Stafy | E
+Donkey Konga | E
+Donkey Kong Land | E
+Mario Paint | E
+Mario Artist | E
+Elite Beat Agents | Osu! Tatakae! Ouendan | E
+Another Code | Trace Memory | E
+Hotel Dusk | E
+Excite Truck | E
+Miitopia | E
+Game & Watch Gallery | E
+Daigasso! Band Brothers | Jam with the Band | E
+Steel Diver | E
+Pushmo | Pullblox | E
+BoxBoy! | E
+Dillon's Rolling Western | E
+Kuru Kuru Kururin | Kururin | E
+Mario Baseball | Mario Superstar Baseball | E
+Nintendo Switch Sports | E
 
 ## game-0024 | easy | Name a block in Minecraft
 Dirt | C
@@ -2452,6 +4990,257 @@ Note Block | L
 Sea Lantern | L
 Observer | L
 Sculk Sensor | M
+Spruce Log | E
+Birch Log | E
+Jungle Log | E
+Acacia Log | E
+Dark Oak Log | E
+Mangrove Log | E
+Cherry Log | E
+Pale Oak Log | E
+Crimson Stem | E
+Warped Stem | E
+Stripped Log | Stripped Oak Log | E
+Spruce Planks | E
+Birch Planks | E
+Jungle Planks | E
+Acacia Planks | E
+Dark Oak Planks | E
+Mangrove Planks | E
+Cherry Planks | E
+Pale Oak Planks | E
+Crimson Planks | E
+Warped Planks | E
+Bamboo Block | E
+Bamboo Planks | E
+Bamboo Mosaic | E
+Cobbled Deepslate | E
+Polished Granite | E
+Polished Diorite | E
+Polished Andesite | E
+Polished Deepslate | E
+Deepslate Bricks | E
+Deepslate Tiles | E
+Chiseled Deepslate | E
+Mossy Stone Bricks | E
+Cracked Stone Bricks | E
+Chiseled Stone Bricks | E
+Smooth Sandstone | E
+Chiseled Sandstone | E
+Cut Sandstone | E
+Red Nether Bricks | E
+Cracked Nether Bricks | E
+Chiseled Nether Bricks | E
+Polished Blackstone | E
+Polished Blackstone Bricks | E
+Gilded Blackstone | E
+Chiseled Polished Blackstone | E
+Polished Basalt | E
+Smooth Basalt | E
+End Stone Bricks | E
+Purpur Pillar | E
+Prismarine Bricks | E
+Dark Prismarine | E
+Quartz Pillar | E
+Chiseled Quartz Block | E
+Quartz Bricks | E
+Smooth Quartz Block | Smooth Quartz | E
+Mud Bricks | E
+Packed Mud | E
+Tuff Bricks | E
+Polished Tuff | E
+Chiseled Tuff | E
+Resin Bricks | E
+Chiseled Resin Bricks | E
+Dripstone Block | E
+Budding Amethyst | E
+Amethyst Cluster | E
+Block of Raw Iron | Raw Iron Block | E
+Block of Raw Gold | Raw Gold Block | E
+Block of Raw Copper | Raw Copper Block | E
+Exposed Copper | E
+Weathered Copper | E
+Oxidized Copper | E
+Cut Copper | E
+Chiseled Copper | E
+Copper Grate | E
+Copper Door | E
+Copper Trapdoor | E
+Lightning Rod | E
+Waxed Copper | E
+Copper Chest | E
+Copper Lantern | E
+Copper Torch | E
+Copper Bars | E
+Shelf | E
+Deepslate Iron Ore | E
+Deepslate Gold Ore | E
+Deepslate Coal Ore | E
+Deepslate Copper Ore | E
+Deepslate Redstone Ore | E
+Deepslate Lapis Lazuli Ore | Deepslate Lapis Ore | E
+Deepslate Emerald Ore | E
+Deepslate Diamond Ore | E
+Nether Wart Block | E
+Warped Wart Block | E
+Crimson Nylium | E
+Warped Nylium | E
+Crimson Fungus | E
+Warped Fungus | E
+Crimson Roots | E
+Warped Roots | E
+Weeping Vines | E
+Twisting Vines | E
+Nether Sprouts | E
+Nether Wart | E
+Soul Torch | E
+Soul Lantern | E
+Soul Campfire | E
+Soul Fire | E
+Fire | E
+Chain | E
+Chorus Flower | E
+End Gateway | E
+End Portal | E
+Short Grass | E
+Tall Grass | E
+Fern | E
+Large Fern | E
+Dead Bush | E
+Dandelion | E
+Poppy | E
+Blue Orchid | E
+Allium | E
+Azure Bluet | E
+Red Tulip | E
+Orange Tulip | E
+White Tulip | E
+Pink Tulip | E
+Oxeye Daisy | E
+Cornflower | E
+Lily of the Valley | E
+Wither Rose | E
+Sunflower | E
+Lilac | E
+Rose Bush | E
+Peony | E
+Torchflower | E
+Pitcher Plant | E
+Pink Petals | E
+Spore Blossom | E
+Azalea | E
+Flowering Azalea | E
+Azalea Leaves | E
+Moss Carpet | E
+Big Dripleaf | E
+Small Dripleaf | E
+Glow Lichen | E
+Hanging Roots | E
+Rooted Dirt | E
+Coarse Dirt | E
+Mangrove Roots | E
+Muddy Mangrove Roots | E
+Mangrove Propagule | E
+Sweet Berry Bush | E
+Cave Vines | Glow Berries | E
+Seagrass | E
+Sea Pickle | E
+Tube Coral | E
+Brain Coral | E
+Bubble Coral | E
+Fire Coral | E
+Horn Coral | E
+Dead Coral Block | E
+Brown Mushroom | E
+Red Mushroom | E
+Mushroom Stem | E
+Brown Mushroom Block | E
+Red Mushroom Block | E
+Wheat | Wheat Crops | E
+Carrots | E
+Potatoes | E
+Beetroots | E
+Pumpkin Stem | E
+Melon Stem | E
+Cocoa | Cocoa Pod | E
+Pale Moss Block | E
+Pale Hanging Moss | E
+Eyeblossom | E
+Firefly Bush | E
+Leaf Litter | E
+Wildflowers | E
+Short Dry Grass | E
+Tall Dry Grass | E
+Cactus Flower | E
+Dried Ghast | E
+Cartography Table | E
+Fletching Table | E
+Chiseled Bookshelf | E
+Decorated Pot | E
+Suspicious Gravel | E
+Heavy Core | E
+Sculk Vein | E
+Calibrated Sculk Sensor | E
+Reinforced Deepslate | E
+Infested Stone | Monster Egg | E
+Structure Block | E
+Jigsaw Block | E
+Structure Void | E
+Light Block | E
+Chain Command Block | E
+Repeating Command Block | E
+Redstone Dust | Redstone Wire | E
+Tripwire Hook | E
+Tripwire | E
+Detector Rail | E
+Powered Rail | E
+Activator Rail | E
+Weighted Pressure Plate | E
+Trapped Chest | E
+Iron Door | E
+Iron Trapdoor | E
+Fence Gate | E
+Banner | E
+Mob Head | Head | E
+Skeleton Skull | E
+Wither Skeleton Skull | E
+Zombie Head | E
+Creeper Head | E
+Piglin Head | E
+Player Head | E
+Dragon Head | E
+Hanging Sign | E
+Frogspawn | E
+Turtle Egg | E
+Sniffer Egg | E
+Frosted Ice | E
+Water | E
+Lava | E
+Tinted Glass | E
+Stained Glass Pane | E
+Concrete Powder | E
+Kelp Plant | E
+Honeycomb Block | E
+Bubble Column | E
+Snow Layer | E
+Chiseled Red Sandstone | E
+Cut Red Sandstone | E
+Smooth Red Sandstone | E
+Cracked Deepslate Bricks | E
+Cracked Deepslate Tiles | E
+Cracked Polished Blackstone Bricks | E
+Pale Oak Leaves | E
+Cherry Leaves | E
+Mangrove Leaves | E
+Spruce Leaves | E
+Birch Leaves | E
+Jungle Leaves | E
+Acacia Leaves | E
+Dark Oak Leaves | E
+Oak Sapling | E
+Stairs | Oak Stairs; Stone Stairs | E
+Slab | Oak Slab; Stone Slab | E
+Wall | Cobblestone Wall | E
 
 ## game-0025 | medium | Name an item in Mario Kart
 Banana | Banana Peel | C
@@ -2493,6 +5282,13 @@ Lucky 7 | L
 Crazy Eight | L
 Bowser's Shell | Bowser Shell | M
 Chain Chomp | M
+Super Bell | E
+Banana Barrels | E
+Coin Box | E
+Bob-omb Cannon | E
+Dash Ring | E
+Bubble | E
+Item Box | E
 
 ## game-0026 | medium | Name an Overwatch hero
 Tracer | C
@@ -2539,6 +5335,12 @@ Wrecking Ball | Hammond | L
 Lifeweaver | L
 Ramattra | L
 Mauga | M
+Vendetta | E
+Domina | E
+Emre | E
+Mizuki | E
+Anran | E
+Jetpack Cat | E
 
 ## game-0027 | medium | Name an original Fortnite outfit (skin)
 notes: Epic's own Fortnite characters, not collaboration skins
@@ -2644,6 +5446,71 @@ Leviathan | L
 Carbide | L
 Toona Fish | L
 Calamity | M
+Aerial Assault Trooper | E
+Bunny Brawler | E
+Mission Specialist | E
+Moonwalker | E
+Squad Leader | E
+Whiplash | E
+Arctic Assassin | E
+Absolute Zero | E
+Frozen Raven | E
+Trog | E
+Onesie | E
+Master Key | E
+Spooky Team Leader | E
+Fireworks Team Leader | E
+Bushranger | E
+Huntmaster Saber | E
+Stratus | E
+Psion | E
+Bigfoot | E
+Peekaboo | E
+Vertex | E
+Diecast | E
+X-Lord | E
+Sledgehammer | E
+The Prisoner | E
+Ocean | E
+Fade | E
+Eternal Knight | E
+Raz | E
+The Brat | E
+Doggo | E
+Zyg and Choppy | E
+Gunnar | E
+Haven | E
+Prowler | E
+Selene | E
+Highwire | E
+Hope | E
+Sun Strider | E
+Guild | E
+Dynamo | E
+Polar Peely | E
+Agent Peely | E
+Sergeant Jonesy | E
+Jonesy the First | E
+Brite Gunner | E
+Ruckus | E
+Rook | E
+Snorkel Ops | E
+Burnout | E
+Overtaker | E
+Rust Bucket | E
+Magnus | E
+Nitelite | E
+Abstrakt | E
+Bandolier | E
+Royale Bomber | E
+Glow | E
+Wonder | E
+Eon | E
+Neo Versa | E
+Sgt. Winter | E
+Rogue Agent | E
+Battle Hound | E
+Tower Recon Specialist | E
 
 ## game-0028 | medium | Name a Legendary or Mythical Pokémon
 Mewtwo | C
@@ -2892,6 +5759,317 @@ Wisp | L
 Saharah | L
 Katrina | L
 Digby | M
+Agnes | E
+Al | E
+Alfonso | E
+Alice | E
+Alli | E
+Amelia | E
+Anabelle | E
+Anchovy | E
+Angus | E
+Anicotti | E
+Annalisa | E
+Annalise | E
+Antonio | E
+Apple | E
+Astrid | E
+Avery | E
+Axel | E
+Baabara | E
+Bangle | E
+Barold | E
+Bea | E
+Beardo | E
+Becky | E
+Bella | E
+Benedict | E
+Benjamin | E
+Bertha | E
+Bettina | E
+Bianca | E
+Biff | E
+Bill | E
+Billy | E
+Blaire | E
+Blanche | E
+Bonbon | E
+Boomer | E
+Boone | E
+Boots | E
+Boris | E
+Boyd | E
+Bree | E
+Broccolo | E
+Broffina | E
+Bruce | E
+Bubbles | E
+Buck | E
+Bud | E
+Butch | E
+Buzz | E
+Cally | E
+Camofrog | E
+Canberra | E
+Candi | E
+Carmen | E
+Caroline | E
+Carrie | E
+Cashmere | E
+Celia | E
+Cesar | E
+Chabwick | E
+Champ | E
+Charlise | E
+Chelsea | E
+Cheri | E
+Chester | E
+Chops | E
+Chow | E
+Claude | E
+Claudia | E
+Cleo | E
+Clyde | E
+Coach | E
+Cobb | E
+Cousteau | E
+Croque | E
+Cube | E
+Curlos | E
+Curly | E
+Curt | E
+Cyrano | E
+Daisy | E
+Deena | E
+Deirdre | E
+Del | E
+Deli | E
+Derwin | E
+Diva | E
+Dizzy | E
+Dobie | E
+Doc | E
+Dora | E
+Dotty | E
+Drake | E
+Drift | E
+Ed | E
+Egbert | E
+Elise | E
+Ellie | E
+Elmer | E
+Eloise | E
+Elvis | E
+Eugene | E
+Eunice | E
+Faith | E
+Felicity | E
+Filbert | E
+Flip | E
+Flo | E
+Flurry | E
+Frank | E
+Freckles | E
+Frett | E
+Frita | E
+Gabi | E
+Gala | E
+Gaston | E
+Gayle | E
+Gigi | E
+Gloria | E
+Gonzo | E
+Goose | E
+Graham | E
+Greta | E
+Grizzly | E
+Groucho | E
+Gruff | E
+Gwen | E
+Hamphrey | E
+Harry | E
+Hazel | E
+Henry | E
+Hippeux | E
+Hopkins | E
+Hopper | E
+Huck | E
+Iggly | E
+Ike | E
+Jacob | E
+Jacques | E
+Jambette | E
+Jay | E
+Jeremiah | E
+Jitters | E
+Joey | E
+Julia | E
+June | E
+Katt | E
+Keaton | E
+Kevin | E
+Kitt | E
+Kitty | E
+Klaus | E
+Knox | E
+Kody | E
+Leonardo | E
+Leopold | E
+Limberg | E
+Lionel | E
+Lobo | E
+Lopez | E
+Louie | E
+Lucha | E
+Lucy | E
+Lyman | E
+Mac | E
+Maddie | E
+Maelle | E
+Maggie | E
+Mallary | E
+Marcel | E
+Marcie | E
+Margie | E
+Marlo | E
+Marty | E
+Megan | E
+Melba | E
+Mint | E
+Mitzi | E
+Moe | E
+Monique | E
+Monty | E
+Moose | E
+Murphy | E
+Nate | E
+Nibbles | E
+Norma | E
+O'Hare | E
+Olaf | E
+Olive | E
+Olivia | E
+Opal | E
+Pancetti | E
+Paolo | E
+Papi | E
+Pate | E
+Patty | E
+Paula | E
+Peaches | E
+Peanut | E
+Pecan | E
+Peck | E
+Peewee | E
+Peggy | E
+Penelope | E
+Petri | E
+Phil | E
+Phoebe | E
+Pierce | E
+Piper | E
+Pippy | E
+Plucky | E
+Pompom | E
+Poncho | E
+Portia | E
+Prince | E
+Puck | E
+Puddles | E
+Pudge | E
+Purrl | E
+Queenie | E
+Quillson | E
+Quinn | E
+Raddle | E
+Rasher | E
+Reneigh | E
+Rex | E
+Rhonda | E
+Ribbot | E
+Ricky | E
+Rilla | E
+Rio | E
+Rizzo | E
+Robin | E
+Rocco | E
+Rocket | E
+Rod | E
+Rolf | E
+Rooney | E
+Rory | E
+Roscoe | E
+Roswell | E
+Rowan | E
+Sally | E
+Samson | E
+Savannah | E
+Scoot | E
+Shari | E
+Sheldon | E
+Shep | E
+Simon | E
+Skye | E
+Sly | E
+Snake | E
+Soleil | E
+Sparro | E
+Spike | E
+Spork | E
+Sprinkle | E
+Sprocket | E
+Stella | E
+Sterling | E
+Stinky | E
+Sydney | E
+Sylvana | E
+Sylvia | E
+T-Bone | E
+Tabby | E
+Tank | E
+Tasha | E
+Teddy | E
+Tex | E
+Tia | E
+Tiansheng | E
+Tiffany | E
+Timbra | E
+Tipper | E
+Toby | E
+Truffles | E
+Tucker | E
+Twiggy | E
+Tybalt | E
+Ursala | E
+Velma | E
+Victoria | E
+Violet | E
+Vivian | E
+Vladimir | E
+Wade | E
+Walker | E
+Walt | E
+Wart Jr. | E
+Weber | E
+Wendy | E
+Willow | E
+Winnie | E
+Yuka | E
+Zell | E
+Zoe | E
+Ace | E
+Chai | E
+Azalea | E
+Etoile | E
+Cephalobot | E
+Katie | E
+Kaitlin | E
+Phineas | E
+Blanca | E
+Farley | E
+Harriet | E
+Gullivarrr | E
+Snowboy | E
 
 ## game-0030 | hard | Name a video game made by Valve
 Half-Life | C
@@ -2930,6 +6108,9 @@ Ricochet | L
 Deathmatch Classic | L
 Day of Defeat: Source | L
 Half-Life: Source | M
+The Orange Box | E
+Counter-Strike: Condition Zero Deleted Scenes | Deleted Scenes | E
+Half-Life: Uplink | E
 
 ## game-0031 | easy | Name a game released on the Nintendo Switch
 Animal Crossing: New Horizons | Animal Crossing; New Horizons | C
@@ -3062,6 +6243,149 @@ ARMS | L
 Bayonetta 3 | L
 Clubhouse Games: 51 Worldwide Classics | Clubhouse Games | L
 Labo | Nintendo Labo | M
+Hades II | E
+Super Mario Galaxy + Super Mario Galaxy 2 | E
+New Super Mario Bros. U Deluxe | E
+Yoshi's Crafted World | E
+Bayonetta Origins: Cereza and the Lost Demon | E
+Bayonetta | E
+Detective Pikachu Returns | E
+Pokémon Café ReMix | E
+Fire Emblem Warriors | E
+Super Kirby Clash | E
+Brain Training for Nintendo Switch | Dr Kawashima's Brain Training | E
+Octopath Traveler II | E
+Live A Live | E
+Dragon Quest Builders 2 | E
+Dragon Quest III HD-2D Remake | E
+Dragon Quest I & II HD-2D Remake | E
+Final Fantasy VII | E
+Final Fantasy X/X-2 HD Remaster | E
+Final Fantasy Pixel Remaster | E
+Final Fantasy Tactics: The Ivalice Chronicles | E
+Monster Hunter Stories 2: Wings of Ruin | Monster Hunter Stories 2 | E
+Mega Man Legacy Collection | E
+Resident Evil 4 | E
+Phoenix Wright: Ace Attorney Trilogy | Ace Attorney Trilogy | E
+Apollo Justice: Ace Attorney Trilogy | E
+Ace Attorney Investigations Collection | E
+Ultra Street Fighter II | E
+Street Fighter 30th Anniversary Collection | E
+Okami HD | Okami | E
+Sonic Forces | E
+Sonic Colors: Ultimate | E
+Sonic Superstars | E
+Sonic X Shadow Generations | E
+Sonic Origins | E
+Team Sonic Racing | E
+Mario & Sonic at the Olympic Games Tokyo 2020 | E
+Persona 4 Golden | E
+Persona 3 Portable | E
+Shin Megami Tensei V | E
+Shin Megami Tensei III: Nocturne HD Remaster | E
+Puyo Puyo Tetris | E
+Puyo Puyo Tetris 2 | E
+Tetris Effect: Connected | E
+Super Mario Bros. 35 | E
+Pac-Man 99 | E
+F-Zero 99 | E
+Deltarune | E
+Overcooked | E
+Overcooked! All You Can Eat | E
+Unravel Two | E
+Minecraft Dungeons | E
+Minecraft Legends | E
+Spiritfarer | E
+A Short Hike | E
+Katana Zero | E
+Into the Breach | E
+Return of the Obra Dinn | E
+Gris | E
+Inside | E
+Limbo | E
+Night in the Woods | E
+Oxenfree | E
+What Remains of Edith Finch | E
+Firewatch | E
+Kentucky Route Zero | E
+Tunic | E
+Sea of Stars | E
+Chained Echoes | E
+Unpacking | E
+Moonlighter | E
+Enter the Gungeon | E
+Hotline Miami Collection | E
+Axiom Verge | E
+Vampire Survivors | E
+Balatro | E
+Dave the Diver | E
+Pizza Tower | E
+Animal Well | E
+Blasphemous | E
+Death's Door | E
+Inscryption | E
+Loop Hero | E
+Darkest Dungeon | E
+Disco Elysium | E
+Outer Wilds | E
+Subnautica | E
+Subnautica: Below Zero | E
+No Man's Sky | E
+Diablo II: Resurrected | E
+Apex Legends | E
+Doom 64 | E
+Wolfenstein II: The New Colossus | E
+Fallout Shelter | E
+BioShock: The Collection | E
+XCOM 2 Collection | E
+Sid Meier's Civilization VI | Civilization VI | E
+Mortal Kombat 1 | E
+Dragon Ball FighterZ | E
+Dragon Ball Xenoverse 2 | E
+Tony Hawk's Pro Skater 1 + 2 | E
+Rayman Legends: Definitive Edition | Rayman Legends | E
+Just Dance | E
+Immortals Fenyx Rising | E
+Assassin's Creed: The Ezio Collection | E
+Prince of Persia: The Lost Crown | E
+Starlink: Battle for Atlas | E
+Child of Light | E
+Valiant Hearts | E
+Wargroove | E
+Hellblade: Senua's Sacrifice | E
+Bastion | E
+Transistor | E
+Miitopia | E
+Daemon X Machina | E
+Story of Seasons: Pioneers of Olive Town | E
+Rune Factory 4 Special | E
+Rune Factory 5 | E
+Fae Farm | E
+Disney Dreamlight Valley | E
+Ooblets | E
+Plants vs. Zombies: Battle for Neighborville | E
+The Outer Worlds | E
+Alien: Isolation | E
+No More Heroes 3 | E
+Travis Strikes Again: No More Heroes | E
+Super Bomberman R | E
+Super Bomberman R 2 | E
+Fitness Boxing | E
+Super Monkey Ball Banana Mania | E
+Shantae and the Seven Sirens | E
+Yooka-Laylee | E
+Kingdom Two Crowns | E
+SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated | E
+Crash Bandicoot 4: It's About Time | E
+Little Nightmares | E
+Little Nightmares II | E
+Borderlands Legendary Collection | E
+Grand Theft Auto: The Trilogy – The Definitive Edition | E
+Red Dead Redemption | E
+L.A. Noire | E
+Final Fantasy XII: The Zodiac Age | E
+Ni no Kuni: Wrath of the White Witch | E
+Tales of Vesperia: Definitive Edition | E
 
 ## game-0032 | hard | Name a video game series made or published by Sega
 Sonic the Hedgehog | Sonic | C
@@ -3139,6 +6463,21 @@ Space Channel 5 | L
 Alex Kidd | L
 Samba de Amigo | M
 ChuChu Rocket! | M
+Warhammer 40,000: Dawn of War | Dawn of War | E
+Aliens vs. Predator | E
+Aliens: Colonial Marines | E
+MadWorld | E
+Thunder Blade | E
+Galaxy Force | E
+Sonic & Sega All-Stars Racing | Sega All-Stars Racing | E
+Project Sekai | Hatsune Miku: Colorful Stage! | E
+Kid Chameleon | E
+Dynamite Deka | Die Hard Arcade; Dynamite Cop | E
+Seaman | E
+The Typing of the Dead | E
+7th Dragon | E
+Devil Survivor | E
+Soul Hackers | E
 
 ## game-0033 | medium | Name a Tekken character
 Heihachi Mishima | Heihachi | C
@@ -3218,6 +6557,13 @@ Leroy Smith | Leroy | L
 Dragunov | Sergei Dragunov | L
 Alisa Bosconovitch | Alisa | L
 Azucena | M
+Miary Zo | E
+Dr. Bosconovitch | Doctor B; Dr. B | E
+Forest Law | E
+Gon | E
+Jaycee | E
+Sebastian | E
+NANCY-MI847J | Nancy | E
 
 ## game-0034 | medium | Name an animatronic from Five Nights at Freddy's
 Freddy Fazbear | Freddy | C
@@ -3301,6 +6647,21 @@ Plushtrap | L
 Lefty | L
 Molten Freddy | L
 Scrap Baby | M
+Glitchtrap | E
+Candy Cadet | E
+Freddles | E
+Glamrock Endo | E
+S.T.A.F.F. Bot | E
+Eclipse | E
+The Blob | E
+Mr. Can-Do | E
+No. 1 Crate | E
+Pan Stan | E
+Mr. Hugs | E
+Bucket Bob | E
+Old Man Consequences | E
+Freddy Frostbear | E
+Nightmare Mangle | E
 
 ## game-0035 | easy | Name a video game with "Mario" in its title
 Super Mario Bros. | Super Mario Brothers | C
@@ -3407,6 +6768,51 @@ Mario Artist | E
 Mario Bros. | L
 Mario Paint | L
 Mario's Picross | M
+Super Mario Land 3: Wario Land | Wario Land: Super Mario Land 3 | E
+Mario Kart Arcade GP 2 | E
+Mario Kart Arcade GP DX | E
+Mario & Sonic at the Olympic Winter Games | E
+Mario & Sonic at the London 2012 Olympic Games | E
+Mario & Sonic at the Rio 2016 Olympic Games | E
+Mario & Sonic at the Sochi 2014 Olympic Winter Games | E
+Mario & Sonic at the Olympic Games Tokyo 2020 | E
+Mario Tennis Fever | E
+Super Mario Galaxy + Super Mario Galaxy 2 | E
+Mario vs. Donkey Kong 2: March of the Minis | E
+Mario vs. Donkey Kong: Minis March Again! | E
+Mario and Donkey Kong: Minis on the Move | E
+Mario vs. Donkey Kong: Mini-Land Mayhem! | E
+Mario vs. Donkey Kong: Tipping Stars | E
+Mario & Luigi: Superstar Saga + Bowser's Minions | E
+Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey | E
+Mario Golf: Advance Tour | E
+Mario Tennis: Power Tour | E
+Mario Party-e | E
+Mario's Early Years! Fun with Letters | E
+Mario's Early Years! Fun with Numbers | E
+Mario's Early Years! Preschool Fun | E
+Mario's Game Gallery | E
+Mario's Cement Factory | E
+Mario's Bombs Away | E
+Mario the Juggler | E
+Super Mario Bros. Special | E
+Mario's Super Picross | E
+Super Mario Advance 2 | E
+Super Mario Advance 3 | E
+Super Mario Advance 4 | E
+Mario & Wario | E
+Puzzle & Dragons: Super Mario Bros. Edition | E
+Mario Teaches Typing 2 | E
+New Super Mario Bros. Wii | E
+New Super Mario Bros. 2 | E
+New Super Mario Bros. U | E
+New Super Mario Bros. U Deluxe | E
+Super Mario All-Stars | E
+Dr. Mario Online Rx | E
+Dr. Mario Express | E
+Super Mario Maker for Nintendo 3DS | E
+Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park | E
+Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV | E
 
 ## game-0036 | medium | Name a Resident Evil character
 Leon S. Kennedy | Leon; Leon Kennedy | C
@@ -3492,6 +6898,38 @@ Luis Sera | Luis | L
 Billy Coen | Billy | L
 Jack Krauser | Krauser | L
 Ramon Salazar | Salazar | M
+Grace Ashcroft | E
+Alyssa Ashcroft | E
+Kevin Ryman | E
+Mark Wilkins | E
+David King | E
+George Hamilton | E
+Cindy Lennox | E
+Yoko Suzuki | E
+Jim Chapman | E
+Ark Thompson | E
+Bruce McGivern | E
+Fong Ling | E
+Tofu | E
+Verdugo | E
+El Gigante | E
+Dr. Salvador | E
+Edward Ashford | E
+Alexander Ashford | E
+Rodrigo Juan Raval | E
+Nosferatu | E
+Carla Radames | E
+Ustanak | E
+Deborah Harper | E
+Pedro Fernandez | E
+Gina Foley | E
+Morgan Lansdale | E
+Rachael Foley | E
+Clancy Jarvis | E
+Angie | E
+Edward Dewey | E
+Kevin Dooley | E
+Dario Rosso | E
 
 ## game-0037 | medium | Name a video game series published by EA
 FIFA | EA Sports FC; EA FC | C
@@ -3571,6 +7009,16 @@ Crysis | L
 Fight Night | L
 Unravel | L
 Anthem | M
+Magic Carpet | E
+Mutant League | E
+NCAA March Madness | NCAA Basketball | E
+Chuzzle | E
+Bookworm | E
+Feeding Frenzy | E
+American McGee's Alice | Alice: Madness Returns | E
+Boom Blox | E
+Powermonger | E
+Jungle Strike | E
 
 ## game-0038 | easy | Name an item from the Pokémon games
 Poké Ball | C
@@ -3749,6 +7197,358 @@ PP Up | L
 Choice Scarf | L
 Focus Sash | L
 Silph Scope | M
+Oval Stone | E
+Linking Cord | E
+Black Augurite | E
+Peat Block | E
+Auspicious Armor | E
+Malicious Armor | E
+Galarica Cuff | E
+Galarica Wreath | E
+Sweet Apple | E
+Tart Apple | E
+Syrupy Apple | E
+Cracked Pot | E
+Chipped Pot | E
+Unremarkable Teacup | E
+Masterpiece Teacup | E
+Metal Alloy | E
+Leader's Crest | E
+Gimmighoul Coin | E
+Scroll of Darkness | E
+Scroll of Waters | E
+Strawberry Sweet | E
+Whipped Dream | E
+Sachet | E
+Soft Sand | E
+Charcoal | E
+Mystic Water | E
+Miracle Seed | E
+Magnet | E
+Never-Melt Ice | E
+Black Belt | E
+Poison Barb | E
+Sharp Beak | E
+Twisted Spoon | E
+Silver Powder | E
+Hard Stone | E
+Spell Tag | E
+Black Glasses | E
+Silk Scarf | E
+Fairy Feather | E
+Dragon Fang | E
+Metal Powder | E
+Quick Powder | E
+Thick Club | E
+Lucky Punch | E
+Leek | Stick | E
+Muscle Band | E
+Wise Glasses | E
+Wide Lens | E
+Zoom Lens | E
+Bright Powder | E
+Lax Incense | E
+Sea Incense | E
+Rock Incense | E
+Odd Incense | E
+Full Incense | E
+Luck Incense | E
+Pure Incense | E
+Rose Incense | E
+Wave Incense | E
+Big Root | E
+Binding Band | E
+Grip Claw | E
+Shed Shell | E
+Sticky Barb | E
+Lagging Tail | E
+Ring Target | E
+Float Stone | E
+Destiny Knot | E
+Absorb Bulb | E
+Cell Battery | E
+Luminous Moss | E
+Snowball | E
+Adrenaline Orb | E
+Terrain Extender | E
+Protective Pads | E
+Throat Spray | E
+Eject Pack | E
+Room Service | E
+Blunder Policy | E
+Utility Umbrella | E
+Booster Energy | E
+Clear Amulet | E
+Covert Cloak | E
+Loaded Dice | E
+Mirror Herb | E
+Punching Glove | E
+Ability Shield | E
+Safety Goggles | E
+Damp Rock | E
+Heat Rock | E
+Smooth Rock | E
+Icy Rock | E
+Electric Seed | E
+Grassy Seed | E
+Misty Seed | E
+Psychic Seed | E
+Focus Band | E
+Macho Brace | E
+Power Weight | E
+Power Bracer | E
+Power Belt | E
+Power Lens | E
+Power Band | E
+Power Anklet | E
+Berry Juice | E
+Cleanse Tag | E
+Griseous Orb | E
+Adamant Orb | E
+Lustrous Orb | E
+Adamant Crystal | E
+Lustrous Globe | E
+Griseous Core | E
+Red Orb | E
+Blue Orb | E
+Jade Orb | E
+Soul Dew | E
+DNA Splicers | E
+Reveal Glass | E
+Prison Bottle | E
+N-Solarizer | E
+N-Lunarizer | E
+Rusted Sword | E
+Rusted Shield | E
+Reins of Unity | E
+Z-Ring | E
+Z-Crystal | Z-Crystals | E
+Mega Ring | E
+Mega Bracelet | E
+Meteorite | E
+Zygarde Cube | E
+Gracidea | E
+Azure Flute | E
+Clear Bell | E
+Tidal Bell | E
+Rainbow Wing | E
+Silver Wing | E
+GS Ball | E
+Secret Potion | E
+Card Key | E
+Lift Key | E
+Tea | E
+Gold Teeth | E
+Bike Voucher | E
+Oak's Parcel | E
+Poké Radar | E
+Rotom Phone | E
+Rotom Dex | Rotom Pokédex | E
+PokéNav | E
+Pokégear | E
+Xtransceiver | E
+Holo Caster | E
+C-Gear | E
+Wailmer Pail | E
+Squirt Bottle | E
+Mach Bike | E
+Acro Bike | E
+Go-Goggles | E
+Devon Scope | E
+Devon Parts | E
+Basement Key | E
+Storage Key | E
+Magma Emblem | E
+Galactic Key | E
+Explorer Kit | E
+Poffin Case | E
+Pokéblock Case | E
+Pokéblock | E
+Poffin | E
+Contest Pass | E
+Honey | E
+Shoal Salt | E
+Shoal Shell | E
+Heart Scale | E
+Red Shard | E
+Blue Shard | E
+Yellow Shard | E
+Green Shard | E
+Tiny Mushroom | E
+Big Mushroom | E
+Balm Mushroom | E
+Rare Bone | E
+Relic Gold | E
+Pretty Feather | E
+Root Fossil | E
+Claw Fossil | E
+Skull Fossil | E
+Armor Fossil | E
+Cover Fossil | E
+Plume Fossil | E
+Jaw Fossil | E
+Sail Fossil | E
+Fossilized Bird | E
+Fossilized Fish | E
+Fossilized Drake | E
+Fossilized Dino | E
+Odd Keystone | E
+Lava Cookie | E
+Old Gateau | E
+Casteliacone | E
+Lumiose Galette | E
+Shalour Sable | E
+Rage Candy Bar | E
+Pewter Crunchies | E
+Big Malasada | E
+Max Honey | E
+Dynamax Candy | E
+Exp. Candy | Exp. Candy XL | E
+Max Mushrooms | E
+Wishing Piece | E
+Armorite Ore | E
+Dynite Ore | E
+Galarica Twig | E
+Tera Shard | E
+Sandwich | E
+Herba Mystica | E
+Ride Pager | E
+Lure | Lure Module | E
+Max Lure | E
+Incense | E
+Golden Razz Berry | E
+Silver Pinap Berry | E
+Egg Incubator | Incubator | E
+Raid Pass | E
+Remote Raid Pass | E
+Pokémon Candy | Candy | E
+Fluffy Tail | E
+Poké Toy | E
+Blue Flute | E
+Yellow Flute | E
+Red Flute | E
+Black Flute | E
+White Flute | E
+Aguav Berry | E
+Figy Berry | E
+Iapapa Berry | E
+Mago Berry | E
+Wiki Berry | E
+Persim Berry | E
+Aspear Berry | E
+Chilan Berry | E
+Occa Berry | E
+Passho Berry | E
+Wacan Berry | E
+Rindo Berry | E
+Yache Berry | E
+Chople Berry | E
+Kebia Berry | E
+Shuca Berry | E
+Coba Berry | E
+Payapa Berry | E
+Tanga Berry | E
+Charti Berry | E
+Kasib Berry | E
+Haban Berry | E
+Colbur Berry | E
+Babiri Berry | E
+Roseli Berry | E
+Liechi Berry | E
+Ganlon Berry | E
+Salac Berry | E
+Petaya Berry | E
+Apicot Berry | E
+Lansat Berry | E
+Starf Berry | E
+Enigma Berry | E
+Micle Berry | E
+Custap Berry | E
+Jaboca Berry | E
+Rowap Berry | E
+Kee Berry | E
+Maranga Berry | E
+Bluk Berry | E
+Wepear Berry | E
+Pomeg Berry | E
+Kelpsy Berry | E
+Qualot Berry | E
+Hondew Berry | E
+Grepa Berry | E
+Tamato Berry | E
+Cornn Berry | E
+Magost Berry | E
+Rabuta Berry | E
+Nomel Berry | E
+Spelon Berry | E
+Pamtre Berry | E
+Watmel Berry | E
+Durin Berry | E
+Belue Berry | E
+Hopo Berry | E
+Strange Ball | E
+Origin Ball | E
+Feather Ball | E
+Wing Ball | E
+Jet Ball | E
+Gigaton Ball | E
+Leaden Ball | E
+Health Wing | Health Feather | E
+Muscle Wing | Muscle Feather | E
+Resist Wing | Resist Feather | E
+Genius Wing | Genius Feather | E
+Clever Wing | Clever Feather | E
+Swift Wing | Swift Feather | E
+Normal Gem | E
+Flame Plate | E
+Splash Plate | E
+Zap Plate | E
+Meadow Plate | E
+Icicle Plate | E
+Fist Plate | E
+Toxic Plate | E
+Earth Plate | E
+Sky Plate | E
+Mind Plate | E
+Insect Plate | E
+Stone Plate | E
+Spooky Plate | E
+Draco Plate | E
+Dread Plate | E
+Iron Plate | E
+Pixie Plate | E
+Legend Plate | E
+Douse Drive | E
+Shock Drive | E
+Burn Drive | E
+Chill Drive | E
+Charizardite X | E
+Charizardite Y | E
+Mewtwonite X | E
+Mewtwonite Y | E
+Lucarionite | E
+Gengarite | E
+Garchompite | E
+Blastoisinite | E
+Venusaurite | E
+Gardevoirite | E
+Absolite | E
+Tyranitarite | E
+Salamencite | E
+Metagrossite | E
+Kangaskhanite | E
+Mawilite | E
+Aggronite | E
+Scizorite | E
+Lopunnite | E
+Altarianite | E
+Beedrillite | E
+Pidgeotite | E
+Diancite | E
+Shiny Charm | E
+Oval Charm | E
+Scarlet Book | E
+Violet Book | E
 
 ## game-0039 | easy | Name a Super Smash Bros. fighter
 Mario | C
@@ -3842,6 +7642,8 @@ Wii Fit Trainer | L
 Min Min | L
 Mr. Game & Watch | Game & Watch | M
 R.O.B. | M
+Alph | E
+Alex | E
 
 ## game-0040 | medium | Name a game series published by Sony PlayStation
 God of War | C
@@ -3921,6 +7723,24 @@ Ape Escape | L
 MediEvil | L
 The Last Guardian | L
 Concord | M
+Arc the Lad | E
+Jumping Flash! | E
+Colony Wars | E
+G-Police | E
+Lemmings | E
+EyePet | E
+Wonderbook | E
+Invizimals | E
+Echochrome | E
+Vib-Ribbon | E
+White Knight Chronicles | E
+Genji | E
+Heavenly Sword | E
+Concrete Genie | E
+Everybody's Tennis | Hot Shots Tennis | E
+This Is Football | E
+Sports Champions | E
+Astro's Playroom | E
 
 ## game-0041 | medium | Name a game in The Legend of Zelda series
 notes: Main-series games and official spin-offs (as of 2025); remakes count as the original
@@ -3957,6 +7777,10 @@ Freshly-Picked Tingle's Rosy Rupeeland | Tingle's Rosy Rupeeland | E
 BS Zelda no Densetsu | BS The Legend of Zelda | L
 Ancient Stone Tablets | BS Zelda: Ancient Stone Tablets | L
 Game & Watch Zelda | Zelda Game and Watch | M
+Navi Trackers | Tetra's Trackers | E
+Ripened Tingle's Balloon Trip of Love | E
+Tingle's Balloon Fight DS | E
+My Nintendo Picross: The Legend of Zelda: Twilight Princess | E
 
 ## game-0042 | medium | Name a Minecraft biome, from any dimension
 notes: Biomes in current Minecraft (as of 2025); old names of renamed biomes count
@@ -3965,11 +7789,11 @@ Desert | C
 Forest | C
 Jungle | C
 Ocean | C
-Swamp | C
+Swamp | Swampland | C
 Taiga | C
 Savanna | C
 Nether Wastes | Nether; Hell | C
-The End | C
+The End | Sky | C
 Mushroom Fields | Mushroom Island; Mooshroom Island | C
 Badlands | Mesa | U
 Birch Forest | U
@@ -3978,8 +7802,8 @@ Cherry Grove | U
 Deep Dark | U
 Lush Caves | U
 Snowy Plains | Snowy Tundra; Tundra; Ice Plains | U
-Ice Spikes | U
-Beach | U
+Ice Spikes | Ice Plains Spikes | U
+Beach | Beaches | U
 River | U
 Mangrove Swamp | U
 Flower Forest | U
@@ -4001,23 +7825,23 @@ Jagged Peaks | R
 Stony Peaks | R
 Frozen River | R
 Snowy Beach | Cold Beach | R
-Stony Shore | Stone Shore | R
+Stony Shore | Stone Shore; Stone Beach | R
 Warm Ocean | R
 Cold Ocean | R
 Frozen Ocean | R
 Lukewarm Ocean | R
 Windswept Hills | Extreme Hills; Mountains | R
-Eroded Badlands | R
-Wooded Badlands | Wooded Badlands Plateau | R
+Eroded Badlands | Mesa (Bryce); Bryce | R
+Wooded Badlands | Wooded Badlands Plateau; Mesa Plateau F | R
 Savanna Plateau | R
-Old Growth Spruce Taiga | Giant Spruce Taiga | R
+Old Growth Spruce Taiga | Giant Spruce Taiga; Mega Spruce Taiga | R
 Old Growth Pine Taiga | Giant Tree Taiga; Mega Taiga | R
-Old Growth Birch Forest | Tall Birch Forest | R
+Old Growth Birch Forest | Tall Birch Forest; Birch Forest M | R
 Sparse Jungle | Jungle Edge | R
 End Highlands | R
 Windswept Forest | Wooded Mountains | E
-Windswept Gravelly Hills | Gravelly Mountains | E
-Windswept Savanna | Shattered Savanna | E
+Windswept Gravelly Hills | Gravelly Mountains; Extreme Hills M | E
+Windswept Savanna | Shattered Savanna; Savanna M | E
 Deep Cold Ocean | E
 Deep Frozen Ocean | E
 Deep Lukewarm Ocean | E

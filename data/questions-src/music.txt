@@ -182,6 +182,46 @@ Octopus's Garden | L
 Nowhere Man | L
 Rocky Raccoon | M
 Happiness Is a Warm Gun | M
+Hold Me Tight | E
+I'm Happy Just to Dance with You | E
+I'll Cry Instead | E
+I'll Be Back | E
+When I Get Home | E
+Any Time at All | E
+Slow Down | E
+Matchbox | E
+Bad Boy | E
+Words of Love | E
+Mr. Moonlight | E
+Honey Don't | E
+Everybody's Trying to Be My Baby | E
+Devil in Her Heart | E
+Not a Second Time | E
+Little Child | E
+You Really Got a Hold on Me | E
+I Wanna Be Your Man | E
+You Like Me Too Much | E
+Tell Me What You See | E
+Blue Jay Way | E
+Flying | E
+The Inner Light | E
+You Know My Name (Look Up the Number) | You Know My Name | E
+I'm Down | E
+Revolution 1 | E
+Ain't She Sweet | E
+My Bonnie | E
+Cry for a Shadow | E
+Sie liebt dich | E
+Komm, gib mir deine Hand | E
+Christmas Time (Is Here Again) | E
+What You're Doing | E
+I Don't Want to Spoil the Party | E
+Hello Little Girl | E
+Bésame Mucho | E
+Not Guilty | E
+Leave My Kitten Alone | E
+Lend Me Your Comb | E
+Searchin' | E
 
 ## music-0002 | easy | Name a musical instrument
 Piano | C
@@ -194,13 +234,13 @@ Saxophone | Sax | C
 Cello | C
 Clarinet | U
 Harp | U
-Bass guitar | Bass | U
+Bass guitar | Bass; Electric bass | U
 Ukulele | U
 Trombone | U
-Harmonica | U
+Harmonica | Mouth organ; Blues harp | U
 Keyboard | U
 Tuba | U
-Accordion | U
+Accordion | Piano accordion; Squeezebox | U
 Xylophone | U
 Oboe | R
 Banjo | R
@@ -208,7 +248,7 @@ Viola | R
 Organ | R
 Tambourine | R
 Double bass | Upright bass; Contrabass | R
-Bagpipes | R
+Bagpipes | Highland bagpipes | R
 French horn | R
 Electric guitar | R
 Acoustic guitar | R
@@ -255,7 +295,7 @@ Gamelan | E
 Stylophone | E
 Quena | E
 Surdo | E
-Jaw harp | Jew's harp | E
+Jaw harp | Jew's harp; Mouth harp | E
 Bass drum | E
 Cajón | E
 Bodhrán | E
@@ -269,8 +309,8 @@ Bass clarinet | E
 Contrabassoon | E
 Bandoneon | E
 Hammond organ | E
-Pipe organ | E
-Electric piano | E
+Pipe organ | Church organ | E
+Electric piano | Fender Rhodes; Rhodes; Wurlitzer electric piano | E
 Keytar | E
 Clavichord | E
 Celesta | E
@@ -312,8 +352,8 @@ Mellotron | E
 Glass harmonica | E
 Washtub bass | E
 Nyckelharpa | E
-Hardanger fiddle | E
-Viola da gamba | E
+Hardanger fiddle | Hardingfele | E
+Viola da gamba | Viol | E
 Charango | E
 Cuatro | E
 Vihuela | E
@@ -353,7 +393,7 @@ Bass trombone | E
 Electric violin | E
 Clavinet | E
 Moog | Moog synthesizer | E
-Calliope | E
+Calliope | Steam calliope | E
 Carillon | E
 Bell | Bells | E
 Mandola | E
@@ -367,6 +407,210 @@ Harpsichord | L
 Lute | L
 Hurdy-gurdy | M
 Erhu | M
+Fortepiano | E
+Spinet | E
+Virginal | E
+Player piano | Pianola | E
+Melodeon | Button accordion | E
+Reed organ | E
+Guitarrón | E
+Tres | E
+Bajo sexto | E
+Requinto | E
+Jarana | E
+Cavaquinho | E
+Bandurria | E
+Laúd | E
+Guitalele | E
+Tiple | E
+Rebab | E
+Kamancheh | E
+Morin khuur | Horsehead fiddle | E
+Gadulka | E
+Lyra | E
+Rebec | E
+Violone | E
+Arpeggione | E
+Baryton | E
+Octobass | E
+Theorbo | E
+Archlute | E
+Mandocello | E
+Bağlama | Saz | E
+Tar | E
+Setar | E
+Dutar | E
+Rubab | E
+Dombra | E
+Komuz | E
+Biwa | E
+Sanshin | E
+Gayageum | E
+Geomungo | E
+Haegeum | E
+Đàn bầu | E
+Yangqin | E
+Ruan | E
+Liuqin | E
+Sanxian | E
+Guqin | E
+Bawu | E
+Hulusi | E
+Xiao | E
+Bansuri | E
+Shehnai | E
+Nadaswaram | E
+Mridangam | E
+Ghatam | E
+Kanjira | E
+Pakhavaj | E
+Dholak | E
+Esraj | E
+Dilruba | E
+Tumbi | E
+Ektara | E
+Swarmandal | E
+Balafon | E
+Ngoni | E
+Valiha | E
+Udu | E
+Shekere | E
+Dunun | E
+Batá drum | Batá | E
+Ashiko | E
+Krar | E
+Masenqo | E
+Begena | E
+Ney | E
+Kaval | E
+Zurna | E
+Mizmar | E
+Qanun | Kanun | E
+Riq | E
+Bendir | E
+Daf | E
+Tombak | Zarb | E
+Davul | E
+Baglamas | E
+Tambura | E
+Tamburica | E
+Gusle | E
+Gaida | E
+Northumbrian smallpipes | E
+Gaita | E
+Musette | E
+Fife | E
+Flageolet | E
+Slide whistle | Swanee whistle | E
+Nose flute | E
+Native American flute | E
+Fujara | E
+Siku | E
+Zampoña | E
+Xun | E
+Bass flute | E
+Alto flute | E
+Contrabass flute | E
+Basset horn | E
+Contrabass clarinet | E
+Heckelphone | E
+Oboe d'amore | E
+Sarrusophone | E
+Tárogató | E
+Bombarde | E
+Rackett | E
+Dulcian | E
+Cornett | Zink | E
+Ophicleide | E
+Natural horn | E
+Post horn | E
+Wagner tuba | E
+Tenor horn | Alto horn | E
+Helicon | E
+Valve trombone | E
+Piccolo trumpet | E
+Pocket trumpet | E
+Bass trumpet | E
+Cimbasso | E
+Lur | E
+Carnyx | E
+Natural trumpet | E
+Hunting horn | E
+Floor tom | E
+Crash cymbal | E
+Ride cymbal | E
+Splash cymbal | E
+China cymbal | E
+Crotales | E
+Anvil | E
+Thunder sheet | E
+Wind machine | E
+Whip | Slapstick | E
+Ratchet | E
+Vibraslap | E
+Flexatone | E
+Temple blocks | E
+Tam-tam | E
+Waterphone | E
+Steel tongue drum | Tongue drum | E
+Tenor drum | E
+Field drum | E
+Tabor | E
+Octobans | E
+Roto-toms | E
+Electronic drum kit | Electronic drums; E-drums | E
+Sampler | E
+Trautonium | E
+Modular synthesizer | E
+Omnichord | E
+Chamberlin | E
+Grand piano | E
+Upright piano | E
+Toy piano | E
+Prepared piano | E
+Barrel organ | E
+Street organ | E
+Fairground organ | Band organ | E
+Music box | E
+Tenor banjo | E
+Fretless bass | E
+Classical guitar | Spanish guitar | E
+Flamenco guitar | E
+Seven-string guitar | E
+Baritone guitar | E
+Harp guitar | E
+Chapman Stick | E
+Celtic harp | Irish harp | E
+Pedal harp | Concert harp | E
+Welsh triple harp | E
+Aeolian harp | E
+Bayan | E
+Garmon | E
+Jug | E
+Bones | E
+Glass harp | E
+Cristal Baschet | E
+Singing bowl | E
+Clapsticks | E
+Bullroarer | E
+Lagerphone | E
+Finger cymbals | Zills | E
+Sistrum | E
+Repinique | E
+Tamborim | E
+Zabumba | E
+Marimbula | E
+Gendèr | E
+Bonang | E
+Saron | E
+Kulintang | E
+Angklung | E
+Kendang | E
+Tsuzumi | E
+Janggu | E
+Lap harp | E
+Electric organ | E
+Theatre organ | E
 
 ## music-0003 | easy | Name a rapper
 Eminem | Slim Shady | C
@@ -552,6 +796,306 @@ MF DOOM | L
 Big Daddy Kane | L
 Kool Moe Dee | M
 Slick Rick | M
+Melle Mel | Grandmaster Melle Mel | E
+Kool G Rap | E
+MC Ren | E
+Kurupt | E
+Daz Dillinger | E
+Mack 10 | E
+WC | E
+DJ Quik | E
+Spice 1 | E
+MC Eiht | E
+Bizzy Bone | E
+Krayzie Bone | E
+Layzie Bone | E
+Wish Bone | E
+Flesh-n-Bone | E
+Murphy Lee | E
+Lil Flip | E
+Slim Thug | E
+Z-Ro | E
+Trae tha Truth | E
+Pimp C | E
+Willie D | E
+Bushwick Bill | E
+C-Murder | E
+Silkk the Shocker | E
+Birdman | E
+Mannie Fresh | E
+Turk | E
+B.G. | E
+CeeLo Green | E
+Young Dro | E
+OJ da Juiceman | E
+Yung Joc | E
+Shawty Lo | E
+Rich Homie Quan | E
+Lil Keed | E
+Ken Carson | E
+Destroy Lonely | E
+Yeat | E
+Lil Tecca | E
+Lil Mosey | E
+Lil Skies | E
+Lil Tjay | E
+Ski Mask the Slump God | E
+Lil Xan | E
+Smokepurpp | E
+Tay-K | E
+Sheck Wes | E
+Rich the Kid | E
+Desiigner | E
+YNW Melly | E
+King Von | E
+G Herbo | E
+Lil Reese | E
+Lil Bibby | E
+Moneybagg Yo | E
+Yo Gotti | E
+Pooh Shiesty | E
+Key Glock | E
+Young Dolph | E
+NLE Choppa | E
+BlocBoy JB | E
+DJ Paul | E
+Project Pat | E
+8Ball | E
+Webbie | E
+Styles P | E
+Sheek Louch | E
+Swizz Beatz | E
+Jim Jones | E
+Juelz Santana | E
+Joe Budden | E
+Lloyd Banks | E
+Tony Yayo | E
+Young Buck | E
+Obie Trice | E
+Proof | E
+Royce da 5'9" | Royce | E
+Tee Grizzley | E
+Babyface Ray | E
+42 Dugg | E
+Sada Baby | E
+No Malice | Malice | E
+Asher Roth | E
+Curren$y | E
+Jay Rock | E
+Ab-Soul | E
+Isaiah Rashad | E
+Hodgy | E
+Domo Genesis | E
+Kevin Abstract | E
+Capital Steez | E
+A$AP Ferg | ASAP Ferg | E
+El-P | E
+Aesop Rock | E
+Slug | E
+Brother Ali | E
+Murs | E
+Del the Funky Homosapien | E
+Gift of Gab | E
+Lyrics Born | E
+Vic Mensa | E
+Saba | E
+Mick Jenkins | E
+Joey Purp | E
+Smino | E
+Rhymefest | E
+Freddie Gibbs | E
+Pharoahe Monch | E
+Phife Dawg | E
+Posdnuos | E
+Trugoy | E
+Large Professor | E
+Guru | E
+CL Smooth | E
+Grand Puba | E
+Sadat X | E
+Lord Jamar | E
+Erick Sermon | E
+Parrish Smith | E
+Keith Murray | E
+Inspectah Deck | E
+U-God | E
+Masta Killa | E
+Cappadonna | E
+Prodigy | E
+Havoc | E
+N.O.R.E. | Noreaga | E
+Kool Keith | E
+Madlib | E
+Immortal Technique | E
+Canibus | E
+Lil' Cease | E
+Memphis Bleek | E
+Beanie Sigel | E
+Freeway | E
+Grandmaster Caz | E
+Spoonie Gee | E
+Wonder Mike | E
+Big Bank Hank | E
+Master Gee | E
+Prince Markie Dee | E
+Ad-Rock | E
+Mike D | E
+MCA | Adam Yauch | E
+MC Serch | E
+Everlast | E
+B-Real | E
+Sen Dog | E
+Treach | E
+Sticky Fingaz | E
+Pras | E
+Tone Lōc | E
+Young MC | E
+Shock G | Humpty Hump | E
+Sir Mix-a-Lot | E
+Tory Lanez | E
+Nav | E
+K'naan | E
+Kardinal Offishall | E
+Belly | E
+Wiley | E
+Kano | E
+Ghetts | E
+JME | E
+Giggs | E
+Krept | E
+Konan | E
+Headie One | E
+Digga D | E
+AJ Tracey | E
+Aitch | E
+Loyle Carner | E
+Slowthai | E
+Kojey Radical | E
+Unknown T | E
+Fredo | E
+M Huncho | E
+Nines | E
+J Hus | E
+Not3s | E
+Young Adz | E
+Dirtbike LB | E
+Tion Wayne | E
+Russ Millions | E
+ArrDee | E
+Chip | Chipmunk | E
+Wretch 32 | E
+Example | E
+Professor Green | E
+Plan B | E
+Mike Skinner | The Streets | E
+Roots Manuva | E
+Lethal Bizzle | E
+Tinchy Stryder | E
+Devlin | E
+Sway | E
+Rodney P | E
+Big Narstie | E
+MC Solaar | E
+Booba | E
+Kaaris | E
+Nekfeu | E
+Orelsan | E
+Jul | E
+Ninho | E
+Gims | Maître Gims | E
+Soprano | E
+Rohff | E
+La Fouine | E
+Damso | E
+Lomepal | E
+SCH | E
+Niska | E
+Gazo | E
+Akhenaton | E
+Oxmo Puccino | E
+JoeyStarr | E
+Kool Shen | E
+Sido | E
+Bushido | E
+Kool Savas | E
+Capital Bra | E
+Apache 207 | E
+RAF Camora | E
+Cro | E
+Marteria | E
+Casper | E
+Haftbefehl | E
+Fler | E
+Kollegah | E
+Farid Bang | E
+Ufo361 | E
+Luciano | E
+Gzuz | E
+Bonez MC | E
+Peter Fox | E
+Jan Delay | E
+Bad Bunny | E
+Anuel AA | E
+Residente | E
+Daddy Yankee | E
+Tego Calderón | E
+Arcángel | E
+Eladio Carrión | E
+Myke Towers | E
+Duki | E
+Trueno | E
+Wos | E
+Paulo Londra | E
+C. Tangana | E
+Kase.O | E
+Canserbero | E
+Vico C | E
+Olamide | E
+Falz | E
+M.I Abaga | E
+Phyno | E
+Ice Prince | E
+Sarkodie | E
+Black Sherif | E
+Medikal | E
+AKA | E
+Cassper Nyovest | E
+Nasty C | E
+Emtee | E
+K.O | E
+Kwesta | E
+Khuli Chana | E
+Riky Rick | E
+Kerser | E
+Seth Sentry | E
+Briggs | E
+Baker Boy | E
+Allday | E
+Illy | E
+Chillinit | E
+Jay Park | E
+Zico | E
+Tiger JK | E
+Tablo | E
+RM | Rap Monster | E
+Agust D | Suga | E
+J-Hope | E
+BewhY | E
+Simon Dominic | E
+Changmo | E
+Sik-K | E
+pH-1 | E
+Keith Ape | E
+Rich Brian | E
+MC Jin | E
+Divine | E
+Badshah | E
+Yo Yo Honey Singh | Honey Singh | E
+Raftaar | E
+Emiway Bantai | E
+MC Stan | E
+Naezy | E
+Krsna | E
 
 ## music-0004 | easy | Name a pop boy band
 One Direction | 1D | C
@@ -708,6 +1252,63 @@ LFO | L
 Dream Street | L
 Natural | M
 PrettyMuch | M
+Northern Line | E
+LMNT | E
+BBMak | E
+Varsity Fanclub | E
+NLT | E
+Roadtrip | E
+Rak-Su | E
+District3 | E
+Collabro | E
+Hometown | E
+Bars and Melody | E
+Big Fun | E
+C-Note | E
+Youngstown | E
+No Authority | E
+Magneto | E
+Mercurio | E
+MDO | E
+CD9 | E
+Auryn | E
+Touché | E
+Bed & Breakfast | E
+The Fooo Conspiracy | The Fooo | E
+Human Nature | E
+CDB | E
+Justice Crew | E
+NCT 127 | E
+NCT Dream | E
+Exile | E
+Generations from Exile Tribe | E
+Da-iCE | E
+Kis-My-Ft2 | E
+Shonentai | E
+TFBoys | E
+F4 | E
+Nine Percent | E
+Into1 | E
+SB19 | E
+BGYO | E
+KickFlip | E
+NCT Wish | E
+Ampers&One | E
+Xikers | E
+Evnne | E
+TNX | E
+82Major | E
+Tempest | E
+Plave | E
+Shai | E
+Silk | E
+Intro | E
+H-Town | E
+Ideal | E
+Next | E
+Jagged Edge | E
+Pretty Ricky | E
+Day26 | E
 
 ## music-0005 | easy | Name a music genre
 Rock | C
@@ -894,6 +1495,291 @@ Zydeco | L
 Afrobeat | L
 Skiffle | M
 Vaporwave | M
+Blues rock | E
+Delta blues | E
+Chicago blues | E
+Electric blues | E
+Jump blues | E
+Boogie-woogie | E
+Dixieland | E
+Cool jazz | E
+Hard bop | E
+Free jazz | E
+Jazz fusion | Fusion | E
+Acid jazz | E
+Gypsy jazz | Jazz manouche | E
+Modal jazz | E
+Soul jazz | E
+Vocal jazz | E
+Nu jazz | E
+Northern soul | E
+Southern soul | E
+Philly soul | E
+Quiet storm | E
+New jack swing | E
+Contemporary R&B | E
+Alternative R&B | E
+Gangsta rap | E
+Conscious hip hop | E
+Boom bap | E
+Horrorcore | E
+Crunk | E
+Hyphy | E
+Bounce | E
+Chopped and screwed | E
+Mumble rap | E
+Cloud rap | E
+Emo rap | E
+SoundCloud rap | E
+Phonk | E
+Jersey club | E
+Afroswing | E
+Amapiano | E
+Gqom | E
+Kwaito | E
+Highlife | E
+Jùjú | E
+Afropop | E
+Soukous | E
+Mbalax | E
+Makossa | E
+Benga | E
+Coupé-décalé | E
+Kizomba | E
+Kuduro | E
+Semba | E
+Morna | E
+Raï | E
+Chaabi | E
+Gnawa | E
+Mbaqanga | E
+Isicathamiya | E
+Taarab | E
+Bongo Flava | E
+Afro house | E
+Ethio-jazz | E
+Desert blues | E
+Cumbia | E
+Merengue | E
+Bachata | E
+Son cubano | E
+Bolero | E
+Cha-cha-chá | Cha-cha | E
+Danzón | E
+Guaracha | E
+Timba | E
+Songo | E
+Boogaloo | E
+Mariachi | E
+Ranchera | E
+Norteño | E
+Corridos | E
+Corridos tumbados | E
+Regional Mexican | E
+Duranguense | E
+Vallenato | E
+Tango | E
+Milonga | E
+Chamamé | E
+Nueva canción | E
+Samba | E
+MPB | Música popular brasileira | E
+Forró | E
+Axé | E
+Pagode | E
+Sertanejo | E
+Choro | E
+Frevo | E
+Tropical house | E
+Moombahton | E
+Dembow | E
+Reggae fusion | E
+Lovers rock | E
+Roots reggae | E
+Rocksteady | E
+Mento | E
+Soca | E
+Chutney | E
+Kompa | E
+Punta | E
+Plena | E
+Bomba | E
+Latin rock | E
+Rock en español | E
+Copla | E
+Rumba flamenca | E
+Sevillanas | E
+Musette | E
+Yé-yé | E
+French house | French touch | E
+Volksmusik | E
+Neue Deutsche Welle | E
+Neue Deutsche Härte | E
+Canzone | E
+Tarantella | E
+Rebetiko | E
+Laïko | E
+Turbo-folk | E
+Chalga | E
+Manele | E
+Celtic punk | E
+Folk punk | E
+Anti-folk | E
+Freak folk | E
+Psychedelic folk | E
+Chamber pop | E
+Dream pop | E
+Noise pop | E
+Twee pop | E
+Indie pop | E
+Indietronica | E
+Hyperpop | E
+Bedroom pop | E
+Art pop | E
+Art rock | E
+Pub rock | E
+Heartland rock | E
+Roots rock | E
+Jam band | E
+Space rock | E
+Acid rock | E
+Noise rock | E
+Noise | E
+Experimental | E
+Avant-garde | E
+Minimalism | E
+Musique concrète | E
+Drone | E
+Dark ambient | E
+EBM | Electronic body music | E
+Futurepop | E
+Coldwave | E
+Minimal wave | E
+New romantic | E
+Sophisti-pop | E
+Blue-eyed soul | E
+Funk rock | E
+Funk metal | E
+Groove metal | E
+Sludge metal | E
+Djent | E
+Deathcore | E
+Progressive metal | E
+Gothic metal | E
+Viking metal | E
+Pagan metal | E
+Melodic death metal | E
+Technical death metal | E
+Crust punk | E
+D-beat | E
+Skate punk | E
+Street punk | E
+Horror punk | E
+Psychobilly | E
+Garage punk | E
+Anarcho-punk | E
+Melodic hardcore | E
+Midwest emo | E
+Pop rock | E
+Album-oriented rock | AOR | E
+Adult contemporary | E
+Traditional pop | E
+Exotica | E
+Space age pop | E
+Library music | E
+Video game music | E
+Chiptune | E
+Visual kei | E
+J-rock | E
+C-pop | E
+Filmi | Bollywood music | E
+Carnatic music | E
+Hindustani classical music | E
+Ghazal | E
+Sufi music | E
+Bhajan | E
+Gagaku | E
+Kayōkyoku | E
+Trot | E
+Pansori | E
+Peking opera | E
+Cantonese opera | E
+Throat singing | E
+Joik | Yoik | E
+Southern gospel | E
+Christian hip hop | E
+Worship music | Praise and worship | E
+Medieval music | E
+Renaissance music | E
+Romantic music | E
+Impressionist music | E
+Neoclassical | E
+Serialism | E
+Oratorio | E
+Art song | Lied | E
+Cabaret | E
+Vaudeville | E
+Music hall | E
+Tin Pan Alley | E
+Country pop | E
+Bro-country | E
+Nashville sound | E
+Bakersfield sound | E
+Countrypolitan | E
+Red dirt | E
+Texas country | E
+Old-time music | E
+Newgrass | E
+Singer-songwriter | E
+Psychedelic pop | E
+Sunshine pop | E
+Merseybeat | Beat music | E
+Freakbeat | E
+Madchester | E
+Baggy | E
+Breakcore | E
+Footwork | E
+Juke | E
+Ghetto house | E
+Chicago house | E
+Hip house | E
+Garage house | E
+Brostep | E
+Riddim | E
+Future bass | E
+Electro house | E
+Complextro | E
+Big room | E
+Happy hardcore | E
+Rave | E
+Acid techno | E
+Minimal techno | E
+Hard techno | E
+Dub techno | E
+Uplifting trance | E
+Vocal trance | E
+Hard trance | E
+Liquid funk | E
+Neurofunk | E
+Jump-up | E
+2-step | E
+Speed garage | E
+Bassline | E
+UK funky | E
+Electroclash | E
+Nu-disco | E
+Balearic beat | E
+Electro swing | E
+Glitch | E
+Glitch hop | E
+Witch house | E
+Plunderphonics | E
+Electroacoustic music | E
+Latin trap | E
+Ragga | Raggamuffin | E
+Swamp pop | E
+Swamp rock | E
+UK drill | E
 
 ## music-0006 | easy | Name a Michael Jackson song
 notes: Solo songs, including duets
@@ -1023,6 +1909,28 @@ Speed Demon | L
 Another Part of Me | L
 Childhood | M
 Morphine | M
+You Can't Win | E
+Got the Hots | E
+Keep Your Head Up | E
+(I Can't Make It) Another Day | Another Day | E
+Girl You're So Together | E
+Morning Glow | E
+People Make the World Go 'Round | E
+Maria (You Were the Only One) | E
+Love Is Here and Now You're Gone | E
+You've Got a Friend | E
+Greatest Show on Earth | E
+Too Young | E
+Johnny Raven | E
+Doggin' Around | E
+In Our Small Way | E
+Everybody's Somebody's Fool | E
+Someone in the Dark | E
+Free | E
+Scared of the Moon | E
+Song Groove (A.K.A. Abortion Papers) | Abortion Papers | E
+What More Can I Give | E
+Tell Me I'm Not Dreamin' (Too Good to Be True) | E
 
 ## music-0007 | easy | Name a Queen song
 Bohemian Rhapsody | C
@@ -1162,6 +2070,51 @@ One Vision | L
 Spread Your Wings | L
 '39 | M
 The Prophet's Song | M
+Seaside Rendezvous | E
+God Save the Queen | E
+The Millionaire Waltz | E
+You and I | E
+White Man | E
+Drowse | E
+Dear Friends | E
+Procession | E
+Some Day One Day | E
+The Loser in the End | E
+The Fairy Feller's Master-Stroke | E
+Nevermore | E
+Funny How Love Is | E
+The Night Comes Down | E
+Modern Times Rock 'n' Roll | E
+Son and Daughter | E
+Jesus | E
+Fight from the Inside | E
+Sleeping on the Sidewalk | E
+Who Needs You | E
+If You Can't Beat Them | E
+Don't Try Suicide | E
+The Hero | E
+Ming's Theme (In the Court of Ming the Merciless) | Ming's Theme | E
+Dancer | E
+Action This Day | E
+Put Out the Fire | E
+Life Is Real (Song for Lennon) | Life Is Real | E
+Cool Cat | E
+My Baby Does Me | E
+I Can't Live with You | E
+My Life Has Been Saved | E
+In the Lap of the Gods... Revisited | E
+Track 13 | E
+Execution of Flash | E
+In the Space Capsule | E
+The Ring (Hypnotic Seduction of Dale) | The Ring | E
+The Wedding March | E
+Flash to the Rescue | E
+Escape from the Swamp | E
+Marriage of Dale and Ming (and Flash Approaching) | E
+Crash Dive on Mingo City | E
+Arboria (Planet of the Tree Men) | Arboria | E
+In the Death Cell (Love Theme Reprise) | In the Death Cell | E
+The Kiss (Aura Resurrects Flash) | The Kiss | E
 
 ## music-0008 | easy | Name a famous DJ
 Calvin Harris | C
@@ -1344,6 +2297,194 @@ Sasha | L
 DJ Kool Herc | Kool Herc | L
 Jeff Mills | M
 Richie Hawtin | M
+Paul Kalkbrenner | E
+Sigala | E
+Topic | E
+Meduza | E
+John Summit | E
+Dom Dolla | E
+Chris Lake | E
+Tchami | E
+Malaa | E
+Gesaffelstein | E
+Justice | E
+Laurent Wolf | E
+Joachim Garraud | E
+Kungs | E
+Cerrone | E
+Mosimann | E
+Feder | E
+Klingande | E
+Petit Biscuit | E
+Ofenbach | E
+Kölsch | E
+Boris Brejcha | E
+ATB | E
+Sash! | E
+Alle Farben | E
+Alok | E
+Vintage Culture | E
+Bassjackers | E
+W&W | E
+Blasterjaxx | E
+Quintino | E
+Headhunterz | E
+Brennan Heart | E
+Angerfist | E
+Yellow Claw | E
+Tujamo | E
+Ummet Ozcan | E
+Fedde Le Grand | E
+Chuckie | E
+Sander van Doorn | E
+Joris Voorn | E
+Mesto | E
+Julian Jordan | E
+Brooks | E
+Mike Williams | E
+Lucas & Steve | E
+Bakermat | E
+Sunnery James & Ryan Marciano | E
+Gryffin | E
+Slander | E
+Dillon Francis | E
+Borgore | E
+Bassnectar | E
+Knife Party | E
+Nero | E
+Flux Pavilion | E
+Doctor P | E
+Wilkinson | E
+High Contrast | E
+Shy FX | E
+DJ Hype | E
+Sonique | E
+Tall Paul | E
+Seb Fontaine | E
+Brandon Block | E
+Jeremy Healy | E
+Mark Knight | E
+Sonny Fodera | E
+Hot Since 82 | E
+Patrick Topping | E
+Eats Everything | E
+Skream | E
+Benga | E
+Mala | E
+Artwork | E
+DJ EZ | E
+Todd Edwards | E
+MJ Cole | E
+Jam Master Jay | E
+DJ Scratch | E
+Terminator X | E
+DJ Yella | E
+DJ Quik | E
+DJ Muggs | E
+DJ Paul | E
+DJ Screw | E
+DJ Clark Kent | E
+Mister Cee | E
+DJ Red Alert | Red Alert | E
+DJ Spinderella | Spinderella | E
+Jazzy Jay | E
+Grand Mixer DXT | E
+DJ Craze | E
+DJ Babu | E
+Statik Selektah | E
+DJ Esco | E
+DJ Spinall | E
+DJ Maphorisa | E
+DJ Neptune | E
+DJ Cuppy | Cuppy | E
+Master KG | E
+Kabza De Small | E
+Shimza | E
+Themba | E
+Chris Evans | E
+Terry Wogan | E
+Noel Edmonds | E
+Steve Wright | E
+Simon Mayo | E
+Scott Mills | E
+Mike Read | E
+Simon Bates | E
+Bruno Brookes | E
+Nicky Campbell | E
+Mark Goodier | E
+Sara Cox | E
+Edith Bowman | E
+Fearne Cotton | E
+Nick Grimshaw | E
+Clara Amfo | E
+MistaJam | E
+Charlie Sloth | E
+Ryan Seacrest | E
+Rick Dees | E
+Murray the K | E
+Cousin Brucie | E
+Cosmic Gate | E
+Aly & Fila | E
+Ilan Bluestone | E
+Andrew Rayel | E
+BT | E
+Ben Klock | E
+Marcel Dettmann | E
+Ellen Allien | E
+Chris Liebing | E
+Joseph Capriati | E
+Enrico Sangiuliano | E
+Reinier Zonneveld | E
+I Hate Models | E
+Sara Landry | E
+Indira Paganotto | E
+Tale of Us | E
+Keinemusik | E
+&ME | E
+Rampa | E
+Adam Port | E
+Âme | E
+Hunee | E
+Ben UFO | E
+Joy Orbison | E
+Kerri Chandler | E
+Masters at Work | E
+Kenny Dope | E
+Tony Humphries | E
+Lil Louis | E
+Farley "Jackmaster" Funk | E
+Steve "Silk" Hurley | E
+DJ Sneak | E
+Derrick Carter | E
+Mark Farina | E
+Green Velvet | E
+DJ Harvey | E
+Moodymann | E
+Theo Parrish | E
+Jackmaster | E
+DJ Sammy | E
+Darude | E
+Basshunter | E
+Gigi D'Agostino | E
+Mousse T. | E
+Paul Johnson | E
+DJ Mehdi | E
+Busy P | E
+Steve Lawler | E
+Danny Howells | E
+Lee Burridge | E
+Mau P | E
+Sammy Virji | E
+Interplanetary Criminal | E
+Barry Can't Swim | E
+Mochakk | E
+Bicep | E
+Jayda G | E
+Daniel Avery | E
+Ben Böhmer | E
+Brodinski | E
+Breakbot | E
+Fred Falke | E
 
 ## music-0009 | medium | Name a country that has competed in the Eurovision Song Contest
 notes: Any country that has competed at least once, including historic ones
@@ -1351,7 +2492,7 @@ United Kingdom | UK; Britain; Great Britain; England | C
 Sweden | C
 Ireland | C
 France | C
-Germany | C
+Germany | West Germany | C
 Italy | C
 Spain | C
 Norway | C
@@ -1580,6 +2721,299 @@ Jean Sibelius | Sibelius | L
 Erik Satie | Satie | L
 Hildegard of Bingen | Hildegard | M
 Giovanni Pierluigi da Palestrina | Palestrina | M
+Johann Christian Bach | J. C. Bach | E
+Wilhelm Friedemann Bach | E
+Leopold Mozart | E
+Michael Haydn | E
+Johann Stamitz | E
+Carl Stamitz | E
+Ignaz Pleyel | E
+Jan Ladislav Dussek | E
+Ferdinand Ries | E
+Louis Spohr | E
+Gaspare Spontini | E
+Daniel Auber | E
+Adolphe Adam | E
+Ambroise Thomas | E
+Fromental Halévy | E
+Charles-Valentin Alkan | Alkan | E
+Sigismond Thalberg | E
+Henri Vieuxtemps | E
+Joachim Raff | E
+Peter Cornelius | E
+Carl Reinecke | E
+Josef Rheinberger | E
+Max Reger | E
+Hans Pfitzner | E
+Alexander Zemlinsky | E
+Franz Schreker | E
+Ernst Krenek | E
+Hanns Eisler | E
+Ferruccio Busoni | Busoni | E
+Arrigo Boito | E
+Amilcare Ponchielli | E
+Francesco Cilea | E
+Umberto Giordano | E
+Ermanno Wolf-Ferrari | E
+Gian Francesco Malipiero | E
+Luigi Dallapiccola | E
+Luigi Nono | E
+Bruno Maderna | E
+Salvatore Sciarrino | E
+Giacinto Scelsi | E
+Nino Rota | E
+George Enescu | Enescu | E
+Ciprian Porumbescu | E
+Zdeněk Fibich | E
+Josef Suk | E
+Vítězslav Novák | E
+Stanisław Moniuszko | E
+Ignacy Jan Paderewski | E
+Mieczysław Weinberg | E
+Wojciech Kilar | E
+Pēteris Vasks | E
+Erkki-Sven Tüür | E
+Veljo Tormis | E
+Einojuhani Rautavaara | E
+Kaija Saariaho | E
+Magnus Lindberg | E
+Esa-Pekka Salonen | E
+Franz Berwald | E
+Hugo Alfvén | E
+Wilhelm Stenhammar | E
+Niels Gade | E
+Johan Svendsen | E
+Christian Sinding | E
+Johan Halvorsen | E
+Anatoly Lyadov | E
+Anton Arensky | E
+Sergei Taneyev | E
+Nikolai Medtner | E
+Reinhold Glière | E
+Mikhail Ippolitov-Ivanov | E
+Alexander Dargomyzhsky | E
+Dmitry Kabalevsky | E
+Georgy Sviridov | E
+Sofia Gubaidulina | E
+Rodion Shchedrin | E
+Nikolai Myaskovsky | E
+Anton Rubinstein | E
+Valentin Silvestrov | E
+Giya Kancheli | E
+Henri Dutilleux | E
+Vincent d'Indy | E
+Albert Roussel | E
+Florent Schmitt | E
+Reynaldo Hahn | E
+Cécile Chaminade | E
+Lili Boulanger | E
+Nadia Boulanger | E
+Germaine Tailleferre | E
+Louis Vierne | E
+Marcel Dupré | E
+Maurice Duruflé | E
+Jehan Alain | E
+Gabriel Pierné | E
+André Messager | E
+Benjamin Godard | E
+Joseph Canteloube | E
+Jacques Ibert | E
+Jean Françaix | E
+André Jolivet | E
+Pierre Schaeffer | E
+Gérard Grisey | E
+Tristan Murail | E
+Pascal Dusapin | E
+Marin Marais | E
+Michel-Richard de Lalande | E
+André Campra | E
+Jean-Marie Leclair | E
+Louis-Claude Daquin | E
+François-Joseph Gossec | E
+Étienne Méhul | E
+André Grétry | E
+Joseph Bologne, Chevalier de Saint-Georges | Chevalier de Saint-Georges | E
+Tomás Luis de Victoria | E
+Cristóbal de Morales | E
+Antonio Soler | E
+Fernando Sor | E
+Juan Crisóstomo Arriaga | E
+Joaquín Turina | E
+Federico Mompou | E
+Francisco Tárrega | E
+Manuel Ponce | E
+Carlos Chávez | E
+Silvestre Revueltas | E
+Arturo Márquez | E
+Agustín Barrios | E
+Antonio Lauro | E
+Camargo Guarnieri | E
+Ernesto Nazareth | E
+Leo Brouwer | E
+Ernesto Lecuona | E
+John Taverner | E
+Thomas Morley | E
+Thomas Weelkes | E
+John Bull | E
+Thomas Tomkins | E
+John Blow | E
+William Boyce | E
+Thomas Arne | E
+Charles Avison | E
+William Sterndale Bennett | E
+Arthur Bliss | E
+Herbert Howells | E
+Gerald Finzi | E
+George Butterworth | E
+Ivor Gurney | E
+John Ireland | E
+Frank Bridge | E
+Arnold Bax | E
+Peter Warlock | E
+Malcolm Arnold | E
+Harrison Birtwistle | E
+Peter Maxwell Davies | E
+Oliver Knussen | E
+Judith Weir | E
+James MacMillan | E
+Gavin Bryars | E
+Cornelius Cardew | E
+Brian Ferneyhough | E
+Jonathan Harvey | E
+Ethel Smyth | E
+Rebecca Clarke | E
+Elizabeth Maconchy | E
+Roger Quilter | E
+Eric Coates | E
+Edward German | E
+Havergal Brian | E
+Constant Lambert | E
+Lennox Berkeley | E
+Edmund Rubbra | E
+Howard Goodall | E
+Ola Gjeilo | E
+Morten Lauridsen | E
+Edward MacDowell | E
+John Knowles Paine | E
+George Chadwick | E
+Horatio Parker | E
+Scott Joplin | E
+Louis Moreau Gottschalk | E
+Virgil Thomson | E
+Walter Piston | E
+Roy Harris | E
+William Schuman | E
+Howard Hanson | E
+Elliott Carter | E
+Milton Babbitt | E
+Morton Feldman | E
+Lou Harrison | E
+Henry Cowell | E
+Harry Partch | E
+Conlon Nancarrow | E
+George Crumb | E
+John Corigliano | E
+Morton Gould | E
+Ferde Grofé | E
+Leroy Anderson | E
+William Grant Still | E
+Ned Rorem | E
+Alan Hovhaness | E
+La Monte Young | E
+Meredith Monk | E
+Pauline Oliveros | E
+Joan Tower | E
+Jennifer Higdon | E
+Caroline Shaw | E
+Julia Wolfe | E
+David Lang | E
+Johann Joachim Quantz | E
+Johann Friedrich Fasch | E
+Christoph Graupner | E
+Johann Adolph Hasse | E
+Johann Hermann Schein | E
+Samuel Scheidt | E
+Michael Praetorius | E
+Heinrich Ignaz Franz Biber | Biber | E
+Johann Jakob Froberger | E
+Georg Muffat | E
+Johann Kuhnau | E
+Reinhard Keiser | E
+Alessandro Stradella | E
+Francesco Geminiani | E
+Pietro Locatelli | E
+Benedetto Marcello | E
+Alessandro Marcello | E
+Giuseppe Torelli | E
+Francesco Cavalli | E
+Girolamo Frescobaldi | E
+Barbara Strozzi | E
+Carlo Gesualdo | Gesualdo | E
+Luca Marenzio | E
+Jacopo Peri | E
+Giulio Caccini | E
+Francesca Caccini | E
+Giovanni Battista Sammartini | E
+Baldassare Galuppi | E
+Niccolò Jommelli | E
+Domenico Cimarosa | E
+Giovanni Paisiello | E
+Saverio Mercadante | E
+Nicola Porpora | E
+Guillaume Du Fay | Dufay | E
+Gilles Binchois | E
+Johannes Ockeghem | E
+Jacob Obrecht | E
+Heinrich Isaac | E
+Orlande de Lassus | Orlando di Lasso | E
+Adrian Willaert | E
+Cipriano de Rore | E
+Jacques Arcadelt | E
+Clément Janequin | E
+John Dunstable | E
+Christopher Tye | E
+John Sheppard | E
+Robert Fayrfax | E
+Philippe de Vitry | E
+Francesco Landini | E
+Josef Strauss | E
+Eduard Strauss | E
+Franz Lehár | Lehár | E
+Franz von Suppé | E
+Emil Waldteufel | E
+Carl Zeller | E
+Carl Millöcker | E
+Oscar Straus | E
+Emmerich Kálmán | E
+Friedrich von Flotow | E
+Otto Nicolai | E
+Albert Lortzing | E
+Heinrich Marschner | E
+Carl Loewe | E
+Henri Duparc | E
+Gustave Charpentier | E
+Moritz Moszkowski | E
+Xaver Scharwenka | E
+Sergei Lyapunov | E
+Vasily Kalinnikov | E
+Ernest Bloch | E
+Ernst von Dohnányi | E
+Ferenc Erkel | E
+Karl Goldmark | E
+Joseph Joachim | E
+Ignaz Moscheles | E
+Friedrich Kuhlau | E
+Eugène Ysaÿe | E
+Alfredo Catalani | E
+Riccardo Zandonai | E
+Italo Montemezzi | E
+Alfredo Casella | E
+Hans Werner Henze | E
+Wolfgang Rihm | E
+Krzysztof Meyer | E
+Toshio Hosokawa | E
+Unsuk Chin | E
+Isang Yun | E
 
 ## music-0011 | easy | Name a K-pop group
 BTS | Bangtan Boys | C
@@ -1753,6 +3187,91 @@ Sechs Kies | L
 S.E.S. | L
 Seo Taiji and Boys | M
 Fin.K.L | M
+CLC | E
+Gugudan | E
+DIA | E
+April | E
+Sonamoo | E
+Berry Good | E
+Laboum | E
+Fiestar | E
+Stellar | E
+Dal Shabet | E
+Crayon Pop | E
+Orange Caramel | E
+Girls' Generation-Oh!GG | Oh!GG | E
+MCND | E
+TO1 | E
+Kingdom | E
+Omega X | E
+DKZ | E
+Trendz | E
+Blitzers | E
+Just B | E
+Younite | E
+Epex | E
+Lucy | E
+Ghost9 | E
+1the9 | E
+Hotshot | E
+UP10TION | E
+JBJ | E
+MXM | E
+Topp Dogg | E
+Imfact | E
+Speed | E
+Myname | E
+100% | E
+H1-Key | E
+Cignature | E
+Lapillus | E
+Nature | E
+Bvndit | E
+Pristin | E
+NCT U | E
+Super Junior-K.R.Y. | E
+Super Junior-D&E | D&E | E
+Davichi | E
+AKMU | Akdong Musician | E
+Bolbbalgan4 | BOL4 | E
+10cm | E
+Busker Busker | E
+Hyukoh | E
+Jaurim | E
+Nell | E
+Buzz | E
+YB | Yoon Do Hyun Band | E
+Sunny Hill | E
+Tahiti | E
+Rania | E
+Exo-SC | E
+BSS | BooSeokSoon | E
+VAV | E
+Wa$$up | E
+BESTie | E
+Rolling Quartz | E
+ARTMS | E
+Odd Eye Circle | E
+Loossemble | E
+Rescene | E
+Say My Name | E
+Baby Don't Cry | E
+ifeye | E
+AtHeart | E
+VVUP | E
+Badvillain | E
+ARrC | E
+TNX | E
+KickFlip | E
+Fantasy Boys | E
+Xodiac | E
+&Team | E
+Ciipher | E
+E'last | E
+Mirae | E
+The Wind | E
+IN2IT | E
+Ssak3 | E
 
 ## music-0012 | easy | Name an Elvis Presley song
 Hound Dog | C
@@ -1936,6 +3455,150 @@ Too Much | L
 Wear My Ring Around Your Neck | L
 Rubberneckin' | M
 Bossa Nova Baby | M
+Anyway You Want Me (That's How I Will Be) | Anyway You Want Me | E
+Poor Boy | E
+We're Gonna Move | E
+Hot Dog | E
+Lonesome Cowboy | E
+I Want to Be Free | E
+As Long as I Have You | E
+Don't Ask Me Why | E
+My Wish Came True | E
+(It's a) Long Lonely Highway | Long Lonely Highway | E
+Little Egypt | E
+What'd I Say | E
+C'mon Everybody | E
+Today, Tomorrow and Forever | E
+The Lady Loves Me | E
+Almost in Love | E
+Let Yourself Go | E
+Your Time Hasn't Come Yet, Baby | E
+You'll Never Walk Alone | E
+Hi-Heel Sneakers | High Heel Sneakers | E
+Too Much Monkey Business | E
+The Next Step Is Love | E
+Patch It Up | E
+I Really Don't Want to Know | E
+There Goes My Everything | E
+Rags to Riches | E
+Where Did They Go, Lord | E
+Life | E
+Heart of Rome | E
+It's Only Love | E
+It's a Matter of Time | E
+For Ol' Times Sake | E
+I've Got a Thing About You Baby | E
+Take Good Care of Her | E
+Help Me | E
+It's Midnight | E
+Thinking About You | E
+Mr. Songman | E
+Pieces of My Life | E
+She Thinks I Still Care | E
+Softly, as I Leave You | E
+Danny Boy | E
+Bridge over Troubled Water | E
+Walk a Mile in My Shoes | E
+Proud Mary | E
+Johnny B. Goode | E
+Sweet Caroline | E
+Release Me | E
+I Can't Stop Loving You | E
+Never Been to Spain | E
+You Gave Me a Mountain | E
+Funny How Time Slips Away | E
+Make the World Go Away | E
+Green, Green Grass of Home | E
+Faded Love | E
+Snowbird | E
+Tomorrow Never Comes | E
+The First Time Ever I Saw Your Face | E
+Spanish Eyes | E
+You've Lost That Lovin' Feelin' | E
+Words | E
+Hey Jude | E
+Yesterday | E
+Angel | E
+King of the Whole Wide World | E
+I'm Not the Marrying Kind | E
+Where Do You Come From | E
+Blue River | E
+You Don't Know Me | E
+Stay Away | E
+Stay Away, Joe | E
+Swing Down Sweet Chariot | E
+Joshua Fit the Battle | E
+Milky White Way | E
+His Hand in Mine | E
+In My Father's House | E
+It Is No Secret (What God Can Do) | It Is No Secret | E
+Mansion over the Hilltop | E
+Known Only to Him | E
+Working on the Building | E
+I Believe | E
+Where Could I Go but to the Lord | E
+Run On | E
+Bosom of Abraham | E
+Somebody Bigger Than You and I | E
+Silent Night | E
+White Christmas | E
+O Little Town of Bethlehem | E
+Santa Bring My Baby Back (To Me) | Santa Bring My Baby Back | E
+Winter Wonderland | E
+It Won't Seem Like Christmas (Without You) | It Won't Seem Like Christmas | E
+On a Snowy Christmas Night | E
+The Wonderful World of Christmas | E
+Holly Leaves and Christmas Trees | E
+Silver Bells | E
+First in Line | E
+How's the World Treating You | E
+How Do You Think I Feel | E
+Anyplace Is Paradise | E
+Is It So Strange | E
+Have I Told You Lately That I Love You | E
+Blueberry Hill | E
+That's When Your Heartaches Begin | E
+I Don't Care If the Sun Don't Shine | E
+Tomorrow Night | E
+When It Rains, It Really Pours | E
+It Feels So Right | E
+Like a Baby | E
+Reconsider Baby | E
+Dirty, Dirty Feeling | E
+Thrill of Your Love | E
+Soldier Boy | E
+Make Me Know It | E
+Girl Next Door Went A'Walking | The Girl Next Door | E
+I Will Be Home Again | E
+Doin' the Best I Can | E
+Didja' Ever | E
+Pocketful of Rainbows | E
+Shoppin' Around | E
+Frankfort Special | E
+Tonight Is So Right for Love | E
+Big Boots | E
+Flaming Star | E
+Lonely Man | E
+No More | E
+Ito Eats | E
+Slicin' Sand | E
+Moonlight Swim | E
+Beach Boy Blues | E
+Almost Always True | E
+Ku-u-i-po | E
+Island of Love | E
+Marguerita | E
+Fun in Acapulco | E
+Mexico | E
+Poison Ivy League | E
+Girl Happy | E
+Harem Holiday | E
+Shake That Tambourine | E
+Paradise, Hawaiian Style | E
+Stop, Look and Listen | E
+Easy Come, Easy Go | E
+Double Trouble | E
+Speedway | E
 
 ## music-0013 | easy | Name a female solo pop singer
 Taylor Swift | Swift | C
@@ -2123,6 +3786,239 @@ Robyn | L
 Tove Lo | L
 Kim Wilde | M
 Natalie Imbruglia | M
+Jordin Sparks | E
+Carrie Underwood | E
+Colbie Caillat | E
+Ingrid Michaelson | E
+Sara Bareilles | E
+Regina Spektor | E
+Fiona Apple | E
+Norah Jones | E
+Feist | E
+KT Tunstall | E
+Corinne Bailey Rae | E
+Estelle | E
+Kate Nash | E
+Little Boots | E
+Jessie Ware | E
+Foxes | E
+Ella Eyre | E
+Mimi Webb | E
+Griff | E
+Mae Muller | E
+Cat Burns | E
+Nina Nesbitt | E
+Bea Miller | E
+Hayley Kiyoko | E
+Victoria Justice | E
+Zendaya | E
+Ashley Tisdale | E
+Vanessa Hudgens | E
+Miranda Cosgrove | E
+Dove Cameron | E
+Christina Perri | E
+Rachel Platten | E
+Daya | E
+Grace VanderWaal | E
+Ashnikko | E
+Janelle Monáe | E
+Solange | E
+Fefe Dobson | E
+Skye Sweetnam | E
+Kelly Osbourne | E
+Willa Ford | E
+Samantha Mumba | E
+Vanessa Amorosi | E
+Gabriella Cilmi | E
+Jessica Mauboy | E
+Kate Miller-Heidke | E
+Missy Higgins | E
+Amy Shark | E
+Benee | E
+Kimbra | E
+Bic Runga | E
+Gin Wigmore | E
+Lights | E
+Jessie Reyez | E
+Charlotte Cardin | E
+Sarah McLachlan | E
+k.d. lang | E
+Jann Arden | E
+Lena | Lena Meyer-Landrut | E
+Helene Fischer | E
+Sarah Connor | E
+Jeanette Biedermann | E
+Yvonne Catterfeld | E
+Mylène Farmer | E
+Vanessa Paradis | E
+Alizée | E
+Lorie | E
+Jenifer | E
+Nolwenn Leroy | E
+Zaz | E
+Indila | E
+Louane | E
+Angèle | E
+Aya Nakamura | E
+Clara Luciani | E
+Laura Pausini | E
+Giorgia | E
+Elisa | E
+Annalisa | E
+Elodie | E
+Emma Marrone | E
+Gianna Nannini | E
+Raffaella Carrà | E
+Mina | E
+Aitana | E
+Lola Índigo | E
+Malú | E
+Natalia Lafourcade | E
+Julieta Venegas | E
+Gloria Trevi | E
+Anahí | E
+Belinda | E
+Danna Paola | E
+Kali Uchis | E
+Nathy Peluso | E
+Tini | Tini Stoessel | E
+Lali | Lali Espósito | E
+María Becerra | E
+Emilia | Emilia Mernes | E
+Natti Natasha | E
+Selena | Selena Quintanilla | E
+Ivete Sangalo | E
+Luísa Sonza | E
+Agnes | E
+Carola | E
+Loreen | E
+Molly Sandén | E
+Laleh | E
+Veronica Maggio | E
+Astrid S | E
+Dagny | E
+MØ | E
+Medina | E
+Aura Dione | E
+Alma | E
+Anouk | E
+Davina Michelle | E
+Caro Emerald | E
+Kate Ryan | E
+Axelle Red | E
+Imelda May | E
+Nadine Coyle | E
+Kirsty MacColl | E
+Tracey Ullman | E
+Toyah | E
+Hazel O'Connor | E
+Mari Wilson | E
+Yazz | E
+Sonia | E
+Kim Appleby | E
+Betty Boo | E
+Des'ree | E
+Dina Carroll | E
+Martine McCutcheon | E
+Javine | E
+Alesha Dixon | E
+Alexandra Burke | E
+Fleur East | E
+Sarah Harding | E
+Lucie Silvas | E
+Emeli Sandé | E
+Lianne La Havas | E
+Rae Morris | E
+Taylor Dayne | E
+Martika | E
+Stacey Q | E
+Pebbles | E
+Jody Watley | E
+Sheila E. | E
+Pat Benatar | E
+Stevie Nicks | E
+Bonnie Raitt | E
+Deborah Cox | E
+Jennifer Paige | E
+Lisa Loeb | E
+Natalie Merchant | E
+Sophie B. Hawkins | E
+Joan Osborne | E
+Paula Cole | E
+Meredith Brooks | E
+Edie Brickell | E
+Tracy Chapman | E
+Suzanne Vega | E
+Amy Grant | E
+Debby Boone | E
+Anne Murray | E
+Rita Coolidge | E
+Kim Carnes | E
+Juice Newton | E
+Gloria Gaynor | E
+Grace Jones | E
+Chaka Khan | E
+Patti LaBelle | E
+Anita Baker | E
+Nancy Sinatra | E
+Mary Hopkin | E
+Marianne Faithfull | E
+Françoise Hardy | E
+Sylvie Vartan | E
+France Gall | E
+Dalida | E
+Nana Mouskouri | E
+Vicky Leandros | E
+Doris Day | E
+Peggy Lee | E
+Rosemary Clooney | E
+Patti Page | E
+Jo Stafford | E
+Teresa Brewer | E
+Dee Dee Sharp | E
+Little Eva | E
+Mary Wells | E
+Fantasia | Fantasia Barrino | E
+Katharine McPhee | E
+Haley Reinhart | E
+Christina Grimmie | E
+Tori Kelly | E
+Jessie Murph | E
+Maisie Peters | E
+Holly Humberstone | E
+Beabadoobee | E
+Clairo | E
+Lizzy McAlpine | E
+Muni Long | E
+Victoria Monét | E
+Ayra Starr | E
+Tems | E
+Jade Thirlwall | Jade | E
+Perrie Edwards | Perrie | E
+Leigh-Anne Pinnock | Leigh-Anne | E
+Jisoo | E
+IU | E
+BoA | E
+Ayumi Hamasaki | E
+Utada Hikaru | Hikaru Utada | E
+Namie Amuro | E
+Kyary Pamyu Pamyu | E
+Taeyeon | E
+Sunmi | E
+Chungha | E
+HyunA | E
+Jessi | E
+Lee Hyori | E
+Jeon Somi | Somi | E
+Ado | E
+Aimyon | E
+Misia | E
+Kumi Koda | E
+Seiko Matsuda | E
+Faye Wong | E
+Jolin Tsai | E
+G.E.M. | E
+Teresa Teng | E
 
 ## music-0014 | easy | Name a rock band
 The Beatles | C
@@ -2310,6 +4206,300 @@ Thin Lizzy | L
 Steppenwolf | L
 Wishbone Ash | M
 Blue Öyster Cult | M
+Bad Company | E
+Free | E
+Humble Pie | E
+Faces | E
+Small Faces | E
+The Zombies | E
+The Hollies | E
+The Moody Blues | E
+Procol Harum | E
+Traffic | E
+Ten Years After | E
+Mott the Hoople | E
+Sweet | E
+Wings | E
+10cc | E
+Badfinger | E
+Uriah Heep | E
+Nazareth | E
+UFO | E
+Saxon | E
+Marillion | E
+Asia | E
+Night Ranger | E
+Quiet Riot | E
+Ratt | E
+Warrant | E
+Skid Row | E
+Cinderella | E
+Dokken | E
+Winger | E
+Extreme | E
+Mr. Big | E
+Tesla | E
+Great White | E
+L.A. Guns | E
+Living Colour | E
+Faith No More | E
+Jane's Addiction | E
+Soul Asylum | E
+The Replacements | E
+Hüsker Dü | E
+Dinosaur Jr. | E
+Mudhoney | E
+Screaming Trees | E
+Temple of the Dog | E
+Mother Love Bone | E
+Melvins | E
+Hole | E
+L7 | E
+Bush | E
+Live | E
+Collective Soul | E
+Candlebox | E
+Silverchair | E
+Our Lady Peace | E
+The Tragically Hip | E
+Three Days Grace | E
+Breaking Benjamin | E
+Shinedown | E
+Seether | E
+Staind | E
+Godsmack | E
+Chevelle | E
+Hoobastank | E
+Lifehouse | E
+Switchfoot | E
+Train | E
+Fuel | E
+Vertical Horizon | E
+Everclear | E
+Semisonic | E
+Marcy Playground | E
+Eve 6 | E
+Lit | E
+Smash Mouth | E
+Sugar Ray | E
+Spin Doctors | E
+Gin Blossoms | E
+Toad the Wet Sprocket | E
+Cake | E
+Primus | E
+Stone Sour | E
+Velvet Revolver | E
+Wolfmother | E
+Jet | E
+The Vines | E
+The Hives | E
+Interpol | E
+Yeah Yeah Yeahs | E
+Modest Mouse | E
+The Shins | E
+Death Cab for Cutie | E
+The Raconteurs | E
+Editors | E
+Razorlight | E
+The Fratellis | E
+The Kooks | E
+Two Door Cinema Club | E
+Catfish and the Bottlemen | E
+Wolf Alice | E
+Idles | E
+Fontaines D.C. | E
+Nothing But Thieves | E
+Inhaler | E
+The Last Dinner Party | E
+Starsailor | E
+Embrace | E
+Doves | E
+Ocean Colour Scene | E
+Ash | E
+Supergrass | E
+Feeder | E
+Shed Seven | E
+Cast | E
+The Charlatans | E
+Happy Mondays | E
+Inspiral Carpets | E
+James | E
+The La's | E
+Echo & the Bunnymen | E
+Big Country | E
+The Waterboys | E
+Siouxsie and the Banshees | E
+The Damned | E
+Buzzcocks | E
+Stiff Little Fingers | E
+The Undertones | E
+The Stranglers | E
+Wire | E
+Gang of Four | E
+The Fall | E
+XTC | E
+Squeeze | E
+Television | E
+Dead Kennedys | E
+Black Flag | E
+Bad Religion | E
+NOFX | E
+Rancid | E
+Social Distortion | E
+Misfits | E
+Minor Threat | E
+Descendents | E
+Wilco | E
+Pavement | E
+Neutral Milk Hotel | E
+Sleater-Kinney | E
+Spoon | E
+The Flaming Lips | E
+MGMT | E
+Cage the Elephant | E
+Portugal. The Man | E
+Twenty One Pilots | E
+Kaleo | E
+Dropkick Murphys | E
+Flogging Molly | E
+The Script | E
+Kodaline | E
+Steely Dan | E
+The Doobie Brothers | E
+Bachman–Turner Overdrive | BTO | E
+Grand Funk Railroad | E
+Mountain | E
+Golden Earring | E
+Hawkwind | E
+Camel | E
+Caravan | E
+Gentle Giant | E
+Van der Graaf Generator | E
+Barclay James Harvest | E
+The Alan Parsons Project | E
+Santana | E
+Blood, Sweat & Tears | E
+The Band | E
+Buffalo Springfield | E
+Crosby, Stills, Nash & Young | CSNY | E
+Love | E
+Big Brother and the Holding Company | E
+Iron Butterfly | E
+Vanilla Fudge | E
+Three Dog Night | E
+MC5 | E
+The Kingsmen | E
+Paul Revere & the Raiders | E
+The Shadows | E
+The Searchers | E
+Gerry and the Pacemakers | E
+The Dave Clark Five | E
+Manfred Mann | E
+The Spencer Davis Group | E
+The Troggs | E
+The Pretty Things | E
+The Move | E
+Them | E
+Blind Faith | E
+Derek and the Dominos | E
+The Jimi Hendrix Experience | E
+Anthrax | E
+Testament | E
+Exodus | E
+Sepultura | E
+Machine Head | E
+Lamb of God | E
+Mastodon | E
+Gojira | E
+Opeth | E
+Dream Theater | E
+Trivium | E
+Killswitch Engage | E
+Bullet for My Valentine | E
+Mudvayne | E
+Static-X | E
+Drowning Pool | E
+Sevendust | E
+P.O.D. | E
+Halestorm | E
+The Pretty Reckless | E
+Nightwish | E
+Within Temptation | E
+Sabaton | E
+Helloween | E
+Manowar | E
+Dio | E
+Rainbow | E
+Accept | E
+Venom | E
+Type O Negative | E
+White Zombie | E
+Ministry | E
+Nine Inch Nails | E
+Volbeat | E
+Airbourne | E
+The Darkness | E
+Rival Sons | E
+Clutch | E
+Kyuss | E
+Good Charlotte | E
+Simple Plan | E
+All Time Low | E
+New Found Glory | E
+Yellowcard | E
+The All-American Rejects | E
+Jimmy Eat World | E
+Taking Back Sunday | E
+The Used | E
+Alkaline Trio | E
+Rise Against | E
+Billy Talent | E
+A Day to Remember | E
+Pierce the Veil | E
+Bowling for Soup | E
+Enter Shikari | E
+You Me at Six | E
+Midnight Oil | E
+Cold Chisel | E
+The Angels | E
+Rose Tattoo | E
+Hoodoo Gurus | E
+Powderfinger | E
+The Living End | E
+Divinyls | E
+Hunters & Collectors | E
+Split Enz | E
+The Guess Who | E
+April Wine | E
+Triumph | E
+Loverboy | E
+Die Toten Hosen | E
+Die Ärzte | E
+Guano Apes | E
+HIM | E
+The Rasmus | E
+Mando Diao | E
+X Japan | E
+L'Arc-en-Ciel | E
+B'z | E
+One Ok Rock | E
+Héroes del Silencio | E
+Soda Stereo | E
+Maná | E
+Little Feat | E
+The Black Crowes | E
+Dave Matthews Band | E
+Phish | E
+Blues Traveler | E
+Molly Hatchet | E
+.38 Special | E
+The Marshall Tucker Band | E
+Alabama Shakes | E
+Maroon 5 | E
+The Fray | E
+Hinder | E
+Daughtry | E
+Puddle of Mudd | E
 
 ## music-0015 | easy | Name an ABBA song
 Dancing Queen | C
@@ -2416,6 +4606,14 @@ Slipping Through My Fingers | L
 I Do, I Do, I Do, I Do, I Do | L
 Tiger | M
 Hole in Your Soul | M
+What About Livingstone | E
+That's Me | E
+My Love, My Life | E
+Arrival | E
+I'm a Marionette | E
+When You Danced with Me | E
+Just Like That | E
+Ring Ring (Bara du slog en signal) | E
 
 ## music-0016 | easy | Name a song from a Disney film
 notes: Songs from Disney and Pixar films
@@ -2602,10 +4800,125 @@ Someday My Prince Will Come | L
 Whistle While You Work | L
 The Siamese Cat Song | M
 Les Poissons | M
+Hawaiian Roller Coaster Ride | E
+He Mele No Lilo | E
+Heaven's Light | E
+A Guy Like You | E
+Steady as the Beating Drum | E
+Listen with Your Heart | E
+If I Never Knew You | E
+No Way Out | E
+Look Through My Eyes | E
+Great Spirits | E
+On My Way | E
+He Lives in You | E
+My Lullaby | E
+Upendi | E
+Not One of Us | E
+I Always Wanted a Brother | E
+Milele | E
+Bye Bye | E
+Tell Me It's You | E
+We Go Together | E
+We're Back | E
+What Could Be Better Than This? | E
+Get Lost | E
+Can I Get a Chee Hoo? | E
+Welcome to Rosas | E
+At All Costs | E
+I'm a Star | E
+Knowing What I Know Now | E
+This Is the Thanks I Get?! | E
+Frozen Heart | E
+All Is Found | E
+Healing Incantation | E
+Immortals | E
+When Can I See You Again? | E
+Sugar Rush | E
+A Place Called Slaughter Race | E
+Zero | E
+I Thought I Lost You | E
+Little Wonders | E
+Speechless | E
+Evermore | E
+How Does a Moment Last Forever | E
+Days in the Sun | E
+Wild Uncharted Waters | E
+For the First Time | E
+The Scuttlebutt | E
+The Place Where Lost Things Go | E
+Trip a Little Light Fantastic | E
+Can You Imagine That? | E
+A Cover Is Not the Book | E
+Nowhere to Go but Up | E
+Underneath the Lovely London Sky | E
+Stay Awake | E
+Fidelity Fiduciary Bank | E
+The Perfect Nanny | E
+I Love to Laugh | E
+Colonel Hathi's March | The Elephant Song | E
+My Own Home | E
+Ev'rybody Wants to Be a Cat | E
+Whistle-Stop | E
+The Work Song | E
+Hail to the Princess Aurora | E
+I Wonder | E
+The Silly Song | The Dwarfs' Yodel Song | E
+One Song | E
+Waiting on a Wish | E
+Song of the Roustabouts | E
+Let's Sing a Gay Little Spring Song | E
+A Pirate's Life | E
+La La Lu | E
+Dalmatian Plantation | E
+That's What Makes the World Go Round | E
+The Rescue Aid Society | E
+Tomorrow Is Another Day | E
+Goodbye May Seem Forever | E
+Lack of Education | E
+A Huntin' Man | E
+Streets of Gold | E
+Perfect Isn't Easy | E
+Good Company | E
+Perfect World | E
+My Funny Friend and Me | E
+I'm Still Here | E
+Little Patch of Heaven | E
+Woody's Roundup | E
+Find Yourself | E
+Everyone Knows Juanita | E
+Steal the Show | E
+1 True Love | E
+U Know What's Up | E
+The Time of Your Life | E
+Happy Working Song | E
+That's How You Know | E
+True Love's Kiss | E
+So Close | E
+Ever Ever After | E
+Making Today a Perfect Day | E
+That Time of Year | E
+When We're Together | E
+It's Not Easy | E
+Seize the Day | E
+Santa Fe | E
+King of New York | E
+Carrying the Banner | E
+Man or Muppet | E
+Life's a Happy Song | E
+Breaking Free | E
+We're All in This Together | E
+Get'cha Head in the Game | E
+Start of Something New | E
+Bop to the Top | E
+What Time Is It | E
+The Climb | E
+Substitutiary Locomotion | E
+Finding the Way | E
 
 ## music-0017 | easy | Name a Christmas song or carol
 Jingle Bells | C
-Silent Night | C
+Silent Night | Stille Nacht; Noche de Paz; Douce nuit | C
 All I Want for Christmas Is You | C
 Last Christmas | C
 White Christmas | C
@@ -2617,13 +4930,13 @@ Jingle Bell Rock | U
 Frosty the Snowman | U
 Santa Claus Is Comin' to Town | U
 Let It Snow! Let It Snow! Let It Snow! | Let It Snow | U
-O Holy Night | U
+O Holy Night | Minuit, chrétiens; Cantique de Noël | U
 Joy to the World | U
 Rockin' Around the Christmas Tree | U
 Do They Know It's Christmas? | U
 Silver Bells | U
 Hark! The Herald Angels Sing | R
-O Come, All Ye Faithful | R
+O Come, All Ye Faithful | Adeste Fideles | R
 Away in a Manger | R
 The Little Drummer Boy | R
 Fairytale of New York | R
@@ -2650,7 +4963,7 @@ Mistletoe | R
 Santa Tell Me | R
 Lonely This Christmas | R
 2000 Miles | R
-Mary's Boy Child | R
+Mary's Boy Child | Mary's Boy Child – Oh My Lord | R
 I Believe in Father Christmas | R
 Walking in the Air | R
 Saviour's Day | R
@@ -2659,13 +4972,13 @@ O Little Town of Bethlehem | R
 God Rest Ye Merry, Gentlemen | R
 We Three Kings | R
 It Came Upon the Midnight Clear | R
-Angels We Have Heard on High | R
+Angels We Have Heard on High | Les Anges dans nos campagnes; Gloria in excelsis Deo | R
 O Christmas Tree | O Tannenbaum | R
 Once in Royal David's City | R
 Good King Wenceslas | E
 The Twelve Days of Christmas | 12 Days of Christmas | E
 Mistletoe and Wine | E
-Wonderful Christmastime | E
+Wonderful Christmastime | Simply Having a Wonderful Christmastime | E
 Driving Home for Christmas | E
 Happy Xmas (War Is Over) | Happy Xmas | E
 O Come, O Come, Emmanuel | E
@@ -2676,7 +4989,7 @@ Go Tell It on the Mountain | E
 Up on the Housetop | E
 Little Saint Nick | E
 Jolly Old Saint Nicholas | E
-Here We Come A-wassailing | Wassail Song | E
+Here We Come A-wassailing | Wassail Song; Here We Come A-caroling | E
 What Child Is This? | E
 I Saw Three Ships | E
 The Holly and the Ivy | E
@@ -2716,7 +5029,7 @@ Wombling Merry Christmas | E
 Little Donkey | E
 Infant Holy, Infant Lowly | E
 Of the Father's Love Begotten | E
-Lo, How a Rose E'er Blooming | E
+Lo, How a Rose E'er Blooming | Es ist ein Ros entsprungen | E
 Personent Hodie | E
 Riu Riu Chiu | E
 See Amid the Winter's Snow | E
@@ -2751,6 +5064,71 @@ Stop the Cavalry | L
 Ding Dong Merrily on High | L
 Coventry Carol | M
 Gaudete | M
+A Marshmallow World | Marshmallow World | E
+Merry Christmas Baby | E
+Back Door Santa | E
+Nuttin' for Christmas | E
+Father Christmas | E
+Merry Christmas (I Don't Want to Fight Tonight) | E
+All Alone on Christmas | E
+Grown-Up Christmas List | E
+Where Are You Christmas? | E
+Believe | E
+Hot Chocolate | E
+When Christmas Comes to Town | E
+Somewhere in My Memory | E
+Christmas Is Coming | E
+Love Came Down at Christmas | E
+A Great and Mighty Wonder | E
+The Angel Gabriel | Gabriel's Message | E
+Sans Day Carol | E
+The Cherry Tree Carol | E
+Past Three O'Clock | E
+Tu scendi dalle stelle | E
+Los Peces en el Río | E
+Campana sobre campana | E
+Mi Burrito Sabanero | E
+Mary Had a Baby | E
+Rise Up, Shepherd, and Follow | E
+Children, Go Where I Send Thee | E
+Sing We Now of Christmas | Noël nouvelet | E
+Huron Carol | Twas in the Moon of Wintertime | E
+The Wexford Carol | E
+Kling Glöckchen | E
+Leise rieselt der Schnee | E
+Morgen, Kinder, wird's was geben | E
+Ihr Kinderlein, kommet | E
+Vom Himmel hoch | E
+Fröhliche Weihnacht überall | E
+Petit Papa Noël | E
+Vive le vent | E
+8 Days of Christmas | E
+Shake Up Christmas | E
+You Make It Feel Like Christmas | E
+Text Me Merry Christmas | E
+Santa Claus Is Back in Town | E
+If Every Day Was Like Christmas | E
+Merry Christmas, Happy Holidays | E
+Like It's Christmas | E
+I Want a Hippopotamus for Christmas | E
+Dominick the Donkey | E
+The Most Wonderful Day of the Year | E
+We Need a Little Christmas | E
+Christmas Island | E
+Count Your Blessings (Instead of Sheep) | Count Your Blessings | E
+Toyland | E
+Christmas in Killarney | E
+The Little Boy That Santa Claus Forgot | E
+Old Toy Trains | E
+Christmas at Ground Zero | E
+Good Christian Men, Rejoice | E
+Some Children See Him | E
+Sweet Little Jesus Boy | E
+Breath of Heaven (Mary's Song) | Breath of Heaven | E
+The Friendly Beasts | E
+Jesus Born on This Day | E
+The Christmas Shoes | E
+Little Christmas Tree | E
 
 ## music-0018 | easy | Name a Taylor Swift song
 notes: As of 2025
@@ -2935,6 +5313,81 @@ Tim McGraw | L
 Picture to Burn | L
 Seven | M
 Clara Bow | M
+The Outside | E
+Tied Together with a Smile | E
+I'm Only Me When I'm with You | E
+Invisible | E
+A Perfectly Good Heart | E
+Tell Me Why | E
+You're Not Sorry | E
+Change | E
+Jump Then Fall | E
+Untouchable | E
+Come In with the Rain | E
+Superstar | E
+The Other Side of the Door | E
+You All Over Me | E
+We Were Happy | E
+That's When | E
+Don't You | E
+Bye Bye Baby | E
+Innocent | E
+Haunted | E
+Last Kiss | E
+If This Was a Movie | E
+Electric Touch | E
+When Emma Falls in Love | E
+I Can See You | E
+Castles Crumbling | E
+Foolish One | E
+Timeless | E
+Treacherous | E
+Sad Beautiful Tragic | E
+The Lucky One | E
+Come Back... Be Here | E
+Girl at Home | E
+Babe | E
+Forever Winter | E
+Run | E
+The Very First Night | E
+All Too Well (10 Minute Version) | E
+Say Don't Go | E
+Suburban Legends | E
+So It Goes... | E
+Dancing with Our Hands Tied | E
+I Think He Knows | E
+False God | E
+It's Nice to Have a Friend | E
+All of the Girls You Loved Before | E
+Paris | E
+High Infidelity | E
+Glitch | E
+Dear Reader | E
+Hits Different | E
+You're Losing Me | E
+Florida!!! | E
+Guilty as Sin? | E
+Who's Afraid of Little Old Me? | E
+I Can Fix Him (No Really I Can) | I Can Fix Him | E
+loml | E
+The Smallest Man Who Ever Lived | E
+The Alchemy | E
+The Black Dog | E
+imgonnagetyouback | E
+The Albatross | E
+Chloe or Sam or Sophia or Marcus | E
+How Did It End? | E
+So High School | E
+I Hate It Here | E
+thanK you aIMee | E
+I Look in People's Windows | E
+The Prophecy | E
+Peter | E
+The Bolter | E
+Robin | E
+The Manuscript | E
+Christmases When You Were Mine | E
+Christmas Must Be Something More | E
 
 ## music-0019 | easy | Name an Elton John song
 Rocket Man | C
@@ -3091,6 +5544,183 @@ Mona Lisas and Mad Hatters | L
 Skyline Pigeon | L
 Lady Samantha | M
 Grey Seal | M
+Jamaica Jerk-Off | E
+Dirty Little Girl | E
+Social Disease | E
+Pinky | E
+Grimsby | E
+Dixie Lily | E
+Solar Prestige a Gammon | E
+You're So Static | E
+I've Seen the Saucers | E
+Stinker | E
+Tell Me When the Whistle Blows | E
+(Gotta Get a) Meal Ticket | Meal Ticket | E
+Dan Dare (Pilot of the Future) | Dan Dare | E
+I Feel Like a Bullet (In the Gun of Robert Ford) | I Feel Like a Bullet | E
+Street Kids | E
+Hard Luck Story | E
+Feed Me | E
+Billy Bones and the White Bird | E
+One Horse Town | E
+Boogie Pilgrim | E
+Shoulder Holster | E
+Out of the Blue | E
+Between Seventeen and Twenty | E
+The Wide-Eyed and Laughing | E
+Someone's Final Song | E
+Where's the Shoorah? | E
+If There's a God in Heaven (What's He Waiting For?) | E
+Idol | E
+Theme from a Non-Existent TV Series | E
+Blues for Baby and Me | E
+Midnight Creeper | E
+I'm Gonna Be a Teenage Idol | E
+Texan Love Song | E
+I Think I'm Going to Kill Myself | E
+Salvation | E
+Slave | E
+Amy | E
+All the Nasties | E
+Goodbye | E
+Son of Your Father | E
+No Shoe Strings on Louise | E
+The Cage | E
+Empty Sky | E
+Western Ford Gateway | E
+Lady What's Tomorrow | E
+Sails | E
+The Scaffold | E
+I Don't Care | E
+Big Dipper | E
+It Ain't Gonna Be Easy | E
+Georgia | E
+Shooting Star | E
+Madness | E
+Reverie | E
+Chasing the Crown | E
+Two Rooms at the End of the World | E
+White Lady White Powder | E
+Dear God | E
+Never Gonna Fall in Love Again | E
+Take Me Back | E
+Give Me the Love | E
+Breaking Down Barriers | E
+Heart in the Right Place | E
+Fascist Faces | E
+Heels of the Wind | E
+The Fox | E
+Spiteful Child | E
+Ball & Chain | E
+Legal Boys | E
+I Am Your Robot | E
+Where Have All the Good Times Gone? | E
+All Quiet on the Western Front | E
+Religion | E
+Crystal | E
+Whipping Boy | E
+Saint | E
+One More Arrow | E
+Restless | E
+Slow Down Georgie (She's Poison) | Slow Down Georgie | E
+Li'l 'Frigerator | E
+Burning Buildings | E
+Did He Shoot Her? | E
+This Town | E
+Cry to Heaven | E
+Satellite | E
+Tell Me What the Papers Say | E
+Candy by the Pound | E
+Shoot Down the Moon | E
+Hoop of Fire | E
+Don't Trust That Woman | E
+Leather Jackets | E
+Gypsy Heart | E
+Paris | E
+I Fall Apart | E
+Memory of Love | E
+Angeline | E
+Go It Alone | E
+Town of Plenty | E
+Japanese Hands | E
+Goodbye Marlon Brando | E
+The Camera Never Lies | E
+Heavy Traffic | E
+Poor Cow | E
+Since God Invented Girls | E
+Durban Deep | E
+Whispers | E
+Sleeping with the Past | E
+Stone's Throw from Hurtin' | E
+I Never Knew Her Name | E
+Amazes Me | E
+Sweat It Out | E
+Whitewash County | E
+The North | E
+When a Woman Doesn't Want You | E
+Emily | E
+On Dark Street | E
+Understanding Women | E
+House | E
+Cold | E
+Pain | E
+Belfast | E
+Latitude | E
+Please | E
+Man | E
+Lies | E
+Long Way from Happiness | E
+The End Will Come | E
+If the River Can Bend | E
+Love's Got a Lot to Answer For | E
+January | E
+I Can't Steer My Heart Clear of You | E
+Wicked Dreams | E
+The Emperor's New Clothes | E
+Dark Diamond | E
+Look Ma, No Hands | E
+American Triangle | E
+Birds | E
+The Wasteland | E
+Ballad of the Boy in the Red Shoes | E
+Love Her Like Me | E
+Mansfield | E
+Weight of the World | E
+Porch Swing in Tupelo | E
+Answer in the Sky | E
+Turn the Lights Out When You Leave | E
+My Elusive Drug | E
+They Call Her the Cat | E
+Freaks in Love | E
+All That I'm Allowed | E
+I Stop and I Breathe | E
+Too Many Tears | E
+It's Getting Dark in Here | E
+I Can't Keep This from You | E
+Just Like Noah's Ark | E
+Wouldn't Have You Any Other Way (NYC) | E
+Tinderbox | E
+And the House Fell Down | E
+Blues Never Fade Away | E
+I Must Have Lost It on the Wind | E
+Old 67 | E
+The Captain and the Kid | E
+Oceans Away | E
+The Ballad of Blind Tom | E
+Mexican Vacation (Kids in the Candlelight) | Mexican Vacation | E
+Voyeur | E
+The New Fever Waltz | E
+Wonderful Crazy Night | E
+A Good Heart | E
+Claw Hammer | E
+If It Wasn't for Bad | E
+(I'm Gonna) Love Me Again | Love Me Again | E
+Never Too Late | E
+Mama Can't Buy You Love | E
+Rock and Roll Madonna | E
+Snow Queen | E
+Val-Hala | E
+Medley (Yell Help/Wednesday Night/Ugly) | Yell Help | E
 
 ## music-0020 | medium | Name a famous guitarist
 Jimi Hendrix | Hendrix | C
@@ -3273,6 +5903,241 @@ Robert Johnson | L
 Johnny Marr | L
 Wes Montgomery | M
 Paco de Lucía | M
+Paul Kossoff | E
+C.C. DeVille | E
+George Lynch | E
+Vivian Campbell | E
+Phil Collen | E
+Steve Clark | E
+John Sykes | E
+Doug Aldrich | E
+Reb Beach | E
+Paul Gilbert | E
+Richie Kotzen | E
+Vinnie Moore | E
+Jason Becker | E
+Tony MacAlpine | E
+Michael Angelo Batio | E
+Guthrie Govan | E
+John Petrucci | E
+Alexi Laiho | E
+Uli Jon Roth | E
+Rudolf Schenker | E
+Matthias Jabs | E
+Mick Thomson | E
+Jim Root | E
+Wes Borland | E
+Stephen Carpenter | E
+Daron Malakian | E
+Brad Delson | E
+Mike Einziger | E
+Scott Ian | E
+Alex Skolnick | E
+Chuck Schuldiner | E
+Gary Holt | E
+Phil Campbell | E
+"Fast" Eddie Clarke | Eddie Clarke | E
+Brian Robertson | E
+Scott Gorham | E
+John Norum | E
+Paul Stanley | E
+Tommy Thayer | E
+Bruce Kulick | E
+Vito Bratta | E
+Jake E. Lee | E
+Brad Gillis | E
+Akira Takasaki | E
+Herman Li | E
+Sam Totman | E
+Tosin Abasi | E
+Misha Mansoor | E
+Plini | E
+Tim Henson | E
+Ichika Nito | E
+Yvette Young | E
+Mateus Asato | E
+Cory Wong | E
+Mike Campbell | E
+Stephen Stills | E
+Don Felder | E
+Bernie Leadon | E
+Randy Bachman | E
+Rick Nielsen | E
+Ted Nugent | E
+Ronnie Montrose | E
+Elliot Easton | E
+Jeff "Skunk" Baxter | Skunk Baxter; Jeff Baxter | E
+Walter Becker | E
+Steve Stevens | E
+Billy Duffy | E
+Will Sergeant | E
+John Squire | E
+Bernard Sumner | E
+Robert Smith | E
+Daniel Ash | E
+Andy Gill | E
+Tom Verlaine | E
+Richard Lloyd | E
+Lou Reed | E
+Sterling Morrison | E
+Joe Strummer | E
+Wilko Johnson | E
+Barney Kessel | E
+Tal Farlow | E
+Herb Ellis | E
+John Scofield | E
+Bill Frisell | E
+Mike Stern | E
+Lee Ritenour | E
+Earl Klugh | E
+Stanley Jordan | E
+Kurt Rosenwinkel | E
+Larry Coryell | E
+John Abercrombie | E
+Pat Martino | E
+Emily Remler | E
+Biréli Lagrène | E
+Stochelo Rosenberg | E
+Lenny Breau | E
+Narciso Yepes | E
+Christopher Parkening | E
+Sharon Isbin | E
+Ana Vidović | E
+Pepe Romero | E
+Manuel Barrueco | E
+David Russell | E
+Francisco Tárrega | E
+Fernando Sor | E
+Agustín Barrios | E
+Tomatito | E
+Vicente Amigo | E
+Sabicas | E
+Niño Ricardo | E
+Manitas de Plata | E
+Otis Rush | E
+Magic Sam | E
+Hubert Sumlin | E
+Jimmie Vaughan | E
+Johnny "Guitar" Watson | E
+Lonnie Johnson | E
+Blind Lemon Jefferson | E
+Blind Willie McTell | E
+Charley Patton | E
+Skip James | E
+R.L. Burnside | E
+Junior Kimbrough | E
+Mississippi Fred McDowell | E
+Taj Mahal | E
+Kenny Wayne Shepherd | E
+Walter Trout | E
+Robert Cray | E
+Keb' Mo' | E
+Eric Gales | E
+Christone "Kingfish" Ingram | Kingfish | E
+Samantha Fish | E
+Susan Tedeschi | E
+Joe Louis Walker | E
+Luther Allison | E
+Clarence "Gatemouth" Brown | Gatemouth Brown | E
+Earl Hooker | E
+Doc Watson | E
+Clarence White | E
+Tony Rice | E
+Norman Blake | E
+Jerry Reed | E
+Roy Clark | E
+Danny Gatton | E
+Brent Mason | E
+Steve Wariner | E
+Marty Stuart | E
+Pete Anderson | E
+Don Rich | E
+Roy Nichols | E
+Tommy Emmanuel | E
+Molly Tuttle | E
+Bert Jansch | E
+John Renbourn | E
+Davey Graham | E
+Richard Thompson | E
+Nick Drake | E
+John Martyn | E
+Martin Carthy | E
+Leo Kottke | E
+John Fahey | E
+Michael Hedges | E
+Bruce Cockburn | E
+Jimmy Nolen | E
+Catfish Collins | E
+Cornell Dupree | E
+Eric Gale | E
+Teenie Hodges | E
+Wah Wah Watson | E
+Ray Parker Jr. | E
+Al McKay | E
+Tash Sultana | E
+John Butler | E
+Mdou Moctar | E
+Vieux Farka Touré | E
+Marcus King | E
+Jared James Nichols | E
+Brad Whitford | E
+Steve Hunter | E
+Dick Wagner | E
+Martin Barre | E
+Alvin Lee | E
+Robin Trower | E
+Frank Marino | E
+Pat Travers | E
+Rick Derringer | E
+Steve Miller | E
+Elvin Bishop | E
+Mike Oldfield | E
+Bert Weedon | E
+Big Jim Sullivan | E
+Jimmy Bryant | E
+Cliff Gallup | E
+Paul Burlison | E
+Grady Martin | E
+Hank Garland | E
+Ike Turner | E
+Joan Jett | E
+Kaki King | E
+Jennifer Batten | E
+Courtney Barnett | E
+Lzzy Hale | E
+Memphis Minnie | E
+Elizabeth Cotten | E
+Maybelle Carter | Mother Maybelle Carter | E
+Nili Brosh | E
+Sophie Lloyd | E
+Jeff Healey | E
+Andy Timmons | E
+Greg Howe | E
+Shawn Lane | E
+Frank Gambale | E
+Scott Henderson | E
+Dave Grohl | E
+Chris Shiflett | E
+Pat Smear | E
+Dave Keuning | E
+Albert Hammond Jr. | E
+Nick Valensi | E
+Ed O'Brien | E
+Jonny Buckland | E
+Nick Zinner | E
+Myles Kennedy | E
+Robby Krieger | E
+Mick Ralphs | E
+Rick Parfitt | E
+Francis Rossi | E
+Janick Gers | E
+Phil Manzanera | E
+Mike Rutherford | E
+Trevor Rabin | E
+Vernon Reid | E
+Bill Nelson | E
+Mick Box | E
+Steve Winwood | E
 
 ## music-0021 | medium | Name a Bob Marley song
 notes: Bob Marley or Bob Marley and the Wailers
@@ -3404,6 +6269,32 @@ Duppy Conqueror | L
 Soul Rebel | L
 Rat Race | M
 Kaya | M
+So Jah S'eh | E
+Hallelujah Time | E
+One Foundation | E
+Trench Town | E
+Stiff Necked Fools | E
+Cheer Up | E
+Back Out | E
+Soul Almighty | E
+Try Me | E
+Memphis | E
+Riding High | E
+No Water | E
+Reaction | E
+My Sympathy | E
+Screw Face | E
+Craven Choke Puppy | E
+Sinner Man | E
+Chances Are | E
+Hurting Inside | I'm Hurting Inside | E
+Slogans | E
+Who Colt the Game | E
+Mr. Chatterbox | E
+Pound Get a Blow | E
+Rocking Steady | E
+Dreamland | E
+Brand New Second Hand | E
 
 ## music-0022 | easy | Name a Madonna song
 Like a Virgin | C
@@ -3573,6 +6464,43 @@ Secret | L
 Bedtime Story | L
 Burning Up | M
 Everybody | M
+Ain't No Big Deal | E
+Love Song | E
+Secret Garden | E
+I'd Rather Be Your Lover | E
+Don't Stop | E
+Candy Perfume Girl | E
+To Have and Not to Hold | E
+I Deserve It | E
+Nobody's Perfect | E
+I'm So Stupid | E
+I Love New York | E
+Push | E
+Heartbeat | E
+Some Girls | E
+I'm a Sinner | E
+Falling Free | E
+Best Night | E
+S.E.X. | E
+Killers Who Are Partying | E
+Crazy | E
+Come Alive | E
+Faz Gostoso | E
+Bitch I'm Loca | E
+I Don't Search I Find | E
+Looking for Mercy | E
+Extreme Occident | E
+Back That Up to the Beat | E
+Hey You | E
+Buenos Aires | E
+Sooner or Later | E
+More | E
+He's a Man | E
+Cry Baby | E
+I'm Going Bananas | E
+Now I'm Following You | E
+Back in Business | E
+Santa Baby | E
 
 ## music-0023 | medium | Name a Rolling Stones song
 (I Can't Get No) Satisfaction | Satisfaction | C
@@ -3754,6 +6682,129 @@ Happy | L
 Shattered | L
 Moonlight Mile | M
 Sister Morphine | M
+Till the Next Goodbye | E
+If You Really Want to Be My Friend | E
+Short and Curlies | E
+Fingerprint File | E
+Hide Your Love | E
+Can You Hear the Music | E
+Sweet Black Angel | E
+You Gotta Move | E
+I Got the Blues | E
+2000 Man | E
+She Smiled Sweetly | E
+Cool, Calm & Collected | E
+Please Go Home | E
+Doncha Bother Me | E
+I Am Waiting | E
+What to Do | E
+Little by Little | E
+I'm a King Bee | E
+Mona (I Need You Baby) | Mona | E
+Now I've Got a Witness | E
+Can I Get a Witness | E
+You Can Make It If You Try | E
+Walking the Dog | E
+Grown Up Wrong | E
+Everybody Needs Somebody to Love | E
+Pain in My Heart | E
+Oh Baby (We Got a Good Thing Goin') | E
+Surprise, Surprise | E
+What a Shame | E
+Susie Q | E
+Down Home Girl | E
+You Can't Catch Me | E
+I Can't Be Satisfied | E
+The Under Assistant West Coast Promotion Man | E
+One More Try | E
+Gotta Get Away | E
+Blue Turns to Grey | E
+I'm Movin' On | E
+Sad Day | E
+Long Long While | E
+Who's Driving Your Plane? | E
+Dance (Pt. 1) | Dance | E
+Send It to Me | E
+Let Me Go | E
+Indian Girl | E
+Where the Boys Go | E
+Down in the Hole | E
+All About You | E
+Tie You Up (The Pain of Love) | Tie You Up | E
+Wanna Hold You | E
+Feel On Baby | E
+Too Much Blood | E
+Pretty Beat Up | E
+Too Tough | E
+All the Way Down | E
+It Must Be Hell | E
+Fight | E
+Hold Back | E
+Too Rude | E
+Winning Ugly | E
+Back to Zero | E
+Dirty Work | E
+Had It with You | E
+Sleep Tonight | E
+Sad Sad Sad | E
+Terrifying | E
+Hold On to Your Hat | E
+Hearts for Sale | E
+Blinded by Love | E
+Can't Be Seen | E
+Continental Drift | E
+Break the Spell | E
+Slipping Away | E
+Sparks Will Fly | E
+The Worst | E
+New Faces | E
+Moon Is Up | E
+I Go Wild | E
+Brand New Car | E
+Sweethearts Together | E
+Suck on the Jugular | E
+Blinded by Rainbows | E
+Baby Break It Down | E
+Thru and Thru | E
+Mean Disposition | E
+Flip the Switch | E
+Low Down | E
+Already Over Me | E
+Gun Face | E
+You Don't Have to Mean It | E
+Out of Control | E
+Might as Well Get Juiced | E
+Always Suffering | E
+Too Tight | E
+Thief in the Night | E
+How Can I Stop | E
+Let Me Down Slow | E
+It Won't Take Long | E
+Rain Fall Down | E
+Back of My Hand | E
+She Saw Me Coming | E
+Biggest Mistake | E
+This Place Is Empty | E
+Oh No, Not You Again | E
+Dangerous Beauty | E
+Laugh, I Nearly Died | E
+Sweet Neo Con | E
+Look What the Cat Dragged In | E
+Driving Too Fast | E
+Infamy | E
+Get Close | E
+Depending on You | E
+Bite My Head Off | E
+Whole Wide World | E
+Dreamy Skies | E
+Live by the Sword | E
+Driving Me Too Hard | E
+Tell Me Straight | E
+Rolling Stone Blues | E
+One More Shot | E
+Plundered My Soul | E
+No Spare Parts | E
+Scarlet | E
 
 ## music-0024 | easy | Name a girl group
 Spice Girls | C
@@ -3908,6 +6959,83 @@ Mis-Teeq | L
 The Chiffons | L
 Honeyz | M
 Cleopatra | M
+Liberty X | E
+No Angels | E
+Monrose | E
+Girlfriend | E
+Scandal'us | E
+OMG Girlz | E
+June's Diary | E
+Citizen Queen | E
+Warpaint | E
+The Aces | E
+The Linda Lindas | E
+The Beaches | E
+Muna | E
+Boygenius | E
+Savages | E
+Dum Dum Girls | E
+Vivian Girls | E
+Le Tigre | E
+Babes in Toyland | E
+Luscious Jackson | E
+Bratmobile | E
+Hinds | E
+Las Ketchup | E
+The Ikettes | E
+The Raelettes | E
+The Ritchie Family | E
+Apollonia 6 | E
+Seduction | E
+Sweet Sensation | E
+The Cover Girls | E
+S.E.S. | E
+Fin.K.L | E
+Baby V.O.X | E
+T-ara | E
+Sistar | E
+Miss A | E
+4Minute | E
+After School | E
+Apink | E
+AOA | E
+EXID | E
+GFriend | E
+Momoland | E
+Kep1er | E
+STAYC | E
+NMIXX | E
+Fifty Fifty | E
+Kiss of Life | E
+ILLIT | E
+Hearts2Hearts | E
+Loona | E
+fromis_9 | E
+Dreamcatcher | E
+Oh My Girl | E
+Brown Eyed Girls | E
+Girl's Day | E
+Speed | E
+Momoiro Clover Z | E
+Nogizaka46 | E
+Sakurazaka46 | Keyakizaka46 | E
+Hinatazaka46 | E
+BiSH | E
+Babymetal | E
+NiziU | E
+XG | E
+Princess Princess | E
+Candies | E
+S.H.E | E
+SNH48 | E
+Serebro | E
+VIA Gra | E
+Bellefire | E
+Girls Can't Catch | E
+Pistol Annies | E
+Runaway June | E
+The Bluebelles | Patti LaBelle and the Bluebelles | E
+Hey Violet | E
 
 ## music-0025 | hard | Name an opera
 The Magic Flute | Die Zauberflöte | C
@@ -4088,6 +7216,228 @@ Wozzeck | L
 Salome | L
 Akhnaten | M
 Einstein on the Beach | M
+Ariodante | E
+Orlando | E
+Agrippina | E
+Tamerlano | E
+Rodelinda | E
+Radamisto | E
+Partenope | E
+Semele | E
+King Arthur | E
+The Fairy-Queen | E
+The Indian Queen | E
+Les Indes galantes | E
+Platée | E
+Castor et Pollux | E
+Dardanus | E
+Atys | E
+Médée | Medea | E
+Lucio Silla | E
+Mitridate, re di Ponto | Mitridate | E
+Il re pastore | E
+Bastien und Bastienne | E
+Zaide | E
+La finta giardiniera | E
+The Impresario | Der Schauspieldirektor | E
+Il ritorno d'Ulisse in patria | The Return of Ulysses | E
+Euridice | E
+La Calisto | E
+Giasone | E
+La serva padrona | E
+Il matrimonio segreto | E
+Tancredi | E
+Armida | E
+The Thieving Magpie | La gazza ladra | E
+Il viaggio a Reims | E
+La donna del lago | E
+Ermione | E
+Anna Bolena | E
+Maria Stuarda | E
+Roberto Devereux | E
+Lucrezia Borgia | E
+La favorite | La favorita | E
+Linda di Chamounix | E
+Il pirata | E
+I Capuleti e i Montecchi | E
+Beatrice di Tenda | E
+I Lombardi | E
+Stiffelio | E
+La battaglia di Legnano | E
+I due Foscari | E
+Giovanna d'Arco | E
+I masnadieri | E
+Il corsaro | E
+Oberto | E
+Un giorno di regno | E
+The Sicilian Vespers | Les vêpres siciliennes; I vespri siciliani | E
+Aroldo | E
+Jérusalem | E
+Hérodiade | E
+Le Cid | E
+Don Quichotte | E
+Cendrillon | E
+Esclarmonde | E
+Le jongleur de Notre-Dame | E
+Mireille | E
+La Juive | E
+Le prophète | E
+L'Africaine | E
+Robert le diable | E
+Dinorah | E
+Djamileh | E
+La jolie fille de Perth | E
+Benvenuto Cellini | E
+Béatrice et Bénédict | E
+Le roi d'Ys | E
+L'heure espagnole | E
+L'enfant et les sortilèges | E
+Ariane et Barbe-bleue | E
+Les mamelles de Tirésias | E
+La voix humaine | E
+Saint François d'Assise | E
+Fierrabras | E
+Oberon | E
+Euryanthe | E
+Der Vampyr | E
+Martha | E
+The Merry Wives of Windsor | Die lustigen Weiber von Windsor | E
+Zar und Zimmermann | E
+Der Wildschütz | E
+Genoveva | E
+Rienzi | E
+Die Feen | E
+Das Liebesverbot | E
+Königskinder | E
+Die schweigsame Frau | E
+Arabella | E
+Capriccio | E
+Daphne | E
+Intermezzo | E
+Die ägyptische Helena | E
+Der Kaiser von Atlantis | E
+Rise and Fall of the City of Mahagonny | Mahagonny | E
+Die Soldaten | E
+Die Gezeichneten | E
+Cardillac | E
+The Tsar's Bride | E
+Mozart and Salieri | E
+The Tale of Tsar Saltan | E
+The Legend of the Invisible City of Kitezh | Kitezh | E
+May Night | E
+Christmas Eve | E
+The Maid of Orleans | E
+The Enchantress | E
+Cherevichki | E
+Betrothal in a Monastery | E
+The Stone Guest | E
+The Demon | E
+Aleko | E
+Francesca da Rimini | E
+Dalibor | E
+Libuše | E
+The Devil and Kate | E
+The Excursions of Mr. Brouček | E
+Halka | E
+Straszny dwór | The Haunted Manor | E
+King Roger | E
+Bánk bán | E
+Háry János | E
+Owen Wingrave | E
+Curlew River | E
+Noye's Fludde | E
+Paul Bunyan | E
+The Midsummer Marriage | E
+King Priam | E
+Riders to the Sea | E
+Hugh the Drover | E
+The Pilgrim's Progress | E
+Savitri | E
+The Wreckers | E
+Punch and Judy | E
+Gawain | E
+The Mask of Orpheus | E
+The Tempest | E
+Powder Her Face | E
+The Minotaur | E
+Ivanhoe | E
+Four Saints in Three Acts | E
+The Mother of Us All | E
+Regina | E
+Of Mice and Men | E
+Lizzie Borden | E
+The Crucible | E
+The Ballad of Baby Doe | E
+Antony and Cleopatra | E
+A View from the Bridge | E
+Moby-Dick | E
+Cold Mountain | E
+Champion | E
+The Hours | E
+Little Women | E
+A Streetcar Named Desire | E
+The Ghosts of Versailles | E
+The Fall of the House of Usher | E
+The Voyage | E
+The Perfect American | E
+Appomattox | E
+A Flowering Tree | E
+Girls of the Golden West | E
+L'amour de loin | E
+Trouble in Tahiti | E
+A Quiet Place | E
+The Medium | E
+The Telephone | E
+The Saint of Bleecker Street | E
+Lost in the Stars | E
+L'anima del filosofo | E
+Paride ed Elena | E
+Iphigénie en Aulide | E
+La belle Hélène | E
+La Périchole | E
+La Vie parisienne | E
+The Grand Duchess of Gerolstein | La Grande-Duchesse de Gérolstein | E
+The Gypsy Baron | Der Zigeunerbaron | E
+A Night in Venice | Eine Nacht in Venedig | E
+The Land of Smiles | Das Land des Lächelns | E
+Giuditta | E
+The Csárdás Princess | Die Csárdásfürstin | E
+Patience | E
+Ruddigore | E
+Princess Ida | E
+The Sorcerer | E
+Utopia, Limited | E
+Le Villi | E
+Edgar | E
+L'amico Fritz | E
+Iris | E
+Zazà | E
+L'arlesiana | E
+Fedora | E
+La Wally | E
+Il segreto di Susanna | E
+L'amore dei tre re | E
+The Nightingale | Le Rossignol | E
+Oedipus Rex | E
+Mavra | E
+La muette de Portici | E
+Fra Diavolo | E
+Le postillon de Lonjumeau | E
+A Village Romeo and Juliet | E
+Œdipe | E
+Maskarade | E
+The Passenger | E
+Elegy for Young Lovers | E
+The Bassarids | E
+Orlando furioso | E
+Farnace | E
+Bajazet | E
+Il pomo d'oro | E
+Zoroastre | E
+Thésée | E
+Le devin du village | E
+Prima la musica e poi le parole | E
+Ariane | E
 
 ## music-0026 | easy | Name a Beyoncé song
 notes: Solo career songs
@@ -4234,6 +7584,25 @@ Pretty Hurts | L
 Daddy Lessons | L
 Green Light | M
 Upgrade U | M
+Lay Up Under Me | E
+Ring Off | E
+All Up in Your Mind | E
+II Hands II Heaven | E
+Dolly P | E
+Still in Love (Kissing You) | E
+That's Why You're Beautiful | E
+My Power | E
+Nile | E
+Before I Let Go | E
+Be Alive | E
+Rise Up | E
+Lost Yo Mind | E
+World Wide Woman | E
+If | E
+Creole | E
+Welcome to Hollywood | E
+Beyoncé Interlude | E
+Smoke Hour II | E
 
 ## music-0027 | hard | Name an artist who recorded for Motown
 Stevie Wonder | C
@@ -4333,6 +7702,34 @@ Jimmy Ruffin | L
 David Ruffin | L
 The Contours | M
 Shorty Long | M
+Chuck Jackson | E
+Sisters Love | E
+Mary Wilson | E
+The Andantes | E
+Tony Martin | E
+Sammy Davis Jr. | E
+Jerry Butler | E
+Stone City Band | E
+Bunny DeBarge | E
+Chico DeBarge | E
+Bettye LaVette | E
+José Feliciano | E
+98 Degrees | E
+The Boys | E
+Vanity | E
+Q-Tip | E
+Smino | E
+The Mynah Birds | E
+R. Dean Taylor | E
+Stephanie Mills | E
+Blinky | E
+Bobby Nunn | E
+Ozone | E
+Little Stevie Wonder | E
+Diana Ross & the Supremes | E
+Jackie Jackson | E
+Debbie Dean | E
+Martha Reeves and the Vandellas | E
 
 ## music-0028 | easy | Name a stage musical
 notes: Broadway or West End musicals
@@ -4519,6 +7916,134 @@ Carousel | L
 Pippin | L
 Show Boat | M
 Assassins | M
+Aspects of Love | E
+The Woman in White | E
+Cinderella | E
+Bombay Dreams | E
+The Beautiful Game | E
+By Jeeves | E
+Stephen Ward | E
+Tell Me on a Sunday | E
+Song and Dance | E
+Martin Guerre | E
+The Pirate Queen | E
+Hercules | E
+Strictly Ballroom | E
+Dirty Rotten Scoundrels | E
+Something Rotten! | E
+A Gentleman's Guide to Love and Murder | E
+Elf | E
+Flashdance | E
+Pretty Woman | E
+Aida | E
+Spider-Man: Turn Off the Dark | E
+Rocky | E
+Big | E
+Calamity Jane | E
+Singin' in the Rain | E
+An American in Paris | E
+Top Hat | E
+Irving Berlin's White Christmas | White Christmas | E
+Holiday Inn | E
+Crazy for You | E
+On Your Feet! | E
+Summer: The Donna Summer Musical | E
+The Cher Show | E
+A Beautiful Noise | E
+Water for Elephants | E
+The Notebook | E
+Boop! The Musical | Boop! | E
+Just in Time | E
+Smash | E
+Real Women Have Curves | E
+Floyd Collins | E
+Dead Outlaw | E
+Buena Vista Social Club | E
+Once Upon a Mattress | E
+Here Lies Love | E
+Parade | E
+Paradise Square | E
+Girl from the North Country | E
+Diana | E
+The Lightning Thief | E
+SpongeBob SquarePants | E
+Escape to Margaritaville | E
+Head over Heels | E
+King Kong | E
+Bad Cinderella | E
+New York, New York | E
+Harmony | E
+How to Dance in Ohio | E
+Lempicka | E
+Illinoise | E
+Swept Away | E
+Of Thee I Sing | E
+Pal Joey | E
+Finian's Rainbow | E
+Can-Can | E
+Li'l Abner | E
+Flower Drum Song | E
+Carnival! | E
+Little Me | E
+Stop the World – I Want to Get Off | E
+She Loves Me | E
+I Do! I Do! | E
+1776 | E
+Two Gentlemen of Verona | E
+Seesaw | E
+Raisin | E
+Shenandoah | E
+Pacific Overtures | E
+I Love My Wife | E
+On the Twentieth Century | E
+Ain't Misbehavin' | E
+The Best Little Whorehouse in Texas | E
+They're Playing Our Song | E
+Barnum | E
+Big River | E
+The Mystery of Edwin Drood | E
+The Will Rogers Follies | E
+Once on This Island | E
+Jelly's Last Jam | E
+Kiss of the Spider Woman | E
+Tommy | The Who's Tommy | E
+Passion | E
+Victor/Victoria | E
+Bring in 'da Noise, Bring in 'da Funk | E
+Titanic | E
+The Life | E
+Contact | E
+Seussical | E
+Movin' Out | E
+Taboo | E
+The Boy from Oz | E
+Caroline, or Change | E
+The 25th Annual Putnam County Spelling Bee | E
+Curtains | E
+Xanadu | E
+Young Frankenstein | E
+Passing Strange | E
+Fela! | E
+The Addams Family | E
+Leap of Faith | E
+After Midnight | E
+If/Then | E
+Bullets Over Broadway | E
+Finding Neverland | E
+Shuffle Along | E
+Tuck Everlasting | E
+Bandstand | E
+Natasha, Pierre & The Great Comet of 1812 | The Great Comet | E
+Made in Dagenham | E
+Bend It Like Beckham | E
+Mrs Henderson Presents | E
+Betty Blue Eyes | E
+From Here to Eternity | E
+The Last Ship | E
+The Lord of the Rings | E
+Gone with the Wind | E
+Daddy Long Legs | E
+Dusty | E
 
 ## music-0029 | easy | Name a country music singer
 Dolly Parton | Parton | C
@@ -4702,6 +8227,139 @@ Buck Owens | L
 George Jones | L
 Jimmie Rodgers | M
 Hank Snow | M
+Ronnie Dunn | E
+Kix Brooks | E
+Hillary Scott | E
+Gary LeVox | E
+Chase Rice | E
+Jon Pardi | E
+Kip Moore | E
+Chris Lane | E
+Scotty McCreery | E
+Dylan Scott | E
+Mitchell Tenpenny | E
+Morgan Evans | E
+Ingrid Andress | E
+Elle King | E
+RaeLynn | E
+Cassadee Pope | E
+Danielle Bradbery | E
+Lindsay Ell | E
+Jimmie Allen | E
+Tenille Townes | E
+Granger Smith | E
+Easton Corbin | E
+Justin Moore | E
+Randy Houser | E
+Frankie Ballard | E
+Warren Zeiders | E
+Oliver Anthony | E
+Koe Wetzel | E
+Sierra Ferrell | E
+Colter Wall | E
+Charley Crockett | E
+Cody Jinks | E
+Ryan Bingham | E
+Jamey Johnson | E
+Brandi Carlile | E
+Lucinda Williams | E
+Iris DeMent | E
+Nanci Griffith | E
+Rosanne Cash | E
+Rodney Crowell | E
+Carlene Carter | E
+Gram Parsons | E
+Gillian Welch | E
+Alison Krauss | E
+Ralph Stanley | E
+Bill Monroe | E
+Lester Flatt | E
+Jimmy Martin | E
+Del McCoury | E
+Rhonda Vincent | E
+Spade Cooley | E
+Hank Thompson | E
+Jean Shepard | E
+Connie Smith | E
+Norma Jean | E
+Jan Howard | E
+Jeannie Seely | E
+Louise Mandrell | E
+Janie Fricke | E
+Sylvia | E
+Juice Newton | E
+Holly Dunn | E
+Naomi Judd | E
+Mindy McCready | E
+Chely Wright | E
+Jessica Andrews | E
+Julie Roberts | E
+Don Gibson | E
+Hank Locklin | E
+Ferlin Husky | E
+Stonewall Jackson | E
+Carl Smith | E
+Jim Ed Brown | E
+George Hamilton IV | E
+Dave Dudley | E
+Red Sovine | E
+Del Reeves | E
+Jerry Reed | E
+Johnny Rodriguez | E
+Moe Bandy | E
+Gene Watson | E
+Joe Stampley | E
+Vern Gosdin | E
+Earl Thomas Conley | E
+John Anderson | E
+Lee Greenwood | E
+T. G. Sheppard | E
+John Conlee | E
+Gary Morris | E
+Steve Wariner | E
+Dan Seals | E
+Ricky Van Shelton | E
+Doug Stone | E
+Billy Dean | E
+Hal Ketchum | E
+Marty Stuart | E
+Joe Nichols | E
+Neal McCoy | E
+Ty Herndon | E
+David Lee Murphy | E
+Chris Cagle | E
+Andy Griggs | E
+Phil Vassar | E
+Darryl Worley | E
+Jack Ingram | E
+Pat Green | E
+Dustin Lynch | E
+Brantley Gilbert | E
+Hank Williams III | E
+Shooter Jennings | E
+Jerry Jeff Walker | E
+Gary Stewart | E
+Billy Joe Shaver | E
+Ray Wylie Hubbard | E
+Robert Earl Keen | E
+Joe Ely | E
+Olivia Newton-John | E
+Tucker Wetmore | E
+Zach Top | E
+Dylan Gossett | E
+Kameron Marlowe | E
+Corey Kent | E
+Conner Smith | E
+Ian Munsick | E
+Jimmy Dean | E
+Jimmy Wayne | E
+Ernest | E
+Patsy Montana | E
+Maybelle Carter | E
+A.P. Carter | E
+Sara Carter | E
+Kenny Price | E
+Jimmie Davis | E
 
 ## music-0030 | easy | Name an Ed Sheeran song
 notes: As of 2025
@@ -4823,6 +8481,12 @@ Drunk | L
 Nancy Mulligan | L
 Wake Me Up | M
 Boat | M
+Things I Haven't Told You | E
+Sofa | E
+Let It Out | E
+Fire Alarms | E
+F64 | E
+Opening | E
 
 ## music-0031 | easy | Name a Rihanna song
 Umbrella | C
@@ -4931,6 +8595,15 @@ Hard | L
 Birthday Cake | L
 If It's Lovin' That You Want | M
 Break It Off | M
+The Last Song | E
+Crazy Little Thing Called Love | E
+Selfish Girl | E
+You Don't Love Me (No, No, No) | You Don't Love Me | E
+The Last Time | E
+Towards the Sun | E
+Dancing in the Dark | E
+As Real as You and Me | E
+Red Lipstick | E
 
 ## music-0032 | medium | Name a Bee Gees song
 Stayin' Alive | C
@@ -5047,6 +8720,92 @@ Alone | L
 Spicks and Specks | L
 World | M
 Holiday | M
+In the Summer of His Years | E
+And the Sun Will Shine | E
+Harry Braff | E
+Sir Geoffrey Saved the World | E
+Let There Be Love | E
+The Earnest of Being George | E
+Claustrophobia | E
+Peace of Mind | E
+I Am the World | E
+Baby as You Turn Away | E
+Songbird | E
+All This Making Love | E
+Lovers | E
+Can't Keep a Good Man Down | E
+The Way It Was | E
+Reaching Out | E
+Living Together | E
+I'm Satisfied | E
+Until | E
+Paradise | E
+Don't Fall in Love with Me | E
+Soldiers | E
+I Still Love You | E
+Nothing Could Be Good | E
+Cryin' Every Day | E
+Be Who You Are | E
+I Love You Too Much | E
+Breakout | E
+Life Goes On | E
+Live or Die (Hold Me Like a Child) | Live or Die | E
+Giving Up the Ghost | E
+The Longest Night | E
+This Is Your Life | E
+Angela | E
+Crazy for Your Love | E
+Backtafunk | E
+Bodyguard | E
+It's My Neighborhood | E
+Tears | E
+Flesh and Blood | E
+Wish You Were Here | E
+House of Shame | E
+Tokyo Nights | E
+High Civilization | E
+When He's Gone | E
+Happy Ever After | E
+Party with No Name | E
+Ghost Train | E
+Dimensions | E
+The Only Love | E
+Evolution | E
+Human Sacrifice | E
+How to Fall in Love, Part 1 | How to Fall in Love | E
+Omega Man | E
+Haunted House | E
+Anything for You | E
+Blue Island | E
+Above and Beyond | E
+Fallen Angel | E
+Decadance | E
+I Surrender | E
+I Will | E
+Obsessions | E
+Irresistible Force | E
+With My Eyes Closed | E
+Miracles Happen | E
+Smoke and Mirrors | E
+Closer Than Close | E
+My Lover's Prayer | E
+Déjà Vu | E
+Walking on Air | E
+Loose Talk Costs Lives | E
+The Extra Mile | E
+Voice in the Wilderness | E
+Sun in My Morning | E
+Never Say Never Again | E
+Edison | E
+Suddenly | E
+You'll Never See My Face Again | E
+The Lord | E
+Bury Me Down by the River | E
+My Thing | E
+Then You Left Me | E
+Sweetheart | E
+Give Your Best | E
+Seven Seas Symphony | E
 
 ## music-0033 | medium | Name a famous drummer
 Ringo Starr | Ringo | C
@@ -5229,6 +8988,108 @@ Tony Williams | L
 Ian Paice | Paice | L
 Clyde Stubblefield | Stubblefield | M
 Hal Blaine | M
+Carter Beauford | E
+Danny Seraphine | E
+Jon Fishman | E
+Bill Kreutzmann | E
+Mickey Hart | E
+Baby Dodds | E
+Zutty Singleton | E
+Big Sid Catlett | Sid Catlett | E
+Dave Tough | E
+Cozy Cole | E
+Ed Thigpen | E
+Connie Kay | E
+Billy Hart | E
+Al Foster | E
+Jeff "Tain" Watts | Tain Watts | E
+Eric Harland | E
+Nate Smith | E
+Chris Dave | E
+Karriem Riggins | E
+Scott Raynor | E
+Tommy Clufetos | E
+Eric Singer | E
+Peter Criss | E
+Deen Castronovo | E
+Jimmy DeGrasso | E
+Tim Alexander | E
+Matt Chamberlain | E
+Mike Mangini | E
+Morgan Rose | E
+John Dolmayan | E
+David Silveria | E
+Paul Bostaph | E
+Charlie Benante | E
+Pete Sandoval | E
+Hellhammer | E
+George Kollias | E
+Eloy Casagrande | E
+Matt Nicholls | E
+Arejay Hale | E
+Chad Wackerman | E
+Glenn Kotche | E
+Janet Weiss | E
+Steve Shelley | E
+Sandy West | E
+Honey Lantree | E
+Viola Smith | E
+Anika Nilles | E
+Senri Kawaguchi | E
+Rick Buckler | E
+Budgie | E
+Jon Moss | E
+Mel Gaynor | E
+Pete Thomas | E
+Steve White | E
+Chris Sharrock | E
+Gary Powell | E
+Tony Thompson | E
+Yogi Horton | E
+Ricky Lawson | E
+Sonny Emory | E
+Teddy Campbell | E
+Aaron Spears | E
+Tony Royster Jr. | E
+Thomas Pridgen | E
+Michael Giles | E
+John Coghlan | E
+Corky Laing | E
+Jerry Shirley | E
+Simon Kirke | E
+Dave Mattacks | E
+Les Binks | E
+Bev Bevan | E
+Clive Bunker | E
+Barriemore Barlow | E
+Phil Ehart | E
+John Panozzo | E
+Frankie Banali | E
+Bobby Blotzer | E
+Fred Coury | E
+A.J. Pero | E
+Eric Carr | E
+Joey Kramer | E
+Chris Slade | E
+Simon Wright | E
+Dave Clark | E
+Clem Cattini | E
+Keef Hartley | E
+Jon Hiseman | E
+Jim Capaldi | E
+Dino Danelli | E
+Dennis Elliott | E
+Dave Rowntree | E
+Gregg Bissonette | E
+Stanton Moore | E
+Ash Soan | E
+Jaki Liebezeit | E
+Klaus Dinger | E
+Fito de la Parra | E
+Sly Dunbar | E
+Carlton Barrett | E
+Mark Brzezicki | E
+Hannah Ford | E
 
 ## music-0034 | medium | Name a Whitney Houston song
 I Will Always Love You | C
@@ -5325,6 +9186,21 @@ I Belong to You | L
 Step by Step | L
 Miracle | M
 I Look to You | M
+Nobody Loves Me Like You Do | E
+You're Still My Man | E
+Anymore | E
+We Didn't Know | E
+I'm Knockin' | E
+I Love the Lord | E
+Hold On, Help Is on the Way | E
+You Were Loved | E
+Only That Girl | E
+Tell Me No | E
+Things You Say | E
+Dear John Letter | E
+One Wish (for Christmas) | One Wish | E
+The First Noel | E
+It Isn't, It Wasn't, It Ain't Never Gonna Be | E
 
 ## music-0035 | easy | Name a music festival
 Glastonbury | C
@@ -5506,6 +9382,140 @@ Boomtown | L
 Altamont Free Concert | Altamont | L
 Rock Werchter | M
 Fuji Rock Festival | Fuji Rock | M
+Sonisphere | E
+Truck Festival | E
+Y Not Festival | E
+Tramlines | E
+Standon Calling | E
+End of the Road | E
+Belladrum | E
+Mighty Hoopla | E
+Wilderness | E
+Shambala | E
+Beautiful Days | E
+2000 Trees | E
+ArcTanGent | E
+Rebellion Festival | E
+Fairport's Cropredy Convention | Cropredy | E
+Cheltenham Jazz Festival | E
+Glyndebourne | E
+The Proms | BBC Proms | E
+Aldeburgh Festival | E
+Salzburg Festival | E
+Bayreuth Festival | E
+Verbier Festival | E
+Lucerne Festival | E
+Tanglewood | E
+Ravinia Festival | E
+Aspen Music Festival | E
+Radio 1's Big Weekend | Big Weekend | E
+Capital Summertime Ball | Summertime Ball | E
+Jingle Ball | E
+iHeartRadio Music Festival | E
+Sea.Hear.Now | E
+Louder Than Life | E
+Aftershock | E
+Welcome to Rockville | E
+Sonic Temple | E
+BottleRock Napa Valley | BottleRock | E
+Hinterland | E
+Mountain Jam | E
+Gathering of the Vibes | E
+Bamboozle | E
+Wattstax | E
+Sanremo Music Festival | Sanremo | E
+Viña del Mar International Song Festival | Viña del Mar | E
+Printemps de Bourges | E
+Francofolies | E
+We Love Green | E
+Garorock | E
+Jazz à Juan | E
+Jazz in Marciac | E
+Nice Jazz Festival | E
+Southside Festival | E
+Highfield Festival | E
+Splash! | E
+Parookaville | E
+Nature One | E
+Mayday | E
+Summer Breeze | E
+Down the Rabbit Hole | E
+Best Kept Secret | E
+Amsterdam Dance Event | ADE | E
+Dekmantel | E
+Qlimax | E
+Thunderdome | E
+Les Ardentes | E
+Couleur Café | E
+BBK Live | E
+Arenal Sound | E
+Medusa Festival | E
+Viña Rock | E
+Resurrection Fest | E
+Cruïlla | E
+NOS Alive | E
+Super Bock Super Rock | E
+Paredes de Coura | E
+Rock in Rio Lisboa | E
+I-Days | E
+Firenze Rocks | E
+Umbria Jazz | E
+Gurtenfestival | E
+Openair St. Gallen | E
+Street Parade | E
+Frequency Festival | E
+Nova Rock | E
+Donauinselfest | E
+Electric Love | E
+Provinssi | E
+Bråvalla | E
+Sweden Rock Festival | E
+Tons of Rock | E
+Copenhell | E
+NorthSide | E
+Smukfest | E
+Tinderbox | E
+Colours of Ostrava | E
+Pohoda | E
+Outlook Festival | E
+Dimensions Festival | E
+Ultra Europe | E
+Hideout | E
+Rock in Japan | E
+Clockenflap | E
+Djakarta Warehouse Project | E
+Wonderfruit | E
+Sunburn Festival | E
+NH7 Weekender | E
+Pentaport Rock Festival | E
+Groovin the Moo | E
+Stereosonic | E
+Soundwave | E
+Byron Bay Bluesfest | Bluesfest | E
+Woodford Folk Festival | E
+Port Fairy Folk Festival | E
+Golden Plains | E
+Meredith Music Festival | E
+Listen Out | E
+Homegrown | E
+Lake of Stars | E
+Oppikoppi | E
+Rocking the Daisies | E
+Afropunk | E
+Mawazine | E
+Gnaoua World Music Festival | E
+Festival au Désert | E
+Corona Capital | E
+Cosquín Rock | E
+Rock al Parque | E
+Pal Norte | E
+Ceremonia | E
+RBC Bluesfest | Ottawa Bluesfest | E
+Heavy Montréal | E
+Pemberton Music Festival | E
+Wayhome | E
+Edgefest | E
+Glastonbury Festival | E
 
 ## music-0036 | medium | Name a famous jazz musician
 Louis Armstrong | Armstrong; Satchmo | C
@@ -5687,6 +9697,214 @@ Coleman Hawkins | L
 Sidney Bechet | Bechet | L
 King Oliver | M
 Bud Powell | M
+Billy Strayhorn | E
+Cootie Williams | E
+Bubber Miley | E
+Paul Gonsalves | E
+Harry Carney | E
+Clark Terry | E
+Thad Jones | E
+Chu Berry | E
+Don Byas | E
+Illinois Jacquet | E
+Gene Ammons | E
+Sonny Stitt | E
+Wardell Gray | E
+Jimmy Heath | E
+Benny Golson | E
+Joe Lovano | E
+Michael Brecker | E
+Randy Brecker | E
+Chris Potter | E
+Joshua Redman | E
+Dewey Redman | E
+Kenny Garrett | E
+Ravi Coltrane | E
+Alice Coltrane | E
+Nubya Garcia | E
+Tigran Hamasyan | E
+Kenny Barron | E
+Tommy Flanagan | E
+Red Garland | E
+Wynton Kelly | E
+Sonny Clark | E
+Bobby Timmons | E
+Cedar Walton | E
+Mulgrew Miller | E
+Vince Guaraldi | E
+Teddy Wilson | E
+Willie "The Lion" Smith | E
+Lil Hardin Armstrong | E
+Meade Lux Lewis | E
+Albert Ammons | E
+Kenny Dorham | E
+Blue Mitchell | E
+Booker Little | E
+Woody Shaw | E
+Nicholas Payton | E
+Wallace Roney | E
+Chris Botti | E
+Ambrose Akinmusire | E
+Christian Scott | E
+Bunny Berigan | E
+Henry "Red" Allen | Red Allen | E
+Doc Severinsen | E
+Al Hirt | E
+Herb Alpert | E
+Hugh Masekela | E
+Ibrahim Maalouf | E
+Tomasz Stańko | E
+Enrico Rava | E
+Kenny Wheeler | E
+J.J. Johnson | E
+Kai Winding | E
+Curtis Fuller | E
+Slide Hampton | E
+Frank Rosolino | E
+Trombone Shorty | E
+Barney Bigard | E
+Johnny Dodds | E
+Pee Wee Russell | E
+Buddy DeFranco | E
+Acker Bilk | E
+Red Norvo | E
+Cal Tjader | E
+Stefon Harris | E
+Jimmy Blanton | E
+Oscar Pettiford | E
+Percy Heath | E
+Milt Hinton | E
+Dave Holland | E
+Eberhard Weber | E
+Avishai Cohen | E
+Richard Bona | E
+John Patitucci | E
+Niels-Henning Ørsted Pedersen | E
+Jimmy Garrison | E
+Reggie Workman | E
+Chick Webb | E
+Jo Jones | E
+Billy Cobham | E
+Brian Blade | E
+Paul Motian | E
+Billy Higgins | E
+Joe Morello | E
+Louie Bellson | E
+Shelly Manne | E
+Barney Kessel | E
+Tal Farlow | E
+Herb Ellis | E
+John Scofield | E
+Bill Frisell | E
+Mike Stern | E
+Larry Coryell | E
+Pat Martino | E
+Charlie Byrd | E
+Lenny Breau | E
+Freddie Green | E
+Eddie Lang | E
+Allan Holdsworth | E
+Al Di Meola | E
+Lee Ritenour | E
+Mildred Bailey | E
+Helen Merrill | E
+Helen Humes | E
+Chris Connor | E
+Julie London | E
+Blossom Dearie | E
+Shirley Horn | E
+Dee Dee Bridgewater | E
+Dianne Reeves | E
+Nancy Wilson | E
+Jimmy Rushing | E
+Joe Williams | E
+Johnny Hartman | E
+Mark Murphy | E
+Madeleine Peyroux | E
+Melody Gardot | E
+Stacey Kent | E
+Cécile McLorin Salvant | E
+José James | E
+Jazzmeia Horn | E
+Lizz Wright | E
+Norma Winstone | E
+Annie Ross | E
+Jimmy McGriff | E
+Larry Young | E
+Jack McDuff | E
+Shirley Scott | E
+Joey DeFrancesco | E
+Richard "Groove" Holmes | E
+Dr. Lonnie Smith | E
+Joe Sample | E
+Lonnie Liston Smith | E
+Roy Ayers | E
+George Duke | E
+Bob James | E
+Jacques Loussier | E
+Martial Solal | E
+Humphrey Lyttelton | E
+Chris Barber | E
+Kenny Ball | E
+John Dankworth | E
+Stan Tracey | E
+Tubby Hayes | E
+John Surman | E
+Evan Parker | E
+Django Bates | E
+Moses Boyd | E
+Yussef Dayes | E
+Theon Cross | E
+Soweto Kinch | E
+Abdullah Ibrahim | Dollar Brand | E
+Manu Dibango | E
+Mulatu Astatke | E
+Hermeto Pascoal | E
+Egberto Gismonti | E
+Airto Moreira | E
+Flora Purim | E
+Paquito D'Rivera | E
+Chucho Valdés | E
+Bebo Valdés | E
+Mongo Santamaría | E
+Tito Puente | E
+Machito | E
+Mario Bauzá | E
+Chano Pozo | E
+Ray Barretto | E
+Eddie Palmieri | E
+Gato Barbieri | E
+Michel Camilo | E
+Gonzalo Rubalcaba | E
+Danilo Pérez | E
+Jimmie Lunceford | E
+Andy Kirk | E
+Claude Thornhill | E
+Charlie Barnet | E
+Les Brown | E
+Gil Evans | E
+Toshiko Akiyoshi | E
+Maria Schneider | E
+Don Ellis | E
+James Reese Europe | E
+Freddie Keppard | E
+Nick LaRocca | E
+Jimmie Noone | E
+Red Nichols | E
+Frankie Trumbauer | E
+Joe Venuti | E
+Eddie Condon | E
+Bobby Hackett | E
+Wild Bill Davison | E
+Muggsy Spanier | E
+Jason Moran | E
+Vijay Iyer | E
+Ethan Iverson | E
+Esbjörn Svensson | E
+Makaya McCraven | E
+Thundercat | E
+Cory Henry | E
+Jon Batiste | E
 
 ## music-0037 | hard | Name a country that has won the Eurovision Song Contest
 notes: Winners as of 2025
@@ -5701,7 +9919,7 @@ Norway | U
 Israel | U
 Denmark | U
 Switzerland | U
-Germany | U
+Germany | West Germany | U
 Finland | U
 Spain | R
 Luxembourg | R
@@ -5776,6 +9994,8 @@ River Lea | L
 To Be Loved | L
 Strangers by Nature | M
 Sweetest Devotion | M
+Wild Wild West | E
+Can't Be Together | E
 
 ## music-0039 | easy | Name a female rapper
 Nicki Minaj | C
@@ -5789,7 +10009,7 @@ Ice Spice | U
 Lauryn Hill | U
 Iggy Azalea | U
 Eve | U
-Latto | U
+Latto | Mulatto | U
 Saweetie | U
 GloRilla | U
 Doechii | R
@@ -5903,6 +10123,69 @@ The Lady of Rage | L
 Yo-Yo | L
 Sha-Rock | M
 Monie Love | M
+Ms. Jade | E
+Lady Luck | E
+Diamond | E
+Princess | E
+Nitty Scott | E
+Brooke Candy | E
+Bree Runway | E
+Flohio | E
+Bellah | E
+Paigey Cakey | E
+Shirin David | E
+Loredana | E
+Juju | E
+Haiyti | E
+Badmómzjay | E
+Nura | E
+Diam's | E
+Keny Arkana | E
+Shay | E
+Chilla | E
+Lady Laistee | E
+Cazzu | E
+Nicki Nicole | E
+Ivy Queen | E
+Mala Rodríguez | E
+Young Miko | E
+Villano Antillano | E
+Jessi | E
+Yoon Mi-rae | E
+CL | E
+Lee Young-ji | E
+Cheetah | E
+Jvcki Wai | E
+Awich | E
+Chanmina | E
+Tkay Maidza | E
+Gigi Lamayne | E
+Rouge | E
+Boity | E
+Yugen Blakrok | E
+Dope Saint Jude | E
+Eva Alordiah | E
+Nikki D | E
+Ladybug Mecca | E
+MC Trouble | E
+Hurricane G | E
+Sa-Roc | E
+Kitty | E
+V-Nasty | E
+Brianna Perry | E
+Lady London | E
+Cleotrapa | E
+Connie Diiamond | E
+Kodie Shane | E
+Bali Baby | E
+Lakeyah | E
+DreamDoll | E
+Chinese Kitty | E
+Jucee Froot | E
+Invincible | E
+Medusa | E
+Bad Gyal | E
+Lisa | E
 
 ## music-0040 | easy | Name a Coldplay song
 Yellow | C
@@ -6047,3 +10330,24 @@ Ink | L
 Everglow | L
 Brothers & Sisters | M
 Christmas Lights | M
+Life Is for Living | E
+Chinese Sleep Chant | E
+Prospekt's March | E
+Mylo Xyloto | E
+A Hopeful Transmission | E
+All Your Friends | E
+Ghost Story | E
+Music of the Spheres | E
+Human Heart | E
+Infinity Sign | E
+Alien Choir | E
+Music of the Spheres II | E
+Rainbow | E
+Such a Rush | E
+Only Superstition | E
+For You | E
+I Bloom Blaum | E
+1.36 | E
+Murder | E
+Sleeping Sun | E
+O (Reprise) | E

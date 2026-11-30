@@ -106,6 +106,8 @@ Eritrea | L
 Eswatini | Swaziland | L
 São Tomé and Príncipe | São Tomé | M
 Djibouti | M
+Western Sahara | Sahrawi Arab Democratic Republic; SADR | E
+Somaliland | E
 
 ## geo-0003 | easy | Name a country located in Asia
 China | C
@@ -158,6 +160,7 @@ Brunei | L
 Tajikistan | L
 Timor-Leste | East Timor | M
 Turkmenistan | M
+Egypt | E
 
 ## geo-0004 | easy | Name a country in North or South America
 United States | USA; US; America; United States of America | C
@@ -302,6 +305,13 @@ Tallinn | L
 Vilnius | L
 Chișinău | Kishinev | M
 Vaduz | M
+Astana | Nur-Sultan | E
+Tórshavn | E
+Douglas | E
+St Helier | Saint Helier | E
+St Peter Port | Saint Peter Port | E
+Gibraltar | E
+Mariehamn | E
 
 ## geo-0007 | medium | Name a river in Europe
 Thames | River Thames | C
@@ -416,6 +426,255 @@ Meuse | Maas | L
 Ural | Ural River | L
 Guadalquivir | M
 Mosel | Moselle | M
+Mezen | E
+Sukhona | E
+Vychegda | E
+Belaya | E
+Vyatka | E
+Sura | E
+Khopyor | E
+Medveditsa | E
+Samara | E
+Svir | E
+Volkhov | E
+Lovat | E
+Msta | E
+Mologa | E
+Sheksna | E
+Unzha | E
+Vetluga | E
+Moksha | E
+Tsna | E
+Klyazma | E
+Moskva | Moskva River; Moscow River | E
+Ugra | E
+Seym | E
+Psel | E
+Vorskla | E
+Sula | E
+Horyn | E
+Sluch | E
+Berezina | E
+Sozh | E
+Neris | E
+Venta | E
+Lielupe | E
+Gauja | E
+Pärnu | E
+Emajõgi | E
+Kymijoki | E
+Oulujoki | E
+Kokemäenjoki | E
+Ume älv | Ume River | E
+Lule älv | Lule River | E
+Indalsälven | E
+Ångermanälven | E
+Dalälven | E
+Klarälven | E
+Muonio | E
+Tana | Teno | E
+Numedalslågen | E
+Gudbrandsdalslågen | Lågen | E
+Drammenselva | E
+Gudenå | E
+Eider | E
+Trave | E
+Aller | E
+Leine | E
+Fulda | E
+Werra | E
+Lahn | E
+Saar | E
+Nahe | E
+Lippe | E
+Sieg | E
+Isar | E
+Lech | E
+Iller | E
+Altmühl | E
+Regen | E
+Naab | E
+Salzach | E
+Enns | E
+Traun | E
+Ybbs | E
+Thaya | Dyje | E
+Váh | E
+Hron | E
+Nitra | E
+Ipeľ | Ipoly | E
+Hornád | E
+Bodrog | E
+Someș | Szamos | E
+Crișul Alb | Criș | E
+Jiu | E
+Argeș | E
+Ialomița | E
+Timiș | E
+Bega | E
+Drina | E
+Una | E
+Vrbas | E
+Bosna | E
+Neretva | E
+Kupa | Kolpa | E
+Krka | E
+Soča | Isonzo | E
+Tagliamento | E
+Adda | E
+Oglio | E
+Mincio | E
+Sesia | E
+Dora Baltea | E
+Tanaro | E
+Ombrone | E
+Garigliano | E
+Ofanto | E
+Sele | E
+Simeto | E
+Tirso | E
+Aliakmonas | Haliacmon | E
+Acheloos | E
+Pineios | E
+Nestos | Mesta | E
+Arda | E
+Yantra | E
+Vit | E
+Osam | E
+Kamchia | E
+Timok | E
+Ibar | E
+West Morava | E
+South Morava | E
+Tâmega | E
+Zêzere | E
+Guadalete | E
+Genil | E
+Tormes | E
+Pisuerga | E
+Esla | E
+Nalón | E
+Bidasoa | E
+Nervión | E
+Llobregat | E
+Ter | E
+Segre | E
+Cinca | E
+Turia | E
+Adour | E
+Aude | E
+Hérault | E
+Vilaine | E
+Orne | E
+Var | E
+Doubs | E
+Ain | E
+Yonne | E
+Aisne | E
+Cher | E
+Indre | E
+Creuse | E
+Vézère | E
+Lys | Leie | E
+Dender | E
+Dyle | E
+Yser | IJzer | E
+Ourthe | E
+Semois | E
+IJssel | E
+Waal | E
+Lek | E
+Vecht | E
+Rur | Roer | E
+Erft | E
+Sûre | Sauer | E
+Alzette | E
+Wear | E
+Tees | E
+Aire | E
+Wharfe | E
+Swale | E
+Ure | E
+Derwent | E
+Humber | E
+Medway | E
+Great Ouse | E
+Nene | E
+Welland | E
+Witham | E
+Test | E
+Itchen | E
+Tamar | E
+Dart | E
+Fal | E
+Usk | E
+Taff | E
+Tywi | Towy | E
+Teifi | E
+Conwy | E
+Ribble | E
+Lune | E
+Eden | E
+Irwell | E
+Calder | E
+Kennet | E
+Cherwell | E
+Forth | E
+Ness | E
+Nith | E
+Annan | E
+Findhorn | E
+Deveron | E
+Earn | E
+Teviot | E
+Suir | E
+Barrow | E
+Nore | E
+Slaney | E
+Blackwater | E
+Moy | E
+Corrib | E
+Bann | E
+Foyle | E
+Lagan | E
+Erne | E
+Þjórsá | Thjórsá | E
+Jökulsá á Fjöllum | E
+Ölfusá | E
+Hvítá | E
+Onega | E
+Rába | Raab | E
+Leitha | E
+Ljusnan | E
+Kalix älv | Kalix River | E
+Piteälven | Pite River | E
+Skellefteälven | Skellefte River | E
+Orava | E
+Dunajec | E
+San | E
+Noteć | E
+Narew | E
+Pilica | E
+Bóbr | E
+Nysa Łużycka | Lusatian Neisse; Neisse | E
+Mulde | E
+Unstrut | E
+Ilm | E
+Scarpe | E
+Our | E
+Kyll | E
+Ahr | E
+Murg | E
+Kinzig | E
+Wutach | E
+Thur | E
+Reuss | E
+Limmat | E
+Emme | E
+Sarine | Saane | E
+Hinterrhein | E
+Vorderrhein | E
+Linth | E
 
 ## geo-0008 | easy | Name an ocean or a sea
 Pacific Ocean | Pacific | C
@@ -617,6 +876,9 @@ Vanuatu | L
 Bahrain | L
 Nauru | M
 Tuvalu | M
+Brunei | E
+Cook Islands | E
+Niue | E
 
 ## geo-0011 | medium | Name a country whose flag is only red, white and blue
 notes: Flags whose colours are only red, white and blue (as of 2025)
@@ -721,6 +983,9 @@ Astana | Nur-Sultan | L
 Tashkent | L
 Thimphu | M
 Bandar Seri Begawan | M
+Ramallah | E
+Moscow | E
+Aden | E
 
 ## geo-0014 | easy | Name a mountain range
 Himalayas | Himalaya | C
@@ -2147,6 +2412,8 @@ Saint Lucia | St Lucia | L
 São Tomé and Príncipe | São Tomé | L
 Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | M
 Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | M
+Scotland | E
+Sint Maarten | E
 
 ## geo-0029 | easy | Name a US national park
 Yellowstone | Yellowstone National Park | C
@@ -3163,6 +3430,10 @@ Maputo | L
 Ouagadougou | L
 Bujumbura | M
 Nouakchott | M
+New Administrative Capital | E
+Port Sudan | E
+Laayoune | El Aaiún | E
+Hargeisa | E
 
 ## geo-0040 | easy | Name a city in the United Kingdom
 London | C
