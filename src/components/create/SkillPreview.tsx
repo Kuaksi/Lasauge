@@ -20,8 +20,8 @@ export function SkillPreview({ cls, width = 132, height = 56 }: { cls: ClassId; 
     };
     const target = (hit: boolean) => {
       px(W - 9, H - 12, hit ? "#ffffff" : "#7a4a8a", 6, 9);
-      px(W - 8, H - 10, "#140d08");
-      px(W - 5, H - 10, "#140d08");
+      px(W - 8, H - 10, "#1d2224");
+      px(W - 5, H - 10, "#1d2224");
     };
     const frame = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -29,7 +29,7 @@ export function SkillPreview({ cls, width = 132, height = 56 }: { cls: ClassId; 
       const k = t % 60;
       const hit = k > 38 && k < 46;
       target(hit);
-      px(4, H - 11, "#e7d3a6", 4, 9);
+      px(4, H - 11, "#dde5e8", 4, 9);
       switch (cls) {
         case "wizard": {
           if (k < 40) {
@@ -69,7 +69,7 @@ export function SkillPreview({ cls, width = 132, height = 56 }: { cls: ClassId; 
               y = ny;
             }
           }
-          px(12, H - 8, "#5e3a20", 2, 6);
+          px(12, H - 8, "#1d2224", 2, 6);
           px(11, H - 10, "#3fbfa0", 4, 3);
           if (k % 20 < 10) px(5, H - 15 - ((k % 20) / 3), "#3fd35c", 2, 2);
           break;

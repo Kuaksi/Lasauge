@@ -47,10 +47,10 @@ export function BattleMapClient() {
       {data.zones.map((z) => {
         const locked = !z.stages[0].unlocked;
         return (
-          <section key={z.id} aria-label={z.name} className={cn("overflow-hidden rounded-[8px] border-4 border-[#140d08]", locked && "opacity-60 grayscale")}>
+          <section key={z.id} aria-label={z.name} className={cn("overflow-hidden rounded-[8px] border-4 border-[#1d2224]", locked && "opacity-60 grayscale")}>
             <div className={cn("relative bg-gradient-to-b px-3 pb-2 pt-2", ZONE_SKY[z.bg])}>
-              <h2 className="font-pixel text-[18px] text-white [text-shadow:2px_2px_0_#140d08]">{z.id}. {z.name}</h2>
-              <p className="text-[12px] text-white/90 [text-shadow:1px_1px_0_#140d08]">{z.tagline}</p>
+              <h2 className="font-pixel text-[18px] text-white [text-shadow:2px_2px_0_#1d2224]">{z.id}. {z.name}</h2>
+              <p className="text-[12px] text-white/90 [text-shadow:1px_1px_0_#1d2224]">{z.tagline}</p>
               {/* stage path */}
               <ol className="relative mt-3 grid grid-cols-5 gap-y-3">
                 {z.stages.map((s, i) => {
@@ -64,25 +64,25 @@ export function BattleMapClient() {
                           href={`/battle/${s.id}`}
                           aria-label={`${s.name}${s.cleared ? ", cleared" : ""}${s.isBoss ? ", boss" : ""}, recommended power ${s.recommendedPower}`}
                           className={cn(
-                            "relative flex items-center justify-center border-[3px] border-[#140d08] font-pixel text-white shadow-[0_3px_0_#140d08] focus-pixel",
+                            "relative flex items-center justify-center border-[3px] border-[#1d2224] font-pixel text-white shadow-[0_3px_0_#1d2224] focus-pixel",
                             s.isBoss ? "h-14 w-14 rounded-[10px] bg-[#9b2c2c] text-[11px]" : "h-11 w-11 rounded-full text-[14px]",
                             !s.isBoss && (s.cleared ? "bg-[#3d9e4a]" : "bg-[#3a6fc9]"),
                             isNext && "animate-pulse outline-3 outline-gold-300",
                           )}
                         >
                           <span aria-hidden className={cn("pixelated block", s.isBoss ? "h-12 w-12" : "h-9 w-9")} style={{ backgroundImage: `url(/sprites/monsters/${s.enemies[0].sprite}.png)`, backgroundSize: s.isBoss ? "192px 48px" : "144px 36px", backgroundPosition: "0 0" }} />
-                          {!s.isBoss && <span className="absolute -bottom-1 -left-1 rounded-sm bg-[#140d08] px-0.5 text-[9px] leading-3">{s.id}</span>}
+                          {!s.isBoss && <span className="absolute -bottom-1 -left-1 rounded-sm bg-[#1d2224] px-0.5 text-[9px] leading-3">{s.id}</span>}
                           {s.cleared && <span className="absolute -right-1 -top-1 text-[12px]" aria-hidden>⭐</span>}
                         </Link>
                       ) : (
-                        <span aria-label={`Stage ${s.id}, locked`} className={cn("flex items-center justify-center rounded-full border-[3px] border-[#140d08] bg-[#3a3448] font-pixel text-[12px] text-[#8f87a3]", s.isBoss ? "h-14 w-14" : "h-11 w-11")}>🔒</span>
+                        <span aria-label={`Stage ${s.id}, locked`} className={cn("flex items-center justify-center rounded-full border-[3px] border-[#1d2224] bg-[#3a3448] font-pixel text-[12px] text-[#8f87a3]", s.isBoss ? "h-14 w-14" : "h-11 w-11")}>🔒</span>
                       )}
                     </li>
                   );
                 })}
               </ol>
             </div>
-            <div className="bg-[#2b2433] px-3 py-1.5 text-[12px] text-[#d8cdb4]">👑 Boss: <b className="text-[#ff8f8f]">{z.boss}</b></div>
+            <div className="bg-[#323b3e] px-3 py-1.5 text-[12px] text-[#d8cdb4]">👑 Boss: <b className="text-[#ff8f8f]">{z.boss}</b></div>
           </section>
         );
       })}

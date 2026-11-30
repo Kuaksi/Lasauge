@@ -28,7 +28,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div
             key={t.id}
             role="status"
-            className={cn("pop-in pointer-events-auto max-w-[400px] border-[3px] border-[#140d08] px-3 py-2 text-[14px] text-white shadow-[0_4px_0_#140d08]", colors[t.kind])}
+            className={cn("pop-in pointer-events-auto max-w-[400px] border-[3px] border-[#1d2224] px-3 py-2 text-[14px] text-white shadow-[0_4px_0_#1d2224]", colors[t.kind])}
           >
             {t.message}
           </div>

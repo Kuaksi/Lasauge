@@ -8,13 +8,13 @@ export function TierBadge({ tier, className, size = "md" }: { tier: Tier; classN
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1 font-pixel border-2 border-[#140d08] leading-none",
+        "inline-flex items-center gap-1 font-pixel border-2 border-[#1d2224] leading-none",
         sizes[size],
         tier === "mythic" && "glow-mythic",
         tier === "legendary" && "glow-legendary",
         className,
       )}
-      style={{ backgroundColor: def.color, color: tier === "common" || tier === "uncommon" ? "#140d08" : "#fff", textShadow: tier === "common" || tier === "uncommon" ? "none" : "1px 1px 0 #140d08" }}
+      style={{ backgroundColor: def.color, color: tier === "common" || tier === "uncommon" ? "#1d2224" : "#fff", textShadow: tier === "common" || tier === "uncommon" ? "none" : "1px 1px 0 #1d2224" }}
     >
       <span aria-hidden>{def.glyph}</span>
       {def.label}

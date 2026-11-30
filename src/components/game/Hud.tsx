@@ -9,9 +9,9 @@ import { PaperDoll } from "./PaperDoll";
 export function Hud() {
   const { hero, fetchedAt, refresh } = useGame();
   return (
-    <header className="sticky top-0 z-40 border-b-4 border-[#140d08] bg-gradient-to-b from-[#3b2616] to-[#2a1a0e] px-2 pb-2 pt-2 shadow-[0_3px_0_#5e3a20]">
+    <header className="sticky top-0 z-40 border-b-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] px-2 pb-2 pt-2 shadow-[0_3px_0_#1d2224]">
       <div className="flex items-center gap-2">
-        <Link href="/hero" aria-label="Your hero" className="relative h-[52px] w-[52px] shrink-0 overflow-hidden border-[3px] border-[#140d08] bg-[#2b2433] focus-pixel">
+        <Link href="/hero" aria-label="Your hero" className="relative h-[52px] w-[52px] shrink-0 overflow-hidden border-[3px] border-[#1d2224] bg-[#323b3e] focus-pixel">
           <div className="absolute -left-[72px] -top-[113px]">
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} animate={false} label={hero.name} />
           </div>
@@ -19,7 +19,7 @@ export function Hud() {
         <div className="min-w-0 flex-1">
           <div className="flex items-baseline gap-1.5">
             <span className="truncate font-pixel text-[15px] text-gold-300">{hero.name}</span>
-            <span className="font-pixel text-[12px] text-[#e7d3a6]" title={CLASSES[hero.cls].name}>
+            <span className="font-pixel text-[12px] text-[#dde5e8]" title={CLASSES[hero.cls].name}>
               {CLASSES[hero.cls].icon} Lv {hero.level}
             </span>
           </div>

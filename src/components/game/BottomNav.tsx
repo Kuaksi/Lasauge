@@ -17,8 +17,8 @@ export function BottomNav() {
   const { hero } = useGame();
   const questAvailable = !hero.quest.finished;
   return (
-    <nav aria-label="Main" className="sticky bottom-0 z-40 border-t-4 border-[#140d08] bg-gradient-to-b from-[#3b2616] to-[#24160b] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#5e3a20] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#5e3a20]">
-      <p className="hidden px-4 pb-2 pt-5 font-pixel text-[26px] text-gold-300 [text-shadow:2px_2px_0_#140d08] lg:block">Lasauge</p>
+    <nav aria-label="Main" className="sticky bottom-0 z-40 border-t-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#1d2224] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#1d2224]">
+      <p className="hidden px-4 pb-2 pt-5 font-pixel text-[26px] text-gold-300 [text-shadow:2px_2px_0_#1d2224] lg:block">Lasauge</p>
       <ul className="grid grid-cols-5 lg:grid-cols-1 lg:gap-1 lg:px-2">
         {TABS.map((t) => {
           const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/"));
@@ -29,16 +29,16 @@ export function BottomNav() {
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "relative flex flex-col items-center gap-0.5 py-2 font-pixel text-[11px] focus-pixel lg:flex-row lg:gap-3 lg:rounded lg:px-3 lg:py-2.5 lg:text-[16px] lg:hover:bg-black/20",
-                  active ? "text-gold-300 lg:bg-black/30" : "text-[#c9b48c]",
+                  active ? "text-gold-300 lg:bg-black/30" : "text-[#b9c5c9]",
                 )}
               >
                 <span aria-hidden className={cn("text-[22px] leading-none", active && "-translate-y-0.5")}>{t.icon}</span>
                 {t.label}
                 {t.href === "/hero" && hero.abilityPoints > 0 && (
-                  <span className="absolute right-2 top-0.5 min-w-4 border-2 border-[#140d08] bg-[#1f5fb8] px-0.5 text-[10px] leading-3 text-white" aria-label={`${hero.abilityPoints} ability points to spend`}>{hero.abilityPoints}</span>
+                  <span className="absolute right-2 top-0.5 min-w-4 border-2 border-[#1d2224] bg-[#1f5fb8] px-0.5 text-[10px] leading-3 text-white" aria-label={`${hero.abilityPoints} ability points to spend`}>{hero.abilityPoints}</span>
                 )}
                 {t.href === "/quest" && questAvailable && (
-                  <span className="absolute right-3 top-1 h-3 w-3 animate-pulse border-2 border-[#140d08] bg-[#ff4d5e]" aria-label="Daily quest available" />
+                  <span className="absolute right-3 top-1 h-3 w-3 animate-pulse border-2 border-[#1d2224] bg-[#ff4d5e]" aria-label="Daily quest available" />
                 )}
                 {active && <span aria-hidden className="absolute inset-x-3 top-0 h-1 bg-gold-400 lg:inset-x-auto lg:inset-y-2 lg:left-0 lg:h-auto lg:w-1" />}
               </Link>

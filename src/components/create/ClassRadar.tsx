@@ -15,7 +15,7 @@ export function ClassRadar({ values, color, size = 132 }: { values: number[]; co
       <polygon points={values.map((v, i) => pt(i, v).join(",")).join(" ")} fill={color} fillOpacity={0.55} stroke={color} strokeWidth={2} />
       {AXES.map((a, i) => {
         const [x, y] = pt(i, 6.4);
-        return <text key={a} x={x} y={y + 3} textAnchor="middle" fontSize={9} fill="#e7d3a6" fontFamily="var(--font-pixel)">{a}</text>;
+        return <text key={a} x={x} y={y + 3} textAnchor="middle" fontSize={9} fill="#dde5e8" fontFamily="var(--font-pixel)">{a}</text>;
       })}
     </svg>
   );

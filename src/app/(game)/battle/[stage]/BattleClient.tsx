@@ -166,7 +166,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
 
         {/* top-left status */}
         <div className="absolute left-2 top-2 flex items-start gap-1.5">
-          <div className="relative h-14 w-14 overflow-hidden rounded-full border-[3px] border-[#140d08] bg-[#24304d] shadow-[0_0_0_2px_#f2c94c]">
+          <div className="relative h-14 w-14 overflow-hidden rounded-full border-[3px] border-[#1d2224] bg-[#24304d] shadow-[0_0_0_2px_#f2c94c]">
             <div className="absolute -left-[70px] -top-[111px]"><PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} animate={false} /></div>
             <span className="absolute bottom-0 left-0 right-0 bg-black/70 text-center font-pixel text-[11px] leading-4 text-gold-300 [text-shadow:1px_1px_0_#000]">{hero.level}</span>
           </div>
@@ -221,14 +221,14 @@ export function BattleClient({ stageId }: { stageId: number }) {
         )}
 
         {/* turn command menu */}
-        <div className="absolute inset-x-2 bottom-2 rounded-[8px] border-[3px] border-[#140d08] bg-gradient-to-b from-[#3b2616]/95 to-[#24160b]/95 p-2 shadow-[0_-3px_0_#5e3a20]">
+        <div className="absolute inset-x-2 bottom-2 rounded-[8px] border-[3px] border-[#1d2224] bg-gradient-to-b from-[#3d484c]/95 to-[#323b3e]/95 p-2 shadow-[0_-3px_0_#1d2224]">
           <p className={cn("mb-1.5 text-center font-pixel text-[13px]", charging ? "animate-pulse text-[#ff8f8f]" : "text-gold-300")} role="status" aria-live="polite">
             {!snap ? "Entering the arena…" : charging ? `⚠ ${snap.boss.name} is charging! Defend or counter!` : busy ? "…" : "Your turn — choose an action"}
           </p>
           <div className="grid grid-cols-4 gap-1.5">
             {skills.map((sk, i) => {
               const a = `s${i}` as Action;
-              if (i === 3 && !ultimate) return <div key={sk.name} className="flex items-center justify-center rounded border-2 border-dashed border-[#5e3a20] text-center font-pixel text-[9px] leading-tight text-[#8a6a4a]">🔒 Learn in<br />Ability Tree</div>;
+              if (i === 3 && !ultimate) return <div key={sk.name} className="flex items-center justify-center rounded border-2 border-dashed border-[#1d2224] text-center font-pixel text-[9px] leading-tight text-[#8a6a4a]">🔒 Learn in<br />Ability Tree</div>;
               const cd = snap?.cooldowns[i] ?? 0;
               const ok = !busy && !!snap?.canUse[a];
               const counter = !!sk.counter && !!charging;
@@ -255,11 +255,11 @@ export function BattleClient({ stageId }: { stageId: number }) {
             <Button size="sm" variant={charging ? "red" : "dark"} disabled={busy || !snap} onClick={() => act("defend")} icon="🛡">Defend</Button>
             <Button size="sm" variant="dark" disabled={busy || !snap?.canUse.potion} onClick={() => act("potion")} icon="🧪">×{snap?.potions ?? POTIONS_PER_FIGHT}</Button>
           </div>
-          <p className="mt-1 text-center text-[10px] text-[#c9b48c]">Keys: A attack · 1–4 skills · D defend · Q potion</p>
+          <p className="mt-1 text-center text-[10px] text-[#b9c5c9]">Keys: A attack · 1–4 skills · D defend · Q potion</p>
         </div>
 
         {error && (
-          <div className="absolute inset-x-6 top-1/3 border-4 border-black bg-[#2b2433] p-4 text-center text-white">
+          <div className="absolute inset-x-6 top-1/3 border-4 border-black bg-[#323b3e] p-4 text-center text-white">
             <p className="mb-3">{error}</p>
             <Button onClick={() => router.push("/battle")}>Back to map</Button>
           </div>
@@ -272,7 +272,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
                 <p className="py-6 text-center font-pixel">Verifying battle…</p>
               ) : (
                 <div className="space-y-3 text-center">
-                  <p className={cn("font-pixel text-[34px] [text-shadow:3px_3px_0_#140d08]", end.result === "win" ? "text-gold-300" : "text-[#ff6b6b]")}>{end.result === "win" ? "VICTORY!" : "DEFEAT"}</p>
+                  <p className={cn("font-pixel text-[34px] [text-shadow:3px_3px_0_#1d2224]", end.result === "win" ? "text-gold-300" : "text-[#ff6b6b]")}>{end.result === "win" ? "VICTORY!" : "DEFEAT"}</p>
                   {end.result === "win" && end.rewards ? (
                     <>
                       {end.firstClear && <p className="text-[13px] text-[#7be38a]">First clear!</p>}
@@ -315,7 +315,7 @@ function Meter({ label, value, max, color }: { label: string; value: number; max
 
 function HudButton({ label, icon, onClick, disabled }: { label: string; icon: string; onClick?: () => void; disabled?: boolean }) {
   return (
-    <button type="button" onClick={onClick} disabled={disabled} aria-label={disabled ? `${label} (coming soon)` : label} className={cn("flex h-[42px] w-[42px] flex-col items-center justify-center rounded-md border-2 border-black bg-gradient-to-b from-[#f6ead0] to-[#d8b980] shadow-[0_2px_0_#000]", disabled && "opacity-60")}>
+    <button type="button" onClick={onClick} disabled={disabled} aria-label={disabled ? `${label} (coming soon)` : label} className={cn("flex h-[42px] w-[42px] flex-col items-center justify-center rounded-md border-2 border-black bg-gradient-to-b from-[#ffffff] to-[#d8b980] shadow-[0_2px_0_#000]", disabled && "opacity-60")}>
       <span aria-hidden className="text-[16px] leading-none">{icon}</span>
       <span className="font-pixel text-[8px] leading-none text-ink">{label}</span>
     </button>

@@ -113,7 +113,7 @@ export function BagClient() {
     <div className="px-2 pt-3 lg:grid lg:grid-cols-[460px_minmax(0,1fr)] lg:items-start lg:gap-6 lg:px-0">
       <div className="frame-parchment lg:sticky lg:top-24">
         {/* currency header like a ledger */}
-        <div className="mb-2 grid grid-cols-2 gap-x-4 border-b-2 border-dashed border-[#b8955f] pb-1.5 font-pixel text-[15px]">
+        <div className="mb-2 grid grid-cols-2 gap-x-4 border-b-2 border-dashed border-[#b9c5c9] pb-1.5 font-pixel text-[15px]">
           <div className="flex justify-between"><span className="text-[#9b3b2c]">Gold</span><span>{inv.gold}</span></div>
           <div className="flex justify-between"><span className="text-[#2a4f7a]">Essence</span><span>{inv.essence}</span></div>
         </div>
@@ -147,7 +147,7 @@ export function BagClient() {
                   onClick={() => it && setSelected(it)}
                   disabled={!it}
                   aria-label={it ? `${SLOT_META[cell].label}: ${it.name}` : locked(cell) ? `${SLOT_META[cell].label} slot, unlocks at level ${SLOT_META[cell].unlockLevel}` : `${SLOT_META[cell].label} slot, empty`}
-                  className="flex items-center justify-center rounded-[6px] border-[3px] border-[#c7a56e] bg-[#ead8ad] shadow-[inset_0_-3px_0_#c7a56e] focus-pixel"
+                  className="flex items-center justify-center rounded-[6px] border-[3px] border-[#c7a56e] bg-[#dde5e8] shadow-[inset_0_-3px_0_#c7a56e] focus-pixel"
                 >
                   {it ? (
                     <ItemIcon slot={cell} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.uniqueId} badge={it.upgradeLevel ? <span className="font-pixel text-[11px] text-gold-300 [text-shadow:1px_1px_0_#000]">+{it.upgradeLevel}</span> : undefined} />
@@ -171,7 +171,7 @@ export function BagClient() {
             Bag <span className={cn("text-[13px]", overfull ? "text-[#b3261e]" : "text-[#6b4426]")}>{bag.length}/{inv.bagSize}</span>
           </h2>
           <div className="flex gap-1.5">
-            <select aria-label="Sort bag" value={sort} onChange={(e) => setSort(e.target.value as keyof typeof SORTS)} className="border-2 border-[#140d08] bg-[#f6ead0] px-1 py-1 font-pixel text-[12px]">
+            <select aria-label="Sort bag" value={sort} onChange={(e) => setSort(e.target.value as keyof typeof SORTS)} className="border-2 border-[#1d2224] bg-[#ffffff] px-1 py-1 font-pixel text-[12px]">
               {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
             <Button size="sm" variant={salvageMode ? "red" : "wood"} onClick={() => { setSalvageMode(!salvageMode); setMarked(new Set()); }}>
@@ -191,14 +191,14 @@ export function BagClient() {
         <ul className="grid grid-cols-5 gap-1.5 lg:grid-cols-6 xl:grid-cols-8">
           {Array.from({ length: Math.max(inv.bagSize, bag.length) }, (_, i) => {
             const it = bag[i];
-            if (!it) return <li key={`empty-${i}`} className="aspect-square rounded-[6px] border-[3px] border-dashed border-[#d2b98a] bg-[#ead8ad]/60" aria-hidden />;
+            if (!it) return <li key={`empty-${i}`} className="aspect-square rounded-[6px] border-[3px] border-dashed border-[#b9c5c9] bg-[#dde5e8]/60" aria-hidden />;
             const isMarked = marked.has(it.id);
             const better = (equipped.get(it.slot)?.power ?? -1) < it.power && !locked(it.slot);
             return (
               <li key={it.id}>
                 <button
                   type="button"
-                  className={cn("relative flex aspect-square w-full items-center justify-center rounded-[6px] bg-[#ead8ad] focus-pixel", isMarked && "outline-[3px] outline-[#b3261e]")}
+                  className={cn("relative flex aspect-square w-full items-center justify-center rounded-[6px] bg-[#dde5e8] focus-pixel", isMarked && "outline-[3px] outline-[#b3261e]")}
                   aria-label={`${it.name}${better ? ", upgrade" : ""}`}
                   aria-pressed={salvageMode ? isMarked : undefined}
                   onClick={() => {

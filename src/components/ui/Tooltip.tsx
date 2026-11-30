@@ -21,7 +21,7 @@ export function Tooltip({ content, children, className }: { content: ReactNode; 
         <span
           id={id}
           role="tooltip"
-          className="absolute bottom-full left-1/2 z-50 mb-2 w-max max-w-[220px] -translate-x-1/2 border-2 border-[#140d08] bg-[#f6ead0] px-2 py-1.5 text-[12px] leading-snug text-ink shadow-[3px_3px_0_#140d08]"
+          className="absolute bottom-full left-1/2 z-50 mb-2 w-max max-w-[220px] -translate-x-1/2 border-2 border-[#1d2224] bg-[#ffffff] px-2 py-1.5 text-[12px] leading-snug text-ink shadow-[3px_3px_0_#1d2224]"
         >
           {content}
         </span>

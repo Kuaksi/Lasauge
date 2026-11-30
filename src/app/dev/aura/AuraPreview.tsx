@@ -21,7 +21,7 @@ function UniquesShowcase() {
     return [gear].map((g, k) => ({ cls, gear: g as EquippedTiers, race: RACE_IDS[(ci * 2 + k) % RACE_IDS.length] }));
   });
   return (
-    <main className="fixed inset-0 z-50 overflow-auto bg-[#2b2433] p-4">
+    <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-4">
       {(["front", "side"] as HeroView[]).map((v) => (
         <div key={v} className="flex items-end gap-0">
           {looks.map((l, i) => (
@@ -40,7 +40,7 @@ export function AuraPreview() {
   if (q.get("u")) return <UniquesShowcase />;
   const view: HeroView = q.get("view") === "side" ? "side" : "front";
   return (
-    <main className="fixed inset-0 z-50 overflow-auto bg-[#2b2433] p-3" data-testid="aura-grid">
+    <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-3" data-testid="aura-grid">
       {RACE_IDS.map((race, ri) => (
         <div key={race} className="flex items-end gap-1">
           <span className="w-16 shrink-0 font-pixel text-[11px] text-white">{RACES[race].name}</span>

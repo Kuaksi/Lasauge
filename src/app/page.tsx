@@ -8,8 +8,8 @@ export default async function Landing() {
   if (await getSession()) redirect("/hub");
   return (
     <main className="flex min-h-[100dvh] flex-col items-center justify-center gap-6 px-5 py-10 text-center sm:min-h-full">
-      <h1 className="font-pixel text-5xl text-gold-300 [text-shadow:4px_4px_0_#140d08]">LASAUGE</h1>
-      <p className="font-pixel text-[15px] text-[#e7d3a6]">Daily gamer trivia · Rare answers · Epic loot</p>
+      <h1 className="font-pixel text-5xl text-gold-300 [text-shadow:4px_4px_0_#1d2224]">LASAUGE</h1>
+      <p className="font-pixel text-[15px] text-[#dde5e8]">Daily gamer trivia · Rare answers · Epic loot</p>
       <Panel className="w-full text-left">
         <ol className="space-y-2 text-[15px] leading-snug">
           <li>📜 Every day at midnight Eastern: <b>5 open-ended gamer questions</b>, the same for everyone.</li>
@@ -19,7 +19,7 @@ export default async function Landing() {
         </ol>
         <div className="mt-3 flex flex-wrap gap-1">
           {TIER_DEFS.slice().reverse().map((t) => (
-            <span key={t.id} className="border-2 border-[#140d08] px-1.5 py-0.5 font-pixel text-[11px]" style={{ background: t.color, color: "#140d08" }}>
+            <span key={t.id} className="border-2 border-[#1d2224] px-1.5 py-0.5 font-pixel text-[11px]" style={{ background: t.color, color: "#1d2224" }}>
               {t.glyph} {t.label} {t.points}
             </span>
           ))}

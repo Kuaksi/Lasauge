@@ -111,7 +111,7 @@ export function HeroClient() {
             </p>
           </div>
           {aura && (
-            <span className={cn("border-2 border-[#140d08] px-2 py-0.5 font-pixel text-[11px] text-white", aura.kind === "mythic" ? "glow-mythic bg-[#b81f3a]" : "glow-legendary bg-[#d9731f]")}>
+            <span className={cn("border-2 border-[#1d2224] px-2 py-0.5 font-pixel text-[11px] text-white", aura.kind === "mythic" ? "glow-mythic bg-[#b81f3a]" : "glow-legendary bg-[#d9731f]")}>
               {aura.kind === "mythic" ? "✦ Mythic Aura" : "★ Legendary Aura"}
             </span>
           )}
@@ -266,7 +266,7 @@ export function HeroClient() {
                       aria-label={`${n.name}, rank ${rank} of ${n.maxRank}${lockedByLevel ? `, unlocks at level ${n.reqLevel}` : ""}`}
                       className={cn(
                         "relative flex aspect-square flex-col items-center justify-center border-[3px] text-[22px] focus-pixel",
-                        rank >= n.maxRank ? "border-gold-400 bg-[#5a4a20]" : rank > 0 ? "border-[#3f9bff] bg-[#1f3a66]" : available ? "border-[#8fd3ff] bg-[#2a2444] animate-pulse" : "border-[#3a3448] bg-[#1a1626]",
+                        rank >= n.maxRank ? "border-gold-400 bg-[#5a4a20]" : rank > 0 ? "border-[#3f9bff] bg-[#1f3a66]" : available ? "border-[#8fd3ff] bg-[#3a4447] animate-pulse" : "border-[#3a3448] bg-[#1a1626]",
                         lockedByLevel && "opacity-40 grayscale",
                         n.effect.kind === "unlock" && "rounded-full",
                       )}

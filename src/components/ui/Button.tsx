@@ -3,12 +3,12 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { cn } from "./cn";
 
 const VARIANTS = {
-  gold: "bg-gold-400 text-ink",
-  red: "bg-[#c9423a] text-white",
-  green: "bg-[#3d9e4a] text-white",
-  blue: "bg-[#3a6fc9] text-white",
-  wood: "bg-wood-500 text-gold-300",
-  dark: "bg-night-700 text-[#f4ecd8]",
+  gold: "bg-k-yellow text-ink",
+  red: "bg-k-red text-white",
+  green: "bg-k-green text-white",
+  blue: "bg-k-blue text-white",
+  wood: "bg-[#e08a3c] text-white",
+  dark: "bg-night-700 text-white",
 } as const;
 
 const SIZES = {

@@ -137,7 +137,7 @@ export function CharacterCreator() {
             onClick={() => i <= step && setStep(i)}
             aria-current={i === step ? "step" : undefined}
             className={cn(
-              "font-pixel border-2 border-[#140d08] px-2 py-1 text-[12px] focus-pixel",
+              "font-pixel border-2 border-[#1d2224] px-2 py-1 text-[12px] focus-pixel",
               i === step ? "bg-gold-400 text-ink" : i < step ? "bg-wood-500 text-gold-300" : "bg-night-700 text-[#8f87a3]",
             )}
           >
@@ -173,7 +173,7 @@ export function CharacterCreator() {
           )}
         </div>
         {name && step >= 2 && (
-          <div className="absolute inset-x-0 top-3 text-center font-pixel text-[18px] text-gold-300 [text-shadow:2px_2px_0_#140d08]">{name}</div>
+          <div className="absolute inset-x-0 top-3 text-center font-pixel text-[18px] text-gold-300 [text-shadow:2px_2px_0_#1d2224]">{name}</div>
         )}
       </div>
 
@@ -209,7 +209,7 @@ export function CharacterCreator() {
                 </div>
                 <ClassRadar values={def.radar} color={def.color} size={124} />
               </div>
-              <div className="mt-2 border-2 border-[#140d08] bg-[#1a1524]">
+              <div className="mt-2 border-2 border-[#1d2224] bg-[#262e31]">
                 <SkillPreview cls={cls} width={330} height={60} />
               </div>
               <ul className="mt-3 space-y-1.5 text-[14px]">
@@ -309,7 +309,7 @@ export function CharacterCreator() {
               <dt className="font-pixel text-gold-300">Starter gear</dt>
               <dd>{def.weaponBase} and Common armor</dd>
             </dl>
-            {error && <p role="alert" className="mt-3 border-2 border-[#140d08] bg-[#8f2a2a] px-3 py-2 text-[14px] text-white">{error}</p>}
+            {error && <p role="alert" className="mt-3 border-2 border-[#1d2224] bg-[#8f2a2a] px-3 py-2 text-[14px] text-white">{error}</p>}
             <Button size="lg" block className="mt-4" onClick={begin} disabled={submitting}>
               {submitting ? "Forging…" : "Begin Your Legend"}
             </Button>
@@ -354,7 +354,7 @@ function Swatches({ label, colors, value, onChange }: { label: string; colors: {
             aria-checked={value === i}
             aria-label={c.name}
             onClick={() => onChange(i)}
-            className={cn("h-8 w-8 border-[3px] focus-pixel", value === i ? "border-gold-300 shadow-[0_0_0_2px_#140d08]" : "border-[#140d08]")}
+            className={cn("h-8 w-8 border-[3px] focus-pixel", value === i ? "border-gold-300 shadow-[0_0_0_2px_#1d2224]" : "border-[#1d2224]")}
             style={{ backgroundColor: c.color }}
           />
         ))}

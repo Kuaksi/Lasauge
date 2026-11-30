@@ -122,9 +122,9 @@ function Progress({ state, reveal }: { state: QuestState; reveal: AnswerResult |
     <ol className="mb-3 flex justify-center gap-2" aria-label="Quest progress">
       {state.slotOrder.map((slot, i) => {
         const a = answered.get(i);
-        const color = a ? (a.tier ? TIER_BY_ID[a.tier].color : "#3a3448") : "#1c1830";
+        const color = a ? (a.tier ? TIER_BY_ID[a.tier].color : "#3a3448") : "#2f383b";
         return (
-          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#140d08] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`${SLOT_META[slot].label}: ${a ? (a.tier ? TIER_BY_ID[a.tier].label : "no drop") : "not answered"}`}>
+          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#1d2224] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`${SLOT_META[slot].label}: ${a ? (a.tier ? TIER_BY_ID[a.tier].label : "no drop") : "not answered"}`}>
             <span aria-hidden>{SLOT_META[slot].emoji}</span>
             {a && <span className="font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{a.points}</span>}
           </li>
@@ -185,7 +185,7 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
   return (
     <Panel variant="stone" className="mt-2">
       <div className="flex items-center justify-between">
-        <span className="border-2 border-[#140d08] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
+        <span className="border-2 border-[#1d2224] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
           {meta.emoji} {meta.label} Drop
         </span>
         <span className="font-pixel text-[13px] text-[#c9c3b6]">Q{q.index + 1}/{total} · {q.difficulty}</span>
@@ -320,7 +320,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
       )}
       {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
       {opened && result.pet && (
-        <div className="pop-in mt-3 flex items-center gap-3 border-[3px] border-[#140d08] bg-[#2a2444] p-2">
+        <div className="pop-in mt-3 flex items-center gap-3 border-[3px] border-[#1d2224] bg-[#3a4447] p-2">
           <PetSprite sprite={result.pet.sprite} size={56} label={result.pet.name} />
           <div className="text-left">
             <p className="font-pixel text-[14px] text-gold-300">🥚 A pet egg hatched!</p>
@@ -392,7 +392,7 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
         {results.milestone && (
           <p className="mt-2 text-center text-[13px] text-gold-300">🏅 {results.streak}-day streak! +{results.milestone.essence} 💠{results.milestone.title ? ` · Title: ${results.milestone.title}` : ""}</p>
         )}
-        <pre className="mt-3 whitespace-pre-wrap border-2 border-[#140d08] bg-[#1a1524] p-2 text-center text-[14px] leading-relaxed">{results.shareText}</pre>
+        <pre className="mt-3 whitespace-pre-wrap border-2 border-[#1d2224] bg-[#262e31] p-2 text-center text-[14px] leading-relaxed">{results.shareText}</pre>
         <Button block className="mt-3" onClick={share} icon="📤">Share</Button>
       </Panel>
 

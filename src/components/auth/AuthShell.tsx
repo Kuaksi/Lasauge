@@ -5,7 +5,7 @@ import { Panel } from "@/components/ui";
 export function AuthShell({ title, children, footer }: { title: string; children: ReactNode; footer?: ReactNode }) {
   return (
     <main className="flex min-h-[100dvh] flex-col items-center justify-center gap-6 px-4 py-10 sm:min-h-full">
-      <Link href="/" className="font-pixel text-4xl text-gold-300 [text-shadow:3px_3px_0_#140d08] focus-pixel">
+      <Link href="/" className="font-pixel text-4xl text-gold-300 [text-shadow:3px_3px_0_#1d2224] focus-pixel">
         LASAUGE
       </Link>
       <Panel title={title} className="w-full">
@@ -31,7 +31,7 @@ export function Field({ label, children, hint }: { label: string; children: Reac
 export function FormError({ message }: { message: string | null }) {
   if (!message) return null;
   return (
-    <p role="alert" className="border-2 border-[#140d08] bg-[#8f2a2a] px-3 py-2 text-[14px] text-white">
+    <p role="alert" className="border-2 border-[#1d2224] bg-[#8f2a2a] px-3 py-2 text-[14px] text-white">
       {message}
     </p>
   );
@@ -40,7 +40,7 @@ export function FormError({ message }: { message: string | null }) {
 export function FormNotice({ message }: { message: string | null }) {
   if (!message) return null;
   return (
-    <p role="status" className="border-2 border-[#140d08] bg-[#2f7a3a] px-3 py-2 text-[14px] text-white">
+    <p role="status" className="border-2 border-[#1d2224] bg-[#2f7a3a] px-3 py-2 text-[14px] text-white">
       {message}
     </p>
   );

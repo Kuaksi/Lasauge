@@ -58,7 +58,7 @@ export function HubScene() {
             style={{ left: 62 * S, top: 96 * S + OFFSET_Y, width: 32 * S, height: 32 * S }}
           >
             {!hero.quest.finished && (
-              <span className="bob absolute -top-9 left-1/2 -translate-x-1/2 border-[3px] border-[#140d08] bg-gold-400 px-2 py-0.5 font-pixel text-[14px] text-ink">!</span>
+              <span className="bob absolute -top-9 left-1/2 -translate-x-1/2 border-[3px] border-[#1d2224] bg-gold-400 px-2 py-0.5 font-pixel text-[14px] text-ink">!</span>
             )}
           </Link>
           {/* hero */}
@@ -74,7 +74,7 @@ export function HubScene() {
           <div aria-hidden className="cat-walk absolute" style={{ top: 140 * S + OFFSET_Y - 48 }} />
         </div>
         {banner && (
-          <div role="status" className="pop-in absolute inset-x-3 top-3 border-[3px] border-[#140d08] bg-[#2f7a3a] px-3 py-2 text-center text-[14px] text-white">
+          <div role="status" className="pop-in absolute inset-x-3 top-3 border-[3px] border-[#1d2224] bg-[#2f7a3a] px-3 py-2 text-center text-[14px] text-white">
             {banner}
           </div>
         )}
