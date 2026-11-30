@@ -389,7 +389,7 @@ export interface RunResults {
   rank: number | null;
   players: number;
   verified: boolean;
-  answers: (AnswerResult & { rarest: { canonical: string; share: number; count: number }[]; others: OtherAnswer[] })[];
+  answers: (AnswerResult & { rarest: { canonical: string; share: number; count: number }[]; others: OtherAnswer[]; allAnswers: { canonical: string; tier: Tier; points: number; picks: number; mine: boolean }[] })[];
   shareText: string;
   milestone: { essence: number; title: string | null } | null;
 }
@@ -400,7 +400,7 @@ export async function runResults(character: Character, dayKey: string, opts: { e
   const cls = fromDbClass(character.class);
   const qIds = run.submissions.map((s) => s.questionId);
   const [questions, items, counts, fresh] = await Promise.all([
-    db.question.findMany({ where: { id: { in: qIds } }, include: { answers: { select: { id: true, canonical: true } } } }),
+    db.question.findMany({ where: { id: { in: qIds } }, include: { answers: { select: { id: true, canonical: true, tier: true, seedPopularity: true } } } }),
     db.item.findMany({ where: { id: { in: run.submissions.map((s) => s.itemId).filter((x): x is string => !!x) } } }),
     db.answerDailyCount.findMany({ where: { dayKey, questionId: { in: qIds } } }),
     db.character.findUniqueOrThrow({ where: { id: character.id } }),
@@ -458,6 +458,13 @@ export async function runResults(character: Character, dayKey: string, opts: { e
       pet: null,
       rarest,
       others,
+      /** every valid answer with its rarity (rarest first) and how many picked it today */
+      allAnswers: q.answers
+        .map((x) => {
+          const t = (x.tier as Tier | null) ?? tierForShare(x.seedPopularity);
+          return { canonical: x.canonical, tier: t, points: pointsFor(t), picks: qCounts.find((c) => c.answerId === x.id)?.count ?? 0, mine: x.id === s.answerId };
+        })
+        .sort((a, b) => b.points - a.points || a.canonical.localeCompare(b.canonical)),
     };
   });
 

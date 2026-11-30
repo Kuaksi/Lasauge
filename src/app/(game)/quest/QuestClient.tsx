@@ -518,11 +518,41 @@ function AnswerBoard({ results }: { results: RunResults }) {
                   {everyone.length === 1 && <li className="text-[#8a9aa3]">Nobody else has finished today yet.</li>}
                 </ul>
               )}
+              {isOpen && a.allAnswers && <AllAnswers answers={a.allAnswers} />}
             </li>
           );
         })}
       </ol>
     </section>
+  );
+}
+
+/** Every valid answer to a question, rarest first, with its rarity, points and today's picks. */
+function AllAnswers({ answers }: { answers: { canonical: string; tier: Tier; points: number; picks: number; mine: boolean }[] }) {
+  const [show, setShow] = useState(false);
+  return (
+    <div className="mb-3">
+      <button type="button" aria-expanded={show} onClick={() => setShow(!show)} className="w-full rounded-[10px] bg-white/5 px-3 py-2 text-left font-pixel text-[12px] uppercase tracking-[0.15em] text-[#c9d4d9] focus-pixel">
+        {show ? "▾ Hide" : "▸ See"} all {answers.length} answers
+      </button>
+      {show && (
+        <ul className="mt-1 max-h-[360px] space-y-0.5 overflow-y-auto rounded-[10px] bg-black/25 px-3 py-2 text-[14px]">
+          {answers.map((x) => {
+            const def = TIER_BY_ID[x.tier];
+            return (
+              <li key={x.canonical} className={cn("grid grid-cols-[18px_1fr_auto] items-center gap-x-2 py-1", x.mine && "rounded bg-k-blue/25 px-1")}>
+                <span aria-hidden className="text-center" style={{ color: def.color }}>{def.glyph}</span>
+                <span className="min-w-0">
+                  <b className="block truncate text-white">{x.canonical}{x.mine && <span className="ml-1 text-[11px] text-k-blue">← you</span>}</b>
+                  <span className="block text-[11px] text-[#8a9aa3]">{def.label}{x.picks ? ` · picked ${x.picks}× today` : ""}</span>
+                </span>
+                <span className="font-pixel text-[13px]" style={{ color: def.color }}>+{x.points}</span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
   );
 }
 
