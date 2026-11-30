@@ -157,6 +157,261 @@ Pangolin | L
 Okapi | L
 Solenodon | M
 Hyrax | M
+Water buffalo | E
+Gaur | E
+Banteng | E
+Zebu | E
+Takin | E
+Saiga | E
+Markhor | E
+Tahr | E
+Argali | E
+Mouflon | E
+Bharal | Blue sheep | E
+Sable antelope | E
+Roan antelope | E
+Nyala | E
+Bongo | E
+Sitatunga | E
+Bushbuck | E
+Waterbuck | E
+Hartebeest | E
+Topi | E
+Blesbok | E
+Bontebok | E
+Dik-dik | E
+Duiker | E
+Klipspringer | E
+Steenbok | E
+Gerenuk | E
+Blackbuck | E
+Nilgai | E
+Chital | Spotted deer | E
+Sambar | E
+Muntjac | E
+Water deer | E
+Roe deer | E
+Red deer | E
+Fallow deer | E
+Sika deer | E
+White-tailed deer | E
+Mule deer | E
+Pudu | E
+Chevrotain | Mouse deer | E
+Musk deer | E
+Pronghorn | E
+Pygmy hippopotamus | Pygmy hippo | E
+Przewalski's horse | E
+Onager | E
+Kiang | E
+Wild ass | E
+Babirusa | E
+Peccary | Javelina | E
+Red river hog | E
+Bushpig | E
+Giant forest hog | E
+Dromedary | E
+Bactrian camel | E
+Spectacled bear | E
+Sloth bear | E
+Brown bear | E
+Kodiak bear | E
+Asiatic black bear | Moon bear | E
+Arctic fox | E
+Fennec fox | E
+Red fox | E
+Grey fox | Gray fox | E
+Bat-eared fox | E
+Maned wolf | E
+Bush dog | E
+African wild dog | Painted dog | E
+Dhole | E
+Raccoon dog | E
+Ethiopian wolf | E
+Golden jackal | E
+Arctic wolf | E
+Grey wolf | Gray wolf | E
+Red wolf | E
+Fisher | E
+Sable | E
+Polecat | E
+Pine marten | E
+Honey badger | Ratel | E
+Tayra | E
+Grison | E
+Zorilla | E
+Sea otter | E
+Giant otter | E
+Clouded leopard | E
+Margay | E
+Jaguarundi | E
+Bobcat | E
+Sand cat | E
+Pallas's cat | Manul | E
+Fishing cat | E
+Leopard cat | E
+Rusty-spotted cat | E
+Black-footed cat | E
+Wildcat | E
+Kodkod | E
+Oncilla | E
+Geoffroy's cat | E
+Andean mountain cat | Andean cat | E
+Iberian lynx | E
+Siberian tiger | Amur tiger | E
+Bengal tiger | E
+Spotted hyena | E
+Striped hyena | E
+Brown hyena | E
+Banded mongoose | E
+Linsang | E
+Palm civet | E
+Harbor seal | Harbour seal; Common seal | E
+Grey seal | Gray seal | E
+Elephant seal | E
+Leopard seal | E
+Weddell seal | E
+Harp seal | E
+Monk seal | E
+Fur seal | E
+Hooded seal | E
+Ringed seal | E
+Bearded seal | E
+Crabeater seal | E
+Blue whale | E
+Humpback whale | E
+Sperm whale | E
+Fin whale | E
+Minke whale | E
+Right whale | E
+Bowhead whale | E
+Grey whale | Gray whale | E
+Sei whale | E
+Bryde's whale | E
+Beaked whale | E
+Pilot whale | E
+False killer whale | E
+Bottlenose dolphin | E
+River dolphin | E
+Vaquita | E
+Capuchin monkey | Capuchin | E
+Howler monkey | E
+Spider monkey | E
+Squirrel monkey | E
+Tamarin | E
+Golden lion tamarin | E
+Titi monkey | E
+Saki | E
+Uakari | E
+Night monkey | Owl monkey | E
+Colobus | E
+Langur | E
+Proboscis monkey | E
+Snub-nosed monkey | E
+Gelada | E
+Drill | E
+Vervet monkey | E
+Rhesus macaque | E
+Japanese macaque | Snow monkey | E
+Barbary macaque | E
+Mangabey | E
+Guenon | E
+Patas monkey | E
+Siamang | E
+Slow loris | Loris | E
+Galago | Bushbaby | E
+Potto | E
+Indri | E
+Sifaka | E
+Mouse lemur | E
+Ring-tailed lemur | E
+Agouti | E
+Paca | E
+Mara | E
+Degu | E
+Coypu | Nutria | E
+Viscacha | E
+Naked mole-rat | E
+Mole-rat | E
+Jerboa | E
+Kangaroo rat | E
+Pocket gopher | E
+Flying squirrel | E
+Red squirrel | E
+Grey squirrel | Gray squirrel | E
+Ground squirrel | E
+Gundi | E
+Springhare | E
+Hutia | E
+Mountain beaver | E
+Jird | E
+Spiny mouse | E
+Harvest mouse | E
+Wood mouse | Field mouse | E
+Deer mouse | E
+Brown rat | E
+Black rat | E
+Water vole | E
+Bank vole | E
+Jackrabbit | E
+Snowshoe hare | E
+Cottontail | E
+Arctic hare | E
+Desman | E
+Star-nosed mole | E
+Pygmy shrew | E
+Water shrew | E
+Moonrat | Gymnure | E
+Flying fox | Fruit bat | E
+Vampire bat | E
+Pipistrelle | E
+Horseshoe bat | E
+Long-eared bat | E
+Cuscus | E
+Quoll | E
+Bilby | E
+Bettong | E
+Potoroo | E
+Phascogale | E
+Dunnart | E
+Antechinus | E
+Tree kangaroo | E
+Pademelon | E
+Marsupial mole | E
+Honey possum | E
+Ringtail possum | E
+Brushtail possum | E
+Monito del monte | E
+Wallaroo | E
+Giant anteater | E
+Tamandua | E
+Silky anteater | E
+Three-toed sloth | E
+Two-toed sloth | E
+Nine-banded armadillo | E
+Pink fairy armadillo | E
+African elephant | E
+Asian elephant | E
+Forest elephant | E
+White rhinoceros | White rhino | E
+Black rhinoceros | Black rhino | E
+Sumatran rhinoceros | E
+Javan rhinoceros | E
+Indian rhinoceros | E
+Ox | Oxen | E
+Hinny | E
+Liger | E
+Tigon | E
+Zonkey | E
+Wholphin | E
+Beefalo | E
+Olingo | E
+Ringtail | Cacomistle | E
+Gemsbok | E
+Mountain zebra | E
+Grevy's zebra | E
+Sea cow | E
+Thomson's gazelle | E
 
 ## nat-0002 | easy | Name any kind of bird
 Eagle | C
@@ -305,6 +560,290 @@ Shoebill | L
 Kakapo | L
 Hoatzin | M
 Potoo | M
+Peregrine falcon | E
+Golden eagle | E
+Harpy eagle | E
+White-tailed eagle | Sea eagle | E
+Red kite | E
+Harrier | E
+Goshawk | E
+Sparrowhawk | E
+Merlin | E
+Hobby | E
+Gyrfalcon | E
+Snowy owl | E
+Tawny owl | E
+Great horned owl | E
+Little owl | E
+Eagle owl | E
+Burrowing owl | E
+Screech owl | E
+Long-eared owl | E
+Short-eared owl | E
+Elf owl | E
+House martin | E
+Sand martin | E
+Purple martin | E
+Blackcap | E
+Chiffchaff | E
+Willow warbler | E
+Goldcrest | E
+Firecrest | E
+Dunnock | Hedge sparrow | E
+Yellowhammer | E
+Linnet | E
+Greenfinch | E
+Siskin | E
+Redpoll | E
+Crossbill | E
+Hawfinch | E
+Brambling | E
+Bunting | E
+Reed bunting | E
+Snow bunting | E
+Junco | E
+Towhee | E
+Redstart | E
+Black redstart | E
+Wheatear | E
+Stonechat | E
+Whinchat | E
+Fieldfare | E
+Redwing | E
+Song thrush | E
+Mistle thrush | E
+Dipper | E
+Treecreeper | E
+Long-tailed tit | E
+Great tit | E
+Coal tit | E
+Bearded tit | Bearded reedling | E
+Wood pigeon | E
+Collared dove | E
+Turtle dove | E
+Mourning dove | E
+Passenger pigeon | E
+Great auk | E
+Moa | E
+Elephant bird | E
+Carolina parakeet | E
+Huia | E
+Canada goose | E
+Greylag goose | E
+Barnacle goose | E
+Brent goose | Brant | E
+Snow goose | E
+Bar-headed goose | E
+Nene | Hawaiian goose | E
+Muscovy duck | E
+Mandarin duck | E
+Wood duck | E
+Pintail | E
+Wigeon | E
+Shoveler | E
+Gadwall | E
+Pochard | E
+Tufted duck | E
+Scaup | E
+Goldeneye | E
+Bufflehead | E
+Scoter | E
+Long-tailed duck | E
+Smew | E
+Goosander | E
+Shelduck | E
+Black swan | E
+Mute swan | E
+Whooper swan | E
+Trumpeter swan | E
+Tundra swan | E
+Storm petrel | E
+Arctic tern | E
+Little tern | E
+Noddy | E
+Skimmer | E
+Tropicbird | E
+Auk | E
+Auklet | E
+Murrelet | E
+Murre | E
+Black guillemot | E
+Herring gull | E
+Black-headed gull | E
+Great black-backed gull | E
+Laughing gull | E
+Shag | E
+Anhinga | Darter | E
+Blue-footed booby | E
+Emperor penguin | E
+King penguin | E
+Adélie penguin | E
+Gentoo penguin | E
+Chinstrap penguin | E
+Macaroni penguin | E
+Rockhopper penguin | E
+Little penguin | Fairy penguin | E
+African penguin | E
+Humboldt penguin | E
+Magellanic penguin | E
+Galápagos penguin | E
+Yellow-eyed penguin | E
+Dunlin | E
+Knot | E
+Sanderling | E
+Turnstone | E
+Redshank | E
+Greenshank | E
+Ruff | E
+Phalarope | E
+Stilt | E
+Whimbrel | E
+Killdeer | E
+Dotterel | E
+Stone-curlew | E
+Great blue heron | E
+Grey heron | E
+Night heron | E
+Little egret | E
+Cattle egret | E
+Great egret | E
+Marabou stork | E
+Wood stork | E
+Saddle-billed stork | E
+Jabiru | E
+White stork | E
+Whooping crane | E
+Sandhill crane | E
+Crowned crane | E
+Sarus crane | E
+Demoiselle crane | E
+Rail | E
+Water rail | E
+Corncrake | E
+Crake | E
+Gallinule | E
+Pukeko | Purple swamphen | E
+Weka | E
+Capercaillie | E
+Black grouse | E
+Sage grouse | E
+Prairie chicken | E
+Wild turkey | E
+Bobwhite | E
+Francolin | E
+Junglefowl | E
+Tragopan | E
+Monal | E
+Golden pheasant | E
+Argus | E
+Malleefowl | E
+Brush turkey | E
+Curassow | E
+Guan | E
+Chachalaca | E
+African grey parrot | Grey parrot | E
+Amazon parrot | E
+Conure | E
+Lory | E
+Kākā | E
+Rosella | E
+Galah | E
+Corella | E
+Eclectus parrot | E
+Caique | E
+Parrotlet | E
+Ring-necked parakeet | Rose-ringed parakeet | E
+Monk parakeet | Quaker parrot | E
+Coucal | E
+Ani | E
+Koel | E
+Aracari | E
+Barbet | E
+Honeyguide | E
+Jacamar | E
+Puffbird | E
+Trogon | E
+Motmot | E
+Tody | E
+Roller | E
+Flicker | E
+Sapsucker | E
+Wryneck | E
+Green woodpecker | E
+Great spotted woodpecker | E
+Ivory-billed woodpecker | E
+Pileated woodpecker | E
+Fairywren | E
+Honeyeater | E
+Pardalote | E
+Butcherbird | E
+Currawong | E
+Magpie-lark | E
+Willie wagtail | E
+Fantail | E
+Drongo | E
+Bulbul | E
+White-eye | E
+Babbler | E
+Laughingthrush | E
+Leafbird | E
+Flowerpecker | E
+Pitta | E
+Broadbill | E
+Manakin | E
+Cotinga | E
+Bellbird | E
+Cock-of-the-rock | E
+Antbird | E
+Ovenbird | E
+Flycatcher | E
+Kingbird | E
+Phoebe | E
+Vireo | E
+Catbird | E
+Thrasher | E
+Cowbird | E
+Bobolink | E
+Red-winged blackbird | E
+Grosbeak | E
+Indigo bunting | E
+Painted bunting | E
+Dickcissel | E
+Whydah | E
+Widowbird | E
+Waxbill | E
+Munia | E
+Java sparrow | E
+Zebra finch | E
+Gouldian finch | E
+Oxpecker | E
+Wallcreeper | E
+Accentor | E
+Longclaw | E
+Chough | E
+Nutcracker | E
+Hooded crow | E
+Carrion crow | E
+Mousebird | E
+Sandgrouse | E
+Bustard | E
+Seriema | E
+Kagu | E
+Sunbittern | E
+Limpkin | E
+Finfoot | E
+Tinamou | E
+Steamer duck | E
+Screamer | E
+Oilbird | E
+Frogmouth | E
+Swiftlet | E
+Tui | E
+Kokako | E
+Kererū | E
+Rifleman | E
+Snowy egret | E
+House sparrow | E
 
 ## nat-0003 | easy | Name any kind of fish, from sea or fresh water
 Salmon | C
@@ -321,7 +860,7 @@ Piranha | U
 Haddock | U
 Mackerel | U
 Sardine | U
-Pufferfish | blowfish | U
+Pufferfish | blowfish; Fugu | U
 Bass | sea bass | R
 Herring | R
 Eel | R
@@ -445,6 +984,216 @@ Oarfish | L
 Mudskipper | L
 Arapaima | M
 Hagfish | M
+Albacore | E
+Yellowfin tuna | E
+Bigeye tuna | E
+Sockeye salmon | E
+Chinook salmon | King salmon | E
+Coho salmon | E
+Pink salmon | E
+Chum salmon | E
+Atlantic salmon | E
+Steelhead | E
+Brown trout | E
+Brook trout | E
+Lake trout | E
+Cutthroat trout | E
+Golden trout | E
+Sea trout | E
+Dace | E
+Rudd | E
+Gudgeon | E
+Bleak | E
+Ide | Orfe; Golden orfe | E
+Asp | E
+Vendace | E
+Huchen | E
+Taimen | E
+Northern pike | E
+Pickerel | E
+Largemouth bass | E
+Smallmouth bass | E
+Striped bass | E
+Sea bream | E
+Gilt-head bream | E
+Red mullet | E
+Dab | E
+Brill | E
+Megrim | E
+Lemon sole | E
+Dover sole | E
+Blue whiting | E
+Pouting | E
+Tusk | Cusk | E
+Lingcod | E
+Sablefish | Black cod | E
+Patagonian toothfish | Chilean sea bass; Toothfish | E
+Orange roughy | E
+Hoki | E
+Grenadier | Rattail | E
+Dogfish | E
+Hammerhead shark | E
+Great white shark | E
+Whale shark | E
+Basking shark | E
+Tiger shark | E
+Bull shark | E
+Mako shark | E
+Nurse shark | E
+Manta ray | E
+Eagle ray | E
+Guitarfish | E
+Chimaera | Ratfish | E
+Grunt | E
+Sweetlips | E
+Hawkfish | E
+Cardinalfish | E
+Squirrelfish | E
+Soldierfish | E
+Goatfish | E
+Rabbitfish | E
+Unicornfish | E
+Cowfish | E
+Filefish | E
+Porcupinefish | E
+Frogfish | E
+Batfish | E
+Clingfish | E
+Dragonet | E
+Mandarinfish | Mandarin dragonet | E
+Jawfish | E
+Dottyback | E
+Anthias | E
+Chromis | E
+Sergeant major | E
+Hogfish | E
+Tilefish | E
+Sand eel | Sand lance | E
+Weever | E
+Dragonfish | E
+Hatchetfish | E
+Fangtooth | E
+Bristlemouth | E
+Tripod fish | E
+Snailfish | E
+Cusk eel | E
+Flathead | E
+Sculpin | E
+Lumpsucker | Lumpfish | E
+Greenling | E
+Eelpout | E
+Icefish | E
+Rasbora | E
+Danio | E
+Corydoras | E
+Otocinclus | E
+Killifish | E
+Rainbowfish | E
+Glassfish | E
+Knifefish | E
+Elephantnose fish | E
+Pacu | E
+Silver dollar | E
+Pencilfish | E
+Jack Dempsey | E
+Convict cichlid | E
+Flowerhorn | E
+Severum | E
+Firemouth cichlid | E
+Peacock cichlid | E
+Endler's livebearer | E
+Mosquitofish | E
+White Cloud Mountain minnow | E
+Paradise fish | E
+Kissing gourami | E
+Clown loach | E
+Kuhli loach | E
+Bala shark | E
+Red-tailed black shark | E
+Tiger barb | E
+Cherry barb | E
+Rosy barb | E
+Cardinal tetra | E
+Black skirt tetra | E
+Ember tetra | E
+Rummy-nose tetra | E
+Glowlight tetra | E
+Mekong giant catfish | E
+Wels catfish | E
+Channel catfish | E
+Blue catfish | E
+Flathead catfish | E
+Bullhead | E
+Payara | E
+Tigerfish | E
+Goliath tigerfish | E
+Nile perch | E
+Murray cod | E
+Barramundi | E
+Peacock bass | E
+Alligator gar | E
+Sterlet | E
+Beluga sturgeon | E
+Menhaden | E
+Alewife | E
+Garden eel | E
+Wolf eel | E
+Ribbon eel | E
+Snipe eel | E
+Tomcod | E
+King mackerel | E
+Spanish mackerel | E
+Horse mackerel | Scad | E
+Trevally | Jack | E
+Giant trevally | E
+Bluefish | E
+Roosterfish | E
+Permit | E
+Spearfish | E
+Pumpkinseed | E
+Rock bass | E
+Ruffe | E
+Darter | E
+Sauger | E
+Cisco | E
+Inconnu | E
+Eulachon | E
+Ayu | E
+Redfish | Ocean perch | E
+Red drum | E
+Black drum | E
+Croaker | E
+Weakfish | E
+Corvina | E
+Totoaba | E
+Sheepshead | E
+Porgy | Scup | E
+Tautog | E
+Cunner | E
+Coral trout | E
+Pangasius | Basa; Swai; Iridescent shark | E
+Milkfish | E
+Rohu | E
+Catla | E
+Hilsa | E
+Pomfret | E
+Bombay duck | E
+Kingklip | E
+Snoek | E
+Wreckfish | E
+Leatherjacket | E
+Garibaldi | E
+Halfbeak | E
+Needlefish | E
+Garfish | E
+Saury | E
+Lizardfish | E
+Lancetfish | E
+Sea robin | E
+Yellow perch | E
+Lake whitefish | E
+Kipper | E
+Sunfish | E
 
 ## nat-0004 | easy | Name a dog breed
 Labrador Retriever | Labrador; lab | C
@@ -611,6 +1360,133 @@ Komondor | L
 Puli | L
 Lagotto Romagnolo | M
 Otterhound | M
+Labradoodle | E
+Cockapoo | E
+Goldendoodle | E
+Cavapoo | E
+Puggle | E
+Maltipoo | E
+Pomsky | E
+Bernedoodle | E
+Cavachon | E
+Lurcher | E
+American Bulldog | E
+American Bully | E
+Boerboel | E
+Presa Canario | Perro de Presa Canario | E
+Dogo Argentino | E
+Fila Brasileiro | E
+Neapolitan Mastiff | E
+Spanish Mastiff | E
+Pyrenean Mastiff | E
+Caucasian Shepherd Dog | Caucasian Ovcharka | E
+Central Asian Shepherd Dog | Alabai | E
+Estrela Mountain Dog | E
+Maremma Sheepdog | E
+Akbash | E
+Šarplaninac | E
+Tornjak | E
+Belgian Tervuren | Tervuren | E
+Groenendael | Belgian Sheepdog | E
+Laekenois | E
+Dutch Shepherd | E
+Beauceron | E
+Berger Picard | E
+Pyrenean Shepherd | E
+Icelandic Sheepdog | E
+Swedish Vallhund | E
+Lancashire Heeler | E
+Norwegian Buhund | E
+Croatian Sheepdog | E
+Smooth Collie | E
+White Swiss Shepherd Dog | Berger Blanc Suisse | E
+Czechoslovakian Wolfdog | E
+Saarloos Wolfdog | E
+Australian Stumpy Tail Cattle Dog | E
+Miniature American Shepherd | E
+English Shepherd | E
+Japanese Spitz | E
+German Spitz | E
+Eurasier | E
+Volpino Italiano | E
+Kai Ken | E
+Kishu Ken | E
+Shikoku | E
+Hokkaido | E
+American Akita | E
+Norwegian Lundehund | E
+Swedish Lapphund | E
+Finnish Lapphund | E
+Lapponian Herder | E
+Karelian Bear Dog | E
+Greenland Dog | E
+Canadian Eskimo Dog | E
+Chinook | E
+Alaskan Klee Kai | E
+Yakutian Laika | E
+West Siberian Laika | E
+Toy Fox Terrier | E
+Russian Toy | E
+Silky Terrier | Australian Silky Terrier | E
+Australian Terrier | E
+Manchester Terrier | E
+English Toy Terrier | E
+Biewer Terrier | E
+Tibetan Spaniel | E
+Phalène | E
+Lakeland Terrier | E
+Sealyham Terrier | E
+Glen of Imaal Terrier | E
+Irish Terrier | E
+Cesky Terrier | E
+Miniature Bull Terrier | E
+Smooth Fox Terrier | E
+Wire Fox Terrier | E
+Jagdterrier | German Hunting Terrier | E
+American Hairless Terrier | E
+Harrier | E
+American Foxhound | E
+English Foxhound | E
+Black and Tan Coonhound | E
+American English Coonhound | E
+Grand Basset Griffon Vendéen | E
+Bavarian Mountain Hound | E
+Hanoverian Scenthound | E
+Hamiltonstövare | E
+Black Mouth Cur | E
+Mountain Cur | E
+Galgo Español | Spanish Greyhound | E
+Cirneco dell'Etna | E
+Portuguese Podengo | E
+Phu Quoc Ridgeback | E
+Irish Red and White Setter | E
+Boykin Spaniel | E
+American Water Spaniel | E
+German Wirehaired Pointer | E
+German Longhaired Pointer | E
+Large Münsterländer | E
+Small Münsterländer | E
+Wirehaired Vizsla | E
+Bracco Italiano | E
+Pudelpointer | E
+Stabyhoun | E
+Drentsche Patrijshond | E
+Kooikerhondje | Nederlandse Kooikerhondje | E
+Wetterhoun | E
+French Spaniel | E
+Barbet | E
+Landseer | E
+German Pinscher | E
+Standard Schnauzer | E
+Blue Lacy | E
+Carolina Dog | E
+Peruvian Inca Orchid | Peruvian Hairless Dog | E
+Segugio Italiano | E
+Grand Bleu de Gascogne | E
+Basset Bleu de Gascogne | E
+Porcelaine | E
+Australian Labradoodle | E
+Belgian Shepherd | E
 
 ## nat-0005 | medium | Name a breed of domestic cat
 Siamese | C
@@ -687,6 +1563,26 @@ Korat | L
 Ocicat | L
 LaPerm | M
 Selkirk Rex | M
+Highlander | E
+Bambino | E
+Ojos Azules | E
+Suphalak | E
+Asian | Asian Semi-longhair | E
+Tiffanie | E
+Ural Rex | E
+Minskin | E
+Safari | E
+Cheetoh | E
+Exotic Longhair | E
+Neva Masquerade | E
+Karelian Bobtail | E
+Cyprus cat | Cyprus | E
+European Burmese | E
+Seychellois | E
+Highland Fold | Scottish Fold Longhair | E
+Toybob | E
+Colorpoint Longhair | E
+Wichien Maat | E
 
 ## nat-0006 | easy | Name an insect
 Ant | C
@@ -808,6 +1704,142 @@ Katydid | bush cricket | L
 Caddisfly | L
 Thrips | M
 Scorpionfly | M
+Leafcutter bee | E
+Sweat bee | E
+Mining bee | E
+Orchid bee | E
+Stingless bee | E
+Bulldog ant | E
+Weaver ant | E
+Pharaoh ant | E
+Honeypot ant | E
+Trap-jaw ant | E
+Argentine ant | E
+Driver ant | Siafu | E
+Harvester ant | E
+Spider wasp | E
+Cuckoo wasp | E
+Potter wasp | E
+Digger wasp | E
+Cicada killer | E
+Emerald cockroach wasp | Jewel wasp | E
+European hornet | E
+Horntail | Giant wood wasp | E
+Bald-faced hornet | E
+Deer fly | E
+Stable fly | E
+Flesh fly | E
+Robber fly | E
+Bee fly | E
+Fungus gnat | E
+Drain fly | Moth fly | E
+Black fly | E
+March fly | E
+Black soldier fly | Soldier fly | E
+Stalk-eyed fly | E
+Tachinid fly | E
+Warble fly | E
+Screwworm fly | E
+Horn fly | E
+Cluster fly | E
+Greenbottle | E
+Louse fly | E
+Anopheles mosquito | Anopheles | E
+Aedes mosquito | Aedes | E
+Blister beetle | E
+Oil beetle | E
+Soldier beetle | E
+Flea beetle | E
+Leaf beetle | E
+Asparagus beetle | E
+Lily beetle | E
+Mountain pine beetle | E
+Emerald ash borer | E
+Asian longhorn beetle | E
+Titan beetle | E
+Atlas beetle | E
+Violin beetle | E
+Tortoise beetle | E
+Burying beetle | Sexton beetle | E
+Dermestid beetle | Skin beetle | E
+Carpet beetle | E
+Larder beetle | E
+Flour beetle | E
+Grain weevil | E
+Rice weevil | E
+Giraffe weevil | E
+Acorn weevil | E
+Bess beetle | E
+Sap beetle | E
+Water scavenger beetle | E
+Rose chafer | E
+Christmas beetle | E
+Ironclad beetle | E
+Planthopper | E
+Spotted lanternfly | Lanternfly | E
+Water scorpion | E
+Giant water bug | Toe-biter | E
+Squash bug | E
+Leaf-footed bug | E
+Milkweed bug | E
+Chinch bug | E
+Ambush bug | E
+Lace bug | E
+Plant bug | E
+Seed bug | E
+Firebug | E
+Psyllid | E
+House cricket | E
+Field cricket | E
+Jerusalem cricket | E
+Lubber grasshopper | E
+German cockroach | E
+American cockroach | E
+Madagascar hissing cockroach | Hissing cockroach | E
+Body louse | E
+Pubic louse | Crab louse; Crabs | E
+Cat flea | E
+Chigoe flea | Jigger | E
+Swallowtail | E
+Painted lady | E
+Red admiral | E
+Cabbage white | E
+Peacock butterfly | E
+Atlas moth | E
+Luna moth | E
+Hawk moth | Sphinx moth | E
+Hummingbird hawk-moth | E
+Spongy moth | Gypsy moth | E
+Tiger moth | E
+Clothes moth | E
+Silk moth | E
+Emperor moth | E
+Death's-head hawkmoth | E
+Morpho | E
+Birdwing | E
+Skipper | E
+Fritillary | E
+Darner | E
+Emperor dragonfly | E
+Bristletail | E
+Ice crawler | E
+Heel-walker | Gladiator | E
+Fishfly | E
+Hangingfly | E
+Snow flea | E
+Waxworm | E
+Bloodworm | E
+Inchworm | E
+Leatherjacket | E
+Wireworm | E
+Cutworm | E
+Armyworm | E
+Bagworm | E
+Hornworm | E
+Woolly bear | E
+Bark louse | E
+Wood ant | E
+Red ant | E
 
 ## nat-0007 | easy | Name a type of tree
 Oak | C
@@ -930,6 +1962,200 @@ Rowan | mountain ash | L
 Ginkgo | ginkgo biloba; maidenhair tree | L
 Wollemi pine | M
 Dragon's blood tree | M
+Red oak | E
+White oak | E
+Live oak | E
+Holm oak | E
+English oak | E
+Sessile oak | E
+Pin oak | E
+Scarlet oak | E
+Bur oak | E
+Red maple | E
+Silver maple | E
+Norway maple | E
+Field maple | E
+Box elder | E
+Lodgepole pine | E
+Ponderosa pine | E
+White pine | E
+Longleaf pine | E
+Loblolly pine | E
+Stone pine | Umbrella pine | E
+Aleppo pine | E
+Monterey pine | Radiata pine | E
+Jack pine | E
+Pitch pine | E
+Sugar pine | E
+Pinyon pine | E
+Norfolk Island pine | E
+Huon pine | E
+Norway spruce | E
+Sitka spruce | E
+Blue spruce | E
+Black spruce | E
+White spruce | E
+Balsam fir | E
+Noble fir | E
+Fraser fir | E
+Nordmann fir | E
+Silver fir | E
+Grand fir | E
+Cedar of Lebanon | E
+Atlas cedar | E
+Deodar | E
+Western red cedar | E
+Eastern red cedar | E
+Bald cypress | E
+Monterey cypress | E
+Italian cypress | E
+Tamarack | E
+Paper birch | E
+River birch | E
+Downy birch | E
+Black walnut | E
+Butternut | E
+Shagbark hickory | E
+Copper beech | E
+American elm | E
+English elm | E
+Wych elm | E
+White ash | E
+Green ash | E
+Manna ash | E
+Basswood | E
+Black poplar | E
+Lombardy poplar | E
+White poplar | E
+Quaking aspen | E
+Crack willow | E
+Goat willow | Pussy willow | E
+White willow | E
+Osier | E
+Hop hornbeam | E
+Service tree | E
+Wild service tree | E
+Bird cherry | E
+Wild cherry | E
+Black cherry | E
+Pomegranate | E
+Lychee | E
+Longan | E
+Rambutan | E
+Durian | E
+Jackfruit | E
+Breadfruit | E
+Guava | E
+Papaya | E
+Grapefruit tree | E
+Mandarin tree | E
+Kumquat | E
+Loquat | E
+Medlar | E
+Nectarine | E
+Carob | E
+Oil palm | E
+Royal palm | E
+Fan palm | E
+Cabbage palm | Palmetto | E
+Doum palm | E
+Raffia palm | E
+Brazil nut tree | E
+Cinnamon tree | E
+Clove tree | E
+Nutmeg tree | E
+Allspice | E
+Coffee tree | E
+Kola nut tree | E
+Shea tree | E
+Argan tree | E
+Sal tree | E
+Ashoka tree | E
+Gulmohar | E
+Flame of the forest | E
+Silk floss tree | E
+Rain tree | Monkeypod | E
+Cecropia | E
+Strangler fig | E
+Brazilwood | E
+Lignum vitae | E
+Purpleheart | E
+Zebrawood | E
+Bubinga | E
+Sapele | E
+Iroko | E
+Wenge | E
+Padauk | E
+Greenheart | E
+Agarwood | E
+River red gum | E
+Karri | E
+Snow gum | E
+Ghost gum | E
+Ironbark | E
+Stringybark | E
+Coolibah | E
+Bottle tree | E
+Boab | E
+Moreton Bay fig | E
+Bunya pine | E
+Hoop pine | E
+Paperbark | Melaleuca | E
+Banksia | E
+Casuarina | She-oak | E
+Lilly pilly | E
+Rimu | E
+Tōtara | E
+Kahikatea | E
+Cabbage tree | E
+Rātā | E
+Kōwhai | E
+Pūriri | E
+Marula | E
+Mopane | E
+Fever tree | E
+Umbrella thorn acacia | E
+Sausage tree | E
+Dragon tree | E
+Quiver tree | E
+African blackwood | E
+Yellowwood | E
+Stinkwood | E
+Silver tree | E
+Osage orange | E
+Pawpaw | E
+Redbud | E
+Serviceberry | E
+Sourwood | E
+Kentucky coffeetree | E
+Hackberry | E
+Madrone | E
+Palo verde | E
+Smoke tree | E
+Desert willow | E
+Guanacaste | E
+Japanese cedar | Sugi | E
+Hinoki | E
+Zelkova | E
+Katsura | E
+Tree of heaven | E
+Dove tree | Handkerchief tree | E
+Golden rain tree | E
+Chinaberry | E
+Strawberry tree | E
+Judas tree | E
+Mastic tree | E
+Terebinth | E
+Laburnum | E
+Spindle | E
+Buckthorn | E
+Yellow birch | E
+Southern magnolia | E
+Coast live oak | E
+Swamp cypress | E
+Bigleaf maple | E
+Hemlock spruce | E
+Western hemlock | E
 
 ## nat-0008 | easy | Name a type of flower
 Rose | C
@@ -1050,6 +2276,160 @@ Protea | L
 Bird of paradise | strelitzia | L
 Rafflesia | corpse lily | M
 Titan arum | corpse flower | M
+Peace lily | E
+Moth orchid | Phalaenopsis | E
+Cymbidium | E
+Dendrobium | E
+Lisianthus | Eustoma | E
+Statice | Sea lavender | E
+Sweet alyssum | Alyssum | E
+Aubrieta | E
+Candytuft | E
+Cineraria | E
+Calceolaria | E
+Coreopsis | Tickseed | E
+Gaillardia | Blanket flower | E
+Rudbeckia | E
+Helenium | Sneezeweed | E
+Globe thistle | Echinops | E
+Sea holly | Eryngium | E
+Knapweed | E
+Hepatica | E
+Pasqueflower | E
+Trillium | E
+Bloodroot | E
+Trout lily | E
+Snake's head fritillary | Fritillary | E
+Crown imperial | E
+Squill | Scilla | E
+Glory-of-the-snow | Chionodoxa | E
+Winter aconite | E
+Monkshood | Aconite; Wolfsbane | E
+Bellflower | Campanula | E
+Harebell | E
+Canterbury bells | E
+Penstemon | E
+Mullein | Verbascum | E
+Mallow | E
+Lavatera | E
+Rose of Sharon | E
+Moonflower | E
+Four o'clock | Marvel of Peru | E
+Portulaca | Moss rose | E
+Ice plant | E
+Osteospermum | African daisy | E
+Shasta daisy | E
+Oxeye daisy | E
+Michaelmas daisy | E
+Strawflower | E
+Mexican sunflower | Tithonia | E
+Globe amaranth | Gomphrena | E
+Love-lies-bleeding | Amaranth | E
+Love-in-a-mist | Nigella | E
+Spider flower | Cleome | E
+Angel's trumpet | Brugmansia | E
+Datura | E
+Flowering tobacco | Nicotiana | E
+Evening primrose | E
+Gaura | E
+Clarkia | Godetia | E
+California poppy | E
+Himalayan blue poppy | Meconopsis | E
+Astilbe | E
+Easter lily | E
+Stargazer lily | E
+Madonna lily | E
+Canna lily | Canna | E
+Ginger lily | E
+Red hot poker | Torch lily; Kniphofia | E
+Nerine | E
+Clivia | E
+Flame lily | Gloriosa | E
+Crocosmia | Montbretia | E
+Tuberose | E
+Ylang-ylang | E
+Stephanotis | E
+Mandevilla | E
+Oleander | E
+Wax flower | Hoya | E
+Water hyacinth | E
+Marsh marigold | Kingcup | E
+Bee orchid | E
+Lady's slipper orchid | E
+Ghost orchid | E
+Lesser celandine | Celandine | E
+Oxlip | E
+Viola | E
+Speedwell | Veronica | E
+Ragged robin | E
+Red campion | E
+Thrift | Sea pink | E
+Cuckooflower | E
+Meadowsweet | E
+Teasel | E
+Vetch | E
+Bird's-foot trefoil | E
+Fireweed | Rosebay willowherb | E
+Purple loosestrife | E
+Borage | E
+Comfrey | E
+Viper's bugloss | E
+Corncockle | E
+Honesty | E
+Snow-in-summer | E
+Saxifrage | E
+Wood sorrel | E
+Dog rose | E
+Forsythia | E
+Mock orange | Philadelphus | E
+Daphne | E
+Viburnum | E
+Buddleia | Butterfly bush; Buddleja | E
+Weigela | E
+Spiraea | E
+Deutzia | E
+Hebe | E
+Ceanothus | California lilac | E
+Potentilla | E
+St John's wort | Hypericum | E
+Abutilon | E
+Plumbago | E
+Banksia | E
+Grevillea | E
+Wattle | E
+Flannel flower | E
+Sturt's desert pea | E
+Mimosa | E
+Heliconia | Lobster claw | E
+Torch ginger | E
+Kalanchoe | E
+Christmas cactus | E
+Desert rose | Adenium | E
+Autumn crocus | Colchicum | E
+Snowflake | Leucojum | E
+Solomon's seal | E
+Jack-in-the-pulpit | E
+Indian paintbrush | E
+Mountain laurel | E
+Bee balm | Monarda; Bergamot | E
+Blazing star | Liatris | E
+Joe-Pye weed | E
+Milkweed | E
+Cardinal flower | E
+Spiderwort | E
+Sweet rocket | Dame's rocket | E
+Wild rose | E
+Rose hip | E
+Lilium | E
+Gentian | E
+Acanthus | E
+Catmint | Nepeta | E
+Brunnera | E
+Lungwort | Pulmonaria | E
+Periwinkle | Vinca | E
+Aquilegia | E
+Dog violet | E
+Sakura | E
 
 ## nat-0009 | easy | Name a reptile
 Snake | C
@@ -1165,17 +2545,178 @@ Matamata | L
 Amphisbaenian | worm lizard | L
 Satanic leaf-tailed gecko | M
 Pig-nosed turtle | Fly River turtle | M
+Desert tortoise | E
+Gopher tortoise | E
+Sulcata tortoise | African spurred tortoise | E
+Hermann's tortoise | E
+Greek tortoise | Spur-thighed tortoise | E
+Russian tortoise | Horsfield's tortoise | E
+Radiated tortoise | E
+Indian star tortoise | Star tortoise | E
+Red-footed tortoise | E
+Pancake tortoise | E
+Hingeback tortoise | E
+Musk turtle | Stinkpot | E
+Mud turtle | E
+Map turtle | E
+Cooter | E
+Wood turtle | E
+Bog turtle | E
+Spotted turtle | E
+Blanding's turtle | E
+Diamondback terrapin | E
+Olive ridley | E
+Flatback turtle | E
+Side-necked turtle | E
+Snake-necked turtle | E
+Mary River turtle | E
+Big-headed turtle | E
+Yangtze giant softshell turtle | E
+American crocodile | E
+Chinese alligator | E
+Cuban crocodile | E
+Orinoco crocodile | E
+Philippine crocodile | E
+Siamese crocodile | E
+Freshwater crocodile | Freshie | E
+Dwarf crocodile | E
+Slender-snouted crocodile | E
+Black caiman | E
+Spectacled caiman | E
+Broad-snouted caiman | E
+Yacare caiman | E
+Morelet's crocodile | E
+American alligator | E
+Green iguana | E
+Rhinoceros iguana | E
+Desert iguana | E
+Spiny-tailed iguana | E
+Land iguana | E
+Blue iguana | E
+Jackson's chameleon | E
+Panther chameleon | E
+Veiled chameleon | E
+Parson's chameleon | E
+Leaf chameleon | Brookesia | E
+Day gecko | E
+House gecko | E
+Gargoyle gecko | E
+Leachianus gecko | E
+Flying gecko | E
+Fat-tailed gecko | E
+Mourning gecko | E
+Knob-tailed gecko | E
+Savannah monitor | E
+Water monitor | E
+Lace monitor | E
+Crocodile monitor | E
+Earless monitor | E
+Five-lined skink | E
+Fire skink | E
+Sandfish | E
+Crocodile skink | E
+Monkey-tailed skink | Prehensile-tailed skink | E
+Legless lizard | E
+Night lizard | E
+Alligator lizard | E
+Sungazer | E
+Girdled lizard | E
+Plated lizard | E
+Spiny lizard | E
+Side-blotched lizard | E
+Earless lizard | E
+Lava lizard | E
+Racerunner | E
+Caiman lizard | E
+Chinese water dragon | E
+Sailfin lizard | E
+Indigo snake | E
+Racer | E
+Coachwhip | E
+Whipsnake | E
+Bullsnake | E
+Gopher snake | E
+Pine snake | E
+Water snake | E
+Ribbon snake | E
+Brown tree snake | E
+Mangrove snake | E
+Cat snake | E
+Vine snake | E
+Egg-eating snake | E
+Wolf snake | E
+Smooth snake | E
+Aesculapian snake | E
+Diamondback rattlesnake | Western diamondback | E
+Timber rattlesnake | E
+Mojave rattlesnake | E
+Massasauga | E
+Pygmy rattlesnake | E
+Pit viper | E
+Eyelash viper | E
+Russell's viper | E
+Saw-scaled viper | E
+Rhinoceros viper | E
+Bush viper | E
+Asp | E
+Nose-horned viper | E
+Mamushi | E
+Habu | E
+Lancehead | E
+Jararaca | E
+Spitting cobra | E
+Monocled cobra | E
+Indian cobra | E
+Cape cobra | E
+Forest cobra | E
+Rinkhals | E
+Death adder | E
+Red-bellied black snake | E
+Mulga snake | King brown | E
+Yellow-bellied sea snake | E
+Sea krait | E
+Tree boa | E
+Emerald tree boa | E
+Rainbow boa | E
+Rosy boa | E
+Rubber boa | E
+Sand boa | E
+Carpet python | E
+Blood python | E
+Children's python | E
+Woma python | E
+Black-headed python | E
+Indian python | E
+Scrub python | Amethystine python | E
+Olive python | E
+Yellow anaconda | E
+Green anaconda | E
+Sunbeam snake | E
+File snake | E
+Thread snake | E
+Mud snake | E
+Rainbow snake | E
+Queen snake | E
+Inland taipan | E
+Eastern brown snake | E
+Titanoboa | E
+Sarcosuchus | E
+Deinosuchus | E
+Pliosaur | E
+Nothosaur | E
+Royal python | E
+Galápagos land iguana | E
 
 ## nat-0010 | easy | Name a wild animal native to Africa
-Lion | C
-Elephant | African elephant | C
+Lion | African lion | C
+Elephant | African elephant; Bush elephant; Savanna elephant | C
 Giraffe | C
 Zebra | C
 Hippopotamus | hippo | C
 Rhinoceros | rhino | C
 Cheetah | C
 Gorilla | C
-Leopard | U
+Leopard | African leopard | U
 Hyena | spotted hyena | U
 Chimpanzee | chimp | U
 Crocodile | Nile crocodile | U
@@ -1187,7 +2728,7 @@ Warthog | U
 Gazelle | U
 Lemur | R
 Impala | R
-Cape buffalo | buffalo | R
+Cape buffalo | buffalo; African buffalo | R
 Jackal | R
 Mongoose | R
 Bonobo | R
@@ -1241,9 +2782,9 @@ Potto | E
 Porcupine | E
 African wildcat | E
 Black-footed cat | E
-Civet | E
+Civet | African civet | E
 Genet | E
-Zorilla | E
+Zorilla | Striped polecat | E
 Bat-eared fox | E
 Rock hyrax | hyrax | E
 Elephant shrew | sengi | E
@@ -1293,6 +2834,180 @@ Shoebill | L
 Bongo | L
 Gerenuk | M
 Aardwolf | M
+African penguin | E
+Cape fur seal | E
+Tree hyrax | E
+Mountain zebra | E
+Plains zebra | E
+White rhinoceros | White rhino | E
+Black rhinoceros | Black rhino | E
+Slender-snouted crocodile | E
+Dwarf crocodile | E
+Western lowland gorilla | E
+Eastern lowland gorilla | E
+Hamadryas baboon | E
+Olive baboon | E
+Chacma baboon | E
+Blue monkey | E
+Red-tailed monkey | E
+De Brazza's monkey | E
+Mona monkey | E
+Diana monkey | E
+L'Hoest's monkey | E
+Golden monkey | E
+Mangabey | E
+Ring-tailed lemur | E
+Mouse lemur | E
+Sand cat | E
+African golden cat | E
+Wildcat | E
+Side-striped jackal | E
+Black-backed jackal | E
+African golden wolf | E
+Cape fox | E
+Pale fox | E
+Rüppell's fox | E
+African striped weasel | E
+African palm civet | E
+African linsang | E
+Banded mongoose | E
+Dwarf mongoose | E
+Yellow mongoose | E
+Egyptian mongoose | E
+Giant pangolin | E
+Ground pangolin | Temminck's pangolin | E
+Tree pangolin | E
+Cane rat | Grasscutter | E
+Springhare | E
+Naked mole-rat | E
+Gerbil | E
+Jerboa | E
+Gundi | E
+Gambian pouched rat | Giant pouched rat | E
+Cape ground squirrel | E
+Straw-coloured fruit bat | E
+Hammer-headed bat | E
+Egyptian fruit bat | E
+Black wildebeest | E
+Blesbok | E
+Bontebok | E
+Tsessebe | E
+Hirola | E
+Giant eland | E
+Lesser kudu | E
+Thomson's gazelle | E
+Grant's gazelle | E
+Dorcas gazelle | E
+Dama gazelle | E
+Oribi | E
+Suni | E
+Grysbok | E
+Puku | E
+Kob | E
+Grey rhebok | E
+Scimitar oryx | E
+Blue duiker | E
+Royal antelope | E
+Zebra duiker | E
+Water chevrotain | E
+Forest buffalo | E
+Reticulated giraffe | E
+Masai giraffe | E
+Rothschild's giraffe | E
+West African manatee | E
+Dugong | E
+Vulturine guineafowl | E
+Lappet-faced vulture | E
+White-backed vulture | E
+Hooded vulture | E
+Cape vulture | E
+Bearded vulture | Lammergeier | E
+Egyptian vulture | E
+Tawny eagle | E
+Verreaux's eagle | Black eagle | E
+Crowned eagle | E
+African harrier-hawk | E
+Pale chanting goshawk | E
+Southern ground hornbill | Ground hornbill | E
+Red-billed hornbill | E
+Yellow-billed hornbill | E
+Superb starling | E
+Lesser flamingo | E
+Goliath heron | E
+African jacana | E
+Carmine bee-eater | Bee-eater | E
+Sunbird | E
+Go-away-bird | E
+Mousebird | E
+Wattled crane | E
+Blue crane | E
+Sacred ibis | E
+Hadada ibis | E
+Egyptian goose | E
+Spur-winged goose | E
+Red-billed quelea | Quelea | E
+Widowbird | E
+Whydah | E
+Drongo | E
+Cape gannet | E
+Savannah monitor | E
+Rock monitor | E
+Pancake tortoise | E
+Sulcata tortoise | African spurred tortoise | E
+Hingeback tortoise | E
+Radiated tortoise | E
+Ploughshare tortoise | E
+Helmeted terrapin | E
+Panther chameleon | E
+Jackson's chameleon | E
+Veiled chameleon | E
+Parson's chameleon | E
+Namaqua chameleon | E
+Sungazer | E
+Armadillo lizard | E
+Agama | E
+Rainbow agama | E
+Fat-tailed gecko | E
+Namib sand gecko | Web-footed gecko | E
+Day gecko | E
+Green mamba | E
+Jameson's mamba | E
+Cape cobra | E
+Forest cobra | E
+Mozambique spitting cobra | Spitting cobra | E
+Rinkhals | E
+Horned adder | E
+Rhinoceros viper | E
+Bush viper | E
+Saw-scaled viper | E
+Desert horned viper | Horned viper | E
+Twig snake | E
+Egg-eating snake | E
+Ball python | Royal python | E
+African clawed frog | E
+Reed frog | E
+Rain frog | E
+Hairy frog | E
+Tomato frog | E
+Golden mantella | E
+African dwarf frog | E
+Nile perch | E
+Tigerfish | E
+African lungfish | Lungfish | E
+Bichir | E
+Elephantnose fish | E
+Cichlid | E
+Driver ant | Siafu | E
+Desert locust | E
+Emperor scorpion | E
+Baboon spider | E
+Camel spider | Solifuge | E
+Giant African land snail | E
+Mopane worm | E
+Termite | E
+Pygmy chimpanzee | E
+Common eland | E
+Greater kudu | E
 
 ## nat-0011 | easy | Name a creature that lives in the sea
 Shark | C
@@ -1426,6 +3141,180 @@ Leafy seadragon | sea dragon | L
 Giant isopod | L
 Vampire squid | M
 Sea pig | M
+Loggerhead turtle | E
+Green sea turtle | E
+Hawksbill turtle | E
+Olive ridley | E
+Kemp's ridley | E
+Flatback turtle | E
+Fin whale | E
+Minke whale | E
+Right whale | E
+Bowhead whale | E
+Sei whale | E
+Bryde's whale | E
+Beaked whale | E
+Cuvier's beaked whale | E
+Bottlenose dolphin | E
+Spinner dolphin | E
+Common dolphin | E
+Risso's dolphin | E
+Dusky dolphin | E
+Hector's dolphin | E
+Commerson's dolphin | E
+Vaquita | E
+Harbor seal | Harbour seal; Common seal | E
+Grey seal | Gray seal | E
+Harp seal | E
+Weddell seal | E
+Monk seal | E
+Ringed seal | E
+Hooded seal | E
+Bearded seal | E
+Crabeater seal | E
+Ross seal | E
+Steller sea lion | E
+California sea lion | E
+Salmon | E
+Haddock | E
+Pollock | E
+Hake | E
+Whiting | E
+Sole | E
+Turbot | E
+Sea bass | E
+Sea bream | E
+Snapper | E
+Mullet | E
+Wahoo | E
+Bonito | E
+Albacore | E
+Opah | Moonfish | E
+Monkfish | E
+Wolffish | E
+Lumpsucker | Lumpfish | E
+John Dory | E
+Gurnard | E
+Scorpionfish | E
+Rockfish | E
+Lingcod | E
+Garibaldi | E
+Wrasse | E
+Butterflyfish | E
+Angelfish | E
+Damselfish | E
+Moorish idol | E
+Boxfish | E
+Cowfish | E
+Filefish | E
+Porcupinefish | E
+Frogfish | E
+Batfish | E
+Goby | E
+Blenny | E
+Mudskipper | E
+Needlefish | E
+Garfish | E
+Halfbeak | E
+Lancetfish | E
+Dragonfish | E
+Hatchetfish | E
+Fangtooth | E
+Snailfish | E
+Grenadier | Rattail | E
+Chimaera | Ratfish | E
+Skate | E
+Guitarfish | E
+Eagle ray | E
+Cownose ray | E
+Tiger shark | E
+Bull shark | E
+Mako shark | E
+Blue shark | E
+Nurse shark | E
+Lemon shark | E
+Reef shark | E
+Basking shark | E
+Megamouth shark | E
+Goblin shark | E
+Greenland shark | E
+Thresher shark | E
+Wobbegong | E
+Angel shark | E
+Cookiecutter shark | E
+Frilled shark | E
+Dogfish | E
+Catshark | E
+Port Jackson shark | E
+Horn shark | E
+Zebra shark | E
+Leopard shark | E
+Sixgill shark | E
+Bonnethead | E
+Crown-of-thorns starfish | E
+Basket star | E
+Sea biscuit | E
+Brain coral | E
+Staghorn coral | E
+Soft coral | E
+Sea fan | Gorgonian | E
+Sea pen | E
+Moon jellyfish | E
+Lion's mane jellyfish | E
+Irukandji jellyfish | E
+Immortal jellyfish | E
+Cannonball jellyfish | E
+Upside-down jellyfish | E
+Siphonophore | E
+By-the-wind sailor | Velella | E
+Blue button | E
+Blue dragon | Glaucus | E
+Cockle | E
+Razor clam | E
+Geoduck | E
+Giant clam | E
+Quahog | E
+Giant Pacific octopus | E
+Blanket octopus | E
+Argonaut | Paper nautilus | E
+Humboldt squid | E
+Firefly squid | E
+Bobtail squid | E
+Chiton | E
+Sea hare | E
+Cone snail | E
+Murex | E
+Triton | E
+Moon snail | E
+Sea butterfly | Pteropod | E
+Sea angel | E
+Dungeness crab | E
+Blue crab | E
+Snow crab | E
+Fiddler crab | E
+Ghost crab | E
+Decorator crab | E
+Pea crab | E
+Porcelain crab | E
+Spiny lobster | Rock lobster | E
+Slipper lobster | E
+Squat lobster | E
+Cleaner shrimp | E
+Amphipod | E
+Goose barnacle | E
+Fireworm | Bristle worm | E
+Ragworm | E
+Feather duster worm | E
+Peanut worm | E
+Ribbon worm | E
+Marine flatworm | Flatworm | E
+Arrow worm | E
+Lamp shell | Brachiopod | E
+Bryozoan | Moss animal | E
+Hydroid | E
+Lancelet | Amphioxus | E
+Sea mouse | E
+Sea cow | E
 
 ## nat-0012 | easy | Name a dinosaur
 notes: Pterosaurs (like Pterodactyl) and marine reptiles are not dinosaurs.
@@ -1556,6 +3445,255 @@ Edmontosaurus | L
 Utahraptor | L
 Nigersaurus | M
 Amargasaurus | M
+Achillobator | E
+Aerosteon | E
+Agilisaurus | E
+Albertaceratops | E
+Alioramus | E
+Anchiornis | E
+Anchisaurus | E
+Antarctosaurus | E
+Appalachiosaurus | E
+Arrhinoceratops | E
+Atrociraptor | E
+Aucasaurus | E
+Avaceratops | E
+Bambiraptor | E
+Beipiaosaurus | E
+Byronosaurus | E
+Caudipteryx | E
+Cetiosaurus | E
+Chindesaurus | E
+Coahuilaceratops | E
+Dakotaraptor | E
+Deltadromeus | E
+Diabloceratops | E
+Diamantinasaurus | E
+Dicraeosaurus | E
+Dryosaurus | E
+Dryptosaurus | E
+Elaphrosaurus | E
+Eotyrannus | E
+Erlikosaurus | E
+Eustreptospondylus | E
+Fukuiraptor | E
+Futalognkosaurus | E
+Gasosaurus | E
+Gryposaurus | E
+Hesperosaurus | E
+Hypacrosaurus | E
+Isisaurus | E
+Jobaria | E
+Juravenator | E
+Leptoceratops | E
+Liliensternus | E
+Lufengosaurus | E
+Magyarosaurus | E
+Malawisaurus | E
+Masiakasaurus | E
+Melanorosaurus | E
+Microceratus | E
+Mei long | Mei | E
+Nanuqsaurus | E
+Nanotyrannus | E
+Nemegtosaurus | E
+Olorotitan | E
+Omeisaurus | E
+Opisthocoelicaudia | E
+Orodromeus | E
+Ozraptor | E
+Panoplosaurus | E
+Pelecanimimus | E
+Pentaceratops | E
+Piatnitzkysaurus | E
+Pinacosaurus | E
+Proceratosaurus | E
+Qianzhousaurus | E
+Regaliceratops | E
+Rhabdodon | E
+Riojasaurus | E
+Rugops | E
+Saichania | E
+Sauropelta | E
+Saurophaganax | E
+Saurornithoides | E
+Saurornitholestes | E
+Scipionyx | E
+Segisaurus | E
+Shunosaurus | E
+Siats | E
+Sinovenator | E
+Spinophorosaurus | E
+Staurikosaurus | E
+Stegoceras | E
+Struthiosaurus | E
+Suuwassea | E
+Talarurus | E
+Tarchia | E
+Thescelosaurus | E
+Tianyulong | E
+Torvosaurus | E
+Tsintaosaurus | E
+Tuojiangosaurus | E
+Turiasaurus | E
+Unenlagia | E
+Utahceratops | E
+Vulcanodon | E
+Wuerhosaurus | E
+Xenoceratops | E
+Yangchuanosaurus | E
+Yinlong | E
+Zalmoxes | E
+Zhuchengtyrannus | E
+Zupaysaurus | E
+Bajadasaurus | E
+Sinoceratops | E
+Alxasaurus | E
+Nothronychus | E
+Falcarius | E
+Segnosaurus | E
+Linheraptor | E
+Tsaagan | E
+Zhenyuanlong | E
+Buitreraptor | E
+Rahonavis | E
+Balaur | E
+Hesperonychus | E
+Yi qi | E
+Epidexipteryx | E
+Ambopteryx | E
+Protarchaeopteryx | E
+Incisivosaurus | E
+Khaan | E
+Conchoraptor | E
+Nomingia | E
+Anzu | E
+Chirostenotes | E
+Avimimus | E
+Shuvuuia | E
+Alvarezsaurus | E
+Patagonykus | E
+Brontomerus | E
+Cedarosaurus | E
+Haplocanthosaurus | E
+Abydosaurus | E
+Euhelopus | E
+Huanghetitan | E
+Ruyangosaurus | E
+Zby | E
+Lusotitan | E
+Paralititan | E
+Aegyptosaurus | E
+Bonitasaura | E
+Rapetosaurus | E
+Atlasaurus | E
+Camptosaurus | E
+Mantellisaurus | E
+Probactrosaurus | E
+Altirhinus | E
+Bactrosaurus | E
+Telmatosaurus | E
+Charonosaurus | E
+Amurosaurus | E
+Kritosaurus | E
+Anatotitan | E
+Gasparinisaura | E
+Talenkauen | E
+Zephyrosaurus | E
+Oryctodromeus | E
+Valdosaurus | E
+Aquilops | E
+Auroraceratops | E
+Archaeoceratops | E
+Bagaceratops | E
+Yamaceratops | E
+Montanoceratops | E
+Ajkaceratops | E
+Medusaceratops | E
+Spinops | E
+Wendiceratops | E
+Mercuriceratops | E
+Titanoceratops | E
+Ojoceratops | E
+Eotriceratops | E
+Anchiceratops | E
+Vagaceratops | E
+Achelousaurus | E
+Rubeosaurus | E
+Machairoceratops | E
+Akainacephalus | E
+Anodontosaurus | E
+Dyoplosaurus | E
+Scolosaurus | E
+Gargoyleosaurus | E
+Mymoorapelta | E
+Hylaeosaurus | E
+Ziapelta | E
+Miragaia | E
+Gigantspinosaurus | E
+Chungkingosaurus | E
+Loricatosaurus | E
+Chialingosaurus | E
+Lythronax | E
+Teratophoneus | E
+Bistahieversor | E
+Raptorex | E
+Juratyrant | E
+Stokesosaurus | E
+Xiongguanlong | E
+Timurlengia | E
+Moros | E
+Suskityrannus | E
+Kileskus | E
+Sinotyrannus | E
+Alectrosaurus | E
+Australovenator | E
+Orkoraptor | E
+Murusraptor | E
+Afrovenator | E
+Dubreuillosaurus | E
+Duriavenator | E
+Sciurumimus | E
+Ichthyovenator | E
+Oxalaia | E
+Siamosaurus | E
+Sigilmassasaurus | E
+Tyrannotitan | E
+Meraxes | E
+Shaochilong | E
+Ulughbegsaurus | E
+Skorpiovenator | E
+Ekrixinatosaurus | E
+Ilokelesia | E
+Pycnonemosaurus | E
+Noasaurus | E
+Limusaurus | E
+Tawa | E
+Daemonosaurus | E
+Sanjuansaurus | E
+Buriolestes | E
+Saturnalia | E
+Pampadromaeus | E
+Panphagia | E
+Chromogisaurus | E
+Guaibasaurus | E
+Thecodontosaurus | E
+Efraasia | E
+Ammosaurus | E
+Yunnanosaurus | E
+Jingshanosaurus | E
+Sarahsaurus | E
+Seitaad | E
+Ledumahadi | E
+Lessemsaurus | E
+Antetonitrus | E
+Isanosaurus | E
+Brachiosaurus altithorax | E
+Ankylosaurus magniventris | E
+Stenonychosaurus | E
+Datousaurus | E
+Gojirasaurus | E
+Megapnosaurus | Syntarsus | E
 
 ## nat-0013 | medium | Name a species or type of snake
 Cobra | C
@@ -1652,6 +3790,136 @@ Mojave rattlesnake | L
 Hognose snake | hognose | L
 Golden lancehead | M
 Barbados threadsnake | M
+Twig snake | E
+Cat snake | E
+Mangrove snake | E
+Paradise tree snake | E
+Kukri snake | E
+Blue racer | E
+Fox snake | E
+Mud snake | E
+Rainbow snake | E
+Queen snake | E
+Lined snake | E
+Earth snake | E
+Worm snake | E
+Crayfish snake | E
+Kirtland's snake | E
+DeKay's snake | E
+Red-bellied snake | E
+Scarlet snake | E
+Long-nosed snake | E
+Night snake | E
+Lyre snake | E
+Patch-nosed snake | E
+Glossy snake | E
+Shovel-nosed snake | E
+Mexican black kingsnake | E
+California kingsnake | E
+Scarlet kingsnake | E
+Dice snake | E
+Viperine snake | E
+Montpellier snake | E
+Ladder snake | E
+Leopard snake | E
+Whip snake | E
+Four-lined snake | E
+Nose-horned viper | E
+Ottoman viper | E
+Levant viper | Blunt-nosed viper | E
+Meadow viper | E
+Caucasus viper | E
+Mamushi | E
+Malayan pit viper | E
+Temple pit viper | Wagler's pit viper | E
+Bamboo pit viper | Green pit viper | E
+Hundred-pace viper | Sharp-nosed viper | E
+Hump-nosed viper | E
+Malabar pit viper | E
+Sahara sand viper | E
+Night adder | E
+Horned adder | E
+Berg adder | E
+Many-horned adder | E
+Burrowing asp | E
+Jameson's mamba | E
+Forest cobra | E
+Monocled cobra | E
+Chinese cobra | E
+Philippine cobra | E
+Caspian cobra | E
+Black-necked spitting cobra | E
+Red spitting cobra | E
+Mozambique spitting cobra | E
+Snouted cobra | E
+Water cobra | E
+Tree cobra | E
+Shield-nosed cobra | E
+Common krait | E
+Many-banded krait | E
+Blue krait | E
+Western brown snake | Gwardar | E
+Dugite | E
+Blue-bellied black snake | E
+Small-eyed snake | E
+Bandy-bandy | E
+Rough-scaled snake | E
+Olive sea snake | E
+Belcher's sea snake | E
+Turtle-headed sea snake | E
+Indian python | E
+Children's python | E
+Spotted python | E
+Woma python | E
+Black-headed python | E
+Olive python | E
+Water python | E
+Scrub python | Amethystine python | E
+Blood python | E
+Angolan python | E
+Anthill python | E
+Dumeril's boa | E
+Madagascar tree boa | E
+Cuban boa | E
+Kenyan sand boa | E
+Amazon tree boa | E
+Elephant trunk snake | File snake | E
+Arafura file snake | E
+Pipe snake | E
+Shield-tailed snake | E
+Thread snake | E
+Sharp-tailed snake | E
+Tentacled snake | E
+Keelback | Tiger keelback | E
+Asian vine snake | E
+Rhinoceros ratsnake | E
+Mandarin rat snake | E
+Brahminy blind snake | Flowerpot snake | E
+Checkered keelback | E
+Cantil | E
+Jumping pit viper | E
+Palm viper | E
+Tiger rattlesnake | E
+Speckled rattlesnake | E
+Prairie rattlesnake | E
+Red diamond rattlesnake | E
+Rock rattlesnake | E
+Black-tailed rattlesnake | E
+Ridge-nosed rattlesnake | E
+Canebrake rattlesnake | E
+South American rattlesnake | Cascabel | E
+Terciopelo | E
+Lancehead | E
+Jararaca | E
+Eastern coral snake | E
+Texas coral snake | E
+Mexican hognose snake | E
+Eastern hognose snake | E
+Western hognose snake | E
+Black rat snake | E
+Common garter snake | E
+Plains garter snake | E
+Two-headed snake | E
 
 ## nat-0014 | easy | Name a species of shark
 Great white shark | great white; white shark | C
@@ -1680,7 +3948,7 @@ Sand tiger shark | grey nurse shark; ragged-tooth shark | E
 Porbeagle | E
 Longfin mako | E
 Silky shark | E
-Dusky shark | E
+Dusky shark | Black whaler | E
 Sandbar shark | E
 Spinner shark | E
 Blacktip shark | E
@@ -1726,6 +3994,47 @@ Epaulette shark | L
 Zebra shark | L
 Pocket shark | M
 Dwarf lanternshark | M
+Night shark | E
+Blacknose shark | E
+Finetooth shark | E
+Bignose shark | E
+Spottail shark | E
+Speartooth shark | E
+Northern river shark | E
+Atlantic sharpnose shark | Sharpnose shark | E
+Milk shark | E
+Gummy shark | E
+Puffadder shyshark | Shyshark | E
+Small-spotted catshark | Lesser spotted dogfish | E
+Nursehound | E
+Chain catshark | E
+Pacific sleeper shark | E
+Portuguese dogfish | E
+Lanternshark | E
+Prickly shark | E
+Sharpnose sevengill shark | E
+Bigeye sixgill shark | E
+Longnose sawshark | E
+Pacific angelshark | E
+Ornate wobbegong | E
+Tasselled wobbegong | E
+Spotted wobbegong | E
+Collared carpetshark | Carpet shark | E
+Brownbanded bamboo shark | E
+Whitespotted bamboo shark | E
+Smalltooth sand tiger | E
+Common thresher | E
+Scoophead | E
+Smalleye hammerhead | E
+Carolina hammerhead | E
+Sicklefin lemon shark | E
+Japanese bullhead shark | E
+Bullhead shark | E
+Pyjama shark | E
+Spadenose shark | E
+Blue whaler | E
+Cretoxyrhina | E
+Greenland sleeper shark | E
 
 ## nat-0015 | medium | Name a type of whale, dolphin or porpoise
 Blue whale | C
@@ -1806,6 +4115,29 @@ Pygmy right whale | L
 Dall's porpoise | L
 Omura's whale | M
 Perrin's beaked whale | M
+Strap-toothed whale | E
+Gervais' beaked whale | E
+Hector's beaked whale | E
+Andrews' beaked whale | E
+Ginkgo-toothed beaked whale | E
+Deraniyagala's beaked whale | E
+Pygmy beaked whale | E
+Southern bottlenose whale | E
+Sato's beaked whale | E
+Indo-Pacific bottlenose dolphin | E
+Burrunan dolphin | E
+Long-beaked common dolphin | E
+Short-beaked common dolphin | E
+Indo-Pacific humpback dolphin | E
+Atlantic humpback dolphin | E
+Australian humpback dolphin | E
+Indian Ocean humpback dolphin | E
+Araguaian river dolphin | E
+Bolivian river dolphin | E
+Pygmy blue whale | E
+Eden's whale | E
+River dolphin | E
+Bottlenose whale | E
 
 ## nat-0016 | easy | Name an animal you might see on a farm
 Cow | cattle; dairy cow | C
@@ -1868,6 +4200,71 @@ Bison | L
 Peacock | L
 Zebu | M
 Silkworm | M
+Gander | E
+Gosling | E
+Billy goat | E
+Nanny goat | E
+Wether | E
+Gilt | E
+Pullet | E
+Capon | E
+Bantam | E
+Colt | E
+Filly | E
+Gelding | E
+Shire horse | E
+Clydesdale | E
+Shetland pony | E
+Highland cow | Highland cattle | E
+Jersey cow | E
+Holstein | Friesian | E
+Hereford | E
+Angus | Aberdeen Angus | E
+Dexter | E
+Belted Galloway | E
+Longhorn | E
+Kunekune | E
+Pot-bellied pig | E
+Pygmy goat | E
+Angora goat | E
+Angora rabbit | E
+Mink | E
+Earthworm | Worm | E
+Mole | E
+Hedgehog | E
+Fox | E
+Hare | E
+Crow | E
+Magpie | E
+Starling | E
+Sparrow | E
+Robin | E
+Buzzard | E
+Kestrel | E
+Badger | E
+Weasel | E
+Stoat | E
+Muscovy duck | E
+Indian Runner duck | Runner duck | E
+Pekin duck | E
+Mallard | E
+Rhode Island Red | E
+Leghorn | E
+Silkie | E
+Orpington | E
+Peafowl | Peahen | E
+Dove | E
+Rhea | E
+Elk | E
+Border Collie | E
+Snail | E
+Slug | E
+Toad | E
+Heron | E
+Rook | E
+Jackdaw | E
+Partridge | E
+Honeybee | E
 
 ## nat-0017 | easy | Name an animal native to Australia
 Kangaroo | red kangaroo; grey kangaroo | C
@@ -1965,6 +4362,182 @@ Pademelon | L
 Bettong | L
 Thylacine | Tasmanian tiger | M
 Mulgara | M
+Hairy-nosed wombat | E
+Western grey kangaroo | E
+Antilopine kangaroo | E
+Agile wallaby | E
+Swamp wallaby | E
+Red-necked wallaby | E
+Tammar wallaby | E
+Nail-tail wallaby | E
+Hare-wallaby | E
+Musky rat-kangaroo | E
+Rat-kangaroo | E
+Planigale | E
+Kowari | E
+Kultarr | E
+Ningaui | E
+Phascogale | E
+Yellow-bellied glider | E
+Squirrel glider | E
+Mahogany glider | E
+Mountain pygmy possum | E
+Pygmy possum | E
+Scaly-tailed possum | E
+Striped possum | E
+Rakali | Water rat | E
+Hopping mouse | E
+Stick-nest rat | E
+Bush rat | E
+Australian fur seal | E
+Australian snubfin dolphin | E
+Spectacled flying fox | E
+Laughing kookaburra | E
+Blue-winged kookaburra | E
+Little corella | Corella | E
+Major Mitchell's cockatoo | Pink cockatoo | E
+Gang-gang cockatoo | E
+Red-tailed black cockatoo | E
+Palm cockatoo | E
+Australian king parrot | King parrot | E
+Crimson rosella | E
+Superb parrot | E
+Night parrot | E
+Orange-bellied parrot | E
+Swift parrot | E
+Red-winged parrot | E
+Eclectus parrot | E
+Australian ringneck | E
+Noisy miner | E
+Bell miner | E
+Wattlebird | E
+Friarbird | E
+Spinebill | E
+Blue-faced honeyeater | E
+New Holland honeyeater | E
+Honeyeater | E
+Pied currawong | Currawong | E
+Butcherbird | E
+Magpie-lark | Peewee | E
+Apostlebird | E
+White-winged chough | E
+Mistletoebird | E
+Pardalote | E
+Silvereye | E
+Satin bowerbird | E
+Regent bowerbird | E
+Paradise riflebird | Riflebird | E
+Rainbow bee-eater | E
+Sacred kingfisher | E
+Azure kingfisher | E
+Dollarbird | E
+Channel-billed cuckoo | E
+Pheasant coucal | E
+Plains-wanderer | E
+Masked lapwing | Spur-winged plover | E
+Banded stilt | E
+Australian bustard | E
+Australian white ibis | Bin chicken | E
+Straw-necked ibis | E
+Royal spoonbill | E
+Cape Barren goose | E
+Musk duck | E
+Pink-eared duck | E
+Freckled duck | E
+Australian wood duck | Maned duck | E
+Wedge-tailed eagle | E
+Whistling kite | E
+Brahminy kite | E
+Black-breasted buzzard | E
+Australian hobby | E
+Nankeen kestrel | E
+Powerful owl | E
+Barking owl | E
+Southern boobook | Boobook | E
+Masked owl | E
+Superb lyrebird | E
+Albert's lyrebird | E
+Zebra finch | E
+Diamond firetail | E
+Red-browed finch | E
+Coastal taipan | E
+Inland taipan | E
+King brown snake | Mulga snake | E
+Copperhead | E
+Western brown snake | Gwardar | E
+Dugite | E
+Bandy-bandy | E
+Black-headed python | E
+Woma python | E
+Olive python | E
+Scrub python | E
+Children's python | E
+Water python | E
+Diamond python | E
+Spotted python | E
+Green tree python | E
+Sea snake | E
+Sand goanna | E
+Spiny-tailed monitor | Ridge-tailed monitor | E
+Mertens' water monitor | E
+Eastern water dragon | Water dragon | E
+Leaf-tailed gecko | E
+Knob-tailed gecko | E
+Burton's legless lizard | E
+Pink-tongued skink | E
+Land mullet | E
+Cunningham's skink | E
+Eastern long-necked turtle | Long-necked turtle | E
+Mary River turtle | E
+Pig-nosed turtle | E
+Flatback turtle | E
+Loggerhead turtle | E
+Green sea turtle | E
+Gastric-brooding frog | E
+Turtle frog | E
+Water-holding frog | E
+Crucifix frog | Holy cross toad | E
+Red-eyed tree frog | E
+Growling grass frog | E
+Pobblebonk | Banjo frog | E
+Australian salmon | E
+Golden perch | Yellowbelly | E
+Silver perch | E
+Mangrove jack | E
+Saratoga | E
+Rainbowfish | E
+Blue groper | E
+Coral trout | E
+Leafy seadragon | E
+Port Jackson shark | E
+Wobbegong | E
+Grey nurse shark | E
+Spotted handfish | Handfish | E
+Mouse spider | E
+Peacock spider | E
+Golden orb-weaver | E
+Trapdoor spider | E
+White-tailed spider | E
+Whistling spider | Bird-eating spider | E
+Christmas beetle | E
+Bogong moth | E
+Witchetty grub | E
+Giant burrowing cockroach | Rhinoceros cockroach | E
+Bull ant | E
+Green ant | E
+Honeypot ant | E
+Jack jumper ant | E
+Giant Gippsland earthworm | E
+Giant cuttlefish | E
+Yabby | E
+Marron | E
+Murray crayfish | E
+Moreton Bay bug | E
+Mud crab | E
+Christmas Island red crab | E
+Diprotodon | E
+Marsupial lion | Thylacoleo | E
+Glider | E
 
 ## nat-0018 | easy | Name an animal that lives in the Arctic or Antarctic
 Polar bear | ice bear | C
@@ -2039,6 +4612,69 @@ Antarctic toothfish | L
 Ross seal | L
 Antarctic midge | M
 Snow petrel | M
+King eider | E
+Spectacled eider | E
+Steller's eider | E
+Thick-billed murre | Brünnich's guillemot | E
+Black guillemot | E
+Atlantic puffin | E
+Northern fulmar | Fulmar | E
+Kittiwake | E
+Ross's gull | E
+Sabine's gull | E
+Iceland gull | E
+Snowy sheathbill | E
+Antarctic shag | Imperial shag | E
+Antarctic prion | E
+Cape petrel | E
+Wilson's storm petrel | E
+South polar skua | E
+Black-browed albatross | E
+Grey-headed albatross | E
+Light-mantled albatross | E
+Raven | E
+Arctic redpoll | Hoary redpoll | E
+Lapland longspur | E
+Rock ptarmigan | E
+Willow ptarmigan | E
+Brant goose | Brent goose | E
+Barnacle goose | E
+Tundra swan | E
+Greenland halibut | E
+Capelin | E
+Snailfish | E
+Antarctic silverfish | E
+Crocodile icefish | E
+Antarctic krill | E
+Sea angel | E
+Lion's mane jellyfish | E
+Glass sponge | E
+Antarctic springtail | E
+Arctic woolly bear moth | E
+Arctic bumblebee | E
+Tardigrade | Water bear | E
+Copepod | E
+Amphipod | E
+Brittle star | E
+Sea star | E
+Sea urchin | E
+Sea cucumber | E
+Sea pig | E
+Southern right whale | E
+Sperm whale | E
+Sei whale | E
+Antarctic minke whale | E
+Southern bottlenose whale | E
+Hourglass dolphin | E
+Arnoux's beaked whale | E
+Long-finned pilot whale | Pilot whale | E
+Atlantic walrus | E
+Pacific walrus | E
+Collared lemming | E
+Southern elephant seal | E
+Northern elephant seal | E
+Snow crab | E
+King crab | E
 
 ## nat-0019 | medium | Name a bird of prey
 Eagle | C
@@ -2136,6 +4772,149 @@ Saker falcon | L
 Steller's sea eagle | L
 Bat hawk | M
 Snail kite | M
+Short-tailed hawk | E
+Broad-winged hawk | E
+Sharp-shinned hawk | E
+Zone-tailed hawk | E
+Grey hawk | E
+Common black hawk | E
+Great black hawk | E
+Savanna hawk | E
+Roadside hawk | E
+White hawk | E
+Galápagos hawk | E
+Hawaiian hawk | E
+Crane hawk | E
+Common buzzard | E
+Long-legged buzzard | E
+Jackal buzzard | E
+Augur buzzard | E
+Grasshopper buzzard | E
+Black-breasted buzzard | E
+Whistling kite | E
+Square-tailed kite | E
+Letter-winged kite | E
+Hook-billed kite | E
+Double-toothed kite | E
+Plumbeous kite | E
+White-tailed kite | E
+Pallid harrier | E
+Montagu's harrier | E
+Northern harrier | E
+Swamp harrier | E
+Spotted harrier | E
+African harrier-hawk | Gymnogene | E
+Chanting goshawk | E
+Gabar goshawk | E
+Lizard buzzard | E
+Northern goshawk | E
+Levant sparrowhawk | E
+Besra | E
+Black sparrowhawk | E
+Brown goshawk | E
+Grey goshawk | E
+Collared sparrowhawk | E
+Ovambo sparrowhawk | E
+Spanish imperial eagle | E
+Eastern imperial eagle | E
+Lesser spotted eagle | E
+Greater spotted eagle | E
+Wahlberg's eagle | E
+Long-crested eagle | E
+Ayres's hawk-eagle | E
+African hawk-eagle | E
+Changeable hawk-eagle | E
+Ornate hawk-eagle | E
+Black hawk-eagle | E
+Black-and-white hawk-eagle | E
+Mountain hawk-eagle | E
+Javan hawk-eagle | E
+Black eagle | E
+Crested eagle | E
+Solitary eagle | E
+Chaco eagle | Crowned solitary eagle | E
+Little eagle | E
+Gurney's eagle | E
+Papuan eagle | New Guinea harpy eagle | E
+Pallas's fish eagle | E
+White-bellied sea eagle | E
+Sanford's sea eagle | E
+Madagascar fish eagle | E
+Grey-headed fish eagle | E
+Lesser fish eagle | E
+Brown snake eagle | E
+Black-chested snake eagle | E
+Congo serpent eagle | E
+Haast's eagle | E
+White-headed vulture | E
+Rüppell's vulture | E
+Himalayan vulture | E
+Cape vulture | E
+Indian vulture | E
+Slender-billed vulture | E
+Red-headed vulture | E
+White-rumped vulture | E
+Lesser yellow-headed vulture | E
+Greater yellow-headed vulture | E
+Sooty falcon | E
+Barbary falcon | E
+Taita falcon | E
+Orange-breasted falcon | E
+Bat falcon | E
+New Zealand falcon | E
+Brown falcon | E
+Black falcon | E
+Grey falcon | E
+Australian hobby | E
+Nankeen kestrel | E
+Lesser kestrel | E
+Greater kestrel | E
+Fox kestrel | E
+Seychelles kestrel | E
+Mauritius kestrel | E
+Amur falcon | E
+Red-necked falcon | E
+Forest falcon | E
+Falconet | E
+Pygmy falcon | E
+Striated caracara | E
+Chimango caracara | E
+Yellow-headed caracara | E
+Red-throated caracara | E
+Ural owl | E
+Boreal owl | Tengmalm's owl | E
+Northern saw-whet owl | Saw-whet owl | E
+Ferruginous pygmy owl | E
+Northern hawk owl | E
+Fish owl | E
+Brown fish owl | E
+Buffy fish owl | E
+Pel's fishing owl | E
+Verreaux's eagle-owl | E
+Spotted eagle-owl | E
+Indian eagle-owl | E
+Powerful owl | E
+Barking owl | E
+Southern boobook | Boobook | E
+Masked owl | E
+Sooty owl | E
+Grass owl | E
+Spectacled owl | E
+Crested owl | E
+Striped owl | E
+Stygian owl | E
+Morepork | E
+Oriental bay owl | E
+Flammulated owl | E
+Eastern screech owl | E
+Western screech owl | E
+Spotted owlet | E
+Jungle owlet | E
+Laughing owl | E
+Long-whiskered owlet | E
+Mottled owl | E
+Eurasian hobby | E
+Common kestrel | E
 
 ## nat-0020 | easy | Name a primate
 Gorilla | C
@@ -2218,6 +4997,95 @@ Indri | L
 Douc | red-shanked douc | L
 Potto | M
 Angwantibo | M
+Cross River gorilla | E
+Eastern lowland gorilla | Grauer's gorilla | E
+Common chimpanzee | E
+White-handed gibbon | E
+Agile gibbon | E
+Black crested gibbon | Crested gibbon | E
+Northern white-cheeked gibbon | E
+Skywalker hoolock gibbon | E
+Silvery gibbon | E
+Black howler | E
+Mantled howler | E
+Red howler | E
+Geoffroy's spider monkey | E
+Yellow-tailed woolly monkey | E
+White-faced capuchin | E
+Tufted capuchin | E
+Black-tufted marmoset | E
+Common marmoset | E
+Goeldi's marmoset | E
+Pied tamarin | E
+Black lion tamarin | E
+Red-handed tamarin | E
+Moustached tamarin | E
+White-faced saki | E
+Dusky titi | E
+Blue monkey | E
+Red-tailed monkey | E
+Mona monkey | E
+L'Hoest's monkey | E
+Golden monkey | E
+Owl-faced monkey | E
+Green monkey | E
+Grivet | E
+Red colobus | E
+Guereza | Mantled guereza | E
+Grey-cheeked mangabey | E
+Sooty mangabey | E
+Collared mangabey | E
+Kipunji | E
+Toque macaque | E
+Tibetan macaque | E
+Stump-tailed macaque | E
+Celebes crested macaque | Crested black macaque | E
+Assam macaque | E
+Guinea baboon | E
+Yellow baboon | E
+Black snub-nosed monkey | E
+Tonkin snub-nosed monkey | E
+Myanmar snub-nosed monkey | E
+Golden langur | E
+Nilgiri langur | E
+Purple-faced langur | E
+François' langur | E
+Silvery lutung | E
+Dusky leaf monkey | E
+Pig-tailed langur | E
+Black lemur | E
+Blue-eyed black lemur | E
+Black-and-white ruffed lemur | E
+Red ruffed lemur | E
+Brown lemur | E
+Mongoose lemur | E
+Crowned lemur | E
+Sportive lemur | E
+Woolly lemur | E
+Dwarf lemur | E
+Fork-marked lemur | E
+Verreaux's sifaka | E
+Coquerel's sifaka | E
+Diademed sifaka | E
+Madame Berthe's mouse lemur | E
+Bengal slow loris | E
+Pygmy slow loris | E
+Senegal bushbaby | E
+Greater galago | Thick-tailed galago | E
+Philippine tarsier | E
+Spectral tarsier | E
+Homo erectus | E
+Homo habilis | E
+Australopithecus | Lucy | E
+Denisovan | E
+Homo floresiensis | Hobbit | E
+Gigantopithecus | E
+Paranthropus | E
+Ardipithecus | E
+Black-and-white colobus | E
+Red uakari | E
+Western gorilla | E
+Eastern chimpanzee | E
 
 ## nat-0021 | easy | Name a rodent
 Mouse | house mouse | C
@@ -2299,6 +5167,82 @@ Viscacha | L
 Tuco-tuco | L
 Springhare | M
 Hutia | M
+Thirteen-lined ground squirrel | E
+Richardson's ground squirrel | E
+California ground squirrel | E
+Columbian ground squirrel | E
+Arctic ground squirrel | E
+European ground squirrel | Souslik | E
+Golden-mantled ground squirrel | E
+Antelope squirrel | E
+Rock squirrel | E
+Douglas squirrel | E
+Abert's squirrel | E
+American red squirrel | E
+Indian giant squirrel | Malabar giant squirrel | E
+Prevost's squirrel | E
+Pygmy squirrel | E
+Tree squirrel | E
+Southern flying squirrel | E
+Northern flying squirrel | E
+Siberian flying squirrel | E
+Scaly-tailed squirrel | Anomalure | E
+Eastern chipmunk | E
+Least chipmunk | E
+Hoary marmot | E
+Bobak marmot | E
+Black-tailed prairie dog | E
+Roborovski hamster | Robo | E
+Campbell's dwarf hamster | E
+Winter white hamster | Djungarian hamster | E
+Chinese hamster | E
+European hamster | E
+Mongolian gerbil | E
+Fat-tailed gerbil | E
+Striped grass mouse | Zebra mouse | E
+African pygmy mouse | E
+Yellow-necked mouse | E
+White-footed mouse | E
+Birch mouse | E
+Jumping mouse | E
+Cactus mouse | E
+Oldfield mouse | E
+Polynesian rat | Pacific rat | E
+Bandicoot rat | E
+Rice rat | E
+Swamp rat | E
+Cloud rat | E
+Bosavi woolly rat | E
+Maned rat | Crested rat | E
+Fancy rat | E
+Fancy mouse | E
+Damaraland mole-rat | E
+Cape dune mole-rat | E
+Meadow vole | E
+Field vole | E
+Prairie vole | E
+Red-backed vole | E
+Common vole | E
+Collared lemming | E
+Brown lemming | E
+Cuis | E
+Rock cavy | Moco | E
+Mountain viscacha | E
+Plains viscacha | E
+Coruro | E
+Spiny rat | E
+Lesser capybara | E
+African brush-tailed porcupine | E
+Indian crested porcupine | E
+Prehensile-tailed porcupine | E
+Pygmy jerboa | E
+Zokor | E
+Garden dormouse | E
+Forest dormouse | E
+Japanese dormouse | E
+African dormouse | E
+Giant beaver | E
+Lab rat | E
 
 ## nat-0022 | easy | Name a species of wild cat
 Lion | African lion; Asiatic lion | C
@@ -2343,6 +5287,33 @@ Marbled cat | L
 Sunda clouded leopard | L
 Bay cat | Bornean bay cat | M
 Oncilla | M
+Barbary lion | E
+Cape lion | E
+Javan leopard | E
+Persian leopard | E
+Indian leopard | E
+Arabian leopard | E
+Sri Lankan leopard | E
+North Chinese leopard | E
+Malayan tiger | E
+Indochinese tiger | E
+South China tiger | E
+Caspian tiger | E
+Bali tiger | E
+Javan tiger | E
+Asiatic cheetah | E
+King cheetah | E
+Asiatic wildcat | E
+Saber-toothed cat | Smilodon; Sabre-toothed tiger; Saber-toothed tiger | E
+American lion | E
+Cave lion | E
+Homotherium | E
+American cheetah | Miracinonyx | E
+Colocolo | E
+Tigrina | E
+White tiger | E
+Black jaguar | E
+Eastern cougar | E
 
 ## nat-0023 | medium | Name an amphibian
 Frog | C
@@ -2426,6 +5397,96 @@ Hairy frog | L
 Midwife toad | L
 Purple frog | M
 Siren | greater siren | M
+Pool frog | E
+Agile frog | E
+Moor frog | E
+Yellow-bellied toad | E
+Green toad | E
+European tree frog | E
+Painted frog | E
+Parsley frog | E
+Iberian ribbed newt | Sharp-ribbed newt; Spanish ribbed newt | E
+Japanese fire-bellied newt | E
+Chinese fire-bellied newt | E
+Banded newt | E
+California newt | E
+Arboreal salamander | E
+Alpine salamander | E
+Cave salamander | E
+Spring salamander | E
+Dusky salamander | E
+Two-lined salamander | E
+Long-tailed salamander | E
+Four-toed salamander | E
+Torrent salamander | E
+Pacific giant salamander | E
+Slender salamander | E
+Achoque | Lake Patzcuaro salamander | E
+Anderson's salamander | E
+Dwarf siren | E
+Lesser siren | E
+Waterdog | E
+Proteus | E
+African dwarf frog | E
+Malagasy rainbow frog | E
+Blue poison dart frog | E
+Dyeing poison frog | E
+Phantasmal poison frog | E
+Mimic poison frog | E
+Green-and-black poison dart frog | E
+Bumblebee poison frog | Yellow-banded poison dart frog | E
+Waxy monkey tree frog | E
+Amazon milk frog | Mission golden-eyed tree frog | E
+Giant monkey frog | Kambo | E
+Barking tree frog | E
+Squirrel tree frog | E
+Pacific tree frog | Pacific chorus frog | E
+Chorus frog | E
+Cricket frog | E
+Asian common toad | E
+Oak toad | E
+Fowler's toad | E
+Southern toad | E
+Great Plains toad | E
+Houston toad | E
+Wyoming toad | E
+Kihansi spray toad | E
+Panamanian golden frog | E
+Black rain frog | E
+Narrow-mouthed toad | E
+Asian painted frog | Banded bullfrog | E
+Sandhill frog | E
+Marsupial frog | E
+Gladiator frog | E
+Rocket frog | E
+American bullfrog | E
+Pig frog | E
+Carpenter frog | E
+Mink frog | E
+Northern leopard frog | E
+Southern leopard frog | E
+Gopher frog | E
+Crawfish frog | E
+California red-legged frog | Red-legged frog | E
+Cascades frog | E
+Tailed frog | E
+Hochstetter's frog | E
+Archey's frog | E
+Hamilton's frog | E
+Indian bullfrog | E
+Crab-eating frog | E
+Mountain chicken | E
+Hula painted frog | E
+Ringed caecilian | E
+Mexican caecilian | E
+Rubber eel | E
+Turtle frog | E
+Crucifix frog | Holy cross toad | E
+Growling grass frog | E
+Pobblebonk | Banjo frog | E
+Toadlet | E
+Ornate horned frog | E
+Golden mantella | E
 
 ## nat-0024 | medium | Name a breed of horse or pony
 Arabian | Arab | C
@@ -2437,7 +5498,7 @@ Quarter Horse | American Quarter Horse | C
 Appaloosa | U
 Shire | U
 Friesian | Frisian | U
-Andalusian | U
+Andalusian | Pura Raza Española; PRE | U
 Lipizzaner | Lipizzan; Lipica | U
 Morgan | Morgan horse | U
 Percheron | U
@@ -2528,6 +5589,61 @@ Suffolk Punch | L
 Knabstrupper | L
 Kathiawari | M
 Marsh Tacky | M
+Alter Real | E
+Auxois | E
+Basuto pony | Basotho pony | E
+Belgian Warmblood | E
+Campolina | E
+Canadian horse | E
+Cartujano | Carthusian | E
+Døle horse | Dølahest | E
+Dülmen pony | E
+Finnhorse | E
+Frederiksborg | E
+Franches-Montagnes | Freiberger | E
+French Trotter | E
+Galiceno | E
+Garrano | E
+Gelderlander | E
+Hokkaido pony | Dosanko | E
+Kiso horse | E
+Jeju horse | E
+Kabardin | E
+Kerry Bog pony | E
+Manipuri pony | E
+Maremmano | E
+Mérens | E
+Murgese | E
+Newfoundland pony | E
+Norman Cob | E
+Poitevin | Mulassier | E
+Pottok | E
+Racking horse | E
+Sable Island horse | E
+Sorraia | E
+Spotted Saddle Horse | E
+Vladimir Heavy Draft | E
+Vyatka | E
+Zangersheide | E
+Kentucky Mountain Saddle Horse | E
+Dutch Draft | E
+Italian Heavy Draft | E
+Russian Heavy Draft | E
+Soviet Heavy Draft | E
+Spanish Barb | E
+Menorquín | E
+Asturcón | E
+Timor pony | E
+Sandalwood pony | E
+Dongola | E
+Welsh Mountain pony | E
+Hackney pony | E
+American Miniature Horse | E
+Assateague horse | E
+Tennessee Walker | E
+Gypsy horse | E
+Abaco Barb | E
+Holstein | E
 
 ## nat-0025 | easy | Name a word for a baby animal
 Puppy | C
@@ -2589,6 +5705,28 @@ Nymph | L
 Puggle | L
 Smolt | M
 Parr | M
+Squeaker | E
+Pinkie | Pinky | E
+Glass eel | E
+Grilse | E
+Wriggler | E
+Naiad | E
+Gilt | E
+Weaner | E
+Suckling | E
+Heifer | E
+Bullock | E
+Stirk | E
+Hoglet | E
+Cosset | E
+Teg | E
+Infant | E
+Ephyra | E
+Nauplius | E
+Yeanling | E
+Cheeper | E
+Flapper | E
+Kitling | E
 
 ## nat-0026 | medium | Name a collective noun for a group of animals
 Herd | C
@@ -2702,7 +5840,7 @@ Nye | E
 Kit | E
 Lamentation | E
 Bouquet | E
-Rout | E
+Rout | Route | E
 Richness | E
 Mute | E
 Tribe | E
@@ -2730,6 +5868,102 @@ Convocation | L
 Clowder | L
 Kindle | M
 Shrewdness | M
+Brace | E
+Fling | E
+Dule | Dole | E
+Pitying | E
+Clattering | E
+Train | E
+Mustering | E
+Phalanx | E
+Wisp | E
+Walk | E
+Covert | E
+Plump | E
+Badling | E
+Sord | E
+Spring | E
+Company | E
+Circus | E
+Improbability | E
+Stand | E
+Scoop | E
+Squadron | E
+Loft | E
+Dissimulation | E
+Mutation | E
+Quarrel | E
+Trembling | E
+Banditry | E
+Asylum | E
+Party | E
+Pounce | E
+Destruction | E
+Intrigue | E
+Dout | E
+Nuisance | E
+Rag | E
+Rake | E
+Harras | E
+Kine | E
+Fold | E
+Singular | E
+Passel | E
+Span | E
+Barren | E
+Thunder | E
+Corps | E
+Confusion | E
+Barrel | E
+Cartload | E
+Whoop | E
+Congress | E
+Flange | E
+Court | E
+Movement | E
+Warren | E
+Fluffle | E
+Down | E
+Husk | E
+Leash | E
+Earth | E
+Parcel | E
+Rangale | E
+Kaleidoscope | E
+Flutter | E
+Loveliness | E
+Bike | E
+Horde | E
+Orchestra | E
+Clutter | E
+Cluster | E
+Chorus | E
+Pit | E
+Float | E
+Generation | E
+Turn | E
+Creep | E
+Frenzy | E
+Glide | E
+Hover | E
+Run | E
+Bind | E
+Glint | E
+Cry | E
+Boil | E
+Venue | E
+Stare | E
+Wisdom | E
+Squabble | E
+Dread | E
+Deceit | E
+Desert | E
+Chain | E
+Crèche | E
+Bloom | E
+Fluther | E
+Nide | E
+Tiding | E
 
 ## nat-0027 | easy | Name a common houseplant
 Cactus | C
@@ -2819,6 +6053,85 @@ Peperomia | L
 Tradescantia | inch plant; wandering Jew; spiderwort | L
 Hoya | wax plant; wax flower | M
 Fittonia | nerve plant | M
+Majesty palm | E
+Bamboo palm | E
+Fishtail palm | E
+Song of India | E
+Monstera adansonii | Swiss cheese vine | E
+Mini monstera | Rhaphidophora tetrasperma | E
+Satin pothos | Scindapsus | E
+Golden pothos | E
+Philodendron Birkin | E
+Philodendron Xanadu | E
+Tree philodendron | Selloum | E
+African mask plant | Alocasia Polly | E
+Banana plant | E
+Rex begonia | E
+Angel wing begonia | E
+Kimberly queen fern | E
+Rabbit's foot fern | E
+Button fern | E
+Blue star fern | E
+Holly fern | E
+Crocodile fern | E
+Baby's tears | E
+Creeping fig | E
+Swedish ivy | E
+Grape ivy | E
+Purple heart | E
+Chenille plant | E
+Lipstick plant | E
+Goldfish plant | E
+Flamingo flower | E
+Vriesea | E
+Urn plant | Aechmea | E
+Pineapple plant | E
+Peacock plant | E
+Ctenanthe | E
+Aluminium plant | Aluminum plant | E
+Friendship plant | E
+Watermelon peperomia | E
+Baby rubber plant | E
+Gasteria | E
+Aeonium | E
+Sedum | E
+Houseleek | Hens and chicks; Sempervivum | E
+Thanksgiving cactus | E
+Moon cactus | E
+Golden barrel cactus | E
+Old man cactus | E
+Prickly pear | Opuntia | E
+Mammillaria | E
+Rat tail cactus | E
+Fishbone cactus | E
+Mistletoe cactus | E
+African milk tree | E
+Crown of thorns | E
+Pencil cactus | Firestick | E
+Flaming Katy | E
+Paddle plant | Flapjack | E
+String of dolphins | E
+String of turtles | E
+Gloxinia | E
+Cape primrose | Streptocarpus | E
+Azalea | E
+Hydrangea | E
+Chrysanthemum | E
+Hyacinth | E
+Paperwhite | Paperwhite narcissus | E
+Primrose | Primula | E
+Clivia | E
+Stephanotis | E
+Shrimp plant | E
+Firecracker flower | Crossandra | E
+Calla lily | E
+Butterwort | E
+Bonsai | E
+Coffee plant | E
+Sweetheart plant | Hoya kerrii | E
+Velvet plant | Purple passion | E
+Persian shield | E
+Golden cane palm | E
 
 ## nat-0028 | hard | Name a type of mushroom or other fungus
 Button mushroom | white mushroom; champignon | C
@@ -2910,6 +6223,77 @@ Turkey tail | L
 Jelly ear | wood ear | L
 Devil's fingers | octopus stinkhorn | M
 Bleeding tooth fungus | M
+Caesar's mushroom | E
+Blusher | E
+Devil's bolete | Satan's bolete | E
+Bitter bolete | E
+Larch bolete | E
+Orange birch bolete | E
+Old man of the woods | E
+Indigo milk cap | E
+Candy cap | E
+Sickener | E
+Charcoal burner | E
+Field blewit | E
+Yellow stainer | E
+Almond mushroom | Agaricus blazei | E
+Fairy ring mushroom | Fairy ring champignon | E
+St George's mushroom | E
+Shaggy parasol | E
+Fool's funnel | E
+Clouded agaric | E
+Trooping funnel | E
+Deceiver | E
+Yellow brain | E
+King Alfred's cakes | Cramp balls | E
+Dog stinkhorn | E
+Common puffball | E
+False chanterelle | E
+Bonnet mushroom | Mycena | E
+Mica cap | Glistening inkcap | E
+Golden teacher | Psilocybe cubensis | E
+Fool's webcap | E
+Webcap | Cortinarius | E
+Poison pie | E
+False morel | Gyromitra | E
+Black morel | E
+Summer truffle | Burgundy truffle | E
+Périgord truffle | E
+Desert truffle | E
+Giant polypore | E
+Dyer's polypore | E
+Crested coral | E
+Mucor | E
+Fusarium | E
+Botrytis | Grey mould; Noble rot | E
+Trichoderma | E
+Neurospora | E
+Ringworm | Tinea | E
+Athlete's foot fungus | E
+Dutch elm disease | E
+Chestnut blight | E
+Corn smut | Huitlacoche | E
+Sooty mould | E
+Black spot | E
+Dry rot | E
+Penicillium roqueforti | E
+Pink oyster mushroom | E
+Golden oyster mushroom | E
+Pioppino | E
+Straw mushroom | Paddy straw mushroom | E
+Caterpillar fungus | E
+Deadly dapperling | E
+False parasol | Green-spored parasol | E
+Man on horseback | Yellow knight | E
+Ivory funnel | E
+Foxfire | E
+Saccharomyces | E
+Shaggy mane | E
+Lingzhi | E
+Enokitake | E
+Black fungus | E
+Sulphur shelf | E
+Razor strop fungus | E
 
 ## nat-0029 | easy | Name an animal that lives in a rainforest
 Monkey | C
@@ -3011,6 +6395,103 @@ Binturong | L
 Glass frog | L
 Olinguito | M
 Goliath birdeater | M
+Mandrill | E
+Drill | E
+Colobus monkey | E
+Bushbaby | E
+Potto | E
+Pygmy hippopotamus | E
+Duiker | E
+African golden cat | E
+African grey parrot | E
+Great blue turaco | E
+Goliath frog | E
+Goliath beetle | E
+Gaboon viper | E
+Green mamba | E
+Rhinoceros viper | E
+Siamang | E
+Asian elephant | E
+Javan rhinoceros | E
+Rhinoceros hornbill | E
+Great hornbill | E
+Argus pheasant | E
+Colugo | Flying lemur | E
+Wallace's flying frog | Flying frog | E
+Draco | Flying lizard | E
+Rajah Brooke's birdwing | E
+Giant stick insect | E
+Banteng | E
+Gaur | E
+Muntjac | E
+Bearded pig | E
+Babirusa | E
+Anoa | E
+Cuscus | E
+Tree kangaroo | E
+Victoria crowned pigeon | E
+Asian fairy-bluebird | E
+Puma | Cougar | E
+Giant anteater | E
+Silky anteater | E
+Olingo | E
+Bush dog | E
+Short-eared dog | E
+Spectacled bear | E
+Night monkey | E
+Pygmy marmoset | E
+King vulture | E
+Aracari | E
+Hyacinth macaw | E
+Amazon parrot | E
+Trogon | E
+Manakin | E
+Oropendola | E
+Potoo | E
+Motmot | E
+Tinamou | E
+Curassow | E
+Umbrellabird | E
+Jacamar | E
+Antbird | E
+Cane toad | E
+Horned frog | E
+Coral snake | E
+Black caiman | E
+Matamata | E
+Arowana | E
+Discus | E
+Neon tetra | E
+Giant otter | E
+Amazonian manatee | E
+Glasswing butterfly | E
+Owl butterfly | E
+Titan beetle | E
+Amazonian giant centipede | Giant centipede | E
+Botfly | E
+Leech | E
+Indri | E
+Sifaka | E
+Tomato frog | E
+Panther chameleon | E
+Leaf-tailed gecko | E
+Tenrec | E
+Comet moth | E
+Musky rat-kangaroo | E
+Spotted cuscus | E
+Mosquito | E
+Termite | E
+Centipede | E
+Millipede | E
+Scorpion | E
+Cicada | E
+Sumatran orangutan | E
+Bornean orangutan | E
+Mountain gorilla | E
+Tree boa | E
+Pygmy elephant | E
+Bornean pygmy elephant | E
+Sunda pangolin | E
 
 ## nat-0030 | medium | Name an animal that lives in the desert
 Camel | dromedary; Bactrian camel | C
@@ -3087,6 +6568,141 @@ Deathstalker | deathstalker scorpion | L
 Gila woodpecker | L
 Saharan silver ant | M
 Namib desert beetle | fog-basking beetle | M
+Gemsbok | E
+Springbok | E
+Desert elephant | E
+Rüppell's fox | E
+Pale fox | E
+Blanford's fox | E
+Swift fox | E
+Goitered gazelle | E
+Arabian gazelle | E
+Saiga | E
+Wild Bactrian camel | E
+Onager | E
+Mongolian gerbil | E
+Fat-tailed gerbil | E
+Gundi | E
+Jird | E
+Long-eared jerboa | E
+Pygmy jerboa | E
+Fat sand rat | Sand rat | E
+Rock hyrax | E
+Mule deer | E
+Pronghorn | E
+Kangaroo mouse | E
+Cactus mouse | E
+Grasshopper mouse | E
+Round-tailed ground squirrel | E
+Antelope squirrel | E
+Cape ground squirrel | E
+Brown hyena | E
+Bat-eared fox | E
+Mulgara | E
+Kowari | E
+Kultarr | E
+Emu | E
+Perentie | E
+Sand goanna | E
+Inland taipan | E
+Mulga snake | E
+Budgerigar | Budgie | E
+Zebra finch | E
+Galah | E
+Major Mitchell's cockatoo | E
+Water-holding frog | E
+Banded gecko | E
+Collared lizard | E
+Zebra-tailed lizard | E
+Desert spiny lizard | E
+Side-blotched lizard | E
+Fringe-toed lizard | E
+Leopard lizard | E
+Whiptail | E
+Desert night lizard | E
+Coachwhip | E
+Gopher snake | E
+Glossy snake | E
+Lyre snake | E
+Long-nosed snake | E
+Speckled rattlesnake | E
+Tiger rattlesnake | E
+Rosy boa | E
+Sonoran coral snake | E
+Arizona bark scorpion | E
+Desert hairy scorpion | E
+Giant desert centipede | E
+Vinegaroon | Whip scorpion | E
+Tarantula hawk | E
+Velvet ant | E
+Harvester ant | E
+Red-spotted toad | E
+Couch's spadefoot | E
+Great horned owl | E
+Turkey vulture | E
+Gilded flicker | E
+Curve-billed thrasher | E
+Phainopepla | E
+Verdin | E
+Costa's hummingbird | E
+Lesser nighthawk | E
+Common poorwill | E
+Black-throated sparrow | E
+Scaled quail | E
+Desert pupfish | E
+Devils Hole pupfish | E
+Lesser long-nosed bat | E
+Arabian camel | E
+Arabian leopard | E
+Honey badger | E
+Ethiopian hedgehog | E
+Long-eared hedgehog | E
+Spiny mouse | E
+Nubian ibex | E
+Barbary sheep | Aoudad | E
+Houbara bustard | E
+Desert lark | E
+Hoopoe lark | E
+Brown-necked raven | E
+Lappet-faced vulture | E
+Lanner falcon | E
+Pharaoh eagle-owl | Desert eagle-owl | E
+Egyptian vulture | E
+Egyptian cobra | E
+Saharan sand viper | E
+Saw-scaled viper | E
+Puff adder | E
+Fringe-fingered lizard | E
+Agama | E
+Namaqua chameleon | E
+Namib sand gecko | Web-footed gecko | E
+Peringuey's adder | Namib sidewinding adder | E
+Horned adder | E
+Dancing white lady spider | E
+Golden wheel spider | Wheel spider | E
+Black-backed jackal | E
+Desert lion | E
+Gobi bear | E
+Five-toed jerboa | E
+Toad-headed agama | E
+Russian tortoise | Steppe tortoise | E
+Desert hare | E
+Snake | E
+Beetle | E
+Ant | E
+Spider | E
+Hyena | E
+Desert rat | E
+Sand snake | E
+Mexican free-tailed bat | E
+Cottontail | E
+Hedgehog | E
+Fox | E
+Bustard | E
+Eagle | E
+Hawk | E
+Falcon | E
+Owl | E
 
 ## nat-0031 | easy | Name a venomous animal
 notes: Venomous means it injects venom by bite or sting; poisonous-only animals like poison dart frogs don't count.
@@ -3192,6 +6808,104 @@ Northern short-tailed shrew | L
 Mexican beaded lizard | beaded lizard | L
 Puss caterpillar | asp caterpillar | M
 Tarantula hawk | M
+Katipo | E
+Chilean recluse | E
+Recluse spider | E
+Trapdoor spider | E
+Goliath birdeater | E
+Jumping spider | E
+Orb weaver | E
+Crab spider | E
+Fishing spider | E
+Cellar spider | E
+Garden spider | E
+House spider | E
+Giant house spider | E
+Lynx spider | E
+Peacock spider | E
+Golden orb-weaver | E
+Emperor scorpion | E
+Indian red scorpion | E
+Brazilian yellow scorpion | E
+Striped bark scorpion | E
+Desert hairy scorpion | E
+Giant centipede | E
+Amazonian giant centipede | E
+House centipede | E
+Chinese red-headed centipede | E
+Western diamondback rattlesnake | E
+Massasauga | E
+Sidewinder | E
+Mojave rattlesnake | E
+Prairie rattlesnake | E
+Pygmy rattlesnake | E
+Eyelash viper | E
+Golden lancehead | E
+Lancehead | E
+Jararaca | E
+Terciopelo | E
+Habu | E
+Mamushi | E
+Malayan pit viper | E
+Nose-horned viper | E
+Asp | E
+Rhinoceros viper | E
+Bush viper | E
+Horned adder | E
+Sahara sand viper | E
+Levant viper | E
+Monocled cobra | E
+Indian cobra | E
+Cape cobra | E
+Egyptian cobra | E
+Forest cobra | E
+Rinkhals | E
+Mozambique spitting cobra | E
+Banded krait | E
+Common krait | E
+Many-banded krait | E
+Coastal taipan | E
+Mulga snake | King brown snake | E
+Red-bellied black snake | E
+Western brown snake | E
+Dugite | E
+Rough-scaled snake | E
+Beaked sea snake | E
+Yellow-bellied sea snake | E
+Eastern coral snake | E
+Twig snake | E
+Mangrove snake | E
+Brown tree snake | E
+Spiny dogfish | E
+Ratfish | E
+Stargazer | E
+Fangblenny | E
+Toadfish | E
+Mauve stinger | E
+Moon jellyfish | E
+Stinging hydroid | E
+Geography cone | E
+Fire urchin | E
+Sea urchin | E
+Wheel bug | E
+Giant water bug | E
+Backswimmer | E
+Monkey slug | Hag moth caterpillar | E
+Stinging rose caterpillar | E
+Buck moth caterpillar | E
+Bulldog ant | E
+Green-head ant | E
+Mud dauber | E
+Cicada killer | E
+Spider wasp | E
+European hornet | E
+Bald-faced hornet | E
+Asian hornet | Yellow-legged hornet | E
+Carpenter bee | E
+Sweat bee | E
+Greening's frog | E
+Snake | E
+Catfish | E
 
 ## nat-0032 | easy | Name an animal people keep as a pet
 Dog | puppy | C
@@ -3275,6 +6989,79 @@ Sea monkeys | brine shrimp | L
 Millipede | L
 Capybara | M
 Fennec fox | M
+Miniature horse | Mini horse | E
+Cow | E
+Turkey | E
+Peacock | E
+Raccoon | E
+Kinkajou | E
+Prairie dog | E
+Wallaby | E
+Serval | E
+Marmoset | E
+Capuchin monkey | E
+Short-tailed opossum | E
+Spiny mouse | E
+Fat-tailed gerbil | E
+Uromastyx | E
+Tegu | E
+Monitor lizard | Savannah monitor | E
+Anole | E
+Water dragon | E
+Skink | E
+Boa constrictor | Boa | E
+Kingsnake | E
+Milk snake | E
+Hognose snake | E
+Garter snake | E
+Rat snake | E
+Red-eared slider | E
+Box turtle | E
+Musk turtle | E
+Painted turtle | E
+Fire-bellied toad | E
+Pacman frog | Horned frog | E
+White's tree frog | E
+Poison dart frog | E
+African clawed frog | E
+Pixie frog | African bullfrog | E
+Cichlid | E
+Platy | E
+Swordtail | E
+Tetra | E
+Danio | Zebrafish | E
+Barb | E
+Gourami | E
+Pleco | E
+Corydoras | E
+Loach | E
+Discus | E
+Arowana | E
+Pufferfish | E
+Clownfish | E
+Tang | E
+Seahorse | E
+Beetle | E
+Isopod | E
+Jumping spider | E
+Crayfish | E
+Silkworm | E
+Centipede | E
+Amazon parrot | E
+Eclectus parrot | E
+Caique | E
+Quaker parrot | Monk parakeet | E
+Rosella | E
+Lorikeet | E
+Parrotlet | E
+Pionus | E
+Ring-necked parakeet | E
+Zebra finch | E
+Gouldian finch | E
+Society finch | E
+Java sparrow | E
+Mule | E
+Pygmy goat | E
 
 ## nat-0033 | medium | Name an invertebrate that isn't an insect
 Spider | arachnid | C
@@ -3396,6 +7183,128 @@ Nematode | roundworm | L
 Velvet worm | L
 Hydra | M
 Comb jelly | ctenophore | M
+Wolf spider | E
+Jumping spider | E
+Redback spider | E
+Funnel-web spider | E
+Orb weaver | E
+House spider | E
+Huntsman spider | E
+Crab spider | E
+Trapdoor spider | E
+Recluse spider | Brown recluse | E
+Cellar spider | E
+Fishing spider | E
+Peacock spider | E
+Golden orb-weaver | E
+Emperor scorpion | E
+Deathstalker | E
+Bark scorpion | E
+Chigger | E
+Dust mite | E
+Spider mite | E
+Varroa mite | E
+Scabies mite | E
+Deer tick | E
+Velvet mite | Red velvet mite | E
+Whip spider | Amblypygid | E
+House centipede | E
+Giant centipede | E
+Pill millipede | E
+Giant African millipede | E
+Yabby | E
+Mud crab | E
+Dungeness crab | E
+Snow crab | E
+Christmas Island red crab | E
+Ghost crab | E
+Shore crab | Green crab | E
+Edible crab | Brown crab | E
+Velvet crab | E
+Porcelain crab | E
+Pea crab | E
+Decorator crab | E
+Squat lobster | E
+Slipper lobster | E
+Cleaner shrimp | E
+Pistol shrimp | E
+Ghost shrimp | E
+Cherry shrimp | E
+Amano shrimp | E
+Tadpole shrimp | Triops | E
+Fairy shrimp | E
+Ostracod | Seed shrimp | E
+Mysid | Opossum shrimp | E
+Fish louse | E
+Tongue-eating louse | E
+Goose barnacle | E
+Sea slater | E
+Gribble | E
+Giant Pacific octopus | E
+Mimic octopus | E
+Dumbo octopus | E
+Blanket octopus | E
+Argonaut | Paper nautilus | E
+Blue-ringed octopus | E
+Colossal squid | E
+Humboldt squid | E
+Vampire squid | E
+Firefly squid | E
+Bobtail squid | E
+Apple snail | E
+Ramshorn snail | E
+Pond snail | E
+Mystery snail | E
+Roman snail | Escargot | E
+Sea butterfly | E
+Sea angel | E
+Murex | E
+Triton | E
+Moon snail | E
+Top shell | E
+Turban shell | E
+Great grey slug | E
+Black slug | E
+Quahog | E
+Zebra mussel | E
+Piddock | E
+Belemnite | E
+Feather duster worm | E
+Christmas tree worm | E
+Sea mouse | E
+Pompeii worm | E
+Bone-eating worm | Osedax | E
+Medicinal leech | E
+Giant Gippsland earthworm | E
+Blood fluke | Schistosoma | E
+New Zealand flatworm | E
+Whipworm | E
+Filarial worm | E
+Eye worm | Loa loa | E
+Trichinella | E
+Lungworm | E
+Bryozoan | Moss animal | E
+Siphonophore | E
+Soft coral | E
+Brain coral | E
+Staghorn coral | E
+Sea whip | E
+Glass sponge | E
+Venus' flower basket | E
+Bath sponge | E
+Salp | E
+Pyrosome | E
+Sea pig | E
+Basket star | E
+Crown-of-thorns starfish | E
+Sea biscuit | E
+Heart urchin | E
+Spoon worm | E
+Acorn worm | E
+Irukandji jellyfish | E
+Sea wasp | E
+Upside-down jellyfish | E
+Immortal jellyfish | E
 
 ## nat-0034 | hard | Name a species or type of butterfly or moth
 Monarch butterfly | monarch | C
@@ -3527,6 +7436,137 @@ Bogong moth | L
 Rosy maple moth | L
 Codling moth | M
 Apollo butterfly | apollo | M
+Large copper | E
+Brown argus | E
+Silver-studded blue | E
+Small pearl-bordered fritillary | E
+High brown fritillary | E
+Glanville fritillary | E
+Marsh fritillary | E
+Wood white | E
+Black-veined white | E
+Large heath | E
+Mountain ringlet | E
+Scotch argus | E
+Chequered skipper | E
+Large skipper | E
+Small skipper | E
+Essex skipper | E
+Lulworth skipper | E
+Dingy skipper | E
+Grizzled skipper | E
+Old World swallowtail | E
+Scarce swallowtail | E
+Spanish festoon | E
+Southern festoon | E
+Cleopatra | E
+Two-tailed pasha | E
+Eastern tiger swallowtail | E
+Spicebush swallowtail | E
+Red-spotted purple | E
+Great spangled fritillary | E
+Variegated fritillary | E
+Pearl crescent | E
+Baltimore checkerspot | E
+Checkerspot | E
+Common wood-nymph | E
+Little wood satyr | E
+Gray hairstreak | E
+Spring azure | E
+Eastern tailed-blue | E
+Karner blue | E
+Xerces blue | E
+Mission blue | E
+American lady | E
+Sleepy orange | E
+Orange sulphur | E
+Clouded sulphur | E
+California dogface | Dogface butterfly | E
+Fiery skipper | E
+Long-tailed skipper | E
+Hackberry emperor | E
+Tawny emperor | E
+Goatweed leafwing | E
+Cattleheart | E
+Longwing | Heliconius | E
+Eighty-eight butterfly | 88 butterfly | E
+Cracker butterfly | E
+Cairns birdwing | E
+Rajah Brooke's birdwing | E
+Goliath birdwing | E
+Golden birdwing | E
+Leopard lacewing | E
+Common rose | E
+Crimson rose | E
+Blue tiger | E
+Glassy tiger | E
+Common jezebel | E
+Lemon migrant | E
+Mocker swallowtail | Flying handkerchief | E
+African giant swallowtail | E
+Citrus swallowtail | E
+Kaiser-i-Hind | E
+Bhutan glory | E
+Blue pansy | E
+Peacock pansy | E
+Lemon pansy | E
+Great eggfly | E
+Danaid eggfly | E
+Atala | E
+Promethea moth | E
+Imperial moth | E
+Regal moth | Royal walnut moth | E
+Tomato hornworm moth | Five-spotted hawkmoth | E
+Carolina sphinx | Tobacco hornworm moth | E
+White-lined sphinx | E
+Poplar hawk-moth | E
+Lime hawk-moth | E
+Eyed hawk-moth | E
+Pine hawk-moth | E
+Convolvulus hawk-moth | E
+Oleander hawk-moth | E
+Spurge hawk-moth | E
+Bee hawk-moth | E
+Snowberry clearwing | E
+Hummingbird clearwing | E
+Isabella tiger moth | Woolly bear moth | E
+Jersey tiger | E
+Scarlet tiger | E
+Ruby tiger | E
+Cream-spot tiger | E
+Fall webworm | E
+Garden carpet | E
+Swallow-tailed moth | E
+Large yellow underwing | E
+Old lady moth | E
+Herald moth | E
+Burnished brass | E
+Merveille du Jour | E
+Buff-tip | E
+Pale tussock | E
+Yellow-tail | E
+Lackey moth | E
+Drinker moth | E
+Lappet moth | E
+Kentish glory | E
+Oak beauty | E
+Mother Shipton | E
+Corn earworm | Cotton bollworm | E
+Fall armyworm | E
+Turnip moth | E
+Light brown apple moth | E
+European corn borer | E
+Pink bollworm | E
+Angoumois grain moth | E
+Mediterranean flour moth | E
+Carpet moth | E
+Horse chestnut leaf miner | E
+Yucca moth | E
+Vampire moth | E
+Moon moth | E
+Giant leopard moth | E
+Ailanthus silkmoth | E
+Sphinx moth | E
 
 ## nat-0035 | medium | Name a nocturnal animal
 Owl | barn owl | C
