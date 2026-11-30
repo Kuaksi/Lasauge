@@ -1,48 +1,131 @@
 ## sci-0001 | easy | Name a chemical element from the periodic table
-Oxygen | C
-Hydrogen | C
-Carbon | C
-Gold | C
-Iron | C
-Helium | C
-Nitrogen | C
-Silver | C
-Copper | U
-Sodium | U
-Calcium | U
-Uranium | U
-Aluminium | Aluminum | U
-Neon | U
-Lead | U
-Chlorine | U
-Potassium | R
-Mercury | R
-Zinc | R
-Magnesium | R
-Platinum | R
-Sulfur | Sulphur | R
-Plutonium | R
-Tin | R
-Titanium | E
-Argon | E
-Lithium | E
-Iodine | E
-Cobalt | E
-Tungsten | Wolfram | E
-Molybdenum | L
-Praseodymium | L
-Ytterbium | L
-Oganesson | M
-Protactinium | M
+Oxygen | O | C
+Hydrogen | H | C
+Carbon | C | C
+Gold | Au; aurum | C
+Iron | Fe; ferrum | C
+Helium | He | C
+Nitrogen | N | C
+Silver | Ag; argentum | C
+Copper | Cu; cuprum | U
+Sodium | Na; natrium | U
+Calcium | Ca | U
+Uranium | U | U
+Aluminium | Aluminum; Al | U
+Neon | Ne | U
+Lead | Pb; plumbum | U
+Chlorine | Cl | U
+Potassium | K; kalium | R
+Mercury | Hg; hydrargyrum; quicksilver | R
+Zinc | Zn | R
+Magnesium | Mg | R
+Platinum | Pt | R
+Sulfur | Sulphur; S | R
+Plutonium | Pu | R
+Tin | Sn; stannum | R
+Nickel | Ni | R
+Silicon | Si | R
+Phosphorus | P | R
+Fluorine | F | R
+Radon | Rn | R
+Xenon | Xe | R
+Krypton | Kr | R
+Arsenic | As | R
+Chromium | Cr | R
+Manganese | Mn | R
+Bromine | Br | R
+Boron | B | R
+Beryllium | Be | R
+Radium | Ra | R
+Caesium | cesium; Cs | R
+Einsteinium | Es | R
+Titanium | Ti | E
+Argon | Ar | E
+Lithium | Li | E
+Iodine | I | E
+Cobalt | Co | E
+Tungsten | Wolfram; W | E
+Scandium | Sc | E
+Vanadium | V | E
+Gallium | Ga | E
+Germanium | Ge | E
+Selenium | Se | E
+Rubidium | Rb | E
+Strontium | Sr | E
+Yttrium | Y | E
+Zirconium | Zr | E
+Niobium | Nb; columbium | E
+Technetium | Tc | E
+Ruthenium | Ru | E
+Rhodium | Rh | E
+Palladium | Pd | E
+Cadmium | Cd | E
+Indium | In | E
+Antimony | Sb; stibium | E
+Tellurium | Te | E
+Barium | Ba | E
+Lanthanum | La | E
+Cerium | Ce | E
+Neodymium | Nd | E
+Promethium | Pm | E
+Samarium | Sm | E
+Europium | Eu | E
+Gadolinium | Gd | E
+Terbium | Tb | E
+Dysprosium | Dy | E
+Holmium | Ho | E
+Erbium | Er | E
+Thulium | Tm | E
+Lutetium | Lu | E
+Hafnium | Hf | E
+Tantalum | Ta | E
+Rhenium | Re | E
+Osmium | Os | E
+Iridium | Ir | E
+Thallium | Tl | E
+Bismuth | Bi | E
+Polonium | Po | E
+Astatine | At | E
+Francium | Fr | E
+Actinium | Ac | E
+Thorium | Th | E
+Neptunium | Np | E
+Americium | Am | E
+Curium | Cm | E
+Berkelium | Bk | E
+Californium | Cf | E
+Fermium | Fm | E
+Mendelevium | Md | E
+Nobelium | No | E
+Lawrencium | Lr | E
+Rutherfordium | Rf | E
+Dubnium | Db | E
+Seaborgium | Sg | E
+Bohrium | Bh | E
+Hassium | Hs | E
+Meitnerium | Mt | E
+Darmstadtium | Ds | E
+Roentgenium | Rg; röntgenium | E
+Copernicium | Cn | E
+Nihonium | Nh | E
+Flerovium | Fl | E
+Moscovium | Mc | E
+Livermorium | Lv | E
+Tennessine | Ts | E
+Molybdenum | Mo | L
+Praseodymium | Pr | L
+Ytterbium | Yb | L
+Oganesson | Og | M
+Protactinium | Pa | M
 
 ## sci-0002 | easy | Name a bone in the human body
 Femur | thigh bone | C
-Skull | cranium | C
+Skull | cranium; skull bones | C
 Rib | ribs | C
 Vertebra | vertebrae; spine; backbone | C
 Tibia | shin bone | C
 Humerus | C
-Pelvis | hip bone | C
+Pelvis | hip bone; pelvic bone | C
 Fibula | U
 Radius | U
 Ulna | U
@@ -55,12 +138,40 @@ Coccyx | tailbone | R
 Phalanges | phalanx; finger bone; toe bone | R
 Sacrum | R
 Maxilla | upper jaw | R
+Talus | ankle bone; astragalus | R
+Carpals | carpal; wrist bones | R
+Tarsals | tarsal | R
+Incus | anvil | R
+Malleus | hammer | R
+Zygomatic bone | cheekbone; zygoma; malar bone | R
 Metacarpal | metacarpals | E
 Metatarsal | metatarsals | E
 Hyoid | hyoid bone | E
 Stapes | stirrup | E
 Calcaneus | heel bone | E
 Ilium | E
+Frontal bone | E
+Parietal bone | E
+Temporal bone | E
+Occipital bone | E
+Ethmoid bone | ethmoid | E
+Nasal bone | E
+Palatine bone | E
+Vomer | E
+Inferior nasal concha | E
+Lunate | E
+Triquetrum | triquetral | E
+Trapezium | E
+Trapezoid | E
+Capitate | E
+Navicular | E
+Cuboid | E
+Cuneiform | E
+Sesamoid bone | sesamoid | E
+Atlas | E
+Axis | E
+Ischium | E
+Pubis | pubic bone | E
 Hamate | L
 Scaphoid | L
 Sphenoid | L
@@ -88,11 +199,36 @@ Tongue | R
 Uterus | womb | R
 Prostate | R
 Ovaries | ovary | R
+Testicles | testes; testicle | R
+Ears | ear | R
+Nose | R
 Adrenal glands | adrenal gland | E
 Thymus | E
 Pituitary gland | pituitary | E
 Larynx | voice box | E
 Tonsils | tonsil | E
+Small intestine | E
+Large intestine | colon | E
+Rectum | E
+Trachea | windpipe | E
+Pharynx | E
+Placenta | E
+Hypothalamus | E
+Spinal cord | E
+Salivary glands | E
+Breasts | mammary glands | E
+Fallopian tubes | E
+Vagina | E
+Penis | E
+Bone marrow | E
+Lymph nodes | E
+Duodenum | E
+Ureters | E
+Urethra | E
+Epididymis | E
+Seminal vesicles | E
+Bronchi | E
+Cervix | E
 Pineal gland | pineal | L
 Parathyroid glands | parathyroid | L
 Mesentery | M
@@ -119,11 +255,111 @@ Rosalind Franklin | R
 Dmitri Mendeleev | Mendeleev | R
 Max Planck | Planck | R
 Robert Oppenheimer | J. Robert Oppenheimer; Oppenheimer | R
+Aristotle | R
+Archimedes | R
+Leonardo da Vinci | da Vinci; Leonardo | R
+Alexander Graham Bell | Graham Bell | R
+Sigmund Freud | Freud | R
+Benjamin Franklin | Ben Franklin | R
+Robert Hooke | Hooke | R
+Edwin Hubble | Hubble | R
+Alan Turing | Turing | R
+Carl Linnaeus | Linnaeus | R
+Ivan Pavlov | Pavlov | R
+Alfred Nobel | Nobel | R
+Edward Jenner | Jenner | R
+Jonas Salk | Salk | R
+James Watson | Watson | R
+Francis Crick | Crick | R
+Jane Goodall | Goodall | R
+Richard Dawkins | Dawkins | R
+Neil deGrasse Tyson | Neil Tyson | R
+Brian Cox | R
+Ada Lovelace | Lovelace | R
+Enrico Fermi | Fermi | R
+Wilhelm Röntgen | Röntgen; Roentgen; Wilhelm Roentgen | R
+Robert Boyle | Boyle | R
+Pierre Curie | R
 Werner Heisenberg | Heisenberg | E
 Erwin Schrödinger | Schrödinger | E
 Antoine Lavoisier | Lavoisier | E
 James Clerk Maxwell | Maxwell | E
 Ernest Rutherford | Rutherford | E
+Hippocrates | E
+Galen | E
+Ptolemy | E
+Democritus | E
+Eratosthenes | E
+Ibn al-Haytham | Alhazen | E
+Avicenna | Ibn Sina | E
+Tycho Brahe | E
+Francis Bacon | E
+William Harvey | E
+Antonie van Leeuwenhoek | van Leeuwenhoek; Leeuwenhoek | E
+Christiaan Huygens | Huygens | E
+Edmond Halley | Halley | E
+Henry Cavendish | Cavendish | E
+Joseph Priestley | Priestley | E
+Alessandro Volta | Volta | E
+John Dalton | Dalton | E
+Amedeo Avogadro | Avogadro | E
+André-Marie Ampère | Ampère | E
+Georg Ohm | Ohm | E
+Hans Christian Ørsted | Ørsted; Oersted | E
+Humphry Davy | Davy | E
+Alexander von Humboldt | Humboldt | E
+Jean-Baptiste Lamarck | Lamarck | E
+Charles Lyell | Lyell | E
+Joseph Lister | Lister | E
+Robert Koch | Koch | E
+Alfred Russel Wallace | Wallace | E
+Thomas Henry Huxley | Thomas Huxley; Huxley | E
+Lord Kelvin | Kelvin; William Thomson | E
+James Prescott Joule | Joule | E
+Heinrich Hertz | Hertz | E
+Henri Becquerel | Becquerel | E
+J. J. Thomson | Thomson | E
+Svante Arrhenius | Arrhenius | E
+Ludwig Boltzmann | Boltzmann | E
+Hendrik Lorentz | Lorentz | E
+Wolfgang Pauli | Pauli | E
+Louis de Broglie | de Broglie | E
+Max Born | E
+Linus Pauling | Pauling | E
+John von Neumann | von Neumann | E
+Edward Teller | Teller | E
+Rachel Carson | Carson | E
+Albert Sabin | Sabin | E
+George Washington Carver | Carver | E
+Guglielmo Marconi | Marconi | E
+Fritz Haber | Haber | E
+Otto Hahn | Hahn | E
+Hans Geiger | Geiger | E
+Robert Millikan | Millikan | E
+Peter Higgs | Higgs | E
+Murray Gell-Mann | Gell-Mann | E
+Andrei Sakharov | Sakharov | E
+Lev Landau | Landau | E
+Subrahmanyan Chandrasekhar | Chandrasekhar | E
+C. V. Raman | CV Raman; Raman | E
+Tim Berners-Lee | Berners-Lee | E
+Roger Penrose | Penrose | E
+Kip Thorne | E
+Jennifer Doudna | Doudna | E
+Katalin Karikó | Karikó | E
+Dorothy Hodgkin | E
+Chien-Shiung Wu | E
+Edward O. Wilson | E. O. Wilson | E
+Stephen Jay Gould | E
+Mary Anning | E
+Blaise Pascal | Pascal | E
+Carl Friedrich Gauss | Gauss | E
+Vera Rubin | E
+Katherine Johnson | E
+Ernst Mayr | E
+Jean Piaget | Piaget | E
+Barbara Liskov | E
+Jocelyn Bell Burnell | E
 Paul Dirac | Dirac | L
 Emmy Noether | Noether | L
 Lise Meitner | Meitner | L
@@ -147,12 +383,123 @@ Oberon | R
 Titania | R
 Mimas | R
 Iapetus | R
+Pan | R
+Atlas | R
+Prometheus | R
+Pandora | R
+Janus | R
+Epimetheus | R
+Phoebe | R
+Puck | R
+Nix | R
+Hydra | R
+Styx | R
+Metis | R
+Himalia | R
+Larissa | R
+Galatea | R
+Despina | R
+Naiad | R
+Thalassa | R
+Dysnomia | R
+Cordelia | R
+Ophelia | R
+Caliban | R
+Sycorax | R
 Rhea | E
 Dione | E
 Tethys | E
 Ariel | E
 Umbriel | E
 Hyperion | E
+Thebe | E
+Adrastea | E
+Elara | E
+Pasiphae | E
+Sinope | E
+Lysithea | E
+Carme | E
+Ananke | E
+Leda | E
+Callirrhoe | E
+Themisto | E
+Kalyke | E
+Megaclite | E
+Taygete | E
+Harpalyke | E
+Praxidike | E
+Iocaste | E
+Daphnis | E
+Helene | E
+Telesto | E
+Calypso | E
+Methone | E
+Pallene | E
+Polydeuces | E
+Anthe | E
+Aegaeon | E
+Ymir | E
+Paaliaq | E
+Siarnaq | E
+Tarvos | E
+Kiviuq | E
+Ijiraq | E
+Mundilfari | E
+Albiorix | E
+Skathi | E
+Erriapus | E
+Thrymr | E
+Narvi | E
+Aegir | E
+Bebhionn | E
+Bergelmir | E
+Bestla | E
+Fenrir | E
+Fornjot | E
+Hati | E
+Hyrrokkin | E
+Kari | E
+Loge | E
+Skoll | E
+Surtur | E
+Suttungr | E
+Jarnsaxa | E
+Greip | E
+Tarqeq | E
+Bianca | E
+Cressida | E
+Desdemona | E
+Juliet | E
+Portia | E
+Rosalind | E
+Belinda | E
+Perdita | E
+Mab | E
+Cupid | E
+Prospero | E
+Setebos | E
+Stephano | E
+Trinculo | E
+Francisco | E
+Margaret | E
+Ferdinand | E
+Hippocamp | E
+Halimede | E
+Sao | E
+Laomedeia | E
+Psamathe | E
+Neso | E
+Hiʻiaka | Hiiaka | E
+Namaka | E
+Vanth | E
+Weywot | E
+Actaea | E
+Linus | E
+Petit-Prince | E
+Romulus | E
+Remus | E
+Selam | E
+Dimorphos | E
 Proteus | L
 Nereid | L
 Amalthea | L
@@ -160,29 +507,57 @@ Dactyl | M
 Kerberos | M
 
 ## sci-0006 | easy | Name a unit used to measure length or distance
-Meter | metre | C
-Centimeter | centimetre | C
-Kilometer | kilometre; km | C
-Inch | inches | C
-Foot | feet | C
-Mile | miles | C
-Millimeter | millimetre | C
-Yard | yards | U
-Light-year | U
+Meter | metre; m | C
+Centimeter | centimetre; cm | C
+Kilometer | kilometre; km; klick | C
+Inch | inches; in | C
+Foot | feet; ft | C
+Mile | miles; statute mile; mi | C
+Millimeter | millimetre; mm | C
+Yard | yards; yd | U
+Light-year | ly | U
 Nautical mile | U
 Micrometer | micrometre; micron | U
-Nanometer | nanometre | U
+Nanometer | nanometre; nm | U
 Furlong | R
 Astronomical unit | AU | R
 Parsec | R
 Angstrom | R
 League | R
 Fathom | R
+Megaparsec | R
 Hand | E
 Chain | E
 Rod | perch; pole | E
 Cubit | E
 Decimeter | decimetre | E
+Decameter | decametre; dekameter | E
+Hectometer | hectometre | E
+Megameter | megametre | E
+Gigameter | gigametre | E
+Light-second | E
+Light-minute | E
+Kiloparsec | E
+Gigaparsec | E
+Span | E
+Pace | E
+Link | E
+Point | E
+Pica | E
+Cable length | cable | E
+Li | E
+Verst | versta | E
+Smoot | E
+Palm | E
+Digit | E
+Barleycorn | E
+Stadion | stadium; stade | E
+Bohr radius | E
+Earth radius | E
+Attometer | attometre | E
+Roman mile | E
+Shaku | E
+Ri | E
 Picometer | picometre | L
 Fermi | femtometer; femtometre | L
 Mil | thou | L
@@ -190,7 +565,7 @@ Planck length | M
 Ell | M
 
 ## sci-0007 | easy | Name a disease caused by a virus
-Flu | influenza | C
+Flu | influenza; bird flu; swine flu; avian influenza | C
 Common cold | cold | C
 COVID-19 | covid; coronavirus | C
 Measles | C
@@ -201,18 +576,53 @@ Polio | poliomyelitis | U
 Smallpox | U
 Rabies | U
 Ebola | U
-Herpes | U
+Herpes | cold sores; genital herpes | U
 Shingles | R
 Rubella | German measles | R
 Dengue fever | dengue | R
 Zika | Zika virus | R
 Yellow fever | R
 Hepatitis B | hep B | R
+Hepatitis A | R
+Hepatitis C | R
+Warts | wart; verruca | R
+HPV infection | HPV; human papillomavirus | R
+West Nile fever | West Nile virus | R
+Hand, foot and mouth disease | hand foot and mouth | R
+Hepatitis | viral hepatitis | R
 Mononucleosis | mono; glandular fever | E
 Norovirus | E
 SARS | E
 MERS | E
 Mpox | monkeypox | E
+Hepatitis D | E
+Hepatitis E | E
+Rotavirus | rotavirus infection | E
+Japanese encephalitis | E
+Tick-borne encephalitis | E
+Croup | E
+RSV infection | RSV; respiratory syncytial virus | E
+Roseola | E
+Fifth disease | slapped cheek syndrome | E
+Molluscum contagiosum | E
+Viral meningitis | E
+Crimean-Congo hemorrhagic fever | E
+Nipah virus infection | Nipah | E
+Hendra virus infection | Hendra | E
+Cowpox | E
+Tobacco mosaic disease | tobacco mosaic virus | E
+Foot-and-mouth disease | E
+Myxomatosis | E
+Canine distemper | distemper | E
+Rinderpest | E
+Cytomegalovirus infection | CMV; cytomegalovirus | E
+Bronchiolitis | E
+Viral gastroenteritis | stomach flu | E
+Viral conjunctivitis | E
+Oropouche fever | E
+Kyasanur Forest disease | E
+Parvovirus | canine parvovirus | E
+Feline leukemia | FeLV | E
 Marburg virus disease | Marburg | L
 Lassa fever | L
 Chikungunya | L
@@ -220,40 +630,94 @@ Hantavirus pulmonary syndrome | hantavirus | M
 Rift Valley fever | M
 
 ## sci-0008 | medium | Name a constellation in the night sky
-Orion | C
+Orion | Hunter | C
 Ursa Major | Great Bear; Big Dipper; Plough | C
 Ursa Minor | Little Bear; Little Dipper | C
 Cassiopeia | C
-Scorpius | Scorpio | C
-Leo | C
-Gemini | C
-Taurus | U
-Aries | U
-Pisces | U
-Cancer | U
-Sagittarius | U
-Virgo | U
-Libra | U
-Aquarius | U
-Capricornus | Capricorn | U
+Scorpius | Scorpio; Scorpion | C
+Leo | Lion | C
+Gemini | Twins | C
+Taurus | Bull | U
+Aries | Ram | U
+Pisces | Fishes | U
+Cancer | Crab | U
+Sagittarius | Archer | U
+Virgo | Virgin | U
+Libra | Scales | U
+Aquarius | Water Bearer | U
+Capricornus | Capricorn; Sea Goat | U
 Andromeda | R
-Pegasus | R
-Draco | R
-Cygnus | R
+Pegasus | Winged Horse | R
+Draco | Dragon | R
+Cygnus | Swan; Northern Cross | R
 Perseus | R
 Hercules | R
 Crux | Southern Cross | R
-Lyra | E
-Centaurus | E
-Canis Major | E
-Aquila | E
+Auriga | Charioteer | R
+Boötes | Herdsman | R
+Canis Minor | Little Dog | R
+Corona Borealis | Northern Crown | R
+Phoenix | R
+Hydra | R
+Lupus | Wolf | R
+Carina | Keel | R
+Lynx | R
+Delphinus | Dolphin | R
+Cetus | Whale | R
+Corvus | Crow | R
+Eridanus | River Eridanus | R
+Sagitta | Arrow | R
+Serpens | Serpent | R
+Leo Minor | Little Lion | R
+Triangulum | Triangle | R
+Lyra | Lyre | E
+Centaurus | Centaur | E
+Canis Major | Great Dog | E
+Aquila | Eagle | E
 Cepheus | E
-Ophiuchus | E
-Monoceros | L
-Camelopardalis | L
-Vulpecula | L
-Microscopium | M
-Horologium | M
+Ophiuchus | Serpent Bearer | E
+Antlia | Air Pump | E
+Apus | Bird of Paradise | E
+Ara | Altar | E
+Caelum | Chisel | E
+Canes Venatici | Hunting Dogs | E
+Chamaeleon | Chameleon | E
+Circinus | Compass | E
+Columba | Dove | E
+Coma Berenices | Berenice's Hair | E
+Corona Australis | Southern Crown | E
+Crater | Cup | E
+Dorado | Swordfish | E
+Equuleus | Little Horse; Foal | E
+Fornax | Furnace | E
+Grus | Crane | E
+Hydrus | E
+Indus | Indian | E
+Lacerta | Lizard | E
+Lepus | Hare | E
+Mensa | Table Mountain | E
+Musca | Fly | E
+Norma | E
+Octans | Octant | E
+Pavo | Peacock | E
+Pictor | Painter's Easel | E
+Piscis Austrinus | Southern Fish | E
+Puppis | Poop Deck | E
+Pyxis | Mariner's Compass | E
+Reticulum | Reticle | E
+Sculptor | E
+Scutum | Shield | E
+Sextans | Sextant | E
+Telescopium | Telescope | E
+Triangulum Australe | Southern Triangle | E
+Tucana | Toucan | E
+Vela | Sails | E
+Volans | Flying Fish | E
+Monoceros | Unicorn | L
+Camelopardalis | Giraffe | L
+Vulpecula | Fox | L
+Microscopium | Microscope | M
+Horologium | Clock | M
 
 ## sci-0009 | hard | Name a metal alloy
 Steel | C
@@ -273,11 +737,61 @@ Cupronickel | R
 Gunmetal | R
 Damascus steel | R
 Duralumin | R
+Nickel silver | German silver | R
 Invar | E
 Alnico | E
 Nitinol | E
 Monel | E
 Bell metal | E
+Carbon steel | mild steel | E
+Tool steel | E
+High-speed steel | E
+Chromoly | chrome-moly; chromoly steel | E
+Ferrochrome | E
+Ferromanganese | E
+Ferrosilicon | E
+Zamak | E
+Britannia metal | E
+Phosphor bronze | E
+Aluminium bronze | aluminum bronze | E
+Silicon bronze | E
+Beryllium copper | E
+Tombac | E
+Muntz metal | E
+Naval brass | E
+Cartridge brass | E
+Speculum metal | E
+Shakudō | E
+Shibuichi | E
+Billon | E
+Tumbaga | E
+Magnox | E
+Zircaloy | E
+Hastelloy | E
+Stellite | E
+Kovar | E
+Mu-metal | E
+Permalloy | E
+Field's metal | E
+Rose's metal | E
+NaK | E
+Terne | E
+Type metal | E
+Mischmetal | E
+Elinvar | E
+Vitallium | E
+Wootz steel | crucible steel | E
+Weathering steel | Corten; Cor-ten steel | E
+Manganese steel | Hadfield steel | E
+Maraging steel | E
+Green gold | E
+Coin silver | E
+Nordic gold | E
+Chromel | E
+Alumel | E
+Manganin | E
+Pot metal | E
+Spelter | E
 Constantan | L
 Babbitt metal | babbitt | L
 Inconel | L
@@ -285,13 +799,13 @@ Galinstan | M
 Wood's metal | M
 
 ## sci-0010 | medium | Name a substance that is a gas at room temperature
-Oxygen | C
-Nitrogen | C
+Oxygen | O2 | C
+Nitrogen | N2 | C
 Hydrogen | C
 Helium | C
 Carbon dioxide | CO2 | C
-Methane | C
-Carbon monoxide | U
+Methane | CH4 | C
+Carbon monoxide | CO | U
 Neon | U
 Argon | U
 Chlorine | U
@@ -304,11 +818,43 @@ Radon | R
 Fluorine | R
 Xenon | R
 Krypton | R
+Air | R
+Natural gas | R
 Sulfur dioxide | sulphur dioxide | E
-Hydrogen sulfide | hydrogen sulphide | E
+Hydrogen sulfide | hydrogen sulphide; rotten egg gas | E
 Ethylene | ethene | E
 Acetylene | ethyne | E
 Ethane | E
+Nitrogen dioxide | E
+Nitric oxide | E
+Hydrogen chloride | E
+Hydrogen bromide | E
+Hydrogen iodide | E
+Chlorine dioxide | E
+Phosgene | E
+Carbonyl sulfide | E
+Hydrogen selenide | E
+Germane | E
+Stibine | E
+Boron trifluoride | E
+Silicon tetrafluoride | E
+Nitrogen trifluoride | E
+Propylene | propene | E
+Methylamine | E
+Dimethyl ether | E
+Chloromethane | methyl chloride | E
+Formaldehyde | E
+Vinyl chloride | E
+Cyclopropane | E
+Dichlorodifluoromethane | Freon-12; R-12 | E
+Tetrafluoromethane | carbon tetrafluoride | E
+Isobutane | E
+Deuterium | E
+Tritium | E
+Fluoromethane | E
+Methyl bromide | bromomethane | E
+Trimethylamine | E
+Chlorine trifluoride | E
 Sulfur hexafluoride | sulphur hexafluoride | L
 Phosphine | L
 Silane | L
@@ -328,19 +874,83 @@ Deltoid | delts; deltoids | U
 Diaphragm | U
 Lats | latissimus dorsi | U
 Trapezius | traps | U
-Obliques | U
+Obliques | external oblique; internal oblique | U
 Sartorius | R
 Masseter | R
 Soleus | R
 Rhomboids | rhomboid | R
 Serratus anterior | R
 Erector spinae | R
+Rotator cuff | R
+Heart | cardiac muscle; myocardium | R
+Tongue | R
+Intercostals | intercostal muscles | R
+Hip flexors | R
 Sternocleidomastoid | E
 Tibialis anterior | E
 Piriformis | E
 Psoas | iliopsoas; psoas major | E
 Brachioradialis | E
 Orbicularis oculi | E
+Gluteus medius | E
+Gluteus minimus | E
+Transversus abdominis | transverse abdominis | E
+Pectoralis minor | E
+Supraspinatus | E
+Infraspinatus | E
+Teres major | E
+Teres minor | E
+Subscapularis | E
+Rectus femoris | E
+Vastus lateralis | E
+Vastus medialis | E
+Vastus intermedius | E
+Adductor longus | adductors | E
+Gracilis | E
+Tensor fasciae latae | E
+Iliacus | E
+Temporalis | E
+Frontalis | E
+Orbicularis oris | E
+Zygomaticus major | zygomaticus | E
+Levator scapulae | E
+Splenius capitis | E
+Brachialis | E
+Coracobrachialis | E
+Flexor carpi radialis | E
+Extensor digitorum | E
+Pronator teres | E
+Supinator | E
+Anconeus | E
+Fibularis longus | peroneus longus | E
+Tibialis posterior | E
+Flexor hallucis longus | E
+Extensor hallucis longus | E
+Plantaris | E
+Levator ani | pelvic floor | E
+Anal sphincter | E
+Lateral pterygoid | pterygoid | E
+Risorius | E
+Mentalis | E
+Corrugator supercilii | E
+Procerus | E
+Nasalis | E
+Scalenes | scalene | E
+Multifidus | E
+Quadratus lumborum | E
+Pectineus | E
+Semitendinosus | E
+Semimembranosus | E
+Biceps femoris | E
+Abductor pollicis brevis | E
+Opponens pollicis | E
+Lumbricals | E
+Ciliary muscle | E
+Detrusor | E
+Cremaster | E
+Arrector pili | E
+Medial pterygoid | E
+Flexor digitorum profundus | E
 Stapedius | L
 Buccinator | L
 Platysma | L
@@ -371,12 +981,94 @@ Entomology | R
 Volcanology | vulcanology | R
 Ornithology | R
 Quantum physics | quantum mechanics | R
+Organic chemistry | R
+Nuclear physics | R
+Particle physics | R
+Thermodynamics | R
+Optics | R
+Mechanics | R
+Cosmology | R
+Climatology | R
+Pharmacology | R
+Immunology | R
+Physiology | R
+Epidemiology | R
+Marine biology | R
+Anthropology | R
+Archaeology | archeology | R
+Computer science | R
+Mathematics | maths; math | R
+Geography | R
+Medicine | R
+Environmental science | R
+Earth science | geoscience | R
+Forensic science | forensics | R
 Mycology | E
 Herpetology | E
 Ichthyology | E
 Glaciology | E
 Crystallography | E
 Virology | E
+Astrobiology | exobiology | E
+Biophysics | E
+Geophysics | E
+Geochemistry | E
+Inorganic chemistry | E
+Physical chemistry | E
+Analytical chemistry | E
+Acoustics | E
+Electromagnetism | E
+Hydrology | E
+Mineralogy | E
+Petrology | E
+Sedimentology | E
+Pathology | E
+Toxicology | E
+Endocrinology | E
+Embryology | E
+Cell biology | cytology | E
+Histology | E
+Taxonomy | E
+Evolutionary biology | E
+Molecular biology | E
+Bacteriology | E
+Parasitology | E
+Mammalogy | E
+Primatology | E
+Arachnology | E
+Lepidopterology | E
+Phycology | E
+Bryology | E
+Lichenology | E
+Nematology | E
+Ethology | E
+Sociology | E
+Economics | E
+Linguistics | E
+Statistics | E
+Agronomy | E
+Horticulture | E
+Forestry | E
+Soil science | pedology | E
+Materials science | E
+Metallurgy | E
+Planetary science | E
+Selenology | E
+Aerodynamics | E
+Fluid dynamics | E
+Biotechnology | E
+Bioinformatics | E
+Genomics | E
+Cognitive science | E
+Atmospheric science | E
+Hematology | haematology | E
+Paleobotany | E
+Biogeography | E
+Nuclear chemistry | E
+Electrochemistry | E
+Nanotechnology | nanoscience | E
+Neurobiology | E
+Oncology | E
 Malacology | L
 Limnology | L
 Speleology | L
@@ -406,12 +1098,72 @@ Magnifying glass | R
 Spatula | R
 Fume hood | fume cupboard | R
 Crucible | R
+Hot plate | R
+Stirring rod | glass rod | R
+Dropper | eyedropper; dropping pipette | R
+Tripod | R
+Filter paper | R
+Stopwatch | R
+Gloves | lab gloves | R
+Microscope slide | slide; glass slide | R
+Litmus paper | R
+pH meter | R
+Syringe | R
+Scalpel | R
+Forceps | tweezers | R
 Spectrometer | E
 Desiccator | E
 Autoclave | E
 Mortar and pestle | E
 Volumetric flask | E
 Retort stand | ring stand; clamp stand | E
+Wash bottle | E
+Wire gauze | gauze | E
+Clamp | E
+Round-bottom flask | E
+Florence flask | E
+Büchner funnel | E
+Separating funnel | separatory funnel | E
+Condenser | Liebig condenser | E
+Fire extinguisher | E
+Eyewash station | E
+Fire blanket | E
+Cover slip | E
+Inoculating loop | E
+Incubator | E
+Water bath | E
+Voltmeter | E
+Ammeter | E
+Multimeter | E
+Oscilloscope | E
+Spectrophotometer | E
+Glove box | E
+Laminar flow hood | E
+Vortex mixer | E
+Magnetic stirrer | E
+Micropipette | E
+Spirit lamp | alcohol burner | E
+Heatproof mat | E
+Pipeclay triangle | clay triangle | E
+Boiling tube | E
+Capillary tube | E
+Thistle funnel | E
+Gas jar | E
+Deflagrating spoon | E
+Rubber stopper | bung; stopper | E
+Rubber tubing | E
+Cuvette | E
+Thermal cycler | PCR machine | E
+Gel electrophoresis | E
+Mass spectrometer | E
+Weighing boat | E
+Chromatography paper | E
+Geiger counter | E
+Bell jar | E
+Hydrometer | E
+Barometer | E
+Test tube holder | E
+Dissecting tray | E
 Evaporating dish | L
 Watch glass | L
 Calorimeter | L
@@ -442,12 +1194,104 @@ Gneiss | R
 Schist | R
 Calcite | R
 Halite | rock salt | R
+Soapstone | steatite | R
+Jade | R
+Amethyst | R
+Garnet | R
+Clay | R
+Turquoise | R
+Graphite | R
 Magnetite | E
 Hematite | haematite | E
 Dolomite | E
 Quartzite | E
 Andesite | E
 Galena | E
+Conglomerate | E
+Breccia | E
+Mudstone | E
+Siltstone | E
+Travertine | E
+Tuff | E
+Scoria | E
+Diorite | E
+Peridotite | E
+Pegmatite | E
+Porphyry | E
+Serpentinite | E
+Corundum | E
+Beryl | E
+Topaz | E
+Olivine | E
+Pyroxene | E
+Hornblende | E
+Augite | E
+Muscovite | E
+Biotite | E
+Orthoclase | E
+Plagioclase | E
+Kaolinite | kaolin | E
+Bauxite | E
+Malachite | E
+Azurite | E
+Cinnabar | E
+Fluorite | fluorspar | E
+Barite | baryte | E
+Apatite | E
+Sphalerite | E
+Chalcopyrite | E
+Cassiterite | E
+Chromite | E
+Ilmenite | E
+Rutile | E
+Zircon | E
+Tourmaline | E
+Lapis lazuli | E
+Opal | E
+Jasper | E
+Chert | E
+Agate | E
+Onyx | E
+Sulfur | sulphur | E
+Gold | E
+Silver | E
+Copper | E
+Lignite | E
+Anthracite | E
+Borax | E
+Asbestos | E
+Vermiculite | E
+Zeolite | E
+Kyanite | E
+Staurolite | E
+Alabaster | E
+Selenite | E
+Anhydrite | E
+Magnesite | E
+Siderite | E
+Aragonite | E
+Rhodochrosite | E
+Labradorite | E
+Moonstone | E
+Goethite | E
+Limonite | E
+Molybdenite | E
+Wolframite | E
+Uraninite | pitchblende | E
+Spodumene | E
+Phyllite | E
+Hornfels | E
+Eclogite | E
+Granodiorite | E
+Syenite | E
+Trachyte | E
+Dacite | E
+Greywacke | graywacke | E
+Arkose | E
+Coquina | E
+Ruby | E
+Emerald | E
+Sapphire | E
 Kimberlite | L
 Gabbro | L
 Rhyolite | L
@@ -463,7 +1307,7 @@ Amethyst | C
 Pearl | C
 Opal | C
 Topaz | U
-Jade | U
+Jade | jadeite; nephrite | U
 Garnet | U
 Turquoise | U
 Aquamarine | U
@@ -476,12 +1320,73 @@ Moonstone | R
 Amber | R
 Agate | R
 Tourmaline | R
+Carnelian | cornelian | R
+Rose quartz | R
+Quartz | rock crystal | R
+Coral | R
 Alexandrite | E
 Zircon | E
 Spinel | E
 Jasper | E
 Morganite | E
 Tiger's eye | E
+Beryl | E
+Chrysoberyl | E
+Iolite | cordierite | E
+Bloodstone | heliotrope | E
+Chalcedony | E
+Chrysoprase | E
+Malachite | E
+Rhodochrosite | E
+Rhodonite | E
+Sodalite | E
+Labradorite | E
+Sunstone | E
+Larimar | E
+Smoky quartz | E
+Jet | E
+Obsidian | E
+Hematite | E
+Marcasite | E
+Fluorite | E
+Ametrine | E
+Andalusite | E
+Kyanite | E
+Apatite | E
+Sphene | titanite | E
+Demantoid | E
+Hessonite | E
+Spessartine | E
+Pyrope | E
+Almandine | E
+Rhodolite | E
+Heliodor | E
+Goshenite | E
+Red beryl | bixbite | E
+Paraíba tourmaline | Paraiba | E
+Rubellite | E
+Zoisite | E
+Charoite | E
+Sugilite | E
+Diopside | E
+Moissanite | E
+Grandidierite | E
+Ammolite | E
+Variscite | E
+Chrysocolla | E
+Aventurine | E
+Howlite | E
+Amazonite | E
+Prehnite | E
+Padparadscha | E
+Musgravite | E
+Jeremejevite | E
+Serendibite | E
+Cat's eye | cymophane | E
+Star sapphire | E
+Fire opal | E
+Black opal | E
+Corundum | E
 Kunzite | L
 Tsavorite | L
 Benitoite | L
@@ -508,10 +1413,46 @@ Aqueous humor | aqueous humour | R
 Conjunctiva | R
 Choroid | R
 Blind spot | optic disc | R
+Eyebrow | eyebrows | R
+Orbit | eye socket | R
 Ciliary body | E
 Lacrimal gland | tear gland | E
-Suspensory ligament | zonules | E
+Suspensory ligament | zonules; zonular fibers | E
 Anterior chamber | E
+Extraocular muscles | eye muscles | E
+Superior rectus | E
+Inferior rectus | E
+Lateral rectus | E
+Medial rectus | E
+Superior oblique | E
+Inferior oblique | E
+Tarsal plate | tarsus | E
+Meibomian glands | E
+Lacrimal sac | E
+Lacrimal puncta | punctum | E
+Nasolacrimal duct | E
+Posterior chamber | E
+Trabecular meshwork | E
+Ganglion cells | E
+Photoreceptors | E
+Retinal pigment epithelium | E
+Lens capsule | E
+Tenon's capsule | E
+Limbus | E
+Caruncle | lacrimal caruncle | E
+Plica semilunaris | E
+Central retinal artery | E
+Ciliary muscle | E
+Iris sphincter | sphincter pupillae | E
+Dilator pupillae | E
+Uvea | uveal tract | E
+Ora serrata | E
+Bipolar cells | E
+Tears | tear film | E
+Corneal endothelium | E
+Corneal epithelium | E
+Orbital fat | E
+Optic canal | E
 Schlemm's canal | canal of Schlemm | L
 Bruch's membrane | L
 Descemet's membrane | L
@@ -538,11 +1479,63 @@ Corpus callosum | R
 Midbrain | R
 Limbic system | R
 Pineal gland | pineal | R
+Gray matter | grey matter | R
+White matter | R
+Neurons | neuron; nerve cells | R
+Cerebral hemispheres | hemisphere; left hemisphere; right hemisphere | R
 Broca's area | E
 Wernicke's area | E
 Basal ganglia | E
 Prefrontal cortex | E
 Substantia nigra | E
+Ventricles | lateral ventricles; fourth ventricle; third ventricle | E
+Meninges | E
+Dura mater | E
+Arachnoid mater | arachnoid | E
+Pia mater | E
+Choroid plexus | E
+Motor cortex | primary motor cortex | E
+Somatosensory cortex | sensory cortex | E
+Visual cortex | E
+Auditory cortex | E
+Cingulate gyrus | cingulate cortex | E
+Nucleus accumbens | E
+Putamen | E
+Globus pallidus | E
+Striatum | E
+Subthalamic nucleus | E
+Ventral tegmental area | VTA | E
+Mammillary bodies | E
+Olfactory bulb | E
+Septum pellucidum | E
+Cerebral aqueduct | E
+Reticular formation | E
+Locus coeruleus | E
+Superior colliculus | E
+Inferior colliculus | E
+Tectum | E
+Tegmentum | E
+Diencephalon | E
+Gyrus | gyri | E
+Sulcus | sulci | E
+Lateral sulcus | Sylvian fissure | E
+Precuneus | E
+Angular gyrus | E
+Fusiform gyrus | E
+Entorhinal cortex | E
+Neocortex | E
+Forebrain | E
+Hindbrain | E
+Vermis | E
+Epithalamus | E
+Red nucleus | E
+Arcuate fasciculus | E
+Internal capsule | E
+Optic chiasm | E
+Corpus striatum | E
+Central sulcus | E
+Longitudinal fissure | E
+Limbic lobe | E
 Insula | insular cortex | L
 Fornix | L
 Caudate nucleus | L
@@ -553,7 +1546,7 @@ Habenula | M
 Neil Armstrong | Armstrong | C
 Buzz Aldrin | Aldrin; Edwin Aldrin | C
 Yuri Gagarin | Gagarin | C
-Sally Ride | C
+Sally Ride | Ride | C
 John Glenn | Glenn | C
 Chris Hadfield | Hadfield | C
 Michael Collins | U
@@ -571,12 +1564,83 @@ Peggy Whitson | Whitson | R
 Sunita Williams | Suni Williams | R
 Eileen Collins | R
 Thomas Pesquet | Pesquet | R
+Kalpana Chawla | R
+Christina Koch | R
+Victor Glover | R
+Reid Wiseman | R
+Jeremy Hansen | R
+Gherman Titov | R
+Vladimir Komarov | R
 Samantha Cristoforetti | Cristoforetti | E
 Yang Liwei | E
 Frank Borman | Borman | E
 Ed White | Edward White | E
 Alan Bean | E
 Mark Kelly | E
+Pete Conrad | Charles Conrad | E
+Edgar Mitchell | E
+David Scott | Dave Scott | E
+James Irwin | Jim Irwin | E
+John Young | E
+Fred Haise | E
+Jack Swigert | E
+Bill Anders | William Anders | E
+Tom Stafford | Thomas Stafford | E
+Roger Chaffee | E
+Scott Carpenter | E
+Gordon Cooper | E
+Judith Resnik | E
+Ronald McNair | E
+Ellison Onizuka | E
+Ilan Ramon | E
+Rick Husband | E
+Story Musgrave | E
+Franklin Chang-Díaz | E
+Shannon Lucid | E
+Ellen Ochoa | E
+Bob Crippen | Robert Crippen | E
+Guion Bluford | E
+Jessica Meir | E
+Butch Wilmore | E
+Bob Behnken | E
+Doug Hurley | E
+Kate Rubins | E
+Don Pettit | E
+Andreas Mogensen | E
+Alexander Gerst | E
+Luca Parmitano | E
+Claudie Haigneré | E
+Jean-Loup Chrétien | E
+Koichi Wakata | E
+Chiaki Mukai | E
+Wang Yaping | E
+Liu Yang | E
+Rakesh Sharma | E
+Marcos Pontes | E
+Arnaldo Tamayo Méndez | E
+Sigmund Jähn | E
+Vladimír Remek | E
+Valeri Polyakov | E
+Sergei Krikalev | E
+Svetlana Savitskaya | E
+Gennady Padalka | E
+Oleg Kononenko | E
+Dennis Tito | E
+Jared Isaacman | E
+Michael Foale | E
+Marc Garneau | E
+Roberta Bondar | E
+Julie Payette | E
+Michael Massimino | E
+Charles Bolden | E
+Pavel Popovich | E
+Andriyan Nikolayev | E
+Valery Bykovsky | E
+Rusty Schweickart | E
+Jim McDivitt | E
+Al Worden | E
+Stuart Roosa | E
+Ken Mattingly | E
 Harrison Schmitt | Schmitt | L
 Charlie Duke | Charles Duke | L
 Wally Schirra | Walter Schirra; Schirra | L
@@ -604,12 +1668,105 @@ Space Shuttle Discovery | Discovery | R
 Space Shuttle Endeavour | Endeavour | R
 Mir | R
 Skylab | R
+Apollo 8 | R
+Space Shuttle Atlantis | Atlantis | R
+Soyuz | R
+Tiangong | Tiangong space station | R
+Explorer 1 | R
+Viking 1 | R
+Mars Pathfinder | Pathfinder | R
+Sojourner | R
+Ingenuity | R
+OSIRIS-REx | OSIRIS-APEX | R
+Europa Clipper | R
+Spitzer Space Telescope | Spitzer | R
+Chandra X-ray Observatory | Chandra | R
+Crew Dragon | Dragon; SpaceX Dragon | R
+Starship | R
+Orion | R
+Eagle | Apollo Lunar Module | R
 Spirit | Spirit rover | E
 Opportunity | Opportunity rover | E
 Rosetta | E
 Vostok 1 | E
 Pioneer 10 | E
 Parker Solar Probe | E
+Apollo 1 | E
+Apollo 12 | E
+Apollo 14 | E
+Apollo 15 | E
+Apollo 16 | E
+Apollo 17 | E
+Space Shuttle Enterprise | Enterprise | E
+Buran | E
+Voskhod 2 | E
+Salyut 1 | Salyut | E
+Shenzhou 5 | E
+Chang'e 4 | E
+Chandrayaan-3 | E
+Mangalyaan | Mars Orbiter Mission | E
+Yutu | E
+Zhurong | E
+Tianwen-1 | E
+Lunokhod 1 | E
+Luna 2 | E
+Luna 9 | E
+Sputnik 2 | E
+Vanguard 1 | E
+Telstar | E
+Mariner 2 | E
+Mariner 9 | E
+Mariner 10 | E
+Pioneer 11 | E
+Viking 2 | E
+Magellan | E
+InSight | E
+Phoenix | Phoenix lander | E
+Mars Reconnaissance Orbiter | E
+MAVEN | E
+Mars Express | E
+Mars Global Surveyor | E
+Dawn | E
+MESSENGER | E
+BepiColombo | E
+Venus Express | E
+Akatsuki | E
+Huygens probe | Huygens | E
+Deep Impact | E
+Stardust | E
+Hayabusa | E
+Lucy | E
+Psyche | E
+DART | E
+JUICE | E
+Giotto | E
+Ulysses | E
+SOHO | E
+Solar Orbiter | E
+Compton Gamma Ray Observatory | E
+Fermi Gamma-ray Space Telescope | E
+TESS | E
+Gaia | E
+Planck | E
+Herschel Space Observatory | E
+WMAP | E
+COBE | E
+Euclid | E
+Lunar Reconnaissance Orbiter | E
+Starliner | E
+Artemis I | E
+Friendship 7 | E
+Freedom 7 | E
+Chang'e 5 | E
+Chang'e 6 | E
+Salyut 7 | E
+Tiangong-1 | E
+Venera 13 | E
+Luna 3 | E
+Vega 1 | E
+Deep Space 1 | E
+Mars 3 | E
+Clementine | E
 Galileo probe | Galileo | L
 Philae | L
 Mariner 4 | L
@@ -618,33 +1775,34 @@ Hayabusa2 | M
 
 ## sci-0020 | easy | Name a vitamin or dietary mineral
 Vitamin C | ascorbic acid | C
-Vitamin D | C
-Iron | C
-Calcium | C
-Vitamin A | C
+Vitamin D | vitamin D3; vitamin D2; cholecalciferol | C
+Iron | Fe | C
+Calcium | Ca | C
+Vitamin A | retinol | C
 Vitamin B12 | cobalamin; B12 | C
-Zinc | C
-Vitamin E | U
-Vitamin K | U
-Magnesium | U
-Potassium | U
+Zinc | Zn | C
+Vitamin E | tocopherol | U
+Vitamin K | phylloquinone; vitamin K2 | U
+Magnesium | Mg | U
+Potassium | K | U
 Vitamin B6 | B6; pyridoxine | U
 Folic acid | folate; vitamin B9 | U
-Sodium | R
+Sodium | Na | R
 Iodine | R
 Biotin | vitamin B7 | R
 Niacin | vitamin B3; nicotinic acid | R
-Selenium | R
+Selenium | Se | R
 Riboflavin | vitamin B2 | R
 Thiamine | thiamin; vitamin B1 | R
-Phosphorus | E
-Copper | E
-Manganese | E
+Phosphorus | P | E
+Copper | Cu | E
+Manganese | Mn | E
 Pantothenic acid | vitamin B5 | E
-Fluoride | E
-Chromium | L
-Chloride | L
-Molybdenum | M
+Fluoride | fluorine | E
+Sulfur | sulphur | E
+Chromium | Cr | L
+Chloride | chlorine | L
+Molybdenum | Mo | M
 
 ## sci-0021 | easy | Name a type of natural disaster
 Earthquake | C
@@ -661,28 +1819,50 @@ Typhoon | U
 Cyclone | U
 Blizzard | U
 Heat wave | R
-Mudslide | R
+Mudslide | mudflow | R
 Sandstorm | dust storm | R
 Hailstorm | R
 Sinkhole | R
 Ice storm | R
 Thunderstorm | R
+Flash flood | R
 Storm surge | E
 Lahar | E
 Pyroclastic flow | E
 Derecho | E
 Cold wave | cold snap | E
+Tropical storm | E
+Rockfall | rockslide | E
+Snowstorm | E
+Lightning strike | lightning | E
+Pandemic | epidemic | E
+Locust swarm | locust plague | E
+Solar storm | geomagnetic storm; solar flare | E
+Debris flow | E
+Rogue wave | E
+Microburst | E
+Firestorm | E
+Fire whirl | fire tornado; firenado | E
+Dzud | E
+Seiche | E
+Lava flow | E
+Frost | freeze | E
+Windstorm | gale | E
+Nor'easter | E
+Bomb cyclone | E
+Volcanic ash cloud | ashfall | E
+Glacial lake outburst flood | E
 Limnic eruption | L
 Jökulhlaup | glacial outburst flood | L
 Haboob | L
 Waterspout | M
-Meteorite impact | asteroid impact | M
+Meteorite impact | asteroid impact; meteor strike | M
 
 ## sci-0022 | medium | Name a phobia (an intense irrational fear)
 Arachnophobia | fear of spiders | C
 Claustrophobia | fear of enclosed spaces; fear of small spaces | C
 Acrophobia | fear of heights | C
-Agoraphobia | C
+Agoraphobia | fear of open spaces | C
 Aquaphobia | fear of water; hydrophobia | C
 Ophidiophobia | fear of snakes | C
 Coulrophobia | fear of clowns | U
@@ -696,18 +1876,89 @@ Thanatophobia | fear of death | R
 Hemophobia | fear of blood; haemophobia | R
 Mysophobia | germaphobia; fear of germs | R
 Triskaidekaphobia | fear of the number 13 | R
-Astraphobia | fear of thunder and lightning | R
+Astraphobia | fear of thunder and lightning; fear of lightning; astrophobia | R
 Entomophobia | fear of insects | R
-Dentophobia | fear of dentists | R
-Hippopotomonstrosesquippedaliophobia | fear of long words | E
+Dentophobia | fear of dentists; odontophobia | R
+Apiphobia | fear of bees; melissophobia | R
+Pyrophobia | fear of fire | R
+Technophobia | fear of technology | R
+Thalassophobia | fear of the sea; fear of the ocean | R
+Trypophobia | fear of holes | R
+Xenophobia | fear of strangers; fear of foreigners | R
+Social phobia | social anxiety; sociophobia | R
+Hippopotomonstrosesquippedaliophobia | fear of long words; sesquipedalophobia | E
 Ailurophobia | fear of cats | E
 Nomophobia | fear of being without a phone | E
 Ornithophobia | fear of birds | E
 Musophobia | fear of mice | E
-Arachibutyrophobia | fear of peanut butter sticking to the roof of your mouth | L
+Alektorophobia | fear of chickens | E
+Anthophobia | fear of flowers | E
+Atychophobia | fear of failure | E
+Autophobia | fear of being alone; monophobia | E
+Bacteriophobia | E
+Batrachophobia | fear of frogs | E
+Bibliophobia | fear of books | E
+Chiroptophobia | fear of bats | E
+Chronophobia | fear of time | E
+Cibophobia | fear of food; sitophobia | E
+Cyberphobia | fear of computers | E
+Decidophobia | fear of making decisions | E
+Dendrophobia | fear of trees | E
+Ergophobia | fear of work | E
+Gamophobia | fear of marriage | E
+Gephyrophobia | fear of bridges | E
+Gerascophobia | fear of aging; gerontophobia | E
+Haphephobia | fear of being touched | E
+Heliophobia | fear of the sun | E
+Iatrophobia | fear of doctors | E
+Katsaridaphobia | fear of cockroaches | E
+Lachanophobia | fear of vegetables | E
+Megalophobia | fear of large objects | E
+Necrophobia | fear of dead things | E
+Neophobia | fear of new things | E
+Nosophobia | fear of disease | E
+Ombrophobia | fear of rain | E
+Phasmophobia | fear of ghosts | E
+Philophobia | fear of love | E
+Phobophobia | fear of phobias | E
+Selenophobia | fear of the moon | E
+Scopophobia | fear of being stared at | E
+Somniphobia | fear of sleep; hypnophobia | E
+Tokophobia | fear of childbirth | E
+Zoophobia | fear of animals | E
+Ablutophobia | fear of bathing | E
+Androphobia | fear of men | E
+Gynophobia | fear of women | E
+Electrophobia | E
+Ichthyophobia | fear of fish | E
+Equinophobia | fear of horses; hippophobia | E
+Herpetophobia | fear of reptiles | E
+Myrmecophobia | fear of ants | E
+Lepidopterophobia | fear of butterflies | E
+Pediophobia | fear of dolls | E
+Automatonophobia | E
+Algophobia | fear of pain | E
+Brontophobia | fear of thunder | E
+Cryophobia | fear of cold | E
+Chionophobia | fear of snow | E
+Anemophobia | fear of wind | E
+Lilapsophobia | fear of tornadoes | E
+Koumpounophobia | fear of buttons | E
+Globophobia | fear of balloons | E
+Taphophobia | fear of being buried alive | E
+Siderodromophobia | fear of trains | E
+Amaxophobia | fear of driving | E
+Hodophobia | fear of travel | E
+Bathophobia | fear of depths | E
+Eisoptrophobia | fear of mirrors; catoptrophobia | E
+Atelophobia | fear of imperfection | E
+Phonophobia | fear of loud noises; ligyrophobia | E
+Arithmophobia | fear of numbers; numerophobia | E
+Tetraphobia | fear of the number 4 | E
+Arachibutyrophobia | fear of peanut butter sticking to the roof of your mouth; fear of peanut butter sticking to the roof of the mouth | L
 Pogonophobia | fear of beards | L
 Omphalophobia | fear of belly buttons | L
-Hexakosioihexekontahexaphobia | fear of the number 666 | M
+Hexakosioihexekontahexaphobia | fear of the number 666; fear of 666 | M
 Paraskevidekatriaphobia | fear of Friday the 13th; friggatriskaidekaphobia | M
 
 ## sci-0023 | medium | Name a part of the heart or circulatory system
@@ -717,8 +1968,8 @@ Vein | veins | C
 Blood | C
 Aorta | C
 Capillary | capillaries | C
-Ventricle | ventricles | C
-Atrium | atria | U
+Ventricle | ventricles; left ventricle; right ventricle | C
+Atrium | atria; left atrium; right atrium | U
 Valve | heart valve | U
 Red blood cell | red blood cells; erythrocyte | U
 White blood cell | white blood cells; leukocyte | U
@@ -730,14 +1981,50 @@ Pulmonary vein | R
 Carotid artery | carotid | R
 Jugular vein | jugular | R
 Coronary artery | coronary arteries | R
-Mitral valve | R
-Septum | R
+Mitral valve | bicuspid valve | R
+Septum | interventricular septum | R
+Pericardium | R
+Blood vessels | blood vessel | R
 Tricuspid valve | E
 Aortic valve | E
 Pulmonary valve | E
 Sinoatrial node | SA node; pacemaker | E
 Femoral artery | E
 Hemoglobin | haemoglobin | E
+Myocardium | heart muscle; cardiac muscle | E
+Endocardium | E
+Epicardium | E
+Arterioles | arteriole | E
+Venules | venule | E
+Subclavian artery | E
+Brachial artery | E
+Radial artery | E
+Renal artery | E
+Hepatic portal vein | portal vein | E
+Saphenous vein | great saphenous vein | E
+Iliac artery | E
+Pulmonary trunk | E
+Aortic arch | E
+Coronary sinus | E
+Semilunar valves | E
+Foramen ovale | E
+Ductus arteriosus | E
+Endothelium | E
+Basilic vein | E
+Cephalic vein | E
+Median cubital vein | E
+Popliteal artery | E
+Temporal artery | E
+Celiac trunk | E
+Circle of Willis | E
+Trabeculae carneae | E
+Atrial appendage | auricle | E
+Moderator band | E
+Subclavian vein | E
+Renal vein | E
+Femoral vein | E
+Mesenteric artery | E
+Ulnar artery | E
 Atrioventricular node | AV node | L
 Bundle of His | L
 Purkinje fibers | Purkinje fibres | L
@@ -754,7 +2041,7 @@ Telegraph | C
 Phonograph | gramophone | U
 Sewing machine | U
 Dynamite | U
-Bicycle | U
+Bicycle | velocipede | U
 Radio | U
 Typewriter | U
 Motion picture camera | cinematograph; film camera | U
@@ -765,12 +2052,74 @@ Diesel engine | R
 Internal combustion engine | R
 Braille | R
 X-ray imaging | x-ray | R
+Electric battery | battery; voltaic pile | R
+Electric motor | R
+Morse code | R
+Machine gun | Maxim gun | R
+Motorcycle | R
+Aspirin | R
+Anesthesia | general anaesthetic; anaesthesia | R
+Tin can | canned food | R
 Barbed wire | E
 Postage stamp | E
 Pasteurization | pasteurisation | E
 Friction match | match; matches | E
 Vulcanized rubber | vulcanization; vulcanised rubber | E
 Portland cement | E
+Dynamo | electric generator | E
+Electromagnet | E
+Fax machine | fax | E
+Safety elevator | elevator; lift | E
+Gatling gun | E
+Bessemer process | E
+Pneumatic tire | pneumatic tyre | E
+Paper clip | E
+Ballpoint pen | E
+Analytical engine | E
+Difference engine | E
+Cash register | E
+Blue jeans | jeans | E
+Ferris wheel | E
+Microphone | E
+Kinetoscope | E
+Alternating current | AC power; induction motor | E
+Transformer | E
+Steam turbine | E
+Airship | dirigible; zeppelin | E
+Glider | E
+Torpedo | E
+Reinforced concrete | E
+Celluloid | E
+Synthetic dye | mauveine | E
+Can opener | tin opener | E
+Traffic light | traffic lights | E
+Christmas card | E
+Mechanical reaper | reaper | E
+Steel plow | steel plough | E
+Nitroglycerin | E
+Kaleidoscope | E
+Hypodermic syringe | E
+Contact lens | contact lenses | E
+Vacuum flask | Thermos; Dewar flask | E
+Jukebox | E
+Toilet paper | E
+Saxophone | E
+Accordion | E
+Electric fan | E
+Gyroscope | E
+Fuel cell | E
+Solar cell | E
+Rotary printing press | E
+Linotype | E
+Subway | underground railway; metro | E
+Telephone exchange | E
+Steam hammer | E
+Electric streetcar | tram | E
+Hearing aid | E
+Rubber band | elastic band | E
+Ophthalmoscope | E
+Sphygmomanometer | E
+Stapler | E
 Safety pin | L
 Lawn mower | L
 Escalator | L
@@ -799,12 +2148,34 @@ Vestibule | R
 Hair cells | hair cell | R
 Tragus | R
 Helix | R
+Earwax | cerumen | R
 Organ of Corti | E
 Utricle | E
 Saccule | E
 Basilar membrane | E
 Antihelix | anthelix | E
 Concha | E
+Labyrinth | E
+Vestibular nerve | E
+Spiral ganglion | E
+Tectorial membrane | E
+Reissner's membrane | E
+Cochlear duct | scala media | E
+Endolymph | E
+Perilymph | E
+Otoliths | otoconia | E
+Cupula | E
+Ampulla | E
+Mastoid process | mastoid | E
+Antitragus | E
+Intertragic notch | E
+Scapha | E
+Triangular fossa | E
+Ceruminous glands | E
+Helicotrema | E
+Modiolus | E
+Stapedius muscle | stapedius | E
+Ear hairs | E
 Tympanic cavity | L
 Scala tympani | L
 Scala vestibuli | L
@@ -829,17 +2200,98 @@ Srinivasa Ramanujan | Ramanujan | U
 John Nash | Nash | U
 Bernhard Riemann | Riemann | R
 David Hilbert | Hilbert | R
-Kurt Gödel | Gödel | R
+Kurt Gödel | Gödel; Goedel | R
 Henri Poincaré | Poincaré | R
 Hypatia | R
 Andrew Wiles | Wiles | R
 Georg Cantor | Cantor | R
+Thales | Thales of Miletus | R
+John Napier | Napier | R
+George Boole | Boole | R
+Bertrand Russell | Russell | R
+John von Neumann | von Neumann | R
+Benoit Mandelbrot | Mandelbrot | R
+Katherine Johnson | R
+Thomas Bayes | Bayes | R
+Charles Babbage | Babbage | R
 Évariste Galois | Galois | E
 Emmy Noether | Noether | E
 Paul Erdős | Erdős | E
 Al-Khwarizmi | Muhammad ibn Musa al-Khwarizmi | E
 Terence Tao | Terry Tao | E
 Pierre-Simon Laplace | Laplace | E
+Eratosthenes | E
+Diophantus | E
+Apollonius of Perga | Apollonius | E
+Zeno of Elea | Zeno | E
+Omar Khayyam | E
+Aryabhata | E
+Bhaskara II | Bhaskara | E
+Gerolamo Cardano | Cardano | E
+Niccolò Tartaglia | Tartaglia | E
+François Viète | Viète; Vieta | E
+Marin Mersenne | Mersenne | E
+Jacob Bernoulli | Bernoulli | E
+Johann Bernoulli | E
+Daniel Bernoulli | E
+Joseph-Louis Lagrange | Lagrange | E
+Adrien-Marie Legendre | Legendre | E
+Joseph Fourier | Fourier | E
+Carl Jacobi | Jacobi | E
+Peter Gustav Lejeune Dirichlet | Dirichlet | E
+Nikolai Lobachevsky | Lobachevsky | E
+János Bolyai | Bolyai | E
+William Rowan Hamilton | E
+Augustus De Morgan | De Morgan | E
+Arthur Cayley | Cayley | E
+James Joseph Sylvester | E
+Karl Weierstrass | Weierstrass | E
+Richard Dedekind | Dedekind | E
+Leopold Kronecker | Kronecker | E
+Sophus Lie | E
+Felix Klein | E
+Sofia Kovalevskaya | Kovalevskaya | E
+Gottlob Frege | Frege | E
+Giuseppe Peano | Peano | E
+Alfred North Whitehead | Whitehead | E
+G. H. Hardy | Hardy | E
+John Edensor Littlewood | Littlewood | E
+Hermann Weyl | Weyl | E
+Stefan Banach | Banach | E
+Andrey Kolmogorov | Kolmogorov | E
+Alonzo Church | E
+Claude Shannon | Shannon | E
+Norbert Wiener | E
+John Horton Conway | John Conway | E
+Maryam Mirzakhani | Mirzakhani | E
+Sophie Germain | Germain | E
+William Thurston | Thurston | E
+Hermann Minkowski | Minkowski | E
+Jean-Pierre Serre | E
+Michael Atiyah | Atiyah | E
+Liu Hui | E
+Zu Chongzhi | E
+Seki Takakazu | E
+Johannes Kepler | Kepler | E
+Andrey Markov | Markov | E
+Pafnuty Chebyshev | Chebyshev | E
+Ernst Zermelo | Zermelo | E
+Abraham de Moivre | de Moivre | E
+Brook Taylor | E
+Colin Maclaurin | Maclaurin | E
+John Wallis | E
+Jacques Hadamard | Hadamard | E
+Galileo Galilei | Galileo | E
+Eudoxus of Cnidus | Eudoxus | E
+Hipparchus | E
+Simon Stevin | E
+Bonaventura Cavalieri | Cavalieri | E
+Christian Goldbach | Goldbach | E
+Edward Witten | E
+John Venn | Venn | E
+Isaac Barrow | E
+Emil Artin | E
+Paul Cohen | E
 Grigori Perelman | Perelman | L
 Brahmagupta | L
 Augustin-Louis Cauchy | Cauchy | L
@@ -851,13 +2303,13 @@ Stomach | C
 Mouth | C
 Esophagus | oesophagus; gullet; food pipe | C
 Small intestine | C
-Large intestine | C
+Large intestine | bowel | C
 Liver | C
 Rectum | U
 Anus | U
 Pancreas | U
 Gallbladder | U
-Appendix | U
+Appendix | vermiform appendix | U
 Teeth | tooth | U
 Tongue | U
 Colon | U
@@ -872,6 +2324,35 @@ Cecum | caecum | E
 Villi | villus | E
 Pyloric sphincter | pylorus | E
 Sigmoid colon | E
+Uvula | E
+Ascending colon | E
+Transverse colon | E
+Descending colon | E
+Hepatic duct | E
+Cystic duct | E
+Pancreatic duct | E
+Gastric glands | E
+Fundus | E
+Cardia | E
+Rugae | E
+Lower esophageal sphincter | cardiac sphincter | E
+Ileocecal valve | E
+Haustra | E
+Microvilli | E
+Anal sphincter | E
+Anal canal | E
+Parotid gland | E
+Submandibular gland | E
+Sublingual gland | E
+Lacteals | E
+Mesentery | E
+Omentum | E
+Peritoneum | E
+Hard palate | palate | E
+Soft palate | E
+Lips | E
+Taste buds | E
+Gums | E
 Sphincter of Oddi | L
 Ampulla of Vater | L
 Peyer's patches | L
@@ -880,14 +2361,14 @@ Crypts of Lieberkühn | M
 
 ## sci-0028 | medium | Name a part of a living cell
 Nucleus | C
-Cell membrane | plasma membrane | C
-Mitochondria | mitochondrion | C
+Cell membrane | plasma membrane; phospholipid bilayer | C
+Mitochondria | mitochondrion; powerhouse of the cell | C
 Cytoplasm | C
 Cell wall | C
 Ribosome | ribosomes | C
 Chloroplast | chloroplasts | U
 Vacuole | U
-Golgi apparatus | Golgi body; Golgi | U
+Golgi apparatus | Golgi body; Golgi; Golgi complex | U
 Endoplasmic reticulum | ER | U
 Lysosome | U
 DNA | U
@@ -898,12 +2379,57 @@ Cytoskeleton | R
 Vesicle | R
 Nuclear membrane | nuclear envelope | R
 Flagellum | flagella | R
+RNA | R
+Gene | genes | R
 Peroxisome | E
 Cilia | cilium | E
 Centrosome | E
 Chromatin | E
 Microtubule | microtubules | E
 Plasmid | E
+Rough endoplasmic reticulum | rough ER | E
+Smooth endoplasmic reticulum | smooth ER | E
+Nuclear pore | E
+Nucleoplasm | E
+Cytosol | E
+mRNA | messenger RNA | E
+Capsule | E
+Glycocalyx | E
+Thylakoid | E
+Grana | granum | E
+Stroma | E
+Cristae | E
+Mitochondrial matrix | E
+Tonoplast | E
+Contractile vacuole | E
+Endosome | E
+Phagosome | E
+Proteasome | E
+Kinetochore | E
+Centromere | E
+Spindle fibers | spindle | E
+Intermediate filaments | E
+Pseudopod | pseudopodium | E
+Microvilli | E
+Basal body | E
+Desmosome | E
+Tight junction | E
+Gap junction | E
+Plasmodesmata | E
+Middle lamella | E
+Chromoplast | E
+Leucoplast | E
+Eyespot | stigma | E
+Nucleoid | E
+Lipid droplet | E
+Ion channel | E
+Pellicle | E
+Acrosome | E
+Melanosome | E
+Mitochondrial DNA | mtDNA | E
+Secretory vesicle | E
+Autophagosome | E
+Histones | histone | E
 Plastid | L
 Pilus | pili | L
 Microfilament | actin filament | L
@@ -931,12 +2457,45 @@ Noradrenaline | norepinephrine | R
 Prolactin | R
 Aldosterone | R
 hCG | human chorionic gonadotropin | R
+Endorphins | endorphin | R
+GLP-1 | glucagon-like peptide-1 | R
 Calcitonin | E
 Parathyroid hormone | PTH | E
 Erythropoietin | EPO | E
 Follicle-stimulating hormone | FSH | E
 Luteinizing hormone | LH; luteinising hormone | E
 Thyroid-stimulating hormone | TSH | E
+Triiodothyronine | T3 | E
+Estradiol | oestradiol | E
+DHEA | dehydroepiandrosterone | E
+ACTH | adrenocorticotropic hormone; corticotropin | E
+Corticotropin-releasing hormone | CRH | E
+Gonadotropin-releasing hormone | GnRH | E
+Thyrotropin-releasing hormone | TRH | E
+Growth hormone-releasing hormone | GHRH | E
+Somatostatin | E
+Adiponectin | E
+Atrial natriuretic peptide | ANP | E
+Renin | E
+Angiotensin | E
+IGF-1 | insulin-like growth factor 1 | E
+Amylin | E
+GIP | E
+Motilin | E
+Peptide YY | E
+Orexin | hypocretin | E
+Thymosin | E
+Calcitriol | E
+Prostaglandins | E
+Melanocyte-stimulating hormone | MSH | E
+Anti-Müllerian hormone | AMH | E
+Kisspeptin | E
+Hepcidin | E
+Thrombopoietin | E
+Human placental lactogen | E
+Dihydrotestosterone | DHT | E
+Corticosterone | E
+Resistin | E
 Secretin | L
 Gastrin | L
 Cholecystokinin | CCK | L
@@ -947,8 +2506,8 @@ Inhibin | M
 Surgeon | C
 Dentist | C
 Pediatrician | paediatrician | C
-Cardiologist | C
-Dermatologist | C
+Cardiologist | heart doctor | C
+Dermatologist | skin doctor | C
 Psychiatrist | C
 Neurologist | C
 Oncologist | U
@@ -957,7 +2516,7 @@ Ophthalmologist | eye doctor | U
 Radiologist | U
 Anesthesiologist | anaesthetist; anesthetist | U
 Orthopedic surgeon | orthopedist; orthopaedic surgeon | U
-Obstetrician | U
+Obstetrician | OB-GYN; obstetrician-gynecologist | U
 General practitioner | GP; family doctor | U
 Urologist | R
 Endocrinologist | R
@@ -966,12 +2525,45 @@ Podiatrist | R
 Pathologist | R
 ENT | otolaryngologist; ear nose and throat doctor | R
 Rheumatologist | R
+Orthodontist | R
+Plastic surgeon | cosmetic surgeon | R
+Neurosurgeon | brain surgeon | R
 Nephrologist | E
 Pulmonologist | E
 Hematologist | haematologist | E
 Immunologist | E
 Allergist | E
 Geriatrician | E
+Periodontist | E
+Endodontist | E
+Cardiothoracic surgeon | heart surgeon; cardiac surgeon | E
+Vascular surgeon | E
+Trauma surgeon | E
+Internist | internal medicine doctor | E
+Emergency physician | ER doctor; emergency doctor | E
+Infectious disease specialist | E
+Physiatrist | E
+Andrologist | E
+Forensic pathologist | E
+Venereologist | E
+Diabetologist | E
+Hospitalist | E
+Perinatologist | E
+Bariatric surgeon | E
+Colorectal surgeon | E
+Maxillofacial surgeon | oral and maxillofacial surgeon | E
+Oral surgeon | E
+Radiation oncologist | E
+Sports medicine physician | E
+Pain specialist | E
+Palliative care physician | E
+Fertility specialist | reproductive endocrinologist | E
+Sleep specialist | E
+Interventional cardiologist | E
+Electrophysiologist | E
+Hand surgeon | E
+Neuroradiologist | E
+Toxicologist | E
 Neonatologist | L
 Proctologist | L
 Intensivist | L
@@ -983,9 +2575,9 @@ Proton | C
 Neutron | C
 Electron | C
 Quark | C
-Photon | C
+Photon | light particle | C
 Neutrino | U
-Positron | U
+Positron | antielectron | U
 Higgs boson | Higgs; God particle | U
 Muon | U
 Gluon | U
@@ -993,16 +2585,44 @@ Antiproton | U
 Up quark | R
 Down quark | R
 Tau | tau lepton; tauon | R
-W boson | R
-Z boson | R
+W boson | W particle | R
+Z boson | Z particle | R
 Pion | pi meson | R
 Alpha particle | R
+Beta particle | R
 Top quark | E
 Bottom quark | beauty quark | E
 Charm quark | E
 Strange quark | E
 Kaon | K meson | E
 Antineutron | E
+Hadron | E
+Baryon | E
+Meson | E
+Lepton | E
+Boson | E
+Fermion | E
+Antimuon | E
+Antiquark | E
+Tau neutrino | E
+Muon neutrino | E
+Electron neutrino | E
+Antineutrino | E
+Sigma baryon | E
+Delta baryon | E
+Rho meson | E
+B meson | E
+D meson | E
+Upsilon meson | E
+Deuteron | E
+Triton | E
+Nucleon | E
+Pentaquark | E
+Tetraquark | E
+Helion | E
+Antitau | E
+Omega meson | E
+Phi meson | E
 Lambda baryon | L
 Omega baryon | omega minus | L
 Eta meson | L
@@ -1012,11 +2632,11 @@ Xi baryon | cascade particle | M
 ## sci-0032 | medium | Name a star other than the Sun
 Polaris | North Star; Pole Star | C
 Sirius | Dog Star | C
-Betelgeuse | C
+Betelgeuse | Alpha Orionis | C
 Alpha Centauri | C
 Proxima Centauri | C
 Vega | C
-Rigel | U
+Rigel | Beta Orionis | U
 Antares | U
 Aldebaran | U
 Arcturus | U
@@ -1030,12 +2650,97 @@ Pollux | R
 Castor | R
 Regulus | R
 Bellatrix | R
+Mizar | R
+TRAPPIST-1 | R
+VY Canis Majoris | R
 Fomalhaut | E
 Mira | E
 Algol | E
 Alnilam | E
 Barnard's Star | E
 Achernar | E
+Mintaka | E
+Alnitak | E
+Saiph | E
+Hadar | Beta Centauri | E
+Acrux | Alpha Crucis | E
+Mimosa | Beta Crucis | E
+Gacrux | E
+Shaula | E
+Adhara | E
+Wezen | E
+Elnath | E
+Mirfak | E
+Alpheratz | E
+Mirach | E
+Almach | E
+Hamal | E
+Diphda | E
+Menkar | E
+Algieba | E
+Denebola | E
+Alioth | E
+Dubhe | E
+Merak | E
+Alcor | E
+Alkaid | E
+Phecda | E
+Megrez | E
+Kochab | E
+Thuban | E
+Eltanin | E
+Rasalhague | E
+Alphecca | E
+Alphard | E
+Albireo | E
+Sadr | E
+Enif | E
+Markab | E
+Scheat | E
+Schedar | E
+Caph | E
+Zubenelgenubi | E
+Zubeneschamali | E
+Vindemiatrix | E
+Nunki | E
+Kaus Australis | E
+Avior | E
+Miaplacidus | E
+Suhail | E
+Naos | E
+Alhena | E
+Atria | E
+Peacock | E
+Alnair | E
+Ankaa | E
+Alcyone | E
+Maia | E
+Electra | E
+Merope | E
+Taygeta | E
+Pleione | E
+Epsilon Eridani | E
+61 Cygni | E
+Ross 128 | E
+Gliese 581 | E
+Tabby's Star | KIC 8462852; Boyajian's Star | E
+Sirius B | E
+Lalande 21185 | E
+Stephenson 2-18 | E
+R136a1 | E
+Pistol Star | E
+Luyten's Star | E
+Alpha Centauri B | E
+Alpha Centauri A | Rigil Kentaurus | E
+Gamma Cassiopeiae | E
+Zeta Ophiuchi | E
+Eta Aquilae | E
+Delta Cephei | E
+Polaris B | E
+51 Pegasi | E
+HD 209458 | E
+Kepler-452 | E
+Gliese 667 | E
 Eta Carinae | L
 UY Scuti | L
 Tau Ceti | L
@@ -1043,7 +2748,7 @@ Wolf 359 | M
 Kapteyn's Star | M
 
 ## sci-0033 | hard | Name a famous comet or asteroid
-Halley's Comet | Halley; Comet Halley | C
+Halley's Comet | Halley; Comet Halley; 1P/Halley | C
 Ceres | C
 Hale-Bopp | Comet Hale-Bopp | C
 Vesta | C
@@ -1060,12 +2765,63 @@ Swift-Tuttle | Comet Swift-Tuttle | R
 Hygiea | R
 67P/Churyumov-Gerasimenko | Churyumov-Gerasimenko; 67P | R
 Dimorphos | R
+Comet ISON | ISON | R
+2I/Borisov | Borisov | R
 Hyakutake | Comet Hyakutake | E
 Encke | Comet Encke; Encke's Comet | E
 Tempel 1 | E
 Psyche | E
 Ida | E
 Didymos | E
+Comet Lovejoy | Lovejoy | E
+Comet McNaught | McNaught | E
+Comet Tsuchinshan-ATLAS | Tsuchinshan-ATLAS | E
+Comet West | E
+Comet Ikeya-Seki | Ikeya-Seki | E
+Donati's Comet | Comet Donati | E
+Great Comet of 1811 | E
+Tempel-Tuttle | Comet Tempel-Tuttle | E
+Wild 2 | Comet Wild 2 | E
+Comet Borrelly | Borrelly | E
+Hartley 2 | Comet Hartley 2 | E
+Comet Holmes | E
+Giacobini-Zinner | E
+Schwassmann-Wachmann 1 | E
+Chiron | E
+Bernardinelli-Bernstein | E
+3I/ATLAS | E
+Juno | E
+Astraea | E
+Hebe | E
+Iris | E
+Interamnia | E
+Kleopatra | E
+Sylvia | E
+Lutetia | E
+Šteins | E
+Braille | E
+Dinkinesh | E
+Donaldjohanson | E
+Arrokoth | Ultima Thule | E
+2024 YR4 | E
+1950 DA | E
+Duende | 2012 DA14 | E
+Phaethon | E
+Icarus | E
+Geographos | E
+Florence | E
+Cruithne | E
+Kamoʻoalewa | Kamooalewa | E
+Patroclus | E
+Eurybates | E
+Chariklo | E
+Hektor | E
+Lexell's Comet | E
+Comet Wirtanen | Wirtanen | E
+Pons-Brooks | Comet Pons-Brooks | E
+Great Comet of 1882 | E
+Comet Arend-Roland | E
+Comet Machholz | E
 Kohoutek | Comet Kohoutek | L
 Gaspra | L
 Toutatis | L
@@ -1081,10 +2837,10 @@ Ears | ear | C
 Chin | C
 Cheeks | cheek | C
 Forehead | C
-Eyebrows | eyebrow | U
+Eyebrows | eyebrow; brows | U
 Eyelashes | eyelash; lashes | U
 Teeth | tooth | U
-Jaw | U
+Jaw | jawbone; mandible | U
 Eyelids | eyelid | U
 Nostrils | nostril | U
 Tongue | U
@@ -1099,6 +2855,24 @@ Septum | nasal septum | E
 Cupid's bow | E
 Earlobe | earlobes | E
 Jowls | jowl | E
+Dimples | dimple | E
+Eye sockets | eye socket | E
+Brow ridge | E
+Sclera | whites of the eyes | E
+Jawline | E
+Vermilion border | E
+Ala of the nose | nasal ala | E
+Canthus | E
+Nasion | E
+Lacrimal caruncle | E
+Tear ducts | tear duct | E
+Beard | E
+Moustache | mustache | E
+Hairline | E
+Upper lip | E
+Lower lip | E
+Sideburns | E
+Palate | roof of the mouth | E
 Glabella | L
 Columella | L
 Tragus | L
@@ -1106,7 +2880,7 @@ Nasolabial folds | smile lines; laugh lines | M
 Mentolabial sulcus | M
 
 ## sci-0035 | easy | Name a body part that humans have two of
-Eyes | eye | C
+Eyes | eye; eyeballs | C
 Ears | ear | C
 Hands | hand | C
 Feet | foot | C
@@ -1130,12 +2904,55 @@ Collarbones | collarbone; clavicles | R
 Kneecaps | kneecap; patellae | R
 Thighs | thigh | R
 Heels | heel | R
+Earlobes | earlobe | R
+Big toes | big toe | R
+Little fingers | pinky; pinkies; little finger | R
+Calves | calf | R
+Shins | shin | R
+Forearms | forearm | R
+Buttocks | butt cheeks; glutes | R
+Breasts | breast | R
+Nipples | nipple | R
+Palms | palm | R
+Soles | sole | R
+Lips | lip | R
+Vocal cords | vocal folds | R
 Adrenal glands | adrenal gland | E
 Tonsils | tonsil | E
 Fallopian tubes | fallopian tube | E
 Ureters | ureter | E
 Shoulder blades | shoulder blade; scapulae | E
 Armpits | armpit | E
+Pupils | pupil | E
+Irises | iris | E
+Index fingers | index finger | E
+Middle fingers | middle finger | E
+Ring fingers | ring finger | E
+Biceps | E
+Ear canals | ear canal | E
+Femurs | femur; thigh bones | E
+Humeri | humerus | E
+Tibias | tibia; tibiae | E
+Fibulas | fibula; fibulae | E
+Radii | radius | E
+Ulnas | ulna; ulnae | E
+Hip bones | hip bone | E
+Vas deferens | E
+Achilles tendons | Achilles tendon | E
+Cochleas | cochlea; cochleae | E
+Optic nerves | optic nerve | E
+Retinas | retina; retinae | E
+Corneas | cornea | E
+Submandibular glands | E
+Hippocampi | hippocampus | E
+Amygdalae | amygdala | E
+Bronchi | main bronchi | E
+Carotid arteries | carotid artery | E
+Eardrums | eardrum | E
+Cheekbones | cheekbone | E
+Triceps | E
+Quadriceps | quads | E
+Hamstrings | E
 Cerebral hemispheres | brain hemispheres | L
 Temples | temple | L
 Parotid glands | parotid gland | L
@@ -1143,16 +2960,16 @@ Eustachian tubes | eustachian tube | M
 Seminal vesicles | M
 
 ## sci-0036 | easy | Name a unit of time
-Second | C
-Minute | C
-Hour | C
+Second | sec; s | C
+Minute | min | C
+Hour | hr; h | C
 Day | C
 Week | C
 Month | C
-Year | C
+Year | annum; yr | C
 Decade | U
-Century | U
-Millennium | U
+Century | centuries | U
+Millennium | millennia | U
 Millisecond | U
 Fortnight | U
 Microsecond | U
@@ -1163,11 +2980,48 @@ Eon | aeon | R
 Era | R
 Epoch | R
 Leap year | R
+Season | R
+Quarter | R
 Attosecond | E
 Jiffy | E
 Sidereal day | E
 Olympiad | E
 Lustrum | E
+Moment | E
+Biennium | E
+Triennium | E
+Quadrennium | E
+Age | E
+Period | E
+Chron | E
+Saros | saros cycle | E
+Metonic cycle | E
+Lunar month | synodic month | E
+Sidereal year | E
+Tropical year | solar year | E
+Galactic year | cosmic year | E
+Kalpa | E
+Yuga | E
+Svedberg | E
+Watch | E
+Semester | E
+Megaannum | Ma; million years | E
+Gigaannum | Ga; billion years | E
+Kiloannum | ka | E
+Indiction | E
+Leap second | E
+Kilosecond | E
+Megasecond | E
+Decisecond | E
+Centisecond | E
+Rontosecond | E
+Quectosecond | E
+Sol | Martian day | E
+Lunar day | E
+Half-hour | half an hour | E
+Quarter-hour | quarter of an hour | E
+Trimester | E
+Sidereal month | E
 Planck time | L
 Shake | L
 Zeptosecond | L
@@ -1175,18 +3029,18 @@ Yoctosecond | M
 Quinquennium | M
 
 ## sci-0037 | medium | Name an acid (chemistry or biology)
-Hydrochloric acid | hydrochloric; HCl | C
-Sulfuric acid | sulphuric acid; sulfuric | C
+Hydrochloric acid | hydrochloric; HCl; muriatic acid | C
+Sulfuric acid | sulphuric acid; sulfuric; H2SO4 | C
 Citric acid | citric | C
-Acetic acid | ethanoic acid | C
+Acetic acid | ethanoic acid; vinegar | C
 Lactic acid | lactic | C
-Nitric acid | nitric | C
-Carbonic acid | U
-Phosphoric acid | U
-Formic acid | U
-Ascorbic acid | U
-Folic acid | U
-Hydrofluoric acid | U
+Nitric acid | nitric; HNO3 | C
+Carbonic acid | H2CO3 | U
+Phosphoric acid | orthophosphoric acid | U
+Formic acid | methanoic acid | U
+Ascorbic acid | vitamin C | U
+Folic acid | folate | U
+Hydrofluoric acid | HF | U
 DNA | deoxyribonucleic acid | U
 Malic acid | R
 Tartaric acid | R
@@ -1195,12 +3049,90 @@ Boric acid | R
 Salicylic acid | R
 Oxalic acid | R
 Benzoic acid | R
+Amino acid | amino acids | R
+Fatty acid | fatty acids | R
+Gastric acid | stomach acid | R
 Acetylsalicylic acid | aspirin | E
-Butyric acid | E
-Hydrocyanic acid | prussic acid | E
+Butyric acid | butanoic acid | E
+Hydrocyanic acid | prussic acid; hydrogen cyanide | E
 Perchloric acid | E
 Hyaluronic acid | E
 Glycolic acid | E
+RNA | ribonucleic acid | E
+Glutamic acid | glutamate | E
+Aspartic acid | aspartate | E
+Hydrobromic acid | E
+Hydroiodic acid | E
+Chromic acid | E
+Sulfurous acid | sulphurous acid | E
+Nitrous acid | E
+Hypochlorous acid | E
+Chloric acid | E
+Trifluoroacetic acid | TFA | E
+Trichloroacetic acid | E
+Stearic acid | E
+Palmitic acid | E
+Linoleic acid | E
+Arachidonic acid | E
+Propionic acid | propanoic acid | E
+Pyruvic acid | E
+Succinic acid | E
+Fumaric acid | E
+Gluconic acid | E
+Gallic acid | E
+Tannic acid | E
+Retinoic acid | E
+GABA | gamma-aminobutyric acid | E
+Cholic acid | bile acid | E
+Abscisic acid | E
+Phenol | carbolic acid | E
+Aqua regia | E
+Triflic acid | trifluoromethanesulfonic acid | E
+Carborane acid | E
+Magic acid | E
+Fluorosulfuric acid | E
+Lysergic acid | E
+Valproic acid | E
+Mefenamic acid | E
+Tranexamic acid | E
+Nicotinic acid | niacin | E
+Pantothenic acid | E
+Phytic acid | E
+Lauric acid | E
+Caprylic acid | E
+Sorbic acid | E
+Adipic acid | E
+Terephthalic acid | E
+Acrylic acid | E
+EDTA | ethylenediaminetetraacetic acid | E
+Kojic acid | E
+Azelaic acid | E
+Mandelic acid | E
+Humic acid | E
+Silicic acid | E
+Selenic acid | E
+Arsenic acid | E
+Peracetic acid | E
+Sialic acid | E
+Barbituric acid | E
+Alpha-linolenic acid | E
+Nucleic acid | E
+Omega-3 fatty acid | omega-3 | E
+Domoic acid | E
+Ellagic acid | E
+Ursolic acid | E
+Glyoxylic acid | E
+Oxaloacetic acid | E
+Glucuronic acid | E
+Erucic acid | E
+Capric acid | decanoic acid | E
+Myristic acid | E
+Cinnamic acid | E
+Ferulic acid | E
+Ibotenic acid | E
+Indole-3-acetic acid | indoleacetic acid | E
+Gibberellic acid | E
+Shikimic acid | E
 Fluoroantimonic acid | L
 Picric acid | L
 Oleic acid | L
@@ -1208,32 +3140,95 @@ Caproic acid | hexanoic acid | M
 Valeric acid | pentanoic acid | M
 
 ## sci-0038 | easy | Name a famous female scientist
-Marie Curie | Curie | C
-Rosalind Franklin | C
+Marie Curie | Curie; Maria Skłodowska-Curie | C
+Rosalind Franklin | Franklin | C
 Ada Lovelace | Lovelace | C
 Jane Goodall | Goodall | C
 Katherine Johnson | C
 Rachel Carson | Carson | C
 Lise Meitner | Meitner | U
 Dorothy Hodgkin | Dorothy Crowfoot Hodgkin | U
-Grace Hopper | Grace Murray Hopper | U
+Grace Hopper | Grace Murray Hopper; Hopper | U
 Mae Jemison | U
 Jennifer Doudna | Doudna | U
-Vera Rubin | U
+Vera Rubin | Rubin | U
 Dian Fossey | Fossey | U
 Barbara McClintock | McClintock | R
 Chien-Shiung Wu | Madame Wu | R
 Emmy Noether | Noether | R
-Hypatia | R
+Hypatia | Hypatia of Alexandria | R
 Irène Joliot-Curie | Joliot-Curie | R
 Mary Anning | Anning | R
 Jocelyn Bell Burnell | Jocelyn Bell | R
+Hedy Lamarr | Lamarr | R
+Florence Nightingale | Nightingale | R
+Katalin Karikó | Kariko | R
+Sally Ride | R
+Margaret Hamilton | R
 Henrietta Swan Leavitt | Henrietta Leavitt; Leavitt | E
 Caroline Herschel | E
 Emmanuelle Charpentier | Charpentier | E
 Tu Youyou | E
 Gertrude Elion | E
 Rita Levi-Montalcini | Levi-Montalcini | E
+Sophie Germain | E
+Elizabeth Blackwell | E
+Hertha Ayrton | E
+Kathleen Lonsdale | E
+Rosalyn Yalow | E
+Françoise Barré-Sinoussi | E
+Elizabeth Blackburn | E
+Carol Greider | E
+Ada Yonath | E
+May-Britt Moser | E
+Linda Buck | E
+Christiane Nüsslein-Volhard | E
+Frances Arnold | E
+Andrea Ghez | E
+Donna Strickland | E
+Anne L'Huillier | E
+Maryam Mirzakhani | E
+Shirley Ann Jackson | E
+Sarah Gilbert | E
+Birutė Galdikas | Galdikas | E
+Sylvia Earle | E
+Temple Grandin | E
+Marie Tharp | E
+Dorothy Vaughan | E
+Mary Jackson | E
+Émilie du Châtelet | du Châtelet | E
+Maria Mitchell | E
+Williamina Fleming | E
+Margaret Burbidge | E
+Nancy Grace Roman | Nancy Roman | E
+Carolyn Porco | E
+Katie Bouman | E
+Jill Tarter | E
+Sara Seager | E
+Nettie Stevens | E
+Alice Ball | E
+Lynn Margulis | E
+Gerty Cori | E
+Virginia Apgar | E
+Fei-Fei Li | E
+Mildred Dresselhaus | E
+Stephanie Kwolek | E
+Patricia Bath | E
+Esther Lederberg | E
+Mary Leakey | E
+Sophia Brahe | E
+Maria Sibylla Merian | E
+Elizabeth Garrett Anderson | E
+Marie Maynard Daly | E
+Ruth Benerito | E
+Flossie Wong-Staal | E
+Tikvah Alper | E
+Annie Easley | E
+Gladys West | E
+Joan Clarke | E
+Elsie Widdowson | E
+Rosalind Picard | E
+Jane Cooke Wright | E
 Cecilia Payne-Gaposchkin | Cecilia Payne | L
 Maria Goeppert Mayer | L
 Annie Jump Cannon | L
@@ -1249,24 +3244,87 @@ Carl Sagan | Sagan | C
 Stephen Hawking | Hawking | C
 Tycho Brahe | Tycho; Brahe | U
 Edmond Halley | Halley; Edmund Halley | U
-William Herschel | U
-Neil deGrasse Tyson | deGrasse Tyson | U
+William Herschel | Herschel | U
+Neil deGrasse Tyson | deGrasse Tyson; Tyson | U
 Ptolemy | Claudius Ptolemy | U
 Patrick Moore | Sir Patrick Moore | U
 Isaac Newton | Newton | U
-Vera Rubin | R
+Vera Rubin | Rubin | R
 Clyde Tombaugh | Tombaugh | R
 Christiaan Huygens | Huygens | R
 Giovanni Cassini | Cassini; Giovanni Domenico Cassini | R
 Charles Messier | Messier | R
-Jocelyn Bell Burnell | R
+Jocelyn Bell Burnell | Jocelyn Bell | R
 Caroline Herschel | R
+Subrahmanyan Chandrasekhar | Chandrasekhar | R
+Georges Lemaître | Lemaître | R
+Brian Cox | R
+Mike Brown | R
 Hipparchus | E
 Aristarchus of Samos | Aristarchus | E
 Arthur Eddington | Eddington | E
 Henrietta Leavitt | E
 Urbain Le Verrier | Le Verrier | E
 Fred Hoyle | Hoyle | E
+Eratosthenes | E
+Pierre-Simon Laplace | Laplace | E
+John Couch Adams | E
+Giuseppe Piazzi | Piazzi | E
+Heinrich Olbers | Olbers | E
+Friedrich Bessel | Bessel | E
+Ole Rømer | Ole Roemer; Rømer | E
+Williamina Fleming | E
+Cecilia Payne-Gaposchkin | Cecilia Payne | E
+Ejnar Hertzsprung | Hertzsprung | E
+Henry Norris Russell | E
+Karl Schwarzschild | Schwarzschild | E
+Fritz Zwicky | Zwicky | E
+Walter Baade | Baade | E
+Milton Humason | E
+Vesto Slipher | Slipher | E
+Gerard Kuiper | Kuiper | E
+Jan Oort | Oort | E
+Bernard Lovell | E
+Martin Ryle | E
+Antony Hewish | Hewish | E
+Frank Drake | Drake | E
+Jill Tarter | E
+Kip Thorne | E
+Martin Rees | E
+Brian Schmidt | E
+Saul Perlmutter | Perlmutter | E
+Adam Riess | Riess | E
+Andrea Ghez | E
+Reinhard Genzel | E
+Michel Mayor | E
+Didier Queloz | E
+Eugene Shoemaker | Gene Shoemaker | E
+Carolyn Shoemaker | E
+David Levy | E
+Maggie Aderin-Pocock | E
+Nancy Grace Roman | E
+Al-Battani | E
+Abd al-Rahman al-Sufi | al-Sufi | E
+Aryabhata | E
+Giordano Bruno | E
+Johann Bode | Bode | E
+William Huggins | E
+Norman Lockyer | E
+George Ellery Hale | E
+Arno Penzias | Penzias | E
+Robert Woodrow Wilson | E
+Alan Guth | E
+Eudoxus | E
+Anaxagoras | E
+Simon Marius | E
+Johannes Hevelius | Hevelius | E
+John Flamsteed | Flamsteed | E
+Nevil Maskelyne | E
+Edward Pickering | E
+Heber Curtis | E
+Jayant Narlikar | E
+Margaret Burbidge | E
+Geoffrey Burbidge | E
 Ulugh Beg | L
 Percival Lowell | Lowell | L
 Harlow Shapley | Shapley | L
@@ -1277,27 +3335,63 @@ Johann Galle | Galle | M
 Cumulus | C
 Cirrus | C
 Stratus | C
-Cumulonimbus | C
-Nimbus | C
+Cumulonimbus | thunderhead | C
+Nimbus | rain cloud | C
 Nimbostratus | U
 Stratocumulus | U
 Altocumulus | U
 Altostratus | U
 Cirrostratus | U
-Cirrocumulus | U
+Cirrocumulus | mackerel sky | U
 Mammatus | R
 Lenticular cloud | lenticular; lenticularis | R
-Contrail | vapour trail; vapor trail | R
+Contrail | vapour trail; vapor trail; homogenitus | R
 Fog | R
 Noctilucent cloud | noctilucent | R
 Shelf cloud | R
-Funnel cloud | R
+Funnel cloud | tuba | R
+Anvil cloud | incus | R
+Virga | R
+Mist | R
 Nacreous cloud | polar stratospheric cloud; mother of pearl cloud | E
 Pileus | cap cloud | E
-Wall cloud | E
+Wall cloud | murus | E
 Kelvin-Helmholtz cloud | fluctus; Kelvin-Helmholtz | E
 Castellanus | E
 Roll cloud | volutus | E
+Cirrus uncinus | mares' tails | E
+Cirrus spissatus | E
+Cumulus humilis | fair-weather cumulus | E
+Cumulus mediocris | E
+Cumulus congestus | towering cumulus | E
+Cumulonimbus calvus | E
+Cumulonimbus capillatus | E
+Arcus | arcus cloud | E
+Fractus | scud | E
+Undulatus | E
+Cauda | tail cloud | E
+Flumen | beaver tail | E
+Floccus | E
+Fibratus | E
+Pyrocumulonimbus | E
+Banner cloud | E
+Orographic cloud | E
+Cloud street | E
+Overshooting top | E
+Radiatus | E
+Pannus | E
+Praecipitatio | E
+Opacus | E
+Translucidus | E
+Lacunosus | E
+Duplicatus | E
+Intortus | E
+Vertebratus | E
+Stratiformis | E
+Nebulosus | E
+Cataractagenitus | E
+Silvagenitus | E
+Ship tracks | E
 Asperitas | L
 Pyrocumulus | flammagenitus | L
 Morning Glory cloud | Morning Glory | L
