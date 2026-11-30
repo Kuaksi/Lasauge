@@ -1,9 +1,9 @@
 ## geo-0001 | easy | Name a country in Europe
 France | C
-Germany | C
-Italy | C
-Spain | C
-United Kingdom | UK; Britain; Great Britain; England | C
+Germany | Deutschland | C
+Italy | Italia | C
+Spain | España | C
+United Kingdom | UK; Britain; Great Britain; England; Scotland; Wales; Northern Ireland | C
 Portugal | U
 Netherlands | Holland | U
 Greece | U
@@ -11,16 +11,41 @@ Sweden | U
 Norway | U
 Poland | U
 Switzerland | U
-Ireland | U
+Ireland | Republic of Ireland; Éire | U
 Belgium | R
 Austria | R
 Denmark | R
 Finland | R
 Ukraine | R
+Russia | Russian Federation | R
+Turkey | Türkiye | R
+Iceland | R
 Czech Republic | Czechia | E
 Hungary | E
 Croatia | E
 Romania | E
+Albania | E
+Andorra | E
+Armenia | E
+Azerbaijan | E
+Belarus | E
+Bosnia and Herzegovina | Bosnia; Bosnia-Herzegovina | E
+Bulgaria | E
+Cyprus | E
+Estonia | E
+Georgia | E
+Kazakhstan | E
+Kosovo | E
+Latvia | E
+Lithuania | E
+Luxembourg | E
+Malta | E
+Moldova | E
+Monaco | E
+North Macedonia | Macedonia | E
+Serbia | E
+Slovakia | E
+Vatican City | Vatican; Holy See | E
 Slovenia | L
 Montenegro | L
 San Marino | M
@@ -53,6 +78,29 @@ Namibia | E
 Botswana | E
 Mozambique | E
 Zambia | E
+Benin | E
+Burundi | E
+Cape Verde | Cabo Verde | E
+Central African Republic | CAR | E
+Chad | E
+Comoros | E
+Democratic Republic of the Congo | DR Congo; DRC; Congo-Kinshasa; Zaire | E
+Republic of the Congo | Congo; Congo-Brazzaville | E
+Equatorial Guinea | E
+Gabon | E
+Gambia | E
+Guinea | E
+Guinea-Bissau | E
+Lesotho | E
+Liberia | E
+Malawi | E
+Mauritania | E
+Mauritius | E
+Niger | E
+Seychelles | E
+Sierra Leone | E
+South Sudan | E
+Togo | E
 Burkina Faso | L
 Eritrea | L
 Eswatini | Swaziland | L
@@ -64,7 +112,7 @@ China | C
 Japan | C
 India | C
 South Korea | Korea | C
-Thailand | C
+Thailand | Siam | C
 Vietnam | C
 Indonesia | U
 Philippines | U
@@ -76,14 +124,35 @@ Mongolia | U
 Afghanistan | R
 Nepal | R
 Bangladesh | R
-Sri Lanka | R
+Sri Lanka | Ceylon | R
 Cambodia | R
 Taiwan | R
+Russia | Russian Federation | R
+Iran | Persia | R
+Iraq | R
+Israel | R
+Saudi Arabia | R
+Turkey | Türkiye | R
+United Arab Emirates | UAE; Emirates | R
 Laos | E
 Myanmar | Burma | E
 Kazakhstan | E
 Uzbekistan | E
 Bhutan | E
+Armenia | E
+Azerbaijan | E
+Bahrain | E
+Cyprus | E
+Georgia | E
+Jordan | E
+Kuwait | E
+Lebanon | E
+Maldives | E
+Oman | E
+Palestine | State of Palestine | E
+Qatar | E
+Syria | E
+Yemen | E
 Kyrgyzstan | L
 Brunei | L
 Tajikistan | L
@@ -115,6 +184,12 @@ Dominican Republic | E
 El Salvador | E
 Nicaragua | E
 Bahamas | E
+Barbados | E
+Dominica | E
+Grenada | E
+Saint Lucia | St Lucia | E
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | E
+Trinidad and Tobago | Trinidad | E
 Guyana | L
 Suriname | L
 Belize | L
@@ -128,7 +203,7 @@ Florida | C
 New York | C
 Alaska | C
 Hawaii | C
-Washington | C
+Washington | Washington State | C
 Arizona | U
 Nevada | U
 Colorado | U
@@ -148,6 +223,25 @@ Kentucky | E
 Oklahoma | E
 Missouri | E
 Wisconsin | E
+Alabama | E
+Arkansas | E
+Connecticut | E
+Indiana | E
+Iowa | E
+Kansas | E
+Maine | E
+Maryland | E
+Mississippi | E
+Montana | E
+New Hampshire | E
+New Jersey | E
+New Mexico | E
+North Carolina | E
+Rhode Island | E
+South Carolina | E
+South Dakota | E
+Vermont | E
+West Virginia | E
 Idaho | L
 Nebraska | L
 Wyoming | L
@@ -157,28 +251,52 @@ Delaware | M
 ## geo-0006 | easy | Name a capital city in Europe
 Paris | C
 London | C
-Rome | C
+Rome | Roma | C
 Berlin | C
 Madrid | C
 Amsterdam | C
 Athens | U
-Lisbon | U
-Vienna | U
+Lisbon | Lisboa | U
+Vienna | Wien | U
 Dublin | U
-Brussels | U
-Moscow | U
-Prague | U
+Brussels | Bruxelles; Brussel | U
+Moscow | Moskva | U
+Prague | Praha | U
 Stockholm | R
 Oslo | R
-Copenhagen | R
-Warsaw | R
+Copenhagen | København | R
+Warsaw | Warszawa | R
 Budapest | R
 Helsinki | R
 Bern | Berne | E
-Bucharest | E
+Bucharest | București | E
 Kyiv | Kiev | E
 Reykjavík | E
-Belgrade | E
+Belgrade | Beograd | E
+Tirana | E
+Andorra la Vella | E
+Yerevan | E
+Baku | E
+Minsk | E
+Sarajevo | E
+Sofia | E
+Zagreb | E
+Nicosia | E
+Tbilisi | E
+Pristina | Prishtina | E
+Riga | E
+Luxembourg | Luxembourg City | E
+Valletta | E
+Monaco | E
+Podgorica | E
+Skopje | E
+San Marino | E
+Bratislava | E
+Ankara | E
+Vatican City | Vatican | E
+Edinburgh | E
+Cardiff | E
+Belfast | E
 Ljubljana | L
 Tallinn | L
 Vilnius | L
@@ -187,25 +305,112 @@ Vaduz | M
 
 ## geo-0007 | medium | Name a river in Europe
 Thames | River Thames | C
-Danube | C
-Rhine | C
+Danube | Donau; Duna | C
+Rhine | Rhein; Rhin; Rijn | C
 Seine | C
 Volga | C
 Loire | U
-Tiber | U
+Tiber | Tevere | U
 Rhône | U
-Elbe | U
+Elbe | Labe | U
 Po | R
 Shannon | R
 Severn | R
 Tagus | Tajo; Tejo | R
 Dnieper | Dnipro | R
+Don | R
 Ebro | E
 Oder | Odra | E
 Vistula | Wisła | E
 Douro | Duero | E
 Garonne | E
 Arno | E
+Dniester | Dnister | E
+Northern Dvina | E
+Daugava | Western Dvina | E
+Neva | E
+Kama | E
+Oka | E
+Neman | Nemunas; Memel | E
+Pechora | E
+Inn | E
+Main | E
+Neckar | E
+Ruhr | E
+Weser | E
+Ems | E
+Saale | E
+Spree | E
+Havel | E
+Mur | E
+Drava | Drau | E
+Sava | E
+Tisza | Tisa | E
+Morava | E
+Vltava | Moldau | E
+Maritsa | Evros | E
+Struma | E
+Vardar | Axios | E
+Iskar | E
+Olt | E
+Siret | E
+Mureș | E
+Somme | E
+Marne | E
+Oise | E
+Dordogne | E
+Lot | E
+Tarn | E
+Saône | E
+Isère | E
+Durance | E
+Charente | E
+Vienne | E
+Allier | E
+Scheldt | Schelde; Escaut | E
+Trent | E
+Tyne | E
+Mersey | E
+Tay | E
+Clyde | E
+Tweed | E
+Dee | E
+Spey | E
+Wye | E
+Avon | E
+Ouse | E
+Cam | E
+Exe | E
+Liffey | E
+Lee | E
+Boyne | E
+Guadiana | E
+Júcar | E
+Segura | E
+Miño | Minho | E
+Mondego | E
+Adige | E
+Piave | E
+Brenta | E
+Volturno | E
+Reno | E
+Glomma | E
+Göta älv | E
+Torne | Tornio | E
+Kemijoki | E
+Vuoksi | E
+Narva | E
+Western Bug | Bug | E
+Southern Bug | E
+Warta | E
+Pripyat | Prypiat | E
+Desna | E
+Seversky Donets | Donets | E
+Kuban | E
+Terek | E
+Aare | Aar | E
+Ticino | E
+Sambre | E
 Prut | L
 Meuse | Maas | L
 Ural | Ural River | L
@@ -235,6 +440,57 @@ Bering Sea | E
 Tasman Sea | E
 Coral Sea | E
 Ionian Sea | Ionian | E
+Beaufort Sea | E
+Labrador Sea | E
+Greenland Sea | E
+Norwegian Sea | E
+Barents Sea | E
+Kara Sea | E
+Laptev Sea | E
+East Siberian Sea | E
+Chukchi Sea | E
+White Sea | E
+Irish Sea | E
+Celtic Sea | E
+Ligurian Sea | E
+Tyrrhenian Sea | E
+Sea of Marmara | Marmara | E
+Alboran Sea | E
+Balearic Sea | E
+Sea of Crete | E
+Levantine Sea | E
+Java Sea | E
+Banda Sea | E
+Celebes Sea | Sulawesi Sea | E
+Sulu Sea | E
+Timor Sea | E
+Arafura Sea | E
+Philippine Sea | E
+East China Sea | E
+Bismarck Sea | E
+Solomon Sea | E
+Andaman Sea | E
+Laccadive Sea | E
+Ross Sea | E
+Amundsen Sea | E
+Bellingshausen Sea | E
+Scotia Sea | E
+Aral Sea | E
+Sea of Galilee | E
+Salton Sea | E
+Wadden Sea | E
+Seto Inland Sea | E
+Molucca Sea | E
+Flores Sea | E
+Lincoln Sea | E
+Sea of the Hebrides | E
+Thracian Sea | E
+Bohol Sea | Mindanao Sea | E
+Sibuyan Sea | E
+Savu Sea | E
+Ceram Sea | E
+Halmahera Sea | E
+Cosmonauts Sea | E
 Sargasso Sea | L
 Yellow Sea | L
 Sea of Okhotsk | Okhotsk | L
@@ -245,9 +501,9 @@ Sea of Azov | Azov | M
 Sahara | Sahara Desert | C
 Gobi | Gobi Desert | C
 Mojave | Mojave Desert | C
-Antarctic Desert | Antarctica | U
 Atacama | Atacama Desert | C
 Kalahari | Kalahari Desert | C
+Antarctic Desert | Antarctica | U
 Arabian Desert | U
 Sonoran Desert | Sonoran | U
 Namib | Namib Desert | U
@@ -260,6 +516,53 @@ Taklamakan | Taklamakan Desert; Taklimakan | E
 Simpson Desert | E
 Rub' al Khali | Empty Quarter | E
 Negev | Negev Desert | E
+Great Sandy Desert | E
+Gibson Desert | E
+Tanami Desert | Tanami | E
+Strzelecki Desert | E
+Sturt Stony Desert | E
+Little Sandy Desert | E
+Patagonian Desert | Patagonia | E
+Monte Desert | E
+Sechura Desert | E
+La Guajira Desert | E
+Kyzylkum | Kyzylkum Desert | E
+Dasht-e Lut | Lut Desert | E
+Cholistan Desert | E
+Ordos Desert | E
+Badain Jaran Desert | E
+Tengger Desert | E
+Kubuqi Desert | E
+Gurbantünggüt Desert | E
+Black Rock Desert | E
+Colorado Desert | E
+Yuma Desert | E
+Red Desert | E
+Great Salt Lake Desert | E
+Owyhee Desert | E
+Alvord Desert | E
+Libyan Desert | Western Desert | E
+Nubian Desert | E
+Ténéré | E
+Chalbi Desert | E
+Karoo | E
+Registan Desert | E
+Judaean Desert | Judean Desert | E
+Sinai Desert | E
+Wahiba Sands | Sharqiya Sands | E
+Nefud | An Nafud | E
+Ad-Dahna | Dahna | E
+Mu Us Desert | E
+Kumtag Desert | E
+Tabernas Desert | E
+Lop Desert | E
+Dasht-e Margo | E
+Thal Desert | E
+Kharan Desert | E
+Eastern Desert | E
+Bayuda Desert | E
+Moçâmedes Desert | E
+Pinnacles Desert | E
 Arctic Desert | Arctic | L
 Karakum | Karakum Desert | L
 Syrian Desert | L
@@ -291,6 +594,24 @@ Barbados | E
 Mauritius | E
 Seychelles | E
 Samoa | E
+Antigua and Barbuda | E
+Cape Verde | Cabo Verde | E
+Comoros | E
+Dominica | E
+Dominican Republic | E
+Timor-Leste | East Timor | E
+Grenada | E
+Kiribati | E
+Marshall Islands | E
+Micronesia | Federated States of Micronesia | E
+Palau | E
+Papua New Guinea | PNG | E
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | E
+Saint Lucia | St Lucia | E
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | E
+São Tomé and Príncipe | São Tomé | E
+Solomon Islands | E
+Trinidad and Tobago | Trinidad | E
 Tonga | L
 Vanuatu | L
 Bahrain | L
@@ -299,12 +620,12 @@ Tuvalu | M
 
 ## geo-0011 | medium | Name a country whose flag is only red, white and blue
 notes: Flags whose colours are only red, white and blue (as of 2025)
-United States | USA; US; America | C
+United States | USA; US; America; United States of America | C
 United Kingdom | UK; Britain; Great Britain | C
 France | C
 Australia | C
 Netherlands | Holland | C
-Russia | C
+Russia | Russian Federation | C
 New Zealand | U
 Norway | U
 Iceland | U
@@ -316,8 +637,8 @@ Czech Republic | Czechia | R
 Costa Rica | R
 Luxembourg | R
 Liberia | E
-North Korea | E
-Taiwan | E
+North Korea | DPRK | E
+Taiwan | Republic of China | E
 Slovakia | E
 Laos | L
 Samoa | L
@@ -366,10 +687,35 @@ Islamabad | R
 Kathmandu | R
 Dhaka | R
 Pyongyang | R
+Riyadh | R
 Ulaanbaatar | Ulan Bator | E
 Phnom Penh | E
 Tehran | E
 Baghdad | E
+Abu Dhabi | E
+Amman | E
+Ankara | E
+Ashgabat | Ashkhabad | E
+Baku | E
+Beirut | E
+Bishkek | E
+Colombo | E
+Sri Jayawardenepura Kotte | Kotte | E
+Damascus | E
+Dili | E
+Doha | E
+Dushanbe | E
+Jerusalem | E
+Kuwait City | E
+Malé | E
+Manama | E
+Muscat | E
+Naypyidaw | Naypyitaw | E
+Sana'a | E
+Tbilisi | E
+Yerevan | E
+Nicosia | E
+Putrajaya | E
 Vientiane | L
 Astana | Nur-Sultan | L
 Tashkent | L
@@ -384,7 +730,7 @@ Andes | C
 Appalachian Mountains | Appalachians | C
 Pyrenees | U
 Atlas Mountains | Atlas | U
-Ural Mountains | Urals | U
+Ural Mountains | Urals; Ural | U
 Sierra Nevada | U
 Carpathian Mountains | Carpathians | U
 Cascade Range | Cascades | R
@@ -396,6 +742,115 @@ Karakoram | E
 Caucasus Mountains | Caucasus | E
 Scottish Highlands | Highlands | E
 Blue Ridge Mountains | Blue Ridge | E
+Sierra Madre Occidental | E
+Sierra Madre Oriental | E
+Sierra Madre del Sur | E
+Alaska Range | E
+Coast Mountains | E
+Olympic Mountains | E
+Wasatch Range | Wasatch | E
+Teton Range | Tetons | E
+Bighorn Mountains | E
+Black Hills | E
+Ozark Mountains | Ozarks | E
+Adirondack Mountains | Adirondacks | E
+White Mountains | E
+Green Mountains | E
+Catskill Mountains | Catskills | E
+Great Smoky Mountains | Smoky Mountains; Smokies | E
+Ouachita Mountains | E
+San Juan Mountains | E
+Sangre de Cristo Mountains | E
+Bitterroot Range | E
+Sawtooth Range | E
+Wind River Range | E
+Uinta Mountains | E
+San Gabriel Mountains | E
+Santa Monica Mountains | E
+Klamath Mountains | E
+Chugach Mountains | E
+Wrangell Mountains | E
+Saint Elias Mountains | St Elias Mountains | E
+Mackenzie Mountains | E
+Laurentian Mountains | Laurentians | E
+Torngat Mountains | E
+Selkirk Mountains | E
+Purcell Mountains | E
+Columbia Mountains | E
+Pamir Mountains | Pamirs; Pamir | E
+Kunlun Mountains | Kunlun | E
+Altai Mountains | Altai | E
+Qinling Mountains | Qinling | E
+Taurus Mountains | Taurus | E
+Pontic Mountains | E
+Alborz | Elburz | E
+Western Ghats | Sahyadri | E
+Eastern Ghats | E
+Vindhya Range | E
+Satpura Range | E
+Aravalli Range | Aravallis | E
+Annamite Range | E
+Arakan Mountains | Arakan Yoma | E
+Barisan Mountains | E
+Japanese Alps | E
+Sikhote-Alin | E
+Verkhoyansk Range | E
+Sayan Mountains | E
+Stanovoy Range | E
+Balkan Mountains | Stara Planina | E
+Rhodope Mountains | Rhodopes | E
+Pindus Mountains | Pindus | E
+Dinaric Alps | E
+Jura Mountains | Jura | E
+Vosges | E
+Black Forest | E
+Harz | E
+Ore Mountains | Erzgebirge | E
+Sudetes | E
+Tatra Mountains | Tatras | E
+Massif Central | E
+Cantabrian Mountains | E
+Sierra de Guadarrama | E
+Picos de Europa | E
+Scandinavian Mountains | Scandes | E
+Pennines | E
+Cambrian Mountains | E
+Grampian Mountains | Grampians | E
+Cairngorms | E
+Brecon Beacons | E
+Mourne Mountains | E
+Wicklow Mountains | E
+MacGillycuddy's Reeks | E
+Southern Alps | E
+Australian Alps | E
+Flinders Ranges | E
+MacDonnell Ranges | E
+Blue Mountains | E
+Snowy Mountains | E
+Owen Stanley Range | E
+Rwenzori Mountains | Ruwenzori; Mountains of the Moon | E
+Ethiopian Highlands | E
+Simien Mountains | E
+Hoggar Mountains | Ahaggar | E
+Tibesti Mountains | E
+Aïr Mountains | E
+Virunga Mountains | E
+Serra do Mar | E
+Cordillera Blanca | E
+Cordillera Real | E
+Ellsworth Mountains | E
+Hajar Mountains | E
+Lebanon Mountains | E
+Kopet Dag | E
+Hengduan Mountains | E
+Greater Khingan | E
+Sulaiman Mountains | E
+Coast Ranges | E
+Sierra Nevada de Santa Marta | E
+Spring Mountains | E
+Absaroka Range | E
+Beartooth Mountains | E
+Crazy Mountains | E
 Zagros Mountains | Zagros | L
 Drakensberg | L
 Tian Shan | Tien Shan | L
@@ -412,8 +867,8 @@ Pyramids of Giza | Great Pyramid; Pyramids; Great Pyramid of Giza | C
 Taj Mahal | C
 Machu Picchu | U
 Sydney Opera House | U
-Leaning Tower of Pisa | Tower of Pisa | U
-Golden Gate Bridge | U
+Leaning Tower of Pisa | Tower of Pisa; Leaning Tower | U
+Golden Gate Bridge | Golden Gate | U
 Christ the Redeemer | U
 Stonehenge | U
 Mount Rushmore | U
@@ -426,6 +881,116 @@ Chichén Itzá | E
 Tower Bridge | E
 Neuschwanstein Castle | Neuschwanstein | E
 Moai | Easter Island statues | E
+Louvre | Louvre Museum; Louvre Pyramid | E
+Arc de Triomphe | E
+Notre-Dame de Paris | Notre Dame; Notre-Dame Cathedral | E
+Sacré-Cœur | Sacre Coeur | E
+Mont-Saint-Michel | E
+Palace of Versailles | Versailles | E
+Champs-Élysées | E
+Buckingham Palace | E
+Tower of London | E
+London Eye | E
+Westminster Abbey | E
+Houses of Parliament | Palace of Westminster | E
+St Paul's Cathedral | E
+Edinburgh Castle | E
+Windsor Castle | E
+Trevi Fountain | E
+Pantheon | E
+St. Peter's Basilica | St Peter's | E
+Sistine Chapel | E
+Vatican | E
+Roman Forum | E
+Pompeii | E
+Florence Cathedral | Duomo | E
+St Mark's Basilica | St Mark's Square; Piazza San Marco | E
+Rialto Bridge | E
+Cologne Cathedral | E
+Reichstag | E
+Berlin Wall | E
+Charles Bridge | E
+Prague Castle | E
+Atomium | E
+Manneken Pis | E
+Little Mermaid | E
+Kremlin | E
+Red Square | E
+Saint Basil's Cathedral | St Basil's | E
+Blue Mosque | E
+Ephesus | E
+Meteora | E
+Delphi | E
+Empire State Building | E
+Times Square | E
+Central Park | E
+Brooklyn Bridge | E
+White House | E
+Lincoln Memorial | E
+Washington Monument | E
+United States Capitol | US Capitol; Capitol | E
+Hollywood Sign | E
+Space Needle | E
+Gateway Arch | E
+Las Vegas Strip | E
+Alamo | E
+Grand Canyon | E
+Niagara Falls | E
+Hoover Dam | E
+Alcatraz | E
+Chrysler Building | E
+One World Trade Center | Freedom Tower | E
+Uluru | Ayers Rock | E
+Sydney Harbour Bridge | E
+Great Barrier Reef | E
+Forbidden City | E
+Terracotta Army | Terracotta Warriors | E
+Potala Palace | E
+Temple of Heaven | E
+Tokyo Tower | E
+Tokyo Skytree | E
+Mount Fuji | E
+Fushimi Inari Shrine | Fushimi Inari | E
+Kinkaku-ji | Golden Pavilion | E
+Petronas Towers | E
+Marina Bay Sands | E
+Shwedagon Pagoda | E
+Grand Palace | E
+Western Wall | Wailing Wall | E
+Dome of the Rock | E
+Kaaba | E
+Burj Al Arab | E
+Sheikh Zayed Grand Mosque | E
+Great Sphinx of Giza | Sphinx; Great Sphinx | E
+Abu Simbel | E
+Valley of the Kings | E
+Karnak | E
+Table Mountain | E
+Victoria Falls | E
+Mount Kilimanjaro | Kilimanjaro | E
+Iguazu Falls | E
+Sugarloaf Mountain | E
+Teotihuacan | E
+Tikal | E
+CN Tower | E
+Château Frontenac | E
+Lotus Temple | E
+India Gate | E
+Gateway of India | E
+Golden Temple | E
+Red Fort | E
+Qutb Minar | Qutub Minar | E
+Cliffs of Moher | E
+Giant's Causeway | E
+Mount Everest | Everest | E
+Matterhorn | E
+Ha Long Bay | E
+Bran Castle | E
+Galata Tower | E
+Statue of Unity | E
+Lotte World Tower | E
+Oriental Pearl Tower | E
+Shard | E
 Alhambra | L
 Brandenburg Gate | L
 Hagia Sophia | L
@@ -434,7 +999,7 @@ Great Mosque of Djenné | Djenné Mosque | M
 
 ## geo-0016 | easy | Name a country where Spanish is an official language
 notes: Includes Puerto Rico
-Spain | C
+Spain | España | C
 Mexico | C
 Argentina | C
 Colombia | C
@@ -483,6 +1048,33 @@ Botswana | E
 Belize | E
 Guyana | E
 Trinidad and Tobago | Trinidad | E
+Antigua and Barbuda | E
+Burundi | E
+Cameroon | E
+Dominica | E
+Eswatini | Swaziland | E
+Gambia | E
+Grenada | E
+Kiribati | E
+Lesotho | E
+Marshall Islands | E
+Mauritius | E
+Micronesia | Federated States of Micronesia | E
+Nauru | E
+Palau | E
+Papua New Guinea | PNG | E
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | E
+Saint Lucia | St Lucia | E
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | E
+Samoa | E
+Seychelles | E
+Solomon Islands | E
+South Sudan | E
+Tanzania | E
+Tonga | E
+Tuvalu | E
+Vanuatu | E
+Zambia | E
 Sierra Leone | L
 Liberia | L
 Rwanda | L
@@ -516,6 +1108,20 @@ Mali | E
 Chad | E
 Botswana | E
 Andorra | E
+Armenia | E
+Azerbaijan | E
+Burundi | E
+Central African Republic | CAR | E
+Kosovo | E
+Malawi | E
+Moldova | E
+Niger | E
+San Marino | E
+South Sudan | E
+Tajikistan | E
+Turkmenistan | E
+Uzbekistan | E
+Zambia | E
 Lesotho | L
 Burkina Faso | L
 North Macedonia | Macedonia | L
@@ -547,6 +1153,27 @@ Carson City | E
 Boise | E
 Harrisburg | E
 Lansing | E
+Montgomery | E
+Little Rock | E
+Hartford | E
+Dover | E
+Des Moines | E
+Topeka | E
+Augusta | E
+Annapolis | E
+Saint Paul | St Paul | E
+Jackson | E
+Jefferson City | E
+Helena | E
+Lincoln | E
+Concord | E
+Trenton | E
+Oklahoma City | E
+Salem | E
+Providence | E
+Columbia | E
+Charleston | E
+Madison | E
 Montpelier | L
 Pierre | L
 Bismarck | L
@@ -559,11 +1186,11 @@ Los Angeles | LA | C
 Chicago | C
 Houston | C
 Miami | C
-San Francisco | C
-Las Vegas | C
+San Francisco | SF; San Fran | C
+Las Vegas | Vegas | C
 Boston | U
 Seattle | U
-Philadelphia | U
+Philadelphia | Philly | U
 Dallas | U
 Atlanta | U
 Washington, D.C. | Washington; DC | U
@@ -571,16 +1198,148 @@ Denver | U
 Phoenix | R
 San Diego | R
 Detroit | R
-New Orleans | R
+New Orleans | NOLA | R
 Nashville | R
 Austin | R
 Orlando | R
+San Jose | R
+Jacksonville | R
+Fort Worth | R
+Columbus | R
+Charlotte | R
+Indianapolis | R
+Milwaukee | R
+Kansas City | R
+St. Louis | Saint Louis | R
+Cleveland | R
+Cincinnati | R
+Tampa | R
+Sacramento | R
+Honolulu | R
+Salt Lake City | R
+Lansing | R
+Bismarck | R
+Missoula | R
 Portland | E
 Minneapolis | E
 San Antonio | E
 Baltimore | E
 Pittsburgh | E
 Memphis | E
+Oklahoma City | E
+El Paso | E
+Louisville | E
+Tucson | E
+Fresno | E
+Mesa | E
+Long Beach | E
+Colorado Springs | E
+Raleigh | E
+Virginia Beach | E
+Oakland | E
+Tulsa | E
+Arlington | E
+Wichita | E
+Bakersfield | E
+Aurora | E
+Anaheim | E
+Henderson | E
+Lexington | E
+Stockton | E
+Riverside | E
+Corpus Christi | E
+Irvine | E
+Santa Ana | E
+Newark | E
+Saint Paul | St Paul | E
+Greensboro | E
+Lincoln | E
+Durham | E
+Plano | E
+Buffalo | E
+Jersey City | E
+Chandler | E
+Madison | E
+Reno | E
+Lubbock | E
+Scottsdale | E
+Norfolk | E
+Laredo | E
+Glendale | E
+Winston-Salem | E
+Boise | E
+Hialeah | E
+Fremont | E
+Richmond | E
+Baton Rouge | E
+Des Moines | E
+San Bernardino | E
+Tacoma | E
+Rochester | E
+Birmingham | E
+Little Rock | E
+Knoxville | E
+Chattanooga | E
+Savannah | E
+Charleston | E
+Providence | E
+Hartford | E
+New Haven | E
+Burlington | E
+Albany | E
+Syracuse | E
+Akron | E
+Dayton | E
+Toledo | E
+Grand Rapids | E
+Ann Arbor | E
+Flint | E
+Green Bay | E
+Sioux Falls | E
+Fargo | E
+Billings | E
+Cheyenne | E
+Santa Fe | E
+Tallahassee | E
+Fort Lauderdale | E
+Key West | E
+St. Petersburg | Saint Petersburg | E
+Sarasota | E
+Pensacola | E
+Mobile | E
+Montgomery | E
+Jackson | E
+Shreveport | E
+Columbia | E
+Asheville | E
+Wilmington | E
+Annapolis | E
+Atlantic City | E
+Harrisburg | E
+Springfield | E
+Worcester | E
+Cambridge | E
+Salem | E
+Juneau | E
+Fairbanks | E
+Boulder | E
+Santa Barbara | E
+Palm Springs | E
+Pasadena | E
+Berkeley | E
+Santa Monica | E
+Beverly Hills | E
+Provo | E
+Flagstaff | E
+Topeka | E
+Fort Wayne | E
+Peoria | E
+Cedar Rapids | E
+Eugene | E
+Gainesville | E
+Allentown | E
+Trenton | E
+Augusta | E
 Albuquerque | L
 Omaha | L
 Anchorage | L
@@ -609,6 +1368,91 @@ Modena | E
 Bergamo | E
 Perugia | E
 Cagliari | E
+Ancona | E
+Pescara | E
+L'Aquila | E
+Reggio Calabria | E
+Reggio Emilia | E
+Messina | E
+Syracuse | Siracusa | E
+Agrigento | E
+Trapani | E
+Taormina | E
+Sorrento | E
+Amalfi | E
+Positano | E
+Salerno | E
+Caserta | E
+Foggia | E
+Brindisi | E
+Cosenza | E
+Catanzaro | E
+Sassari | E
+Olbia | E
+Alghero | E
+Livorno | E
+Lucca | E
+Arezzo | E
+Prato | E
+Assisi | E
+Orvieto | E
+Terni | E
+Viterbo | E
+Rimini | E
+Ferrara | E
+Piacenza | E
+Mantua | Mantova | E
+Cremona | E
+Pavia | E
+Como | E
+Monza | E
+Varese | E
+Novara | E
+Alessandria | E
+Asti | E
+Cuneo | E
+Aosta | E
+Sanremo | E
+La Spezia | E
+Savona | E
+Vicenza | E
+Treviso | E
+Udine | E
+Trento | E
+Bolzano | Bozen | E
+Merano | E
+Urbino | E
+Pesaro | E
+Campobasso | E
+Potenza | E
+Pompei | Pompeii | E
+Forlì | E
+Cesena | E
+Lecco | E
+Pistoia | E
+Spoleto | E
+Grosseto | E
+Latina | E
+Ragusa | E
+Marsala | E
+Cefalù | E
+Benevento | E
+Avellino | E
+Crotone | E
+Nuoro | E
+Chieti | E
+Teramo | E
+Gorizia | E
+Pordenone | E
+Belluno | E
+Rovigo | E
+Imola | E
+Faenza | E
+Tivoli | E
+Frosinone | E
+Andria | E
+Barletta | E
+Trani | E
 Lecce | L
 Ravenna | L
 Matera | L
@@ -619,7 +1463,7 @@ Taranto | M
 Berlin | C
 Munich | München | C
 Hamburg | C
-Frankfurt | C
+Frankfurt | Frankfurt am Main | C
 Cologne | Köln | C
 Stuttgart | U
 Düsseldorf | U
@@ -637,6 +1481,96 @@ Mainz | E
 Aachen | E
 Potsdam | E
 Rostock | E
+Duisburg | E
+Bochum | E
+Wuppertal | E
+Gelsenkirchen | E
+Mönchengladbach | E
+Münster | E
+Karlsruhe | E
+Mannheim | E
+Augsburg | E
+Wiesbaden | E
+Braunschweig | Brunswick | E
+Kiel | E
+Chemnitz | E
+Halle | E
+Krefeld | E
+Oberhausen | E
+Erfurt | E
+Kassel | E
+Hagen | E
+Hamm | E
+Saarbrücken | E
+Ludwigshafen | E
+Oldenburg | E
+Osnabrück | E
+Leverkusen | E
+Solingen | E
+Darmstadt | E
+Heilbronn | E
+Ulm | E
+Ingolstadt | E
+Wolfsburg | E
+Göttingen | E
+Pforzheim | E
+Offenbach | E
+Trier | E
+Bremerhaven | E
+Koblenz | E
+Jena | E
+Erlangen | E
+Siegen | E
+Hildesheim | E
+Cottbus | E
+Schwerin | E
+Weimar | E
+Gotha | E
+Eisenach | E
+Bamberg | E
+Bayreuth | E
+Passau | E
+Rosenheim | E
+Garmisch-Partenkirchen | E
+Berchtesgaden | E
+Füssen | E
+Rothenburg ob der Tauber | Rothenburg | E
+Konstanz | E
+Baden-Baden | E
+Tübingen | E
+Kaiserslautern | E
+Worms | E
+Speyer | E
+Wittenberg | Lutherstadt Wittenberg | E
+Dessau | E
+Görlitz | E
+Meissen | Meißen | E
+Stralsund | E
+Wismar | E
+Greifswald | E
+Flensburg | E
+Lüneburg | E
+Celle | E
+Goslar | E
+Marburg | E
+Fulda | E
+Paderborn | E
+Neuss | E
+Landshut | E
+Lindau | E
+Friedrichshafen | E
+Recklinghausen | E
+Bottrop | E
+Remscheid | E
+Salzgitter | E
+Gera | E
+Zwickau | E
+Plauen | E
+Halberstadt | E
+Quedlinburg | E
+Wernigerode | E
+Bad Homburg | E
+Hanau | E
 Lübeck | L
 Würzburg | L
 Regensburg | L
@@ -663,6 +1597,86 @@ Kamakura | E
 Kanazawa | E
 Hakodate | E
 Kagoshima | E
+Saitama | E
+Chiba | E
+Shizuoka | E
+Sakai | E
+Sagamihara | E
+Matsuyama | E
+Takamatsu | E
+Kochi | E
+Tokushima | E
+Matsue | E
+Tottori | E
+Yamaguchi | E
+Shimonoseki | E
+Oita | E
+Beppu | E
+Miyazaki | E
+Saga | E
+Nagano | E
+Matsumoto | E
+Takayama | E
+Toyama | E
+Fukui | E
+Gifu | E
+Toyota | E
+Tsu | E
+Ise | E
+Wakayama | E
+Otsu | E
+Himeji | E
+Kurashiki | E
+Fukuyama | E
+Akita | E
+Aomori | E
+Morioka | E
+Yamagata | E
+Utsunomiya | E
+Nikko | E
+Maebashi | E
+Takasaki | E
+Mito | E
+Kofu | E
+Asahikawa | E
+Otaru | E
+Kushiro | E
+Obihiro | E
+Hachinohe | E
+Iwaki | E
+Koriyama | E
+Nagaoka | E
+Atami | E
+Kawagoe | E
+Funabashi | E
+Hachioji | E
+Okinawa | E
+Kitami | E
+Ishinomaki | E
+Kure | E
+Onomichi | E
+Uji | E
+Kakogawa | E
+Amagasaki | E
+Nishinomiya | E
+Ashiya | E
+Takarazuka | E
+Higashiosaka | E
+Machida | E
+Fujisawa | E
+Yokosuka | E
+Odawara | E
+Kamaishi | E
+Hitachi | E
+Tsukuba | E
+Narita | E
+Kisarazu | E
+Hirosaki | E
+Tomakomai | E
+Muroran | E
+Wakkanai | E
+Abashiri | E
+Nemuro | E
 Niigata | L
 Okayama | L
 Kumamoto | L
@@ -689,6 +1703,74 @@ Launceston | E
 Ballarat | E
 Bendigo | E
 Toowoomba | E
+Sunshine Coast | E
+Mackay | E
+Bundaberg | E
+Hervey Bay | E
+Gladstone | E
+Mount Isa | E
+Port Macquarie | E
+Coffs Harbour | E
+Tamworth | E
+Dubbo | E
+Orange | E
+Bathurst | E
+Albury | E
+Wodonga | E
+Armidale | E
+Lismore | E
+Byron Bay | E
+Port Hedland | E
+Karratha | E
+Geraldton | E
+Bunbury | E
+Albany | E
+Esperance | E
+Mandurah | E
+Fremantle | E
+Rockingham | E
+Port Augusta | E
+Whyalla | E
+Port Lincoln | E
+Mount Gambier | E
+Murray Bridge | E
+Devonport | E
+Burnie | E
+Shepparton | E
+Warrnambool | E
+Traralgon | E
+Horsham | E
+Katherine | E
+Tennant Creek | E
+Palmerston | E
+Queanbeyan | E
+Goulburn | E
+Maitland | E
+Gosford | E
+Parramatta | E
+Ipswich | E
+Logan | E
+Echuca | E
+Coober Pedy | E
+Port Douglas | E
+Noosa | E
+Broken Hill | E
+Griffith | E
+Nowra | E
+Bowen | E
+Emerald | E
+Port Pirie | E
+Victor Harbor | E
+Kalgoorlie-Boulder | E
+Carnarvon | E
+Exmouth | E
+Penrith | E
+Liverpool | E
+Blacktown | E
+Frankston | E
+Bairnsdale | E
+Wangaratta | E
+Swan Hill | E
 Broome | L
 Kalgoorlie | L
 Wagga Wagga | L
@@ -705,7 +1787,7 @@ Kos | U
 Zakynthos | Zante | U
 Lesbos | Lesvos | U
 Kefalonia | Cephalonia | U
-Ithaca | U
+Ithaca | Ithaki | U
 Naxos | R
 Paros | R
 Skiathos | R
@@ -716,6 +1798,67 @@ Chios | E
 Milos | E
 Aegina | E
 Delos | E
+Andros | E
+Tinos | E
+Syros | E
+Sifnos | E
+Serifos | E
+Kythnos | E
+Kea | Tzia | E
+Ios | E
+Amorgos | E
+Sikinos | E
+Anafi | E
+Kimolos | E
+Astypalaia | E
+Leros | E
+Kalymnos | E
+Nisyros | E
+Tilos | E
+Symi | E
+Kasos | E
+Halki | Chalki | E
+Lemnos | Limnos | E
+Thasos | E
+Ikaria | E
+Alonissos | E
+Skyros | E
+Spetses | E
+Poros | E
+Salamis | Salamina | E
+Kythira | E
+Lefkada | Lefkas | E
+Paxos | Paxi | E
+Antipaxos | E
+Elafonisos | E
+Gavdos | E
+Antiparos | E
+Psara | E
+Koufonisia | E
+Donoussa | E
+Iraklia | E
+Schinoussa | E
+Kastellorizo | Megisti | E
+Agathonisi | E
+Lipsi | E
+Fournoi | E
+Agios Efstratios | E
+Inousses | E
+Spinalonga | E
+Chrysi | E
+Gramvousa | E
+Dia | E
+Meganisi | E
+Kalamos | E
+Kastos | E
+Ereikoussa | E
+Othonoi | E
+Mathraki | E
+Vido | E
+Angistri | E
+Dokos | E
+Thirasia | E
+Nea Kameni | E
 Euboea | Evia | L
 Skopelos | L
 Karpathos | L
@@ -724,13 +1867,13 @@ Samothrace | Samothraki | M
 
 ## geo-0026 | easy | Name a famous lake
 Lake Superior | Superior | C
-Lake Michigan | C
-Lake Victoria | C
+Lake Michigan | Michigan | C
+Lake Victoria | Victoria | C
 Lake Tahoe | Tahoe | C
 Loch Ness | C
 Lake Erie | Erie | C
 Lake Huron | Huron | U
-Lake Ontario | U
+Lake Ontario | Ontario | U
 Lake Baikal | Baikal | U
 Lake Titicaca | Titicaca | U
 Lake Geneva | Lac Léman | U
@@ -740,15 +1883,114 @@ Caspian Sea | R
 Lake Tanganyika | Tanganyika | R
 Lake Garda | Garda | R
 Crater Lake | R
+Lake Chad | R
+Lake Champlain | R
+Lake Powell | R
+Lake Louise | R
+Loch Lomond | R
 Lake Malawi | Lake Nyasa | E
 Lake Constance | Bodensee | E
 Lake Winnipeg | E
-Lake Mead | E
+Lake Mead | Mead | E
+Lake Turkana | E
+Lake Albert | E
+Lake Volta | E
+Lake Nasser | E
+Lake Kariba | E
+Lake Tana | E
+Lake Nicaragua | E
+Lake Okeechobee | E
+Lake Placid | E
+Lake Winnipesaukee | E
+Lake George | E
+Lake Pontchartrain | E
+Flathead Lake | E
+Yellowstone Lake | E
+Lake of the Woods | E
+Lake Lucerne | E
+Lake Zurich | E
+Lake Maggiore | E
+Lake Lugano | E
+Lake Bled | E
+Lake Ohrid | E
+Lake Prespa | E
+Lake Neusiedl | E
+Lake Peipus | E
+Lake Onega | E
+Vänern | Lake Vänern | E
+Vättern | Lake Vättern | E
+Lake Inari | E
+Lake Saimaa | Saimaa | E
+Lough Neagh | E
+Windermere | Lake Windermere | E
+Lake Annecy | E
+Hallstätter See | Lake Hallstatt | E
+Königssee | E
+Chiemsee | E
+Dead Sea | E
+Sea of Galilee | Lake Tiberias; Kinneret; Lake Kinneret | E
+Lake Van | E
+Lake Urmia | E
+Aral Sea | E
+Lake Balkhash | E
+Issyk-Kul | E
+Lake Khövsgöl | E
+Qinghai Lake | E
+West Lake | E
+Dal Lake | E
+Lake Toba | E
+Lake Biwa | E
+Inle Lake | Lake Inle | E
+Tonlé Sap | E
+Lake Taupō | Taupo | E
+Lake Wakatipu | E
+Lake Tekapo | E
+Lake Pukaki | E
+Lake Eyre | Kati Thanda | E
+Lake Argentino | E
+Lake Atitlán | E
+Lake Chapala | E
+Lake Poopó | E
+Great Slave Lake | E
+Lake Athabasca | E
+Moraine Lake | E
+Okanagan Lake | Lake Okanagan | E
+Mono Lake | E
+Lake Washington | E
+Lake Coeur d'Alene | E
+Salton Sea | E
+Lake Natron | E
+Lake Nakuru | E
+Lake Naivasha | E
+Mälaren | Lake Mälaren | E
+Plitvice Lakes | E
+Lake Retba | Pink Lake | E
+Lake Hillier | E
+Lake Assal | E
+Lake Nyos | E
+Lake Bangweulu | E
+Lake Mweru | E
+Lake Manyara | E
+Lake Lanier | E
+Lake Havasu | E
+Lake Shasta | E
+Lake Minnetonka | E
+Lake Wanaka | E
+Lake Rotorua | E
+Lake Burley Griffin | E
+Lake Nipissing | E
+Lake Simcoe | E
+Lake Manitoba | E
+Reindeer Lake | E
+Lake Vostok | E
+Lake Peipsi | E
+Lake Hamun | E
+Lake Sevan | E
 Lake Balaton | Balaton | L
 Lake Ladoga | Ladoga | L
 Great Bear Lake | L
 Lake Maracaibo | M
-Lake Kivu | M
+Lake Kivu | Kivu | M
 
 ## geo-0027 | easy | Name a volcano
 Mount Vesuvius | Vesuvius | C
@@ -767,9 +2009,111 @@ Popocatépetl | R
 Mauna Kea | R
 Mount Rainier | Rainier | R
 Mount Tambora | Tambora | E
-Hekla | E
+Hekla | Mount Hekla | E
 Cotopaxi | E
 Mount Teide | Teide | E
+Mount Hood | E
+Mount Shasta | E
+Mount Baker | E
+Lassen Peak | Mount Lassen | E
+Mount Mazama | E
+Mount Adams | E
+Glacier Peak | E
+Mount Redoubt | Redoubt | E
+Mount Spurr | E
+Augustine Volcano | E
+Mount Katmai | Katmai | E
+Novarupta | E
+Pavlof Volcano | Pavlof | E
+Shishaldin | E
+Hualālai | E
+Haleakalā | E
+Long Valley Caldera | E
+Valles Caldera | E
+Sunset Crater | E
+Iztaccíhuatl | E
+Pico de Orizaba | Citlaltépetl | E
+Volcán de Colima | Colima | E
+Santa María | E
+Volcán de Fuego | Fuego | E
+Pacaya | E
+Arenal | E
+Poás | E
+Irazú | E
+Masaya | E
+Momotombo | E
+Cerro Negro | E
+Chimborazo | E
+Tungurahua | E
+Sangay | E
+Nevado del Ruiz | E
+Galeras | E
+El Misti | Misti | E
+Ojos del Salado | E
+Llullaillaco | E
+Villarrica | E
+Osorno | E
+Calbuco | E
+Chaitén | E
+Puyehue | E
+Láscar | E
+Soufrière Hills | E
+La Soufrière | E
+Vulcano | E
+Campi Flegrei | Phlegraean Fields | E
+Santorini | Thera | E
+Mount Ararat | Ararat | E
+Mount Elbrus | Elbrus | E
+Mount Damavand | Damavand | E
+Grímsvötn | E
+Katla | E
+Askja | E
+Laki | E
+Bárðarbunga | E
+Krafla | E
+Surtsey | E
+Fagradalsfjall | E
+Snæfellsjökull | E
+Beerenberg | E
+Piton de la Fournaise | E
+Mount Kenya | E
+Mount Cameroon | E
+Ol Doinyo Lengai | E
+Erta Ale | E
+Mount Meru | E
+Nyamuragira | E
+Mayon | Mount Mayon | E
+Taal | E
+Mount Merapi | Merapi | E
+Mount Bromo | Bromo | E
+Mount Agung | Agung | E
+Mount Rinjani | Rinjani | E
+Mount Sinabung | Sinabung | E
+Kelud | E
+Semeru | E
+Mount Kerinci | E
+Mount Unzen | Unzen | E
+Mount Asama | Asama | E
+Mount Ontake | E
+Mount Aso | Aso | E
+Mount Usu | E
+Klyuchevskaya Sopka | E
+Bezymianny | E
+Shiveluch | E
+Mount Ruapehu | Ruapehu | E
+Mount Tongariro | Tongariro | E
+Mount Ngauruhoe | Ngauruhoe | E
+Mount Taranaki | Mount Egmont | E
+Whakaari | White Island | E
+Rangitoto | E
+Hunga Tonga-Hunga Ha'apai | Hunga Tonga | E
+Deception Island | E
+Mount Tarawera | E
+Toba | Lake Toba | E
+Paektu Mountain | Mount Paektu; Changbai Mountain | E
+Mount Kazbek | E
+Tolbachik | E
+Karymsky | E
 Mount Erebus | Erebus | L
 Mount Pelée | Pelée | L
 Nyiragongo | L
@@ -814,7 +2158,7 @@ Glacier | Glacier National Park | U
 Rocky Mountain | Rocky Mountain National Park | U
 Arches | Arches National Park | U
 Acadia | Acadia National Park | U
-Great Smoky Mountains | Smoky Mountains | U
+Great Smoky Mountains | Smoky Mountains; Great Smoky Mountains National Park; Smokies | U
 Grand Teton | Grand Teton National Park | U
 Bryce Canyon | Bryce Canyon National Park | R
 Joshua Tree | Joshua Tree National Park | R
@@ -827,6 +2171,42 @@ Mount Rainier | Mount Rainier National Park | E
 Crater Lake | Crater Lake National Park | E
 Shenandoah | Shenandoah National Park | E
 Big Bend | Big Bend National Park | E
+National Park of American Samoa | American Samoa | E
+Badlands | Badlands National Park | E
+Biscayne | Biscayne National Park | E
+Black Canyon of the Gunnison | Black Canyon | E
+Canyonlands | Canyonlands National Park | E
+Capitol Reef | Capitol Reef National Park | E
+Channel Islands | Channel Islands National Park | E
+Congaree | Congaree National Park | E
+Cuyahoga Valley | Cuyahoga Valley National Park | E
+Glacier Bay | Glacier Bay National Park | E
+Great Basin | Great Basin National Park | E
+Great Sand Dunes | Great Sand Dunes National Park | E
+Guadalupe Mountains | Guadalupe Mountains National Park | E
+Haleakalā | Haleakala National Park | E
+Hawaii Volcanoes | Hawaii Volcanoes National Park; Volcanoes National Park | E
+Hot Springs | Hot Springs National Park | E
+Indiana Dunes | Indiana Dunes National Park | E
+Katmai | Katmai National Park | E
+Kenai Fjords | Kenai Fjords National Park | E
+Kings Canyon | Kings Canyon National Park | E
+Kobuk Valley | Kobuk Valley National Park | E
+Lake Clark | Lake Clark National Park | E
+Lassen Volcanic | Lassen; Lassen Volcanic National Park | E
+Mesa Verde | Mesa Verde National Park | E
+New River Gorge | New River Gorge National Park | E
+North Cascades | North Cascades National Park | E
+Petrified Forest | Petrified Forest National Park | E
+Pinnacles | Pinnacles National Park | E
+Saguaro | Saguaro National Park | E
+Theodore Roosevelt | Theodore Roosevelt National Park | E
+Virgin Islands | Virgin Islands National Park | E
+Voyageurs | Voyageurs National Park | E
+White Sands | White Sands National Park | E
+Wind Cave | Wind Cave National Park | E
+Wrangell-St. Elias | Wrangell-St. Elias National Park | E
+Gateway Arch | Gateway Arch National Park | E
 Mammoth Cave | Mammoth Cave National Park | L
 Carlsbad Caverns | Carlsbad Caverns National Park | L
 Dry Tortugas | Dry Tortugas National Park | L
@@ -875,13 +2255,87 @@ Multnomah Falls | U
 Skógafoss | U
 Seljalandsfoss | R
 Sutherland Falls | R
-Kaieteur Falls | R
+Kaieteur Falls | Kaieteur | R
 Krimml Waterfalls | Krimml Falls | R
 Reichenbach Falls | R
-Rhine Falls | E
+Rhine Falls | Rheinfall | E
 Tugela Falls | E
 Havasu Falls | E
 Dettifoss | E
+Ban Gioc–Detian Falls | Detian Falls; Ban Gioc Falls | E
+Huangguoshu Waterfall | Huangguoshu Falls | E
+Hukou Waterfall | E
+Kegon Falls | E
+Nachi Falls | E
+Dudhsagar Falls | E
+Athirappilly Falls | E
+Erawan Falls | E
+Kuang Si Falls | E
+Wallaman Falls | E
+Jim Jim Falls | E
+Wentworth Falls | E
+Huka Falls | E
+Shoshone Falls | E
+Snoqualmie Falls | E
+Lower Falls of the Yellowstone | Lower Yellowstone Falls | E
+Vernal Fall | E
+Nevada Fall | E
+Ribbon Fall | E
+Horsetail Fall | E
+Burney Falls | E
+Palouse Falls | E
+Akaka Falls | E
+Wailua Falls | E
+Rainbow Falls | E
+Cumberland Falls | E
+Ruby Falls | E
+Taughannock Falls | E
+American Falls | E
+Montmorency Falls | E
+Takakkaw Falls | E
+Della Falls | E
+Helmcken Falls | E
+Virginia Falls | E
+Kakabeka Falls | E
+Kaaterskill Falls | E
+Blue Nile Falls | Tis Issat | E
+Murchison Falls | E
+Maletsunyane Falls | E
+Howick Falls | E
+Augrabies Falls | E
+Kalambo Falls | E
+Ouzoud Falls | E
+Mardalsfossen | E
+Vøringsfossen | E
+Langfoss | E
+Låtefoss | E
+Vettisfossen | E
+Trümmelbach Falls | E
+Staubbach Falls | E
+Marmore Falls | Cascata delle Marmore | E
+Gavarnie Falls | Cascade de Gavarnie | E
+Goðafoss | Godafoss | E
+Svartifoss | E
+Háifoss | E
+Hraunfossar | E
+Glymur | E
+Powerscourt Waterfall | E
+Pistyll Rhaeadr | E
+High Force | E
+Shifen Waterfall | E
+Mitchell Falls | E
+Burgess Falls | E
+Grand Falls | E
+Willamette Falls | E
+Latourell Falls | E
+Wapama Falls | E
+Sentinel Falls | E
+Upper Yosemite Fall | E
+Tower Fall | E
+Fall Creek Falls | E
+Amicalola Falls | E
+Hidden Falls | E
+Thousand Island Falls | E
 Bridalveil Fall | Bridalveil Falls | L
 Jog Falls | L
 Gocta Falls | Gocta | L
@@ -916,6 +2370,18 @@ Kuwait | E
 Cambodia | E
 Bahrain | E
 United Arab Emirates | UAE; Emirates | E
+Antigua and Barbuda | E
+Bahamas | E
+Belize | E
+Grenada | E
+Jamaica | E
+Papua New Guinea | PNG | E
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | E
+Saint Lucia | St Lucia | E
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | E
+Solomon Islands | E
+Tuvalu | E
+Vatican City | Vatican; Holy See | E
 Tonga | L
 Malaysia | L
 Lesotho | L
@@ -942,6 +2408,86 @@ Qingdao | Tsingtao | E
 Suzhou | E
 Kunming | E
 Shenyang | E
+Changsha | E
+Nanchang | E
+Hefei | E
+Fuzhou | E
+Jinan | E
+Shijiazhuang | E
+Taiyuan | E
+Hohhot | E
+Lanzhou | E
+Xining | E
+Yinchuan | E
+Guiyang | E
+Nanning | E
+Haikou | E
+Sanya | E
+Changchun | E
+Ningbo | E
+Wenzhou | E
+Wuxi | E
+Changzhou | E
+Xuzhou | E
+Dongguan | E
+Foshan | E
+Zhuhai | E
+Shantou | E
+Zhongshan | E
+Luoyang | E
+Kaifeng | E
+Datong | E
+Yan'an | E
+Dunhuang | E
+Kashgar | Kashi | E
+Turpan | E
+Yangshuo | E
+Lijiang | E
+Dali | E
+Shangri-La | E
+Jilin | E
+Anshan | E
+Fushun | E
+Daqing | E
+Baotou | E
+Ordos | E
+Tangshan | E
+Baoding | E
+Qinhuangdao | E
+Yantai | E
+Weihai | E
+Zibo | E
+Weifang | E
+Qufu | E
+Tai'an | E
+Yangzhou | E
+Zhenjiang | E
+Nantong | E
+Shaoxing | E
+Jiaxing | E
+Huangshan | E
+Jingdezhen | E
+Yichang | E
+Xiangyang | E
+Zhangjiajie | E
+Mianyang | E
+Leshan | E
+Yibin | E
+Chengde | E
+Mudanjiang | E
+Qiqihar | E
+Dandong | E
+Shigatse | E
+Kaili | E
+Quanzhou | E
+Jiujiang | E
+Ganzhou | E
+Liuzhou | E
+Beihai | E
+Shaoguan | E
+Huizhou | E
+Jiangmen | E
+Zhanjiang | E
 Dalian | L
 Guilin | L
 Xiamen | L
@@ -969,9 +2515,94 @@ Santiago de Compostela | Santiago | E
 Marbella | E
 Benidorm | E
 Cádiz | E
+Las Palmas | Las Palmas de Gran Canaria | E
+Santa Cruz de Tenerife | E
+A Coruña | La Coruña; Corunna | E
+Vigo | E
+Gijón | E
+Santander | E
+Vitoria-Gasteiz | Vitoria | E
+Logroño | E
+Burgos | E
+León | E
+Segovia | E
+Ávila | E
+Cuenca | E
+Guadalajara | E
+Albacete | E
+Ciudad Real | E
+Cáceres | E
+Mérida | E
+Huelva | E
+Jerez de la Frontera | Jerez | E
+Almería | E
+Jaén | E
+Ronda | E
+Torremolinos | E
+Tarragona | E
+Lleida | Lérida | E
+Reus | E
+Sitges | E
+Figueres | E
+Castellón de la Plana | Castellón | E
+Elche | E
+Cartagena | E
+Lorca | E
+Huesca | E
+Teruel | E
+Soria | E
+Palencia | E
+Zamora | E
+Ourense | E
+Lugo | E
+Pontevedra | E
+Ponferrada | E
+Ceuta | E
+Melilla | E
+Mahón | Maó | E
+Arrecife | E
+Badalona | E
+Sabadell | E
+Terrassa | E
+L'Hospitalet de Llobregat | Hospitalet | E
+Getafe | E
+Alcalá de Henares | E
+Móstoles | E
+Leganés | E
+Fuenlabrada | E
+Algeciras | E
+Aranjuez | E
+Torrevieja | E
+Estepona | E
+Fuengirola | E
+Lloret de Mar | E
+Salou | E
+Benalmádena | E
+Mataró | E
+Granollers | E
+Manresa | E
+Vic | E
+Tortosa | E
+Gandia | E
+Dénia | E
+Calpe | E
+Jávea | E
+Orihuela | E
+Úbeda | E
+Baeza | E
+Antequera | E
+Écija | E
+Linares | E
+Motril | E
+Nerja | E
+Puerto de la Cruz | E
+Plasencia | E
+Trujillo | E
+Talavera de la Reina | E
+Puertollano | E
 Valladolid | L
 Murcia | L
-Girona | L
+Girona | Gerona | L
 Oviedo | M
 Badajoz | M
 
@@ -984,8 +2615,8 @@ Chennai | Madras | C
 Agra | U
 Jaipur | U
 Hyderabad | U
-Surat | R
 Varanasi | Benares | U
+Surat | R
 Pune | Poona | R
 Ahmedabad | R
 Amritsar | R
@@ -996,6 +2627,101 @@ Mysore | Mysuru | E
 Chandigarh | E
 Jodhpur | E
 Shimla | E
+Indore | E
+Nagpur | E
+Patna | E
+Thane | E
+Vadodara | Baroda | E
+Ludhiana | E
+Nashik | E
+Faridabad | E
+Meerut | E
+Rajkot | E
+Srinagar | E
+Aurangabad | Chhatrapati Sambhajinagar | E
+Dhanbad | E
+Prayagraj | Allahabad | E
+Ranchi | E
+Howrah | E
+Coimbatore | E
+Jabalpur | E
+Gwalior | E
+Vijayawada | E
+Madurai | E
+Raipur | E
+Kota | E
+Guwahati | E
+Bareilly | E
+Aligarh | E
+Jalandhar | E
+Thiruvananthapuram | Trivandrum | E
+Kozhikode | Calicut | E
+Mangalore | Mangaluru | E
+Bhubaneswar | E
+Cuttack | E
+Puri | E
+Noida | E
+Gurgaon | Gurugram | E
+Ghaziabad | E
+Dehradun | E
+Haridwar | E
+Mussoorie | E
+Nainital | E
+Manali | E
+Dharamshala | E
+Leh | E
+Jammu | E
+Ajmer | E
+Pushkar | E
+Bikaner | E
+Jaisalmer | E
+Panaji | Panjim | E
+Puducherry | Pondicherry | E
+Tiruchirappalli | Trichy | E
+Thanjavur | Tanjore | E
+Ooty | Udhagamandalam | E
+Gangtok | E
+Shillong | E
+Imphal | E
+Siliguri | E
+Gaya | E
+Ujjain | E
+Mathura | E
+Ayodhya | E
+Gorakhpur | E
+Jhansi | E
+Kanyakumari | E
+Tirupati | E
+Warangal | E
+Jamshedpur | E
+Asansol | E
+Hubli | E
+Belgaum | Belagavi | E
+Aizawl | E
+Kohima | E
+Agartala | E
+Itanagar | E
+Bodh Gaya | E
+Khajuraho | E
+Vrindavan | E
+Rameswaram | E
+Kodaikanal | E
+Margao | Madgaon | E
+Nellore | E
+Guntur | E
+Bhilai | E
+Bokaro | E
+Durgapur | E
+Moradabad | E
+Solapur | E
+Salem | E
+Erode | E
+Tirunelveli | E
+Thrissur | E
+Kollam | E
+Alappuzha | Alleppey | E
+Kottayam | E
+Port Blair | Sri Vijaya Puram | E
 Kanpur | L
 Darjeeling | L
 Rishikesh | L
@@ -1022,6 +2748,96 @@ St. John's | E
 Kelowna | E
 Whitehorse | E
 Yellowknife | E
+Mississauga | E
+Brampton | E
+Surrey | E
+Laval | E
+Markham | E
+Vaughan | E
+Gatineau | E
+Longueuil | E
+Burnaby | E
+Richmond | E
+Kitchener | E
+Waterloo | E
+Windsor | E
+Oshawa | E
+Barrie | E
+Guelph | E
+Kingston | E
+Sudbury | Greater Sudbury | E
+Sault Ste. Marie | Sault Sainte Marie | E
+Peterborough | E
+Sherbrooke | E
+Trois-Rivières | E
+Saguenay | E
+Lévis | E
+Fredericton | E
+Saint John | E
+Sydney | E
+Dartmouth | E
+Corner Brook | E
+Brandon | E
+Lethbridge | E
+Red Deer | E
+Medicine Hat | E
+Fort McMurray | E
+Grande Prairie | E
+Prince George | E
+Kamloops | E
+Nanaimo | E
+Abbotsford | E
+Coquitlam | E
+Whistler | E
+Jasper | E
+Prince Albert | E
+Moose Jaw | E
+Churchill | E
+Dawson City | E
+Inuvik | E
+St. Catharines | E
+Burlington | E
+Oakville | E
+Cambridge | E
+Brantford | E
+North Bay | E
+Timmins | E
+Belleville | E
+Cornwall | E
+Stratford | E
+Rimouski | E
+Drummondville | E
+Terrebonne | E
+Delta | E
+Langley | E
+Chilliwack | E
+Penticton | E
+Vernon | E
+Kenora | E
+Niagara-on-the-Lake | E
+Gander | E
+Truro | E
+Summerside | E
+Rouyn-Noranda | E
+Val-d'Or | E
+Granby | E
+Saint-Hyacinthe | E
+Owen Sound | E
+Orillia | E
+Sarnia | E
+Woodstock | E
+St. Albert | E
+Airdrie | E
+Canmore | E
+Squamish | E
+Prince Rupert | E
+Courtenay | E
+Campbell River | E
+Port Coquitlam | E
+Pickering | E
+Ajax | E
+Whitby | E
+Milton | E
 London | L
 Moncton | L
 Thunder Bay | L
@@ -1048,6 +2864,86 @@ Veracruz | E
 Ensenada | E
 San Miguel de Allende | E
 Chihuahua | E
+León | E
+Toluca | E
+Aguascalientes | E
+San Luis Potosí | E
+Morelia | E
+Cuernavaca | E
+Saltillo | E
+Torreón | E
+Durango | E
+Tepic | E
+Colima | E
+Manzanillo | E
+Villahermosa | E
+Tuxtla Gutiérrez | E
+San Cristóbal de las Casas | E
+Tapachula | E
+Campeche | E
+Chetumal | E
+Valladolid | E
+Taxco | E
+Zihuatanejo | E
+Puerto Escondido | E
+La Paz | E
+Loreto | E
+Mexicali | E
+Nogales | E
+Nuevo Laredo | E
+Reynosa | E
+Matamoros | E
+Tampico | E
+Ciudad Victoria | E
+Pachuca | E
+Tlaxcala | E
+Xalapa | Jalapa | E
+Coatzacoalcos | E
+Córdoba | E
+Orizaba | E
+Celaya | E
+Irapuato | E
+Zapopan | E
+Tlaquepaque | E
+Tequila | E
+Cholula | E
+Ciudad Obregón | E
+Guaymas | E
+Los Mochis | E
+Uruapan | E
+Pátzcuaro | E
+Cuautla | E
+Ecatepec | E
+Nezahualcóyotl | E
+Naucalpan | E
+Tlalnepantla | E
+Bacalar | E
+Palenque | E
+Monclova | E
+Piedras Negras | E
+Ciudad del Carmen | E
+Poza Rica | E
+Chilpancingo | E
+Iguala | E
+Ixtapa | E
+San José del Cabo | E
+Cozumel | E
+Isla Mujeres | E
+Huatulco | E
+Todos Santos | E
+Rosarito | E
+Tecate | E
+San Felipe | E
+Puerto Peñasco | E
+Álamos | E
+Creel | E
+Real de Catorce | E
+Dolores Hidalgo | E
+Tlacotalpan | E
+Comitán | E
+Valle de Bravo | E
+Tepoztlán | E
+Ciudad Madero | E
 Guanajuato | L
 Zacatecas | L
 Querétaro | L
@@ -1071,13 +2967,137 @@ Kangchenjunga | R
 Mount Kenya | R
 Pikes Peak | R
 Mount Whitney | Whitney | R
+Sajama | R
+Mount Tahat | R
+Mount Hagen | R
+Mont Ventoux | R
+Puy de Dôme | R
+Monte Cinto | R
+Mount Athos | R
+Mount Ida | R
+Mount Parnassus | R
 Eiger | E
 Annapurna | E
 Mount Cook | Aoraki | E
 Mount Ararat | Ararat | E
 Snowdon | Yr Wyddfa | E
+Makalu | E
+Cho Oyu | E
+Dhaulagiri | E
+Manaslu | E
+Broad Peak | E
+Gasherbrum I | Hidden Peak | E
+Gasherbrum II | E
+Shishapangma | E
+Nanda Devi | E
+Ama Dablam | E
+Mount Kailash | Kailash | E
+Mount Logan | Logan | E
+Mount Robson | E
+Mount Saint Elias | Mount St. Elias | E
+Mount Shasta | E
+Mount Hood | E
+Mount Baker | E
+Mount Adams | E
+Longs Peak | E
+Mount Elbert | E
+Mount Mitchell | E
+Mount Washington | E
+Mount Katahdin | Katahdin | E
+Grand Teton | E
+Half Dome | E
+El Capitan | E
+Pico de Orizaba | Citlaltépetl | E
+Popocatépetl | E
+Iztaccíhuatl | E
+Huascarán | E
+Ojos del Salado | E
+Illimani | E
+Cotopaxi | E
+Fitz Roy | Cerro Chaltén | E
+Cerro Torre | E
+Monte Rosa | Dufourspitze | E
+Jungfrau | E
+Mönch | E
+Weisshorn | E
+Grossglockner | E
+Zugspitze | E
+Triglav | E
+Mount Etna | Etna | E
+Mount Vesuvius | Vesuvius | E
+Gran Paradiso | E
+Marmolada | E
+Aneto | E
+Mulhacén | E
+Mount Teide | Teide | E
+Musala | E
+Rysy | E
+Gerlachovský štít | Gerlach Peak | E
+Mount Damavand | Damavand | E
+Mount Sinai | E
+Mount Hermon | E
+Mount Kosciuszko | Kosciuszko | E
+Mount Wilhelm | E
+Mount Kinabalu | Kinabalu | E
+Yushan | Jade Mountain | E
+Hallasan | E
+Paektu Mountain | Mount Paektu | E
+Mount Tai | Tai Shan | E
+Huangshan | Yellow Mountain | E
+Mount Emei | Emei Shan | E
+Mount Stanley | Margherita Peak | E
+Mount Meru | E
+Mount Elgon | E
+Ras Dashen | E
+Toubkal | Jbel Toubkal | E
+Mount Cameroon | E
+Thabana Ntlenyana | E
+Scafell Pike | E
+Carrauntoohil | E
+Ben Macdui | E
+Slieve Donard | E
+Galdhøpiggen | E
+Kebnekaise | E
+Hvannadalshnúkur | E
+Mount Massive | E
+Mount Foraker | E
+Mount St. Helens | Mount Saint Helens | E
+Mount Erebus | E
+Pumori | E
+Nuptse | E
+Machapuchare | E
+Rakaposhi | E
+Tirich Mir | E
+Ismoil Somoni Peak | Communism Peak | E
+Lenin Peak | E
+Jengish Chokusu | Victory Peak; Pobeda Peak | E
+Khan Tengri | E
+Belukha | E
+Klyuchevskaya Sopka | E
+Mount Kazbek | Kazbek | E
+Shkhara | E
+Dom | E
+Piz Bernina | E
+Mount Sinabung | E
+Mount Apo | E
+Mount Pulag | E
+Fansipan | E
+Mount Rinjani | E
+Mount Kerinci | E
+Mount Taranaki | E
+Mount Ruapehu | E
+Mount Aspiring | E
+Mount Tyree | E
+Mount Hubbard | E
+Mount Lucania | E
+Mount Assiniboine | E
+Mount Waddington | E
+Mount Columbia | E
+Pico Duarte | E
+Pico Bolívar | E
+Pico da Neblina | E
 Lhotse | L
-Vinson Massif | Mount Vinson | L
+Vinson Massif | Mount Vinson; Vinson | L
 Nanga Parbat | L
 Puncak Jaya | Carstensz Pyramid | M
 Chimborazo | M
@@ -1105,6 +3125,39 @@ Harare | E
 Windhoek | E
 Antananarivo | E
 Lusaka | E
+Porto-Novo | E
+Cotonou | E
+Gitega | E
+Praia | E
+Yaoundé | E
+Bangui | E
+N'Djamena | E
+Moroni | E
+Brazzaville | E
+Djibouti | Djibouti City | E
+Malabo | E
+Asmara | E
+Mbabane | E
+Lobamba | E
+Libreville | E
+Banjul | E
+Conakry | E
+Bissau | E
+Yamoussoukro | E
+Abidjan | E
+Maseru | E
+Monrovia | E
+Lilongwe | E
+Bamako | E
+Port Louis | E
+Niamey | E
+São Tomé | E
+Victoria | E
+Freetown | E
+Bloemfontein | E
+Juba | E
+Dodoma | E
+Lomé | E
 Gaborone | L
 Maputo | L
 Ouagadougou | L
@@ -1134,6 +3187,56 @@ Bath | E
 Southampton | E
 Leicester | E
 Dundee | E
+Coventry | E
+Wolverhampton | E
+Stoke-on-Trent | Stoke | E
+Sunderland | E
+Plymouth | E
+Portsmouth | E
+Bradford | E
+Brighton and Hove | E
+Canterbury | E
+Carlisle | E
+Chelmsford | E
+Chester | E
+Chichester | E
+Colchester | E
+Derby | E
+Doncaster | E
+Durham | E
+Ely | E
+Gloucester | E
+Hereford | E
+Kingston upon Hull | Hull | E
+Lancaster | E
+Lichfield | E
+Lincoln | E
+Milton Keynes | E
+Peterborough | E
+Preston | E
+Ripon | E
+Salford | E
+Salisbury | E
+St Albans | E
+Southend-on-Sea | Southend | E
+Truro | E
+Wakefield | E
+Wells | E
+Westminster | E
+Winchester | E
+Worcester | E
+Dunfermline | E
+Perth | E
+Stirling | E
+Bangor | E
+Newport | E
+St Asaph | E
+St Davids | E
+Wrexham | E
+Armagh | E
+Lisburn | E
+Newry | E
+City of London | E
 Inverness | L
 Swansea | L
 Norwich | L

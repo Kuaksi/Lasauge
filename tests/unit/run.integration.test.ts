@@ -77,6 +77,9 @@ describe("daily run", () => {
     expect(ok.correct).toBe(true);
     expect(ok.matched).toBe("Knights of the Round");
     expect(ok.item).not.toBeNull();
+    // any unlocked gear type can drop (level 1: weapon, helmet, chest, pants, amulet)
+    expect(["weapon", "helmet", "chest", "pants", "amulet"]).toContain(ok.item!.slot);
+    expect(ok.slot).toBe(ok.item!.slot);
     await expect(submitAnswer(ch, day, 0, "ifrit", new Date(t0.getTime() + 22_000))).rejects.toThrow(/already answered/);
 
     const t1 = new Date(t0.getTime() + 60_000);

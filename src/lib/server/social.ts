@@ -4,7 +4,7 @@ import { createDrop } from "./drops";
 import { parseAppearance } from "@/lib/character/appearance";
 import { CLASS_IDS, fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
 import { buildProfile } from "@/lib/combat/profile";
-import { TRIVIA, rollDropTier, tierForShare, type Slot, type Tier } from "@/lib/game/config";
+import { TRIVIA, rollDropTier, tierForShare, unlockedSlots, type Tier } from "@/lib/game/config";
 import { addDays, dayKeyFor } from "@/lib/time/day";
 import { matchKey } from "@/lib/trivia/normalize";
 import { estimatedShare, finalTier, pointsFor, updatePriors } from "@/lib/trivia/scoring";
@@ -234,7 +234,8 @@ export async function approveAppeal(dayKey: string, questionId: string, normaliz
       const points = pointsFor(tier);
       const c = s.run.character;
       const cls = fromDbClass(c.class);
-      const item = await createDrop(tx, { characterId: c.id, cls, slot: s.slot as Slot, tier: rollDropTier(tier as Tier), itemLevel: c.level, source: "appeal" });
+      const slots = unlockedSlots(c.level);
+      const item = await createDrop(tx, { characterId: c.id, cls, slot: slots[Math.floor(Math.random() * slots.length)], tier: rollDropTier(tier as Tier), itemLevel: c.level, source: "appeal" });
       await tx.submission.update({ where: { id: s.id }, data: { answerId, estimatedShare: share, estimatedTier: tier, finalTier: tier, points, finalPoints: points, itemId: item.id } });
       await tx.run.update({ where: { id: s.runId }, data: { totalScore: { increment: points }, finalScore: { increment: points } } });
       const xp = applyXp(c.level, c.xp, points);

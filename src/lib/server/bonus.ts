@@ -1,7 +1,7 @@
 import "server-only";
 import type { Character } from "@/generated/prisma/client";
 import { fromDbClass } from "@/lib/character/classes";
-import { BONUS, TRIVIA, TRIVIA_SLOTS, rollBonusDropTier, tierForShare, type Slot, type Tier } from "@/lib/game/config";
+import { BONUS, TRIVIA, TRIVIA_SLOTS, rollBonusDropTier, tierForShare, unlockedSlots, type Slot, type Tier } from "@/lib/game/config";
 import { matchAnswer } from "@/lib/trivia/normalize";
 import { pointsFor } from "@/lib/trivia/scoring";
 import { HttpError } from "./api";
@@ -104,16 +104,17 @@ export async function answerBonus(character: Character, dayKey: string, index: n
     let item = null;
     let equipped = null;
     if (answer && tier) {
-      item = await createDrop(tx, { characterId: fresh.id, cls, slot: bq.slot as Slot, tier: rollBonusDropTier(tier), itemLevel: fresh.level, source: "bonus" });
+      const slots = unlockedSlots(fresh.level);
+      item = await createDrop(tx, { characterId: fresh.id, cls, slot: slots[Math.floor(Math.random() * slots.length)], tier: rollBonusDropTier(tier), itemLevel: fresh.level, source: "bonus" });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: item.slot, equipped: true, tier: { not: "lasauge" } } });
     }
-    await tx.bonusQuestion.update({ where: { id: bq.id }, data: { answerId: answer?.id ?? null, tier, points, itemId: item?.id ?? null } });
+    await tx.bonusQuestion.update({ where: { id: bq.id }, data: { answerId: answer?.id ?? null, tier, points, itemId: item?.id ?? null, ...(item ? { slot: item.slot } : {}) } });
     // XP only — bonus questions never add leaderboard points or battle stamina
     const xp = applyXp(fresh.level, fresh.xp, points);
     await tx.character.update({ where: { id: fresh.id }, data: { level: xp.level, xp: xp.xp } });
     return {
       index,
-      slot: bq.slot as Slot,
+      slot: (item?.slot ?? bq.slot) as Slot,
       prompt: question.prompt,
       rawText: rawText || null,
       correct: !!answer,

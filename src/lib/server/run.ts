@@ -1,7 +1,7 @@
 import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
 import { powerScore } from "@/lib/gear/items";
-import { TRIVIA_SLOTS, SLOT_META, TIER_BY_ID, TRIVIA, WRONG_ANSWER, rollDropTier, tierForShare, type Slot, type Tier } from "@/lib/game/config";
+import { TRIVIA_SLOTS, SLOT_META, TIER_BY_ID, TRIVIA, WRONG_ANSWER, rollDropTier, tierForShare, unlockedSlots, type Slot, type Tier } from "@/lib/game/config";
 import { formatDayShort, msUntilReset } from "@/lib/time/day";
 import { matchAnswer, normalize } from "@/lib/trivia/normalize";
 import { createDrop } from "./drops";
@@ -267,7 +267,9 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
         SELECT COALESCE(SUM("count"), 0) AS total FROM "AnswerDailyCount" WHERE "dayKey" = ${dayKey} AND "questionId" = ${question.id}`;
       share = estimatedShare(Number(count), Number(total), answer.seedPopularity);
       tier = (answer.tier as Tier | null) ?? tierForShare(share);
-      item = await createDrop(tx, { characterId: fresh.id, cls, slot: sub.slot as Slot, tier: rollDropTier(tier), itemLevel: fresh.level, source: "trivia" });
+      // any gear type the hero has unlocked can drop from any question; rarer answer → rarer item
+      const slots = unlockedSlots(fresh.level);
+      item = await createDrop(tx, { characterId: fresh.id, cls, slot: slots[Math.floor(Math.random() * slots.length)], tier: rollDropTier(tier), itemLevel: fresh.level, source: "trivia" });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });
       const egg = rollPet(tier);
       if (egg) petDrop = await grantPet(tx, fresh.id, egg, "daily");
@@ -297,6 +299,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
         points,
         finalPoints: points,
         itemId: item?.id ?? null,
+        ...(item ? { slot: item.slot } : {}),
       },
     });
     await tx.run.update({ where: { id: run.id }, data: { totalScore: { increment: points }, finalScore: { increment: points } } });
@@ -312,7 +315,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
 
     return {
       index,
-      slot: sub.slot as Slot,
+      slot: (item?.slot ?? sub.slot) as Slot,
       prompt: question.prompt,
       rawText: rawText || null,
       correct: !!answer,

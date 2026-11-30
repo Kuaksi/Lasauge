@@ -126,12 +126,12 @@ function Progress({ state, reveal }: { state: QuestState; reveal: AnswerResult |
   if (reveal) answered.set(reveal.index, { index: reveal.index, slot: reveal.slot, tier: reveal.tier, points: reveal.points, correct: reveal.correct });
   return (
     <ol className="mb-3 flex justify-center gap-2" aria-label="Quest progress">
-      {state.slotOrder.map((slot, i) => {
+      {state.slotOrder.map((_slot, i) => {
         const a = answered.get(i);
         const color = a ? (a.tier ? TIER_BY_ID[a.tier].color : "#3a3448") : "#2f383b";
         return (
-          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#1d2224] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`${SLOT_META[slot].label}: ${a ? (a.tier ? TIER_BY_ID[a.tier].label : "no drop") : "not answered"}`}>
-            <span aria-hidden>{SLOT_META[slot].emoji}</span>
+          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#1d2224] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`Question ${i + 1}: ${a ? (a.tier ? `${TIER_BY_ID[a.tier].label} ${SLOT_META[a.slot].label}` : "no drop") : "not answered"}`}>
+            <span aria-hidden>{a?.tier ? SLOT_META[a.slot].emoji : a ? "✗" : i + 1}</span>
             {a && <span className="font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{a.points}</span>}
           </li>
         );
@@ -148,7 +148,7 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
         <p>Seven questions with many right answers. Keep guessing until you hit one. The <b>rarer</b> your answer, the more points and the better the loot. Small typos are fixed for you.</p>
         <ul className="space-y-1 text-[14px]">
           <li>⏳ {TRIVIA.timerSeconds} seconds per question.</li>
-          <li>🎁 Each question drops gear for its slot: {state.slotOrder.map((s) => SLOT_META[s].emoji).join(" ")}</li>
+          <li>🎁 Every right answer drops a random piece of gear (any slot you&apos;ve unlocked). The rarer your answer, the rarer the item.</li>
           <li>💠 Skipped or out of time: no drop, +5 Essence.</li>
         </ul>
         <div className="flex flex-wrap gap-1">
@@ -193,12 +193,11 @@ function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullab
 
   const secs = Math.ceil(left / 1000);
   const pct = (left / q.timerMs) * 100;
-  const meta = SLOT_META[q.slot];
   return (
     <Panel variant="stone" className="mt-2">
       <div className="flex items-center justify-between">
         <span className="border-2 border-[#1d2224] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
-          {meta.emoji} {meta.label} Drop
+          🎁 Loot Drop
         </span>
         <span className="font-pixel text-[13px] text-[#c9c3b6]">{heading ?? `Q${q.index + 1}/${total}`} · {q.difficulty}</span>
       </div>
