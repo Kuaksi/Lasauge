@@ -35,6 +35,10 @@ const WALK = { min: 18, max: 384, speed: 46 };
  */
 function useWalk() {
   const [x, setX] = useState<number>(LEON.heroFeet.x);
+  /** the pet trails behind the hero, smoothed in the same animation frame (no CSS transition = no stutter) */
+  const [petX, setPetX] = useState<number>(LEON.heroFeet.x - 28);
+  const pet = useRef<number>(LEON.heroFeet.x - 28);
+  const face = useRef<"left" | "right">("right");
   const [facing, setFacing] = useState<"left" | "right">("right");
   const [moving, setMoving] = useState(false);
   const target = useRef<number | null>(null);
@@ -70,6 +74,13 @@ function useWalk() {
         pos.current = Math.max(WALK.min, Math.min(WALK.max, pos.current + dir * WALK.speed * dt));
         setX(Math.round(pos.current * 4) / 4);
         setFacing(dir < 0 ? "left" : "right");
+        face.current = dir < 0 ? "left" : "right";
+      }
+      const want = pos.current + (face.current === "right" ? -26 : 26);
+      const next = pet.current + (want - pet.current) * Math.min(1, dt * 5);
+      if (Math.abs(next - pet.current) > 0.01) {
+        pet.current = next;
+        setPetX(Math.round(next * 4) / 4);
       }
       setMoving(!!dir);
       raf = requestAnimationFrame(tick);
@@ -84,7 +95,7 @@ function useWalk() {
   const walkTo = (sceneX: number) => {
     target.current = Math.max(WALK.min, Math.min(WALK.max, sceneX));
   };
-  return { x, facing, moving, walkTo };
+  return { x, petX, facing, moving, walkTo };
 }
 
 /** the burger on the PH Burgers sign (scene px) — a secret */
@@ -175,7 +186,7 @@ export function HubScene() {
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
           </div>
           {hero.pet && (
-            <div className="bob absolute" style={{ left: walk.x * S + (walk.facing === "right" ? -120 : 76), top: LEON.heroFeet.y * S - 44, transition: "left 300ms ease-out" }}>
+            <div className="bob absolute" style={{ left: walk.petX * S - 22, top: LEON.heroFeet.y * S - 44 }}>
               <span className={cn("inline-block", walk.facing === "right" && "-scale-x-100")}><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
             </div>
           )}

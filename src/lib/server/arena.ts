@@ -3,6 +3,7 @@ import { randomInt } from "node:crypto";
 import { parseAppearance } from "@/lib/character/appearance";
 import { fromDbClass, type ClassId } from "@/lib/character/classes";
 import { ARENA, elo, rankFor } from "@/lib/arena/config";
+import { LIVE } from "@/lib/live/config";
 import { triviaWinner, type DuelAnswer } from "@/lib/arena/trivia";
 import type { Action, HeroProfile, InputLog } from "@/lib/combat/engine";
 import { buildProfile } from "@/lib/combat/profile";
@@ -91,7 +92,7 @@ async function pickTriviaQuestions(a: string, b: string): Promise<string[]> {
 export async function arenaLobby(me: Character) {
   await expireDuels();
   const [players, ratings, duels] = await Promise.all([
-    db.character.findMany({ select: { id: true, name: true, class: true, level: true, appearance: true, titles: true, items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true, uniqueId: true, baseType: true } } }, orderBy: { level: "desc" } }),
+    db.character.findMany({ select: { id: true, name: true, class: true, level: true, appearance: true, titles: true, lastSeenAt: true, items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true, uniqueId: true, baseType: true } } }, orderBy: { level: "desc" } }),
     db.arenaRating.findMany(),
     db.duel.findMany({ where: { OR: [{ challengerId: me.id }, { opponentId: me.id }] }, orderBy: { createdAt: "desc" }, take: 200 }),
   ]);
@@ -121,6 +122,7 @@ export async function arenaLobby(me: Character) {
       side,
       foe: names.get(side === "challenger" ? d.opponentId : d.challengerId) ?? "?",
       myTurn: d.status === "open" && myPartLeft(d, side),
+      live: !!(d.data as { live?: unknown }).live,
       winner: d.winnerId ? (d.winnerId === me.id ? "me" : "foe") : null,
       ratingDelta: d.ratingDelta,
       expiresAt: d.expiresAt.toISOString(),
@@ -144,6 +146,7 @@ export async function arenaLobby(me: Character) {
           trivia: { ...trivia, rank: champs.trivia === p.id ? "Lasauge Champion" : rankFor(trivia.rating).name },
           h2h: h2h.get(p.id) ?? { w: 0, l: 0 },
           rival: rival === p.id,
+          online: !!p.lastSeenAt && Date.now() - p.lastSeenAt.getTime() < LIVE.onlineMs,
         };
       }),
     myRanks: { hero: champs.hero === me.id ? "Lasauge Champion" : rankFor(rating(me.id, "hero").rating).name, trivia: champs.trivia === me.id ? "Lasauge Champion" : rankFor(rating(me.id, "trivia").rating).name },
@@ -278,7 +281,7 @@ export async function finishDuelFight(me: Character, duelId: string, inputs: Inp
     const sim = replayDuel(f.seed, f.attacker, f.ghost, inputs);
     const next: HeroData = { fights: { ...data.fights, [side]: { ...f, inputs, result: sim.result, turns: sim.turns } } };
     await tx.duel.update({ where: { id: d.id }, data: { data: json(next) } });
-    const resolved = next.fights.challenger?.result && next.fights.opponent?.result ? await resolve(tx, { ...fresh, data: json(next) } as Duel) : null;
+    const resolved = next.fights.challenger?.result && next.fights.opponent?.result ? await resolveDuel(tx, { ...fresh, data: json(next) } as Duel) : null;
     return { result: sim.result, turns: sim.turns, resolved };
   });
 }
@@ -347,12 +350,12 @@ export async function answerDuelQuestion(me: Character, duelId: string, index: n
 async function maybeResolveTrivia(tx: Tx, d: Duel) {
   const t = d.data as unknown as TriviaData;
   if (t.answers.challenger.length < t.questionIds.length || t.answers.opponent.length < t.questionIds.length) return null;
-  return resolve(tx, d);
+  return resolveDuel(tx, d);
 }
 
 // ───────────── results ─────────────
 
-async function resolve(tx: Tx, d: Duel) {
+export async function resolveDuel(tx: Tx, d: Duel) {
   let winnerId: string | null = null;
   if (d.mode === "hero") {
     const h = d.data as unknown as HeroData;

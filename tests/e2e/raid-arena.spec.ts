@@ -98,3 +98,25 @@ test("arena: hero battle and trivia duel between two players update ratings and 
   await a.goto(`/u/DuelA${stamp}`);
   await expect(a.getByText(new RegExp(`DuelA${stamp} \\d – \\d DuelB${stamp}`))).toBeVisible();
 });
+
+test("live trivia duel: invite pop-up, same question on both screens, rounds resolve together", async ({ browser }) => {
+  test.setTimeout(300_000);
+  const stamp = Date.now().toString().slice(-6);
+  const a = await newHero(browser, /Hunter/, `LiveA${stamp}`);
+  const b = await newHero(browser, /Shaman/, `LiveB${stamp}`);
+  await b.goto("/arena"); // B is online (heartbeat)
+  await a.goto("/arena");
+  await a.locator("li", { hasText: `LiveB${stamp}` }).getByRole("button", { name: /Live duel/ }).click();
+  await expect(a).toHaveURL(/\/arena\/live\//);
+  await expect(b.getByRole("alertdialog", { name: /Live duel invite/ })).toBeVisible({ timeout: 20_000 });
+  await b.getByRole("link", { name: "Join" }).click();
+  await b.getByRole("button", { name: "Join" }).click();
+  await expect(a.getByLabel("Your answer")).toBeVisible({ timeout: 15_000 });
+  await expect(b.getByLabel("Your answer")).toBeVisible({ timeout: 15_000 });
+  const pa = await a.locator("p.font-pixel.text-\\[19px\\]").first().textContent();
+  const pb = await b.locator("p.font-pixel.text-\\[19px\\]").first().textContent();
+  expect(pa).toBe(pb);
+  // nobody answers: every round times out and both screens reach the same result
+  await expect(a.getByText(/YOU WIN!|DEFEAT|DRAW/)).toBeVisible({ timeout: 200_000 });
+  await expect(b.getByText(/YOU WIN!|DEFEAT|DRAW/)).toBeVisible({ timeout: 20_000 });
+});

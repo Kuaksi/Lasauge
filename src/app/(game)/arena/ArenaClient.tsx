@@ -12,8 +12,8 @@ import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 
 type Mode = "hero" | "trivia";
 interface Rating { rating: number; wins: number; losses: number; rank?: string }
-interface Player { id: string; name: string; cls: ClassId; level: number; appearance: Appearance; gear: EquippedTiers; hero: Rating & { rank: string }; trivia: Rating & { rank: string }; h2h: { w: number; l: number }; rival: boolean }
-interface DuelRow { id: string; mode: Mode; fair: boolean; wager: number; status: string; accepted: boolean; side: "challenger" | "opponent"; foe: string; myTurn: boolean; winner: "me" | "foe" | null; ratingDelta: number | null; expiresAt: string; createdAt: string }
+interface Player { id: string; name: string; cls: ClassId; level: number; appearance: Appearance; gear: EquippedTiers; hero: Rating & { rank: string }; trivia: Rating & { rank: string }; h2h: { w: number; l: number }; rival: boolean; online: boolean }
+interface DuelRow { id: string; mode: Mode; fair: boolean; wager: number; status: string; accepted: boolean; side: "challenger" | "opponent"; foe: string; myTurn: boolean; live: boolean; winner: "me" | "foe" | null; ratingDelta: number | null; expiresAt: string; createdAt: string }
 interface Lobby { me: { id: string; hero: Rating; trivia: Rating; essence: number }; players: Player[]; myRanks: Record<Mode, string>; duels: DuelRow[] }
 
 const MODE_LABEL: Record<Mode, string> = { hero: "⚔ Hero Battle", trivia: "🧠 Trivia Duel" };
@@ -48,6 +48,14 @@ export function ArenaClient() {
     setTarget(null);
     void refresh();
     router.push(`/arena/duel/${d.id}`);
+  }
+
+  /** a live trivia duel with someone who's online right now */
+  async function liveDuel(p: Player) {
+    const r = await fetch("/api/arena/live", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ opponentId: p.id }) });
+    const d = await r.json();
+    if (!r.ok) return toast(d.error ?? "Could not invite.", "error");
+    router.push(`/arena/live/${d.id}`);
   }
 
   async function respond(id: string, accept: boolean) {
@@ -86,16 +94,16 @@ export function ArenaClient() {
             {waiting.map((d) => (
               <li key={d.id} className={cn("flex items-center gap-2 rounded border-2 bg-[#262e31] p-1.5", d.myTurn ? "border-gold-400" : "border-[#1d2224]")}>
                 <div className="min-w-0 flex-1 text-[13px]">
-                  <p className="font-pixel">{MODE_LABEL[d.mode]} {d.side === "challenger" ? "vs" : "from"} {d.foe}</p>
+                  <p className="font-pixel">{d.live ? "⚡ Live " : ""}{MODE_LABEL[d.mode]} {d.side === "challenger" ? "vs" : "from"} {d.foe}</p>
                   <p className="text-[11px] text-[#9aa3b5]">{d.fair ? "Fair Fight · " : ""}{d.wager ? `Wager ${d.wager} 💠 · ` : ""}expires {new Date(d.expiresAt).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" })}</p>
                 </div>
                 {d.side === "opponent" && !d.accepted ? (
                   <>
-                    <Button size="sm" variant="green" onClick={() => respond(d.id, true)}>Accept</Button>
+                    <Button size="sm" variant="green" onClick={() => (d.live ? router.push(`/arena/live/${d.id}`) : respond(d.id, true))}>Accept</Button>
                     <Button size="sm" variant="dark" onClick={() => respond(d.id, false)}>Decline</Button>
                   </>
                 ) : (
-                  <Link href={`/arena/duel/${d.id}`}><Button size="sm" variant={d.myTurn ? "gold" : "dark"}>{d.myTurn ? "Play" : "View"}</Button></Link>
+                  <Link href={d.live ? `/arena/live/${d.id}` : `/arena/duel/${d.id}`}><Button size="sm" variant={d.myTurn ? "gold" : "dark"}>{d.myTurn ? "Play" : "View"}</Button></Link>
                 )}
               </li>
             ))}
@@ -107,7 +115,8 @@ export function ArenaClient() {
         <ul className="space-y-1.5">
           {lobby.players.map((p) => (
             <li key={p.id} className="flex items-center gap-2 rounded border-2 border-[#1d2224] bg-[#262e31] p-1.5">
-              <div className="h-14 w-12 shrink-0 overflow-hidden"><div className="-ml-[38px] -mt-[52px]"><PaperDoll appearance={p.appearance} cls={p.cls} gear={p.gear} scale={2} animate={false} label={p.name} /></div></div>
+              <div className="relative h-14 w-12 shrink-0 overflow-hidden">
+                {p.online && <span className="absolute right-0 top-1 z-10 h-3 w-3 rounded-full border-2 border-[#1d2224] bg-[#3fd35c]" aria-label="online now" />}<div className="-ml-[38px] -mt-[52px]"><PaperDoll appearance={p.appearance} cls={p.cls} gear={p.gear} scale={2} animate={false} label={p.name} /></div></div>
               <div className="min-w-0 flex-1">
                 <p className="truncate font-pixel text-[14px]">
                   {p.name} {p.rival && <span className="ml-1 rounded bg-[#d6453c] px-1 text-[10px] text-white">RIVAL</span>}
@@ -115,7 +124,10 @@ export function ArenaClient() {
                 <p className="text-[11px] text-[#9aa3b5]">{CLASSES[p.cls].icon} Lv {p.level} {CLASSES[p.cls].name} · ⚔ {p.hero.rating} {rankIcon(p.hero.rank)} · 🧠 {p.trivia.rating} {rankIcon(p.trivia.rank)}</p>
                 {p.h2h.w + p.h2h.l > 0 && <p className="font-pixel text-[11px] text-[#ffe066]">You {p.h2h.w} – {p.h2h.l} {p.name}</p>}
               </div>
-              <Button size="sm" onClick={() => { setTarget(p); setMode("hero"); setFair(false); setWager(0); }}>Challenge</Button>
+              <div className="flex flex-col gap-1">
+                <Button size="sm" onClick={() => { setTarget(p); setMode("hero"); setFair(false); setWager(0); }}>Challenge</Button>
+                {p.online && <Button size="sm" variant="green" onClick={() => liveDuel(p)}>⚡ Live duel</Button>}
+              </div>
             </li>
           ))}
           {lobby.players.length === 0 && <p className="text-center text-[13px] text-[#c9c3b6]">Nobody else is here yet.</p>}
@@ -144,7 +156,7 @@ export function ArenaClient() {
           <ul className="space-y-0.5 text-[13px]">
             {recent.map((d) => (
               <li key={d.id}>
-                <Link href={`/arena/duel/${d.id}`} className="flex justify-between border-b border-[#3a3448] py-0.5">
+                <Link href={d.live ? `/arena/live/${d.id}` : `/arena/duel/${d.id}`} className="flex justify-between border-b border-[#3a3448] py-0.5">
                   <span>{MODE_LABEL[d.mode]} vs {d.foe}</span>
                   <span className={cn("font-pixel", d.winner === "me" ? "text-[#7be38a]" : d.winner === "foe" ? "text-[#ff8f8f]" : "text-[#9aa3b5]")}>
                     {d.status === "done" ? (d.winner === "me" ? `WIN +${d.ratingDelta ?? 0}` : d.winner === "foe" ? `LOSS −${d.ratingDelta ?? 0}` : "DRAW") : d.status}

@@ -122,3 +122,33 @@ to duel a veteran.
   wager pot, rivalries), decline/expiry refunds, trivia duel resolution.
 - `tests/e2e/raid-arena.spec.ts` — raid support skill + raid fight damage; two players play a Hero Battle and
   a Trivia Duel in the browser and the head-to-head appears on the profile.
+
+## Phase 3 — Live play when you're online together (no realtime service)
+
+Everything is turn-based, so live play works by **polling**: each screen asks the server for the current state
+every second, and the server keeps one shared clock. There is **no extra service and no new environment
+variable** — it uses the same database and the same server checks as the rest of the game. Moves show up within
+about a second. Numbers: `src/lib/live/config.ts`.
+
+- **Online dot** — the app checks in every 30 s (every 5 s on the Arena tab); anyone seen in the last 2 minutes
+  gets a green dot.
+- **⚡ Live Trivia Duel** — tap *Live duel* next to an online friend; they get a pop-up anywhere in the game.
+  The same question appears on both screens at the same moment (3-second countdown), you see
+  "Opponent answered!" when they lock in, both answers are revealed together after each round, best of 5,
+  then *Rematch* (both press it). Counts toward the Trivia Duel rating, like async duels.
+- **🔥 Live Raid Night** — open a lobby on the Raid tab; up to 8 friends join, the host starts. Everyone stands in
+  a row against the weekly boss with their HP bars; each round everyone picks a move and the round resolves when
+  all have (or after 30 s — anyone who hasn't picked is played by their **ghost**, the same AI as in the arena,
+  until they come back). 15 rounds, damage floats above each hero, and the total hits the weekly shared HP with
+  a **+25%** bonus. Uses one of your 3 daily raid fights.
+- Every round is computed and verified on the server (seed + inputs replay), exactly like solo fights.
+
+Tests: `tests/unit/live.integration.test.ts` (presence, a full synchronized live duel with timeouts and
+rematch, a raid night with an AI takeover and the +25% damage), `tests/e2e/raid-arena.spec.ts` (two browsers
+play a live duel).
+
+### Why not a realtime service?
+A websocket service (Ably, Pusher…) would make moves appear instantly instead of within ~1 s, but it needs an
+account and keys, and nothing in a turn-based game needs faster than that. If you ever want it, the live
+endpoints are already separate (`/api/arena/live/*`, `/api/raid/night/*`), so polling could be swapped for
+push messages without changing the game logic.

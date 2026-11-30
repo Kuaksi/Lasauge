@@ -156,6 +156,8 @@ export function RaidClient() {
         </Panel>
       )}
 
+      {raid.status === "active" && <RaidNightPanel fightsLeft={raid.fightsLeft} />}
+
       <div className="lg:grid lg:grid-cols-2 lg:gap-4">
         <Panel title="Damage Meter" className="mt-8">
           {raid.meter.length === 0 ? (
@@ -204,5 +206,57 @@ export function RaidClient() {
         </button>
       )}
     </div>
+  );
+}
+
+interface Lobby { id: string; status: string; host: string; players: string[]; joined: boolean; full: boolean }
+
+/** Live Raid Night: up to 8 heroes fight the boss together in synchronized rounds (+25% damage). */
+function RaidNightPanel({ fightsLeft }: { fightsLeft: number }) {
+  const router = useRouter();
+  const toast = useToast();
+  const [lobbies, setLobbies] = useState<Lobby[]>([]);
+  useEffect(() => {
+    let alive = true;
+    const load = () => fetch("/api/raid/night").then(async (r) => r.ok && alive && setLobbies((await r.json()) as Lobby[]));
+    void load();
+    const iv = setInterval(load, 5000);
+    return () => {
+      alive = false;
+      clearInterval(iv);
+    };
+  }, []);
+  async function create() {
+    const r = await fetch("/api/raid/night", { method: "POST" });
+    const d = await r.json();
+    if (!r.ok) return toast(d.error ?? "Could not open a lobby.", "error");
+    router.push(`/raid/night/${d.id}`);
+  }
+  async function join(id: string) {
+    const r = await fetch(`/api/raid/night/${id}/join`, { method: "POST" });
+    const d = await r.json();
+    if (!r.ok) return toast(d.error ?? "Could not join.", "error");
+    router.push(`/raid/night/${id}`);
+  }
+  return (
+    <Panel title="🔥 Live Raid Night" className="mt-8">
+      <p className="mb-2 text-[13px] text-[#c9c3b6]">Fight the boss together, up to 8 heroes at once. Everyone picks a move each round; anyone who takes longer than 30 s is played by their ghost. Uses one of your raid fights · <b className="text-[#ffe066]">+25% damage</b>.</p>
+      <ul className="space-y-1.5">
+        {lobbies.map((l) => (
+          <li key={l.id} className="flex items-center gap-2 rounded border-2 border-[#1d2224] bg-[#262e31] p-1.5 text-[13px]">
+            <span className="min-w-0 flex-1">
+              <b className="font-pixel">{l.host}&apos;s raid</b> · {l.players.length}/8 · {l.status === "active" ? "fighting!" : "in lobby"}
+              <span className="block truncate text-[11px] text-[#9aa3b5]">{l.players.join(", ")}</span>
+            </span>
+            {l.joined ? (
+              <Button size="sm" onClick={() => router.push(`/raid/night/${l.id}`)}>Open</Button>
+            ) : (
+              <Button size="sm" variant="green" disabled={l.status !== "lobby" || l.full || fightsLeft === 0} onClick={() => join(l.id)}>Join</Button>
+            )}
+          </li>
+        ))}
+      </ul>
+      <Button className="mt-2" block variant="gold" disabled={fightsLeft === 0} onClick={create}>Open a lobby</Button>
+    </Panel>
   );
 }

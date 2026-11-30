@@ -27,12 +27,12 @@ export function weekKeyFor(dayKey: string): string {
   return addDays(dayKey, -weekday);
 }
 
-async function heroProfile(c: Character) {
+export async function heroProfile(c: Character) {
   const equipped = await db.item.findMany({ where: { characterId: c.id, equipped: true } });
   return buildProfile(c.name, fromDbClass(c.class), c.level, equipped, c.talents, { race: parseAppearance(c.appearance).race, party: c.party, loadout: c.loadout, blessings: blessingsFor(c.blessings, dayKeyFor()) });
 }
 
-const tierStageOf = (c: Pick<Character, "highestStage">) => Math.max(1, Math.min(TOTAL_STAGES, c.highestStage + 1));
+export const tierStageOf = (c: Pick<Character, "highestStage">) => Math.max(1, Math.min(TOTAL_STAGES, c.highestStage + 1));
 
 /** Expected damage of one raid fight for a hero (average of a few auto-played fights). */
 export async function estimateFightDamage(c: Character, bossId: string): Promise<number> {
@@ -85,7 +85,7 @@ export async function ensureRaid(now = new Date()): Promise<Raid> {
   }
 }
 
-async function activeBuffs(raidId: string, now: Date) {
+export async function activeBuffs(raidId: string, now: Date) {
   return db.raidBuff.findMany({ where: { raidId, expiresAt: { gt: now } }, orderBy: { expiresAt: "desc" } });
 }
 
@@ -93,7 +93,7 @@ async function activeBuffs(raidId: string, now: Date) {
  * Subtract damage from the shared HP atomically. Returns what was actually dealt and whether this hit killed
  * the boss. The kill is awarded exactly once (killedAt is set only while it's still null).
  */
-async function applyDamage(tx: Tx, raidId: string, c: Pick<Character, "id" | "name">, amount: number, source: "fight" | "trivia"): Promise<{ dealt: number; hp: number; killed: boolean }> {
+export async function applyDamage(tx: Tx, raidId: string, c: Pick<Character, "id" | "name">, amount: number, source: "fight" | "trivia"): Promise<{ dealt: number; hp: number; killed: boolean }> {
   if (amount <= 0) return { dealt: 0, hp: -1, killed: false };
   const rows = await tx.$queryRaw<{ old: bigint; hp: bigint; max: bigint }[]>`
     UPDATE "Raid" r SET hp = GREATEST(o.hp - ${BigInt(Math.round(amount))}, 0)

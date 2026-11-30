@@ -126,6 +126,8 @@ model Character {
   activeTitle      String?
   /// last killed raid whose victory animation this hero has seen
   raidCelebrated   String?
+  /// presence heartbeat (online = seen in the last 2 minutes)
+  lastSeenAt       DateTime?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
   runs             Run[]
@@ -479,4 +481,29 @@ model Duel {
 
   @@index([opponentId, status])
   @@index([challengerId, status])
+}
+
+/// Live Raid Night: up to 8 heroes fight the weekly raid boss together, one synchronized round at a time.
+model RaidSession {
+  id         String    @id @default(cuid())
+  raidId     String
+  hostId     String
+  /// "lobby" | "active" | "done"
+  status     String    @default("lobby")
+  /// character ids in join order
+  players    String[]  @default([])
+  /// { [characterId]: raidFightId } once started
+  fights     Json      @default("{}")
+  /// { [characterId]: Action[] } — one input per finished round
+  inputs     Json      @default("{}")
+  /// { [characterId]: Action } — this round's choices so far
+  pending    Json      @default("{}")
+  round      Int       @default(0)
+  roundStartedAt DateTime?
+  /// characters the AI is playing for (didn't act in time)
+  ghosts     String[]  @default([])
+  createdAt  DateTime  @default(now())
+  finishedAt DateTime?
+
+  @@index([raidId, status])
 }

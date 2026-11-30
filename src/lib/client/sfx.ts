@@ -1,6 +1,7 @@
 "use client";
 /**
- * Chiptune sound effects and music, synthesized with WebAudio (no audio files to license).
+ * Sound effects (chiptune) and background music (original moody synth tracks), synthesized with WebAudio —
+ * no audio files to license.
  * Respects the mute preferences in prefs.ts.
  */
 import type { Tier } from "@/lib/game/config";
@@ -110,32 +111,145 @@ export function playLoot(tier: Tier) {
   }
 }
 
-// ── Background music: a tiny looping chiptune sequencer ──
+// ── Background music: original moody synth tracks (tactical "menu" vibe), scheduled on the audio clock ──
+interface Track {
+  bpm: number;
+  /** one chord (MIDI notes) per bar */
+  chords: number[][];
+  /** bass root per bar */
+  bass: number[];
+  /** 16 steps per bar: 1 = kick, 2 = snare, 3 = kick+snare; hats on every `hat` steps */
+  drums: number[];
+  hat: number;
+  /** bass rhythm: 16 steps (1 = note) */
+  bassRhythm: number[];
+  /** arpeggio pattern over the chord tones (indexes, -1 = rest), 16 steps */
+  arp: number[];
+  padVol: number;
+  cutoff: number;
+}
+const TRACKS: Record<"hub" | "battle", Track> = {
+  // D minor: Dm – Bb – F – C, slow and tense
+  hub: {
+    bpm: 100,
+    chords: [[62, 65, 69], [58, 62, 65], [60, 65, 69], [60, 64, 67]],
+    bass: [38, 34, 41, 36],
+    drums: [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+    hat: 4,
+    bassRhythm: [1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0],
+    arp: [0, -1, 1, -1, 2, -1, 1, -1, 0, -1, 2, -1, 1, -1, -1, -1],
+    padVol: 0.05,
+    cutoff: 900,
+  },
+  // A minor: Am – F – G – Em, driving
+  battle: {
+    bpm: 128,
+    chords: [[69, 72, 76], [65, 69, 72], [67, 71, 74], [64, 67, 71]],
+    bass: [33, 29, 31, 28],
+    drums: [1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1, 0, 2, 0, 0, 1],
+    hat: 2,
+    bassRhythm: [1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1],
+    arp: [0, 1, 2, 1, 0, 1, 2, 1, 0, 2, 1, 2, 0, -1, 2, -1],
+    padVol: 0.035,
+    cutoff: 1400,
+  },
+};
+
 let musicTimer: ReturnType<typeof setInterval> | null = null;
-let musicStep = 0;
-const TRACKS = {
-  hub: { bpm: 96, lead: [72, 0, 76, 79, 77, 0, 76, 74, 72, 0, 74, 76, 74, 0, 0, 0, 69, 0, 72, 76, 74, 0, 72, 71, 72, 0, 0, 0, 0, 0, 0, 0], bass: [48, 48, 55, 55, 53, 53, 50, 50] },
-  battle: { bpm: 140, lead: [69, 72, 76, 72, 69, 72, 77, 76, 74, 71, 67, 71, 74, 76, 74, 71, 69, 72, 76, 81, 79, 76, 72, 69, 71, 74, 76, 74, 72, 71, 69, 0], bass: [45, 45, 52, 52, 43, 43, 50, 50] },
-} as const;
+let musicBus: GainNode | null = null;
+
+function synth(a: AudioContext, out: AudioNode, freq: number, t: number, dur: number, opts: { wave: OscillatorType; vol: number; attack?: number; detune?: number; cutoff?: number }) {
+  const g = a.createGain();
+  const f = a.createBiquadFilter();
+  f.type = "lowpass";
+  f.frequency.value = opts.cutoff ?? 2000;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(opts.vol, t + (opts.attack ?? 0.005));
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  f.connect(g).connect(out);
+  for (const d of opts.detune ? [-opts.detune, opts.detune] : [0]) {
+    const o = a.createOscillator();
+    o.type = opts.wave;
+    o.frequency.value = freq;
+    o.detune.value = d;
+    o.connect(f);
+    o.start(t);
+    o.stop(t + dur + 0.05);
+  }
+}
+
+function drum(a: AudioContext, out: AudioNode, kind: "kick" | "snare" | "hat", t: number) {
+  if (kind === "kick") {
+    const o = a.createOscillator();
+    const g = a.createGain();
+    o.frequency.setValueAtTime(150, t);
+    o.frequency.exponentialRampToValueAtTime(42, t + 0.12);
+    g.gain.setValueAtTime(0.5, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+    o.connect(g).connect(out);
+    o.start(t);
+    o.stop(t + 0.3);
+    return;
+  }
+  const dur = kind === "hat" ? 0.04 : 0.15;
+  const buf = a.createBuffer(1, Math.ceil(a.sampleRate * dur), a.sampleRate);
+  const d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const src = a.createBufferSource();
+  src.buffer = buf;
+  const f = a.createBiquadFilter();
+  f.type = kind === "hat" ? "highpass" : "bandpass";
+  f.frequency.value = kind === "hat" ? 7000 : 1800;
+  const g = a.createGain();
+  g.gain.setValueAtTime(kind === "hat" ? 0.06 : 0.22, t);
+  g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  src.connect(f).connect(g).connect(out);
+  src.start(t);
+}
 
 export function startMusic(track: keyof typeof TRACKS) {
   stopMusic();
   if (getPrefs().musicMuted || typeof window === "undefined") return;
+  const a = audio();
+  if (!a || !master) return;
   const t = TRACKS[track];
-  const stepDur = 60 / t.bpm / 2;
-  musicStep = 0;
+  musicBus = a.createGain();
+  musicBus.gain.value = 0.9;
+  musicBus.connect(master);
+  const bus = musicBus;
+  const step = 60 / t.bpm / 4; // 16th notes
+  let next = a.currentTime + 0.1;
+  let n = 0;
+  // schedule ~150 ms ahead on the audio clock so timing never drifts
   musicTimer = setInterval(() => {
     if (getPrefs().musicMuted) return stopMusic();
-    const n = t.lead[musicStep % t.lead.length];
-    if (n) tone(NOTE(n), 0, stepDur * 0.9, "square", 0.08);
-    if (musicStep % 4 === 0) tone(NOTE(t.bass[(musicStep / 4) % t.bass.length]), 0, stepDur * 3.5, "triangle", 0.14);
-    musicStep++;
-  }, stepDur * 1000);
+    while (next < a.currentTime + 0.15) {
+      const bar = Math.floor(n / 16) % t.chords.length;
+      const s16 = n % 16;
+      const chord = t.chords[bar];
+      if (s16 === 0) for (const note of chord) synth(a, bus, NOTE(note - 12), next, step * 16, { wave: "sawtooth", vol: t.padVol, attack: 0.4, detune: 9, cutoff: t.cutoff });
+      if (t.bassRhythm[s16]) synth(a, bus, NOTE(t.bass[bar]), next, step * 0.9, { wave: "sawtooth", vol: 0.12, cutoff: 420 });
+      const ai = t.arp[s16];
+      if (ai >= 0 && (n >> 6) % 2 === 1) synth(a, bus, NOTE(chord[ai] + 12), next, step * 1.6, { wave: "triangle", vol: 0.05, cutoff: 3000 });
+      const dr = t.drums[s16];
+      if (dr & 1) drum(a, bus, "kick", next);
+      if (dr & 2) drum(a, bus, "snare", next);
+      if (s16 % t.hat === 0) drum(a, bus, "hat", next);
+      next += step;
+      n++;
+    }
+  }, 25);
 }
 
 export function stopMusic() {
   if (musicTimer) clearInterval(musicTimer);
   musicTimer = null;
+  if (musicBus && ctx) {
+    const g = musicBus;
+    g.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.15);
+    setTimeout(() => g.disconnect(), 800);
+  }
+  musicBus = null;
 }
 
 /** Recorded sound clips in /public/sounds (ogg + mp3 so every browser can play one). */
