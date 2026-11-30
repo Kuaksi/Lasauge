@@ -3301,7 +3301,10 @@ Peso | Mexican Peso; Argentine Peso; Chilean Peso; Colombian Peso; Philippine Pe
 Rupee | Indian Rupee; Pakistani Rupee; Sri Lankan Rupee; Nepalese Rupee; Mauritian Rupee; Seychellois Rupee | C
 Canadian Dollar | U
 Australian Dollar | U
-Swiss Franc | Franc; CFA Franc; French Franc; Belgian Franc | U
+Swiss Franc | Franc | U
+CFA Franc | E
+French Franc | E
+Belgian Franc | E
 Yuan | Renminbi; Chinese Yuan; RMB | U
 Ruble | Rouble; Russian Ruble; Belarusian Ruble | U
 Bitcoin | U

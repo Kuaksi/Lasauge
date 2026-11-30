@@ -20368,13 +20368,13 @@
           "Dollar",
           "USD"
         ],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
         "canonical": "Euro",
         "aliases": [],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
@@ -20384,7 +20384,7 @@
           "British Pound",
           "GBP"
         ],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
@@ -20392,7 +20392,7 @@
         "aliases": [
           "Japanese Yen"
         ],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
@@ -20407,7 +20407,7 @@
           "Uruguayan Peso",
           "Dominican Peso"
         ],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
@@ -20420,31 +20420,46 @@
           "Mauritian Rupee",
           "Seychellois Rupee"
         ],
-        "seedPopularity": 0.0383,
+        "seedPopularity": 0.0379,
         "tier": "common"
       },
       {
         "canonical": "Canadian Dollar",
         "aliases": [],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Australian Dollar",
         "aliases": [],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Swiss Franc",
         "aliases": [
-          "Franc",
-          "CFA Franc",
-          "French Franc",
-          "Belgian Franc"
+          "Franc"
         ],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
+      },
+      {
+        "canonical": "CFA Franc",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "French Franc",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Belgian Franc",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
       },
       {
         "canonical": "Yuan",
@@ -20453,7 +20468,7 @@
           "Chinese Yuan",
           "RMB"
         ],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
@@ -20463,13 +20478,13 @@
           "Russian Ruble",
           "Belarusian Ruble"
         ],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Bitcoin",
         "aliases": [],
-        "seedPopularity": 0.0153,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
@@ -20478,7 +20493,7 @@
           "South Korean Won",
           "North Korean Won"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20486,7 +20501,7 @@
         "aliases": [
           "Brazilian Real"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20494,7 +20509,7 @@
         "aliases": [
           "South African Rand"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20503,7 +20518,7 @@
           "Swedish Krona",
           "Icelandic Krona"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20512,7 +20527,7 @@
           "Danish Krone",
           "Norwegian Krone"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20521,7 +20536,7 @@
           "Turkish Lira",
           "Italian Lira"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20529,7 +20544,7 @@
         "aliases": [
           "HKD"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20537,13 +20552,13 @@
         "aliases": [
           "NZD"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Singapore Dollar",
         "aliases": [],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20551,7 +20566,7 @@
         "aliases": [
           "Vietnamese Dong"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20561,7 +20576,7 @@
           "Omani Rial",
           "Yemeni Rial"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20570,7 +20585,7 @@
           "Saudi Riyal",
           "Qatari Riyal"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20581,7 +20596,7 @@
           "Tanzanian Shilling",
           "Somali Shilling"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20591,7 +20606,7 @@
           "Netherlands Antillean Guilder",
           "Caribbean Guilder"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20600,19 +20615,19 @@
           "Mark",
           "Deutschmark"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Drachma",
         "aliases": [],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Peseta",
         "aliases": [],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -20620,7 +20635,7 @@
         "aliases": [
           "Ether"
         ],
-        "seedPopularity": 0.0077,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -54634,7 +54649,9 @@
       },
       {
         "canonical": "Electric Company",
-        "aliases": [],
+        "aliases": [
+          "Electric"
+        ],
         "seedPopularity": 0.0832,
         "tier": "common"
       },
@@ -54799,7 +54816,9 @@
       },
       {
         "canonical": "States Avenue",
-        "aliases": [],
+        "aliases": [
+          "States"
+        ],
         "seedPopularity": 0.0014,
         "tier": "mythic"
       }
