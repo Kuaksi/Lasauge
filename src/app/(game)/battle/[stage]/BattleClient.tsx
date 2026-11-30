@@ -65,8 +65,6 @@ export function BattleClient({ stageId }: { stageId: number }) {
   const [error, setError] = useState<string | null>(null);
   const [banner, setBanner] = useState<{ text: string; big: boolean; id: number } | null>(null);
   const [end, setEnd] = useState<FinishResponse | "verifying" | null>(null);
-  const [log, setLog] = useState<string[]>([]);
-  const [chatOpen, setChatOpen] = useState(false);
   const [ultimate, setUltimate] = useState(false);
   const stage = stageSpec(stageId);
   const skills = SKILLS[hero.cls];
@@ -91,7 +89,6 @@ export function BattleClient({ stageId }: { stageId: number }) {
         reducedMotion: prefersReducedMotion(),
         onBanner: (text, big = false) => {
           setBanner({ text, big, id: Date.now() + Math.random() });
-          setLog((l) => [...l.slice(-40), text]);
         },
       });
       if (destroyed) return arena.current.destroy();
@@ -137,7 +134,6 @@ export function BattleClient({ stageId }: { stageId: number }) {
       play("click");
       inputs.current.push(a);
       const events = b.act(a);
-      for (const e of events) if (e.t === "action") setLog((l) => [...l.slice(-40), `Turn ${b.turn}: ${e.name}`]);
       await arena.current.playEvents(events);
       setSnap(snapshot(b));
       if (b.over) await finish();
@@ -162,7 +158,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
 
   return (
     <div className="fixed inset-0 z-[60] bg-black">
-      <div className="relative mx-auto h-full w-full max-w-[430px] overflow-hidden select-none">
+      <div className="relative h-full w-full overflow-hidden select-none">
         <div ref={mount} className="absolute inset-0 [&_canvas]:!h-full [&_canvas]:!w-full" aria-label={`Boss battle: ${stage.name}`} role="img" />
 
         {/* top-left status */}
@@ -180,18 +176,18 @@ export function BattleClient({ stageId }: { stageId: number }) {
           </div>
         </div>
 
-        {/* top-right menu */}
-        <nav aria-label="Battle menu" className="absolute right-2 top-2 grid grid-cols-3 gap-1">
-          <HudButton label="Shop" icon="⛺" disabled />
-          <Link href="/battle" aria-label="Map"><HudButton label="Map" icon="🗺" /></Link>
-          <Link href="/bag" aria-label="Inventory"><HudButton label="Inventory" icon="🎒" /></Link>
-          <Link href="/hub" aria-label="Menu"><HudButton label="Menu" icon="📖" /></Link>
-          <HudButton label="Chat" icon="💬" onClick={() => setChatOpen((o) => !o)} />
-        </nav>
+        {/* exit the fight */}
+        <Link
+          href="/battle"
+          onClick={(e) => { if (!end && snap && !window.confirm("Leave this fight? It won't count as a win.")) e.preventDefault(); }}
+          className="btn-pixel absolute right-2 top-2 flex h-10 items-center gap-1 bg-k-red px-3 font-pixel text-[14px] text-white"
+        >
+          ✕ Exit
+        </Link>
 
         {/* boss HP */}
         {snap && (
-          <div className="absolute left-1/2 top-[84px] w-[80%] -translate-x-1/2">
+          <div className="absolute left-1/2 top-[84px] w-[80%] max-w-[560px] -translate-x-1/2">
             <p className="text-center font-pixel text-[13px] text-white [text-shadow:2px_2px_0_#000,-1px_-1px_0_#000]">
               {snap.boss.name} {snap.boss.enraged && <span className="text-[#ff6b6b]">· ENRAGED</span>}
             </p>
@@ -215,14 +211,8 @@ export function BattleClient({ stageId }: { stageId: number }) {
           <p key={banner.id} className="pop-in pointer-events-none absolute inset-x-4 top-[28%] text-center font-pixel text-[17px] text-[#ffe066] [text-shadow:2px_2px_0_#000,-2px_-2px_0_#000,2px_-2px_0_#000,-2px_2px_0_#000]">{banner.text}</p>
         ))}
 
-        {chatOpen && (
-          <div className="absolute bottom-[236px] left-2 max-h-40 w-60 overflow-y-auto rounded border-2 border-black bg-black/70 p-2 text-[11px] text-white" aria-live="polite">
-            {log.length ? log.map((l, i) => <p key={i}>{l}</p>) : <p className="text-[#aaa]">Battle log is empty.</p>}
-          </div>
-        )}
-
         {/* turn command menu */}
-        <div className="absolute inset-x-2 bottom-2 rounded-[8px] border-[3px] border-[#1d2224] bg-gradient-to-b from-[#3d484c]/95 to-[#323b3e]/95 p-2 shadow-[0_-3px_0_#1d2224]">
+        <div className="absolute inset-x-2 bottom-2 mx-auto max-w-[560px] rounded-[8px] border-[3px] border-[#1d2224] bg-gradient-to-b from-[#3d484c]/95 to-[#323b3e]/95 p-2 shadow-[0_-3px_0_#1d2224]">
           <p className={cn("mb-1.5 text-center font-pixel text-[13px]", charging ? "animate-pulse text-[#ff8f8f]" : "text-gold-300")} role="status" aria-live="polite">
             {!snap ? "Entering the arena…" : charging ? `⚠ ${snap.boss.name} is charging! Defend or counter!` : busy ? "…" : "Your turn — choose an action"}
           </p>
@@ -312,14 +302,5 @@ function Meter({ label, value, max, color }: { label: string; value: number; max
         <span>{value}/{max}</span>
       </span>
     </div>
-  );
-}
-
-function HudButton({ label, icon, onClick, disabled }: { label: string; icon: string; onClick?: () => void; disabled?: boolean }) {
-  return (
-    <button type="button" onClick={onClick} disabled={disabled} aria-label={disabled ? `${label} (coming soon)` : label} className={cn("flex h-[42px] w-[42px] flex-col items-center justify-center rounded-md border-2 border-black bg-gradient-to-b from-[#ffffff] to-[#d8b980] shadow-[0_2px_0_#000]", disabled && "opacity-60")}>
-      <span aria-hidden className="text-[16px] leading-none">{icon}</span>
-      <span className="font-pixel text-[8px] leading-none text-ink">{label}</span>
-    </button>
   );
 }

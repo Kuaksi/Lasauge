@@ -12,9 +12,20 @@ import { play } from "@/lib/client/sfx";
 import { FRAME, POSE_INDEX, type PoseName } from "@/lib/sprites/hero-manifest";
 import monsterSizes from "@/lib/sprites/monster-sizes.json";
 
-export const VIEW = { w: 360, h: 640 };
-const HERO_POS = { x: 92, y: 450 };
-const BOSS_POS = { x: 248, y: 360 };
+/**
+ * Logical arena size: 360×640 on a phone, widened (or lengthened) to match the screen's shape so the
+ * arena always fills the whole screen — portrait phones get a taller floor, PCs a wide arena.
+ */
+let VIEW = { w: 360, h: 640 };
+let HERO_POS = { x: 92, y: 450 };
+let BOSS_POS = { x: 248, y: 360 };
+function fitView(el: HTMLElement) {
+  const aspect = Math.max(0.3, (el.clientWidth || 360) / (el.clientHeight || 640));
+  VIEW = aspect < 360 / 640 ? { w: 360, h: Math.round(Math.min(900, 360 / aspect)) } : { w: Math.round(Math.min(1400, 640 * aspect)), h: 640 };
+  const cx = VIEW.w / 2;
+  HERO_POS = { x: Math.round(cx - Math.max(88, VIEW.w * 0.2)), y: 450 };
+  BOSS_POS = { x: Math.round(cx + Math.max(68, VIEW.w * 0.14)), y: 360 };
+}
 
 const MONSTER_SIZE = (sprite: string) => (monsterSizes as Record<string, number>)[sprite] ?? 48;
 /** On-screen height: elite bosses ~150 px, arch-bosses ~200 px, whatever the source grid. */
@@ -39,6 +50,7 @@ const wait = (scene: Phaser.Scene, ms: number) => new Promise<void>((r) => scene
 
 export async function createArena(parent: HTMLElement, opts: ArenaOptions): Promise<ArenaController> {
   const PhaserLib = (await import("phaser")).default;
+  fitView(parent);
   const heroSheet = await composeHero({ ...opts.heroLook, view: "side" });
   const echoSheets = await Promise.all(opts.echoes.slice(0, 18).map((e) => composeHero({ ...e, view: "side" }).catch(() => null)));
   const bossDef = opts.stage.enemies[0].def;
@@ -84,7 +96,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
       for (let y = 0; y < VIEW.h; y += 32) for (let x = 0; x < VIEW.w; x += 32) this.add.image(x + 16, y + 16, "floor", rnd() < 0.7 ? 0 : 1 + Math.floor(rnd() * 3)).setDepth(-1000);
       for (let x = 0; x < VIEW.w; x += 32) this.add.image(x + 16, 176, "props", x % 128 === 64 ? 1 : 0).setDepth(200);
-      for (let i = 0; i < 4; i++) this.add.image(20 + rnd() * 320, 230 + rnd() * 300, "props", 2).setDepth(230).setAlpha(0.85);
+      for (let i = 0; i < 4; i++) this.add.image(20 + rnd() * (VIEW.w - 40), 230 + rnd() * 300, "props", 2).setDepth(230).setAlpha(0.85);
 
       this.addHeroTexture("hero", heroSheet);
       // Echo crowd in a loose ring around the boss — other real players' heroes (cosmetic).
@@ -93,7 +105,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
         this.addHeroTexture(`echo-${i}`, c);
         const ang = Math.PI * 0.95 + (i / Math.max(1, echoSheets.length - 1)) * Math.PI * 1.1;
         const ring = 120 + (i % 3) * 26;
-        const x = Math.min(340, Math.max(20, BOSS_POS.x + Math.cos(ang) * ring * 0.95));
+        const x = Math.min(VIEW.w - 20, Math.max(20, BOSS_POS.x + Math.cos(ang) * ring * 0.95));
         const y = Math.min(VIEW.h - 120, Math.max(220, BOSS_POS.y + 30 + Math.sin(ang) * ring * 0.55));
         const spr = this.add.sprite(x, y, `echo-${i}`, 0).setOrigin(0.5, 0.95).setAlpha(0.9).setDepth(y);
         spr.setFlipX(x > BOSS_POS.x);

@@ -113,7 +113,7 @@ export interface PreparedAnswers {
 
 export function prepareAnswers(answers: MatchableAnswer[]): PreparedAnswers {
   const exact = new Map<string, Set<string>>();
-  const keys: { key: string; answerId: string }[] = [];
+  const keys: PreparedAnswers["keys"] = [];
   for (const a of answers) {
     for (const text of [a.canonical, ...a.aliases]) {
       const key = matchKey(text);
