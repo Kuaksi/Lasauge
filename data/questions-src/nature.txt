@@ -7643,6 +7643,89 @@ Ringtail | ringtail cat | L
 Pangolin | L
 Oilbird | M
 Night heron | black-crowned night heron | M
+Bobcat | E
+Serval | E
+Caracal | E
+Sand cat | E
+Fishing cat | E
+Clouded leopard | E
+Brown hyena | E
+Striped hyena | E
+Honey badger | E
+Coyote | E
+Raccoon dog | E
+Maned wolf | E
+Tawny owl | E
+Great horned owl | E
+Eagle owl | E
+Long-eared owl | E
+Screech owl | E
+Elf owl | E
+Southern boobook | Boobook | E
+Morepork | E
+Stone-curlew | E
+Common poorwill | Poorwill | E
+Owlet-nightjar | E
+Angwantibo | E
+Dwarf lemur | E
+Sportive lemur | E
+Woolly lemur | E
+Fork-marked lemur | E
+Greater glider | E
+Cuscus | E
+Bettong | E
+Potoroo | E
+Antechinus | E
+Dunnart | E
+Spiny mouse | E
+Pocket mouse | E
+Wood mouse | E
+Deer mouse | E
+Paca | E
+Springhare | E
+Black rhinoceros | E
+Horseshoe bat | E
+Pipistrelle | E
+Long-eared bat | E
+Ghost bat | E
+Brown bat | E
+Free-tailed bat | E
+Kit fox | E
+Swift fox | E
+Linsang | E
+Palm civet | E
+Olingo | E
+Mink | E
+Pine marten | E
+Eurasian otter | E
+Beaver | E
+Tiger | E
+Wildcat | E
+Leopard gecko | E
+Tokay gecko | E
+Crested gecko | E
+Ball python | E
+Krait | E
+Tuatara | E
+Toad | E
+Red-eyed tree frog | E
+Tree frog | E
+Salamander | E
+Snail | E
+Earthworm | E
+Centipede | E
+Woodlouse | E
+Bed bug | E
+Earwig | E
+Silverfish | E
+Luna moth | E
+Hawk moth | E
+Octopus | E
+Moray eel | E
+Catfish | E
+Eel | E
+Ghost crab | E
+Spectral tarsier | E
 
 ## nat-0036 | medium | Name a part of a plant or flower
 Leaf | leaves | C
@@ -7744,6 +7827,124 @@ Nectary | L
 Tendril | L
 Cambium | M
 Receptacle | M
+Leaf margin | E
+Leaf tip | Leaf apex | E
+Leaf sheath | Sheath | E
+Ligule | E
+Auricle | E
+Axil | E
+Axillary bud | E
+Terminal bud | Apical bud | E
+Lateral bud | E
+Bud scale | E
+Leaf scar | E
+Bundle scar | E
+Growth ring | Tree ring; Annual ring | E
+Canopy | E
+Fibrous root | E
+Adventitious root | E
+Prop root | E
+Buttress root | E
+Pneumatophore | E
+Haustorium | E
+Phyllode | E
+Cladode | E
+Phylloclade | E
+Nectar | E
+Hypanthium | E
+Placenta | E
+Locule | E
+Funiculus | E
+Integument | E
+Nucellus | E
+Embryo sac | E
+Pollen grain | E
+Pollen sac | E
+Connective | E
+Staminode | E
+Corona | E
+Labellum | Lip | E
+Keel | E
+Standard | Banner | E
+Spur | E
+Pappus | E
+Disc floret | E
+Ray floret | E
+Capitulum | Flower head | E
+Umbel | E
+Raceme | E
+Panicle | E
+Spike | E
+Corymb | E
+Cyme | E
+Involucre | E
+Glume | E
+Lemma | E
+Palea | E
+Lodicule | E
+Rachis | E
+Scape | E
+Sporangium | E
+Sorus | E
+Rhizoid | E
+Aril | E
+Elaiosome | E
+Caruncle | E
+Epicotyl | E
+Coleoptile | E
+Coleorhiza | E
+Scutellum | E
+Kernel | E
+Shell | E
+Nut | E
+Stone | Pit | E
+Endocarp | E
+Mesocarp | E
+Exocarp | Epicarp | E
+Rind | Peel | E
+Pulp | Flesh | E
+Pip | E
+Core | E
+Capsule | E
+Achene | E
+Samara | E
+Follicle | E
+Cane | E
+Culm | E
+Tiller | E
+Sucker | E
+Offset | E
+Crown | E
+Pseudobulb | E
+Cork | E
+Cork cambium | Phellogen | E
+Periderm | E
+Endodermis | E
+Pericycle | E
+Casparian strip | E
+Parenchyma | E
+Collenchyma | E
+Sclerenchyma | E
+Tracheid | E
+Vessel element | E
+Sieve tube | E
+Companion cell | E
+Plasmodesmata | E
+Cell wall | E
+Vacuole | E
+Chlorophyll | E
+Meristem | E
+Apical meristem | E
+Spongy mesophyll | Spongy layer | E
+Bundle sheath | E
+Hydathode | E
+Seed head | E
+Sprout | E
+Hair | Hairs | E
+Leaf base | E
+Petiolule | E
+Rachilla | E
+Seedpod | E
 
 ## nat-0037 | medium | Name an animal known for its stripes
 Zebra | Grevy's zebra | C
@@ -7820,6 +8021,50 @@ Zebra mussel | L
 Zebra pleco | L
 Striped marlin | M
 Banded sea krait | M
+Plains zebra | E
+African striped weasel | E
+Lowland streaked tenrec | Streaked tenrec | E
+Ring-tailed mongoose | E
+Banded linsang | E
+Lesser kudu | E
+Eland | E
+Sitatunga | E
+Zebra-tailed lizard | E
+Tiger rattlesnake | E
+Tiger keelback | E
+Scarlet kingsnake | E
+Tiger fish | E
+Zebra loach | E
+Clown loach | E
+Kuhli loach | E
+Zebra lionfish | E
+Convict tang | E
+Oriental sweetlips | E
+Striped catfish | E
+Bannerfish | E
+Zebra bullhead shark | E
+Zebra mantis shrimp | E
+Hoopoe | E
+Zebra dove | E
+Barred owl | E
+Banded kingfisher | E
+Striped owl | E
+Barred antshrike | E
+Zebra longwing | E
+Zebra swallowtail | E
+Plain tiger | E
+Cinnabar moth caterpillar | E
+Striped cucumber beetle | E
+Asian tiger mosquito | Tiger mosquito | E
+Banded garden spider | E
+Toyger | E
+Wild boar piglet | E
+Siberian tiger | E
+Sumatran tiger | E
+Tiger beetle | E
+Tiger snail | E
+Tiger cowrie | E
+Tiger shovelnose catfish | E
 
 ## nat-0038 | easy | Name an animal that lives in rivers or lakes
 Frog | C
@@ -7932,6 +8177,127 @@ Axolotl | L
 Baikal seal | L
 Pacu | M
 Freshwater jellyfish | M
+Smallmouth bass | E
+Largemouth bass | E
+Rainbow trout | E
+Brown trout | E
+Brook trout | E
+Lake trout | E
+Sockeye salmon | E
+Rudd | E
+Dace | E
+Gudgeon | E
+Ide | E
+Huchen | E
+Wels catfish | E
+Channel catfish | E
+Bullhead | E
+Sauger | E
+Yellow perch | E
+Pumpkinseed | E
+Sunfish | E
+Rock bass | E
+Peacock bass | E
+Nile perch | E
+Tigerfish | E
+Barramundi | E
+Murray cod | E
+Golden perch | E
+Mekong giant catfish | E
+Payara | E
+Neon tetra | E
+Discus | E
+Angelfish | E
+Guppy | E
+Killifish | E
+Cichlid | E
+Alligator gar | E
+Beluga sturgeon | E
+Sterlet | E
+Common frog | E
+Leopard frog | E
+Green frog | E
+Pickerel frog | E
+Olm | E
+Siren | E
+Amphiuma | E
+Chinese giant salamander | Giant salamander | E
+Smooth newt | E
+Great crested newt | E
+Nile crocodile | E
+Mugger crocodile | E
+American alligator | E
+Chinese alligator | E
+Black caiman | E
+Spectacled caiman | E
+Map turtle | E
+Musk turtle | E
+Mud turtle | E
+Red-eared slider | E
+Cooter | E
+Matamata | E
+Pig-nosed turtle | E
+Mary River turtle | E
+Nile monitor | E
+Northern water snake | E
+Dice snake | E
+Grass snake | E
+Tentacled snake | E
+Eurasian otter | E
+Giant otter | E
+Pygmy hippopotamus | E
+Rakali | Water rat | E
+Flat-headed cat | E
+Sitatunga | E
+Lechwe | E
+Water buffalo | E
+Moose | E
+Ladoga seal | E
+Saimaa ringed seal | E
+Ganges river dolphin | E
+Indus river dolphin | E
+Irrawaddy dolphin | E
+Tucuxi | E
+Amazonian manatee | E
+West African manatee | E
+Marsh mongoose | Water mongoose | E
+Otter civet | E
+Grey heron | E
+Great blue heron | E
+Canada goose | E
+Wood duck | E
+Mandarin duck | E
+Teal | E
+Goosander | Common merganser | E
+Great crested grebe | E
+Little grebe | Dabchick | E
+Gallinule | E
+Bittern | E
+Night heron | E
+Anhinga | E
+Bald eagle | E
+African fish eagle | E
+Fish owl | E
+Grey wagtail | E
+Sand martin | E
+Reed warbler | E
+Sedge warbler | E
+Spoonbill | E
+Jacana | E
+Snail kite | E
+Ramshorn snail | E
+Apple snail | E
+Quagga mussel | E
+Freshwater pearl mussel | E
+Stonefly | E
+Damselfly | E
+Backswimmer | E
+Water scorpion | E
+Giant water bug | E
+Water mite | E
+Freshwater sponge | E
+Tubifex worm | E
+Planarian | E
 
 ## nat-0039 | medium | Name an extinct animal that isn't a dinosaur
 Dodo | C
@@ -8049,6 +8415,134 @@ Falkland Islands wolf | warrah | L
 Bramble Cay melomys | L
 Xerces blue | M
 Schomburgk's deer | M
+Mylodon | E
+Eremotherium | E
+Giant beaver | Castoroides | E
+Homotherium | E
+American lion | E
+American cheetah | E
+Sivatherium | E
+Daeodon | E
+Hyaenodon | E
+Thylacosmilus | E
+Titanis | E
+Dromornis | E
+Genyornis | E
+Quinkana | E
+Wonambi | E
+Meiolania | E
+Palorchestes | E
+Zygomaturus | E
+Columbian mammoth | E
+Dwarf elephant | E
+Straight-tusked elephant | E
+Stegodon | E
+Bachman's warbler | E
+Poʻouli | E
+Hokkaido wolf | E
+California grizzly bear | E
+Crescent nail-tail wallaby | E
+Eastern hare-wallaby | E
+Maclear's rat | Christmas Island rat | E
+Formosan clouded leopard | E
+Gastric-brooding frog | E
+Rabbs' fringe-limbed treefrog | E
+Round Island burrowing boa | E
+Chinese paddlefish | E
+Belemnite | E
+Orthoceras | E
+Opabinia | E
+Pulmonoscorpius | E
+Quetzalcoatlus | E
+Pteranodon | E
+Rhamphorhynchus | E
+Dimorphodon | E
+Hatzegopteryx | E
+Elasmosaurus | E
+Liopleurodon | E
+Kronosaurus | E
+Pliosaurus | E
+Nothosaurus | E
+Placodus | E
+Tylosaurus | E
+Shonisaurus | E
+Temnodontosaurus | E
+Ophthalmosaurus | E
+Shastasaurus | E
+Stupendemys | E
+Purussaurus | E
+Postosuchus | E
+Phytosaur | E
+Tanystropheus | E
+Edaphosaurus | E
+Moschops | E
+Inostrancevia | E
+Cynognathus | E
+Placerias | E
+Scutosaurus | E
+Mesosaurus | E
+Gigantophis | E
+Eryops | E
+Koolasuchus | E
+Prionosuchus | E
+Diplocaulus | E
+Mastodonsaurus | E
+Ichthyostega | E
+Acanthostega | E
+Xiphactinus | E
+Hybodus | E
+Cladoselache | E
+Stethacanthus | E
+Edestus | E
+Rodhocetus | E
+Dorudon | E
+Josephoartigasia | E
+Phoberomys | E
+Arctotherium | E
+Epicyon | E
+Amphicyon | Bear-dog | E
+Borophagus | E
+Panochthus | E
+Megacerops | Brontotherium | E
+Embolotherium | E
+Arsinoitherium | E
+Coryphodon | E
+Phenacodus | E
+Mesohippus | E
+Merychippus | E
+Hipparion | E
+Hippidion | E
+Synthetoceras | E
+Protoceras | E
+Aepycamelus | E
+Camelops | E
+Titanotylopus | E
+Ancient bison | Bison antiquus | E
+Bison latifrons | E
+Moropus | E
+Steppe mammoth | E
+Pygmy mammoth | E
+Barbourofelis | E
+Machairodus | E
+Megantereon | E
+Xenosmilus | E
+Dinofelis | E
+Megalonyx | E
+Nothrotheriops | E
+Thalassocnus | E
+Odobenocetops | E
+Desmostylus | E
+Homo erectus | E
+Homo habilis | E
+Denisovan | E
+Homo floresiensis | Hobbit | E
+Paranthropus | E
+Ardipithecus | E
+Homo heidelbergensis | E
+Homo naledi | E
+Megaladapis | E
+Archaeoindris | E
+Palaeopropithecus | E
 
 ## nat-0040 | hard | Name a species of deer or antelope
 Reindeer | caribou | C
@@ -8144,6 +8638,61 @@ Pudu | L
 Chinese water deer | L
 Sitatunga | M
 Gerenuk | M
+Kashmir stag | Hangul | E
+Bactrian deer | E
+Siberian roe deer | E
+Reeves's muntjac | E
+Indian muntjac | E
+Giant muntjac | E
+Leaf muntjac | E
+Fea's muntjac | E
+Siberian musk deer | E
+Northern pudu | E
+Taruca | North Andean deer | E
+Red brocket | E
+Grey brocket | E
+Coues deer | E
+Irish elk | Giant deer | E
+Schomburgk's deer | E
+Beisa oryx | East African oryx | E
+Common duiker | Grey duiker | E
+Blue duiker | E
+Bay duiker | E
+Jentink's duiker | E
+Yellow-backed duiker | E
+Maxwell's duiker | E
+Red-flanked duiker | E
+Kirk's dik-dik | E
+Günther's dik-dik | E
+Bates's pygmy antelope | E
+Cape grysbok | E
+Sharpe's grysbok | E
+Mountain reedbuck | E
+Southern reedbuck | E
+Bohor reedbuck | E
+Red lechwe | E
+Black lechwe | E
+Nile lechwe | E
+Uganda kob | E
+White-eared kob | E
+Red hartebeest | E
+Lichtenstein's hartebeest | E
+Coke's hartebeest | Kongoni | E
+Bubal hartebeest | E
+Tiang | E
+Speke's gazelle | E
+Soemmerring's gazelle | E
+Red-fronted gazelle | E
+Rhim gazelle | Slender-horned gazelle | E
+Cuvier's gazelle | E
+Arabian gazelle | E
+Saudi gazelle | E
+Przewalski's gazelle | E
+Giant sable antelope | E
+Black-faced impala | E
+Barbary stag | E
+Visayan spotted deer | E
+Timor deer | E
 
 ## nat-0041 | easy | Name a marsupial
 notes: Any marsupial species or common group name
@@ -8192,6 +8741,97 @@ Leadbeater's possum | E
 Ningaui | L
 Kultarr | L
 Monito del monte | M
+Western grey kangaroo | E
+Antilopine kangaroo | E
+Black wallaroo | E
+Agile wallaby | E
+Swamp wallaby | E
+Red-necked wallaby | E
+Tammar wallaby | E
+Parma wallaby | E
+Black-striped wallaby | E
+Whiptail wallaby | Pretty-face wallaby | E
+Western brush wallaby | E
+Toolache wallaby | E
+Yellow-footed rock-wallaby | E
+Brush-tailed rock-wallaby | E
+Bridled nail-tail wallaby | E
+Rufous hare-wallaby | Mala | E
+Spectacled hare-wallaby | E
+Banded hare-wallaby | E
+Red-legged pademelon | E
+Red-necked pademelon | E
+Tasmanian pademelon | E
+Lumholtz's tree-kangaroo | E
+Bennett's tree-kangaroo | E
+Goodfellow's tree-kangaroo | E
+Matschie's tree-kangaroo | E
+Dingiso | E
+Musky rat-kangaroo | E
+Long-nosed potoroo | E
+Gilbert's potoroo | E
+Long-footed potoroo | E
+Rufous bettong | E
+Burrowing bettong | Boodie | E
+Brush-tailed bettong | Woylie | E
+Tasmanian bettong | E
+Desert rat-kangaroo | E
+Common wombat | Bare-nosed wombat | E
+Northern hairy-nosed wombat | E
+Southern hairy-nosed wombat | E
+Mountain brushtail possum | Bobuck | E
+Scaly-tailed possum | E
+Common ringtail possum | E
+Western ringtail possum | E
+Green ringtail possum | E
+Lemuroid ringtail possum | E
+Striped possum | E
+Mountain pygmy possum | E
+Eastern pygmy possum | E
+Little pygmy possum | E
+Squirrel glider | E
+Mahogany glider | E
+Yellow-bellied glider | E
+Spotted cuscus | E
+Sulawesi bear cuscus | E
+Southern common cuscus | E
+Spotted-tailed quoll | Tiger quoll | E
+Eastern quoll | E
+Northern quoll | E
+Western quoll | Chuditch | E
+Brush-tailed phascogale | Tuan | E
+Red-tailed phascogale | E
+Phascogale | E
+Fat-tailed dunnart | E
+Stripe-faced dunnart | E
+Yellow-footed antechinus | E
+Brown antechinus | E
+Dibbler | E
+Kaluta | E
+Long-nosed bandicoot | E
+Southern brown bandicoot | E
+Eastern barred bandicoot | E
+Western barred bandicoot | E
+Northern brown bandicoot | E
+Golden bandicoot | E
+Pig-footed bandicoot | E
+Lesser bilby | E
+Northern marsupial mole | E
+Common opossum | E
+White-eared opossum | E
+Grey short-tailed opossum | Short-tailed opossum | E
+Mouse opossum | E
+Woolly opossum | E
+Four-eyed opossum | E
+Lutrine opossum | E
+Patagonian opossum | E
+Diprotodon | E
+Marsupial lion | Thylacoleo | E
+Procoptodon | E
+Palorchestes | E
+Zygomaturus | E
+Phalanger | E
+Kangaroo Island kangaroo | E
 
 ## nat-0042 | medium | Name a crustacean
 notes: Any crustacean species or group (horseshoe crabs are not crustaceans)
@@ -8240,6 +8880,75 @@ Tongue-eating louse | E
 Skeleton shrimp | L
 Remipede | L
 Tantulocarid | M
+Edible crab | Brown crab | E
+Shore crab | Green crab | E
+Velvet crab | E
+Porcelain crab | E
+Decorator crab | E
+Box crab | E
+Swimming crab | E
+Chinese mitten crab | Mitten crab | E
+Christmas Island red crab | E
+Land crab | E
+Sally Lightfoot crab | E
+Arrow crab | E
+Boxer crab | Pom-pom crab | E
+Yeti crab | E
+Masked crab | E
+Sponge crab | E
+Spanner crab | Frog crab | E
+Red king crab | E
+Tasmanian giant crab | E
+Jonah crab | E
+Rock crab | E
+Halloween crab | E
+Vampire crab | E
+Mole crab | Sand crab | E
+Soldier crab | E
+American lobster | E
+European lobster | E
+Moreton Bay bug | E
+Balmain bug | E
+Signal crayfish | E
+Red swamp crayfish | E
+Marbled crayfish | Marmorkrebs | E
+White-clawed crayfish | E
+Noble crayfish | E
+Yabby | E
+Marron | E
+Redclaw | E
+Murray crayfish | E
+Tasmanian giant freshwater crayfish | E
+Tiger prawn | E
+King prawn | E
+Whiteleg shrimp | Vannamei | E
+Brown shrimp | E
+Pink shrimp | E
+Ghost shrimp | E
+Glass shrimp | E
+Cherry shrimp | E
+Amano shrimp | E
+Bamboo shrimp | E
+Harlequin shrimp | E
+Peppermint shrimp | E
+Coral banded shrimp | E
+Bumblebee shrimp | E
+Sexy shrimp | E
+Peacock mantis shrimp | E
+Freshwater shrimp | Gammarus; Scud | E
+Mud shrimp | E
+Clam shrimp | E
+Antarctic krill | E
+Sea slater | E
+Gribble | E
+Water louse | Hoglouse | E
+Whale louse | E
+Goose barnacle | E
+Acorn barnacle | E
+Whale barnacle | E
+Sacculina | E
+Cyclops | E
+Triops | E
 
 ## nat-0043 | medium | Name a breed of cattle
 Angus | Aberdeen Angus; Black Angus | C
@@ -8253,7 +8962,7 @@ Guernsey | U
 Brahman | U
 Charolais | U
 Limousin | U
-Simmental | U
+Simmental | Fleckvieh | U
 Shorthorn | U
 Brown Swiss | U
 Galloway | U
@@ -8294,6 +9003,100 @@ Tarentaise | E
 Vaynol | L
 Chillingham | L
 Florida Cracker | M
+Polled Hereford | E
+Speckle Park | E
+Red Brangus | E
+Braford | E
+Droughtmaster | E
+Lowline | Australian Lowline | E
+Illawarra | E
+Bonsmara | E
+Afrikaner | E
+Nguni | E
+Boran | E
+Tuli | E
+Drakensberger | E
+N'Dama | E
+Kuri | E
+Sahiwal | E
+Red Sindhi | E
+Tharparkar | E
+Ongole | E
+Kankrej | E
+Hariana | E
+Kangayam | E
+Rathi | E
+Vechur | E
+Punganur | E
+Hallikar | E
+Guzerat | E
+Indo-Brazil | E
+Criollo | E
+Romosinuano | E
+Hungarian Grey | E
+Podolica | Podolian | E
+Maremmana | E
+Braunvieh | E
+Angeln | E
+Red Holstein | E
+Dutch Belted | Lakenvelder | E
+Meuse-Rhine-Issel | MRIJ | E
+Groningen Whiteheaded | Blaarkop | E
+Danish Red | E
+Swedish Red | E
+Norwegian Red | E
+Icelandic cattle | E
+Shetland cattle | E
+Irish Moiled | E
+British White | E
+White Park | E
+Gloucester | E
+Dairy Shorthorn | E
+Whitebred Shorthorn | E
+Luing | E
+South Devon | E
+Alderney | E
+Parthenaise | E
+Bazadaise | E
+Gasconne | E
+Abondance | E
+Vosgienne | E
+Bretonne Pie Noire | E
+Betizu | E
+Retinta | E
+Rubia Gallega | E
+Asturian Valley | E
+Avileña-Negra Ibérica | E
+Spanish Fighting Bull | Toro de lidia | E
+Barrosã | E
+Mirandesa | E
+Alentejana | E
+Mertolenga | E
+Yakutian cattle | E
+Kalmyk | E
+Kostroma | E
+Yaroslavl | E
+Kholmogory | E
+Red Steppe | E
+Ukrainian Grey | E
+Busha | E
+Boškarin | Istrian cattle | E
+Tyrolean Grey | Grauvieh | E
+Hérens | E
+Japanese Black | E
+Japanese Brown | E
+Hanwoo | E
+Bali cattle | E
+Madura | E
+Corriente | E
+Pineywoods | E
+Randall Lineback | E
+Milking Devon | E
+Barzona | E
+Simbrah | E
+Charbray | E
+Beefalo | E
+Black Baldy | E
 
 ## nat-0044 | easy | Name a kind of parrot
 notes: Any parrot species or common group name (budgies, cockatoos and lorikeets count)
@@ -8343,3 +9146,120 @@ Glaucous macaw | E
 Fig parrot | L
 Pygmy parrot | L
 Vasa parrot | M
+Green-winged macaw | Red-and-green macaw | E
+Blue-throated macaw | E
+Lear's macaw | E
+Great green macaw | E
+Severe macaw | Chestnut-fronted macaw | E
+Red-fronted macaw | E
+Red-shouldered macaw | Hahn's macaw | E
+Blue-winged macaw | Illiger's macaw | E
+Yellow-collared macaw | E
+Cuban macaw | E
+Yellow-headed amazon | Double yellow-headed amazon | E
+Blue-fronted amazon | E
+Orange-winged amazon | E
+Yellow-naped amazon | E
+Red-lored amazon | E
+Mealy amazon | E
+White-fronted amazon | E
+Imperial amazon | Sisserou | E
+Puerto Rican amazon | E
+Lilac-crowned amazon | E
+Cuban amazon | E
+Palm cockatoo | E
+Umbrella cockatoo | White cockatoo | E
+Moluccan cockatoo | Salmon-crested cockatoo | E
+Goffin's cockatoo | Tanimbar corella | E
+Little corella | Bare-eyed cockatoo | E
+Long-billed corella | E
+Red-tailed black cockatoo | E
+Yellow-tailed black cockatoo | E
+Glossy black cockatoo | E
+Carnaby's black cockatoo | E
+Citron-crested cockatoo | E
+Yellow-crested cockatoo | E
+Philippine cockatoo | Red-vented cockatoo | E
+Jenday conure | E
+Green-cheeked conure | E
+Nanday conure | E
+Patagonian conure | Burrowing parrot | E
+Golden conure | Golden parakeet | E
+Blue-crowned conure | E
+Cherry-headed conure | Red-masked parakeet | E
+Mitred conure | E
+Dusky conure | E
+Crimson-bellied conure | E
+Timneh grey parrot | Timneh parrot | E
+Meyer's parrot | E
+Red-bellied parrot | E
+Jardine's parrot | Red-fronted parrot | E
+Cape parrot | E
+Rüppell's parrot | E
+Brown-headed parrot | E
+Fischer's lovebird | E
+Rosy-faced lovebird | Peach-faced lovebird | E
+Masked lovebird | Yellow-collared lovebird | E
+Black-cheeked lovebird | E
+Grey-headed lovebird | Madagascar lovebird | E
+Alexandrine parakeet | E
+Plum-headed parakeet | E
+Moustached parakeet | Red-breasted parakeet | E
+Derbyan parakeet | E
+Echo parakeet | Mauritius parakeet | E
+Great-billed parrot | E
+Australian king parrot | King parrot | E
+Red-winged parrot | E
+Superb parrot | E
+Regent parrot | E
+Princess parrot | E
+Crimson rosella | E
+Eastern rosella | E
+Pale-headed rosella | E
+Western rosella | E
+Green rosella | E
+Australian ringneck | Port Lincoln parrot | E
+Red-rumped parrot | E
+Mulga parrot | E
+Bourke's parrot | E
+Turquoise parrot | E
+Scarlet-chested parrot | E
+Elegant parrot | E
+Blue-winged parrot | E
+Orange-bellied parrot | E
+Golden-shouldered parrot | E
+Hooded parrot | E
+Paradise parrot | E
+Musk lorikeet | E
+Little lorikeet | E
+Purple-crowned lorikeet | E
+Scaly-breasted lorikeet | E
+Varied lorikeet | E
+Red-collared lorikeet | E
+Chattering lory | E
+Black-capped lory | E
+Red lory | E
+Dusky lory | E
+Blue-streaked lory | E
+Kuhl's lorikeet | Rimatara lorikeet | E
+Blue lorikeet | E
+Red-crowned parakeet | E
+Yellow-crowned parakeet | E
+Antipodes parakeet | E
+Norfolk Island kaka | E
+Blue-headed pionus | Blue-headed parrot | E
+White-capped pionus | E
+Bronze-winged pionus | E
+Scaly-headed parrot | Maximilian's pionus | E
+Black-headed caique | E
+White-bellied caique | E
+Pacific parrotlet | Celestial parrotlet | E
+Green-rumped parrotlet | E
+Spectacled parrotlet | E
+Lineolated parakeet | Barred parakeet | E
+Canary-winged parakeet | E
+White-winged parakeet | E
+Grey-cheeked parakeet | E
+Thick-billed parrot | E
+Maroon-fronted parrot | E
+Congo African grey | E
