@@ -9,7 +9,8 @@ import fs from "node:fs";
 import { PNG } from "pngjs";
 import type { PixBuf } from "../../../../src/lib/sprites/pixbuf";
 import { HAIR_COLORS, KEY_COLORS, SKIN_TONES, EYE_COLORS } from "../../../../src/lib/character/appearance";
-import { UNIQUE_BY_ID } from "../../../../src/lib/gear/uniques";
+import { LASAUGE_BY_ID, UNIQUE_BY_ID as MYTHIC_BY_ID } from "../../../../src/lib/gear/uniques";
+const UNIQUE_BY_ID = { ...MYTHIC_BY_ID, ...LASAUGE_BY_ID };
 import { buildHandHeroSprites } from "./build";
 
 const [out, view = "side", cls = "warrior", family = "plate", tierArg = "epic", hairIdx = "2", faceIdx = "0", uniqArg = ""] = process.argv.slice(2);
