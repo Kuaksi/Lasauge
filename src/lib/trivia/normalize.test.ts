@@ -137,3 +137,23 @@ describe("matchAnswer", () => {
     expect(matchAnswer("Final Fantasy VII Remake Intergrade", answers)).toEqual({ kind: "none" });
   });
 });
+
+describe("sound-alike misspellings", () => {
+  const answers = ["Philadelphia", "Bubble gum", "Chicken", "Tiger", "Mississippi", "Zucchini", "Cappuccino"].map((c, i) => ({ id: String(i), canonical: c, aliases: [] }));
+  it.each([
+    ["filadelfia", "Philadelphia"],
+    ["bublegum", "Bubble gum"],
+    ["chiken", "Chicken"],
+    ["tyger", "Tiger"],
+    ["misisipi", "Mississippi"],
+    ["zukini", "Zucchini"],
+    ["capucino", "Cappuccino"],
+  ])("%s counts as %s", (typed, expected) => {
+    const r = matchAnswer(typed, answers);
+    expect(r.kind).toBe("fuzzy");
+    expect(answers[Number((r as { answerId: string }).answerId)].canonical).toBe(expected);
+  });
+  it("still rejects unrelated words", () => {
+    expect(matchAnswer("cheese", answers).kind).toBe("none");
+  });
+});

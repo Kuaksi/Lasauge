@@ -41,6 +41,22 @@ export function matchKey(input: string): string {
   return normalize(input).replace(/ /g, "");
 }
 
+/**
+ * Sound-alike spelling of a match key, so phonetic misspellings still count:
+ * "filadelfia" ≈ "philadelphia", "bubblegum" ≈ "bublegum", "chiken" ≈ "chicken".
+ */
+export function soundKey(key: string): string {
+  return key
+    .replace(/ph/g, "f")
+    .replace(/ck/g, "k")
+    .replace(/qu/g, "kw")
+    .replace(/c(?=[eiy])/g, "s")
+    .replace(/c/g, "k")
+    .replace(/z/g, "s")
+    .replace(/y/g, "i")
+    .replace(/(\p{L})\1+/gu, "$1");
+}
+
 /** Optimal-string-alignment Damerau-Levenshtein distance, with early exit above `max`. */
 export function damerauLevenshtein(a: string, b: string, max = Infinity): number {
   if (a === b) return 0;
@@ -92,7 +108,7 @@ export type MatchResult =
 
 export interface PreparedAnswers {
   exact: Map<string, Set<string>>;
-  keys: { key: string; answerId: string }[];
+  keys: { key: string; sound: string; answerId: string }[];
 }
 
 export function prepareAnswers(answers: MatchableAnswer[]): PreparedAnswers {
@@ -104,7 +120,7 @@ export function prepareAnswers(answers: MatchableAnswer[]): PreparedAnswers {
       if (!key) continue;
       if (!exact.has(key)) exact.set(key, new Set());
       exact.get(key)!.add(a.id);
-      keys.push({ key, answerId: a.id });
+      keys.push({ key, sound: soundKey(key), answerId: a.id });
     }
   }
   return { exact, keys };
@@ -120,10 +136,13 @@ export function matchAnswer(raw: string, answers: MatchableAnswer[] | PreparedAn
   if (exactHits && exactHits.size > 1) return { kind: "ambiguous", answerIds: [...exactHits] };
 
   const best = new Map<string, number>();
-  for (const { key: candidate, answerId } of prepared.keys) {
+  const sound = soundKey(key);
+  for (const { key: candidate, sound: candidateSound, answerId } of prepared.keys) {
     const limit = fuzzyThreshold(candidate.length);
-    if (limit === 0) continue;
-    const d = damerauLevenshtein(key, candidate, limit);
+    // sound-alike spellings count even for short answers ("tyger" → "tiger")
+    const ds = candidateSound.length >= 3 ? damerauLevenshtein(sound, candidateSound, Math.max(limit, 0)) : Infinity;
+    if (limit === 0 && ds !== 0) continue;
+    const d = Math.min(limit === 0 ? Infinity : damerauLevenshtein(key, candidate, limit), ds);
     if (d <= limit) {
       const prev = best.get(answerId);
       if (prev === undefined || d < prev) best.set(answerId, d);
