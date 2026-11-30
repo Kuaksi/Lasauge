@@ -1,0 +1,922 @@
+## geo-0001 | easy | Name a country in Europe
+France | C
+Germany | C
+Italy | C
+Spain | C
+United Kingdom | UK; Britain; Great Britain; England | C
+Portugal | U
+Netherlands | Holland | U
+Greece | U
+Sweden | U
+Norway | U
+Poland | U
+Switzerland | U
+Ireland | U
+Belgium | R
+Austria | R
+Denmark | R
+Finland | R
+Ukraine | R
+Czech Republic | Czechia | E
+Hungary | E
+Croatia | E
+Romania | E
+Slovenia | L
+Montenegro | L
+San Marino | M
+Liechtenstein | M
+
+## geo-0002 | easy | Name a country in Africa
+Egypt | C
+South Africa | C
+Nigeria | C
+Kenya | C
+Morocco | C
+Ethiopia | C
+Ghana | U
+Algeria | U
+Tunisia | U
+Libya | U
+Somalia | U
+Sudan | U
+Uganda | U
+Tanzania | U
+Zimbabwe | R
+Senegal | R
+Cameroon | R
+Rwanda | R
+Ivory Coast | Côte d'Ivoire | R
+Madagascar | R
+Angola | E
+Mali | E
+Namibia | E
+Botswana | E
+Mozambique | E
+Zambia | E
+Burkina Faso | L
+Eritrea | L
+Eswatini | Swaziland | L
+São Tomé and Príncipe | São Tomé | M
+Djibouti | M
+
+## geo-0003 | easy | Name a country located in Asia
+China | C
+Japan | C
+India | C
+South Korea | Korea | C
+Thailand | C
+Vietnam | C
+Indonesia | U
+Philippines | U
+Pakistan | U
+North Korea | U
+Malaysia | U
+Singapore | U
+Mongolia | U
+Afghanistan | R
+Nepal | R
+Bangladesh | R
+Sri Lanka | R
+Cambodia | R
+Taiwan | R
+Laos | E
+Myanmar | Burma | E
+Kazakhstan | E
+Uzbekistan | E
+Bhutan | E
+Kyrgyzstan | L
+Brunei | L
+Tajikistan | L
+Timor-Leste | East Timor | M
+Turkmenistan | M
+
+## geo-0004 | easy | Name a country in North or South America
+United States | USA; US; America; United States of America | C
+Canada | C
+Mexico | C
+Brazil | C
+Argentina | C
+Colombia | C
+Peru | C
+Chile | U
+Cuba | U
+Venezuela | U
+Jamaica | U
+Ecuador | U
+Bolivia | U
+Uruguay | R
+Paraguay | R
+Panama | R
+Costa Rica | R
+Guatemala | R
+Haiti | R
+Honduras | E
+Dominican Republic | E
+El Salvador | E
+Nicaragua | E
+Bahamas | E
+Guyana | L
+Suriname | L
+Belize | L
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | M
+Antigua and Barbuda | Antigua | M
+
+## geo-0005 | easy | Name a US state
+California | C
+Texas | C
+Florida | C
+New York | C
+Alaska | C
+Hawaii | C
+Washington | C
+Arizona | U
+Nevada | U
+Colorado | U
+Illinois | U
+Ohio | U
+Georgia | U
+Michigan | U
+Oregon | R
+Utah | R
+Louisiana | R
+Massachusetts | R
+Tennessee | R
+Pennsylvania | R
+Virginia | E
+Minnesota | E
+Kentucky | E
+Oklahoma | E
+Missouri | E
+Wisconsin | E
+Idaho | L
+Nebraska | L
+Wyoming | L
+North Dakota | M
+Delaware | M
+
+## geo-0006 | easy | Name a capital city in Europe
+Paris | C
+London | C
+Rome | C
+Berlin | C
+Madrid | C
+Amsterdam | C
+Athens | U
+Lisbon | U
+Vienna | U
+Dublin | U
+Brussels | U
+Moscow | U
+Prague | U
+Stockholm | R
+Oslo | R
+Copenhagen | R
+Warsaw | R
+Budapest | R
+Helsinki | R
+Bern | Berne | E
+Bucharest | E
+Kyiv | Kiev | E
+Reykjavík | E
+Belgrade | E
+Ljubljana | L
+Tallinn | L
+Vilnius | L
+Chișinău | Kishinev | M
+Vaduz | M
+
+## geo-0007 | medium | Name a river in Europe
+Thames | River Thames | C
+Danube | C
+Rhine | C
+Seine | C
+Volga | C
+Loire | U
+Tiber | U
+Rhône | U
+Elbe | U
+Po | R
+Shannon | R
+Severn | R
+Tagus | Tajo; Tejo | R
+Dnieper | Dnipro | R
+Ebro | E
+Oder | Odra | E
+Vistula | Wisła | E
+Douro | Duero | E
+Garonne | E
+Arno | E
+Prut | L
+Meuse | Maas | L
+Ural | Ural River | L
+Guadalquivir | M
+Mosel | Moselle | M
+
+## geo-0008 | easy | Name an ocean or a sea
+Pacific Ocean | Pacific | C
+Atlantic Ocean | Atlantic | C
+Indian Ocean | Indian | C
+Arctic Ocean | Arctic | C
+Mediterranean Sea | Mediterranean | C
+Southern Ocean | Antarctic Ocean | C
+Caribbean Sea | Caribbean | U
+Red Sea | U
+Dead Sea | U
+Black Sea | U
+North Sea | U
+Caspian Sea | Caspian | U
+Baltic Sea | Baltic | R
+South China Sea | R
+Arabian Sea | R
+Aegean Sea | Aegean | R
+Adriatic Sea | Adriatic | R
+Sea of Japan | East Sea | E
+Bering Sea | E
+Tasman Sea | E
+Coral Sea | E
+Ionian Sea | Ionian | E
+Sargasso Sea | L
+Yellow Sea | L
+Sea of Okhotsk | Okhotsk | L
+Weddell Sea | M
+Sea of Azov | Azov | M
+
+## geo-0009 | medium | Name a desert
+Sahara | Sahara Desert | C
+Gobi | Gobi Desert | C
+Mojave | Mojave Desert | C
+Antarctic Desert | Antarctica | U
+Atacama | Atacama Desert | C
+Kalahari | Kalahari Desert | C
+Arabian Desert | U
+Sonoran Desert | Sonoran | U
+Namib | Namib Desert | U
+Painted Desert | R
+Great Victoria Desert | R
+Thar | Thar Desert; Great Indian Desert | R
+Chihuahuan Desert | Chihuahuan | R
+Great Basin Desert | Great Basin | E
+Taklamakan | Taklamakan Desert; Taklimakan | E
+Simpson Desert | E
+Rub' al Khali | Empty Quarter | E
+Negev | Negev Desert | E
+Arctic Desert | Arctic | L
+Karakum | Karakum Desert | L
+Syrian Desert | L
+Dasht-e Kavir | Great Salt Desert | M
+Danakil Desert | Danakil | M
+
+## geo-0010 | easy | Name an island nation
+Japan | C
+United Kingdom | UK; Britain; Great Britain | C
+Iceland | C
+Australia | C
+New Zealand | C
+Madagascar | C
+Cuba | C
+Ireland | U
+Philippines | U
+Indonesia | U
+Jamaica | U
+Sri Lanka | U
+Fiji | U
+Malta | R
+Cyprus | R
+Bahamas | R
+Taiwan | R
+Singapore | R
+Maldives | R
+Haiti | E
+Barbados | E
+Mauritius | E
+Seychelles | E
+Samoa | E
+Tonga | L
+Vanuatu | L
+Bahrain | L
+Nauru | M
+Tuvalu | M
+
+## geo-0011 | medium | Name a country whose flag is only red, white and blue
+notes: Flags whose colours are only red, white and blue (as of 2025)
+United States | USA; US; America | C
+United Kingdom | UK; Britain; Great Britain | C
+France | C
+Australia | C
+Netherlands | Holland | C
+Russia | C
+New Zealand | U
+Norway | U
+Iceland | U
+Cuba | U
+Chile | U
+Panama | R
+Thailand | R
+Czech Republic | Czechia | R
+Costa Rica | R
+Luxembourg | R
+Liberia | E
+North Korea | E
+Taiwan | E
+Slovakia | E
+Laos | L
+Samoa | L
+Cambodia | L
+Nepal | M
+
+## geo-0012 | medium | Name an Arab country
+notes: Members of the Arab League (as of 2025)
+Saudi Arabia | C
+Egypt | C
+United Arab Emirates | UAE; Emirates | C
+Iraq | C
+Syria | C
+Morocco | C
+Jordan | U
+Lebanon | U
+Qatar | U
+Kuwait | U
+Yemen | U
+Libya | U
+Oman | R
+Algeria | R
+Tunisia | R
+Bahrain | R
+Palestine | State of Palestine | R
+Sudan | E
+Somalia | E
+Mauritania | L
+Djibouti | L
+Comoros | M
+
+## geo-0013 | medium | Name a capital city in Asia
+Tokyo | C
+Beijing | Peking | C
+Seoul | C
+Bangkok | C
+New Delhi | Delhi | C
+Hanoi | U
+Manila | U
+Jakarta | U
+Singapore | U
+Kuala Lumpur | U
+Taipei | U
+Kabul | R
+Islamabad | R
+Kathmandu | R
+Dhaka | R
+Pyongyang | R
+Ulaanbaatar | Ulan Bator | E
+Phnom Penh | E
+Tehran | E
+Baghdad | E
+Vientiane | L
+Astana | Nur-Sultan | L
+Tashkent | L
+Thimphu | M
+Bandar Seri Begawan | M
+
+## geo-0014 | medium | Name a mountain range
+Himalayas | Himalaya | C
+Alps | C
+Rocky Mountains | Rockies | C
+Andes | C
+Appalachian Mountains | Appalachians | C
+Pyrenees | U
+Atlas Mountains | Atlas | U
+Ural Mountains | Urals | U
+Sierra Nevada | U
+Carpathian Mountains | Carpathians | U
+Cascade Range | Cascades | R
+Apennines | R
+Dolomites | R
+Great Dividing Range | R
+Hindu Kush | R
+Karakoram | E
+Caucasus Mountains | Caucasus | E
+Scottish Highlands | Highlands | E
+Blue Ridge Mountains | Blue Ridge | E
+Zagros Mountains | Zagros | L
+Drakensberg | L
+Tian Shan | Tien Shan | L
+Transantarctic Mountains | M
+Brooks Range | M
+
+## geo-0015 | easy | Name a famous world landmark
+Eiffel Tower | C
+Statue of Liberty | C
+Great Wall of China | Great Wall | C
+Big Ben | Elizabeth Tower | C
+Colosseum | Coliseum | C
+Pyramids of Giza | Great Pyramid; Pyramids; Great Pyramid of Giza | C
+Taj Mahal | C
+Machu Picchu | U
+Sydney Opera House | U
+Leaning Tower of Pisa | Tower of Pisa | U
+Golden Gate Bridge | U
+Christ the Redeemer | U
+Stonehenge | U
+Mount Rushmore | U
+Acropolis | Parthenon | R
+Petra | R
+Sagrada Família | R
+Angkor Wat | R
+Burj Khalifa | R
+Chichén Itzá | E
+Tower Bridge | E
+Neuschwanstein Castle | Neuschwanstein | E
+Moai | Easter Island statues | E
+Alhambra | L
+Brandenburg Gate | L
+Hagia Sophia | L
+Borobudur | M
+Great Mosque of Djenné | Djenné Mosque | M
+
+## geo-0016 | easy | Name a country where Spanish is an official language
+notes: Includes Puerto Rico
+Spain | C
+Mexico | C
+Argentina | C
+Colombia | C
+Peru | C
+Chile | C
+Cuba | U
+Venezuela | U
+Ecuador | U
+Bolivia | U
+Puerto Rico | U
+Uruguay | R
+Paraguay | R
+Costa Rica | R
+Guatemala | R
+Panama | R
+Dominican Republic | E
+Honduras | E
+El Salvador | L
+Nicaragua | L
+Equatorial Guinea | M
+
+## geo-0017 | easy | Name a country where English is an official language
+notes: Official or de facto national language (as of 2025)
+United States | USA; US; America | C
+United Kingdom | UK; Britain; Great Britain; England | C
+Canada | C
+Australia | C
+New Zealand | C
+Ireland | C
+India | C
+South Africa | U
+Jamaica | U
+Nigeria | U
+Singapore | U
+Philippines | U
+Kenya | U
+Ghana | R
+Malta | R
+Pakistan | R
+Bahamas | R
+Uganda | R
+Zimbabwe | R
+Barbados | E
+Fiji | E
+Botswana | E
+Belize | E
+Guyana | E
+Trinidad and Tobago | Trinidad | E
+Sierra Leone | L
+Liberia | L
+Rwanda | L
+Malawi | M
+Namibia | M
+
+## geo-0018 | medium | Name a landlocked country
+Switzerland | C
+Austria | C
+Mongolia | C
+Nepal | C
+Afghanistan | C
+Bolivia | C
+Hungary | U
+Czech Republic | Czechia | U
+Paraguay | U
+Luxembourg | U
+Vatican City | Vatican; Holy See | U
+Ethiopia | U
+Kazakhstan | U
+Slovakia | R
+Liechtenstein | R
+Bhutan | R
+Uganda | R
+Zimbabwe | R
+Belarus | R
+Serbia | R
+Laos | E
+Rwanda | E
+Mali | E
+Chad | E
+Botswana | E
+Andorra | E
+Lesotho | L
+Burkina Faso | L
+North Macedonia | Macedonia | L
+Eswatini | Swaziland | M
+Kyrgyzstan | M
+
+## geo-0019 | medium | Name a US state capital
+Sacramento | C
+Austin | C
+Boston | C
+Atlanta | C
+Denver | C
+Honolulu | C
+Phoenix | U
+Albany | U
+Tallahassee | U
+Nashville | U
+Salt Lake City | U
+Indianapolis | U
+Columbus | R
+Springfield | R
+Richmond | R
+Raleigh | R
+Juneau | R
+Olympia | R
+Baton Rouge | E
+Santa Fe | E
+Carson City | E
+Boise | E
+Harrisburg | E
+Lansing | E
+Montpelier | L
+Pierre | L
+Bismarck | L
+Cheyenne | M
+Frankfort | M
+
+## geo-0020 | easy | Name a city in the United States
+New York City | New York; NYC | C
+Los Angeles | LA | C
+Chicago | C
+Houston | C
+Miami | C
+San Francisco | C
+Las Vegas | C
+Boston | U
+Seattle | U
+Philadelphia | U
+Dallas | U
+Atlanta | U
+Washington, D.C. | Washington; DC | U
+Denver | U
+Phoenix | R
+San Diego | R
+Detroit | R
+New Orleans | R
+Nashville | R
+Austin | R
+Orlando | R
+Portland | E
+Minneapolis | E
+San Antonio | E
+Baltimore | E
+Pittsburgh | E
+Memphis | E
+Albuquerque | L
+Omaha | L
+Anchorage | L
+Duluth | M
+Spokane | M
+
+## geo-0021 | easy | Name a city in Italy
+Rome | Roma | C
+Milan | Milano | C
+Venice | Venezia | C
+Florence | Firenze | C
+Naples | Napoli | C
+Pisa | C
+Turin | Torino | U
+Verona | U
+Bologna | U
+Genoa | Genova | U
+Palermo | U
+Siena | R
+Bari | R
+Catania | R
+Trieste | R
+Parma | R
+Padua | Padova | E
+Modena | E
+Bergamo | E
+Perugia | E
+Cagliari | E
+Lecce | L
+Ravenna | L
+Matera | L
+Brescia | M
+Taranto | M
+
+## geo-0022 | medium | Name a city in Germany
+Berlin | C
+Munich | München | C
+Hamburg | C
+Frankfurt | C
+Cologne | Köln | C
+Stuttgart | U
+Düsseldorf | U
+Dresden | U
+Leipzig | U
+Nuremberg | Nürnberg | U
+Bremen | U
+Hanover | Hannover | R
+Dortmund | R
+Bonn | R
+Heidelberg | R
+Essen | R
+Freiburg | E
+Mainz | E
+Aachen | E
+Potsdam | E
+Rostock | E
+Lübeck | L
+Würzburg | L
+Regensburg | L
+Bielefeld | M
+Magdeburg | M
+
+## geo-0023 | medium | Name a Japanese city
+Tokyo | C
+Osaka | C
+Kyoto | C
+Hiroshima | C
+Nagasaki | C
+Yokohama | U
+Sapporo | U
+Kobe | U
+Nagoya | U
+Fukuoka | U
+Nara | R
+Sendai | R
+Kawasaki | R
+Naha | R
+Fukushima | R
+Kamakura | E
+Kanazawa | E
+Hakodate | E
+Kagoshima | E
+Niigata | L
+Okayama | L
+Kumamoto | L
+Kitakyushu | M
+Hamamatsu | M
+
+## geo-0024 | medium | Name a city in Australia
+Sydney | C
+Melbourne | C
+Brisbane | C
+Perth | C
+Adelaide | C
+Canberra | C
+Darwin | U
+Hobart | U
+Gold Coast | U
+Cairns | U
+Alice Springs | U
+Newcastle | R
+Townsville | R
+Geelong | R
+Wollongong | R
+Launceston | E
+Ballarat | E
+Bendigo | E
+Toowoomba | E
+Broome | L
+Kalgoorlie | L
+Wagga Wagga | L
+Rockhampton | M
+Mildura | M
+
+## geo-0025 | medium | Name a Greek island
+Crete | C
+Santorini | Thira; Thera | C
+Mykonos | C
+Corfu | C
+Rhodes | C
+Kos | U
+Zakynthos | Zante | U
+Lesbos | Lesvos | U
+Kefalonia | Cephalonia | U
+Ithaca | U
+Naxos | R
+Paros | R
+Skiathos | R
+Hydra | R
+Patmos | R
+Samos | E
+Chios | E
+Milos | E
+Aegina | E
+Delos | E
+Euboea | Evia | L
+Skopelos | L
+Karpathos | L
+Folegandros | M
+Samothrace | Samothraki | M
+
+## geo-0026 | medium | Name a lake
+Lake Superior | Superior | C
+Lake Michigan | C
+Lake Victoria | C
+Lake Tahoe | Tahoe | C
+Loch Ness | C
+Lake Erie | Erie | C
+Lake Huron | Huron | U
+Lake Ontario | U
+Lake Baikal | Baikal | U
+Lake Titicaca | Titicaca | U
+Lake Geneva | Lac Léman | U
+Lake Como | Como | U
+Great Salt Lake | R
+Caspian Sea | R
+Lake Tanganyika | Tanganyika | R
+Lake Garda | Garda | R
+Crater Lake | R
+Lake Malawi | Lake Nyasa | E
+Lake Constance | Bodensee | E
+Lake Winnipeg | E
+Lake Mead | E
+Lake Balaton | Balaton | L
+Lake Ladoga | Ladoga | L
+Great Bear Lake | L
+Lake Maracaibo | M
+Lake Kivu | M
+
+## geo-0027 | medium | Name a volcano
+Mount Vesuvius | Vesuvius | C
+Mount Etna | Etna | C
+Mount St. Helens | St Helens | C
+Mount Fuji | Fuji | C
+Kilauea | C
+Krakatoa | Krakatau | U
+Mauna Loa | U
+Eyjafjallajökull | U
+Yellowstone Caldera | Yellowstone | U
+Mount Kilimanjaro | Kilimanjaro | U
+Stromboli | R
+Mount Pinatubo | Pinatubo | R
+Popocatépetl | R
+Mauna Kea | R
+Mount Rainier | Rainier | R
+Mount Tambora | Tambora | E
+Hekla | E
+Cotopaxi | E
+Mount Teide | Teide | E
+Mount Erebus | Erebus | L
+Mount Pelée | Pelée | L
+Nyiragongo | L
+Sakurajima | M
+Paricutín | M
+
+## geo-0028 | easy | Name a country that starts with the letter S
+Spain | C
+Sweden | C
+Switzerland | C
+Saudi Arabia | C
+South Africa | C
+South Korea | C
+Singapore | U
+Somalia | U
+Sudan | U
+Serbia | U
+Sri Lanka | U
+Syria | U
+Senegal | R
+Slovakia | R
+Slovenia | R
+South Sudan | R
+San Marino | R
+Samoa | E
+Sierra Leone | E
+Suriname | E
+Seychelles | E
+Solomon Islands | L
+Saint Lucia | St Lucia | L
+São Tomé and Príncipe | São Tomé | L
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | M
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | M
+
+## geo-0029 | medium | Name a US national park
+Yellowstone | Yellowstone National Park | C
+Yosemite | Yosemite National Park | C
+Grand Canyon | Grand Canyon National Park | C
+Zion | Zion National Park | C
+Everglades | Everglades National Park | C
+Glacier | Glacier National Park | U
+Rocky Mountain | Rocky Mountain National Park | U
+Arches | Arches National Park | U
+Acadia | Acadia National Park | U
+Great Smoky Mountains | Smoky Mountains | U
+Grand Teton | Grand Teton National Park | U
+Bryce Canyon | Bryce Canyon National Park | R
+Joshua Tree | Joshua Tree National Park | R
+Death Valley | Death Valley National Park | R
+Sequoia | Sequoia National Park | R
+Olympic | Olympic National Park | R
+Denali | Denali National Park | R
+Redwood | Redwood National Park | E
+Mount Rainier | Mount Rainier National Park | E
+Crater Lake | Crater Lake National Park | E
+Shenandoah | Shenandoah National Park | E
+Big Bend | Big Bend National Park | E
+Mammoth Cave | Mammoth Cave National Park | L
+Carlsbad Caverns | Carlsbad Caverns National Park | L
+Dry Tortugas | Dry Tortugas National Park | L
+Isle Royale | Isle Royale National Park | M
+Gates of the Arctic | Gates of the Arctic National Park | M
+
+## geo-0030 | medium | Name a country that uses the euro
+notes: Eurozone members plus countries that use the euro without being members (as of 2026)
+France | C
+Germany | C
+Italy | C
+Spain | C
+Netherlands | Holland | C
+Belgium | C
+Portugal | U
+Greece | U
+Ireland | U
+Austria | U
+Finland | U
+Luxembourg | R
+Monaco | R
+Malta | R
+Croatia | R
+Cyprus | R
+Slovakia | R
+Slovenia | E
+Estonia | E
+Latvia | E
+Lithuania | E
+Bulgaria | E
+Vatican City | Vatican; Holy See | E
+San Marino | L
+Andorra | L
+Montenegro | L
+Kosovo | M
+
+## geo-0031 | hard | Name a famous waterfall
+Niagara Falls | Niagara | C
+Victoria Falls | Mosi-oa-Tunya | C
+Angel Falls | Kerepakupai Merú | C
+Iguazu Falls | Iguazu; Iguaçu; Iguassu Falls | C
+Yosemite Falls | C
+Horseshoe Falls | U
+Gullfoss | U
+Multnomah Falls | U
+Skógafoss | U
+Seljalandsfoss | R
+Sutherland Falls | R
+Kaieteur Falls | R
+Plitvice Falls | Plitvice | R
+Reichenbach Falls | R
+Rhine Falls | E
+Tugela Falls | E
+Havasu Falls | E
+Dettifoss | E
+Bridalveil Fall | Bridalveil Falls | L
+Jog Falls | L
+Gocta Falls | Gocta | L
+Kjosfossen | M
+Ruacana Falls | M
+
+## geo-0032 | medium | Name a country that has a king, queen or other monarch
+notes: Current monarchies as of 2025, including Commonwealth realms
+United Kingdom | UK; Britain; Great Britain; England | C
+Spain | C
+Saudi Arabia | C
+Netherlands | Holland | C
+Sweden | C
+Norway | C
+Denmark | C
+Japan | C
+Belgium | U
+Thailand | U
+Monaco | U
+Morocco | U
+Jordan | U
+Canada | U
+Australia | U
+Luxembourg | R
+Liechtenstein | R
+Bhutan | R
+Qatar | R
+New Zealand | R
+Brunei | E
+Oman | E
+Kuwait | E
+Cambodia | E
+Bahrain | E
+Tonga | L
+Malaysia | L
+Lesotho | L
+Eswatini | Swaziland | M
+Andorra | M

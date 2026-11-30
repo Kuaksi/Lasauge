@@ -1,0 +1,5795 @@
+[
+  {
+    "id": "geo-0001",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country in Europe",
+    "answers": [
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.1027,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [],
+        "seedPopularity": 0.1027,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.1027,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.1027,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ],
+        "seedPopularity": 0.1027,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Poland",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Switzerland",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "seedPopularity": 0.0411,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.0205,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Austria",
+        "aliases": [],
+        "seedPopularity": 0.0205,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Denmark",
+        "aliases": [],
+        "seedPopularity": 0.0205,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0205,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ukraine",
+        "aliases": [],
+        "seedPopularity": 0.0205,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Czech Republic",
+        "aliases": [
+          "Czechia"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hungary",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Romania",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Montenegro",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "San Marino",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Liechtenstein",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0002",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country in Africa",
+    "answers": [
+      {
+        "canonical": "Egypt",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nigeria",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kenya",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Morocco",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ethiopia",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ghana",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Algeria",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tunisia",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Libya",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Somalia",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sudan",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uganda",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tanzania",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Senegal",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cameroon",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rwanda",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ivory Coast",
+        "aliases": [
+          "Côte d'Ivoire"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Madagascar",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Angola",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mali",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Namibia",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Botswana",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mozambique",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zambia",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burkina Faso",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eritrea",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eswatini",
+        "aliases": [
+          "Swaziland"
+        ],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "São Tomé and Príncipe",
+        "aliases": [
+          "São Tomé"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Djibouti",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0003",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country located in Asia",
+    "answers": [
+      {
+        "canonical": "China",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Korea",
+        "aliases": [
+          "Korea"
+        ],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thailand",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vietnam",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Indonesia",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Philippines",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pakistan",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "North Korea",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malaysia",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mongolia",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Afghanistan",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nepal",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bangladesh",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sri Lanka",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cambodia",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Taiwan",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Laos",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Myanmar",
+        "aliases": [
+          "Burma"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kazakhstan",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uzbekistan",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bhutan",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kyrgyzstan",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Brunei",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tajikistan",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Timor-Leste",
+        "aliases": [
+          "East Timor"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Turkmenistan",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0004",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country in North or South America",
+    "answers": [
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America",
+          "United States of America"
+        ],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mexico",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brazil",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Argentina",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Colombia",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Peru",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chile",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cuba",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Venezuela",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ecuador",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bolivia",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uruguay",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paraguay",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panama",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Costa Rica",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Guatemala",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Haiti",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Honduras",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dominican Republic",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "El Salvador",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nicaragua",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Guyana",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Suriname",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Belize",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saint Kitts and Nevis",
+        "aliases": [
+          "St Kitts and Nevis",
+          "Saint Kitts",
+          "St Kitts"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Antigua and Barbuda",
+        "aliases": [
+          "Antigua"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0005",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a US state",
+    "answers": [
+      {
+        "canonical": "California",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Texas",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Florida",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "New York",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alaska",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hawaii",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Washington",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Arizona",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nevada",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Colorado",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Illinois",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ohio",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Georgia",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Michigan",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oregon",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Utah",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Louisiana",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Massachusetts",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tennessee",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pennsylvania",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Virginia",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Minnesota",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kentucky",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oklahoma",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Missouri",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wisconsin",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Idaho",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nebraska",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wyoming",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "North Dakota",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Delaware",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0006",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a capital city in Europe",
+    "answers": [
+      {
+        "canonical": "Paris",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "London",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rome",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Berlin",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Madrid",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amsterdam",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Athens",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lisbon",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vienna",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dublin",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Brussels",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Moscow",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Prague",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stockholm",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oslo",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Copenhagen",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Warsaw",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Budapest",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Helsinki",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bern",
+        "aliases": [
+          "Berne"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bucharest",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kyiv",
+        "aliases": [
+          "Kiev"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Reykjavík",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Belgrade",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ljubljana",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tallinn",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vilnius",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chișinău",
+        "aliases": [
+          "Kishinev"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Vaduz",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0007",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a river in Europe",
+    "answers": [
+      {
+        "canonical": "Thames",
+        "aliases": [
+          "River Thames"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Danube",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rhine",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Seine",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Volga",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Loire",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tiber",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rhône",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Elbe",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Po",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shannon",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Severn",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tagus",
+        "aliases": [
+          "Tajo",
+          "Tejo"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dnieper",
+        "aliases": [
+          "Dnipro"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ebro",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oder",
+        "aliases": [
+          "Odra"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vistula",
+        "aliases": [
+          "Wisła"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Douro",
+        "aliases": [
+          "Duero"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Garonne",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arno",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Prut",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Meuse",
+        "aliases": [
+          "Maas"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ural",
+        "aliases": [
+          "Ural River"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Guadalquivir",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mosel",
+        "aliases": [
+          "Moselle"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0008",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name an ocean or a sea",
+    "answers": [
+      {
+        "canonical": "Pacific Ocean",
+        "aliases": [
+          "Pacific"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Atlantic Ocean",
+        "aliases": [
+          "Atlantic"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Indian Ocean",
+        "aliases": [
+          "Indian"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Arctic Ocean",
+        "aliases": [
+          "Arctic"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mediterranean Sea",
+        "aliases": [
+          "Mediterranean"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Southern Ocean",
+        "aliases": [
+          "Antarctic Ocean"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Caribbean Sea",
+        "aliases": [
+          "Caribbean"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Red Sea",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dead Sea",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Black Sea",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "North Sea",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Caspian Sea",
+        "aliases": [
+          "Caspian"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Baltic Sea",
+        "aliases": [
+          "Baltic"
+        ],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "South China Sea",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Arabian Sea",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aegean Sea",
+        "aliases": [
+          "Aegean"
+        ],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Adriatic Sea",
+        "aliases": [
+          "Adriatic"
+        ],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sea of Japan",
+        "aliases": [
+          "East Sea"
+        ],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bering Sea",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tasman Sea",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Coral Sea",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ionian Sea",
+        "aliases": [
+          "Ionian"
+        ],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sargasso Sea",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Yellow Sea",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sea of Okhotsk",
+        "aliases": [
+          "Okhotsk"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Weddell Sea",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Sea of Azov",
+        "aliases": [
+          "Azov"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0009",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a desert",
+    "answers": [
+      {
+        "canonical": "Sahara",
+        "aliases": [
+          "Sahara Desert"
+        ],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gobi",
+        "aliases": [
+          "Gobi Desert"
+        ],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mojave",
+        "aliases": [
+          "Mojave Desert"
+        ],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Antarctic Desert",
+        "aliases": [
+          "Antarctica"
+        ],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Atacama",
+        "aliases": [
+          "Atacama Desert"
+        ],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kalahari",
+        "aliases": [
+          "Kalahari Desert"
+        ],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Arabian Desert",
+        "aliases": [],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sonoran Desert",
+        "aliases": [
+          "Sonoran"
+        ],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Namib",
+        "aliases": [
+          "Namib Desert"
+        ],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Painted Desert",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Great Victoria Desert",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thar",
+        "aliases": [
+          "Thar Desert",
+          "Great Indian Desert"
+        ],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chihuahuan Desert",
+        "aliases": [
+          "Chihuahuan"
+        ],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Great Basin Desert",
+        "aliases": [
+          "Great Basin"
+        ],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taklamakan",
+        "aliases": [
+          "Taklamakan Desert",
+          "Taklimakan"
+        ],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Simpson Desert",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rub' al Khali",
+        "aliases": [
+          "Empty Quarter"
+        ],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Negev",
+        "aliases": [
+          "Negev Desert"
+        ],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arctic Desert",
+        "aliases": [
+          "Arctic"
+        ],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Karakum",
+        "aliases": [
+          "Karakum Desert"
+        ],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Syrian Desert",
+        "aliases": [],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dasht-e Kavir",
+        "aliases": [
+          "Great Salt Desert"
+        ],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Danakil Desert",
+        "aliases": [
+          "Danakil"
+        ],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0010",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name an island nation",
+    "answers": [
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain"
+        ],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iceland",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Madagascar",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cuba",
+        "aliases": [],
+        "seedPopularity": 0.0886,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Philippines",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Indonesia",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sri Lanka",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fiji",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Taiwan",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Maldives",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Haiti",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Barbados",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mauritius",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seychelles",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Samoa",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonga",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vanuatu",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bahrain",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nauru",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Tuvalu",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0011",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a country whose flag is only red, white and blue",
+    "answers": [
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain"
+        ],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "Russia",
+        "aliases": [],
+        "seedPopularity": 0.1045,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.0418,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.0418,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Iceland",
+        "aliases": [],
+        "seedPopularity": 0.0418,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cuba",
+        "aliases": [],
+        "seedPopularity": 0.0418,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chile",
+        "aliases": [],
+        "seedPopularity": 0.0418,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Panama",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thailand",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Czech Republic",
+        "aliases": [
+          "Czechia"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Costa Rica",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Liberia",
+        "aliases": [],
+        "seedPopularity": 0.0105,
+        "tier": "epic"
+      },
+      {
+        "canonical": "North Korea",
+        "aliases": [],
+        "seedPopularity": 0.0105,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taiwan",
+        "aliases": [],
+        "seedPopularity": 0.0105,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.0105,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Laos",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Samoa",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cambodia",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nepal",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Flags whose colours are only red, white and blue (as of 2025)"
+  },
+  {
+    "id": "geo-0012",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name an Arab country",
+    "answers": [
+      {
+        "canonical": "Saudi Arabia",
+        "aliases": [],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "Egypt",
+        "aliases": [],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Arab Emirates",
+        "aliases": [
+          "UAE",
+          "Emirates"
+        ],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iraq",
+        "aliases": [],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "Syria",
+        "aliases": [],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "Morocco",
+        "aliases": [],
+        "seedPopularity": 0.1029,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jordan",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lebanon",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Qatar",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kuwait",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Yemen",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Libya",
+        "aliases": [],
+        "seedPopularity": 0.0412,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oman",
+        "aliases": [],
+        "seedPopularity": 0.0206,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Algeria",
+        "aliases": [],
+        "seedPopularity": 0.0206,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tunisia",
+        "aliases": [],
+        "seedPopularity": 0.0206,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bahrain",
+        "aliases": [],
+        "seedPopularity": 0.0206,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Palestine",
+        "aliases": [
+          "State of Palestine"
+        ],
+        "seedPopularity": 0.0206,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sudan",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Somalia",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mauritania",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Djibouti",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Comoros",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Members of the Arab League (as of 2025)"
+  },
+  {
+    "id": "geo-0013",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a capital city in Asia",
+    "answers": [
+      {
+        "canonical": "Tokyo",
+        "aliases": [],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Beijing",
+        "aliases": [
+          "Peking"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Seoul",
+        "aliases": [],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bangkok",
+        "aliases": [],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Delhi",
+        "aliases": [
+          "Delhi"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hanoi",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Manila",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jakarta",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kuala Lumpur",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Taipei",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kabul",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Islamabad",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kathmandu",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dhaka",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pyongyang",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ulaanbaatar",
+        "aliases": [
+          "Ulan Bator"
+        ],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Phnom Penh",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tehran",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baghdad",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vientiane",
+        "aliases": [],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Astana",
+        "aliases": [
+          "Nur-Sultan"
+        ],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tashkent",
+        "aliases": [],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Thimphu",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Bandar Seri Begawan",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0014",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a mountain range",
+    "answers": [
+      {
+        "canonical": "Himalayas",
+        "aliases": [
+          "Himalaya"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alps",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rocky Mountains",
+        "aliases": [
+          "Rockies"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Andes",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Appalachian Mountains",
+        "aliases": [
+          "Appalachians"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pyrenees",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Atlas Mountains",
+        "aliases": [
+          "Atlas"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ural Mountains",
+        "aliases": [
+          "Urals"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sierra Nevada",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Carpathian Mountains",
+        "aliases": [
+          "Carpathians"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cascade Range",
+        "aliases": [
+          "Cascades"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Apennines",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dolomites",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Great Dividing Range",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hindu Kush",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Karakoram",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caucasus Mountains",
+        "aliases": [
+          "Caucasus"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scottish Highlands",
+        "aliases": [
+          "Highlands"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blue Ridge Mountains",
+        "aliases": [
+          "Blue Ridge"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zagros Mountains",
+        "aliases": [
+          "Zagros"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Drakensberg",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tian Shan",
+        "aliases": [
+          "Tien Shan"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Transantarctic Mountains",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Brooks Range",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0015",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a famous world landmark",
+    "answers": [
+      {
+        "canonical": "Eiffel Tower",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Statue of Liberty",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Great Wall of China",
+        "aliases": [
+          "Great Wall"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Big Ben",
+        "aliases": [
+          "Elizabeth Tower"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Colosseum",
+        "aliases": [
+          "Coliseum"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pyramids of Giza",
+        "aliases": [
+          "Great Pyramid",
+          "Pyramids",
+          "Great Pyramid of Giza"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taj Mahal",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Machu Picchu",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sydney Opera House",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Leaning Tower of Pisa",
+        "aliases": [
+          "Tower of Pisa"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Golden Gate Bridge",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Christ the Redeemer",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stonehenge",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mount Rushmore",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Acropolis",
+        "aliases": [
+          "Parthenon"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Petra",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sagrada Família",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Angkor Wat",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Burj Khalifa",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chichén Itzá",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tower Bridge",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Neuschwanstein Castle",
+        "aliases": [
+          "Neuschwanstein"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Moai",
+        "aliases": [
+          "Easter Island statues"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alhambra",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Brandenburg Gate",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hagia Sophia",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Borobudur",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Great Mosque of Djenné",
+        "aliases": [
+          "Djenné Mosque"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0016",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country where Spanish is an official language",
+    "answers": [
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mexico",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Argentina",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Colombia",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Peru",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chile",
+        "aliases": [],
+        "seedPopularity": 0.1073,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cuba",
+        "aliases": [],
+        "seedPopularity": 0.0429,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Venezuela",
+        "aliases": [],
+        "seedPopularity": 0.0429,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ecuador",
+        "aliases": [],
+        "seedPopularity": 0.0429,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bolivia",
+        "aliases": [],
+        "seedPopularity": 0.0429,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Puerto Rico",
+        "aliases": [],
+        "seedPopularity": 0.0429,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uruguay",
+        "aliases": [],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paraguay",
+        "aliases": [],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Costa Rica",
+        "aliases": [],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Guatemala",
+        "aliases": [],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panama",
+        "aliases": [],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dominican Republic",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Honduras",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "El Salvador",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nicaragua",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Equatorial Guinea",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Includes Puerto Rico"
+  },
+  {
+    "id": "geo-0017",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country where English is an official language",
+    "answers": [
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nigeria",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Philippines",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kenya",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ghana",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pakistan",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uganda",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barbados",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fiji",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Botswana",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Belize",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Guyana",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trinidad and Tobago",
+        "aliases": [
+          "Trinidad"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sierra Leone",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Liberia",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rwanda",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Malawi",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Namibia",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Official or de facto national language (as of 2025)"
+  },
+  {
+    "id": "geo-0018",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a landlocked country",
+    "answers": [
+      {
+        "canonical": "Switzerland",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Austria",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mongolia",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nepal",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Afghanistan",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bolivia",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hungary",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Czech Republic",
+        "aliases": [
+          "Czechia"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paraguay",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vatican City",
+        "aliases": [
+          "Vatican",
+          "Holy See"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ethiopia",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kazakhstan",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Liechtenstein",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bhutan",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uganda",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Belarus",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Serbia",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Laos",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rwanda",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mali",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chad",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Botswana",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Andorra",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lesotho",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Burkina Faso",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "North Macedonia",
+        "aliases": [
+          "Macedonia"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eswatini",
+        "aliases": [
+          "Swaziland"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Kyrgyzstan",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0019",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a US state capital",
+    "answers": [
+      {
+        "canonical": "Sacramento",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Austin",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boston",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Atlanta",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Denver",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Honolulu",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Phoenix",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Albany",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tallahassee",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nashville",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Salt Lake City",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Indianapolis",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Columbus",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Springfield",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Richmond",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Raleigh",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Juneau",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Olympia",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Baton Rouge",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Santa Fe",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carson City",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boise",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harrisburg",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lansing",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montpelier",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pierre",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bismarck",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cheyenne",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Frankfort",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0020",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a city in the United States",
+    "answers": [
+      {
+        "canonical": "New York City",
+        "aliases": [
+          "New York",
+          "NYC"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Los Angeles",
+        "aliases": [
+          "LA"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chicago",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Houston",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Miami",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "San Francisco",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Las Vegas",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boston",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Seattle",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Philadelphia",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dallas",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Atlanta",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Washington, D.C.",
+        "aliases": [
+          "Washington",
+          "DC"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Denver",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Phoenix",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "San Diego",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Detroit",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "New Orleans",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nashville",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Austin",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Orlando",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Portland",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Minneapolis",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "San Antonio",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baltimore",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pittsburgh",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Memphis",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Albuquerque",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Omaha",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Anchorage",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Duluth",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Spokane",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0021",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a city in Italy",
+    "answers": [
+      {
+        "canonical": "Rome",
+        "aliases": [
+          "Roma"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Milan",
+        "aliases": [
+          "Milano"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Venice",
+        "aliases": [
+          "Venezia"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Florence",
+        "aliases": [
+          "Firenze"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Naples",
+        "aliases": [
+          "Napoli"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pisa",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Turin",
+        "aliases": [
+          "Torino"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Verona",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bologna",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Genoa",
+        "aliases": [
+          "Genova"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Palermo",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Siena",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bari",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Catania",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trieste",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Parma",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Padua",
+        "aliases": [
+          "Padova"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Modena",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bergamo",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Perugia",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cagliari",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lecce",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ravenna",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Matera",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Brescia",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Taranto",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0022",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a city in Germany",
+    "answers": [
+      {
+        "canonical": "Berlin",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Munich",
+        "aliases": [
+          "München"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hamburg",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frankfurt",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cologne",
+        "aliases": [
+          "Köln"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stuttgart",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Düsseldorf",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dresden",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Leipzig",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nuremberg",
+        "aliases": [
+          "Nürnberg"
+        ],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bremen",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hanover",
+        "aliases": [
+          "Hannover"
+        ],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dortmund",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bonn",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Heidelberg",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Essen",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Freiburg",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mainz",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aachen",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potsdam",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rostock",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lübeck",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Würzburg",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Regensburg",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bielefeld",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Magdeburg",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0023",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a Japanese city",
+    "answers": [
+      {
+        "canonical": "Tokyo",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Osaka",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kyoto",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hiroshima",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nagasaki",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yokohama",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sapporo",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kobe",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nagoya",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fukuoka",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nara",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sendai",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kawasaki",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Naha",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fukushima",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kamakura",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kanazawa",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hakodate",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kagoshima",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Niigata",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Okayama",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kumamoto",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kitakyushu",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Hamamatsu",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0024",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a city in Australia",
+    "answers": [
+      {
+        "canonical": "Sydney",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Melbourne",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brisbane",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Perth",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Adelaide",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canberra",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Darwin",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hobart",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gold Coast",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cairns",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alice Springs",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Newcastle",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Townsville",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Geelong",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wollongong",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Launceston",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ballarat",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bendigo",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Toowoomba",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Broome",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kalgoorlie",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wagga Wagga",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rockhampton",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mildura",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0025",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a Greek island",
+    "answers": [
+      {
+        "canonical": "Crete",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Santorini",
+        "aliases": [
+          "Thira",
+          "Thera"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mykonos",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Corfu",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rhodes",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kos",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Zakynthos",
+        "aliases": [
+          "Zante"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lesbos",
+        "aliases": [
+          "Lesvos"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kefalonia",
+        "aliases": [
+          "Cephalonia"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ithaca",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Naxos",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paros",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skiathos",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hydra",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Patmos",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Samos",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chios",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Milos",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aegina",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Delos",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Euboea",
+        "aliases": [
+          "Evia"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Skopelos",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Karpathos",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Folegandros",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Samothrace",
+        "aliases": [
+          "Samothraki"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0026",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a lake",
+    "answers": [
+      {
+        "canonical": "Lake Superior",
+        "aliases": [
+          "Superior"
+        ],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lake Michigan",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lake Victoria",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lake Tahoe",
+        "aliases": [
+          "Tahoe"
+        ],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Loch Ness",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lake Erie",
+        "aliases": [
+          "Erie"
+        ],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lake Huron",
+        "aliases": [
+          "Huron"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Ontario",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Baikal",
+        "aliases": [
+          "Baikal"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Titicaca",
+        "aliases": [
+          "Titicaca"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Geneva",
+        "aliases": [
+          "Lac Léman"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Como",
+        "aliases": [
+          "Como"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Great Salt Lake",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caspian Sea",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lake Tanganyika",
+        "aliases": [
+          "Tanganyika"
+        ],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lake Garda",
+        "aliases": [
+          "Garda"
+        ],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crater Lake",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lake Malawi",
+        "aliases": [
+          "Lake Nyasa"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lake Constance",
+        "aliases": [
+          "Bodensee"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lake Winnipeg",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lake Mead",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lake Balaton",
+        "aliases": [
+          "Balaton"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lake Ladoga",
+        "aliases": [
+          "Ladoga"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Great Bear Lake",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lake Maracaibo",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Lake Kivu",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0027",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a volcano",
+    "answers": [
+      {
+        "canonical": "Mount Vesuvius",
+        "aliases": [
+          "Vesuvius"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mount Etna",
+        "aliases": [
+          "Etna"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mount St. Helens",
+        "aliases": [
+          "St Helens"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mount Fuji",
+        "aliases": [
+          "Fuji"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kilauea",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Krakatoa",
+        "aliases": [
+          "Krakatau"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mauna Loa",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eyjafjallajökull",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Yellowstone Caldera",
+        "aliases": [
+          "Yellowstone"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mount Kilimanjaro",
+        "aliases": [
+          "Kilimanjaro"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stromboli",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mount Pinatubo",
+        "aliases": [
+          "Pinatubo"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Popocatépetl",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mauna Kea",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mount Rainier",
+        "aliases": [
+          "Rainier"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mount Tambora",
+        "aliases": [
+          "Tambora"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hekla",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cotopaxi",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mount Teide",
+        "aliases": [
+          "Teide"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mount Erebus",
+        "aliases": [
+          "Erebus"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mount Pelée",
+        "aliases": [
+          "Pelée"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nyiragongo",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sakurajima",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Paricutín",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0028",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country that starts with the letter S",
+    "answers": [
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Switzerland",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Saudi Arabia",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Korea",
+        "aliases": [],
+        "seedPopularity": 0.1002,
+        "tier": "common"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Somalia",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sudan",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Serbia",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sri Lanka",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Syria",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Senegal",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "South Sudan",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "San Marino",
+        "aliases": [],
+        "seedPopularity": 0.02,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Samoa",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sierra Leone",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Suriname",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seychelles",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Solomon Islands",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saint Lucia",
+        "aliases": [
+          "St Lucia"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "São Tomé and Príncipe",
+        "aliases": [
+          "São Tomé"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saint Kitts and Nevis",
+        "aliases": [
+          "St Kitts and Nevis",
+          "Saint Kitts",
+          "St Kitts"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Saint Vincent and the Grenadines",
+        "aliases": [
+          "St Vincent and the Grenadines",
+          "Saint Vincent",
+          "St Vincent"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0029",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a US national park",
+    "answers": [
+      {
+        "canonical": "Yellowstone",
+        "aliases": [
+          "Yellowstone National Park"
+        ],
+        "seedPopularity": 0.1077,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yosemite",
+        "aliases": [
+          "Yosemite National Park"
+        ],
+        "seedPopularity": 0.1077,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grand Canyon",
+        "aliases": [
+          "Grand Canyon National Park"
+        ],
+        "seedPopularity": 0.1077,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zion",
+        "aliases": [
+          "Zion National Park"
+        ],
+        "seedPopularity": 0.1077,
+        "tier": "common"
+      },
+      {
+        "canonical": "Everglades",
+        "aliases": [
+          "Everglades National Park"
+        ],
+        "seedPopularity": 0.1077,
+        "tier": "common"
+      },
+      {
+        "canonical": "Glacier",
+        "aliases": [
+          "Glacier National Park"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rocky Mountain",
+        "aliases": [
+          "Rocky Mountain National Park"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arches",
+        "aliases": [
+          "Arches National Park"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Acadia",
+        "aliases": [
+          "Acadia National Park"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Great Smoky Mountains",
+        "aliases": [
+          "Smoky Mountains"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grand Teton",
+        "aliases": [
+          "Grand Teton National Park"
+        ],
+        "seedPopularity": 0.0431,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bryce Canyon",
+        "aliases": [
+          "Bryce Canyon National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Joshua Tree",
+        "aliases": [
+          "Joshua Tree National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Death Valley",
+        "aliases": [
+          "Death Valley National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sequoia",
+        "aliases": [
+          "Sequoia National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Olympic",
+        "aliases": [
+          "Olympic National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Denali",
+        "aliases": [
+          "Denali National Park"
+        ],
+        "seedPopularity": 0.0215,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Redwood",
+        "aliases": [
+          "Redwood National Park"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mount Rainier",
+        "aliases": [
+          "Mount Rainier National Park"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crater Lake",
+        "aliases": [
+          "Crater Lake National Park"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shenandoah",
+        "aliases": [
+          "Shenandoah National Park"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Big Bend",
+        "aliases": [
+          "Big Bend National Park"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mammoth Cave",
+        "aliases": [
+          "Mammoth Cave National Park"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Carlsbad Caverns",
+        "aliases": [
+          "Carlsbad Caverns National Park"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dry Tortugas",
+        "aliases": [
+          "Dry Tortugas National Park"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Isle Royale",
+        "aliases": [
+          "Isle Royale National Park"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Gates of the Arctic",
+        "aliases": [
+          "Gates of the Arctic National Park"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0030",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a country that uses the euro",
+    "answers": [
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Austria",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Monaco",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bulgaria",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vatican City",
+        "aliases": [
+          "Vatican",
+          "Holy See"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "San Marino",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Andorra",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Montenegro",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kosovo",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Eurozone members plus countries that use the euro without being members (as of 2026)"
+  },
+  {
+    "id": "geo-0031",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Name a famous waterfall",
+    "answers": [
+      {
+        "canonical": "Niagara Falls",
+        "aliases": [
+          "Niagara"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Victoria Falls",
+        "aliases": [
+          "Mosi-oa-Tunya"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Angel Falls",
+        "aliases": [
+          "Kerepakupai Merú"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iguazu Falls",
+        "aliases": [
+          "Iguazu",
+          "Iguaçu",
+          "Iguassu Falls"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yosemite Falls",
+        "aliases": [],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Horseshoe Falls",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gullfoss",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Multnomah Falls",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Skógafoss",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Seljalandsfoss",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sutherland Falls",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kaieteur Falls",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Plitvice Falls",
+        "aliases": [
+          "Plitvice"
+        ],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Reichenbach Falls",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rhine Falls",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tugela Falls",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Havasu Falls",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dettifoss",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bridalveil Fall",
+        "aliases": [
+          "Bridalveil Falls"
+        ],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Jog Falls",
+        "aliases": [],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gocta Falls",
+        "aliases": [
+          "Gocta"
+        ],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kjosfossen",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Ruacana Falls",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "geo-0032",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a country that has a king, queen or other monarch",
+    "answers": [
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Saudi Arabia",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Denmark",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thailand",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Monaco",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Morocco",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jordan",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Liechtenstein",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bhutan",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Qatar",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brunei",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oman",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kuwait",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cambodia",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bahrain",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonga",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Malaysia",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lesotho",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eswatini",
+        "aliases": [
+          "Swaziland"
+        ],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Andorra",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Current monarchies as of 2025, including Commonwealth realms"
+  }
+]
