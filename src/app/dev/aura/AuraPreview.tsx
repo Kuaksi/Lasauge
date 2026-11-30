@@ -33,11 +33,38 @@ function UniquesShowcase() {
   );
 }
 
+/** Every aura style: ?auras=1 */
+const AURA_GEAR: [string, EquippedTiers][] = [
+  ["legendary", { weapon: "legendary", chest: "legendary" }],
+  ["Zelda", { weapon: "mythic@evils-bane" }],
+  ["WoW", { weapon: "mythic@doom-hammer" }],
+  ["Halo", { helmet: "mythic@spartan-visor" }],
+  ["Mario", { offhand: "mythic@fire-flower" }],
+  ["Valorant", { offhand: "mythic@soul-orb" }],
+  ["CS:GO", { chest: "mythic@dragon-lore-coat" }],
+  ["Minecraft", { gloves: "mythic@pickaxe-gauntlets" }],
+  ["AC/FF", { helmet: "mythic@creed-hood" }],
+  ["Wife Aggro", { ring: "lasauge@wife-aggro" }],
+];
+function AurasShowcase() {
+  return (
+    <main className="fixed inset-0 z-50 flex flex-wrap items-end gap-2 overflow-auto bg-[#323b3e] p-4" data-testid="auras">
+      {AURA_GEAR.map(([n, g]) => (
+        <div key={n} className="text-center font-pixel text-[11px] text-white">
+          <PaperDoll appearance={DEFAULT_APPEARANCE} cls="warrior" gear={g} scale={4} />
+          {n}
+        </div>
+      ))}
+    </main>
+  );
+}
+
 export function AuraPreview() {
   const search = useSyncExternalStore(() => () => {}, () => location.search, () => null);
   if (search === null) return null;
   const q = new URLSearchParams(search);
   if (q.get("u")) return <UniquesShowcase />;
+  if (q.get("auras")) return <AurasShowcase />;
   const view: HeroView = q.get("view") === "side" ? "side" : "front";
   return (
     <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-3" data-testid="aura-grid">

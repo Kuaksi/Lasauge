@@ -4,9 +4,9 @@ import type { Appearance } from "@/lib/character/appearance";
 import type { ClassId } from "@/lib/character/classes";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { composeHero } from "@/lib/client/hero-compositor";
-import { TIER_BY_ID } from "@/lib/game/config";
-import { FRAME, POSE_INDEX, gearTier, type EquippedTiers, type HeroView, type PoseName } from "@/lib/sprites/hero-manifest";
+import { FRAME, POSE_INDEX, type EquippedTiers, type HeroView, type PoseName } from "@/lib/sprites/hero-manifest";
 import { cn } from "@/components/ui";
+import { auraFor, hsl } from "./auras";
 
 export interface PaperDollProps {
   appearance: Appearance;
@@ -27,8 +27,8 @@ const IDLE: PoseName[] = ["idle0", "idle1", "idle2", "idle3"];
 
 interface Spark { x: number; y: number; vx: number; vy: number; life: number; color: string; size: number }
 
-/** Distance-to-silhouette rings (1..3 px) for each pose frame of a composited sheet. */
-function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
+/** Distance-to-silhouette rings (1..maxR px) for each pose frame of a composited sheet. */
+function silhouetteRings(sheet: HTMLCanvasElement, maxR = 3): Uint8Array[] {
   const ctx = sheet.getContext("2d", { willReadFrequently: true })!;
   const out: Uint8Array[] = [];
   const frames = sheet.width / FRAME;
@@ -36,7 +36,7 @@ function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
     const d = ctx.getImageData(f * FRAME, 0, FRAME, FRAME).data;
     const dist = new Uint8Array(FRAME * FRAME).fill(255);
     for (let i = 0; i < FRAME * FRAME; i++) if (d[i * 4 + 3] > 0) dist[i] = 0;
-    for (let r = 1; r <= 3; r++)
+    for (let r = 1; r <= maxR; r++)
       for (let y = 0; y < FRAME; y++)
         for (let x = 0; x < FRAME; x++) {
           const i = y * FRAME + x;
@@ -49,19 +49,7 @@ function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
   return out;
 }
 
-/**
- * Aura from equipped gear: Legendary = gold glow, Mythic = rainbow flame aura. LASAUGE! cosmetics give no aura,
- * except the Wife Aggro ring: the full rainbow aura.
- */
-export function auraFor(gear: EquippedTiers) {
-  const tiers = Object.values(gear).map((k) => gearTier(k!));
-  if (String(gear.ring ?? "").endsWith("@wife-aggro")) return { kind: "mythic" as const, radius: 3, runes: true, sparks: 0.8, wife: true };
-  const mythic = tiers.filter((t) => t === "mythic").length;
-  const legendary = tiers.filter((t) => t === "legendary").length;
-  if (mythic > 0) return { kind: "mythic" as const, radius: Math.min(3, 1 + Math.floor(mythic / 2)), runes: mythic >= 3, sparks: 0.35 + mythic * 0.08 };
-  if (legendary > 0) return { kind: "legendary" as const, radius: legendary >= 3 ? 2 : 1, runes: false, sparks: 0.15 + legendary * 0.05 };
-  return null;
-}
+export { auraFor } from "./auras";
 
 /** Animated, layered hero render (breathing + blinking + gear glow). */
 export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "right", animate = true, pose, className, label, view = "front" }: PaperDollProps) {
@@ -88,7 +76,7 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
     const reduced = prefersReducedMotion();
     const gearNow = JSON.parse(gearKey) as EquippedTiers;
     const aura = auraFor(gearNow);
-    const rings = aura ? silhouetteRings(sheet) : null;
+    const rings = aura ? silhouetteRings(sheet, aura.radius) : null;
     const auraCanvas = document.createElement("canvas");
     auraCanvas.width = FRAME;
     auraCanvas.height = FRAME;
@@ -101,12 +89,32 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
     let raf = 0;
     let last = 0;
 
-    const hsl = (h: number, l = 60): [number, number, number] => {
-      const c = (1 - Math.abs((2 * l) / 100 - 1)) * 1;
-      const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
-      const m = l / 100 - c / 2;
-      const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x];
-      return [(r + m) * 255, (g + m) * 255, (b + m) * 255];
+    /** top-most aura pixel per column, per pose (flames rise from it) */
+    const tops = new Map<number, Int16Array>();
+    const topsFor = (poseIdx: number) => {
+      let t = tops.get(poseIdx);
+      if (t || !rings || !aura) return t;
+      t = new Int16Array(FRAME).fill(-1);
+      const dist = rings[poseIdx];
+      for (let x = 0; x < FRAME; x++)
+        for (let y = 0; y < FRAME; y++)
+          if (dist[y * FRAME + x] <= aura.radius) {
+            t[x] = y;
+            break;
+          }
+      tops.set(poseIdx, t);
+      return t;
+    };
+    let bolts: { pts: [number, number][]; until: number }[] = [];
+
+    const put = (d: Uint8ClampedArray, x: number, y: number, c: [number, number, number], a: number) => {
+      if (x < 0 || y < 0 || x >= FRAME || y >= FRAME) return;
+      const o = (y * FRAME + x) * 4;
+      if (d[o + 3] >= a * 255) return;
+      d[o] = c[0];
+      d[o + 1] = c[1];
+      d[o + 2] = c[2];
+      d[o + 3] = Math.max(0, Math.min(255, a * 255));
     };
 
     const drawAura = (poseIdx: number, now: number) => {
@@ -114,26 +122,62 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
       const dist = rings[poseIdx];
       const d = auraImg.data;
       const t = reduced ? 0 : now;
+      const sp = aura.speed;
       for (let y = 0; y < FRAME; y++)
         for (let x = 0; x < FRAME; x++) {
           const i = y * FRAME + x;
           const r = dist[i];
           const o = i * 4;
-          if (r === 0 || r > aura.radius) {
-            d[o + 3] = 0;
-            continue;
-          }
+          d[o + 3] = 0;
+          if (r === 0 || r > aura.radius) continue;
           // flames flicker upward: phase depends on y and time
-          const flick = 0.55 + 0.45 * Math.sin(t / 110 + y * 0.9 + x * 0.35);
-          const alpha = (1 - (r - 1) / (aura.radius + 0.5)) * flick;
-          const [cr, cg, cb] = aura.kind === "mythic" ? hsl((t / 6 + y * 9 + x * 2) % 360, 62) : [255, 190 + 40 * flick, 70];
+          const flick = 0.55 + 0.45 * Math.sin((t * sp) / 110 + y * 0.9 + x * 0.35);
+          const alpha = (1 - (r - 1) / (aura.radius + 0.5)) * flick * aura.alpha;
+          const [cr, cg, cb] = aura.color(t, x, y, flick);
           d[o] = cr;
           d[o + 1] = cg;
           d[o + 2] = cb;
-          d[o + 3] = Math.max(0, Math.min(255, alpha * 230));
+          d[o + 3] = Math.max(0, Math.min(255, alpha * 255));
         }
+      // flame tongues rising above the hero (Super Saiyan = tall jagged spikes)
+      if (aura.spikes > 0) {
+        const top = topsFor(poseIdx)!;
+        for (let x = 0; x < FRAME; x++) {
+          const y0 = top[x];
+          if (y0 < 0) continue;
+          const wave = 0.5 + 0.5 * Math.sin((t * sp) / 90 + x * 1.7) * Math.sin((t * sp) / 230 - x * 0.6);
+          const jag = aura.id === "saiyan" ? (x % 3 === 1 ? 1 : x % 3 === 0 ? 0.55 : 0.3) : 1;
+          const h = Math.round(aura.spikes * wave * jag);
+          for (let k = 1; k <= h; k++) {
+            const flick = 1 - k / (h + 1);
+            put(d, x, y0 - k, aura.color(t, x, y0 - k, flick), flick * aura.alpha * 0.9);
+          }
+        }
+      }
+      // crackling lightning (Super Saiyan 2)
+      if (aura.lightning) {
+        bolts = bolts.filter((b) => b.until > now);
+        if (!reduced && Math.random() < 0.06) {
+          let x = 18 + Math.random() * 28, y = 14 + Math.random() * 30;
+          const pts: [number, number][] = [];
+          for (let k = 0; k < 8; k++) {
+            pts.push([Math.round(x), Math.round(y)]);
+            x += (Math.random() - 0.5) * 4;
+            y += 1 + Math.random() * 2;
+          }
+          bolts.push({ pts, until: now + 90 + Math.random() * 90 });
+        }
+        for (const b of bolts)
+          for (const [bx, by] of b.pts) {
+            put(d, bx, by, [235, 250, 255], 1);
+            put(d, bx + 1, by, [90, 180, 255], 0.85);
+          }
+      }
       actx.putImageData(auraImg, 0, 0);
+      // additive blend: the aura glows instead of muddying the background
+      ctx.globalCompositeOperation = "lighter";
       ctx.drawImage(auraCanvas, 0, 0, FRAME * scale, FRAME * scale);
+      ctx.globalCompositeOperation = "source-over";
     };
 
     const drawRunes = (now: number) => {
@@ -143,7 +187,7 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
       for (let k = 0; k < 28; k++) {
         const a = (k / 28) * Math.PI * 2 + t;
         if (k % 4 === 3) continue;
-        const [r, g, b] = hsl(((k * 360) / 28 + now / 10) % 360, 65);
+        const [r, g, b] = aura.runes === "rainbow" ? hsl(((k * 360) / 28 + now / 10) % 360, 65) : aura.runes;
         ctx.fillStyle = `rgba(${r | 0},${g | 0},${b | 0},${k % 2 ? 0.95 : 0.6})`;
         ctx.fillRect(Math.round(cx + Math.cos(a) * rx) * scale, Math.round(cy + Math.sin(a) * ry) * scale, scale, scale);
       }
@@ -181,15 +225,15 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
         nextBlink = now + 2200 + Math.random() * 3000;
       }
       if (aura && Math.random() < aura.sparks) {
-        const mythic = aura.kind === "mythic";
+        const big = aura.id !== "legendary";
         sparks.push({
           x: 16 + Math.random() * 32,
           y: 18 + Math.random() * 42,
           vx: (Math.random() - 0.5) * 0.08,
-          vy: -0.18 - Math.random() * (mythic ? 0.35 : 0.2),
+          vy: -0.18 - Math.random() * (big ? 0.35 * aura.speed : 0.15),
           life: 1,
-          size: mythic && Math.random() < 0.25 ? 2 : 1,
-          color: mythic ? `hsl(${(now / 6 + Math.random() * 120) % 360} 100% 70%)` : Math.random() < 0.5 ? TIER_BY_ID.legendary.color : "#fff3b0",
+          size: big && Math.random() < 0.25 ? 2 : 1,
+          color: aura.sparkColor(now),
         });
       }
       for (const sp of sparks) {
