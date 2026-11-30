@@ -1,0 +1,1438 @@
+## nat-0001 | easy | Name any kind of mammal
+Dog | C
+Cat | C
+Elephant | C
+Lion | C
+Tiger | C
+Whale | C
+Horse | C
+Bear | C
+Cow | C
+Monkey | U
+Giraffe | U
+Dolphin | U
+Bat | U
+Pig | U
+Mouse | U
+Rabbit | U
+Kangaroo | U
+Human | person; people | U
+Zebra | R
+Platypus | R
+Hippopotamus | hippo | R
+Rhinoceros | rhino | R
+Squirrel | R
+Wolf | R
+Fox | R
+Deer | R
+Armadillo | E
+Sloth | E
+Hedgehog | E
+Otter | E
+Anteater | E
+Echidna | E
+Aardvark | L
+Pangolin | L
+Okapi | L
+Solenodon | M
+Hyrax | M
+
+## nat-0002 | easy | Name any kind of bird
+Eagle | C
+Robin | C
+Pigeon | C
+Parrot | C
+Owl | C
+Penguin | C
+Sparrow | C
+Crow | C
+Duck | C
+Chicken | C
+Swan | U
+Flamingo | U
+Ostrich | U
+Hawk | U
+Seagull | gull | U
+Peacock | peafowl | U
+Blackbird | U
+Hummingbird | U
+Pelican | U
+Woodpecker | U
+Kingfisher | R
+Toucan | R
+Heron | R
+Falcon | R
+Magpie | R
+Stork | R
+Emu | R
+Vulture | R
+Albatross | E
+Kiwi | E
+Puffin | E
+Cassowary | E
+Nightingale | E
+Wren | E
+Hoopoe | L
+Shoebill | L
+Kakapo | L
+Hoatzin | M
+Potoo | M
+
+## nat-0003 | easy | Name any kind of fish, from sea or fresh water
+Salmon | C
+Tuna | C
+Goldfish | C
+Shark | C
+Cod | C
+Trout | C
+Clownfish | C
+Catfish | U
+Swordfish | U
+Carp | U
+Piranha | U
+Haddock | U
+Mackerel | U
+Sardine | U
+Pufferfish | blowfish | U
+Bass | R
+Herring | R
+Eel | R
+Halibut | R
+Anchovy | R
+Tilapia | R
+Stingray | ray | R
+Barracuda | R
+Pike | E
+Sturgeon | E
+Marlin | E
+Mahi-mahi | dolphinfish; dorado | E
+Monkfish | E
+Anglerfish | E
+Coelacanth | L
+Oarfish | L
+Mudskipper | L
+Arapaima | M
+Hagfish | M
+
+## nat-0004 | easy | Name a dog breed
+Labrador Retriever | Labrador; lab | C
+Golden Retriever | golden | C
+German Shepherd | Alsatian | C
+Poodle | C
+Bulldog | English bulldog | C
+Chihuahua | C
+Beagle | C
+Dachshund | sausage dog; wiener dog | C
+Husky | Siberian husky | C
+Pug | C
+Rottweiler | U
+Boxer | U
+Border Collie | U
+Great Dane | U
+Yorkshire Terrier | Yorkie | U
+Doberman | Dobermann; Doberman pinscher | U
+Shih Tzu | U
+Dalmatian | U
+Corgi | Pembroke Welsh Corgi; Welsh corgi | U
+French Bulldog | Frenchie | U
+Cocker Spaniel | R
+Greyhound | R
+Jack Russell Terrier | Jack Russell | R
+Pomeranian | R
+Saint Bernard | St Bernard | R
+Bichon Frise | bichon | R
+Schnauzer | R
+Rough Collie | collie | R
+Shar Pei | E
+Akita | E
+Weimaraner | E
+Basenji | E
+Newfoundland | E
+Bernese Mountain Dog | Bernese | E
+Xoloitzcuintli | Xolo; Mexican hairless dog | L
+Komondor | L
+Puli | L
+Lagotto Romagnolo | M
+Otterhound | M
+
+## nat-0005 | medium | Name a breed of domestic cat
+Siamese | C
+Persian | C
+Maine Coon | C
+Sphynx | sphinx | C
+Bengal | C
+Ragdoll | C
+British Shorthair | U
+Russian Blue | U
+Scottish Fold | U
+Abyssinian | U
+Burmese | U
+Norwegian Forest Cat | Norwegian Forest | U
+Devon Rex | R
+Cornish Rex | R
+Birman | R
+Exotic Shorthair | R
+Manx | R
+Savannah | R
+American Shorthair | R
+Turkish Van | E
+Turkish Angora | E
+Himalayan | E
+Siberian | Siberian cat | E
+Oriental Shorthair | E
+Tonkinese | E
+Egyptian Mau | L
+Korat | L
+Ocicat | L
+LaPerm | M
+Selkirk Rex | M
+
+## nat-0006 | easy | Name an insect
+Ant | C
+Bee | honeybee | C
+Butterfly | C
+Fly | housefly | C
+Mosquito | C
+Ladybug | ladybird | C
+Grasshopper | C
+Beetle | C
+Wasp | C
+Cockroach | roach | C
+Dragonfly | U
+Moth | U
+Cricket | U
+Termite | U
+Flea | U
+Caterpillar | U
+Bumblebee | U
+Firefly | lightning bug | U
+Praying mantis | mantis | U
+Hornet | R
+Stick insect | walking stick | R
+Earwig | R
+Louse | lice; head lice | R
+Locust | R
+Aphid | greenfly | R
+Cicada | R
+Gnat | R
+Weevil | E
+Silverfish | E
+Mayfly | E
+Dung beetle | E
+Damselfly | E
+Stag beetle | E
+Lacewing | L
+Katydid | L
+Caddisfly | L
+Thrips | M
+Scorpionfly | M
+
+## nat-0007 | easy | Name a type of tree
+Oak | C
+Pine | C
+Maple | C
+Palm | palm tree | C
+Birch | C
+Willow | C
+Apple tree | apple | C
+Elm | U
+Ash | U
+Cherry | cherry tree | U
+Fir | U
+Spruce | U
+Redwood | U
+Cedar | U
+Beech | U
+Sequoia | giant sequoia | U
+Poplar | U
+Sycamore | R
+Chestnut | R
+Cypress | R
+Yew | R
+Eucalyptus | gum tree | R
+Baobab | R
+Magnolia | R
+Walnut | R
+Hawthorn | E
+Hazel | E
+Larch | E
+Alder | E
+Hemlock | E
+Aspen | E
+Hornbeam | L
+Rowan | mountain ash | L
+Ginkgo | ginkgo biloba; maidenhair tree | L
+Wollemi pine | M
+Dragon's blood tree | M
+
+## nat-0008 | easy | Name a type of flower
+Rose | C
+Tulip | C
+Daisy | C
+Sunflower | C
+Lily | C
+Daffodil | C
+Orchid | C
+Carnation | U
+Poppy | U
+Lavender | U
+Lilac | U
+Dandelion | U
+Marigold | U
+Violet | U
+Iris | U
+Chrysanthemum | mum | U
+Hyacinth | U
+Peony | R
+Hibiscus | R
+Lotus | R
+Jasmine | R
+Magnolia | R
+Gardenia | R
+Begonia | R
+Pansy | R
+Snapdragon | E
+Foxglove | E
+Azalea | E
+Camellia | E
+Freesia | E
+Gerbera | E
+Edelweiss | L
+Protea | L
+Bird of paradise | strelitzia | L
+Rafflesia | corpse lily | M
+Titan arum | corpse flower | M
+
+## nat-0009 | easy | Name a reptile
+Snake | C
+Crocodile | C
+Alligator | C
+Lizard | C
+Turtle | C
+Tortoise | C
+Iguana | C
+Chameleon | C
+Gecko | U
+Komodo dragon | U
+Python | U
+Cobra | U
+Rattlesnake | U
+Anaconda | U
+Bearded dragon | U
+Boa constrictor | boa | U
+Gila monster | R
+Monitor lizard | R
+Viper | R
+Gharial | gavial | R
+Caiman | R
+Skink | R
+Terrapin | R
+Black mamba | R
+Tuatara | E
+Thorny devil | E
+Frilled lizard | frilled-neck lizard | E
+Basilisk lizard | Jesus lizard; basilisk | E
+Horned lizard | horned toad | E
+Leatherback turtle | E
+Slow worm | L
+Matamata | L
+Amphisbaenian | worm lizard | L
+Satanic leaf-tailed gecko | M
+Pig-nosed turtle | Fly River turtle | M
+
+## nat-0010 | easy | Name a wild animal native to Africa
+Lion | C
+Elephant | African elephant | C
+Giraffe | C
+Zebra | C
+Hippopotamus | hippo | C
+Rhinoceros | rhino | C
+Cheetah | C
+Gorilla | C
+Leopard | U
+Hyena | U
+Chimpanzee | chimp | U
+Crocodile | Nile crocodile | U
+Wildebeest | gnu | U
+Meerkat | U
+Ostrich | U
+Baboon | U
+Warthog | U
+Gazelle | U
+Lemur | R
+Impala | R
+Cape buffalo | buffalo | R
+Jackal | R
+Mongoose | R
+Bonobo | R
+African wild dog | painted dog; wild dog | R
+Springbok | R
+Okapi | E
+Aardvark | E
+Fossa | E
+Kudu | E
+Bush baby | galago | E
+Secretary bird | E
+Aye-aye | L
+Shoebill | L
+Bongo | L
+Gerenuk | M
+Aardwolf | M
+
+## nat-0011 | easy | Name a creature that lives in the sea
+Shark | C
+Whale | C
+Dolphin | C
+Octopus | C
+Jellyfish | C
+Starfish | sea star | C
+Crab | C
+Seal | U
+Sea turtle | turtle | U
+Squid | U
+Lobster | U
+Seahorse | U
+Stingray | U
+Shrimp | prawn | U
+Sea urchin | U
+Orca | killer whale | U
+Clownfish | U
+Eel | moray eel | R
+Walrus | R
+Coral | R
+Oyster | R
+Sea lion | R
+Narwhal | R
+Manatee | R
+Swordfish | R
+Barracuda | E
+Sea cucumber | E
+Sea anemone | anemone | E
+Manta ray | E
+Nautilus | E
+Barnacle | E
+Dugong | L
+Leafy seadragon | sea dragon | L
+Giant isopod | L
+Vampire squid | M
+Sea pig | M
+
+## nat-0012 | easy | Name a dinosaur
+notes: Pterosaurs (like Pterodactyl) and marine reptiles are not dinosaurs.
+T. rex | Tyrannosaurus rex; Tyrannosaurus | C
+Triceratops | C
+Velociraptor | raptor | C
+Stegosaurus | C
+Brachiosaurus | C
+Diplodocus | C
+Brontosaurus | U
+Spinosaurus | U
+Ankylosaurus | U
+Allosaurus | U
+Iguanodon | U
+Parasaurolophus | U
+Apatosaurus | U
+Pachycephalosaurus | R
+Carnotaurus | R
+Giganotosaurus | R
+Gallimimus | R
+Dilophosaurus | R
+Argentinosaurus | R
+Compsognathus | R
+Archaeopteryx | R
+Deinonychus | E
+Therizinosaurus | E
+Oviraptor | E
+Baryonyx | E
+Maiasaura | E
+Protoceratops | E
+Microraptor | L
+Edmontosaurus | L
+Utahraptor | L
+Nigersaurus | M
+Amargasaurus | M
+
+## nat-0013 | medium | Name a species or type of snake
+Cobra | C
+Python | C
+Rattlesnake | C
+Anaconda | C
+Boa constrictor | boa | C
+Black mamba | C
+Viper | C
+King cobra | U
+Garter snake | U
+Adder | common European adder | U
+Corn snake | U
+Sea snake | U
+Copperhead | U
+Coral snake | U
+Grass snake | U
+Taipan | inland taipan | R
+Cottonmouth | water moccasin | R
+Green mamba | R
+Boomslang | R
+Puff adder | R
+Sidewinder | R
+Kingsnake | R
+Milk snake | R
+Gaboon viper | E
+Reticulated python | E
+Fer-de-lance | E
+Bushmaster | E
+Krait | E
+Tiger snake | E
+Eastern brown snake | brown snake | L
+Mojave rattlesnake | L
+Hognose snake | hognose | L
+Golden lancehead | M
+Barbados threadsnake | M
+
+## nat-0014 | easy | Name a species of shark
+Great white shark | great white; white shark | C
+Hammerhead shark | hammerhead | C
+Tiger shark | C
+Whale shark | C
+Bull shark | C
+Mako shark | mako; shortfin mako | U
+Basking shark | U
+Nurse shark | U
+Blue shark | U
+Lemon shark | U
+Blacktip reef shark | blacktip | U
+Megalodon | R
+Goblin shark | R
+Greenland shark | R
+Thresher shark | R
+Oceanic whitetip shark | oceanic whitetip | R
+Dogfish | spiny dogfish | R
+Wobbegong | E
+Frilled shark | E
+Cookiecutter shark | E
+Megamouth shark | E
+Sand tiger shark | grey nurse shark; ragged-tooth shark | E
+Porbeagle | E
+Angel shark | L
+Epaulette shark | L
+Zebra shark | L
+Pocket shark | M
+Dwarf lanternshark | M
+
+## nat-0015 | medium | Name a type of whale, dolphin or porpoise
+Blue whale | C
+Killer whale | orca | C
+Humpback whale | humpback | C
+Bottlenose dolphin | C
+Sperm whale | C
+Beluga | beluga whale | C
+Narwhal | U
+Grey whale | gray whale | U
+Minke whale | U
+Right whale | U
+Bowhead whale | U
+Fin whale | U
+Pilot whale | U
+Porpoise | harbour porpoise; harbor porpoise | R
+Amazon river dolphin | pink river dolphin; boto | R
+Spinner dolphin | R
+Sei whale | R
+Bryde's whale | R
+Common dolphin | R
+Risso's dolphin | R
+Vaquita | E
+Dusky dolphin | E
+Beaked whale | Cuvier's beaked whale | E
+Hector's dolphin | E
+False killer whale | E
+Irrawaddy dolphin | E
+Baiji | Yangtze river dolphin | L
+Pygmy right whale | L
+Dall's porpoise | L
+Omura's whale | M
+Perrin's beaked whale | M
+
+## nat-0016 | easy | Name an animal you might see on a farm
+Cow | cattle | C
+Pig | C
+Sheep | C
+Chicken | hen | C
+Horse | C
+Goat | C
+Duck | C
+Donkey | U
+Turkey | U
+Goose | U
+Rooster | cockerel | U
+Llama | U
+Alpaca | U
+Bull | U
+Rabbit | U
+Ox | oxen | R
+Mule | R
+Pony | R
+Lamb | R
+Water buffalo | R
+Bees | R
+Ostrich | E
+Emu | E
+Yak | E
+Guinea fowl | E
+Pheasant | E
+Camel | E
+Reindeer | L
+Bison | L
+Peacock | L
+Zebu | M
+Silkworm | M
+
+## nat-0017 | easy | Name an animal native to Australia
+Kangaroo | C
+Koala | C
+Wombat | C
+Platypus | C
+Emu | C
+Dingo | C
+Tasmanian devil | U
+Wallaby | U
+Kookaburra | U
+Echidna | U
+Saltwater crocodile | crocodile | U
+Cockatoo | U
+Cassowary | U
+Possum | brushtail possum | U
+Quokka | R
+Frilled lizard | R
+Taipan | R
+Sugar glider | R
+Galah | R
+Bilby | R
+Funnel-web spider | funnel web | R
+Redback spider | redback | R
+Numbat | E
+Thorny devil | E
+Lyrebird | E
+Quoll | E
+Box jellyfish | E
+Bandicoot | E
+Tree kangaroo | L
+Pademelon | L
+Bettong | L
+Thylacine | Tasmanian tiger | M
+Mulgara | M
+
+## nat-0018 | easy | Name an animal that lives in the Arctic or Antarctic
+Polar bear | C
+Penguin | C
+Seal | C
+Walrus | C
+Arctic fox | C
+Orca | killer whale | C
+Snowy owl | C
+Narwhal | U
+Beluga | U
+Reindeer | caribou | U
+Emperor penguin | U
+Arctic hare | U
+Musk ox | U
+Leopard seal | U
+Krill | U
+Arctic tern | R
+Lemming | R
+Wolverine | R
+Arctic wolf | white wolf | R
+Puffin | R
+Ermine | stoat | R
+Elephant seal | R
+Adélie penguin | R
+Bowhead whale | E
+Ptarmigan | E
+Harp seal | E
+Weddell seal | E
+Arctic char | E
+King penguin | E
+Crabeater seal | L
+Antarctic toothfish | L
+Ross seal | L
+Antarctic midge | M
+Snow petrel | M
+
+## nat-0019 | medium | Name a bird of prey
+Eagle | C
+Hawk | C
+Falcon | C
+Owl | C
+Vulture | C
+Bald eagle | C
+Golden eagle | C
+Kestrel | U
+Osprey | U
+Peregrine falcon | peregrine | U
+Condor | U
+Buzzard | U
+Kite | red kite | U
+Harrier | U
+Barn owl | R
+Harpy eagle | R
+Sparrowhawk | R
+Goshawk | R
+Secretary bird | R
+Merlin | R
+Snowy owl | R
+Gyrfalcon | E
+Lammergeier | bearded vulture | E
+Hobby | E
+Caracara | E
+Philippine eagle | E
+Andean condor | E
+Lanner falcon | L
+Saker falcon | L
+Steller's sea eagle | L
+Bat hawk | M
+Snail kite | M
+
+## nat-0020 | easy | Name a primate
+Gorilla | C
+Chimpanzee | chimp | C
+Orangutan | C
+Monkey | C
+Human | humans | C
+Baboon | C
+Lemur | C
+Bonobo | U
+Gibbon | U
+Capuchin | U
+Mandrill | U
+Macaque | U
+Howler monkey | U
+Spider monkey | U
+Marmoset | U
+Tarsier | R
+Tamarin | R
+Slow loris | loris | R
+Squirrel monkey | R
+Proboscis monkey | R
+Colobus monkey | colobus | R
+Snow monkey | Japanese macaque | R
+Aye-aye | E
+Bush baby | galago | E
+Golden snub-nosed monkey | E
+Gelada | E
+Uakari | E
+Siamang | E
+Sifaka | L
+Indri | L
+Douc | red-shanked douc | L
+Potto | M
+Angwantibo | M
+
+## nat-0021 | easy | Name a rodent
+Mouse | C
+Rat | C
+Squirrel | C
+Hamster | C
+Guinea pig | C
+Beaver | C
+Gerbil | C
+Chipmunk | U
+Porcupine | U
+Capybara | U
+Chinchilla | U
+Vole | U
+Groundhog | woodchuck | U
+Prairie dog | U
+Lemming | U
+Dormouse | R
+Marmot | R
+Naked mole-rat | mole rat | R
+Muskrat | R
+Jerboa | R
+Gopher | R
+Degu | R
+Agouti | E
+Paca | E
+Nutria | coypu | E
+Flying squirrel | E
+Kangaroo rat | E
+Mara | Patagonian mara | E
+Pacarana | L
+Viscacha | L
+Tuco-tuco | L
+Springhare | M
+Hutia | M
+
+## nat-0022 | easy | Name a species of wild cat
+Lion | C
+Tiger | C
+Leopard | C
+Cheetah | C
+Jaguar | C
+Panther | black panther | C
+Lynx | C
+Cougar | puma; mountain lion | U
+Snow leopard | U
+Bobcat | U
+Ocelot | U
+Wildcat | Scottish wildcat; European wildcat | U
+Clouded leopard | U
+Serval | U
+Caracal | R
+Margay | R
+Jaguarundi | R
+Sand cat | R
+Fishing cat | R
+Pallas's cat | manul | R
+Iberian lynx | R
+Rusty-spotted cat | E
+Black-footed cat | E
+Andean mountain cat | E
+Kodkod | E
+Leopard cat | E
+African golden cat | golden cat | E
+Flat-headed cat | L
+Marbled cat | L
+Sunda clouded leopard | L
+Bay cat | Bornean bay cat | M
+Oncilla | M
+
+## nat-0023 | medium | Name an amphibian
+Frog | C
+Toad | C
+Salamander | C
+Newt | C
+Axolotl | C
+Tree frog | C
+Bullfrog | U
+Poison dart frog | poison frog | U
+Cane toad | U
+Caecilian | U
+Red-eyed tree frog | U
+Fire salamander | U
+Hellbender | R
+Mudpuppy | R
+Olm | R
+Chinese giant salamander | giant salamander | R
+Natterjack toad | R
+Goliath frog | R
+Glass frog | R
+Great crested newt | E
+Tiger salamander | E
+Horned frog | Pacman frog | E
+Surinam toad | E
+African clawed frog | E
+Darwin's frog | E
+Gastric-brooding frog | L
+Hairy frog | L
+Midwife toad | L
+Purple frog | M
+Siren | greater siren | M
+
+## nat-0024 | medium | Name a breed of horse or pony
+Arabian | Arab | C
+Thoroughbred | C
+Shetland pony | Shetland | C
+Clydesdale | C
+Mustang | C
+Quarter Horse | American Quarter Horse | C
+Appaloosa | U
+Shire | U
+Friesian | U
+Andalusian | U
+Lipizzaner | Lipizzan | U
+Morgan | U
+Percheron | U
+Welsh pony | Welsh | U
+Icelandic horse | Icelandic | R
+Fjord horse | Norwegian Fjord | R
+Haflinger | R
+Hanoverian | R
+Connemara pony | Connemara | R
+Paint Horse | American Paint Horse | R
+Standardbred | R
+Tennessee Walking Horse | R
+Akhal-Teke | E
+Trakehner | E
+Falabella | E
+Belgian | Belgian draft | E
+Lusitano | E
+Exmoor pony | E
+Marwari | L
+Suffolk Punch | L
+Knabstrupper | L
+Kathiawari | M
+Marsh Tacky | M
+
+## nat-0025 | easy | Name a word for a baby animal
+Puppy | C
+Kitten | C
+Calf | C
+Foal | C
+Lamb | C
+Chick | C
+Cub | C
+Piglet | C
+Duckling | U
+Kid | U
+Joey | U
+Fawn | U
+Tadpole | U
+Pup | U
+Gosling | U
+Bunny | U
+Cygnet | R
+Eaglet | R
+Owlet | R
+Leveret | R
+Kit | R
+Fry | R
+Hatchling | R
+Colt | R
+Filly | E
+Poult | E
+Squab | E
+Cria | E
+Elver | E
+Spiderling | E
+Eyas | L
+Nymph | L
+Puggle | L
+Smolt | M
+Parr | M
+
+## nat-0026 | medium | Name a collective noun for a group of animals
+Herd | C
+Flock | C
+Pack | C
+School | C
+Swarm | C
+Pride | C
+Litter | C
+Colony | U
+Pod | U
+Troop | U
+Gaggle | U
+Murder | U
+Hive | U
+Shoal | U
+Parliament | U
+Murmuration | R
+Drove | R
+Brood | R
+Bevy | R
+Mob | R
+Tower | R
+Crash | R
+Covey | R
+Bloat | E
+Dazzle | E
+Skulk | E
+Business | E
+Unkindness | E
+Exaltation | E
+Cete | L
+Convocation | L
+Clowder | L
+Kindle | M
+Shrewdness | M
+
+## nat-0027 | easy | Name a common houseplant
+Cactus | C
+Spider plant | C
+Aloe vera | aloe | C
+Peace lily | C
+Snake plant | mother-in-law's tongue; Sansevieria | C
+Monstera | Swiss cheese plant | C
+Orchid | C
+Fern | Boston fern | U
+Rubber plant | rubber tree | U
+Jade plant | U
+Pothos | devil's ivy | U
+Fiddle-leaf fig | U
+Ficus | weeping fig | U
+Succulent | U
+Philodendron | R
+Calathea | R
+Prayer plant | maranta | R
+ZZ plant | Zamioculcas | R
+Dracaena | dragon tree | R
+Yucca | R
+Chinese money plant | pilea | R
+Christmas cactus | R
+Anthurium | E
+African violet | E
+Croton | E
+Venus flytrap | E
+String of pearls | E
+Bromeliad | E
+Aspidistra | cast iron plant | L
+Peperomia | L
+Tradescantia | inch plant | L
+Hoya | wax plant | M
+Fittonia | nerve plant | M
+
+## nat-0028 | hard | Name a type of mushroom or other fungus
+Button mushroom | white mushroom; champignon | C
+Portobello | portabella | C
+Shiitake | C
+Truffle | C
+Fly agaric | amanita muscaria | C
+Chanterelle | C
+Oyster mushroom | C
+Porcini | cep; penny bun | U
+Morel | U
+Death cap | U
+Yeast | U
+Mold | mould | U
+Enoki | U
+Puffball | U
+Chestnut mushroom | cremini | R
+Destroying angel | R
+Magic mushroom | psilocybin mushroom | R
+Lion's mane | R
+Shaggy ink cap | lawyer's wig | R
+Penicillium | R
+Maitake | hen of the woods | R
+Chicken of the woods | E
+Ergot | E
+Reishi | E
+Cordyceps | E
+Stinkhorn | E
+Honey fungus | E
+Earthstar | L
+Turkey tail | L
+Jelly ear | wood ear | L
+Devil's fingers | octopus stinkhorn | M
+Bleeding tooth fungus | M
+
+## nat-0029 | easy | Name an animal that lives in a rainforest
+Monkey | C
+Jaguar | C
+Toucan | C
+Parrot | C
+Sloth | C
+Gorilla | C
+Orangutan | C
+Poison dart frog | U
+Chimpanzee | U
+Anaconda | U
+Macaw | U
+Tiger | U
+Piranha | U
+Tree frog | U
+Gibbon | U
+Tapir | R
+Ocelot | R
+Okapi | R
+Boa constrictor | R
+Howler monkey | R
+Leafcutter ant | R
+Harpy eagle | R
+Capuchin | R
+Kinkajou | E
+Coati | coatimundi | E
+Cassowary | E
+Bonobo | E
+Tarsier | E
+Hoatzin | E
+Agouti | L
+Binturong | L
+Glass frog | L
+Olinguito | M
+Goliath birdeater | M
+
+## nat-0030 | medium | Name an animal that lives in the desert
+Camel | C
+Scorpion | C
+Rattlesnake | C
+Lizard | C
+Fennec fox | C
+Meerkat | C
+Coyote | C
+Roadrunner | U
+Gila monster | U
+Tarantula | U
+Jerboa | U
+Thorny devil | U
+Sidewinder | U
+Desert tortoise | U
+Kangaroo rat | U
+Addax | R
+Oryx | Arabian oryx | R
+Jackrabbit | black-tailed jackrabbit | R
+Horned lizard | R
+Sand cat | R
+Gerbil | R
+Javelina | collared peccary | R
+Caracal | E
+Dung beetle | E
+Bilby | E
+Kit fox | E
+Desert locust | E
+Sandgrouse | E
+Sandfish | sandfish skink | L
+Deathstalker | deathstalker scorpion | L
+Gila woodpecker | L
+Saharan silver ant | M
+Namib desert beetle | fog-basking beetle | M
+
+## nat-0031 | easy | Name a venomous animal
+notes: Venomous means it injects venom by bite or sting; poisonous-only animals like poison dart frogs don't count.
+Rattlesnake | C
+Cobra | C
+Scorpion | C
+Black widow | black widow spider | C
+Black mamba | C
+Jellyfish | C
+Bee | C
+Wasp | C
+Box jellyfish | U
+Tarantula | U
+Stingray | U
+Lionfish | U
+Platypus | U
+Komodo dragon | U
+Blue-ringed octopus | U
+Viper | U
+Stonefish | R
+Funnel-web spider | R
+Brown recluse | R
+Taipan | R
+Cone snail | R
+Gila monster | R
+Centipede | R
+Hornet | R
+Slow loris | E
+Portuguese man o' war | man o' war | E
+Irukandji jellyfish | E
+Sea snake | E
+Fire ant | E
+Brazilian wandering spider | E
+Solenodon | L
+Northern short-tailed shrew | L
+Mexican beaded lizard | beaded lizard | L
+Puss caterpillar | asp caterpillar | M
+Tarantula hawk | M
+
+## nat-0032 | easy | Name an animal people keep as a pet
+Dog | C
+Cat | C
+Hamster | C
+Goldfish | fish | C
+Rabbit | C
+Guinea pig | C
+Parrot | C
+Budgie | budgerigar; parakeet | C
+Horse | U
+Turtle | U
+Snake | U
+Gerbil | U
+Mouse | U
+Rat | U
+Ferret | U
+Lizard | U
+Tortoise | R
+Hedgehog | R
+Chinchilla | R
+Canary | R
+Cockatiel | R
+Bearded dragon | R
+Gecko | leopard gecko | R
+Chicken | R
+Axolotl | E
+Tarantula | E
+Hermit crab | E
+Sugar glider | E
+Stick insect | E
+Degu | E
+Pot-bellied pig | mini pig | L
+Sea monkeys | brine shrimp | L
+Millipede | L
+Capybara | M
+Fennec fox | M
+
+## nat-0033 | medium | Name an invertebrate that isn't an insect
+Spider | C
+Octopus | C
+Jellyfish | C
+Snail | C
+Slug | C
+Crab | C
+Starfish | sea star | C
+Earthworm | worm | C
+Lobster | U
+Squid | U
+Shrimp | prawn | U
+Scorpion | U
+Centipede | U
+Millipede | U
+Leech | U
+Coral | U
+Oyster | U
+Sea urchin | U
+Clam | R
+Mussel | R
+Tick | R
+Mite | R
+Sponge | R
+Woodlouse | pill bug; sow bug | R
+Sea anemone | anemone | R
+Krill | R
+Cuttlefish | E
+Nautilus | E
+Barnacle | E
+Tapeworm | E
+Horseshoe crab | E
+Sea cucumber | E
+Tardigrade | water bear | L
+Nematode | roundworm | L
+Velvet worm | L
+Hydra | M
+Comb jelly | ctenophore | M
+
+## nat-0034 | hard | Name a species or type of butterfly or moth
+Monarch butterfly | monarch | C
+Swallowtail | C
+Painted lady | C
+Red admiral | C
+Cabbage white | small white | C
+Peacock butterfly | peacock | C
+Blue morpho | morpho | C
+Luna moth | U
+Atlas moth | U
+Silk moth | silkworm moth | U
+Death's-head hawkmoth | U
+Gypsy moth | spongy moth | U
+Clothes moth | U
+Tiger moth | U
+Hawk moth | R
+Viceroy | R
+Brimstone | R
+Small tortoiseshell | tortoiseshell | R
+Birdwing | R
+Emperor moth | R
+Peppered moth | R
+Glasswing | R
+Purple emperor | E
+Mourning cloak | Camberwell beauty | E
+Fritillary | E
+Hummingbird hawk-moth | E
+Orange-tip | E
+Cecropia moth | E
+Queen Alexandra's birdwing | L
+Bogong moth | L
+Rosy maple moth | L
+Codling moth | M
+Apollo butterfly | apollo | M
+
+## nat-0035 | medium | Name a nocturnal animal
+Owl | C
+Bat | C
+Raccoon | C
+Hedgehog | C
+Fox | C
+Moth | C
+Badger | C
+Possum | opossum | U
+Firefly | U
+Cockroach | U
+Skunk | U
+Kiwi | U
+Bush baby | galago | U
+Aye-aye | U
+Slow loris | U
+Aardvark | R
+Tarsier | R
+Kinkajou | R
+Sugar glider | R
+Wombat | R
+Armadillo | R
+Porcupine | R
+Scorpion | R
+Owl monkey | night monkey; douroucouli | E
+Kakapo | E
+Nightjar | E
+Binturong | E
+Aardwolf | E
+Potoo | E
+Bilby | L
+Ringtail | ringtail cat | L
+Pangolin | L
+Oilbird | M
+Night heron | black-crowned night heron | M
+
+## nat-0036 | medium | Name a part of a plant or flower
+Leaf | leaves | C
+Stem | C
+Root | roots | C
+Petal | C
+Flower | bloom | C
+Seed | C
+Thorn | C
+Pollen | U
+Stamen | U
+Pistil | U
+Bud | U
+Branch | U
+Bark | U
+Fruit | U
+Sepal | U
+Stigma | R
+Anther | R
+Ovary | R
+Style | R
+Filament | R
+Bulb | R
+Tuber | R
+Trunk | R
+Xylem | E
+Phloem | E
+Stomata | stoma | E
+Petiole | E
+Cotyledon | E
+Rhizome | E
+Ovule | L
+Nectary | L
+Tendril | L
+Cambium | M
+Receptacle | M
+
+## nat-0037 | medium | Name an animal known for its stripes
+Zebra | C
+Tiger | C
+Skunk | C
+Bee | bumblebee | C
+Raccoon | C
+Chipmunk | C
+Okapi | U
+Wasp | U
+Badger | U
+Clownfish | U
+Bongo | U
+Striped hyena | U
+Tabby cat | U
+Ring-tailed lemur | U
+Numbat | R
+Thylacine | Tasmanian tiger | R
+Lionfish | R
+Garter snake | R
+Coral snake | R
+Banded mongoose | R
+Zebrafish | R
+Aardwolf | E
+Zorilla | striped polecat | E
+Zebra duiker | E
+Quagga | E
+Sergeant major fish | sergeant major | E
+Moorish idol | E
+Striped possum | L
+Zebra mussel | L
+Zebra pleco | L
+Striped marlin | M
+Banded sea krait | M
+
+## nat-0038 | easy | Name an animal that lives in rivers or lakes
+Frog | C
+Duck | C
+Beaver | C
+Otter | C
+Crocodile | C
+Hippopotamus | hippo | C
+Trout | C
+Salmon | C
+Alligator | U
+Catfish | U
+Piranha | U
+Swan | U
+Turtle | U
+Pike | U
+Carp | U
+Heron | U
+Newt | U
+Platypus | R
+Anaconda | R
+River dolphin | Amazon river dolphin | R
+Kingfisher | R
+Water vole | R
+Crayfish | R
+Mink | R
+Leech | R
+Electric eel | E
+Snapping turtle | E
+Arapaima | E
+Capybara | E
+Gharial | E
+Water strider | pond skater | E
+Hellbender | L
+Axolotl | L
+Baikal seal | L
+Pacu | M
+Freshwater jellyfish | M
+
+## nat-0039 | medium | Name an extinct animal that isn't a dinosaur
+Dodo | C
+Woolly mammoth | mammoth | C
+Saber-toothed tiger | sabre-toothed tiger; Smilodon | C
+Megalodon | C
+Passenger pigeon | C
+Tasmanian tiger | thylacine | C
+Great auk | U
+Mastodon | U
+Woolly rhinoceros | woolly rhino | U
+Moa | U
+Quagga | U
+Steller's sea cow | U
+Pterodactyl | pterosaur | U
+Irish elk | giant deer | U
+Aurochs | R
+Giant ground sloth | Megatherium | R
+Carolina parakeet | R
+Haast's eagle | R
+Elephant bird | R
+Cave bear | R
+Glyptodon | R
+Golden toad | E
+Pyrenean ibex | bucardo | E
+Western black rhinoceros | E
+Caspian tiger | E
+Japanese wolf | E
+Labrador duck | E
+Heath hen | L
+Falkland Islands wolf | warrah | L
+Bramble Cay melomys | L
+Xerces blue | M
+Schomburgk's deer | M
+
+## nat-0040 | hard | Name a species of deer or antelope
+Reindeer | caribou | C
+Moose | C
+Elk | wapiti | C
+Red deer | C
+Gazelle | C
+Impala | C
+White-tailed deer | whitetail | C
+Roe deer | U
+Fallow deer | U
+Wildebeest | gnu | U
+Springbok | U
+Kudu | greater kudu | U
+Oryx | gemsbok | U
+Eland | U
+Mule deer | U
+Muntjac | R
+Sika deer | R
+Thomson's gazelle | R
+Dik-dik | R
+Saiga | R
+Nyala | R
+Sable antelope | R
+Blackbuck | R
+Axis deer | chital; spotted deer | E
+Sambar | E
+Waterbuck | E
+Hartebeest | E
+Duiker | E
+Addax | E
+Père David's deer | milu | L
+Pudu | L
+Chinese water deer | L
+Sitatunga | M
+Gerenuk | M
