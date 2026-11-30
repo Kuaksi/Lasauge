@@ -1,7 +1,7 @@
 import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
 import { powerScore } from "@/lib/gear/items";
-import { TRIVIA_SLOTS, SLOT_META, TIER_BY_ID, TRIVIA, WRONG_ANSWER, rollDropTier, tierForShare, unlockedSlots, type Slot, type Tier } from "@/lib/game/config";
+import { TIER_BY_ID, TRIVIA, WRONG_ANSWER, rollDropTier, tierForShare, unlockedSlots, type Slot, type Tier } from "@/lib/game/config";
 import { formatDayShort, msUntilReset } from "@/lib/time/day";
 import { matchAnswer, normalize } from "@/lib/trivia/normalize";
 import { createDrop } from "./drops";
@@ -451,13 +451,10 @@ export async function runResults(character: Character, dayKey: string, opts: { e
     };
   });
 
-  const bySlot = new Map(answers.map((a) => [a.slot, a]));
-  const squares = TRIVIA_SLOTS.map((slot) => {
-    const a = bySlot.get(slot);
-    return `${SLOT_META[slot].emoji}${a?.tier ? TIER_BY_ID[a.tier].square : WRONG_ANSWER.square}`;
-  }).join(" ");
-  const host = opts.appUrl.replace(/^https?:\/\//, "").replace(/\/$/, "");
-  const shareText = `LASAUGE — ${formatDayShort(dayKey)}\n${squares}\nScore ${score} · Streak 🔥${fresh.streak}\n${host}`;
+  // one square per question, in order, coloured by answer rarity
+  const squares = answers.map((a) => (a.tier ? TIER_BY_ID[a.tier].square : WRONG_ANSWER.square)).join("");
+  const questUrl = `${opts.appUrl.replace(/\/$/, "")}/quest`;
+  const shareText = `LASAUGE — ${formatDayShort(dayKey)}\n${squares}\nScore ${score} · Streak 🔥${fresh.streak}\nPlay today's quest: ${questUrl}`;
 
   return {
     dayKey,

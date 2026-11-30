@@ -381,16 +381,20 @@ function Burst({ color, count, rainbow }: { color: string; count: number; rainbo
 
 function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof ItemCard>[0]["cls"] }) {
   const toast = useToast();
-  async function share() {
+  /** Copy the results text (ends with a link to the daily quest) — paste it into WhatsApp. */
+  async function copy() {
     try {
-      if (navigator.share) await navigator.share({ text: results.shareText });
-      else {
-        await navigator.clipboard.writeText(results.shareText);
-        toast("Copied to clipboard!", "success");
-      }
+      await navigator.clipboard.writeText(results.shareText);
     } catch {
-      /* cancelled */
+      // older browsers / non-secure pages: fall back to a hidden textarea
+      const t = document.createElement("textarea");
+      t.value = results.shareText;
+      document.body.appendChild(t);
+      t.select();
+      document.execCommand("copy");
+      t.remove();
     }
+    toast("Results copied! Paste them in WhatsApp 📋", "success");
   }
   return (
     <div className="space-y-2 pb-4">
@@ -407,7 +411,7 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
           <p className="mt-2 text-center text-[13px] text-gold-300">🏅 {results.streak}-day streak! +{results.milestone.essence} 💠{results.milestone.title ? ` · Title: ${results.milestone.title}` : ""}</p>
         )}
         <pre className="mt-3 whitespace-pre-wrap border-2 border-[#1d2224] bg-[#262e31] p-2 text-center text-[14px] leading-relaxed">{results.shareText}</pre>
-        <Button block className="mt-3" onClick={share} icon="📤">Share</Button>
+        <Button block className="mt-3" onClick={() => void copy()} icon="📋">Copy results</Button>
       </Panel>
 
       <AnswerBoard results={results} />
