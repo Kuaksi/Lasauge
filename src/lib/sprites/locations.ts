@@ -38,8 +38,11 @@ export const LOCATIONS: Record<LocationDef["id"], LocationDef> = {
     w: 200,
     h: 85,
     heroFeet: { x: 100, y: 80 },
-    secrets: [],
-    ready: false,
+    secrets: [
+      { id: "ring", rect: { x: 102, y: 31, w: 11, h: 11 } },
+      { id: "flag", rect: { x: 57, y: 16, w: 16, h: 17 } },
+    ],
+    ready: true,
   },
   cobblestone: {
     id: "cobblestone",
@@ -49,8 +52,8 @@ export const LOCATIONS: Record<LocationDef["id"], LocationDef> = {
     w: 200,
     h: 85,
     heroFeet: { x: 100, y: 80 },
-    secrets: [],
-    ready: false,
+    secrets: [{ id: "golf", rect: { x: 134, y: 44, w: 13, h: 20 } }],
+    ready: true,
   },
 };
 

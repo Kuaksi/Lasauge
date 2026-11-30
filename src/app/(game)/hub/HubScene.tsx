@@ -197,16 +197,16 @@ export function HubScene() {
             <span className="pop-in pointer-events-none absolute font-pixel text-[13px] text-white [text-shadow:2px_2px_0_#000]" style={{ left: SECRET_BURGER.x * S - 20, top: SECRET_BURGER.y * S - 24 }}>🍔 Still delicious.</span>
           )}
           {/* hero (front view), feet on the plaza */}
-          <div className={cn("absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * HS, top: LEON.heroFeet.y * S - 61 * HS }}>
+          <div className={cn("pointer-events-none absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * HS, top: LEON.heroFeet.y * S - 61 * HS }}>
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
           </div>
           {hero.pet && (
-            <div className="bob absolute" style={{ left: walk.petX * S - 22, top: LEON.heroFeet.y * S - 44 }}>
+            <div className="bob pointer-events-none absolute" style={{ left: walk.petX * S - 22, top: LEON.heroFeet.y * S - 44 }}>
               <span className={cn("inline-block", walk.facing === "right" && "-scale-x-100")}><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
             </div>
           )}
           {/* wandering cat */}
-          <div aria-hidden className="cat-walk absolute" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
+          <div aria-hidden className="cat-walk pointer-events-none absolute" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
         </div>
         <span aria-hidden className="pointer-events-none absolute bottom-1.5 right-2 rounded bg-black/35 px-1.5 py-0.5 font-pixel text-[11px] text-white/85">
           {isPC ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}

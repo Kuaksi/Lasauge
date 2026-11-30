@@ -24,7 +24,8 @@ export function LocationClient({ place }: { place: LocationDef["id"] }) {
     return () => ro.disconnect();
   }, []);
   const S = w ? w / loc.w : 4;
-  const HS = Math.max(3, Math.round(S * 0.9));
+  // hero drawn at the scene's own scale so it never hides the secrets
+  const HS = Math.max(2, Math.round(S));
 
   async function claim(id: SecretId) {
     if (id === "burger") playClip("ph-burger", 0.6);
@@ -52,7 +53,7 @@ export function LocationClient({ place }: { place: LocationDef["id"] }) {
           <button
             key={s.id}
             type="button"
-            aria-label={`Something on the ${s.id === "sauce" ? "counter" : "wall"}`}
+            aria-label="Something here"
             onClick={() => void claim(s.id)}
             className="absolute block cursor-default"
             style={{ left: s.rect.x * S, top: s.rect.y * S, width: s.rect.w * S, height: s.rect.h * S }}
