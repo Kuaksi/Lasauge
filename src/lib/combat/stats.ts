@@ -44,13 +44,13 @@ export interface CombatStats {
 }
 
 /** Combine class/level base stats, gear and talent bonuses into combat numbers. */
-export function deriveStats(cls: ClassId, level: number, gear: ItemStats, talent: Partial<BaseStats> & { hpPct?: number; attackPct?: number; armorPct?: number; critMult?: number } = {}): CombatStats {
+export function deriveStats(cls: ClassId, level: number, gear: ItemStats, talent: Partial<BaseStats> & { hpPct?: number; attackPct?: number; armorPct?: number; critMult?: number; mpPct?: number } = {}): CombatStats {
   const base = baseStatsFor(cls, level);
   const totals = { ...base };
   for (const k of Object.keys(totals) as (keyof BaseStats)[]) totals[k] = Math.round((totals[k] + (gear[k] ?? 0) + (talent[k] ?? 0)) * 10) / 10;
   const primary = CLASSES[cls].primary;
   const hp = Math.round((100 + totals.sta * 10 + level * 15) * (1 + (talent.hpPct ?? 0)));
-  const mp = Math.round(50 + (totals.int + totals.spi) * 2 + level * 3);
+  const mp = Math.round((50 + (totals.int + totals.spi) * 2 + level * 3) * (1 + (talent.mpPct ?? 0)));
   const attack = Math.round((totals.attack + totals[primary] * 1.5) * (1 + (talent.attackPct ?? 0)));
   const critChance = Math.min(0.75, 0.05 + totals.crit / 100);
   const hastePct = Math.min(1.5, totals.haste / 100);

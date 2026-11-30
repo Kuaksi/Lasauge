@@ -41,6 +41,7 @@ export const heroSheet = {
   offhand: (cls: ClassId, tier: Tier, view: HeroView = "side") => `${base(view)}offhand-${cls}-${tier}.png`,
   amulet: (tier: Tier, view: HeroView = "side") => `${base(view)}amulet-${tier}.png`,
   unique: (id: string, view: HeroView = "side") => `${base(view)}unique-${id}.png`,
+  race: (race: string, view: HeroView = "side") => `${base(view)}race-${race}.png`,
 };
 
 /** 16×16 item icon for a slot/tier (variant = class for weapon/off-hand, armor family for armor). */

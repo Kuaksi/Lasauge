@@ -48,7 +48,7 @@ export interface HeroLook {
 export function heroLookKey(look: HeroLook): string {
   const a = look.appearance;
   const g = look.gear;
-  return [look.view ?? "side", a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
+  return [look.view ?? "side", a.race, a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
 }
 
 /** row: a fixed sheet row, or "blink" (row 0 open / row 1 closed, following the output row). */
@@ -74,6 +74,8 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
     { url: heroSheet.face(a.face, view), row: "blink" },
     // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
     gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 1 },
+    // race features (elf ears, tusks, beard…) — humans have none
+    a.race && a.race !== "human" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
     armor("pants"),
     armor("boots"),
     armor("chest"),

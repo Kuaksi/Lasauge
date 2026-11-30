@@ -5,6 +5,7 @@ import { PetSprite } from "@/components/game/PetSprite";
 import { TierBadge } from "@/components/ui";
 import type { Tier } from "@/lib/game/config";
 import { useGame } from "@/components/game/GameContext";
+import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
 import { Button, Modal, Panel, cn, useToast } from "@/components/ui";
 import { CLASSES } from "@/lib/character/classes";
 import type { CombatStats } from "@/lib/combat/stats";
@@ -25,6 +26,13 @@ const PREVIEW_POSES: { label: string; poses: PoseName[] }[] = [
 
 export function HeroClient() {
   const { hero, refresh } = useGame();
+  async function changeRace(race: RaceId) {
+    if (race === hero.appearance.race) return;
+    await fetch("/api/character", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ race }) });
+    await refresh();
+    const inv = await fetch("/api/items").then((r) => r.json());
+    { setStats((inv as { stats: CombatStats }).stats); setSets((inv as { sets?: SetRow[] }).sets ?? []); }
+  }
   const toast = useToast();
   const [stats, setStats] = useState<CombatStats | null>(null);
   const [sets, setSets] = useState<SetRow[]>([]);
@@ -99,7 +107,7 @@ export function HeroClient() {
           <div>
             <p className="font-pixel text-[17px] text-white">{hero.name}</p>
             <p className="text-[12px] text-[#c8d4ff]">
-              {def.icon} Lv {hero.level} {def.name}{hero.activeTitle ? ` · “${hero.activeTitle}”` : ""}
+              {RACES[hero.appearance.race].icon} {RACES[hero.appearance.race].name} · {def.icon} Lv {hero.level} {def.name}{hero.activeTitle ? ` · “${hero.activeTitle}”` : ""}
             </p>
           </div>
           {aura && (
@@ -124,6 +132,25 @@ export function HeroClient() {
           ))}
         </div>
       </section>
+
+      <Panel title="Race" className="mt-10">
+        <div role="radiogroup" aria-label="Race" className="grid grid-cols-4 gap-1.5">
+          {RACE_IDS.map((r) => (
+            <button
+              key={r}
+              type="button"
+              role="radio"
+              aria-checked={hero.appearance.race === r}
+              onClick={() => void changeRace(r)}
+              className={cn("btn-pixel flex flex-col items-center px-1 py-1.5 text-[12px]", hero.appearance.race === r ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}
+            >
+              <span aria-hidden className="text-[20px] leading-none">{RACES[r].icon}</span>
+              {RACES[r].name}
+            </button>
+          ))}
+        </div>
+        <p className="mt-2 text-[13px] text-[#9fe0a0]">✦ {RACES[hero.appearance.race].perk}</p>
+      </Panel>
 
       {stats && (
         <Panel title="Stats" className="mt-10">

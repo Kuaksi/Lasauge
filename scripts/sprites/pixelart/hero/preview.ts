@@ -3,7 +3,7 @@
  *   tsx preview.ts <out.png> <side|front> <cls> <family> <tier|none> <hairIdx> <faceIdx> [uniqueId,uniqueId,…]
  * side  → idle, attack, cast, hurt;   front → one idle frame.
  * Tier may be a comma list (e.g. common,rare,epic,legendary) to render one column group per tier.
- * Front hair is hidden while a helmet is worn (same rule as the game).
+ * Front hair is hidden while a helmet is worn (same rule as the game). RACE=<id> env adds a race overlay.
  */
 import fs from "node:fs";
 import { PNG } from "pngjs";
@@ -36,6 +36,7 @@ function layersFor(tier: string): L[] {
     { sheet: s("body-0.png"), row: 0 },
     { sheet: s(`face-${faceIdx}.png`), row: 0 },
     helmet ? null : { sheet: s(`hair-${hairIdx}.png`), row: 1 },
+    process.env.RACE ? { sheet: s(`race-${process.env.RACE}.png`), row: 0 } : null,
     gear("pants", `pants-${family}`),
     gear("boots", `boots-${family}`),
     gear("chest", `chest-${family}`),

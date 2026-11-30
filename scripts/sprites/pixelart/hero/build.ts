@@ -105,6 +105,15 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
   for (const [cls, l] of Object.entries(fw?.offhands ?? {})) frontSet(`offhand-${cls}`, l);
   if (fw?.amulet) frontSet("amulet", fw.amulet);
 
+  // ── Race overlays (ears, tusks, beards…; skin key colors so they follow the skin tone) ──
+  const races = load<{ races: Record<string, { side: PosedLayer; front: FrontLayer }> }>("races.ts")?.races ?? {};
+  for (const [id, r] of Object.entries(races)) {
+    checkPosed(`race.${id}`, r.side, false);
+    checkHead(`front.race.${id}`, r.front, false);
+    out[`hero/race-${id}.png`] = renderPosed(r.side);
+    out[`hero/front/race-${id}.png`] = renderFront(r.front);
+  }
+
   // ── Mythic uniques (fixed colors; tier keys use the mythic palette) ──
   const u = load<{ uniques: Record<string, UniqueArt> }>("uniques.ts")?.uniques ?? {};
   for (const [id, art] of Object.entries(u)) {

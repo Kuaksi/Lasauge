@@ -16,6 +16,7 @@ import {
   type Appearance,
 } from "@/lib/character/appearance";
 import { CLASSES, CLASS_IDS, type ClassId } from "@/lib/character/classes";
+import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
 import { NAME_MAX, suggestName, validateName } from "@/lib/character/names";
 import { play } from "@/lib/client/sfx";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
@@ -78,12 +79,17 @@ export function CharacterCreator() {
     play("click");
   }
 
+  function setRace(r: RaceId) {
+    setLook((l) => ({ ...l, race: r, skinTone: RACES[r].skinTones.includes(l.skinTone) ? l.skinTone : RACES[r].skinTones[0] }));
+    play("click");
+  }
+
   function randomize() {
     play("dice");
     setRolling(true);
     let n = 0;
     const iv = setInterval(() => {
-      setLook(randomAppearance());
+      setLook((l) => randomAppearance(Math.random, l.race));
       if (++n >= 6) {
         clearInterval(iv);
         setRolling(false);
@@ -221,12 +227,37 @@ export function CharacterCreator() {
         )}
 
         {step === 1 && (
+          <>
+          <Panel title="Race" className="mt-8">
+            <div role="radiogroup" aria-label="Race" className="grid grid-cols-4 gap-1.5">
+              {RACE_IDS.map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  role="radio"
+                  aria-checked={look.race === r}
+                  onClick={() => setRace(r)}
+                  className={cn("btn-pixel flex flex-col items-center px-1 py-1.5 text-[12px]", look.race === r ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}
+                >
+                  <span aria-hidden className="text-[20px] leading-none">{RACES[r].icon}</span>
+                  {RACES[r].name}
+                </button>
+              ))}
+            </div>
+            <p className="mt-2 text-[13px]">{RACES[look.race].blurb}</p>
+            <p className="text-[13px] text-[#9fe0a0]">✦ {RACES[look.race].perk}</p>
+          </Panel>
           <Panel title="Appearance" className="mt-8">
             <div className="space-y-3">
               <Cycler label="Body" value={BODY_TYPES[look.bodyType]} onPrev={() => update("bodyType", (look.bodyType + BODY_TYPES.length - 1) % BODY_TYPES.length)} onNext={() => update("bodyType", (look.bodyType + 1) % BODY_TYPES.length)} />
               <Cycler label="Face" value={FACES[look.face]} onPrev={() => update("face", (look.face + FACES.length - 1) % FACES.length)} onNext={() => update("face", (look.face + 1) % FACES.length)} />
               <Cycler label="Hair" value={HAIR_STYLES[look.hairStyle]} onPrev={() => update("hairStyle", (look.hairStyle + HAIR_STYLES.length - 1) % HAIR_STYLES.length)} onNext={() => update("hairStyle", (look.hairStyle + 1) % HAIR_STYLES.length)} />
-              <Swatches label="Skin" colors={SKIN_TONES.map((s) => ({ name: s.name, color: s.colors[1] }))} value={look.skinTone} onChange={(v) => update("skinTone", v)} />
+              <Swatches
+                label="Skin"
+                colors={RACES[look.race].skinTones.map((i) => ({ name: SKIN_TONES[i].name, color: SKIN_TONES[i].colors[1] }))}
+                value={Math.max(0, RACES[look.race].skinTones.indexOf(look.skinTone))}
+                onChange={(v) => update("skinTone", RACES[look.race].skinTones[v])}
+              />
               <Swatches label="Hair color" colors={HAIR_COLORS.map((s) => ({ name: s.name, color: s.colors[1] }))} value={look.hairColor} onChange={(v) => update("hairColor", v)} />
               <Swatches label="Eyes" colors={EYE_COLORS} value={look.eyeColor} onChange={(v) => update("eyeColor", v)} />
               <Button variant="blue" block onClick={randomize} disabled={rolling} icon={<span className={cn("inline-block", rolling && "animate-spin")}>🎲</span>}>
@@ -234,6 +265,7 @@ export function CharacterCreator() {
               </Button>
             </div>
           </Panel>
+          </>
         )}
 
         {step === 2 && (

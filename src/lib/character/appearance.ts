@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { DEFAULT_RACE, RACE_IDS, RACES, type RaceId } from "./races";
 
 /**
  * Appearance options. Sprite sheets are drawn with "key colors" that the paper doll swaps at runtime
@@ -20,6 +21,13 @@ export const SKIN_TONES: { name: string; colors: [string, string, string] }[] = 
   { name: "Umber", colors: ["#9c6a45", "#7b4e2f", "#57341c"] },
   { name: "Ebony", colors: ["#714a33", "#553522", "#3a2214"] },
   { name: "Moss (fae)", colors: ["#a9d49a", "#83b373", "#5c8a50"] },
+  // race tones
+  { name: "Orc Green", colors: ["#9fd47a", "#6fa84e", "#477a33"] },
+  { name: "Orc Olive", colors: ["#b4c27a", "#8a9850", "#5f6a33"] },
+  { name: "Goblin Lime", colors: ["#c8e68a", "#9cc85a", "#6a9636"] },
+  { name: "Goblin Sage", colors: ["#a6c79a", "#7ba070", "#53744a"] },
+  { name: "Undead Pale", colors: ["#d8dde6", "#aab3c2", "#7a8496"] },
+  { name: "Undead Ashen", colors: ["#b8c2b0", "#8e9a88", "#646f60"] },
 ];
 
 export const HAIR_COLORS: { name: string; colors: [string, string, string] }[] = [
@@ -59,16 +67,20 @@ export const appearanceSchema = z.object({
   hairStyle: z.number().int().min(0).max(HAIR_STYLES.length - 1),
   hairColor: z.number().int().min(0).max(HAIR_COLORS.length - 1),
   eyeColor: z.number().int().min(0).max(EYE_COLORS.length - 1),
+  race: z.enum(RACE_IDS).default(DEFAULT_RACE),
 });
 export type Appearance = z.infer<typeof appearanceSchema>;
 
-export const DEFAULT_APPEARANCE: Appearance = { bodyType: 0, skinTone: 1, face: 0, hairStyle: 0, hairColor: 1, eyeColor: 0 };
+export const DEFAULT_APPEARANCE: Appearance = { bodyType: 0, skinTone: 1, face: 0, hairStyle: 0, hairColor: 1, eyeColor: 0, race: DEFAULT_RACE };
 
-export function randomAppearance(rand: () => number = Math.random): Appearance {
+export function randomAppearance(rand: () => number = Math.random, race?: RaceId): Appearance {
   const pick = (n: number) => Math.floor(rand() * n);
+  const r = race ?? RACE_IDS[pick(RACE_IDS.length)];
+  const tones = RACES[r].skinTones;
   return {
+    race: r,
     bodyType: pick(BODY_TYPES.length),
-    skinTone: pick(SKIN_TONES.length),
+    skinTone: tones[pick(tones.length)],
     face: pick(FACES.length),
     hairStyle: pick(HAIR_STYLES.length),
     hairColor: pick(HAIR_COLORS.length),

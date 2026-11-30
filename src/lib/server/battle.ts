@@ -1,4 +1,6 @@
 import "server-only";
+import { parseAppearance } from "@/lib/character/appearance";
+import { RACES } from "@/lib/character/races";
 import { createDrop } from "./drops";
 import { randomInt } from "node:crypto";
 import { fromDbClass } from "@/lib/character/classes";
@@ -20,7 +22,7 @@ const DROP_CHANCE = 0.25;
 
 async function serverProfile(character: Character) {
   const equipped = await db.item.findMany({ where: { characterId: character.id, equipped: true } });
-  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents, character.activePetId);
+  return buildProfile(character.name, fromDbClass(character.class), character.level, equipped, character.talents, character.activePetId, parseAppearance(character.appearance).race);
 }
 
 export async function battleMap(character: Character) {
@@ -109,7 +111,7 @@ export async function finishBattle(character: Character, attemptId: string, inpu
     });
     if (!firstClear) await tx.stageProgress.updateMany({ where: { characterId: c.id, stageId: stage.id, bestTicks: { gt: sim.turns } }, data: { bestTicks: sim.turns, clearedAt: new Date() } });
     const mult = firstClear ? 1 : 0.5;
-    const rewards = { xp: Math.round(stage.rewards.xp * mult), essence: Math.round(stage.rewards.essence * mult), gold: Math.round(stage.rewards.gold * mult) };
+    const rewards = { xp: Math.round(stage.rewards.xp * mult), essence: Math.round(stage.rewards.essence * mult), gold: Math.round(stage.rewards.gold * mult * (1 + (RACES[parseAppearance(c.appearance).race].bonus.goldPct ?? 0))) };
     const xp = applyXp(c.level, c.xp, rewards.xp);
     await tx.character.update({
       where: { id: c.id },
