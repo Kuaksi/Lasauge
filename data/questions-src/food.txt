@@ -3952,7 +3952,7 @@ Butter pecan | U
 Neapolitan | U
 Pistachio | U
 Coffee | U
-Rum raisin | U
+Rum raisin | Rum and raisin | U
 Salted caramel | Caramel | U
 Butterscotch | R
 Coconut | R
@@ -3963,7 +3963,7 @@ Birthday cake | Cake batter; Funfetti | R
 Stracciatella | E
 Tutti frutti | E
 Green tea | Matcha | E
-Raspberry ripple | E
+Raspberry ripple | Ripple | E
 Spumoni | E
 Bubblegum | R
 Cotton candy | Candy floss | R
@@ -4044,37 +4044,140 @@ Ube | L
 Lavender | L
 Durian | M
 Hokey pokey | M
+Strawberry cheesecake | E
+Toffee crunch | E
+Cookie butter | E
+Chocolate hazelnut | E
+Cherry chocolate chip | E
+Coconut almond | E
+Pina colada | E
+Cappuccino | E
+Chai | E
+Earl Grey | E
+Honey | E
+Honey lavender | E
+Brown butter | E
+Brown bread | E
+Pumpkin spice | E
+Sweet potato | E
+Avocado | E
+Olive oil | E
+Basil | E
+Black pepper | E
+Chili chocolate | E
+Maple bacon | E
+Cereal milk | E
+Blue raspberry | E
+Grape | E
+Kiwi | E
+Guava | E
+Melon | E
+Pear | E
+Apple | E
+Cranberry | E
+Pomegranate | E
+Plum | E
+Apricot | E
+Elderflower | E
+Rhubarb | E
+Rhubarb and custard | E
+Custard | E
+Vanilla bean | E
+Turtle | E
+Tin roof | E
+Cassata | E
+Fior di latte | E
+Nocciola | E
+Amarena | E
+Zabaione | E
+Baileys | E
+Bourbon | E
+Champagne | E
+Guinness | E
+Sweet cream | E
+Condensed milk | E
+Milo | E
+Thai tea | E
+Hojicha | E
+Yuzu | E
+Sakura | E
+Pandan | E
+Buko pandan | E
+Jackfruit | E
+Soursop | E
+Lucuma | E
+Açaí | E
+Dragon fruit | E
+Sesame | E
+Butter almond | E
+Carrot cake | E
+Red velvet | E
+Strawberry shortcake | E
+Banana pudding | E
+Bananas Foster | E
+Peach cobbler | E
+Apple crumble | E
+Lemon meringue | E
+Lemon curd | E
+Pecan pie | E
+Tres leches | E
+Horchata | E
+Churro | E
+Mexican chocolate | E
+Cajeta | E
+Arroz con leche | E
+Turrón | E
+Nougat | E
+Marzipan | E
+Snickerdoodle | E
+Oatmeal raisin | E
+Tiger tail | E
+Goody Goody Gum Drops | E
+After Eight | E
+Chocolate orange | E
+Blood orange | E
+Orange creamsicle | E
+Strawberry banana | E
+Mixed berry | E
+Black currant | E
+Gooseberry | E
+Elderberry | E
+Lingonberry | E
+Rose pistachio | E
+Rosewater | E
+Orange blossom | E
+Mastic | E
 
 ## food-0026 | medium | Name a cut of beef
-Ribeye | Scotch fillet; Rib eye steak | C
+Ribeye | Scotch fillet; Rib eye steak; Delmonico; Entrecôte | C
 Sirloin | C
 T-bone | C
-Filet mignon | C
+Filet mignon | Eye fillet | C
 Brisket | C
 Porterhouse | C
-New York strip | Strip steak; Striploin; Kansas City strip; Sirloin strip | C
-Flank | Flank steak | U
-Skirt | Skirt steak | U
-Tenderloin | Fillet; Fillet steak | U
-Rump | Rump steak | U
+New York strip | Strip steak; Striploin; Kansas City strip; Sirloin strip; Shell steak | C
+Flank | Flank steak; Vacío | U
+Skirt | Skirt steak; Entraña | U
+Tenderloin | Fillet; Fillet steak; Beef fillet | U
+Rump | Rump steak; Popeseye | U
 Chuck | Shoulder; Chuck roast | U
-Prime rib | Rib roast | U
+Prime rib | Rib roast; Standing rib roast | U
 Short ribs | Short rib | U
 Tri-tip | R
-Hanger steak | Hanger; Onglet | R
-Round | Eye of round; Top round; Bottom round; Silverside; Topside | R
+Hanger steak | Hanger; Onglet; Butcher's steak; Hanging tender | R
+Round | Eye of round; Top round; Bottom round; Silverside; Topside; Round steak | R
 Flat iron | Top blade; Oyster blade | R
 Oxtail | R
 Shank | Shin | R
-Picanha | Coulotte; Rump cap; Sirloin cap; Top sirloin cap | E
+Picanha | Coulotte; Rump cap; Sirloin cap; Top sirloin cap; Culotte | E
 Tomahawk | E
 Denver steak | E
 Chateaubriand | E
 Short plate | Plate | E
 Chuck eye | E
 Bavette | Flap meat; Flap steak | E
-Sirloin tip | E
-Rib cap | Spinalis | E
+Sirloin tip | Knuckle | E
+Rib cap | Spinalis; Ribeye cap | E
 Cowboy steak | E
 Cube steak | Minute steak | E
 Tongue | Beef tongue | E
@@ -4086,7 +4189,7 @@ Rib steak | E
 Top sirloin | E
 Bottom sirloin | E
 Shoulder clod | E
-Petite tender | E
+Petite tender | Shoulder tender | E
 Ball tip | E
 Cross rib | E
 Brisket point | E
@@ -4098,6 +4201,37 @@ Teres major | L
 Beef cheek | Ox cheek | L
 Merlot cut | M
 Vegas strip | M
+London broil | E
+Sirloin flap | E
+Chuck steak | E
+Blade steak | E
+Mock tender | E
+Navel | E
+Tournedos | E
+Fore shank | E
+Hind shank | E
+Osso buco | E
+Liver | E
+Kidney | E
+Heart | E
+Tripe | E
+Sweetbreads | E
+Bone marrow | E
+Chuck flap | E
+Chuck short rib | E
+Plate short rib | E
+Dino ribs | E
+Flanken | E
+Chuck roll | E
+Ranch steak | E
+Sierra steak | E
+Bistro steak | E
+Tafelspitz | E
+Thick rib | E
+Thin rib | E
+Sticking piece | E
+Fore rib | E
+Wing rib | E
 
 ## food-0027 | medium | Name an Indian dish
 Chicken tikka masala | Tikka masala | C
@@ -4119,7 +4253,7 @@ Aloo gobi | R
 Paneer tikka | R
 Gulab jamun | R
 Raita | R
-Pani puri | Golgappa | R
+Pani puri | Golgappa; Puchka | R
 Idli | R
 Dhansak | E
 Vada pav | E
@@ -4133,7 +4267,7 @@ Matar paneer | Mutter paneer | R
 Keema | Keema matar | R
 Madras | Madras curry | R
 Balti | R
-Poppadom | Papadum; Papad | R
+Poppadom | Papadum; Papad; Pappadam | R
 Paratha | R
 Roti | Chapati | R
 Jalebi | R
@@ -4151,7 +4285,7 @@ Phall | Phaal | E
 Pasanda | E
 Dopiaza | E
 Puri | E
-Chole bhature | Bhatura | E
+Chole bhature | Bhatura; Chana bhatura | E
 Kheer | E
 Ladoo | Laddu | E
 Barfi | E
@@ -4182,7 +4316,7 @@ Chettinad | Chicken chettinad | E
 Avial | E
 Appam | E
 Puttu | E
-Pongal | E
+Pongal | Ven pongal | E
 Misal pav | E
 Thepla | E
 Khandvi | E
@@ -4218,9 +4352,140 @@ Undhiyu | L
 Dhokla | L
 Pesarattu | M
 Sorpotel | M
+Jeera rice | E
+Puliyodarai | E
+Coconut rice | E
+Tomato rice | E
+Kulcha | E
+Missi roti | E
+Makki di roti | E
+Tandoori roti | E
+Rumali roti | E
+Laccha paratha | E
+Kerala parotta | E
+Puran poli | E
+Bhakri | E
+Thalipeeth | E
+Luchi | E
+Neer dosa | E
+Rava dosa | E
+Set dosa | E
+Adai | E
+Idiyappam | E
+Kozhukattai | E
+Modak | E
+Dahi vada | E
+Bonda | E
+Mirchi bajji | E
+Dabeli | E
+Kathi roll | E
+Frankie | E
+Keema pav | E
+Bun maska | E
+Ragda pattice | E
+Aloo chaat | E
+Jhalmuri | E
+Sabudana vada | E
+Kothimbir vadi | E
+Fafda | E
+Gathiya | E
+Handvo | E
+Muthia | E
+Khakhra | E
+Dal baati churma | E
+Gatte ki sabzi | E
+Ker sangri | E
+Kadhi pakora | E
+Pindi chole | E
+Rajma chawal | E
+Dal tadka | E
+Dal fry | E
+Thoran | E
+Olan | E
+Kootu | E
+Poriyal | E
+Erissery | E
+Sadya | E
+Meen moilee | E
+Meen pollichathu | E
+Karimeen fry | E
+Prawn balchão | E
+Chicken cafreal | E
+Bebinca | E
+Gongura mutton | E
+Mirchi ka salan | E
+Double ka meetha | E
+Qubani ka meetha | E
+Bagara baingan | E
+Pathar ka gosht | E
+Galouti kebab | E
+Kakori kebab | E
+Boti kebab | E
+Reshmi kebab | E
+Hariyali kebab | E
+Tangdi kebab | E
+Malai tikka | E
+Tandoori prawns | E
+Amritsari fish | E
+Chicken changezi | E
+Paya | E
+Rezala | E
+Shorshe ilish | E
+Chingri malai curry | E
+Doi maach | E
+Aloo posto | E
+Shukto | E
+Dhokar dalna | E
+Mishti doi | E
+Chamcham | E
+Pantua | E
+Malpua | E
+Moong dal halwa | E
+Phirni | E
+Rabri | E
+Falooda | E
+Basundi | E
+Imarti | E
+Ghevar | E
+Petha | E
+Soan papdi | E
+Chikki | E
+Gajak | E
+Pinni | E
+Motichoor ladoo | E
+Besan ladoo | E
+Adhirasam | E
+Unniyappam | E
+Masala chai | E
+Chaas | E
+Jaljeera | E
+Aam panna | E
+Thandai | E
+Filter coffee | E
+Paneer bhurji | E
+Egg bhurji | E
+Chilli paneer | E
+Gobi manchurian | E
+Chicken manchurian | E
+Hakka noodles | E
+Chilli chicken | E
+Schezwan fried rice | E
+Manchow soup | E
+Thukpa | E
+Achar | E
+Kachumber | E
+Aloo matar | E
+Aloo methi | E
+Methi malai matar | E
+Navratan korma | E
+Kofta curry | E
+Nargisi kofta | E
+Dum biryani | E
+Saag aloo | E
+Bombay aloo | E
 
 ## food-0028 | medium | Name a Chinese dish
-Fried rice | C
+Fried rice | Egg fried rice; Special fried rice | C
 Chow mein | C
 Sweet and sour chicken | Sweet and sour; Sweet and sour pork | C
 Kung pao chicken | Kung pao; Gong bao chicken | C
@@ -4252,24 +4517,24 @@ Lemon chicken | R
 Crab rangoon | R
 Moo shu pork | Moo shu | R
 Cashew chicken | R
-Hot pot | R
+Hot pot | Sichuan hotpot; Huoguo | R
 Potstickers | Guotie | R
 Scallion pancakes | Cong you bing | R
 Chow fun | Ho fun; Beef chow fun | R
 Egg drop soup | R
 Shumai | Siu mai | R
-Crispy duck | Crispy aromatic duck | E
+Crispy duck | Crispy aromatic duck; Duck pancakes | E
 Char siu bao | Cha siu bao | E
 Har gow | E
 Zhajiangmian | E
-Lanzhou beef noodles | Lamian | E
+Lanzhou beef noodles | Lamian; Hand-pulled noodles | E
 Jianbing | E
 Youtiao | E
 Shengjianbao | E
 Tea eggs | Tea egg | E
 Century egg | Thousand-year egg | E
 Stinky tofu | E
-Red braised pork | Hong shao rou | E
+Red braised pork | Hong shao rou; Chairman Mao's red braised pork | E
 Mala xiang guo | E
 Cumin lamb | E
 Yuxiang eggplant | Fish-fragrant eggplant | E
@@ -4282,8 +4547,8 @@ Wonton noodles | E
 Liangpi | E
 Roujiamo | E
 Clay pot rice | Bo zai fan | E
-Lo mai gai | Sticky rice in lotus leaf | E
-Turnip cake | Lo bak go | E
+Lo mai gai | Sticky rice in lotus leaf; Lotus leaf rice | E
+Turnip cake | Lo bak go; Radish cake | E
 Dry-fried green beans | E
 Bird's nest soup | E
 Shark fin soup | E
@@ -4306,18 +4571,104 @@ Water boiled fish | Shuizhu yu | E
 Saliva chicken | E
 Ants climbing a tree | E
 Fish head soup | E
-Tofu pudding | Douhua | E
+Tofu pudding | Douhua; Tofu fa | E
 Cold noodles | E
-Knife-cut noodles | E
+Knife-cut noodles | Daoxiao mian | E
 Oyster omelette | E
 Yu sheng | E
-Wontons in chili oil | E
+Wontons in chili oil | Hong you chao shou; Chao shou | E
 Typhoon shelter crab | E
 Lion's head meatballs | L
 Buddha jumps over the wall | L
 Dongpo pork | L
 Luosifen | M
 Biangbiang noodles | M
+Singapore noodles | E
+Prawn crackers | E
+Prawn toast | E
+Salt and pepper ribs | E
+Chinese spare ribs | E
+Chicken balls | E
+Crispy chilli beef | E
+Black pepper beef | E
+Fish-fragrant pork | E
+Tomato and egg stir-fry | E
+Di san xian | E
+Tiger skin peppers | E
+Hand-torn cabbage | E
+Smashed cucumber salad | E
+Fuqi feipian | E
+Chuan chuan | E
+Chongqing noodles | E
+Hot dry noodles | E
+Yangrou paomo | E
+Hu la tang | E
+Mantou | E
+Huajuan | E
+Shaobing | E
+Sesame balls | E
+Nian gao | E
+Pineapple bun | E
+Taro cake | E
+Water chestnut cake | E
+Chicken feet | E
+Pork ribs with black bean sauce | E
+Char siu sou | E
+Custard bun | E
+Egg waffle | E
+Fish balls | E
+Curry fish balls | E
+Roast goose | E
+Beef brisket noodles | E
+Century egg congee | E
+Hairy crab | E
+West Lake fish | E
+Longjing shrimp | E
+Wuxi spare ribs | E
+Drunken shrimp | E
+Shanghai fried noodles | E
+Scallion oil noodles | E
+Duo jiao yu tou | E
+La rou | E
+Dapanji | E
+Lamb skewers | E
+Guo bao rou | E
+Suan cai stew | E
+Lu zhu huoshao | E
+Douzhi | E
+Tanghulu | E
+Mongolian hot pot | E
+Wan dou huang | E
+Crossing the bridge noodles | E
+Mixian | E
+Guilin rice noodles | E
+Tea-smoked duck | E
+Zhong dumplings | E
+Mala tang | E
+Salt baked chicken | E
+Roast suckling pig | E
+Ginger scallion lobster | E
+Double-skin milk | E
+Mango pudding | E
+Mango pomelo sago | E
+Red bean soup | E
+Grass jelly | E
+Ginger milk curd | E
+Beef noodle soup | E
+Lu rou fan | E
+Three-cup chicken | E
+Fortune cookies | E
+Honey chicken | E
+Pepper steak | E
+Happy family | E
+Pu pu platter | E
+Shrimp with lobster sauce | E
+Moo goo gai pan | E
+Fried wontons | E
+Boneless spare ribs | E
+Chinese chicken salad | E
+Salt and pepper chips | E
+Chinese curry | E
 
 ## food-0029 | medium | Name a French dish
 Croissant | C
@@ -4383,12 +4734,12 @@ Vol-au-vent | E
 Chicken chasseur | Poulet chasseur | E
 Magret de canard | Duck breast | E
 Duck a l'orange | Canard a l'orange | E
-Tarte flambee | Flammekueche | E
+Tarte flambee | Flammekueche; Flammkuchen | E
 Baeckeoffe | E
 Garbure | E
 Piperade | E
 Soupe au pistou | E
-Ile flottante | Floating island | E
+Ile flottante | Floating island; Oeufs à la neige | E
 Far breton | E
 Chateaubriand | E
 Steak au poivre | Pepper steak | E
@@ -4420,25 +4771,111 @@ Choucroute garnie | Choucroute | L
 Pissaladière | L
 Kouign-amann | M
 Andouillette | M
+Poulet basquaise | R
+Axoa | E
+Bisque | E
+Salade de chèvre chaud | E
+Oeufs cocotte | E
+French omelette | E
+Oeuf mayonnaise | E
+Céleri rémoulade | E
+Carottes râpées | E
+Poireaux vinaigrette | E
+Pâté en croûte | E
+Pâté de campagne | E
+Jambon persillé | E
+Saucisson | E
+Boudin blanc | E
+Tête de veau | E
+Rognons | E
+Ris de veau | E
+Pieds de cochon | E
+Tripes à la mode de Caen | E
+Petit salé aux lentilles | E
+Poule au pot | E
+Huîtres | E
+Plateau de fruits de mer | E
+Bourride | E
+Grand aïoli | E
+Soupe de poisson | E
+Tian | E
+Anchoïade | E
+Petits farcis | E
+Tourte de blettes | E
+Truffade | E
+Gâteau basque | E
+Kig ha farz | E
+Crêpe complète | E
+Cotriade | E
+Jambon-beurre | E
+Pain aux raisins | E
+Chausson aux pommes | E
+Pain perdu | E
+Tarte aux fraises | E
+Tarte bourdaloue | E
+Tarte normande | E
+Pot de crème | E
+Bavarois | E
+Bûche de Noël | E
+Galette des rois | E
+Calissons | E
+Nougat de Montélimar | E
+Tuiles | E
+Palmiers | E
+Sablés | E
+Langues de chat | E
+Meringue | E
+Chouquettes | E
+Beignets | E
+Bugnes | E
+Riz au lait | E
+Kouglof | E
+Baba au rhum | E
+Savarin | E
+Croquembouche | E
+Pithivier | E
+Pâte de fruits | E
+Marrons glacés | E
+Dragées | E
+Bavette à l'échalote | E
+Tournedos Rossini | E
+Bœuf en daube | E
+Carbonnade flamande | E
+Potjevleesch | E
+Saucisson brioché | E
+Tablier de sapeur | E
+Cervelle de canut | E
+Fricassée | E
+Pommes purée | E
+Petits pois à la française | E
+Carottes Vichy | E
+Endives au jambon | E
+Consommé | E
+Homard Thermidor | E
+Matelote | E
+Truite aux amandes | E
+Fougasse | E
+Choux à la crème | E
+Pain d'épices | E
 
 ## food-0030 | easy | Name a condiment or sauce
-Ketchup | Tomato sauce; Catsup | C
-Mustard | Dijon mustard; Dijon; Yellow mustard | C
-Mayonnaise | Mayo | C
+Ketchup | Tomato sauce; Catsup; Tomato ketchup; Heinz | C
+Mustard | Dijon mustard; Dijon; Yellow mustard; French's | C
+Mayonnaise | Mayo; Hellmann's | C
 Barbecue sauce | BBQ sauce | C
 Hot sauce | C
-Soy sauce | C
+Soy sauce | Tamari; Shoyu; Kikkoman | C
 Ranch | Ranch dressing | C
-Relish | U
+Relish | Sweet relish; Pickle relish | U
 Sriracha | U
 Salsa | U
 Tartar sauce | U
-Worcestershire sauce | U
+Worcestershire sauce | Lea & Perrins | U
 Hollandaise | U
 Pesto | U
 Tabasco | R
 Horseradish | R
-Aioli | R
+Aioli | Garlic mayo | R
 Teriyaki sauce | R
 Hoisin | R
 Chutney | R
@@ -4447,8 +4884,8 @@ Tzatziki | E
 Chimichurri | E
 Harissa | E
 Tahini | E
-Fish sauce | E
-Brown sauce | HP Sauce | E
+Fish sauce | Nam pla | E
+Brown sauce | HP Sauce; HP; Daddies | E
 Sweet chili sauce | Sweet chilli sauce | R
 Honey mustard | R
 Thousand Island | R
@@ -4470,7 +4907,7 @@ Hummus | R
 Sour cream | R
 Oyster sauce | R
 Wasabi | R
-Pickles | R
+Pickles | Gherkins; Dill pickles | R
 Cocktail sauce | Marie Rose sauce | R
 Steak sauce | A1 | R
 Maple syrup | R
@@ -4483,7 +4920,7 @@ Sweet and sour sauce | E
 Ponzu | E
 Black bean sauce | E
 XO sauce | E
-Chili oil | Chili crisp | E
+Chili oil | Chili crisp; Hot oil; Lao Gan Ma | E
 Piccalilli | E
 Branston pickle | Branston | E
 Remoulade | E
@@ -4493,13 +4930,13 @@ Italian dressing | E
 French dressing | E
 Green goddess | E
 Salad cream | E
-Peri-peri sauce | Piri piri; Peri peri | E
+Peri-peri sauce | Piri piri; Peri peri; Piri piri sauce | E
 Zhoug | E
 Toum | E
 Mojo | E
 Salsa verde | E
 Mole | E
-Kecap manis | E
+Kecap manis | Sweet soy sauce | E
 Nuoc cham | E
 Sauerkraut | E
 Raita | E
@@ -4507,7 +4944,7 @@ Honey | E
 Jam | Jelly | E
 Marmite | E
 Vegemite | E
-Hot mustard | E
+Hot mustard | Chinese mustard | E
 Chili sauce | E
 Cholula | E
 Frank's RedHot | Frank's | E
@@ -4536,27 +4973,111 @@ Salt | E
 Pepper | E
 Furikake | E
 Gochujang | L
-Sambal | L
+Sambal | Sambal oelek | L
 Romesco | L
 Chamoy | M
 Ajvar | M
+Heinz 57 | E
+English mustard | E
+Wholegrain mustard | E
+Kewpie mayo | E
+Miracle Whip | E
+Chipotle mayo | E
+Sriracha mayo | E
+Burger sauce | E
+Fry sauce | E
+Comeback sauce | E
+Mumbo sauce | E
+Alabama white sauce | E
+Carolina gold | E
+Hot honey | E
+Pickled jalapeños | E
+Pickled onions | E
+Kimchi | E
+Chow-chow | E
+Giardiniera | E
+Tapenade | E
+Pico de gallo | E
+Salsa roja | E
+Crème fraîche | E
+Peanut butter | E
+Nutella | E
+Marmalade | E
+Lemon curd | E
+Apple butter | E
+Molasses | E
+Date syrup | E
+Pomegranate molasses | E
+Chili garlic sauce | E
+Nam prik pao | E
+Black vinegar | E
+Apple cider vinegar | E
+Rice vinegar | E
+Red wine vinegar | E
+Olive oil | E
+Everything bagel seasoning | E
+Katsu sauce | E
+Okonomiyaki sauce | E
+Yuzu kosho | E
+Yakiniku sauce | E
+Sesame dressing | E
+Nam jim jaew | E
+Prik nam pla | E
+Mint chutney | E
+Tamarind chutney | E
+Coriander chutney | E
+Coconut chutney | E
+Mango pickle | E
+Achar | E
+Amba | E
+Muhammara | E
+Shatta | E
+Skordalia | E
+Taramasalata | E
+Lyutenitsa | E
+Salsa criolla | E
+Huancaína | E
+Ají | E
+Pebre | E
+Llajua | E
+Hogao | E
+Pikliz | E
+Jerk sauce | E
+Grey Poupon | E
+Duke's | E
+Tapatío | E
+El Yucateco | E
+Texas Pete | E
+Crystal hot sauce | E
+Louisiana hot sauce | E
+Marie Sharp's | E
+Sweet Baby Ray's | E
+Maggi | E
+Curry sauce | E
+Curry ketchup | E
+Banana ketchup | E
+Mushroom ketchup | E
+Poppy seed dressing | E
+Catalina dressing | E
+Ginger dressing | E
+Butterscotch sauce | E
 
 ## food-0031 | easy | Name a potato dish
-French fries | Fries; Chips | C
-Mashed potatoes | Mash; Mashed potato | C
+French fries | Fries; Chips; Frites; Pommes frites; Belgian fries | C
+Mashed potatoes | Mash; Mashed potato; Pommes purée; Puré de papas | C
 Baked potato | Jacket potato | C
 Hash browns | C
 Potato salad | C
-Potato chips | Crisps | C
+Potato chips | Crisps; Kettle chips | C
 Roast potatoes | C
-Tater tots | U
+Tater tots | Potato puffs | U
 Scalloped potatoes | Potatoes au gratin; Gratin dauphinois; Dauphinoise | U
 Potato skins | U
-Potato wedges | Wedges | U
+Potato wedges | Wedges; Jojos | U
 Home fries | U
 Gnocchi | U
 Poutine | R
-Latkes | Potato pancakes; Kartoffelpuffer; Reibekuchen | R
+Latkes | Potato pancakes; Kartoffelpuffer; Reibekuchen; Placki ziemniaczane | R
 Rösti | R
 Duchess potatoes | R
 Hasselback potatoes | R
@@ -4565,13 +5086,13 @@ Patatas bravas | E
 Pommes Anna | E
 Colcannon | E
 Boxty | E
-Spanish omelette | Tortilla española | E
+Spanish omelette | Tortilla española; Tortilla de patatas | E
 Champ | E
 Potato soup | R
 Twice-baked potatoes | Twice baked potato | R
 Curly fries | R
 Croquettes | Potato croquettes | R
-Pierogi | R
+Pierogi | Pierogi ruskie | R
 Shepherd's pie | R
 Fish and chips | R
 Tartiflette | R
@@ -4600,14 +5121,14 @@ Stamppot | E
 Rumbledethumps | E
 Stovies | E
 Pan haggerty | E
-Potato dumplings | E
+Potato dumplings | Kartoffelknödel | E
 Aloo paratha | E
 Jeera aloo | E
 Dum aloo | E
 Batata vada | E
 Masala dosa | E
 Potato curry | E
-Potato cakes | E
+Potato cakes | Potato scallops | E
 Potato scones | Tattie scones | E
 Potato bread | E
 Fried potatoes | E
@@ -4630,6 +5151,82 @@ Papas arrugadas | L
 Potato kugel | Kugel | L
 Cepelinai | Zeppelins | M
 Draniki | M
+Au gratin potatoes | E
+Pommes paille | E
+Sautéed potatoes | E
+Pommes château | E
+Pommes noisette | E
+Pommes Macaire | E
+Pommes Darphin | E
+Gratin savoyard | E
+Truffade | E
+German potato salad | E
+Bratkartoffeln | E
+Himmel und Erde | E
+Schupfnudeln | E
+Jansson's temptation | E
+Raggmunk | E
+Lefse | E
+Raspeball | E
+Kugelis | E
+Kopytka | E
+Pyzy | E
+Halušky | E
+Bryndzové halušky | E
+Lokše | E
+Vareniki | E
+Patatnik | E
+Patatas revolconas | E
+Olivier salad | E
+Bacalhau à Brás | E
+Batatas a murro | E
+Crocchè | E
+Gateau di patate | E
+Frico | E
+Lemon potatoes | E
+Skordalia | E
+Batata harra | E
+Potato kibbeh | E
+Aloo posto | E
+Aloo methi | E
+Aloo chaat | E
+Aloo bonda | E
+Vada pav | E
+Saag aloo | E
+Ocopa | E
+Papas chorreadas | E
+Papas con chorizo | E
+Chuño | E
+Carapulcra | E
+Locro de papa | E
+Pastel de papa | E
+Loaded baked potato | E
+Crinkle-cut fries | E
+Cottage fries | E
+Garlic fries | E
+Truffle fries | E
+Animal fries | E
+Disco fries | E
+Salt potatoes | E
+Potato sticks | E
+Vichyssoise | E
+Bangers and mash | E
+Pie and mash | E
+Chip butty | E
+Cheesy chips | E
+Chips and curry sauce | E
+Potato farls | E
+Nikujaga | E
+Korokke | E
+Jaga bata | E
+Gamja jorim | E
+Gamjajeon | E
+Shredded potato stir-fry | E
+Di san xian | E
+Irio | E
+Chips mayai | E
+Perkedel | E
+Paprikás krumpli | E
 
 ## food-0032 | medium | Name a type of cookie or biscuit
 Chocolate chip cookie | Chocolate chip | C
