@@ -96,6 +96,11 @@ export type QuestState = {
   totalScore: number;
 };
 
+/** How many questions the day's set has (older sets may have fewer than today's count). */
+async function questionsIn(dayKey: string): Promise<number> {
+  return (await db.dailySet.findUnique({ where: { dayKey }, select: { questionIds: true } }))?.questionIds.length ?? TRIVIA.questionsPerDay;
+}
+
 async function loadRun(characterId: string, dayKey: string) {
   return db.run.findUnique({
     where: { characterId_dayKey: { characterId, dayKey } },
@@ -118,6 +123,7 @@ function served(sub: Submission, q: { prompt: string; category: string; difficul
 /** Close an open submission whose time ran out (no answer → no drop, +5 Essence). */
 async function expireIfNeeded(character: Character, sub: Submission, now: Date): Promise<boolean> {
   if (sub.submittedAt || now.getTime() - sub.servedAt.getTime() <= ACCEPT_MS) return false;
+  const total = await questionsIn((await db.run.findUniqueOrThrow({ where: { id: sub.runId }, select: { dayKey: true } })).dayKey);
   await db.$transaction(async (tx) => {
     const claimed = await tx.submission.updateMany({
       where: { id: sub.id, submittedAt: null },
@@ -125,7 +131,7 @@ async function expireIfNeeded(character: Character, sub: Submission, now: Date):
     });
     if (claimed.count === 0) return;
     await tx.character.update({ where: { id: character.id }, data: { essence: { increment: WRONG_ANSWER.essence } } });
-    if (sub.index === TRIVIA.questionsPerDay - 1) await finishRun(tx, sub.runId, character.id, now);
+    if (sub.index === total - 1) await finishRun(tx, sub.runId, character.id, now);
   });
   return true;
 }
@@ -194,7 +200,14 @@ export async function serveNext(character: Character, dayKey: string, now = new 
   return getQuestState(character, dayKey, now);
 }
 
-export async function submitAnswer(character: Character, dayKey: string, index: number, rawInput: string, now = new Date()): Promise<AnswerResult> {
+/** A guess that isn't on the list: the question stays open and the player guesses again. */
+export interface RetryResult {
+  retry: true;
+  message: string;
+  triesLeft: number;
+}
+
+export async function submitAnswer(character: Character, dayKey: string, index: number, rawInput: string, now = new Date(), final = false): Promise<AnswerResult | RetryResult> {
   const run = await loadRun(character.id, dayKey);
   if (!run) throw new HttpError(409, "Start today's quest first.");
   const sub = run.submissions.find((s) => s.index === index);
@@ -211,6 +224,23 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
   const match = !timedOut && rawText ? matchAnswer(rawText, question.answers.map((a) => ({ id: a.id, canonical: a.canonical, aliases: a.aliases }))) : { kind: "none" as const };
   const answerId = match.kind === "exact" || match.kind === "fuzzy" ? match.answerId : null;
   const answer = answerId ? question.answers.find((a) => a.id === answerId)! : null;
+
+  // Wrong or unclear guess with time left: let them try again (unless they gave up or ran out of tries).
+  if (!answer && !timedOut && !final && rawText) {
+    const tries = await db.$executeRaw`
+      INSERT INTO "AnswerAppeal" ("dayKey", "questionId", "normalizedText", "sampleRaw", "count", "status", "createdAt")
+      VALUES (${dayKey}, ${question.id}, ${normalized}, ${rawText}, 1, 'pending', now())
+      ON CONFLICT ("dayKey", "questionId", "normalizedText") DO UPDATE SET "count" = "AnswerAppeal"."count" + 1`;
+    void tries;
+    const used = await db.submission.update({ where: { id: sub.id }, data: { tries: { increment: 1 } }, select: { tries: true } });
+    if (used.tries < TRIVIA.maxTries)
+      return {
+        retry: true,
+        message: match.kind === "ambiguous" ? "Close to more than one answer — be more specific!" : "Not on the list — try again!",
+        triesLeft: TRIVIA.maxTries - used.tries,
+      };
+  }
+  const total = await questionsIn(dayKey);
 
   const result = await db.$transaction(async (tx) => {
     const claimed = await tx.submission.updateMany({ where: { id: sub.id, submittedAt: null }, data: { submittedAt: now } });
@@ -274,7 +304,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       data: { level: xp.level, xp: xp.xp, essence: { increment: essenceGained } },
     });
 
-    const isLast = index === TRIVIA.questionsPerDay - 1;
+    const isLast = index === total - 1;
     if (isLast) await finishRun(tx, run.id, fresh.id, now);
 
     return {

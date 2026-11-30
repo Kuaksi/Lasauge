@@ -10,9 +10,10 @@ const { db } = await import("@/lib/server/db");
 const { startRun, submitAnswer, getQuestState, serveNext } = await import("@/lib/server/run");
 const { ensureDailySet } = await import("@/lib/server/daily");
 const { dayKeyFor } = await import("@/lib/time/day");
+type AnswerResult = import("@/lib/server/run").AnswerResult;
 
 const tag = `it${Date.now()}`;
-const CATS = ["c1", "c2", "c3", "c4", "c5", "c6"];
+const CATS = ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8"];
 
 async function makeCharacter(n: number) {
   const user = await db.user.create({ data: { id: `${tag}-u${n}`, name: "t", email: `${tag}-${n}@x.test`, emailVerified: true } });
@@ -23,7 +24,7 @@ beforeAll(async () => {
   // A private pool for this test run: wipe sets so selection only sees our questions.
   await db.dailySet.deleteMany({ where: { dayKey: { in: ["2026-03-08", "2026-03-09", "2026-11-01"] } } });
   await db.question.updateMany({ data: { active: false } });
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 16; i++) {
     await db.question.create({
       data: {
         id: `${tag}-q${i}`,
@@ -56,10 +57,10 @@ describe("daily run", () => {
     expect(a).toEqual(b);
     const c = await ensureDailySet("2026-03-09");
     expect(c.questionIds.some((id) => a.questionIds.includes(id))).toBe(false);
-    expect(new Set(a.questionIds.map((id) => CATS[Number(id.split("-q")[1]) % CATS.length])).size).toBe(5);
+    expect(new Set(a.questionIds.map((id) => CATS[Number(id.split("-q")[1]) % CATS.length])).size).toBe(7);
   });
 
-  it("rejects answers after 20s + 1.5s grace, and serves one question at a time", async () => {
+  it("lets players retry wrong guesses, rejects answers after 30s + 1.5s grace, and serves one question at a time", async () => {
     const ch = await makeCharacter(1);
     const day = "2026-11-01"; // fall-back DST day
     const t0 = new Date("2026-11-01T16:00:00Z");
@@ -69,7 +70,9 @@ describe("daily run", () => {
     const again = await serveNext(ch, day, new Date(t0.getTime() + 5000));
     expect(again.current?.index).toBe(0);
 
-    const ok = await submitAnswer(ch, day, 0, "kotr", new Date(t0.getTime() + 21_000));
+    const wrong = await submitAnswer(ch, day, 0, "bahamut", new Date(t0.getTime() + 10_000));
+    expect(wrong).toMatchObject({ retry: true });
+    const ok = (await submitAnswer(ch, day, 0, "kotr", new Date(t0.getTime() + 31_000))) as AnswerResult;
     expect(ok.correct).toBe(true);
     expect(ok.matched).toBe("Knights of the Round");
     expect(ok.item).not.toBeNull();
@@ -77,27 +80,27 @@ describe("daily run", () => {
 
     const t1 = new Date(t0.getTime() + 60_000);
     await serveNext(ch, day, t1);
-    const late = await submitAnswer(ch, day, 1, "Ifrit", new Date(t1.getTime() + 21_600));
+    const late = (await submitAnswer(ch, day, 1, "Ifrit", new Date(t1.getTime() + 31_600))) as AnswerResult;
     expect(late.correct).toBe(false);
     expect(late.timedOut).toBe(true);
     expect(late.essenceGained).toBe(5);
   });
 
-  it("expires an unanswered question when the next one is requested, and finishes after 5", async () => {
+  it("expires an unanswered question when the next one is requested, and finishes after 7", async () => {
     const ch = await makeCharacter(2);
     const day = "2026-11-01";
     let t = new Date("2026-11-01T18:00:00Z");
     await startRun(ch, day, t);
-    for (let i = 0; i < 5; i++) {
-      t = new Date(t.getTime() + 30_000); // let every question time out
+    for (let i = 0; i < 7; i++) {
+      t = new Date(t.getTime() + 40_000); // let every question time out
       const st = await serveNext(ch, day, t);
-      if (i < 4) expect(st.current?.index).toBe(i + 1);
+      if (i < 6) expect(st.current?.index).toBe(i + 1);
     }
-    const final = await getQuestState(ch, day, new Date(t.getTime() + 30_000));
+    const final = await getQuestState(ch, day, new Date(t.getTime() + 40_000));
     expect(final.status).toBe("finished");
     expect(final.totalScore).toBe(0);
     const fresh = await db.character.findUniqueOrThrow({ where: { id: ch.id } });
-    expect(fresh.essence).toBe(25);
+    expect(fresh.essence).toBe(35);
     expect(fresh.streak).toBe(1);
   });
 

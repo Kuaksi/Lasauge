@@ -8,6 +8,7 @@ import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
 import { play, playLoot } from "@/lib/client/sfx";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { formatShare } from "@/lib/trivia/scoring";
+import type { RetryResult } from "@/lib/server/run";
 import type { AnswerResult, QuestState, RunResults } from "@/lib/server/run";
 
 type Phase = { kind: "loading" } | { kind: "intro" } | { kind: "question" } | { kind: "reveal"; result: AnswerResult } | { kind: "results" } | { kind: "error"; message: string };
@@ -56,11 +57,16 @@ export function QuestClient() {
     setBusy(false);
   }
 
-  async function submit(answer: string) {
-    if (!state?.current || busy) return;
+  async function submit(answer: string, final = false): Promise<string | null> {
+    if (!state?.current || busy) return null;
     setBusy(true);
     try {
-      const result = await api<AnswerResult>("/api/daily/answer", { index: state.current.index, answer });
+      const result = await api<AnswerResult | RetryResult>("/api/daily/answer", { index: state.current.index, answer, final });
+      if ("retry" in result) {
+        setBusy(false);
+        play("wrong");
+        return result.message;
+      }
       setPhase({ kind: "reveal", result });
       void refresh();
     } catch (e) {
@@ -70,6 +76,7 @@ export function QuestClient() {
       setPhase((p) => (p.kind === "question" ? p : { kind: "error", message: (e as Error).message }));
     }
     setBusy(false);
+    return null;
   }
 
   async function next(result: AnswerResult) {
@@ -132,11 +139,11 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   return (
     <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
       <div className="space-y-3 text-[15px] leading-snug">
-        <p>Five questions with many right answers. The <b>rarer</b> your answer, the more points and the better the loot. Small typos are fixed for you.</p>
+        <p>Seven questions with many right answers. Keep guessing until you hit one. The <b>rarer</b> your answer, the more points and the better the loot. Small typos are fixed for you.</p>
         <ul className="space-y-1 text-[14px]">
-          <li>⏳ {TRIVIA.timerSeconds} seconds per question, one answer each.</li>
+          <li>⏳ {TRIVIA.timerSeconds} seconds per question.</li>
           <li>🎁 Each question drops gear for its slot: {state.slotOrder.map((s) => SLOT_META[s].emoji).join(" ")}</li>
-          <li>💠 Wrong or no answer: no drop, +5 Essence.</li>
+          <li>💠 Skipped or out of time: no drop, +5 Essence.</li>
         </ul>
         <div className="flex flex-wrap gap-1">
           {(["mythic", "legendary", "epic", "rare", "uncommon", "common"] as Tier[]).map((t) => <TierBadge key={t} tier={t} size="sm" />)}
@@ -149,8 +156,9 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   );
 }
 
-function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState["current"]>; total: number; onSubmit: (a: string) => void; busy: boolean }) {
+function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState["current"]>; total: number; onSubmit: (a: string, final?: boolean) => Promise<string | null>; busy: boolean }) {
   const [value, setValue] = useState("");
+  const [miss, setMiss] = useState<{ text: string; msg: string; n: number } | null>(null);
   const deadline = useRef(0);
   const [left, setLeft] = useState(q.msLeft);
   const fired = useRef(false);
@@ -165,7 +173,7 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
       if (l <= 5000 && l > 0 && Math.ceil(l / 1000) !== Math.ceil((l + 100) / 1000)) play("tick");
       if (l <= 0 && !fired.current) {
         fired.current = true;
-        onSubmit(inputRef.current?.value ?? "");
+        void onSubmit(inputRef.current?.value ?? "", true);
       }
     }, 100);
     return () => clearInterval(iv);
@@ -195,10 +203,15 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
         className="mt-4 flex gap-2"
         onSubmit={(e) => {
           e.preventDefault();
-          if (!fired.current && value.trim()) {
-            fired.current = true;
-            onSubmit(value);
-          }
+          if (fired.current || !value.trim() || busy) return;
+          const guess = value;
+          void onSubmit(guess).then((msg) => {
+            if (msg) {
+              setMiss((m) => ({ text: guess, msg, n: (m?.n ?? 0) + 1 }));
+              setValue("");
+              inputRef.current?.focus();
+            }
+          });
         }}
       >
         <input
@@ -217,7 +230,25 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
         />
         <Button type="submit" disabled={busy || !value.trim()}>Go</Button>
       </form>
-      <p className="mt-2 text-[12px] text-[#c9c3b6]">Think past the obvious — rare answers drop rare loot.</p>
+      {miss ? (
+        <p key={miss.n} role="alert" className="shake mt-2 text-[14px] text-[#ff8f8f]">
+          ✗ “{miss.text}” — {miss.msg}
+        </p>
+      ) : (
+        <p className="mt-2 text-[12px] text-[#c9c3b6]">Keep guessing until you hit an answer. Rare answers drop rare loot.</p>
+      )}
+      <button
+        type="button"
+        className="mt-2 text-[12px] text-[#c9c3b6] underline underline-offset-2"
+        disabled={busy}
+        onClick={() => {
+          if (fired.current) return;
+          fired.current = true;
+          void onSubmit("", true);
+        }}
+      >
+        Skip (0 points)
+      </button>
     </Panel>
   );
 }

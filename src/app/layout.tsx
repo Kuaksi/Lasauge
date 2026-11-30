@@ -8,7 +8,7 @@ const body = Atkinson_Hyperlegible({ subsets: ["latin"], variable: "--font-atkin
 
 export const metadata: Metadata = {
   title: { default: "Lasauge — Daily Trivia RPG", template: "%s · Lasauge" },
-  description: "Five daily gamer trivia quests. The rarer your correct answer, the better your loot. Gear up and beat the bosses.",
+  description: "Seven daily trivia questions. The rarer your answer, the better your loot. Gear up and beat the bosses.",
   applicationName: "Lasauge",
 };
 

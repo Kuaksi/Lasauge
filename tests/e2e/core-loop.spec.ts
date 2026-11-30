@@ -22,11 +22,19 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
   // daily trivia (answers may be right or wrong; both paths must work)
   await page.goto("/quest");
   await page.getByRole("button", { name: /Start Daily Quest|Continue/ }).click();
-  for (let i = 0; i < 5; i++) {
+  // 7 questions (a day's set created before the switch to 7 may have fewer — stop at the results)
+  for (let i = 0; i < 7; i++) {
     const input = page.getByLabel("Your answer");
-    await input.fill(i % 2 ? "Mario" : "Zelda");
+    const drops = page.getByText("Your Drops");
+    await expect(input.or(drops)).toBeVisible({ timeout: 15_000 });
+    if (await drops.isVisible().catch(() => false)) break;
+    await input.fill(i % 2 ? "France" : "zzzz not an answer");
     await input.press("Enter");
     const next = page.getByRole("button", { name: /Next Question|See Results/ });
+    // a wrong guess keeps the question open ("try again"); give up with Skip
+    const retry = page.locator("p[role=alert]");
+    await expect(next.or(retry)).toBeVisible({ timeout: 15_000 });
+    if (await retry.isVisible().catch(() => false)) await page.getByRole("button", { name: /Skip/ }).click();
     await expect(next).toBeEnabled({ timeout: 15_000 });
     if (await page.getByRole("dialog").isVisible().catch(() => false)) await page.getByRole("button", { name: "Equip" }).click();
     await next.click();

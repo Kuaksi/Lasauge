@@ -36,8 +36,10 @@ export const TIER_RANK: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2
 export const WRONG_ANSWER = { points: 0, essence: 5, square: "⬛" } as const;
 
 export const TRIVIA = {
-  questionsPerDay: 5,
-  timerSeconds: 20,
+  questionsPerDay: 7,
+  timerSeconds: 30,
+  /** Wrong guesses allowed per question before it locks (you keep guessing until right or out of time). */
+  maxTries: 25,
   graceSeconds: 1.5,
   /** Weight of the seed prior in the cold-start blend. */
   priorK: 50,
@@ -55,8 +57,8 @@ export const TRIVIA = {
 /** Every equipment slot, in display order. */
 export const SLOTS = ["weapon", "offhand", "helmet", "chest", "pants", "gloves", "boots", "belt", "cape", "amulet", "ring"] as const;
 export type Slot = (typeof SLOTS)[number];
-/** The 5 slots the daily trivia questions drop for (order is shuffled per day). */
-export const TRIVIA_SLOTS = ["weapon", "helmet", "chest", "pants", "amulet"] as const satisfies readonly Slot[];
+/** The 7 slots the daily trivia questions drop for (order is shuffled per day). */
+export const TRIVIA_SLOTS = ["weapon", "helmet", "chest", "pants", "amulet", "gloves", "boots"] as const satisfies readonly Slot[];
 export type TriviaSlot = (typeof TRIVIA_SLOTS)[number];
 export const SLOT_META: Record<Slot, { label: string; emoji: string; unlockLevel: number }> = {
   weapon: { label: "Weapon", emoji: "⚔", unlockLevel: 1 },

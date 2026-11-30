@@ -210,6 +210,8 @@ model Submission {
   finalTier       String?
   points          Int       @default(0)
   finalPoints     Int       @default(0)
+  /// wrong guesses so far (players keep guessing until right or out of time)
+  tries           Int       @default(0)
   itemId          String?
 
   @@unique([runId, index])

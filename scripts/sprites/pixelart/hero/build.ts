@@ -66,7 +66,10 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
       }
     }
   }
-  const w = load<{ weapons?: Record<string, Graded<PosedLayer>>; offhands?: Record<string, Graded<PosedLayer>>; amulet?: Graded<PosedLayer> }>("weapons.ts");
+  type WeaponFile<T> = { weapons?: Record<string, Graded<T>>; offhands?: Record<string, Graded<T>>; amulet?: Graded<T> };
+  // weapons.ts holds the main weapons; offhands.ts (if present) the off-hands + amulet.
+  const merge = <T,>(a: WeaponFile<T> | null, b: WeaponFile<T> | null): WeaponFile<T> => ({ weapons: a?.weapons ?? b?.weapons, offhands: b?.offhands ?? a?.offhands, amulet: b?.amulet ?? a?.amulet });
+  const w = merge(load<WeaponFile<PosedLayer>>("weapons.ts"), load<WeaponFile<PosedLayer>>("offhands.ts"));
   const posedSet = (name: string, graded: Graded<PosedLayer>) => {
     grades(graded).forEach((l, g) => checkPosed(`${name}[${g}]`, l, true));
     for (const tier of TIERS) out[`hero/${name}-${tier}.png`] = renderPosed(gradeFor(graded, tier), tier);
@@ -97,7 +100,7 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
     const gear = front<{ gear: Record<string, Graded<FrontLayer>> }>(`gear-${fam}.ts`)?.gear;
     for (const [slot, g] of Object.entries(gear ?? {})) frontSet(`${slot}-${fam}`, g);
   }
-  const fw = front<{ weapons?: Record<string, Graded<FrontLayer>>; offhands?: Record<string, Graded<FrontLayer>>; amulet?: Graded<FrontLayer> }>("weapons.ts");
+  const fw = merge(front<WeaponFile<FrontLayer>>("weapons.ts"), front<WeaponFile<FrontLayer>>("offhands.ts"));
   for (const [cls, l] of Object.entries(fw?.weapons ?? {})) frontSet(`weapon-${cls}`, l);
   for (const [cls, l] of Object.entries(fw?.offhands ?? {})) frontSet(`offhand-${cls}`, l);
   if (fw?.amulet) frontSet("amulet", fw.amulet);
