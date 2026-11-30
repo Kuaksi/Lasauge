@@ -74,13 +74,13 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
     { url: heroSheet.face(a.face, view), row: "blink" },
     // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
     gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 1 },
-    // race features (elf ears, tusks, beard…) — humans have none
-    a.race && a.race !== "human" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
     armor("pants"),
     armor("boots"),
     armor("chest"),
     armor("belt"),
     armor("gloves"),
+    // race features (ears, tusks, beard…) sit over body armor but under the helmet — humans have none
+    a.race && a.race !== "human" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
     armor("helmet"),
     gear.offhand ? { url: piece(gear.offhand, (t) => heroSheet.offhand(cls, t, view)), row: 0 } : null,
     gear.weapon ? { url: piece(gear.weapon, (t) => heroSheet.weapon(cls, t, view)), row: 0 } : null,
