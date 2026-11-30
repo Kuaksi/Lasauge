@@ -23,12 +23,114 @@ Peugeot | R
 Renault | R
 Land Rover | Range Rover | R
 Lexus | R
+Acura | R
+Infiniti | R
+Lincoln | R
+Buick | R
+GMC | R
+Dodge | R
+Chrysler | R
+Pontiac | R
+Hummer | R
+Saab | R
+Mini | Mini Cooper | R
+Bentley | R
+Aston Martin | R
+McLaren | R
+Lotus | R
+Vauxhall | R
+Opel | R
+SEAT | R
+Citroën | R
+BYD | R
+Suzuki | R
 Jaguar | E
 Mitsubishi | E
 Cadillac | E
 Bugatti | E
 Rolls-Royce | E
 Škoda | E
+Genesis | E
+Ram | E
+Saturn | E
+Oldsmobile | E
+Plymouth | E
+Mercury | E
+Smart | E
+Rover | E
+MG | E
+Cupra | E
+DS Automobiles | DS | E
+Dacia | E
+Lancia | E
+Abarth | E
+Polestar | E
+Rivian | E
+Lucid | Lucid Motors | E
+Geely | E
+Chery | E
+Great Wall | E
+NIO | E
+XPeng | E
+Li Auto | E
+Tata | Tata Motors | E
+Mahindra | E
+Maruti Suzuki | Maruti | E
+Daihatsu | E
+Isuzu | E
+Proton | E
+Perodua | E
+Holden | E
+Daewoo | E
+SsangYong | KGM | E
+Datsun | E
+Scion | E
+Moskvitch | E
+Trabant | E
+Wartburg | E
+Zastava | E
+Yugo | E
+Tatra | E
+DeLorean | E
+Rimac | E
+Hennessey | E
+Spyker | E
+Morgan | E
+TVR | E
+Caterham | E
+Ariel | E
+Noble | E
+Alpine | E
+Jensen | E
+Austin | E
+Morris | E
+Triumph | E
+Hillman | E
+Sunbeam | E
+Studebaker | E
+Packard | E
+Hudson | E
+AMC | American Motors | E
+Edsel | E
+Duesenberg | E
+Tucker | E
+Maybach | E
+Fisker | E
+VinFast | E
+Hongqi | E
+Wuling | E
+Lynk & Co | E
+Zeekr | E
+Hispano-Suiza | E
+De Tomaso | E
+Auburn | E
+Pierce-Arrow | E
+Nash | E
+Willys | E
+Saleen | E
+SSC | E
+Bristol | E
+Lagonda | E
 Maserati | L
 Alfa Romeo | L
 Koenigsegg | L
@@ -53,10 +155,57 @@ Vivo | R
 Honor | R
 Nothing | Nothing Phone | R
 Realme | R
+Palm | R
+Sony Ericsson | R
+Microsoft | Lumia; Microsoft Lumia | R
+Redmi | R
 Lenovo | E
 ZTE | E
 Asus | E
 Alcatel | E
+Siemens | E
+Kyocera | E
+Sharp | E
+Essential | E
+Poco | E
+iQOO | E
+Itel | E
+TCL | E
+Micromax | E
+Lava | E
+Wiko | E
+BLU | E
+Cat | Caterpillar | E
+Doro | E
+Panasonic | E
+Ulefone | E
+Doogee | E
+Blackview | E
+Oukitel | E
+Gionee | E
+Coolpad | E
+LeEco | E
+Vertu | E
+Razer | Razer Phone | E
+Nubia | E
+Red Magic | E
+Black Shark | E
+Sagem | E
+Philips | E
+HMD | HMD Global | E
+Handspring | Treo | E
+YotaPhone | Yota | E
+Amazon | Fire Phone | E
+Unihertz | E
+Cubot | E
+Umidigi | E
+Hisense | E
+Gigaset | E
+Wileyfox | E
+Crosscall | E
+Light Phone | E
+Punkt | E
+Sonim | E
 Fairphone | L
 Tecno | L
 Infinix | L
@@ -82,11 +231,74 @@ Bluesky | R
 Twitch | R
 WeChat | R
 MySpace | R
+Facebook Messenger | Messenger | R
+Quora | R
+Signal | R
+Skype | R
+Musical.ly | R
+Bebo | R
 Vine | E
 Mastodon | E
 Clubhouse | E
 Weibo | E
 Flickr | E
+Line | E
+KakaoTalk | Kakao | E
+Viber | E
+QQ | E
+Douyin | E
+Xiaohongshu | RedNote; Little Red Book | E
+Kuaishou | E
+Bilibili | E
+Likee | E
+Triller | E
+Byte | E
+Periscope | E
+Ask.fm | E
+Yik Yak | E
+Whisper | E
+Orkut | E
+Hi5 | E
+Xanga | E
+LiveJournal | E
+Path | E
+Ello | E
+Vero | E
+Parler | E
+Gab | E
+Lemon8 | E
+Nextdoor | E
+Goodreads | E
+Letterboxd | E
+Strava | E
+Behance | E
+Dribbble | E
+DeviantArt | E
+Imgur | E
+9GAG | E
+Kik | E
+Google Hangouts | Hangouts | E
+Yubo | E
+Houseparty | E
+Marco Polo | E
+Dubsmash | E
+Kick | E
+Rumble | E
+Odnoklassniki | OK.ru | E
+Plurk | E
+Mixi | E
+Cyworld | E
+Locket | E
+Zenly | E
+Foursquare | Swarm | E
+Vimeo | E
+Dailymotion | E
+Hive Social | E
+Tinder | E
+Medium | E
+Substack | E
+Google Buzz | E
+Lapse | E
 Truth Social | L
 Google+ | Google Plus | L
 VK | VKontakte | L
@@ -114,11 +326,134 @@ Lacoste | R
 Supreme | R
 Hugo Boss | Boss | R
 Patagonia | R
+Banana Republic | R
+J.Crew | R
+American Eagle | American Eagle Outfitters | R
+Forever 21 | R
+Primark | R
+Mango | R
+Topshop | R
+Shein | R
+Lululemon | R
+Champion | R
+Reebok | R
+New Balance | R
+Converse | R
+Vans | R
+Guess | R
+Dior | Christian Dior | R
+Hermès | R
+Saint Laurent | Yves Saint Laurent; YSL | R
+Armani | Giorgio Armani; Emporio Armani | R
+Dolce & Gabbana | D&G | R
+Michael Kors | R
+Victoria's Secret | R
 Versace | E
 Burberry | E
 Old Navy | E
 Abercrombie & Fitch | Abercrombie | E
 Fila | E
+Aeropostale | E
+Bershka | E
+Pull&Bear | E
+Stradivarius | E
+Massimo Dutti | E
+River Island | E
+Next | E
+Marks & Spencer | M&S | E
+ASOS | E
+Boohoo | E
+PrettyLittleThing | E
+Fashion Nova | E
+Urban Outfitters | E
+Anthropologie | E
+Free People | E
+Gymshark | E
+Asics | E
+Skechers | E
+Columbia | E
+Arc'teryx | E
+Canada Goose | E
+Barbour | E
+Carhartt | E
+Dickies | E
+Wrangler | E
+Lee | E
+Diesel | E
+G-Star Raw | G-Star | E
+Pepe Jeans | E
+True Religion | E
+Nautica | E
+Brooks Brothers | E
+Lands' End | E
+L.L.Bean | E
+Eddie Bauer | E
+Timberland | E
+Quiksilver | E
+Billabong | E
+Roxy | E
+Rip Curl | E
+O'Neill | E
+Hurley | E
+Volcom | E
+Stüssy | E
+Off-White | E
+A Bathing Ape | BAPE | E
+Palace | E
+Fear of God | E
+Kith | E
+Givenchy | E
+Valentino | E
+Fendi | E
+Alexander McQueen | E
+Vivienne Westwood | E
+Stella McCartney | E
+Coach | E
+Kate Spade | E
+Marc Jacobs | E
+DKNY | Donna Karan | E
+Tory Burch | E
+Ted Baker | E
+Paul Smith | E
+Ben Sherman | E
+Fred Perry | E
+Superdry | E
+Jack Wills | E
+Jack & Jones | E
+Kappa | E
+Ellesse | E
+Umbro | E
+Le Coq Sportif | E
+Lonsdale | E
+Hanes | E
+Fruit of the Loom | E
+Benetton | United Colors of Benetton | E
+Esprit | E
+Topman | E
+Aritzia | E
+COS | E
+& Other Stories | E
+Monki | E
+Reiss | E
+AllSaints | E
+Miu Miu | E
+Bottega Veneta | E
+Loewe | E
+Celine | E
+Balmain | E
+Kenzo | E
+Moschino | E
+Missoni | E
+Max Mara | E
+Zegna | Ermenegildo Zegna | E
+Tom Ford | E
+Oscar de la Renta | E
+Carolina Herrera | E
+Vera Wang | E
+Gant | E
+Jordan | Air Jordan | E
+Skims | E
+Express | E
 Balenciaga | L
 Hollister | L
 Stone Island | L
@@ -147,11 +482,115 @@ Spatula | R
 Bowl | R
 Freezer | R
 Oven Mitt | Oven Glove | R
+Mug | R
+Cup | R
+Glass | R
+Teapot | R
+Tongs | R
+Peeler | Potato Peeler; Vegetable Peeler | R
+Sieve | Strainer | R
+Measuring Cup | Measuring Jug | R
+Baking Tray | Baking Sheet; Oven Tray | R
+Wok | R
+Slow Cooker | Crock-Pot | R
+Air Fryer | R
+Stand Mixer | Mixer; KitchenAid | R
+Kitchen Scale | Scales | R
+Apron | R
+Tea Towel | Dish Towel | R
+Dish Soap | Washing-up Liquid | R
+Sponge | R
+Bin | Trash Can; Garbage Can; Rubbish Bin | R
+Paper Towels | Kitchen Roll | R
+Aluminum Foil | Tin Foil; Foil | R
+Tupperware | Food Container | R
+Kitchen Table | Table | R
+Countertop | Counter; Worktop | R
+Tap | Faucet | R
+Cutlery | Silverware | R
 Whisk | E
 Colander | E
 Can Opener | Tin Opener | E
 Ladle | E
 Grater | E
+Measuring Spoons | E
+Mixing Bowl | E
+Cake Tin | Cake Pan | E
+Muffin Tin | E
+Casserole Dish | E
+Pressure Cooker | Instant Pot | E
+Food Processor | E
+Hand Mixer | E
+Juicer | E
+Rice Cooker | E
+Waffle Iron | Waffle Maker | E
+Toaster Oven | E
+Bread Maker | Bread Machine | E
+Kitchen Timer | Timer | E
+Dish Rack | Drying Rack; Draining Rack | E
+Recycling Bin | E
+Cling Film | Plastic Wrap; Saran Wrap | E
+Spice Rack | Spices | E
+Salt Shaker | Salt | E
+Pepper Grinder | Pepper Mill; Pepper Shaker | E
+Bread Bin | Bread Box | E
+Bread Knife | E
+Knife Block | E
+Corkscrew | Wine Opener | E
+Bottle Opener | E
+Pizza Cutter | E
+Ice Cube Tray | E
+Funnel | E
+Meat Thermometer | Thermometer | E
+Pastry Brush | E
+Mortar and Pestle | E
+Skewers | E
+Chopsticks | E
+Napkins | Serviettes | E
+Tablecloth | E
+Placemat | E
+Chairs | E
+Kitchen Island | Island | E
+Range Hood | Extractor Fan; Cooker Hood | E
+Pantry | E
+Drawer | Drawers | E
+Shelf | Shelves | E
+Water Filter | Brita | E
+Ice Maker | E
+Wine Rack | E
+Cookbook | Recipe Book | E
+Roasting Pan | Roasting Tin | E
+Griddle | E
+Grill Pan | E
+Dutch Oven | E
+Stockpot | E
+Steamer | E
+Egg Timer | E
+Egg Cup | E
+Butter Dish | E
+Zester | E
+Ice Cream Scoop | E
+Potato Masher | Masher | E
+Slotted Spoon | E
+Wooden Spoon | E
+Teaspoon | E
+Saucer | E
+Jug | Pitcher | E
+Fruit Bowl | E
+Coffee Grinder | E
+Espresso Machine | E
+French Press | Cafetière | E
+Thermos | Flask | E
+Lunchbox | E
+Pot Holder | E
+Trivet | E
+Baster | E
+Cookie Cutter | E
+Piping Bag | E
+Sifter | Flour Sifter | E
+Salad Spinner | E
+Garbage Disposal | E
+Dishcloth | E
 Rolling Pin | L
 Garlic Press | L
 Mandoline | L
@@ -178,11 +617,66 @@ Operation | R
 Guess Who? | R
 Pictionary | R
 Mouse Trap | R
+Hungry Hungry Hippos | Hungry Hippos | R
+Mastermind | R
+Boggle | R
+Trouble | Frustration | R
+Chinese Checkers | R
+Codenames | R
+Rummikub | R
 Go | E
 Ticket to Ride | E
 Stratego | E
 Othello | Reversi | E
 Pandemic | E
+Upwords | E
+Cranium | E
+Balderdash | E
+Articulate | E
+Aggravation | E
+Parcheesi | Pachisi | E
+Nine Men's Morris | E
+Axis & Allies | E
+Diplomacy | E
+Azul | E
+Splendor | E
+Dixit | E
+Kingdomino | E
+King of Tokyo | E
+Wingspan | E
+Hotels | E
+Scotland Yard | E
+Labyrinth | E
+Qwirkle | E
+Blokus | E
+Shogi | E
+Xiangqi | Chinese Chess | E
+Halma | E
+Pente | E
+Hive | E
+Quoridor | E
+Abalone | E
+Payday | E
+Careers | E
+Mall Madness | E
+13 Dead End Drive | E
+Terraforming Mars | E
+Gloomhaven | E
+Root | E
+Scythe | E
+7 Wonders | E
+Agricola | E
+Puerto Rico | E
+Power Grid | E
+Small World | E
+Betrayal at House on the Hill | E
+Mysterium | E
+Sequence | E
+Carrom | E
+Arkham Horror | E
+Eldritch Horror | E
+Dead of Winter | E
+Cosmic Encounter | E
 Carcassonne | L
 Mahjong | Mah-jongg | L
 Mancala | L
@@ -192,7 +686,7 @@ Twilight Imperium | M
 Poker | C
 Uno | C
 Solitaire | Patience | C
-Blackjack | Twenty-One; 21 | C
+Blackjack | Twenty-One; 21; Pontoon; Vingt-et-un | C
 Go Fish | C
 Snap | C
 Rummy | U
@@ -209,11 +703,85 @@ Texas Hold'em | Hold'em | R
 Exploding Kittens | R
 Cards Against Humanity | R
 Spit | Speed | R
+Slapjack | R
+Egyptian Ratscrew | ERS | R
+Cheat | I Doubt It; BS; Bullshit | R
+FreeCell | R
+Spider Solitaire | Spider | R
+Concentration | Memory; Pelmanism; Pairs | R
+Spoons | R
+Phase 10 | R
+Top Trumps | R
+Pokémon Trading Card Game | Pokémon Cards; Pokémon TCG | R
+Magic: The Gathering | Magic; MTG | R
+Yu-Gi-Oh! | R
 Canasta | E
 Euchre | E
 President | Scum | E
 Skip-Bo | E
 Pinochle | E
+Beggar My Neighbour | Beggar Your Neighbor | E
+Sevens | Fan Tan | E
+Mau-Mau | E
+Oh Hell | E
+Omaha | Omaha Hold'em | E
+Seven-Card Stud | E
+Five-Card Draw | E
+Klondike | E
+Pyramid | Pyramid Solitaire | E
+Golf | E
+Kings in the Corner | E
+Nertz | Nerts | E
+Durak | E
+Skat | E
+Schafkopf | E
+Jass | E
+Briscola | E
+Scopa | E
+Sheepshead | E
+Bourré | E
+Tonk | E
+Pitch | Setback | E
+Hand and Foot | E
+Rook | E
+Dutch Blitz | E
+Happy Families | E
+Chase the Ace | E
+Ninety-Nine | E
+Kemps | E
+Cuttle | E
+Sushi Go! | E
+Monopoly Deal | E
+Love Letter | E
+Dominion | E
+Coup | E
+The Mind | E
+Dobble | Spot It! | E
+Set | E
+Fluxx | E
+Munchkin | E
+Bang! | E
+Sleeping Queens | E
+Rummy 500 | E
+Shithead | Palace | E
+Racing Demon | E
+Thirteen | Tiến lên | E
+Big Two | E
+Teen Patti | E
+Sueca | E
+Truco | E
+French Tarot | Tarot | E
+Klaverjas | E
+Écarté | E
+Faro | E
+Mus | E
+Chinchón | E
+Koi-Koi | Hanafuda | E
+Cassino | E
+Pig | E
+Sheng Ji | Tractor | E
+Kalooki | E
+Pusoy Dos | E
 Whist | L
 Bezique | L
 Piquet | L
@@ -243,11 +811,118 @@ Cyan | R
 Lavender | R
 Teal | R
 Indigo | R
+Tan | R
+Khaki | R
+Cream | R
+Ivory | R
+Charcoal | R
+Bronze | R
+Copper | R
+Peach | R
+Coral | R
+Salmon | R
+Amber | R
+Mustard | R
+Lime | R
+Olive | R
+Mint | Mint Green | R
+Emerald | R
+Aqua | R
+Sky Blue | R
+Baby Blue | R
+Royal Blue | R
+Mauve | R
+Plum | R
+Hot Pink | R
 Crimson | E
 Scarlet | E
 Burgundy | E
 Lilac | E
 Ochre | E
+Off-White | E
+Slate | E
+Rose Gold | E
+Apricot | E
+Lemon | E
+Lime Green | E
+Jade | E
+Forest Green | E
+Sage | E
+Sea Green | E
+Aquamarine | E
+Cobalt | Cobalt Blue | E
+Sapphire | E
+Azure | E
+Periwinkle | E
+Orchid | E
+Amethyst | E
+Rose | E
+Blush | E
+Cherry | E
+Ruby | E
+Wine | E
+Rust | E
+Terracotta | E
+Brick Red | E
+Sienna | Burnt Sienna | E
+Umber | Burnt Umber | E
+Sepia | E
+Chocolate | E
+Mahogany | E
+Chestnut | E
+Auburn | E
+Taupe | E
+Ecru | E
+Fawn | E
+Buff | E
+Sand | E
+Pearl | E
+Platinum | E
+Gunmetal | E
+Pewter | E
+Ebony | E
+Midnight Blue | E
+Denim | E
+Steel Blue | E
+Powder Blue | E
+Cornflower Blue | Cornflower | E
+Ultramarine | E
+Prussian Blue | E
+Electric Blue | E
+Neon Green | E
+Kelly Green | E
+Hunter Green | E
+Bottle Green | E
+Pistachio | E
+Celadon | E
+Viridian | E
+Cerise | E
+Raspberry | E
+Carmine | E
+Claret | E
+Cardinal | E
+Tangerine | E
+Saffron | E
+Marigold | E
+Goldenrod | E
+Canary Yellow | E
+Champagne | E
+Magnolia | E
+Eggshell | E
+Heliotrope | E
+Aubergine | Eggplant | E
+Mulberry | E
+Rose Pink | E
+Light Blue | E
+Dark Blue | E
+Light Green | E
+Dark Green | E
+Bubblegum Pink | E
+Lemon Yellow | E
+Blood Red | E
+Seafoam | Seafoam Green | E
+Cinnamon | E
+Caramel | E
 Chartreuse | L
 Vermilion | L
 Cerulean | L
@@ -276,11 +951,89 @@ Psychology | R
 Literature | R
 Social Studies | R
 German | R
+Algebra | R
+Geometry | R
+Calculus | R
+Reading | R
+Writing | R
+Spelling | R
+Astronomy | R
+Health | Health Education | R
+Business Studies | Business | R
+Dance | R
+Programming | Coding | R
+Italian | R
+Mandarin | Chinese | R
+Japanese | R
+Language Arts | English Language Arts | R
 Latin | E
 Philosophy | E
 Home Economics | Food Technology | E
 Sociology | E
 Design and Technology | D&T | E
+Trigonometry | E
+Grammar | E
+Phonics | E
+Creative Writing | E
+Earth Science | E
+Environmental Science | E
+Geology | E
+Anatomy | E
+Sex Education | Sex Ed | E
+PSHE | E
+Citizenship | E
+Government | E
+Politics | Political Science | E
+Law | E
+Accounting | E
+Media Studies | E
+Film Studies | E
+Photography | E
+Graphic Design | E
+Textiles | E
+Ceramics | Pottery | E
+Choir | E
+Band | E
+Orchestra | E
+Debate | E
+Public Speaking | E
+Journalism | E
+Anthropology | E
+Archaeology | E
+Engineering | E
+Electronics | E
+Robotics | E
+Typing | Keyboarding | E
+Arabic | E
+Russian | E
+Ancient Greek | Greek | E
+Irish | Gaelic | E
+Welsh | E
+Portuguese | E
+Korean | E
+Hebrew | E
+Sign Language | ASL; BSL | E
+Agriculture | E
+Nutrition | E
+Life Skills | E
+Personal Finance | E
+World History | E
+Ethics | E
+Theology | E
+Logic | E
+Art History | E
+Music Theory | E
+Biochemistry | E
+Further Maths | Further Mathematics | E
+Pre-Calculus | E
+Driver's Education | Driver's Ed | E
+Health and Social Care | E
+Social Science | E
+Natural Science | E
+Physical Science | E
+Life Science | E
+Modern Languages | Foreign Languages | E
+Art and Design | E
 Civics | L
 Woodwork | Woodshop; Shop | L
 Statistics | L
@@ -311,21 +1064,168 @@ Pharmacist | R
 Veterinarian | Vet | R
 Journalist | R
 Librarian | R
+Surgeon | R
+Paramedic | R
+Psychologist | R
+Professor | Lecturer | R
+Judge | R
+Detective | R
+Soldier | R
+Security Guard | R
+Scientist | R
+Astronaut | R
+Software Developer | Programmer; Software Engineer; Developer; Coder | R
+Banker | R
+Real Estate Agent | Estate Agent; Realtor | R
+Salesperson | Sales Rep; Salesman | R
+Secretary | Personal Assistant | R
+Receptionist | R
+Politician | R
+Postman | Mail Carrier; Postal Worker; Mailman | R
+Truck Driver | Lorry Driver; Trucker | R
+Bus Driver | R
+Taxi Driver | Cab Driver | R
+Flight Attendant | Air Hostess; Stewardess; Cabin Crew | R
+Construction Worker | Builder | R
+Gardener | R
+Janitor | Cleaner; Custodian; Caretaker | R
+Baker | R
+Butcher | R
+Barista | R
+Bartender | Barman | R
+Artist | R
+Photographer | R
+Musician | R
 Actuary | E
 Florist | E
 Optometrist | E
 Taxidermist | E
 Locksmith | E
+Midwife | E
+Physiotherapist | Physical Therapist; Physio | E
+Psychiatrist | E
+Therapist | Counselor; Counsellor | E
+Optician | E
+Pediatrician | Paediatrician | E
+Dietitian | Nutritionist | E
+Care Worker | Carer; Caregiver | E
+Social Worker | E
+Teaching Assistant | E
+Principal | Headteacher | E
+Tutor | E
+Nanny | E
+Babysitter | E
+Paralegal | E
+Sailor | E
+Bodyguard | E
+Prison Guard | Correctional Officer | E
+Spy | E
+Lifeguard | E
+Chemist | E
+Biologist | E
+Physicist | E
+Astronomer | E
+Geologist | E
+Archaeologist | E
+Historian | E
+Economist | E
+Mathematician | E
+Graphic Designer | E
+Stockbroker | Trader | E
+Financial Advisor | E
+Shop Assistant | Sales Assistant; Retail Worker | E
+Manager | E
+CEO | Chief Executive | E
+Entrepreneur | E
+Consultant | E
+Diplomat | E
+Civil Servant | E
+Courier | Delivery Driver | E
+Chauffeur | E
+Train Driver | E
+Air Traffic Controller | E
+Fisherman | E
+Miner | E
+Lumberjack | Logger | E
+Bricklayer | E
+Roofer | E
+Painter | Painter and Decorator; Decorator | E
+Plasterer | E
+Welder | E
+Glazier | E
+Landscaper | E
+Housekeeper | E
+Maid | E
+Butler | E
+Garbage Collector | Bin Man; Garbage Man; Refuse Collector | E
+Fishmonger | E
+Grocer | E
+Tailor | Seamstress; Dressmaker | E
+Cobbler | Shoemaker | E
+Jeweler | Jeweller | E
+Watchmaker | E
+Blacksmith | E
+Potter | E
+Sculptor | E
+Singer | E
+Composer | E
+Conductor | E
+DJ | E
+Actor | Actress | E
+Dancer | E
+Comedian | E
+Magician | E
+Clown | E
+Model | E
+Writer | Author | E
+Poet | E
+Editor | E
+Translator | Interpreter | E
+News Anchor | Newsreader | E
+Film Director | Director | E
+Producer | E
+Animator | E
+Influencer | YouTuber; Content Creator | E
+Athlete | E
+Footballer | Soccer Player | E
+Coach | E
+Personal Trainer | E
+Referee | E
+Jockey | E
+Zookeeper | E
+Dog Walker | E
+Dog Groomer | Groomer | E
+Beekeeper | E
+Shepherd | E
+Rancher | E
+Park Ranger | Forest Ranger | E
+Tour Guide | E
+Travel Agent | E
+Concierge | E
+Event Planner | Wedding Planner | E
+Interior Designer | E
+Fashion Designer | E
+Makeup Artist | E
+Beautician | E
+Nail Technician | E
+Tattoo Artist | E
+Undertaker | Funeral Director; Mortician | E
+Priest | Vicar; Pastor; Minister | E
+Rabbi | E
+Imam | E
+Nun | E
+Monk | E
+Surveyor | E
 Cartographer | L
 Sommelier | L
 Chimney Sweep | L
 Farrier | M
 
 ## life-0011 | easy | Name a holiday
-Christmas | C
+Christmas | Xmas; Christmas Day | C
 Halloween | C
 Easter | C
-Thanksgiving | C
+Thanksgiving | Thanksgiving Day | C
 New Year's Day | New Year; New Year's | C
 Valentine's Day | Valentine's | C
 Hanukkah | Chanukah | U
@@ -341,12 +1241,83 @@ Memorial Day | R
 Boxing Day | R
 April Fools' Day | April Fools | R
 Kwanzaa | R
+Rosh Hashanah | R
+Eid al-Adha | R
+Good Friday | R
+Christmas Eve | R
+New Year's Eve | Hogmanay | R
+Canada Day | R
+Remembrance Day | Armistice Day | R
+Martin Luther King Jr. Day | MLK Day | R
+Presidents' Day | R
+Columbus Day | Indigenous Peoples' Day | R
+Juneteenth | R
+Cinco de Mayo | R
 Day of the Dead | Día de los Muertos | E
 Passover | E
-Mardi Gras | Fat Tuesday | E
+Mardi Gras | Fat Tuesday; Shrove Tuesday; Pancake Day | E
 Veterans Day | E
 Bastille Day | E
 Holi | E
+Purim | E
+Sukkot | E
+Shavuot | E
+Easter Monday | E
+Palm Sunday | E
+Ash Wednesday | E
+Pentecost | Whitsun | E
+Ascension Day | E
+All Saints' Day | E
+All Souls' Day | E
+St. Andrew's Day | E
+St. David's Day | E
+St. George's Day | E
+Burns Night | E
+May Day | E
+Australia Day | E
+Anzac Day | E
+Waitangi Day | E
+Victoria Day | E
+Flag Day | E
+Patriots' Day | E
+Mexican Independence Day | E
+Carnival | Carnaval | E
+Oktoberfest | E
+German Unity Day | E
+King's Day | Koningsdag | E
+Republic Day | E
+Navratri | E
+Dussehra | E
+Raksha Bandhan | E
+Ganesh Chaturthi | E
+Pongal | E
+Onam | E
+Vesak | Buddha's Birthday | E
+Songkran | E
+Mid-Autumn Festival | Moon Festival | E
+Dragon Boat Festival | E
+Lantern Festival | E
+Qingming Festival | Tomb-Sweeping Day | E
+Obon | E
+Tanabata | E
+Children's Day | E
+Seollal | E
+Chuseok | E
+Nowruz | Persian New Year | E
+Tết | E
+Mawlid | E
+Saint Nicholas Day | E
+Saint Lucy's Day | E
+Midsummer | E
+Walpurgis Night | E
+Twelfth Night | E
+Candlemas | E
+Earth Day | E
+Lohri | E
+Tu BiShvat | E
+Lag BaOmer | E
+Simchat Torah | E
+Grandparents Day | E
 Yom Kippur | L
 Guy Fawkes Night | Bonfire Night | L
 Groundhog Day | L
@@ -375,12 +1346,115 @@ Hebrew | R
 Latin | R
 Cantonese | R
 Vietnamese | R
+Danish | R
+Norwegian | R
+Czech | R
+Hungarian | R
+Romanian | R
+Ukrainian | R
+Irish | Irish Gaelic | R
+Catalan | R
+Afrikaans | R
+Persian | Farsi | R
+Tamil | R
+Sanskrit | R
+Thai | R
+Indonesian | R
+Yiddish | R
 Swahili | E
 Bengali | E
 Urdu | E
 Finnish | E
 Tagalog | Filipino | E
 Welsh | E
+Slovak | E
+Bulgarian | E
+Serbian | E
+Croatian | E
+Bosnian | E
+Slovenian | E
+Macedonian | E
+Albanian | E
+Belarusian | E
+Lithuanian | E
+Latvian | E
+Estonian | E
+Scottish Gaelic | Gaelic | E
+Breton | E
+Galician | E
+Maltese | E
+Luxembourgish | E
+Faroese | E
+Zulu | E
+Xhosa | E
+Yoruba | E
+Igbo | E
+Hausa | E
+Amharic | E
+Somali | E
+Oromo | E
+Tigrinya | E
+Wolof | E
+Shona | E
+Kinyarwanda | E
+Malagasy | E
+Pashto | E
+Kurdish | E
+Armenian | E
+Georgian | E
+Azerbaijani | E
+Kazakh | E
+Uzbek | E
+Kyrgyz | E
+Tajik | E
+Mongolian | E
+Tibetan | E
+Uyghur | E
+Punjabi | E
+Gujarati | E
+Marathi | E
+Telugu | E
+Kannada | E
+Malayalam | E
+Sinhala | E
+Nepali | E
+Burmese | E
+Lao | E
+Khmer | E
+Malay | E
+Javanese | E
+Hawaiian | E
+Maori | E
+Samoan | E
+Tongan | E
+Fijian | E
+Cherokee | E
+Navajo | E
+Quechua | E
+Guarani | E
+Nahuatl | E
+Inuktitut | E
+Ancient Greek | E
+Aramaic | E
+Old English | E
+Coptic | E
+Ancient Egyptian | E
+Sumerian | E
+Elvish | Sindarin; Quenya | E
+Dothraki | E
+Sign Language | American Sign Language; ASL; British Sign Language | E
+Haitian Creole | Creole | E
+Cornish | E
+Manx | E
+Romani | E
+Frisian | E
+Corsican | E
+Occitan | E
+Flemish | E
+Hmong | E
+Cebuano | E
+Swiss German | E
+Scots | E
 Icelandic | L
 Basque | L
 Esperanto | L
@@ -391,29 +1465,104 @@ US Dollar | Dollar; USD | C
 Euro | C
 Pound Sterling | Pound; British Pound; GBP | C
 Yen | Japanese Yen | C
-Peso | C
-Rupee | Indian Rupee | C
+Peso | Mexican Peso; Argentine Peso; Chilean Peso; Colombian Peso; Philippine Peso; Cuban Peso; Uruguayan Peso; Dominican Peso | C
+Rupee | Indian Rupee; Pakistani Rupee; Sri Lankan Rupee; Nepalese Rupee; Mauritian Rupee | C
 Canadian Dollar | U
 Australian Dollar | U
-Swiss Franc | Franc | U
+Swiss Franc | Franc; CFA Franc; French Franc; Belgian Franc | U
 Yuan | Renminbi; Chinese Yuan | U
 Ruble | Rouble | U
 Bitcoin | U
 Won | South Korean Won | R
 Real | Brazilian Real | R
 Rand | South African Rand | R
-Krona | Swedish Krona | R
+Krona | Swedish Krona; Icelandic Krona | R
 Krone | Danish Krone; Norwegian Krone | R
 Lira | Turkish Lira | R
-Dirham | E
-Shekel | E
-Baht | E
-Zloty | E
-Rupiah | E
-Dinar | E
-Forint | L
-Ringgit | L
-Naira | L
+Hong Kong Dollar | HKD | R
+New Zealand Dollar | NZD | R
+Singapore Dollar | R
+Dong | Vietnamese Dong | R
+Rial | Iranian Rial; Omani Rial | R
+Riyal | Saudi Riyal; Qatari Riyal | R
+Shilling | Kenyan Shilling; Ugandan Shilling; Tanzanian Shilling | R
+Guilder | Dutch Guilder | R
+Deutsche Mark | Mark; Deutschmark | R
+Drachma | R
+Peseta | R
+Ethereum | Ether | R
+Dirham | UAE Dirham; Moroccan Dirham | E
+Shekel | Israeli Shekel; New Shekel | E
+Baht | Thai Baht | E
+Zloty | Polish Zloty | E
+Rupiah | Indonesian Rupiah | E
+Dinar | Kuwaiti Dinar; Iraqi Dinar; Jordanian Dinar; Bahraini Dinar; Serbian Dinar; Tunisian Dinar; Algerian Dinar; Libyan Dinar | E
+New Taiwan Dollar | Taiwan Dollar | E
+Jamaican Dollar | E
+Eastern Caribbean Dollar | E
+Hryvnia | Ukrainian Hryvnia | E
+Lev | Bulgarian Lev | E
+Leu | Romanian Leu | E
+Koruna | Czech Koruna | E
+Kuna | Croatian Kuna | E
+Denar | Macedonian Denar | E
+Lek | Albanian Lek | E
+Dram | Armenian Dram | E
+Lari | Georgian Lari | E
+Manat | E
+Tenge | E
+Som | E
+Somoni | E
+Tugrik | E
+Kip | E
+Riel | E
+Kyat | E
+Taka | E
+Afghani | E
+Egyptian Pound | E
+Lebanese Pound | E
+Birr | E
+Cedi | E
+Dalasi | E
+Leone | E
+Ariary | E
+Kwanza | E
+Metical | E
+Pula | E
+Loti | E
+Lilangeni | E
+Nakfa | E
+Ouguiya | E
+Rufiyaa | E
+Ngultrum | E
+Paʻanga | Pa'anga | E
+Tala | E
+Vatu | E
+Kina | E
+Guarani | E
+Boliviano | E
+Sol | Peruvian Sol; Nuevo Sol | E
+Bolívar | E
+Colón | E
+Córdoba | E
+Quetzal | E
+Balboa | E
+Gourde | E
+Florin | Aruban Florin | E
+Escudo | E
+Austrian Schilling | Schilling | E
+Markka | E
+Irish Pound | Punt | E
+Ducat | E
+Doubloon | E
+Denarius | E
+Sestertius | E
+Pataca | E
+Dogecoin | E
+Litecoin | E
+Forint | Hungarian Forint | L
+Ringgit | Malaysian Ringgit | L
+Naira | Nigerian Naira | L
 Kwacha | M
 Lempira | M
 
@@ -441,18 +1590,90 @@ Floss | Dental Floss | R
 Mouthwash | R
 Comb | R
 Hairbrush | R
+Hand Towel | R
+Washcloth | Flannel; Face Cloth | R
+Body Wash | Shower Gel | R
+Bubble Bath | R
+Cotton Buds | Q-tips; Cotton Swabs | R
+Deodorant | R
+Shaving Cream | Shaving Foam | R
+Moisturizer | Lotion; Moisturiser | R
+Bin | Wastebasket; Trash Can; Pedal Bin | R
+Laundry Basket | Hamper | R
+Air Freshener | R
+Sponge | R
+Tap | Faucet | R
 Loofah | E
-Medicine Cabinet | E
+Medicine Cabinet | Bathroom Cabinet | E
 Towel Rail | Towel Rack | E
 Bidet | E
 Rubber Duck | E
+Bath Salts | E
+Bath Bomb | E
+Soap Dish | E
+Soap Dispenser | E
+Toothbrush Holder | E
+Electric Toothbrush | E
+Cotton Pads | Cotton Wool | E
+Perfume | Cologne | E
+Aftershave | E
+Hairspray | E
+Hair Gel | E
+Hair Straighteners | Straighteners | E
+Curling Iron | Curling Tongs | E
+Nail Clippers | E
+Nail File | E
+Face Wash | Cleanser | E
+Makeup Remover | E
+Contact Lens Solution | E
+Medicine | Pills | E
+Plasters | Band-Aids | E
+First Aid Kit | E
+Toilet Roll Holder | E
+Candle | E
+Tiles | E
+Shower Head | E
+Shower Cap | E
+Bath Toys | E
+Drain | Plughole | E
+Plug | E
+Bathrobe | Robe; Dressing Gown | E
+Shower Door | Shower Screen | E
+Tissues | E
+Tampons | Sanitary Pads | E
+Bobby Pins | Hair Grips | E
+Makeup | E
+Mascara | E
+Lipstick | E
+Nail Polish | E
+Nail Polish Remover | E
+Hair Clippers | E
+Electric Shaver | Shaver | E
+Wet Wipes | Baby Wipes | E
+Toilet Seat | E
+Cistern | Toilet Tank | E
+Squeegee | E
+Grab Bar | Grab Rail | E
+Shelf | Shelves | E
+Window | E
+Radiator | E
+Bleach | E
+Toilet Cleaner | E
+Exfoliator | Scrub | E
+Hand Soap | E
+Sunscreen | E
+Lip Balm | E
+Hand Cream | E
+Face Mask | E
+Vanity Unit | Vanity | E
+Nightlight | E
 Extractor Fan | L
 Pumice Stone | L
 Tweezers | L
 Toilet Seat Cover | M
 
 ## life-0015 | easy | Name a fast food chain
-McDonald's | C
+McDonald's | Maccas; Mickey D's | C
 Burger King | C
 KFC | Kentucky Fried Chicken | C
 Subway | C
@@ -475,11 +1696,82 @@ Papa John's | R
 Shake Shack | R
 Panda Express | R
 Little Caesars | R
+Hardee's | R
+Raising Cane's | R
+Long John Silver's | R
+Steak 'n Shake | R
+Jersey Mike's | R
+Jimmy John's | R
+Quiznos | R
+Panera Bread | Panera | R
+Pret A Manger | Pret | R
+Greggs | R
+Krispy Kreme | R
+Baskin-Robbins | R
+Sbarro | R
 Tim Hortons | E
 White Castle | E
 Wingstop | E
 Carl's Jr. | E
 Nando's | E
+Checkers | Rally's | E
+Krystal | E
+Del Taco | E
+El Pollo Loco | E
+Taco John's | E
+Qdoba | E
+Moe's Southwest Grill | Moe's | E
+Baja Fresh | E
+Zaxby's | E
+Church's Chicken | Church's; Texas Chicken | E
+Captain D's | E
+A&W | E
+Freddy's | Freddy's Frozen Custard | E
+Smashburger | E
+Fatburger | E
+Johnny Rockets | E
+Wienerschnitzel | E
+Nathan's Famous | Nathan's | E
+Portillo's | E
+Firehouse Subs | E
+Potbelly | E
+Blimpie | E
+Cinnabon | E
+Auntie Anne's | E
+Jamba | Jamba Juice | E
+Smoothie King | E
+Papa Murphy's | E
+Marco's Pizza | E
+Hungry Howie's | E
+Godfather's Pizza | E
+Orange Julius | E
+Tropical Smoothie Cafe | E
+Hungry Jack's | E
+Red Rooster | E
+Harvey's | E
+Mary Brown's | E
+Mos Burger | E
+Lotteria | E
+Yoshinoya | E
+Pollo Tropical | E
+Pollo Campero | E
+Chowking | E
+Wimpy | E
+Quick | E
+Max Burgers | E
+Telepizza | E
+Bonchon | E
+Dave's Hot Chicken | E
+Slim Chickens | E
+Sweetgreen | E
+Cava | E
+Noodles & Company | E
+Dutch Bros | E
+Costa Coffee | Costa | E
+Chicken Licken | E
+Steers | E
+Taco Cabana | E
+Rubio's | E
 Culver's | L
 Whataburger | L
 Jollibee | L
@@ -508,11 +1800,79 @@ Envelope | R
 Pencil Case | R
 Hole Punch | R
 Thumbtack | Drawing Pin; Push Pin | R
+Mechanical Pencil | Propelling Pencil | R
+Colored Pencils | Coloured Pencils; Colouring Pencils | R
+Fountain Pen | R
+Whiteboard Marker | Dry Erase Marker | R
+Whiteboard | R
+Chalk | R
+Blackboard | Chalkboard | R
+Staples | R
+Clipboard | R
+Planner | Diary; Agenda | R
+Notepad | R
+Printer | R
+Backpack | School Bag; Bookbag | R
+Laptop | Computer | R
 Correction Fluid | Whiteout; Tippex | E
 Protractor | E
 Rubber Band | Elastic Band | E
 Compass | E
 Staple Remover | E
+Gel Pen | E
+Paintbrush | E
+Paints | Paint; Watercolors | E
+Calendar | E
+Legal Pad | E
+Exercise Book | E
+Sketchbook | E
+Graph Paper | E
+Ink Cartridge | Ink | E
+Toner | E
+Laminator | E
+Paper Shredder | Shredder | E
+Label Maker | E
+Labels | E
+Rubber Stamp | Stamp | E
+Ink Pad | E
+Tape Dispenser | E
+Desk Organizer | E
+Pen Holder | Pencil Cup | E
+Letter Tray | In-tray | E
+Filing Cabinet | E
+Lunchbox | E
+Glue Gun | Hot Glue Gun | E
+Masking Tape | E
+Construction Paper | Sugar Paper | E
+Tracing Paper | E
+Carbon Paper | E
+Postage Stamps | E
+Business Cards | E
+Desk Lamp | E
+Computer Mouse | Mouse | E
+Keyboard | E
+USB Stick | Flash Drive; Memory Stick | E
+Paperweight | E
+Bookmark | E
+Textbook | E
+Dictionary | E
+Flashcards | E
+Corkboard | Bulletin Board; Notice Board | E
+Lanyard | E
+Correction Tape | E
+Fineliner | E
+Stencil | E
+Glitter | E
+Stickers | E
+Pencil Grip | E
+Ballpoint Pen | Biro | E
+Modelling Clay | Plasticine | E
+Rolodex | E
+Fax Machine | E
+Photocopier | Copier | E
+Projector | E
+Document Wallet | E
+Paper Cutter | Guillotine | E
 Index Cards | L
 Bulldog Clip | Binder Clip | L
 Letter Opener | L
@@ -540,11 +1900,83 @@ Futon | R
 Dining Table | R
 TV Stand | R
 Rocking Chair | R
+Loveseat | R
+Sofa Bed | R
+Beanbag | Bean Bag Chair | R
+Bar Stool | R
+High Chair | R
+Office Chair | Swivel Chair; Desk Chair | R
+Side Table | End Table | R
+Shelf | Shelves; Shelving Unit | R
+Coat Rack | Coat Stand; Hat Stand | R
+Chest | Blanket Chest; Hope Chest; Trunk | R
 Sideboard | E
 Chaise Longue | Chaise Lounge | E
 Hammock | E
 Crib | Cot | E
 Vanity | Dressing Table | E
+Sectional | Sectional Sofa | E
+Daybed | E
+Four-poster Bed | Canopy Bed | E
+Waterbed | E
+Headboard | E
+Pouf | Pouffe | E
+Folding Chair | E
+Deck Chair | E
+Wingback Chair | E
+Chesterfield | E
+Settee | E
+Divan | E
+Console Table | E
+Bureau | E
+Filing Cabinet | E
+Shoe Rack | E
+China Cabinet | Display Cabinet | E
+Toy Box | E
+Changing Table | E
+Cradle | E
+Bassinet | E
+Playpen | E
+Room Divider | Folding Screen | E
+Picnic Table | E
+Sun Lounger | E
+Murphy Bed | Wall Bed | E
+Trundle Bed | E
+Tallboy | E
+Highboy | E
+Commode | E
+Étagère | E
+Nesting Tables | E
+Kitchen Island | E
+Bar Cart | Drinks Trolley | E
+Wine Rack | E
+Magazine Rack | E
+Umbrella Stand | E
+Pew | E
+Throne | E
+Entertainment Center | Media Console | E
+Lounge Chair | E
+Kitchen Table | E
+Dining Chair | E
+Bedframe | E
+Garden Bench | E
+Patio Furniture | E
+Writing Desk | Secretary Desk | E
+Card Table | E
+Footrest | E
+Hall Table | E
+Massage Chair | E
+Gaming Chair | E
+Egg Chair | E
+Papasan Chair | E
+Adirondack Chair | E
+Glider | E
+Buffet | E
+Lowboy | E
+Piano Stool | E
+Vanity Stool | E
+Window Seat | E
+Banquette | E
 Armoire | L
 Credenza | L
 Hutch | L
@@ -574,11 +2006,109 @@ Vest | Waistcoat | R
 Leggings | R
 Tie | Necktie | R
 Bra | R
+Polo Shirt | Polo | R
+Crop Top | R
+Turtleneck | Polo Neck | R
+Sweatshirt | R
+Parka | R
+Trench Coat | R
+Blazer | R
+Tuxedo | Tux; Dinner Jacket | R
+Leather Jacket | R
+Robe | Bathrobe; Dressing Gown | R
+Onesie | R
+Jumpsuit | R
+Sweatpants | Joggers; Tracksuit Bottoms; Jogging Bottoms | R
+Tracksuit | R
+Bikini | R
+Tights | Pantyhose | R
 Cardigan | E
 Tank Top | E
 Swimsuit | Bathing Suit; Swimming Costume | E
 Overalls | Dungarees | E
 Raincoat | E
+Tube Top | E
+Camisole | Cami | E
+Tunic | E
+Fleece | E
+Windbreaker | Windcheater | E
+Puffer Jacket | Puffer | E
+Overcoat | E
+Peacoat | E
+Bomber Jacket | E
+Denim Jacket | E
+Gilet | Body Warmer | E
+Cape | E
+Cloak | E
+Shawl | E
+Nightgown | Nightie; Nightdress | E
+Romper | Playsuit | E
+Skort | E
+Culottes | E
+Chinos | E
+Khakis | E
+Cargo Pants | Cargo Shorts | E
+Capri Pants | Capris | E
+Bell-bottoms | Flares | E
+Corduroys | Cords | E
+Panties | Knickers | E
+Thong | E
+Swim Trunks | Board Shorts; Swimming Trunks | E
+Wetsuit | E
+Lingerie | E
+Corset | E
+Bodysuit | E
+Slip | E
+Stockings | E
+Belt | E
+Suspenders | Braces | E
+Bow Tie | E
+Cap | Baseball Cap | E
+Beanie | E
+Balaclava | E
+Earmuffs | E
+Mittens | E
+Leg Warmers | E
+Kilt | E
+Sari | Saree | E
+Hijab | E
+Burqa | E
+Turban | E
+Dashiki | E
+Kaftan | Caftan | E
+Lederhosen | E
+Dirndl | E
+Hanbok | E
+Qipao | Cheongsam | E
+Toga | E
+Tutu | E
+Leotard | E
+Apron | E
+Lab Coat | E
+Scrubs | E
+Gown | Ball Gown; Evening Gown | E
+Wedding Dress | E
+Sundress | E
+Maxi Dress | E
+Miniskirt | E
+Pencil Skirt | E
+Bandana | E
+Snood | E
+Bolero | E
+Jersey | E
+Henley | E
+Flannel Shirt | Plaid Shirt | E
+Hawaiian Shirt | E
+Long Johns | Thermal Underwear; Thermals | E
+Undershirt | E
+Sports Bra | E
+Anorak | Cagoule | E
+Bermuda Shorts | E
+Hot Pants | E
+Yoga Pants | E
+Mackintosh | Mac | E
+Shrug | E
+Ascot | E
 Kimono | L
 Poncho | L
 Sarong | L
@@ -602,11 +2132,67 @@ Chisel | R
 Sandpaper | R
 Clamp | R
 File | R
+Sledgehammer | R
+Adjustable Wrench | Monkey Wrench; Adjustable Spanner; Crescent Wrench | R
+Socket Wrench | Ratchet | R
+Wire Cutters | Side Cutters | R
+Staple Gun | R
+Flashlight | Torch | R
+Pencil | Carpenter's Pencil | R
+Safety Glasses | Goggles; Safety Goggles | R
+Work Gloves | Gloves | R
+Bolts | Nuts and Bolts | R
 Vise Grips | Locking Pliers; Mole Grips | E
 Socket Set | E
 Mallet | E
 Wire Strippers | E
 Crowbar | Pry Bar | E
+Pipe Wrench | E
+Torque Wrench | E
+Needle-nose Pliers | E
+Bolt Cutters | E
+Tin Snips | E
+Coping Saw | E
+Jigsaw | E
+Circular Saw | E
+Plane | Hand Plane | E
+Rasp | E
+Putty Knife | Scraper | E
+Paintbrush | E
+Caulking Gun | Caulk Gun | E
+Nail Gun | E
+Glue Gun | Hot Glue Gun | E
+Soldering Iron | E
+Multimeter | E
+Voltage Tester | E
+Headlamp | Head Torch | E
+Square | Try Square; Carpenter's Square | E
+Chalk Line | E
+Dust Mask | E
+Nuts | E
+Washers | E
+Wall Plugs | Anchors; Rawlplugs | E
+Zip Ties | Cable Ties | E
+Electrical Tape | Insulating Tape | E
+WD-40 | E
+Center Punch | Punch | E
+Drill Bits | E
+Impact Driver | E
+Angle Grinder | E
+Sander | E
+Wire Brush | E
+Super Glue | E
+Wood Glue | E
+Steel Rule | E
+Laser Level | E
+Pipe Cutter | E
+Pincers | E
+Bench Vise | Vise; Vice | E
+Trowel | E
+Pocket Knife | Penknife | E
+Multi-tool | Leatherman | E
+Ruler | E
+Tack Hammer | E
 Stud Finder | L
 Bradawl | Awl | L
 Hacksaw | L
@@ -616,27 +2202,71 @@ Plumb Bob | M
 Kitchen | C
 Bedroom | C
 Bathroom | C
-Living Room | Lounge; Sitting Room | C
+Living Room | Lounge; Sitting Room; Front Room | C
 Dining Room | C
 Garage | C
 Basement | Cellar | U
 Attic | Loft | U
 Office | Study | U
 Laundry Room | Utility Room | U
-Hallway | Hall | U
+Hallway | Hall; Corridor | U
 Den | Family Room | U
 Guest Room | Spare Room | R
 Playroom | R
 Pantry | R
 Closet | Walk-in Closet | R
 Porch | R
-Conservatory | Sunroom | R
+Conservatory | Sunroom; Solarium | R
 Nursery | R
+Master Bedroom | Main Bedroom | R
+En Suite | R
+Toilet | WC; Restroom; Lavatory; Loo; Powder Room; Half Bath | R
+Media Room | Home Theater; Home Cinema; Cinema Room | R
+Balcony | R
 Library | E
 Games Room | Game Room | E
 Home Gym | Gym | E
 Mudroom | E
 Foyer | E
+Breakfast Nook | E
+Boiler Room | E
+Storage Room | Storeroom | E
+Box Room | E
+Dressing Room | E
+Music Room | E
+Studio | Art Studio | E
+Craft Room | E
+Sewing Room | E
+Workshop | E
+Wine Cellar | E
+Panic Room | Safe Room | E
+Sauna | E
+Billiard Room | Pool Room | E
+Ballroom | E
+Drawing Room | E
+Morning Room | E
+Great Room | E
+Rec Room | Recreation Room | E
+Bonus Room | E
+Man Cave | E
+Crawl Space | E
+Veranda | Verandah | E
+Landing | E
+Staircase | Stairwell; Stairs | E
+Entrance Hall | Entryway; Vestibule | E
+Butler's Pantry | E
+Servants' Quarters | E
+Kitchenette | E
+Granny Flat | In-law Suite; Annex | E
+Cloakroom | E
+Trophy Room | E
+Snug | E
+Shower Room | Wet Room | E
+Kids' Room | Children's Room | E
+Linen Closet | E
+Patio | E
+Terrace | E
+Indoor Pool | Swimming Pool | E
 Larder | L
 Parlor | Parlour | L
 Scullery | L
@@ -664,11 +2294,71 @@ Seaweed | R
 Pier | R
 Deck Chair | Beach Chair | R
 Ice Cream | R
+Swimsuit | Swimming Costume; Bathing Suit; Bikini; Swimming Trunks | R
+Boat | Boats | R
+Frisbee | R
+Palm Trees | Palm Tree | R
 Jellyfish | E
 Driftwood | E
 Volleyball Net | E
 Lighthouse | E
 Tide Pool | Rock Pool | E
+Flip-flops | E
+Cooler | Cool Box | E
+Picnic | Picnic Basket | E
+Sun Lounger | E
+Windbreak | E
+Beach Hut | E
+Lifeguard Tower | E
+Sailboat | Yacht | E
+Jet Ski | E
+Kayak | E
+Paddleboard | E
+Bodyboard | Boogie Board | E
+Snorkel | E
+Flippers | E
+Goggles | E
+Inflatable | Lilo; Pool Float; Rubber Ring; Inflatable Ring | E
+Volleyball | E
+Sand Dollar | E
+Pebbles | E
+Cliffs | E
+Coconut | E
+Fish | E
+Dolphin | E
+Seal | E
+Pelican | E
+Sea Turtle | Turtle | E
+Shark | E
+Sea Urchin | E
+Clams | E
+Mussels | E
+Barnacles | E
+Tide | E
+Shore | Shoreline | E
+Sunset | E
+Boardwalk | Promenade | E
+Beach Bar | E
+Fish and Chips | E
+Donkeys | Donkey Rides | E
+Tourists | People; Crowds | E
+Sunbathers | E
+Surfers | E
+Litter | Trash | E
+Footprints | E
+Sun Hat | Hat | E
+Lifebuoy | Life Ring | E
+Sandbar | E
+Coral | E
+Reef | E
+Bonfire | E
+Metal Detector | E
+Hermit Crab | E
+Sea Lion | E
+Lobster | E
+Octopus | E
+Seahorse | E
+Ice Cream Van | E
 Sand Dunes | Dune | L
 Starfish | L
 Kite | L
@@ -680,14 +2370,14 @@ Broom | C
 Vacuum Cleaner | Vacuum; Hoover | C
 Sponge | C
 Bleach | C
-Dish Soap | Washing-up Liquid; Dishwashing Liquid | C
+Dish Soap | Washing-up Liquid; Dishwashing Liquid; Fairy Liquid; Dawn | C
 Duster | Feather Duster | U
 Bucket | U
 Cloth | Rag | U
 Dustpan | Dustpan and Brush | U
 Paper Towels | Kitchen Roll | U
 Laundry Detergent | Detergent; Washing Powder | U
-Glass Cleaner | Windex | U
+Glass Cleaner | Windex; Window Cleaner | U
 Scrub Brush | Scrubbing Brush | R
 Rubber Gloves | R
 Disinfectant Wipes | Wipes; Clorox Wipes | R
@@ -695,11 +2385,57 @@ Toilet Cleaner | R
 Steel Wool | Scourer | R
 Microfiber Cloth | R
 Fabric Softener | R
+Toilet Brush | R
+All-Purpose Cleaner | Multi-Surface Cleaner; Surface Spray | R
+Dishwasher Tablets | Dishwasher Detergent | R
+Disinfectant | Disinfectant Spray | R
 Squeegee | E
 Lint Roller | E
-Furniture Polish | Pledge | E
+Furniture Polish | Pledge; Wood Polish | E
 Steam Cleaner | E
 Baking Soda | Bicarbonate of Soda | E
+Spray Bottle | E
+Oven Cleaner | E
+Descaler | Limescale Remover | E
+Stain Remover | OxiClean; Vanish | E
+Magic Eraser | Melamine Sponge | E
+Bar Keepers Friend | E
+Cif | Jif | E
+Mr. Clean | E
+Mr Muscle | E
+Dettol | E
+Lysol | E
+Domestos | E
+Febreze | Air Freshener | E
+Ajax | E
+Comet | E
+Brillo Pad | Brillo | E
+Washing Machine | E
+Dishwasher | E
+Rinse Aid | E
+Dryer Sheets | E
+Ammonia | E
+Borax | E
+Lemon Juice | Lemon | E
+Rubbing Alcohol | Isopropyl Alcohol | E
+Hydrogen Peroxide | E
+Washing Soda | Soda Crystals | E
+Soap | E
+Handheld Vacuum | Dustbuster; Hand Vacuum | E
+Robot Vacuum | Roomba | E
+Carpet Sweeper | E
+Pressure Washer | Power Washer | E
+Steam Mop | E
+Bin Bags | Trash Bags; Garbage Bags | E
+Drain Cleaner | Drano | E
+Mould Remover | Mold Remover | E
+Silver Polish | E
+Sugar Soap | E
+Pine-Sol | E
+Bottle Brush | E
+Floor Cleaner | E
+Dish Brush | E
+Bathroom Cleaner | E
 Vinegar | L
 Carpet Shampoo | L
 Swiffer | L
@@ -709,13 +2445,13 @@ Chamois | Shammy | M
 Circle | C
 Square | C
 Triangle | C
-Rectangle | C
+Rectangle | Oblong | C
 Star | C
 Heart | C
 Oval | C
 Pentagon | U
 Hexagon | U
-Diamond | U
+Diamond | Lozenge | U
 Octagon | U
 Sphere | U
 Cube | U
@@ -727,13 +2463,59 @@ Cone | R
 Parallelogram | R
 Crescent | R
 Semicircle | R
-Heptagon | E
+Arrow | R
+Hemisphere | R
+Cuboid | Rectangular Prism | R
+Octahedron | R
+Spiral | R
+Pentagram | R
+Polygon | R
+Quadrilateral | R
+Heptagon | Septagon | E
 Decagon | E
 Ellipse | E
-Kite | E
+Kite | Deltoid | E
 Prism | E
 Cross | E
-Nonagon | L
+Torus | Doughnut; Donut | E
+Triangular Prism | E
+Helix | E
+Hexagram | Star of David | E
+Equilateral Triangle | E
+Isosceles Triangle | E
+Scalene Triangle | E
+Right Triangle | Right-angled Triangle | E
+Undecagon | Hendecagon | E
+Dodecagon | E
+Chiliagon | E
+Ovoid | Egg Shape | E
+Teardrop | E
+Annulus | Ring | E
+Chevron | E
+Frustum | E
+Ellipsoid | E
+Polyhedron | E
+Sector | E
+Lune | E
+Reuleaux Triangle | E
+Rhomboid | E
+Möbius Strip | E
+Tesseract | Hypercube | E
+Quadrant | Quarter Circle | E
+Cuboctahedron | E
+Truncated Icosahedron | E
+Square-based Pyramid | Square Pyramid | E
+Lightning Bolt | E
+Infinity | E
+Trefoil | E
+Quatrefoil | E
+Octagram | E
+Pentagonal Prism | E
+Hexagonal Prism | E
+Parallelepiped | E
+Spheroid | E
+Cardioid | E
+Nonagon | Enneagon | L
 Dodecahedron | L
 Tetrahedron | L
 Icosahedron | M
@@ -742,8 +2524,8 @@ Rhombicosidodecahedron | M
 ## life-0024 | easy | Name a style of hat or cap
 Baseball Cap | Cap | C
 Beanie | C
-Cowboy Hat | Stetson | C
-Top Hat | C
+Cowboy Hat | Stetson; Ten-gallon Hat | C
+Top Hat | Stovepipe Hat | C
 Sombrero | C
 Fedora | C
 Beret | U
@@ -756,16 +2538,68 @@ Witch's Hat | Witch Hat | U
 Chef's Hat | Toque | R
 Hard Hat | R
 Panama Hat | Panama | R
-Flat Cap | R
+Flat Cap | Ivy Cap; Cabbie Hat | R
 Trilby | R
 Fez | R
 Snapback | R
+Bobble Hat | Pom-pom Hat; Bobble Beanie | R
+Tricorne | Tricorn; Pirate Hat | R
+Jester Hat | Fool's Cap; Jester's Cap | R
+Wizard Hat | R
+Santa Hat | R
+Fascinator | R
+Turban | R
+Kippah | Yarmulke | R
+Conical Hat | Rice Hat; Asian Conical Hat; Nón lá | R
+Straw Hat | R
 Propeller Hat | E
 Bonnet | E
 Trucker Hat | E
 Newsboy Cap | E
 Deerstalker | E
 Mortarboard | Graduation Cap | E
+Trapper Hat | Aviator Hat; Bomber Hat | E
+Boonie Hat | E
+Pith Helmet | Safari Hat | E
+Akubra | E
+Bicorne | Bicorn | E
+Dunce Cap | E
+Elf Hat | E
+Kepi | E
+Garrison Cap | E
+Peaked Cap | E
+Busby | E
+Bearskin | E
+Shako | E
+Pickelhaube | E
+Campaign Hat | Smokey Bear Hat | E
+Sailor Hat | Sailor Cap | E
+Captain's Hat | Skipper Cap; Captain Hat | E
+Pillbox Hat | E
+Homburg | E
+Kufi | E
+Taqiyah | E
+Zucchetto | Skullcap | E
+Mitre | Miter | E
+Biretta | E
+Tam o' Shanter | Tam | E
+Glengarry | E
+Balmoral | E
+Mob Cap | E
+Nightcap | E
+Shower Cap | E
+Swim Cap | Swimming Cap | E
+Floppy Hat | E
+Sou'wester | Rain Hat | E
+Coonskin Cap | Davy Crockett Hat | E
+Fur Hat | E
+Chullo | E
+Phrygian Cap | E
+Jockey Cap | E
+Baker Boy Hat | Baker Boy | E
+Breton Cap | Fisherman's Cap | E
+Easter Bonnet | E
+Nurse's Cap | Nurse Cap | E
 Pork Pie Hat | Porkpie | L
 Ushanka | L
 Boater | L
@@ -792,11 +2626,70 @@ Musical Statues | R
 I Spy | R
 Telephone | Chinese Whispers | R
 Red Rover | R
+Piñata | R
+Bobbing for Apples | Apple Bobbing | R
+Egg and Spoon Race | R
+Sack Race | R
+Three-legged Race | R
+Limbo | R
+Twister | R
+Spin the Bottle | R
+Truth or Dare | R
+Twenty Questions | 20 Questions | R
+Scavenger Hunt | Treasure Hunt | R
+Blind Man's Bluff | R
+Piggy in the Middle | Monkey in the Middle; Keep Away | R
+Hokey Cokey | Hokey Pokey | R
+Follow the Leader | R
 Rock Paper Scissors | E
 Sardines | E
 Four Square | E
 Jump Rope | Skipping | E
 Kick the Can | E
+Musical Bumps | E
+Wheelbarrow Race | E
+Never Have I Ever | E
+Two Truths and a Lie | E
+Wink Murder | Murder in the Dark | E
+Mafia | Werewolf | E
+Heads Up | E
+Easter Egg Hunt | E
+Jacks | Knucklebones | E
+Marbles | E
+Conkers | E
+Cat's Cradle | E
+Patty-cake | Pat-a-cake; Clapping Games | E
+Ring Around the Rosie | Ring a Ring o' Roses | E
+London Bridge | London Bridge Is Falling Down | E
+Farmer in the Dell | E
+Mother May I? | E
+Sleeping Lions | E
+Stuck in the Mud | E
+Cops and Robbers | E
+Kiss Chase | E
+Kickball | E
+Wall Ball | E
+Handball | E
+Double Dutch | E
+Elastics | Chinese Jump Rope | E
+Beer Pong | E
+Flip Cup | E
+Cornhole | E
+Ring Toss | Hoopla | E
+Lucky Dip | E
+Chubby Bunny | E
+Pass the Orange | E
+Four Corners | E
+Heads Down, Thumbs Up | E
+Silent Ball | E
+Shadow Tag | E
+Freeze Dance | Dance Freeze | E
+Hide the Thimble | E
+Grandmother's Footsteps | E
+Hangman | E
+Tic-Tac-Toe | Noughts and Crosses | E
+Hot and Cold | E
+Sharks and Minnows | E
 British Bulldog | L
 What's the Time, Mr. Wolf? | L
 Pass the Parcel | L
@@ -824,42 +2717,153 @@ Walking | On Foot | R
 Hot Air Balloon | R
 Canoe | R
 Horse | R
+Rocket | Spaceship; Space Shuttle | R
+Bullet Train | High-speed Train; Shinkansen | R
+Coach | R
+Limousine | Limo | R
+Tractor | R
+Ambulance | R
+Fire Engine | Fire Truck | R
+Moped | R
+Unicycle | R
+Roller Skates | Rollerblades; Inline Skates | R
+Sled | Sledge; Toboggan; Sleigh | R
+Horse and Carriage | Carriage; Stagecoach | R
+Camel | R
+Sailboat | Yacht | R
+Submarine | R
 Kayak | E
 Gondola | E
 Cable Car | E
 Rickshaw | Tuk-tuk | E
 Monorail | E
 Segway | E
+Jet | E
+Glider | E
+Seaplane | E
+Light Rail | E
+Maglev | E
+Trolleybus | E
+Minibus | E
+Double-decker Bus | E
+School Bus | E
+Pickup Truck | E
+Police Car | E
+Golf Cart | E
+Go-kart | E
+Quad Bike | ATV | E
+Dirt Bike | E
+Electric Bike | E-bike | E
+Tricycle | E
+Tandem | Tandem Bicycle | E
+Skis | Skiing | E
+Snowboard | E
+Dog Sled | E
+Wagon | E
+Elephant | E
+Donkey | E
+Speedboat | E
+Rowing Boat | Rowboat | E
+Raft | E
+Jet Ski | E
+Cruise Ship | E
+Barge | E
+Narrowboat | E
+Tugboat | E
+Paddle Steamer | E
+Catamaran | E
+Hydrofoil | E
+Water Taxi | E
+Punt | E
+Dinghy | E
+Pedalo | E
+Chairlift | Ski Lift | E
+Elevator | Lift | E
+Escalator | E
+Zip Line | E
+Jetpack | E
+Hoverboard | E
+Wheelchair | E
+Mobility Scooter | E
+Jeepney | E
+Rideshare | Uber | E
+Spacecraft | E
 Hovercraft | L
-Blimp | Airship | L
+Blimp | Airship; Zeppelin | L
 Snowmobile | L
 Funicular | M
 
 ## life-0027 | easy | Name a type of shoe or footwear
-Sneakers | Trainers | C
+Sneakers | Trainers; Tennis Shoes; Running Shoes; Kicks | C
 Boots | C
 Sandals | C
 High Heels | Heels | C
-Flip-flops | Thongs | C
+Flip-flops | Thongs; Jandals | C
 Slippers | C
-Loafers | U
+Loafers | Penny Loafers | U
 Flats | Ballet Flats | U
 Crocs | U
 Stilettos | U
 Wellington Boots | Wellies; Rain Boots; Gumboots | U
 Oxfords | U
 Cowboy Boots | R
-Clogs | R
+Clogs | Wooden Shoes | R
 Moccasins | R
-Pumps | R
+Pumps | Court Shoes | R
 Platform Shoes | Platforms | R
-Brogues | R
+Brogues | Wingtips | R
+Ankle Boots | R
+Combat Boots | R
+Doc Martens | Dr. Martens; DMs | R
+Hiking Boots | Walking Boots | R
+Ski Boots | R
+Ballet Shoes | Ballet Slippers | R
+Slides | Sliders | R
 Espadrilles | E
 Mules | E
 Wedges | E
 Cleats | Football Boots | E
 Ugg Boots | Uggs | E
 Chelsea Boots | E
+Knee-high Boots | E
+Thigh-high Boots | E
+Work Boots | Steel-toe Boots | E
+Snow Boots | E
+Desert Boots | E
+Chukka Boots | E
+Riding Boots | E
+Golf Shoes | E
+High-tops | E
+Slip-ons | E
+Plimsolls | E
+Boat Shoes | Deck Shoes | E
+Derby Shoes | Derbies | E
+Kitten Heels | E
+Slingbacks | E
+Pointe Shoes | E
+Tap Shoes | E
+Bowling Shoes | E
+Climbing Shoes | E
+Cycling Shoes | E
+Ice Skates | E
+Roller Skates | E
+Waders | E
+Galoshes | Overshoes | E
+Huaraches | E
+Gladiator Sandals | E
+Birkenstocks | E
+Jelly Shoes | Jellies | E
+Water Shoes | Aqua Shoes | E
+Zori | E
+Tabi | E
+Mukluks | E
+Winklepickers | E
+Go-go Boots | E
+Snowshoes | E
+Moon Boots | E
+Dress Shoes | E
+Peep-toes | Peep-toe Shoes | E
+Cuban Heels | E
 Brothel Creepers | Creepers | L
 Mary Janes | L
 Monk Strap | L
@@ -884,12 +2888,73 @@ Pluto TV | R
 Sling TV | Sling | R
 Discovery+ | Discovery Plus | R
 YouTube TV | R
+Amazon Music | R
+YouTube Music | R
+SoundCloud | R
+Pandora | R
+Audible | R
+ESPN+ | ESPN Plus | R
+DAZN | R
+BBC iPlayer | iPlayer | R
+Showtime | R
 Deezer | E
 Tidal | E
 BritBox | E
 Mubi | E
 Now TV | Now | E
 Fubo | FuboTV | E
+iHeartRadio | E
+Napster | E
+Qobuz | E
+NBA League Pass | E
+NFL+ | E
+Funimation | E
+HIDIVE | E
+AMC+ | E
+Acorn TV | E
+Philo | E
+Vudu | Fandango at Home | E
+Plex | E
+Kanopy | E
+Hoopla | E
+Crackle | E
+The Roku Channel | Roku | E
+Freevee | IMDb TV | E
+Sky Go | E
+ITVX | ITV Hub | E
+Channel 4 | All 4 | E
+My5 | E
+Stan | E
+Binge | E
+Kayo | E
+JioHotstar | Hotstar; Disney+ Hotstar | E
+JioCinema | E
+Zee5 | E
+SonyLIV | E
+Viki | Rakuten Viki | E
+iQIYI | E
+Tencent Video | E
+Youku | E
+Viu | E
+Rakuten TV | E
+Canal+ | E
+Globoplay | E
+Crave | E
+CBC Gem | E
+MGM+ | Epix | E
+BET+ | E
+Vimeo | E
+Dailymotion | E
+Nebula | E
+CuriosityStream | E
+YouTube Premium | E
+Kick | E
+Hallmark+ | E
+Hayu | E
+Joyn | E
+RTL+ | E
+Videoland | E
+NPO Start | E
 Shudder | L
 Criterion Channel | L
 Starz | L
@@ -917,11 +2982,76 @@ Lucozade | R
 Tango | R
 Sunkist | R
 Crush | R
+Pepsi Max | R
+Coke Zero | Coca-Cola Zero Sugar; Coca-Cola Zero | R
+Diet Pepsi | R
+Ribena | R
+Capri-Sun | R
+Kool-Aid | R
+Snapple | R
+AriZona | Arizona Iced Tea | R
+Powerade | R
+Prime | Prime Hydration | R
 Barq's | E
 Orangina | E
 Fresca | E
 Vimto | E
 San Pellegrino | E
+Cherry Coke | E
+Mirinda | E
+Sierra Mist | E
+Starry | E
+Squirt | E
+Jarritos | E
+Seagram's | E
+Vernors | E
+Fever-Tree | E
+Fentimans | E
+Lilt | E
+Robinsons | E
+Tang | E
+Nestea | E
+Fuze Tea | E
+Vitaminwater | E
+Celsius | E
+Rockstar | E
+Relentless | E
+Bang | E
+Ting | E
+Shasta | E
+Cheerwine | E
+Sun Drop | E
+Surge | E
+Mello Yello | E
+Pibb Xtra | Mr. Pibb | E
+RC Cola | Royal Crown | E
+IBC Root Beer | IBC | E
+Dad's Root Beer | E
+Guaraná Antarctica | Guarana | E
+Thums Up | E
+Limca | E
+Bundaberg | E
+Solo | E
+L&P | Lemon & Paeroa | E
+Pocari Sweat | E
+Calpis | Calpico | E
+Ramune | E
+LaCroix | E
+Bubly | E
+Poppi | E
+Olipop | E
+Jones Soda | E
+Izze | E
+Brisk | E
+Tab | E
+Crystal Pepsi | E
+Afri-Cola | E
+Fritz-Kola | E
+Club-Mate | E
+Almdudler | E
+Sinalco | E
+J2O | E
+Appletiser | E
 Big Red | L
 Faygo | L
 Inca Kola | L
@@ -949,44 +3079,163 @@ Cooler | Cool Box | R
 Camping Chair | R
 Sunscreen | R
 Toilet Paper | R
+Blanket | Blankets | R
+Firewood | Logs | R
+Grill | Barbecue; BBQ | R
+Pots and Pans | Cookware; Pot; Pan | R
+Cutlery | Utensils; Spork | R
+Snacks | R
+Headlamp | Head Torch | R
+Camera | R
+Raincoat | Rain Jacket; Poncho | R
+Warm Clothes | Jacket; Fleece; Jumper; Sweater | R
+Hiking Boots | Boots | R
 Sleeping Mat | Sleeping Pad; Air Mattress | E
 Tent Pegs | Stakes | E
 Hatchet | Axe | E
 Tarp | Tarpaulin | E
 Mallet | E
 Hammock | E
+Camp Bed | Cot | E
+Kindling | E
+Mess Kit | E
+Kettle | E
+Cups | Mugs; Mug | E
+Can Opener | Tin Opener | E
+Coffee | E
+Hot Dogs | E
+S'mores | E
+Canned Food | Tins | E
+Trail Mix | E
+Camping Table | E
+Batteries | E
+Power Bank | E
+Radio | E
+Binoculars | E
+GPS | E
+Whistle | E
+Multi-tool | E
+Folding Saw | Saw | E
+Shovel | Trowel; Spade | E
+Duct Tape | E
+Bungee Cords | E
+Trash Bags | Bin Bags | E
+Wet Wipes | Baby Wipes | E
+Hand Sanitizer | E
+Soap | E
+Toothbrush | E
+Toothpaste | E
+Towel | E
+Sunglasses | E
+Hat | E
+Socks | E
+Fishing Rod | Fishing Pole | E
+Guitar | E
+Playing Cards | Cards | E
+Book | E
+Frisbee | E
+Jerry Can | Water Jug | E
+Hydration Pack | CamelBak | E
+Thermos | Flask | E
+Bear Canister | E
+Citronella Candle | E
+Mosquito Net | E
+Earplugs | E
+Groundsheet | Footprint | E
+Glow Sticks | E
+Skewers | Roasting Sticks | E
+Ice Packs | Ice | E
+Gas Canister | Propane; Fuel | E
+Air Pump | E
+Portable Toilet | Camping Toilet | E
+Solar Shower | E
+Walkie-talkies | E
+Emergency Blanket | Space Blanket | E
+Dry Bag | E
+Trekking Poles | Hiking Poles; Walking Poles | E
+Carabiner | E
+Tent Repair Kit | E
 Rope | L
 Water Purifier | Water Filter | L
 Fire Starter | Firelighters | L
 Bear Spray | M
 
 ## life-0031 | easy | Name a type of weather
-Rain | C
-Sun | Sunny | C
-Snow | C
+Rain | Rainy | C
+Sun | Sunny; Sunshine | C
+Snow | Snowy | C
 Wind | Windy | C
 Cloudy | Clouds | C
-Storm | C
+Storm | Stormy | C
 Fog | Foggy | C
-Hail | U
+Hail | Hailstorm | U
 Thunderstorm | Thunder | U
 Lightning | U
 Sleet | U
 Drizzle | U
 Hurricane | U
-Tornado | U
+Tornado | Twister | U
 Blizzard | R
 Mist | R
 Frost | R
 Heatwave | R
 Drought | R
-Humid | Humidity | R
+Humid | Humidity; Muggy | R
+Rainbow | R
+Clear | Clear Skies | R
+Hot | R
+Cold | R
+Freezing | R
+Ice | Icy | R
+Sandstorm | Dust Storm | R
+Cyclone | R
+Breeze | Breezy | R
+Flood | Flooding | R
 Typhoon | E
 Monsoon | E
 Overcast | E
 Showers | E
 Gale | E
 Black Ice | E
+Partly Cloudy | E
+Warm | E
+Snowstorm | E
+Ice Storm | E
+Dust Devil | E
+Whirlwind | E
+Waterspout | E
+Tropical Storm | E
+Squall | E
+Downpour | E
+Torrential Rain | E
+Flash Flood | E
+Smog | E
+Haze | Hazy | E
+Dew | E
+Hoarfrost | Rime | E
+Flurries | Snow Flurries | E
+Whiteout | E
+Cold Snap | E
+Dry | E
+Wet | E
+Thundersnow | E
+Microburst | E
+El Niño | E
+La Niña | E
+Polar Vortex | E
+Indian Summer | E
+Chinook | Foehn | E
+Sirocco | E
+Mistral | E
+Harmattan | E
+Diamond Dust | E
+Sun Shower | E
+Heat Lightning | E
+Ball Lightning | E
+Virga | E
+Supercell | E
+Wind Chill | E
+Mild | E
 Haboob | L
 Freezing Rain | L
 Derecho | L
@@ -995,7 +3244,7 @@ Graupel | M
 ## life-0032 | medium | Name a type of dance
 Ballet | C
 Salsa | C
-Tango | C
+Tango | Argentine Tango | C
 Waltz | C
 Hip Hop | C
 Breakdancing | Breaking | C
@@ -1015,12 +3264,81 @@ Square Dance | R
 Irish Dance | Riverdance; Irish Step Dance | R
 Contemporary | R
 Hula | R
+Ballroom | Ballroom Dancing | R
+Jazz | Jazz Dance | R
+Modern Dance | Modern | R
+Twerking | Twerk | R
+Macarena | R
+Conga | R
+Can-can | R
+Mambo | R
+Zumba | R
+The Twist | R
 Charleston | E
 Lindy Hop | E
 Merengue | E
 Bachata | E
 Paso Doble | E
 Quickstep | E
+Lyrical | E
+Street Dance | E
+Popping | E
+Locking | E
+Voguing | Vogue | E
+Shuffle | Melbourne Shuffle | E
+Limbo | E
+Bolero | E
+Fandango | E
+Viennese Waltz | E
+Cumbia | E
+Kizomba | E
+Zouk | E
+Lambada | E
+Forró | E
+Capoeira | E
+Dancehall | E
+Haka | E
+Bharatanatyam | E
+Odissi | E
+Kuchipudi | E
+Garba | Dandiya | E
+Bollywood | Bollywood Dance | E
+Butoh | E
+Lion Dance | E
+Dragon Dance | E
+Fan Dance | E
+Morris Dance | Morris Dancing | E
+Maypole Dance | E
+Ceilidh | E
+Highland Dance | Highland Fling | E
+Clogging | E
+Stepping | Step | E
+Contra Dance | E
+Barn Dance | E
+Two-step | Texas Two-step | E
+Polonaise | E
+Minuet | E
+Gavotte | E
+Quadrille | E
+Cotillion | E
+Reel | E
+Jig | E
+Hornpipe | E
+Tarantella | E
+Hora | E
+Sirtaki | Zorba | E
+Hopak | Cossack Dance | E
+Boogie-woogie | E
+Jitterbug | E
+The Hustle | E
+Electric Slide | E
+Cha Cha Slide | E
+House Dance | E
+Waacking | E
+Pole Dance | Pole Dancing | E
+Dabke | E
+Jota | E
+Tinikling | E
 Bhangra | L
 Kathak | L
 Krump | L
@@ -1029,7 +3347,7 @@ Mazurka | M
 ## life-0033 | easy | Name something people carry in a handbag or purse
 Wallet | C
 Phone | Mobile Phone; Cell Phone | C
-Keys | C
+Keys | Car Keys; House Keys | C
 Lipstick | C
 Money | Cash | C
 Makeup | C
@@ -1049,11 +3367,55 @@ Water Bottle | R
 Snacks | R
 Phone Charger | Charger | R
 Perfume | R
+ID Card | ID; Driver's License; Driving Licence | R
+Credit Card | Bank Card; Debit Card; Cards | R
+Glasses | Spectacles; Reading Glasses | R
+Book | R
 Headphones | Earbuds | E
 Painkillers | Aspirin; Ibuprofen | E
 Umbrella | E
 Hand Cream | E
 Notebook | E
+Glasses Case | E
+Mascara | E
+Powder Compact | Compact | E
+Makeup Bag | E
+Lip Gloss | E
+Deodorant | E
+Wet Wipes | Baby Wipes | E
+Comb | E
+Bobby Pins | Hair Grips; Hair Clips | E
+Tweezers | E
+Nail Clippers | E
+Sunscreen | E
+Medication | Pills; Medicine | E
+Inhaler | E
+EpiPen | E
+Condoms | E
+E-reader | Kindle | E
+Magazine | E
+Diary | Planner | E
+Pencil | E
+Business Cards | E
+Loyalty Cards | E
+Coupons | E
+Lighter | E
+Cigarettes | E
+Vape | E-cigarette | E
+Candy | Sweets | E
+Chocolate | E
+Scarf | E
+Gloves | E
+Shopping Bag | Tote Bag; Reusable Bag | E
+Face Mask | E
+Power Bank | Portable Charger | E
+Passport | E
+Tickets | E
+Bus Pass | Travel Card; Oyster Card | E
+Coin Purse | E
+Card Holder | E
+Pepper Spray | E
+Personal Alarm | Rape Alarm | E
 Plasters | Band-Aids | L
 Nail File | L
 Safety Pin | L
@@ -1066,7 +3428,7 @@ Vacuuming | Hoovering | C
 Dusting | C
 Mopping | C
 Cooking | C
-Taking Out the Trash | Taking Out the Bins; Trash | C
+Taking Out the Trash | Taking Out the Bins; Trash; Emptying the Bins; Taking Out the Garbage | C
 Ironing | U
 Making the Bed | U
 Mowing the Lawn | Mowing | U
@@ -1081,11 +3443,41 @@ Gardening | Weeding | R
 Raking Leaves | R
 Unloading the Dishwasher | Emptying the Dishwasher | R
 Changing the Sheets | Changing the Bed | R
+Wiping the Counters | Wiping Surfaces; Wiping Down Surfaces | R
+Tidying Up | Tidying; Decluttering | R
+Cleaning Your Room | Tidying Your Room | R
+Setting the Table | Laying the Table | R
+Clearing the Table | R
+Loading the Dishwasher | R
 Cleaning the Fridge | E
 Washing the Car | E
 Shoveling Snow | Shovelling Snow | E
 Scrubbing the Toilet | E
 Feeding the Pets | E
+Cleaning the Kitchen | E
+Cleaning the Oven | E
+Cleaning the Microwave | E
+Recycling | Sorting the Recycling | E
+Drying the Dishes | Drying Up | E
+Hanging Out the Washing | Hanging Laundry | E
+Mending Clothes | Sewing | E
+Polishing Shoes | Cleaning Shoes | E
+Cleaning the Litter Box | Litter Tray | E
+Cleaning the Fish Tank | E
+Trimming the Hedges | Hedge Trimming | E
+Cleaning the Pool | E
+Changing Light Bulbs | E
+Paying the Bills | Paying Bills | E
+Meal Prep | Meal Planning | E
+Packing Lunches | E
+Cleaning the Mirrors | E
+Cleaning the Shower | Scrubbing the Tub | E
+Cleaning Out the Garage | E
+Cleaning the Baseboards | Skirting Boards | E
+Chopping Wood | E
+Putting Away the Groceries | E
+Washing the Dog | Bathing the Dog; Grooming the Pet | E
+Putting Away Laundry | E
 Cleaning the Gutters | L
 Defrosting the Freezer | L
 Polishing Silver | L
@@ -1096,7 +3488,7 @@ Ring | C
 Necklace | C
 Earrings | C
 Bracelet | C
-Watch | C
+Watch | Wristwatch | C
 Chain | U
 Anklet | U
 Pendant | U
@@ -1111,12 +3503,51 @@ Choker | R
 Nose Ring | Nose Stud | R
 Charm Bracelet | R
 Crown | R
+Stud Earrings | Studs | R
+Hoop Earrings | Hoops | R
+Promise Ring | R
+Friendship Bracelet | R
+Cross | Crucifix | R
+Medallion | R
+Pocket Watch | R
 Belly Button Ring | Belly Ring; Navel Ring | E
 Toe Ring | E
 Signet Ring | E
 Tie Clip | Tie Pin | E
 Hair Clip | Barrette | E
-Pearl Necklace | E
+Pearl Necklace | Pearls; String of Pearls | E
+Ear Cuff | E
+Septum Ring | E
+Lip Ring | E
+Tongue Ring | E
+Eyebrow Ring | E
+Eternity Ring | E
+Class Ring | E
+Mood Ring | E
+Cocktail Ring | E
+Claddagh Ring | E
+Tennis Bracelet | E
+Cuff | Cuff Bracelet | E
+Rosary | Rosary Beads | E
+Dog Tags | E
+Amulet | E
+Charm | E
+Body Chain | E
+Waist Chain | Belly Chain | E
+Hairpin | Hair Stick | E
+Diadem | E
+Lapel Pin | Pin | E
+Grillz | Grill | E
+Gauges | Plugs; Ear Tunnels | E
+Maang Tikka | E
+Mangalsutra | E
+Jhumka | E
+Thumb Ring | E
+Pinky Ring | E
+Bib Necklace | E
+Lariat | E
+Puka Shell Necklace | E
+Bolo Tie | E
 Cameo | L
 Armlet | Arm Band | L
 Circlet | L
@@ -1130,7 +3561,7 @@ Bookstore | Bookshop | C
 Butcher | C
 Clothing Store | Clothes Shop | C
 Florist | Flower Shop | U
-Hardware Store | U
+Hardware Store | DIY Store; Home Improvement Store | U
 Shoe Shop | Shoe Store | U
 Toy Store | Toy Shop | U
 Pet Shop | Pet Store | U
@@ -1141,14 +3572,66 @@ Coffee Shop | Cafe | R
 Department Store | R
 Barbershop | Barber | R
 Hair Salon | Hairdresser | R
-Thrift Store | Charity Shop | R
+Thrift Store | Charity Shop; Second-hand Shop; Consignment Store | R
 Furniture Store | R
+Garden Centre | Garden Center; Nursery | R
+Video Game Store | Game Shop; Game Store | R
+Record Store | Record Shop; Music Store | R
+Sporting Goods Store | Sports Shop; Sports Store | R
+Optician | Opticians; Eyewear Store | R
+Laundromat | Launderette | R
+Dry Cleaner | Dry Cleaners | R
+Gift Shop | R
+Antique Shop | Antiques Shop; Antique Store | R
+Dollar Store | Pound Shop; Discount Store | R
+Candy Store | Sweet Shop; Confectioner | R
+Ice Cream Shop | Ice Cream Parlour; Ice Cream Parlor | R
+Gas Station | Petrol Station | R
+Boutique | R
 Newsagent | E
 Liquor Store | Off-Licence | E
 Fishmonger | E
 Stationery Store | Stationer | E
 Greengrocer | E
 Pawn Shop | E
+Bike Shop | Bicycle Shop | E
+Phone Shop | Mobile Phone Shop; Phone Store | E
+Computer Store | E
+Musical Instrument Store | Guitar Shop | E
+Nail Salon | E
+Beauty Salon | E
+Tattoo Parlour | Tattoo Shop; Tattoo Parlor | E
+Tailor | E
+Locksmith | E
+Post Office | E
+Souvenir Shop | E
+Card Shop | Greeting Card Shop | E
+Party Store | Party Shop | E
+Craft Store | Craft Shop | E
+Fabric Store | E
+Art Supply Store | Art Shop | E
+Vintage Store | Vintage Shop | E
+Outlet Store | Outlet | E
+Hypermarket | E
+Chocolate Shop | Chocolatier | E
+Patisserie | Cake Shop | E
+Donut Shop | E
+Tea Shop | E
+Cheese Shop | Cheesemonger | E
+Wine Shop | E
+Health Food Store | E
+Bridal Shop | E
+Lingerie Store | E
+Cosmetics Store | Beauty Store | E
+Homeware Store | E
+Car Dealership | Car Showroom | E
+Auto Parts Store | E
+Vape Shop | E
+Comic Book Store | Comic Shop | E
+Hat Shop | Milliner | E
+Duty-free Shop | E
+Gun Shop | E
+Hobby Shop | E
 Haberdashery | L
 Delicatessen | Deli | L
 Tobacconist | L
@@ -1178,12 +3661,85 @@ Mr. Potato Head | R
 Hula Hoop | R
 Water Gun | Squirt Gun; Water Pistol | R
 Fidget Spinner | R
+Dollhouse | Doll's House | R
+Toy Car | Matchbox | R
+Train Set | Toy Train | R
+Remote Control Car | RC Car | R
+Building Blocks | Wooden Blocks; Blocks | R
+Transformers | R
+Pokémon Cards | R
+My Little Pony | R
+Stuffed Animal | Plush Toy; Soft Toy; Cuddly Toy; Plushie | R
 Rocking Horse | E
 Marbles | E
 Jack-in-the-box | E
 Beanie Babies | E
 Polly Pocket | E
 Magic 8 Ball | E
+Rattle | E
+Shape Sorter | E
+Tricycle | E
+Scooter | E
+Pogo Stick | E
+Jump Rope | Skipping Rope | E
+Bouncy Ball | Super Ball | E
+Frisbee | E
+Bubbles | Bubble Wand | E
+Toy Soldiers | Army Men | E
+G.I. Joe | E
+Beyblade | E
+Bakugan | E
+Hatchimals | E
+L.O.L. Surprise! | E
+Shopkins | E
+Care Bears | E
+Cabbage Patch Kids | E
+Bratz | E
+American Girl Doll | E
+Sylvanian Families | Calico Critters | E
+Littlest Pet Shop | E
+Squishmallows | E
+Funko Pop | E
+Pop It | Fidget Popper | E
+Stretch Armstrong | E
+Silly Putty | E
+Slime | E
+Kinetic Sand | E
+Magna-Tiles | E
+K'Nex | E
+Meccano | Erector Set | E
+Duplo | E
+Mega Bloks | E
+Tinkertoys | E
+Simon | E
+Bop It | E
+Easy-Bake Oven | E
+See 'n Say | E
+Speak & Spell | E
+Tickle Me Elmo | E
+Hungry Hungry Hippos | E
+KerPlunk | E
+Jenga | E
+Twister | E
+Puppet | Hand Puppet | E
+Marionette | E
+Jacks | E
+Paddle Ball | E
+Kendama | E
+Diabolo | E
+Xylophone | E
+Walkie-talkies | E
+Chemistry Set | E
+Thomas the Tank Engine | E
+Scalextric | E
+Tonka Truck | Tonka | E
+Space Hopper | E
+Roller Skates | E
+Kaleidoscope | E
+Tech Deck | E
+Labubu | E
+Monster High | E
+Bicycle | Bike | E
 View-Master | L
 Lite-Brite | L
 Lincoln Logs | L
@@ -1193,8 +3749,8 @@ Spirograph | M
 Plasters | Band-Aids; Adhesive Bandages | C
 Bandage | Bandages | C
 Antiseptic Wipes | Alcohol Wipes | C
-Scissors | C
-Gauze | C
+Scissors | Trauma Shears | C
+Gauze | Gauze Pads; Gauze Swabs | C
 Tweezers | C
 Medical Tape | Surgical Tape | U
 Painkillers | Aspirin; Paracetamol; Ibuprofen | U
@@ -1209,11 +3765,38 @@ Eye Wash | R
 Burn Gel | R
 Hydrocortisone Cream | R
 Antihistamine | R
+Sterile Dressing | Wound Dressing; Dressing | R
+Antibiotic Ointment | Neosporin; Polysporin | R
 Eye Pad | E
 Splint | E
 CPR Mask | Face Shield | E
 Space Blanket | Foil Blanket; Emergency Blanket | E
 Elastic Bandage | Crepe Bandage | E
+Blister Plasters | Compeed | E
+Moleskin | E
+Cotton Buds | Q-tips; Cotton Swabs | E
+Saline | Saline Solution | E
+Iodine | Betadine; Povidone-iodine | E
+Hydrogen Peroxide | E
+Rubbing Alcohol | Isopropyl Alcohol | E
+Calamine Lotion | E
+Aloe Vera | Aloe Vera Gel | E
+Sting Relief | Bite Cream; Insect Bite Cream | E
+Oral Rehydration Salts | Rehydration Salts; Dioralyte | E
+Glucose Tablets | E
+Petroleum Jelly | Vaseline | E
+Hand Sanitizer | E
+Face Mask | E
+Pen Torch | Penlight; Flashlight; Torch | E
+Whistle | E
+Bandage Clips | E
+Tubular Bandage | E
+Tick Remover | E
+Tongue Depressor | E
+Syringe | E
+Hemostatic Gauze | QuikClot | E
+Antiseptic Spray | E
+Burn Dressing | E
 Tourniquet | L
 EpiPen | Epinephrine Auto-injector | L
 Steri-Strips | Butterfly Stitches | L
@@ -1238,11 +3821,90 @@ Motorcycle | R
 Car Jack | Jack | R
 Wheelbarrow | R
 Extension Cord | Extension Lead | R
+Drill | Power Drill | R
+Gas Can | Petrol Can; Jerry Can | R
+Strimmer | Weed Whacker; String Trimmer; Weed Eater | R
+Chainsaw | R
+Golf Clubs | R
+Camping Gear | Tent | R
+Christmas Decorations | Holiday Decorations | R
+Junk | Clutter | R
+Fridge | Second Fridge; Garage Fridge | R
+Washing Machine | Washer | R
+Tumble Dryer | Dryer | R
+Trash Cans | Bins; Wheelie Bins; Recycling Bins | R
+Barbecue | Grill; BBQ | R
 Garage Door Opener | E
 Pressure Washer | Power Washer | E
 Leaf Blower | E
 Oil Can | Motor Oil | E
 Jumper Cables | Jump Leads | E
+Car Battery | E
+Antifreeze | E
+Screenwash | Windshield Washer Fluid | E
+Hedge Trimmer | E
+Snow Blower | E
+Snow Shovel | E
+Hoe | E
+Pitchfork | E
+Garden Shears | Secateurs; Pruners | E
+Watering Can | E
+Plant Pots | Flower Pots | E
+Fertilizer | E
+Compost | E
+Paintbrushes | E
+Scooter | E
+Skateboard | E
+Helmets | Bike Helmet | E
+Sports Equipment | E
+Basketball | E
+Fishing Rods | Fishing Gear | E
+Kayak | E
+Surfboard | E
+Skis | E
+Sled | Sledge | E
+Storage Bins | Plastic Tubs | E
+Old Furniture | E
+Water Heater | Boiler | E
+Furnace | E
+Fuse Box | Breaker Box | E
+Garage Door | E
+Spiders | Cobwebs | E
+Mice | E
+Broom | E
+Flashlight | Torch | E
+Batteries | E
+Duct Tape | E
+WD-40 | E
+Bungee Cords | E
+Rope | E
+Tarp | E
+Rock Salt | Grit | E
+Firewood | E
+Propane Tank | Gas Bottle | E
+Patio Furniture | Garden Furniture | E
+Lawn Chairs | Folding Chairs | E
+Cooler | Cool Box | E
+Dartboard | E
+Ping Pong Table | Table Tennis Table | E
+Pool Table | E
+Weights | Home Gym; Treadmill | E
+Punching Bag | Punch Bag | E
+Mechanic's Creeper | Creeper | E
+Tool Chest | E
+Welder | Welding Machine | E
+Bench Grinder | Grinder | E
+Table Saw | E
+Ride-on Mower | Lawn Tractor | E
+Trailer | E
+Boat | E
+Mouse Traps | E
+Paint Thinner | E
+Work Light | E
+Sawhorse | E
+Stepladder | E
+Roof Rack | E
+Spare Tire | E
 Air Compressor | L
 Pegboard | L
 Vise | Vice | L
@@ -1272,12 +3934,111 @@ Gearbox | Transmission | R
 Horn | R
 Airbag | R
 Glovebox | Glove Compartment | R
+Gear Stick | Gear Shift; Shifter; Gear Lever | R
+Handbrake | Parking Brake; Emergency Brake | R
+Speedometer | R
+Indicators | Turn Signals; Blinkers | R
+Tail Lights | Brake Lights; Rear Lights | R
+License Plate | Number Plate; Registration Plate | R
+Fender | Wing; Mudguard | R
+Sunroof | Moonroof | R
+Spoiler | R
+Windows | Window | R
+Fuel Tank | Gas Tank; Petrol Tank | R
+Piston | Pistons | R
+Suspension | R
+Shock Absorbers | Shocks; Dampers | R
+Brake Pads | R
+Rims | Alloys; Alloy Wheels | R
+Spare Tire | Spare Wheel; Spare Tyre | R
+Radio | Stereo; Car Stereo | R
+Air Conditioning | AC; Air Con | R
+Chassis | R
 Spark Plug | E
 Clutch | E
 Alternator | E
 Muffler | Silencer | E
 Axle | E
 Accelerator | Gas Pedal | E
+Brake Pedal | E
+Odometer | E
+Tachometer | Rev Counter | E
+Fuel Gauge | E
+Fog Lights | E
+Hazard Lights | E
+Grille | Grill | E
+Mud Flaps | E
+Roof | E
+Roof Rack | E
+Door Handle | E
+Car Key | Key; Keys | E
+Ignition | E
+Starter Motor | Starter | E
+Fuel Pump | E
+Fuel Injector | E
+Fuel Cap | Gas Cap | E
+Air Filter | E
+Oil Filter | E
+Oil Pan | Sump | E
+Dipstick | E
+Timing Belt | Cambelt | E
+Fan Belt | Serpentine Belt | E
+Water Pump | E
+Thermostat | E
+Cylinder | E
+Valves | E
+Camshaft | E
+Cylinder Head | E
+Head Gasket | E
+Engine Block | E
+Turbocharger | Turbo | E
+Supercharger | E
+Intercooler | E
+Intake Manifold | E
+Exhaust Manifold | E
+Distributor | E
+Ignition Coil | E
+Glow Plug | E
+Flywheel | E
+Driveshaft | Propeller Shaft | E
+CV Joint | E
+Struts | E
+Springs | Coil Springs | E
+Anti-roll Bar | Sway Bar | E
+Ball Joint | E
+Tie Rod | E
+Steering Rack | E
+Brake Discs | Rotors | E
+Brake Calipers | Calipers | E
+Brake Drums | E
+Master Cylinder | E
+ABS | Anti-lock Brakes | E
+Hubcap | Wheel Trim | E
+Lug Nuts | Wheel Nuts | E
+Wheel Bearing | E
+Fuse Box | Fuses | E
+ECU | Engine Control Unit | E
+Oxygen Sensor | Lambda Sensor | E
+Headrest | E
+Armrest | E
+Cup Holder | E
+Sun Visor | E
+Floor Mats | E
+Center Console | Centre Console | E
+Speakers | E
+Heater | E
+Air Vents | Vents | E
+Cigarette Lighter | E
+GPS | Sat Nav; Navigation System | E
+Tailgate | E
+Frame | E
+Bodywork | Body | E
+Antenna | Aerial | E
+Tow Bar | Tow Hitch | E
+Running Boards | E
+Radiator Fan | E
+Throttle Body | E
+Clutch Pedal | E
 Catalytic Converter | L
 Crankshaft | L
 Carburetor | Carburettor | L
