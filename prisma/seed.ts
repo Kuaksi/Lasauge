@@ -40,14 +40,16 @@ async function main() {
           update: { category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
         });
         await tx.question.update({ where: { id: q.id }, data: { active: true } });
-        const existing = await tx.answer.findMany({ where: { questionId: q.id }, select: { id: true, canonical: true, aliases: true } });
+        const existing = await tx.answer.findMany({ where: { questionId: q.id }, select: { id: true, canonical: true, aliases: true, tier: true } });
         const byCanonical = new Map(existing.map((a) => [a.canonical, a]));
         const missing = q.answers.filter((a) => !byCanonical.has(a.canonical));
         if (missing.length)
           await tx.answer.createMany({ data: missing.map((a) => ({ questionId: q.id, canonical: a.canonical, aliases: a.aliases, seedPopularity: a.seedPopularity, tier: a.tier ?? null })) });
         for (const a of q.answers) {
           const cur = byCanonical.get(a.canonical);
-          if (cur) await tx.answer.update({ where: { id: cur.id }, data: { aliases: a.aliases, tier: a.tier ?? null, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) } });
+          // only touch rows that actually changed (keeps re-seeding on every deploy fast)
+          if (cur && (resetPriors || cur.aliases.join("|") !== a.aliases.join("|") || (cur.tier ?? null) !== (a.tier ?? null)))
+            await tx.answer.update({ where: { id: cur.id }, data: { aliases: a.aliases, tier: a.tier ?? null, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) } });
         }
         aCount += q.answers.length;
       });
