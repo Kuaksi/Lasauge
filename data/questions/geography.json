@@ -4490,7 +4490,7 @@
     "id": "geo-0026",
     "category": "geography",
     "difficulty": "easy",
-    "prompt": "Name a lake",
+    "prompt": "Name a famous lake",
     "answers": [
       {
         "canonical": "Lake Superior",

@@ -848,7 +848,7 @@ Robert Gould Shaw | L
 John S. Mosby | Mosby | M
 Mary Chesnut | M
 
-## hist-0032 | medium | Name a pope
+## hist-0032 | medium | Name a pope of the Catholic Church
 notes: Popes through 2025
 Pope Francis | Francis | C
 John Paul II | Pope John Paul II | C
@@ -882,7 +882,7 @@ US Constitution | Constitution; United States Constitution | C
 Bill of Rights | C
 Emancipation Proclamation | C
 Gettysburg Address | U
-Communist Manifesto | The Communist Manifesto | U
+Communist Manifesto | U
 Treaty of Versailles | U
 Dead Sea Scrolls | U
 Universal Declaration of Human Rights | UDHR | U
@@ -1082,6 +1082,6 @@ Mohenjo-daro | E
 Herculaneum | E
 Uruk | L
 Palmyra | L
-Babylon's rival Assur | Assur; Ashur | L
+Assur | Ashur | L
 Harappa | M
 Çatalhöyük | M

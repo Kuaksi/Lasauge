@@ -5884,7 +5884,7 @@
     "id": "hist-0032",
     "category": "history",
     "difficulty": "medium",
-    "prompt": "Name a pope",
+    "prompt": "Name a pope of the Catholic Church",
     "answers": [
       {
         "canonical": "Pope Francis",
@@ -6105,9 +6105,7 @@
       },
       {
         "canonical": "Communist Manifesto",
-        "aliases": [
-          "The Communist Manifesto"
-        ],
+        "aliases": [],
         "seedPopularity": 0.0461,
         "tier": "uncommon"
       },
@@ -7409,9 +7407,8 @@
         "tier": "legendary"
       },
       {
-        "canonical": "Babylon's rival Assur",
+        "canonical": "Assur",
         "aliases": [
-          "Assur",
           "Ashur"
         ],
         "seedPopularity": 0.005,

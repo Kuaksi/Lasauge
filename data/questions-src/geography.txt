@@ -722,7 +722,7 @@ Karpathos | L
 Folegandros | M
 Samothrace | Samothraki | M
 
-## geo-0026 | easy | Name a lake
+## geo-0026 | easy | Name a famous lake
 Lake Superior | Superior | C
 Lake Michigan | C
 Lake Victoria | C
