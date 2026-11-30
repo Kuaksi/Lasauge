@@ -3774,7 +3774,7 @@ Lake Huron | Huron | U
 Lake Ontario | Ontario | U
 Lake Baikal | Baikal | U
 Lake Titicaca | Titicaca | U
-Lake Geneva | Lac Léman | U
+Lake Geneva | Lac Léman; Lake Léman | U
 Lake Como | Como | U
 Great Salt Lake | R
 Caspian Sea | R
@@ -4102,7 +4102,7 @@ Lake Qarun | E
 Mount Vesuvius | Vesuvius | C
 Mount Etna | Etna | C
 Mount St. Helens | St Helens | C
-Mount Fuji | Fuji | C
+Mount Fuji | Fuji; Fujisan | C
 Kilauea | C
 Krakatoa | Krakatau | U
 Mauna Loa | U
@@ -4567,7 +4567,7 @@ Kosovo | M
 ## geo-0031 | hard | Name a famous waterfall
 Niagara Falls | Niagara | C
 Victoria Falls | Mosi-oa-Tunya | C
-Angel Falls | Kerepakupai Merú | C
+Angel Falls | Kerepakupai Merú; Salto Ángel | C
 Iguazu Falls | Iguazu; Iguaçu; Iguassu Falls | C
 Yosemite Falls | C
 Horseshoe Falls | U
@@ -6119,12 +6119,12 @@ Cuetzalan | E
 Zacatlán | E
 
 ## geo-0038 | easy | Name a mountain peak
-Mount Everest | Everest | C
-K2 | C
+Mount Everest | Everest; Chomolungma; Sagarmatha; Qomolangma | C
+K2 | Chhogori; Mount Godwin-Austen | C
 Kilimanjaro | Mount Kilimanjaro | C
 Mont Blanc | C
 Matterhorn | C
-Mount Fuji | Fuji | C
+Mount Fuji | Fuji; Fujisan | C
 Denali | Mount McKinley | U
 Aconcagua | U
 Mount Olympus | Olympus | U
@@ -6269,6 +6269,365 @@ Vinson Massif | Mount Vinson; Vinson | L
 Nanga Parbat | L
 Puncak Jaya | Carstensz Pyramid | M
 Chimborazo | M
+Gasherbrum III | E
+Gasherbrum IV | E
+Masherbrum | E
+Shivling | E
+Kamet | E
+Trisul | E
+Jomolhari | Chomolhari | E
+Gangkhar Puensum | E
+Namcha Barwa | E
+Gongga Shan | Minya Konka | E
+Muztagh Ata | E
+Kongur Tagh | E
+Annapurna South | E
+Himalchuli | E
+Langtang Lirung | E
+Gauri Shankar | E
+Island Peak | Imja Tse | E
+Mera Peak | E
+Thamserku | E
+Kangtega | E
+Cholatse | E
+Lobuche | E
+Baruntse | E
+Saltoro Kangri | E
+Saser Kangri | E
+Nun | E
+Stok Kangri | E
+Spantik | E
+Ultar Sar | E
+Batura Sar | E
+Diran | E
+Laila Peak | E
+Great Trango Tower | Trango Towers | E
+Muztagh Tower | E
+Chogolisa | E
+Noshaq | E
+Korzhenevskaya Peak | E
+Little Ararat | E
+Mount Aragats | Aragats | E
+Dykh-Tau | E
+Koshtan-Tau | E
+Ushba | E
+Jebel Shams | Jabal Shams | E
+Mount Catherine | Jabal Katrina | E
+Qurnat as Sawda' | E
+Mount Carmel | E
+Mount Tabor | E
+Mount Nebo | E
+Jabal Sawda | E
+Jabal an-Nabi Shu'ayb | E
+Alam-Kuh | E
+Mount Sabalan | E
+Zard-Kuh | E
+Mount Dena | E
+Mount Erciyes | Erciyes | E
+Uludağ | E
+Grandes Jorasses | E
+Aiguille du Midi | E
+Aiguille Verte | E
+Mont Blanc du Tacul | E
+Barre des Écrins | E
+La Meije | E
+Mont Pelvoux | E
+Grand Combin | E
+Dent Blanche | E
+Lyskamm | Liskamm | E
+Täschhorn | E
+Alphubel | E
+Allalinhorn | E
+Rimpfischhorn | E
+Strahlhorn | E
+Breithorn | E
+Bietschhorn | E
+Finsteraarhorn | E
+Aletschhorn | E
+Schreckhorn | E
+Wetterhorn | E
+Titlis | E
+Pilatus | Mount Pilatus | E
+Rigi | E
+Säntis | E
+Tödi | E
+Piz Palü | E
+Piz Badile | E
+Piz Buin | E
+Ortler | E
+Adamello | E
+Gran Sasso | Corno Grande | E
+Monte Viso | Monviso | E
+Tre Cime di Lavaredo | Drei Zinnen | E
+Sassolungo | Langkofel | E
+Wildspitze | E
+Grossvenediger | Großvenediger | E
+Dachstein | Hoher Dachstein | E
+Watzmann | E
+Sněžka | Śnieżka; Schneekoppe | E
+Feldberg | E
+Brocken | E
+Fichtelberg | E
+Großer Arber | Great Arber | E
+Vignemale | E
+Monte Perdido | E
+Pic du Midi de Bigorre | Pic du Midi | E
+Canigou | Pic du Canigou | E
+Pica d'Estats | E
+Moncayo | E
+Pico Almanzor | Almanzor | E
+Torre de Cerredo | E
+Naranjo de Bulnes | Picu Urriellu | E
+Veleta | E
+Roque de los Muchachos | E
+Pico Ruivo | E
+Mount Pico | Pico | E
+Taygetus | E
+Mount Pelion | E
+Mount Lycabettus | Lycabettus | E
+Vihren | E
+Botev Peak | Botev | E
+Moldoveanu | E
+Negoiu | E
+Hoverla | E
+Lomnický štít | E
+Kriváň | E
+Babia Góra | E
+Giewont | E
+Kasprowy Wierch | E
+Kékes | E
+Dinara | E
+Bobotov Kuk | E
+Maglić | E
+Mount Korab | Korab | E
+Gjeravica | Đeravica | E
+Mount Lovćen | Lovćen | E
+Ben Lomond | E
+Ben Lawers | E
+Ben More | E
+Schiehallion | E
+Buachaille Etive Mòr | E
+Cairn Gorm | E
+Sgùrr Alasdair | E
+Helvellyn | E
+Skiddaw | E
+Great Gable | E
+Pen y Fan | E
+Cadair Idris | E
+Tryfan | E
+Crib Goch | E
+Pen-y-ghent | E
+Whernside | E
+Ingleborough | E
+Cross Fell | E
+Kinder Scout | E
+Arthur's Seat | E
+Croagh Patrick | E
+Lugnaquilla | E
+Errigal | E
+Benbulbin | E
+Glittertind | E
+Snøhetta | E
+Stetind | E
+Halti | E
+Herðubreið | E
+Snæfell | E
+Kirkjufell | E
+Esja | E
+Gunnbjørn Fjeld | E
+Mauna Kea | E
+Mauna Loa | E
+Mount Shuksan | E
+Mount Jefferson | E
+Mount Sanford | E
+Mount Blackburn | E
+Mount Bona | E
+Mount Hunter | E
+Mount Fairweather | E
+Mount Williamson | E
+Lassen Peak | E
+Mount Diablo | E
+Mount Tamalpais | E
+Mount San Jacinto | San Jacinto Peak | E
+San Gorgonio Mountain | Mount San Gorgonio | E
+Mount Baldy | Mount San Antonio | E
+Mount Wilson | E
+Humphreys Peak | E
+Wheeler Peak | E
+Boundary Peak | E
+Kings Peak | E
+Mount Timpanogos | E
+Borah Peak | E
+Granite Peak | E
+Gannett Peak | E
+Cloud Peak | E
+Black Elk Peak | Harney Peak | E
+Guadalupe Peak | E
+Mount Magazine | E
+Brasstown Bald | E
+Clingmans Dome | E
+Mount Rogers | E
+Spruce Knob | E
+Mount Marcy | E
+Mount Mansfield | E
+Mount Monadnock | E
+Mount Greylock | E
+Stone Mountain | E
+Mount Blue Sky | Mount Evans | E
+Maroon Bells | E
+Mount Sneffels | E
+Uncompahgre Peak | E
+Blanca Peak | E
+Grays Peak | E
+Quandary Peak | E
+Mount of the Holy Cross | E
+Mount Moran | E
+Mount Temple | E
+Mount Edith Cavell | E
+Mount Rundle | E
+Castle Mountain | E
+Mount Sir Donald | E
+Mount Alberta | E
+Mount Athabasca | E
+Mount Garibaldi | E
+Black Tusk | E
+Stawamus Chief | The Chief | E
+Mount Thor | E
+Mount Asgard | E
+Mont Tremblant | E
+Mount Royal | Mont Royal | E
+Barbeau Peak | E
+Nevado de Toluca | E
+La Malinche | Matlalcueitl | E
+Cofre de Perote | E
+Tajumulco | Volcán Tajumulco | E
+Volcán Barú | E
+Cerro Chirripó | Chirripó | E
+Pico Turquino | E
+Blue Mountain Peak | E
+Mount Pelée | E
+Monte Pissis | E
+Tupungato | E
+Cerro Mercedario | Mercedario | E
+Llullaillaco | E
+Illampu | E
+Huayna Potosí | E
+Parinacota | E
+Licancabur | E
+El Misti | Misti | E
+Coropuna | E
+Ampato | E
+Alpamayo | E
+Salkantay | E
+Ausangate | E
+Yerupajá | E
+Siula Grande | E
+Cayambe | E
+Antisana | E
+Pichincha | E
+Tungurahua | E
+Sangay | E
+Nevado del Ruiz | E
+Nevado del Huila | E
+Pico Cristóbal Colón | E
+Pico Humboldt | E
+Mount Roraima | Roraima | E
+Auyán-tepui | E
+Pico da Bandeira | E
+Corcovado | E
+Sugarloaf Mountain | Pão de Açúcar | E
+Monte San Valentín | E
+Monte Tronador | Tronador | E
+Lanín | E
+Osorno | E
+Villarrica | E
+Mount Speke | E
+Mount Karisimbi | Karisimbi | E
+Emi Koussi | E
+Sapitwa | Mount Mulanje | E
+Table Mountain | E
+Lion's Head | E
+Devil's Peak | E
+Mafadi | E
+Pico Basilé | E
+Mount Nimba | E
+Mount Bintumani | E
+Jbel M'Goun | M'Goun | E
+Mount Karthala | Karthala | E
+Piton des Neiges | E
+Maromokotro | E
+Brandberg | Königstein | E
+Queen Mary's Peak | E
+Mount Longonot | E
+Mount Tasman | E
+Mount Ngauruhoe | E
+Mount Tongariro | E
+Mount Townsend | E
+Mount Bogong | E
+Mount Feathertop | E
+Mount Buller | E
+Mount Hotham | E
+Mount Wellington | kunanyi | E
+Cradle Mountain | E
+Mount Ossa | E
+Mount Bartle Frere | E
+Mount Warning | Wollumbin | E
+Mount Zeil | E
+Mount Meharry | E
+Bluff Knoll | E
+Mount Woodroffe | E
+Mount Lofty | E
+Mount Giluwe | E
+Puncak Trikora | E
+Puncak Mandala | E
+Mount Orohena | E
+Mount Tomanivi | E
+Mount Kirkpatrick | E
+Mount Shinn | E
+Mount Markham | E
+Mount Sidley | E
+Kitadake | Mount Kita | E
+Okuhotakadake | Mount Hotaka | E
+Yarigatake | Mount Yari | E
+Tateyama | Mount Tate | E
+Hakusan | Mount Haku | E
+Mount Ontake | E
+Mount Daisen | Daisen | E
+Asahidake | Mount Asahi | E
+Mount Yōtei | Yotei | E
+Mount Takao | E
+Mount Kōya | Koyasan | E
+Mount Hiei | E
+Seoraksan | Mount Seorak | E
+Jirisan | E
+Bukhansan | E
+Huashan | Mount Hua | E
+Mount Heng | Hengshan | E
+Mount Song | Songshan | E
+Wutaishan | Mount Wutai | E
+Lushan | Mount Lu | E
+Jade Dragon Snow Mountain | Yulong Snow Mountain | E
+Meili Snow Mountain | Kawagarbo | E
+Mount Siguniang | Siguniang | E
+Amne Machin | E
+Mount Taibai | E
+Mount Mulu | Gunung Mulu | E
+Gunung Tahan | Mount Tahan | E
+Doi Inthanon | E
+Phou Bia | E
+Mount Popa | E
+Hkakabo Razi | E
+Mount Victoria | E
+Mount Mayon | Mayon | E
+Mount Semeru | Semeru | E
+Mount Agung | Agung | E
+Mount Ramelau | Tatamailau | E
+Pidurutalagala | E
+Adam's Peak | Sri Pada | E
+Anamudi | E
+Doddabetta | E
+Guru Shikhar | E
+Kabru | E
 
 ## geo-0039 | hard | Name the capital of an African country
 Cairo | C
@@ -6414,6 +6773,141 @@ Swansea | L
 Norwich | L
 Exeter | M
 Derry | Londonderry | M
+Reading | E
+Luton | E
+Northampton | E
+Swindon | E
+Bournemouth | E
+Poole | E
+Ipswich | E
+Middlesbrough | E
+Huddersfield | E
+Blackpool | E
+Bolton | E
+Stockport | E
+Oldham | E
+Rochdale | E
+Wigan | E
+Warrington | E
+Blackburn | E
+Burnley | E
+Slough | E
+Watford | E
+Basildon | E
+Crawley | E
+Gateshead | E
+Southport | E
+Birkenhead | E
+St Helens | E
+Barnsley | E
+Rotherham | E
+Halifax | E
+Telford | E
+Cheltenham | E
+Guildford | E
+Maidstone | E
+Hastings | E
+Eastbourne | E
+Worthing | E
+Crewe | E
+Harrogate | E
+Scarborough | E
+Grimsby | E
+Scunthorpe | E
+Torquay | E
+Paisley | E
+East Kilbride | E
+Livingston | E
+Hamilton | E
+Kilmarnock | E
+Ayr | E
+Falkirk | E
+Fort William | E
+Oban | E
+St Andrews | E
+Kirkwall | E
+Lerwick | E
+Stornoway | E
+Motherwell | E
+Cumbernauld | E
+Greenock | E
+Dumfries | E
+Elgin | E
+Llandudno | E
+Aberystwyth | E
+Merthyr Tydfil | E
+Barry | E
+Bridgend | E
+Neath | E
+Llanelli | E
+Carmarthen | E
+Caernarfon | E
+Holyhead | E
+Tenby | E
+Ballymena | E
+Coleraine | E
+Enniskillen | E
+Omagh | E
+Portrush | E
+Craigavon | E
+Newtownabbey | E
+Carrickfergus | E
+Dover | E
+Folkestone | E
+Margate | E
+Ramsgate | E
+Whitby | E
+Bedford | E
+High Wycombe | E
+Aylesbury | E
+Stevenage | E
+Harlow | E
+Chatham | E
+Rochester | E
+Gillingham | E
+Weymouth | E
+Dorchester | E
+Taunton | E
+Yeovil | E
+Barnstaple | E
+Penzance | E
+St Ives | E
+Newquay | E
+Falmouth | E
+Kendal | E
+Keswick | E
+Stratford-upon-Avon | E
+Warwick | E
+Leamington Spa | E
+Kidderminster | E
+Shrewsbury | E
+Stafford | E
+Burton upon Trent | E
+Mansfield | E
+Chesterfield | E
+Loughborough | E
+Grantham | E
+Boston | E
+King's Lynn | E
+Great Yarmouth | E
+Lowestoft | E
+Bury St Edmunds | E
+Hartlepool | E
+Darlington | E
+Stockton-on-Tees | E
+Walsall | E
+West Bromwich | E
+Dudley | E
+Solihull | E
+Nuneaton | E
+Rugby | E
+Kettering | E
+Corby | E
+Hemel Hempstead | E
+Basingstoke | E
+Bracknell | E
+Woking | E
+Croydon | E
 
 ## geo-0041 | medium | Name a country where cars drive on the left
 notes: Sovereign countries where traffic keeps left (as of 2025)
