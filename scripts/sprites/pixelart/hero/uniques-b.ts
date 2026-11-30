@@ -19,20 +19,20 @@ const spartanVisor: UniqueArt = {
       "................................",
       "............oooooo..............",
       "..........ooAAAABBoo............",
-      ".........oAAABBBBBBCo...........",
+      ".........oAAAAABBBBCo...........",
       "........oAABBBBBBBBBCo..........",
       ".......oAABBBBBBBBBBBCo.........",
       ".......oABBBBBBBBBBBBBCo........",
-      ".......oABBBBBBBBooooooo........",
-      ".......oBBBBBBBBoyyxgggGo.......",
-      ".......oBBBBBBBoyxggggGGro......",
-      ".......oBBBKKCBogggggGGrro......",
-      ".......oBBBkKCBoGgggGGGrro......",
-      ".......oBBBBBBBBorGGGrrro.......",
-      ".......oCBBBBBBBBooooooo........",
-      "........oCBBBBBBBBBBkKCo........",
-      ".........oCCBBBBBBBkkCo.........",
-      "..........ooCCCCCCCCCo..........",
+      ".......oABBBBBBBBoooooooo.......",
+      ".......oBBBBBBBoyyyxgggGo.......",
+      ".......oBBBCBBoyxxggggGGro......",
+      ".......oBBCDCBogggggggGrro......",
+      ".......oBBBCBBoGgggggGGrro......",
+      ".......oBBBBBBBorGGGGGrro.......",
+      ".......oCBBBBBBBoooooooo........",
+      "........oCBBBBBBBBkKKCo.........",
+      ".........oCCBBBBBkKCCo..........",
+      "..........ooCCCCCCCCo...........",
       "................................",
       "................................",
       "................................",
@@ -177,23 +177,23 @@ const heroCap: UniqueArt = {
       "................................",
       "................................",
       "........................u.......",
-      "......................WwxwW.....",
-      "...........oooooo......wuw......",
-      ".........ooLLLGGGoo.....u.......",
-      "........oLLGGGGGGGGo............",
-      ".......oLGGGGGGGGGGGo...........",
-      "......oLGGGGGGGGGGGGGo..........",
-      ".....oLGDGGGGGGGGGGGGDo.........",
-      "....oLGGDDGGGGGGGGGGGDDo........",
-      "...oLGGDoDGGGGGGGGDoooooo.......",
-      "...oGGDo.oDGGGGGDDo.............",
-      "..oLGDo...ooDDDDoo..............",
-      "..oGGDo....oooooo...............",
+      "..........ooo.........WwxwW.....",
+      "........ooLLGoo........wuw......",
+      ".......oLLGGGGGoo.......u.......",
+      "......oLGGGGGGGGGoo.............",
+      ".....oLGGGGGGGGGGGGo............",
+      "....oLGGGGGGGGGGGGGGo...........",
+      "....oGGDGGGGGGGGGGGGDo..........",
+      "...oLGDGGGGGGGGGGGGGDDo.........",
+      "...oGDoDGGGGGGGGGDDooooo........",
+      "..oLGDooDDGGGGGDDo..............",
+      "..oGGDo.ooDDDDDoo...............",
+      "..oGDo....ooooo.................",
+      "..oLGDo.........................",
+      "..oGGDo.........................",
       "..oGDo..........................",
       "..oGDo..........................",
-      "..oDo...........................",
-      "..oo............................",
-      "................................",
+      "...oo...........................",
       "................................",
       "................................",
       "................................",
@@ -245,7 +245,6 @@ const heroCap: UniqueArt = {
   },
 };
 
-// <<doom-hammer>>
 // ── Doom-Hammer of the Warchief (shaman weapon): huge black spiked warhammer, glowing runes on haft ──
 const doomHammer: UniqueArt = {
   side: {
@@ -427,9 +426,7 @@ const doomHammer: UniqueArt = {
     ],
   },
 };
-// <</doom-hammer>>
 
-// <<fire-flower>>
 // ── Fire Flower Lantern (shaman off-hand): floating red-orange-white bloom with two eyes, green stem, glowing ──
 const fireFlower: UniqueArt = {
   side: {
@@ -611,9 +608,7 @@ const fireFlower: UniqueArt = {
     ],
   },
 };
-// <</fire-flower>>
 
-// <<bow-of-light>>
 // ── Bow of Light (hunter weapon): golden ornate bow, white-gold glowing string, sun disc at the grip ──
 const bowOfLight: UniqueArt = {
   side: {
@@ -795,9 +790,7 @@ const bowOfLight: UniqueArt = {
     ],
   },
 };
-// <</bow-of-light>>
 
-// <<ancient-quiver>>
 // ── Quiver of the Ancient Hunt (hunter off-hand): dark wood, dragon-scale leather, glowing green fletchings ──
 const ancientQuiver: UniqueArt = {
   side: {
@@ -979,9 +972,7 @@ const ancientQuiver: UniqueArt = {
     ],
   },
 };
-// <</ancient-quiver>>
 
-// <<lich-runeplate>>
 // ── Frostbound Runeplate of the Lich King (warrior chest): icy blue-black plate, spiked skull pauldrons, cyan runes ──
 const lichRuneplate: UniqueArt = {
   side: {
@@ -1163,9 +1154,7 @@ const lichRuneplate: UniqueArt = {
     ],
   },
 };
-// <</lich-runeplate>>
 
-// <<arbiter-cloak>>
 // ── Cloak of the Arbiter (shaman cape): long silver-grey ornate cape, bronze trim, glowing alien glyphs ──
 const arbiterCloak: UniqueArt = {
   side: {
@@ -1347,9 +1336,7 @@ const arbiterCloak: UniqueArt = {
     ],
   },
 };
-// <</arbiter-cloak>>
 
-// <<recon-cloak>>
 // ── Owl-Drone Recon Cloak (hunter cape): dark blue hooded cloak, glowing owl emblem, arrow-feather hem ──
 const reconCloak: UniqueArt = {
   side: {
@@ -1531,7 +1518,6 @@ const reconCloak: UniqueArt = {
     ],
   },
 };
-// <</recon-cloak>>
 
 export const uniques: Record<string, UniqueArt> = {
   "recon-cloak": reconCloak,
