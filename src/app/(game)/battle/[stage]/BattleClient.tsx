@@ -15,7 +15,7 @@ import { BUFFS, type AbilityDef, type BuffId } from "@/lib/combat/abilities";
 import { stageSpec, type StageSpec } from "@/lib/combat/stages";
 import { RAID_BOSSES } from "@/lib/raid/config";
 import { prefersReducedMotion } from "@/lib/client/prefs";
-import { play, startMusic, stopMusic } from "@/lib/client/sfx";
+import { play } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
@@ -97,7 +97,6 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
       setStage(fightStage);
       setSkills(loadoutDefs(data.profile));
       battle.current = new Battle(data.seed, fightStage, data.profile);
-      startMusic("battle");
       arena.current = await createArena(mount.current, {
         stage: fightStage,
         profile: data.profile,
@@ -114,7 +113,6 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
     })();
     return () => {
       destroyed = true;
-      stopMusic();
       arena.current?.destroy();
       arena.current = null;
     };
@@ -128,7 +126,6 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
   }, [banner]);
 
   const finish = useCallback(async () => {
-    stopMusic();
     setEnd("verifying");
     if (raid) {
       const r = await fetch("/api/raid/fight/finish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fightId: attemptId.current, inputs: inputs.current }) });

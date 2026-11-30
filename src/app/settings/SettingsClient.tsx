@@ -70,6 +70,13 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
 
   return (
     <div className="space-y-2 px-4 pb-28 pt-4">
+      <button
+        type="button"
+        onClick={() => (window.history.length > 1 ? router.back() : router.push("/hub"))}
+        className="btn-pixel mb-1 flex h-10 items-center gap-1 bg-night-700 px-3 font-pixel text-[14px] text-[#f4ecd8]"
+      >
+        ← Back
+      </button>
       <h1 className="font-pixel text-2xl text-gold-300">Settings</h1>
 
       <Section title="Account">

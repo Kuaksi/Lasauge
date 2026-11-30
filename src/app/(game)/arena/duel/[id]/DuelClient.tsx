@@ -13,7 +13,7 @@ import { PvpBattle } from "@/lib/combat/pvp";
 import { stageSpec } from "@/lib/combat/stages";
 import { TIER_DEFS } from "@/lib/game/config";
 import { prefersReducedMotion } from "@/lib/client/prefs";
-import { play, startMusic, stopMusic } from "@/lib/client/sfx";
+import { play, setMusicOverride } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 
@@ -242,7 +242,7 @@ function PvpFight({ duelId, replay, attackerLook, ghostLook, onDone }: { duelId:
       }
       if (destroyed || !mount.current) return;
       battle.current = new PvpBattle(data.seed, data.attacker, data.ghost);
-      startMusic("battle");
+      setMusicOverride("battle");
       arena.current = await createArena(mount.current, {
         stage: stageSpec(21),
         profile: data.attacker,
@@ -265,7 +265,7 @@ function PvpFight({ duelId, replay, attackerLook, ghostLook, onDone }: { duelId:
     })();
     return () => {
       destroyed = true;
-      stopMusic();
+      setMusicOverride(null);
       arena.current?.destroy();
       arena.current = null;
     };
@@ -289,7 +289,6 @@ function PvpFight({ duelId, replay, attackerLook, ghostLook, onDone }: { duelId:
       await arena.current.playEvents(b.act(a));
       setSnap(snapOf(b));
       if (b.over) {
-        stopMusic();
         const r = await fetch(`/api/arena/duel/${duelId}/fight/finish`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ inputs: inputs.current }) });
         const d = await r.json();
         if (!r.ok) return setErr(d.error ?? "Could not verify the duel.");

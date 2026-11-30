@@ -4,6 +4,7 @@ import { GameProvider } from "@/components/game/GameContext";
 import { Hud } from "@/components/game/Hud";
 import { MotionPref } from "@/components/game/MotionPref";
 import { LivePresence } from "@/components/game/LivePresence";
+import { MusicDirector } from "@/components/game/MusicDirector";
 import { requireCharacter } from "@/lib/auth/session";
 import { heroSummary } from "@/lib/server/character";
 
@@ -14,6 +15,7 @@ export default async function GameLayout({ children }: { children: ReactNode }) 
     <GameProvider initial={summary}>
       <MotionPref />
       <LivePresence />
+      <MusicDirector />
       {/* Phone: HUD on top, tab bar at the bottom. PC (lg): menu sidebar on the left, wide content. */}
       <div className="flex min-h-[100dvh] flex-col sm:min-h-full lg:flex-row">
         <div className="flex min-w-0 flex-1 flex-col">

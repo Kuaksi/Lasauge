@@ -127,8 +127,11 @@ interface Track {
   arp: number[];
   padVol: number;
   cutoff: number;
+  /** arpeggio every bar (otherwise every other 4 bars) */
+  arpAlways?: boolean;
 }
-const TRACKS: Record<"hub" | "battle", Track> = {
+export type MusicTrack = "hub" | "battle" | "live";
+const TRACKS: Record<MusicTrack, Track> = {
   // D minor: Dm – Bb – F – C, slow and tense
   hub: {
     bpm: 100,
@@ -143,7 +146,7 @@ const TRACKS: Record<"hub" | "battle", Track> = {
   },
   // A minor: Am – F – G – Em, driving
   battle: {
-    bpm: 128,
+    bpm: 132,
     chords: [[69, 72, 76], [65, 69, 72], [67, 71, 74], [64, 67, 71]],
     bass: [33, 29, 31, 28],
     drums: [1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1, 0, 2, 0, 0, 1],
@@ -152,6 +155,20 @@ const TRACKS: Record<"hub" | "battle", Track> = {
     arp: [0, 1, 2, 1, 0, 1, 2, 1, 0, 2, 1, 2, 0, -1, 2, -1],
     padVol: 0.035,
     cutoff: 1400,
+    arpAlways: true,
+  },
+  // E Phrygian-ish: Em – F – Em – D, relentless — for live fights with friends
+  live: {
+    bpm: 150,
+    chords: [[64, 67, 71], [65, 69, 72], [64, 67, 71], [62, 66, 69]],
+    bass: [28, 29, 28, 26],
+    drums: [1, 0, 1, 0, 2, 0, 1, 0, 1, 0, 1, 0, 2, 0, 2, 2],
+    hat: 1,
+    bassRhythm: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    arp: [0, 2, 1, 2, 0, 2, 1, 2, 0, 2, 1, 2, 0, 1, 2, 1],
+    padVol: 0.04,
+    cutoff: 1900,
+    arpAlways: true,
   },
 };
 
@@ -207,9 +224,45 @@ function drum(a: AudioContext, out: AudioNode, kind: "kick" | "snare" | "hat", t
   src.start(t);
 }
 
-export function startMusic(track: keyof typeof TRACKS) {
+let playing: MusicTrack | null = null;
+let routeTrack: MusicTrack = "hub";
+let overrideTrack: MusicTrack | null = null;
+let unlocked = false;
+
+/** Which track the current page wants (set by the music director in the game layout). */
+export function setRouteMusic(track: MusicTrack) {
+  routeTrack = track;
+  applyMusic();
+}
+/** A screen inside a page (e.g. a duel fight overlay) can override the page's track; null to release. */
+export function setMusicOverride(track: MusicTrack | null) {
+  overrideTrack = track;
+  applyMusic();
+}
+/** Browsers only allow sound after a tap/keypress: start the wanted track on the first one. */
+export function unlockMusic() {
+  if (unlocked || typeof window === "undefined") return;
+  const go = () => {
+    unlocked = true;
+    window.removeEventListener("pointerdown", go);
+    window.removeEventListener("keydown", go);
+    applyMusic();
+  };
+  window.addEventListener("pointerdown", go);
+  window.addEventListener("keydown", go);
+}
+export function applyMusic() {
+  if (!unlocked) return;
+  const want = overrideTrack ?? routeTrack;
+  if (getPrefs().musicMuted) return stopMusic();
+  if (playing === want && musicTimer) return;
+  startMusic(want);
+}
+
+export function startMusic(track: MusicTrack) {
   stopMusic();
   if (getPrefs().musicMuted || typeof window === "undefined") return;
+  playing = track;
   const a = audio();
   if (!a || !master) return;
   const t = TRACKS[track];
@@ -230,7 +283,7 @@ export function startMusic(track: keyof typeof TRACKS) {
       if (s16 === 0) for (const note of chord) synth(a, bus, NOTE(note - 12), next, step * 16, { wave: "sawtooth", vol: t.padVol, attack: 0.4, detune: 9, cutoff: t.cutoff });
       if (t.bassRhythm[s16]) synth(a, bus, NOTE(t.bass[bar]), next, step * 0.9, { wave: "sawtooth", vol: 0.12, cutoff: 420 });
       const ai = t.arp[s16];
-      if (ai >= 0 && (n >> 6) % 2 === 1) synth(a, bus, NOTE(chord[ai] + 12), next, step * 1.6, { wave: "triangle", vol: 0.05, cutoff: 3000 });
+      if (ai >= 0 && (t.arpAlways || (n >> 6) % 2 === 1)) synth(a, bus, NOTE(chord[ai] + 12), next, step * 1.6, { wave: "triangle", vol: 0.05, cutoff: 3000 });
       const dr = t.drums[s16];
       if (dr & 1) drum(a, bus, "kick", next);
       if (dr & 2) drum(a, bus, "snare", next);
@@ -242,6 +295,7 @@ export function startMusic(track: keyof typeof TRACKS) {
 }
 
 export function stopMusic() {
+  playing = null;
   if (musicTimer) clearInterval(musicTimer);
   musicTimer = null;
   if (musicBus && ctx) {

@@ -7,22 +7,22 @@ import { PetSprite } from "@/components/game/PetSprite";
 import { anchors as LEON } from "@/lib/sprites/leon-anchors";
 import { useGame } from "@/components/game/GameContext";
 import { Button, cn } from "@/components/ui";
-import { playClip, startMusic, stopMusic } from "@/lib/client/sfx";
+import { playClip } from "@/lib/client/sfx";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
 
 /** scene size in pixels and the x the view centres on (just right of the cathedral, so phones see the shop + quest board) */
 const SCENE = { w: 400, h: 96, focusX: 212 };
 
-/** scene scale: 4× on phones; 3× on PC so the whole plaza (incl. the Cobblestone archway) fits */
-function useSceneScale() {
+/** PC (lg+): the whole plaza is scaled to fill the page width; phones: 4× with a camera that follows the hero */
+function useIsPC() {
   return useSyncExternalStore(
     (cb) => {
       const m = window.matchMedia("(min-width: 1024px)");
       m.addEventListener("change", cb);
       return () => m.removeEventListener("change", cb);
     },
-    () => (window.matchMedia("(min-width: 1024px)").matches ? 3 : 4),
-    () => 4,
+    () => window.matchMedia("(min-width: 1024px)").matches,
+    () => false,
   );
 }
 
@@ -113,10 +113,22 @@ export function HubScene() {
     if (data.item) void refresh();
     setTimeout(() => setBurger((b) => (b === "had" ? null : b)), 2500);
   }
-  const S = useSceneScale();
+  const isPC = useIsPC();
+  const wrap = useRef<HTMLDivElement>(null);
+  const [wrapW, setWrapW] = useState(0);
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setWrapW(e.contentRect.width));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const S = isPC && wrapW ? wrapW / SCENE.w : 4;
+  /** hero size grows with the scene (whole steps keep pixels crisp) */
+  const HS = Math.max(3, Math.round(S * 0.78));
   const walk = useWalk();
   // phones see ~100 scene px: the camera follows the hero (PC shows the whole plaza)
-  const camX = S === 3 ? 200 : Math.max(48, Math.min(352, walk.x + 12));
+  const camX = isPC ? SCENE.w / 2 : Math.max(48, Math.min(352, walk.x + 12));
   const params = useSearchParams();
   const [dismissed, setDismissed] = useState(false);
   const banner = dismissed
@@ -132,21 +144,13 @@ export function HubScene() {
     return () => clearTimeout(t);
   }, [banner]);
 
-  useEffect(() => {
-    const start = () => startMusic("hub");
-    window.addEventListener("pointerdown", start, { once: true });
-    return () => {
-      window.removeEventListener("pointerdown", start);
-      stopMusic();
-    };
-  }, []);
 
   const questLabel = hero.quest.finished ? "See today's results" : hero.quest.started ? "Continue Daily Quest" : "Start Daily Quest";
 
   return (
     <div>
       {/* León, Nicaragua town square: a 400×96 hand-drawn scene shown ×4 and centred just right of the cathedral */}
-      <div className="pixelated relative w-full overflow-hidden bg-[#7ec3e6]" style={{ height: SCENE.h * S }}>
+      <div ref={wrap} className="pixelated relative w-full overflow-hidden bg-[#7ec3e6] lg:left-1/2 lg:w-[calc(100vw-13rem-3rem)] lg:-translate-x-1/2 lg:rounded-[10px]" style={{ height: SCENE.h * S }}>
         <div
           className="absolute top-0"
           onClick={(e) => {
@@ -154,7 +158,7 @@ export function HubScene() {
             const sy = (e.clientY - rect.top) / S;
             if (sy > 66 && !(e.target as HTMLElement).closest("a")) walk.walkTo((e.clientX - rect.left) / S);
           }}
-          style={{ left: `calc(50% - ${camX * S}px)`, transition: S === 3 ? undefined : "left 120ms linear", width: SCENE.w * S, height: SCENE.h * S, backgroundImage: "url(/sprites/scenes/leon.png)", backgroundSize: "100% 100%", imageRendering: "pixelated" }}
+          style={{ left: `calc(50% - ${camX * S}px)`, transition: isPC ? undefined : "left 120ms linear", width: SCENE.w * S, height: SCENE.h * S, backgroundImage: "url(/sprites/scenes/leon.png)", backgroundSize: "100% 100%", imageRendering: "pixelated" }}
         >
           {LEON.lamps.map((l, i) => (
             <div key={i} aria-hidden className="pointer-events-none absolute rounded-full" style={{ left: l.x * S - 28, top: l.y * S - 28, width: 56, height: 56, background: "radial-gradient(circle, rgba(255,214,120,0.45), transparent 65%)", animation: "torch 1.2s steps(3) infinite" }} />
@@ -182,8 +186,8 @@ export function HubScene() {
             <span className="pop-in pointer-events-none absolute font-pixel text-[13px] text-white [text-shadow:2px_2px_0_#000]" style={{ left: SECRET_BURGER.x * S - 20, top: SECRET_BURGER.y * S - 24 }}>🍔 Still delicious.</span>
           )}
           {/* hero (front view), feet on the plaza */}
-          <div className={cn("absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * 3, top: LEON.heroFeet.y * S - 61 * 3 }}>
-            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
+          <div className={cn("absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * HS, top: LEON.heroFeet.y * S - 61 * HS }}>
+            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
           </div>
           {hero.pet && (
             <div className="bob absolute" style={{ left: walk.petX * S - 22, top: LEON.heroFeet.y * S - 44 }}>
@@ -194,7 +198,7 @@ export function HubScene() {
           <div aria-hidden className="cat-walk absolute" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
         </div>
         <span aria-hidden className="pointer-events-none absolute bottom-1.5 right-2 rounded bg-black/35 px-1.5 py-0.5 font-pixel text-[11px] text-white/85">
-          {S === 3 ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}
+          {isPC ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}
         </span>
         {burger === "new" && <LasaugeCelebration itemName="PH Burger Hat" />}
         {banner && (
