@@ -10,7 +10,7 @@ import { HAND_SIZES, MONSTER_SIZES, buildMonsterSprites } from "./monsters";
 import { buildSceneSprites } from "./scenes";
 import { buildUiSprites } from "./ui";
 import { buildLogoSprites } from "./logo";
-import { buildLeonScene } from "./scene-leon";
+import { buildLeonScene } from "./scene-art";
 
 const OUT = path.resolve(__dirname, "../../public/sprites");
 
