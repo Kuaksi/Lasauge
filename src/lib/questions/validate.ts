@@ -7,8 +7,8 @@ export const MIN_ANSWERS = 20;
 export const TIER_COUNTS = {
   common: [5, 15],
   uncommon: [4, 20],
-  rare: [3, 40],
-  epic: [2, 120],
+  rare: [3, 80],
+  epic: [2, 600],
   legendary: [2, 3],
   mythic: [1, 2],
 } as const;

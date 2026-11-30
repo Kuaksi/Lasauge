@@ -34,8 +34,8 @@ San Marino | M
 |---|---|---|
 | C common | the first things most people say | 5–15 |
 | U uncommon | well known, second thoughts | 4–20 |
-| R rare | people know them but rarely say them | 3–40 |
-| E epic | needs real knowledge (any other valid answer) | 2–120 |
+| R rare | people know them but rarely say them | 3–80 |
+| E epic | needs real knowledge (any other valid answer) | 2–600 |
 | L legendary | very few people would think of it | 2–3 |
 | M mythic | the 1–2 most obscure valid answers | 1–2 |
 
