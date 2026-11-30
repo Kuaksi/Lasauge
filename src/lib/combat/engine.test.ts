@@ -59,7 +59,7 @@ describe("turn-based battle engine", () => {
     expect(guarded).toBeLessThan(open * 0.5);
   });
   it("the Undying Champion revives once", () => {
-    const b = new Battle(11, stageSpec(40), hero("wizard", 40, "legendary"));
+    const b = new Battle(11, stageSpec(40), hero("wizard", 55, "mythic"));
     let revives = 0;
     while (!b.over) revives += b.act("attack").filter((e) => e.t === "revive").length;
     expect(revives).toBe(1);

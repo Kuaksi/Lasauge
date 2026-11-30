@@ -33,8 +33,9 @@ function rngFrom(seed: number) {
 function answerDist(skill: number): [Tier | null, number][] {
   const w = (base: number, slope: number) => Math.max(0.001, base + slope * skill);
   const raw: [Tier | null, number][] = [
-    [null, w(0.45, -0.4)],
-    ["common", w(0.35, -0.25)],
+    // players keep guessing until right, so only skips/timeouts are misses
+    [null, w(0.12, -0.1)],
+    ["common", w(0.5, -0.4)],
     ["uncommon", w(0.12, 0.05)],
     ["rare", w(0.05, 0.12)],
     ["epic", w(0.02, 0.15)],
@@ -44,7 +45,7 @@ function answerDist(skill: number): [Tier | null, number][] {
   const sum = raw.reduce((a, [, p]) => a + p, 0);
   return raw.map(([t, p]) => [t, p / sum]);
 }
-const meanScore = (skill: number) => 5 * answerDist(skill).reduce((a, [t, p]) => a + p * (t ? TIER_BY_ID[t].points : 0), 0);
+const meanScore = (skill: number) => TRIVIA_SLOTS.length * answerDist(skill).reduce((a, [t, p]) => a + p * (t ? TIER_BY_ID[t].points : 0), 0);
 function skillFor(avg: number) {
   let lo = 0, hi = 1;
   for (let i = 0; i < 40; i++) {
@@ -154,8 +155,8 @@ if (process.argv.includes("--fit")) {
       const mean = (k: "attack" | "hp" | "level") => xs.reduce((a, x) => a + x[k], 0) / xs.length;
       return { atk: Math.round(mean("attack")), hp: Math.round(mean("hp")), level: Math.round(mean("level") * 10) / 10 };
     };
-    // Stage n is expected around day 1 + 1.4·(n−1) (≈ 10 stages per 14 days).
-    const refTable = Array.from({ length: TOTAL_STAGES }, (_, i) => at(1 + 1.4 * i));
+    // Stage n is expected around day 1 + 1.25·(n−1): boss 1 on day 1, boss 2 by day 2–3, ≈ 11 stages per 2 weeks.
+    const refTable = Array.from({ length: TOTAL_STAGES }, (_, i) => at(1 + 1.25 * i));
     REF.splice(0, REF.length, ...refTable);
     const d14 = runs.reduce((a, t) => a + t[13].stage, 0) / runs.length;
     const d28 = runs.reduce((a, t) => a + t[27].stage, 0) / runs.length;
@@ -167,6 +168,16 @@ if (process.argv.includes("--fit")) {
 }
 
 console.log(`CURVE = ${JSON.stringify(CURVE)}\n`);
+if (process.argv.includes("--early")) {
+  // First week, day by day: highest stage cleared at the end of each day (avg over classes and seeds).
+  console.log("avg pts   d1   d2   d3   d4   d5   d6   d7");
+  for (const avg of [90, 200, 350]) {
+    const runs = CLASS_IDS.flatMap((c) => [1, 2, 3, 4].map((k) => simulate(c, avg, 7, 1000 * k + avg)));
+    const at = (d: number) => (runs.reduce((a, t) => a + t[d - 1].stage, 0) / runs.length).toFixed(1).padStart(5);
+    console.log(`${String(avg).padStart(7)} ${[1, 2, 3, 4, 5, 6, 7].map(at).join("")}`);
+  }
+  process.exit(0);
+}
 console.log("avg  class     d7  d14  d28  d42  d60   (highest stage cleared; Lv at d60)");
 const summary: Record<number, number[]> = {};
 for (const avg of [100, 200, 300]) {

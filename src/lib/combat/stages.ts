@@ -109,6 +109,8 @@ export const CURVE = {
   armorPerLevel: 6,
   levelPerStage: 0.8,
 };
+/** New-player easing: the first bosses are softer so day 1 always ends with a win (stage 1, 2, 3). */
+export const EARLY_EASE = [0.7, 0.82, 0.92];
 export const REF: { atk: number; hp: number; level: number }[] = (curveData as { ref: { atk: number; hp: number; level: number }[] }).ref;
 
 export interface EnemySpec {
@@ -140,8 +142,9 @@ export function stageSpec(id: number): StageSpec {
   const isBoss = index === STAGES_PER_ZONE;
   const ref = REF[id - 1] ?? { atk: 20 * id, hp: 150 * id, level: id };
   const level = Math.max(1, Math.round(ref.level));
-  const hp = ref.atk * CURVE.hpK;
-  const atk = ref.hp * CURVE.atkK;
+  const ease = EARLY_EASE[id - 1] ?? 1;
+  const hp = ref.atk * CURVE.hpK * ease;
+  const atk = ref.hp * CURVE.atkK * ease;
   const armor = 10 + level * CURVE.armorPerLevel;
   // Every fight is a single boss. Stages 1–9: the zone's creatures as elite bosses that return stronger
   // (rank 0/1/2 → "", "Elder ", "Ancient "); stage 10: the zone's arch-boss with its signature mechanic.
