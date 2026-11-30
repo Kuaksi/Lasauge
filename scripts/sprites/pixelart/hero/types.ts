@@ -1,6 +1,6 @@
 /**
- * Hand-authored 32×32 hero paper-doll layers (rendered ×2 into the game's 64×64 frames).
- * Hero faces RIGHT. Rows are strings of exactly 32 chars; '.' = transparent.
+ * Hand-authored 48×48 hero paper-doll layers in the DARK FANTASY style (concept C, chosen by the player),
+ * drawn 1:1 inside the game's 64×64 frames. Hero faces RIGHT. Rows are strings of exactly 48 chars; '.' = transparent.
  *
  * Key colors (palette-swapped at runtime — use these exact hexes in `palette`):
  *   skin  #ff80ff (highlight) #ff40ff (base) #c000c0 (shade)
@@ -21,7 +21,7 @@ export interface Anchors {
 
 export interface PosedLayer {
   palette: Record<string, string>;
-  /** one 32×32 frame per pose */
+  /** one 48×48 frame per pose */
   poses: Record<PoseKey, string[]>;
 }
 

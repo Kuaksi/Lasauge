@@ -2,12 +2,15 @@ import { PixBuf, hex } from "../../../../src/lib/sprites/pixbuf";
 import type { Tier } from "../../../../src/lib/game/config";
 import type { Anchors, HeadLayer, PosedLayer, PoseKey } from "./types";
 
-export const G = 32; // authored grid
-export const SCALE = 2; // → 64×64 game frames
+export const G = 48; // authored grid (dark-fantasy hero style, concept C)
+export const SCALE = 1; // drawn 1:1 inside the 64×64 game frame
+/** where the 48×48 grid sits inside the 64×64 frame (feet land on the frame's ground line) */
+export const OFFSET = { x: 8, y: 14 };
 /** Game pose order → authored pose. */
 export const POSE_MAP: PoseKey[] = ["idle", "idle", "idle", "idle", "attack", "attack", "attack", "cast", "cast", "hurt"];
 /** idle frames 2–3 breathe (upper body drops 1 px at the 32-px grid) */
 const BOB = [0, 0, 1, 1, 0, 0, 0, 0, 0, 0];
+const FRAME_PX = 64;
 
 export const TIER_KEYS: Record<Tier, Record<string, string>> = {
   common: { "1": "#7a6a55", "2": "#a08a6c", "3": "#4e4236", "4": "#b09a74", "5": "#d8d0bc" },
@@ -35,29 +38,29 @@ function plot(out: PixBuf, rows: string[], palette: Record<string, string>, tier
       if (ch === ".") return;
       const color = palette[ch] ?? (tier ? TIER_KEYS[tier][ch] : undefined);
       if (!color) return;
-      const yy = y + dy + (bobRows && y < 20 ? bobRows : 0);
+      const yy = y + dy + (bobRows && y < 30 ? bobRows : 0);
       const xx = x + dx;
       if (xx < 0 || yy < 0 || xx >= G || yy >= G) return;
-      out.rect(ox + xx * SCALE, oy + yy * SCALE, SCALE, SCALE, hex(color));
+      out.rect(ox + OFFSET.x + xx * SCALE, oy + OFFSET.y + yy * SCALE, SCALE, SCALE, hex(color));
     }),
   );
 }
 
 /** 10 game frames (640×64) from a posed layer. */
 export function renderPosed(layer: PosedLayer, tier: Tier | null = null): PixBuf {
-  const out = new PixBuf(G * SCALE * POSE_MAP.length, G * SCALE);
-  POSE_MAP.forEach((pose, i) => plot(out, layer.poses[pose], layer.palette, tier, i * G * SCALE, 0, 0, 0, BOB[i]));
+  const out = new PixBuf(FRAME_PX * POSE_MAP.length, FRAME_PX);
+  POSE_MAP.forEach((pose, i) => plot(out, layer.poses[pose], layer.palette, tier, i * FRAME_PX, 0, 0, 0, BOB[i]));
   return out;
 }
 
 /** Head-only layer shifted per pose; with rows2 → two rows (e.g. face open/blink, hair back/front). */
 export function renderHead(layer: HeadLayer, anchors: Record<PoseKey, Anchors>, tier: Tier | null = null, twoRows = false): PixBuf {
   const rowsList = twoRows ? [layer.rows, layer.rows2 ?? layer.rows] : [layer.rows];
-  const out = new PixBuf(G * SCALE * POSE_MAP.length, G * SCALE * rowsList.length);
+  const out = new PixBuf(FRAME_PX * POSE_MAP.length, FRAME_PX * rowsList.length);
   rowsList.forEach((rows, ri) =>
     POSE_MAP.forEach((pose, i) => {
       const [dx, dy] = anchors[pose].head;
-      plot(out, rows, layer.palette, tier, i * G * SCALE, ri * G * SCALE, dx, dy + BOB[i], 0);
+      plot(out, rows, layer.palette, tier, i * FRAME_PX, ri * FRAME_PX, dx, dy + BOB[i], 0);
     }),
   );
   return out;

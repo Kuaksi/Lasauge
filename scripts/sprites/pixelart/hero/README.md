@@ -1,7 +1,12 @@
-# Hand-authored 32×32 hero layers
+# Hand-authored 48×48 hero layers — DARK FANTASY style
 
-Hero = layered paper doll. Grid **32×32**, facing **RIGHT**, chibi (~2.3 heads: head ≈ 45% of height),
-top-down 3/4 RPG view, feet on the bottom rows (y 29–31), ~2 px side margins. Rendered ×2 to 64×64 in game.
+Hero = layered paper doll. Grid **48×48**, facing **RIGHT**, top-down 3/4 RPG view, drawn 1:1 inside the
+game's 64×64 frame. **Style reference: `../hero-concepts/c-dark-fantasy.ts` (the player picked it)** — study it
+and render it with `pnpm tsx scripts/sprites/pixelart/preview.ts scripts/sprites/pixelart/hero-concepts/c-dark-fantasy.ts out.png`.
+Heroic dark fantasy: ~3-head proportions (taller, NOT chibi), sharp angular silhouettes, high contrast, moody
+desaturated base colors with saturated accents (glowing eyes/runes with white-hot cores), crisp metallic
+specular clusters, cloth fold clusters, jagged hems. Feet on rows 45–47, ~3 px side margins, rows 0–3 free
+for tall helmets/hair.
 Same rules as monsters (README one folder up): no primitives/gradients/noise, 4-tone hue-shifted ramps,
 colored "sel-out" outlines, light from the top-left, clean clusters, weapons held in hands.
 
@@ -18,4 +23,4 @@ Layer order (back→front): hair back → cape → body → face → hair front 
 Poses: `idle` (relaxed, weapon held), `attack` (strike/lunge), `cast` (arm raised forward casting), `hurt` (recoil back).
 Head-only layers (face, hair, helmet) are drawn ONCE in the idle head position and shifted by `anchors[pose].head`.
 
-Preview the whole doll: `pnpm tsx scripts/sprites/pixelart/hero/preview.ts <out.png> [cls] [family] [tier] [hair] [face]`.
+Preview the whole doll (renders all layers that exist): `pnpm tsx scripts/sprites/pixelart/hero/preview.ts <out.png> [cls] [family] [tier] [hair] [face]`.

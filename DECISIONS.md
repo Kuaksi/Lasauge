@@ -107,3 +107,4 @@ Newest entries are added at the bottom of each section.
   Mythic answer). 7-day streak milestones also hatch an egg. 12 pets, 2 per rarity, using the hand-drawn
   monster art as baby companions; duplicates convert to Essence. The active pet attacks every turn for any
   class (Hunters' class pet still scales with Pack Bond) and grants +HP% and +crit by rarity.
+- **Hero art style: C, dark fantasy** (player's pick from 5 concepts in `scripts/sprites/pixelart/hero-concepts/`): 48×48 hand-authored layers, ~3-head proportions, drawn 1:1 inside the 64×64 game frame.

@@ -4,7 +4,8 @@ import path from "node:path";
 import { PNG } from "pngjs";
 import { PixBuf } from "../../../../src/lib/sprites/pixbuf";
 import { HAIR_COLORS, KEY_COLORS, SKIN_TONES, EYE_COLORS } from "../../../../src/lib/character/appearance";
-import { G, SCALE, renderHead, renderPosed } from "./render";
+import { renderHead, renderPosed } from "./render";
+const G = 64, SCALE = 1; // game frame size
 import type { Anchors, HeadLayer, PosedLayer, PoseKey } from "./types";
 
 const [out, cls = "warrior", family = "plate", tier = "rare", hairIdx = "2", faceIdx = "0"] = process.argv.slice(2);
