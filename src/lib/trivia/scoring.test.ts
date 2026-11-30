@@ -81,9 +81,10 @@ describe("gear drop table", () => {
   it("each row sums to 100", () => {
     for (const t of TIERS) expect(Object.values(DROP_TABLE[t]).reduce((a, b) => a + b, 0)).toBeCloseTo(100);
   });
-  it("keeps Mythic super rare and rewards rarer answers", () => {
+  it("keeps Mythic gear rare except from Mythic answers, and rewards rarer answers", () => {
     expect(DROP_TABLE.common.mythic + DROP_TABLE.uncommon.mythic + DROP_TABLE.rare.mythic).toBe(0);
-    for (const t of TIERS) expect(DROP_TABLE[t].mythic).toBeLessThanOrEqual(5);
+    for (const t of TIERS) if (t !== "mythic") expect(DROP_TABLE[t].mythic).toBeLessThanOrEqual(3);
+    for (const t of TIERS) expect(Object.values(DROP_TABLE[t]).reduce((a, b) => a + b, 0)).toBeCloseTo(100);
     const hi = (t: (typeof TIERS)[number]) => DROP_TABLE[t].legendary + DROP_TABLE[t].mythic;
     for (let i = 1; i < TIERS.length; i++) expect(hi(TIERS[i])).toBeGreaterThanOrEqual(hi(TIERS[i - 1]));
   });
@@ -93,8 +94,8 @@ describe("gear drop table", () => {
     const n = 20000;
     let mythic = 0;
     for (let i = 0; i < n; i++) if (rollDropTier("mythic", rand) === "mythic") mythic++;
-    expect(mythic / n).toBeGreaterThan(0.015);
-    expect(mythic / n).toBeLessThan(0.045);
+    expect(mythic / n).toBeGreaterThan(0.19);
+    expect(mythic / n).toBeLessThan(0.25);
     for (let i = 0; i < 2000; i++) expect(rollDropTier("common", rand)).not.toBe("mythic");
   });
 });

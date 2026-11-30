@@ -117,12 +117,12 @@ export const STREAK = {
  * Each row sums to 100. Columns: common, uncommon, rare, epic, legendary, mythic.
  */
 export const DROP_TABLE: Record<Tier, Record<Tier, number>> = {
-  common: { common: 70, uncommon: 25, rare: 5, epic: 0, legendary: 0, mythic: 0 },
-  uncommon: { common: 30, uncommon: 50, rare: 17, epic: 3, legendary: 0, mythic: 0 },
-  rare: { common: 0, uncommon: 35, rare: 50, epic: 14, legendary: 1, mythic: 0 },
-  epic: { common: 0, uncommon: 0, rare: 45, epic: 49, legendary: 5.8, mythic: 0.2 },
-  legendary: { common: 0, uncommon: 0, rare: 15, epic: 55, legendary: 29, mythic: 1 },
-  mythic: { common: 0, uncommon: 0, rare: 0, epic: 50, legendary: 47, mythic: 3 },
+  common: { common: 80, uncommon: 18, rare: 2, epic: 0, legendary: 0, mythic: 0 },
+  uncommon: { common: 60, uncommon: 25, rare: 14, epic: 1, legendary: 0, mythic: 0 },
+  rare: { common: 45, uncommon: 30, rare: 20, epic: 4, legendary: 1, mythic: 0 },
+  epic: { common: 30, uncommon: 30, rare: 25, epic: 12, legendary: 2.5, mythic: 0.5 },
+  legendary: { common: 15, uncommon: 20, rare: 30, epic: 22, legendary: 10, mythic: 3 },
+  mythic: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22 },
 };
 
 /** Roll the gear tier that drops for an answer of the given rarity tier. */
