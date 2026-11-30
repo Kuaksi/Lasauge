@@ -1,17 +1,44 @@
 "use client";
+import { useSyncExternalStore } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { DEFAULT_APPEARANCE } from "@/lib/character/appearance";
 import { RACES, RACE_IDS } from "@/lib/character/races";
 import { SLOTS, type Tier } from "@/lib/game/config";
-import type { HeroView } from "@/lib/sprites/hero-manifest";
+import type { EquippedTiers, HeroView } from "@/lib/sprites/hero-manifest";
+import { UNIQUES } from "@/lib/gear/uniques";
 
 const all = (t: Tier) => Object.fromEntries(SLOTS.map((s) => [s, t]));
 const CLASSES = ["warrior", "rogue", "wizard", "shaman", "hunter"] as const;
 const TIERS: Tier[] = ["common", "rare", "epic", "legendary"];
 
 /** Dev fit check: every race × class × rarity, both body types, front + side. ?view=side */
+function UniquesShowcase() {
+  const looks = CLASSES.flatMap((cls, ci) => {
+    const gear: Record<string, string> = {};
+    for (const u of UNIQUES) if (u.cls === cls || (u.cls === null && !gear[u.slot])) gear[u.slot] = `mythic@${u.id}`;
+    const alt: Record<string, string> = { ...gear };
+    for (const u of UNIQUES) if (u.cls === null) alt[u.slot] = `mythic@${u.id}`;
+    return [gear].map((g, k) => ({ cls, gear: g as EquippedTiers, race: RACE_IDS[(ci * 2 + k) % RACE_IDS.length] }));
+  });
+  return (
+    <main className="fixed inset-0 z-50 overflow-auto bg-[#2b2433] p-4">
+      {(["front", "side"] as HeroView[]).map((v) => (
+        <div key={v} className="flex items-end gap-0">
+          {looks.map((l, i) => (
+            <PaperDoll key={i} view={v} appearance={{ ...DEFAULT_APPEARANCE, race: l.race, skinTone: RACES[l.race].skinTones[0], hairStyle: i % 10, hairColor: i % 12 }} cls={l.cls} gear={l.gear} scale={5} animate={false} />
+          ))}
+        </div>
+      ))}
+    </main>
+  );
+}
+
 export function AuraPreview() {
-  const view: HeroView = typeof window !== "undefined" && new URLSearchParams(location.search).get("view") === "side" ? "side" : "front";
+  const search = useSyncExternalStore(() => () => {}, () => location.search, () => null);
+  if (search === null) return null;
+  const q = new URLSearchParams(search);
+  if (q.get("u")) return <UniquesShowcase />;
+  const view: HeroView = q.get("view") === "side" ? "side" : "front";
   return (
     <main className="fixed inset-0 z-50 overflow-auto bg-[#2b2433] p-3" data-testid="aura-grid">
       {RACE_IDS.map((race, ri) => (
