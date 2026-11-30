@@ -24,12 +24,41 @@ Lady and the Tramp | R
 One Hundred and One Dalmatians | 101 Dalmatians | R
 Wreck-It Ralph | R
 Big Hero 6 | R
+Dumbo | R
+Alice in Wonderland | R
+Frozen II | R
+Moana 2 | R
+Brother Bear | R
+The Fox and the Hound | R
+The Sword in the Stone | R
+The Rescuers | R
+Raya and the Last Dragon | Raya | R
+Ralph Breaks the Internet | Wreck-It Ralph 2 | R
+Zootopia 2 | Zootropolis 2 | R
+Chicken Little | R
+The Many Adventures of Winnie the Pooh | R
+Winnie the Pooh | R
+Wish | R
+Meet the Robinsons | R
 Tarzan | E
 The Hunchback of Notre Dame | E
 The Princess and the Frog | E
 Bolt | E
 The Aristocats | E
 Robin Hood | E
+Strange World | E
+Fantasia 2000 | E
+Dinosaur | E
+Home on the Range | E
+The Rescuers Down Under | E
+Oliver & Company | E
+The Great Mouse Detective | E
+Saludos Amigos | E
+The Three Caballeros | E
+Make Mine Music | E
+Fun and Fancy Free | E
+Melody Time | E
+The Adventures of Ichabod and Mr. Toad | Ichabod and Mr. Toad | E
 Fantasia | L
 The Emperor's New Groove | L
 Treasure Planet | L
@@ -93,12 +122,105 @@ Daredevil | R
 Gamora | R
 Cyclops | R
 Silver Surfer | R
+Wasp | Janet van Dyne; Hope van Dyne | R
+War Machine | James Rhodes; Rhodey | R
+Winter Soldier | Bucky Barnes; Bucky | R
+Quicksilver | R
+Jean Grey | Phoenix | R
+Rogue | R
+Gambit | R
+Professor X | Charles Xavier; Professor Xavier | R
+Beast | Hank McCoy | R
+Iceman | R
+Blade | R
+The Punisher | Frank Castle | R
+Mister Fantastic | Mr. Fantastic; Reed Richards | R
+Invisible Woman | Sue Storm | R
+Human Torch | Johnny Storm | R
+The Thing | Ben Grimm | R
+Jessica Jones | R
+Drax the Destroyer | Drax | R
+Nick Fury | R
 Moon Knight | E
 Shang-Chi | E
 She-Hulk | E
 Ghost Rider | E
 Ms. Marvel | Kamala Khan | E
 Luke Cage | E
+Colossus | E
+Kitty Pryde | Shadowcat | E
+Psylocke | E
+Jubilee | E
+Cable | E
+Domino | E
+Elektra | E
+Nova | E
+Mantis | E
+Nebula | E
+Adam Warlock | E
+Valkyrie | E
+Okoye | E
+Shuri | E
+Spider-Woman | Jessica Drew | E
+Spider-Gwen | Ghost-Spider; Gwen Stacy | E
+Miles Morales | E
+Captain Britain | E
+America Chavez | E
+Kate Bishop | E
+Yelena Belova | E
+Hercules | E
+Namor | Namor the Sub-Mariner; Sub-Mariner | E
+Beta Ray Bill | E
+Cloak | E
+Dagger | E
+Wonder Man | E
+Tigra | E
+Hellcat | E
+Mockingbird | E
+Quake | Daisy Johnson | E
+Echo | E
+Wiccan | E
+Hulkling | E
+Ironheart | Riri Williams | E
+Dazzler | E
+Havok | E
+Polaris | E
+Archangel | Angel | E
+X-23 | Laura Kinney | E
+Bishop | E
+Forge | E
+Banshee | E
+Sunfire | E
+Multiple Man | E
+Moon Girl | E
+Sentry | E
+Black Knight | E
+Misty Knight | E
+Colleen Wing | E
+Howard the Duck | E
+Mighty Thor | Jane Foster | E
+Captain Mar-Vell | Mar-Vell | E
+Photon | Monica Rambeau | E
+Wong | E
+Clea | E
+Firestar | E
+Northstar | E
+Silk | E
+Power Man | E
+Cosmo the Spacedog | E
+Werewolf by Night | E
+Doctor Voodoo | E
+Patriot | E
+Sersi | E
+Emma Frost | E
+Magik | E
+Cannonball | E
+Sunspot | E
+Wolfsbane | E
+Mirage | E
+Thunderbird | E
+Warpath | E
+Darkhawk | E
 Nightcrawler | L
 Iron Fist | L
 Black Bolt | L
@@ -132,12 +254,132 @@ Arthur Weasley | R
 Percy Weasley | R
 Cho Chang | R
 Argus Filch | Filch | R
+Vernon Dursley | Uncle Vernon | R
+Petunia Dursley | Aunt Petunia | R
+Dudley Dursley | Dudley | R
+James Potter | R
+Lily Potter | R
+Bill Weasley | R
+Charlie Weasley | R
+Hedwig | R
+Buckbeak | R
+Nagini | R
+Professor Quirrell | Quirinus Quirrell; Quirrell | R
+Horace Slughorn | Slughorn | R
+Sybill Trelawney | Professor Trelawney; Trelawney | R
+Gellert Grindelwald | Grindelwald | R
+Barty Crouch Jr. | R
+Cornelius Fudge | Fudge | R
+Fenrir Greyback | R
+Narcissa Malfoy | R
+Vincent Crabbe | Crabbe | R
+Gregory Goyle | Goyle | R
+Seamus Finnigan | Seamus | R
+Dean Thomas | R
+Lavender Brown | R
+Oliver Wood | R
+Nearly Headless Nick | R
+Peeves | R
+Rita Skeeter | R
+Aragog | R
+Fawkes | R
+Griphook | R
+Garrick Ollivander | Ollivander; Mr. Ollivander | R
+Filius Flitwick | Professor Flitwick; Flitwick | R
 Peter Pettigrew | Wormtail | E
 Gilderoy Lockhart | Lockhart | E
 Nymphadora Tonks | Tonks | E
 Kingsley Shacklebolt | Shacklebolt | E
 Moaning Myrtle | E
 Alastor Moody | Mad-Eye Moody | E
+Pomona Sprout | Professor Sprout | E
+Crookshanks | E
+Scabbers | E
+Fluffy | E
+Norbert | E
+Errol | E
+Firenze | E
+Poppy Pomfrey | Madam Pomfrey | E
+Rolanda Hooch | Madam Hooch | E
+Barty Crouch Sr. | Bartemius Crouch | E
+Rufus Scrimgeour | E
+Pansy Parkinson | E
+Parvati Patil | E
+Padma Patil | E
+Lee Jordan | E
+Katie Bell | E
+Angelina Johnson | E
+Colin Creevey | E
+Dennis Creevey | E
+Ernie Macmillan | E
+Hannah Abbott | E
+Zacharias Smith | E
+Marcus Flint | E
+Blaise Zabini | E
+Cormac McLaggen | E
+Romilda Vane | E
+Susan Bones | E
+Justin Finch-Fletchley | E
+Millicent Bulstrode | E
+Marietta Edgecombe | E
+Michael Corner | E
+Terry Boot | E
+The Bloody Baron | E
+The Fat Friar | E
+The Grey Lady | Helena Ravenclaw | E
+Professor Binns | Cuthbert Binns | E
+Mrs Norris | E
+Mundungus Fletcher | E
+Aberforth Dumbledore | E
+Ariana Dumbledore | E
+Teddy Lupin | E
+Albus Severus Potter | E
+James Sirius Potter | E
+Lily Luna Potter | E
+Scorpius Malfoy | E
+Rose Weasley | E
+Hugo Weasley | E
+Winky | E
+Dedalus Diggle | E
+Elphias Doge | E
+Amos Diggory | E
+Igor Karkaroff | Karkaroff | E
+Madame Maxime | E
+Gabrielle Delacour | E
+Antonin Dolohov | E
+Yaxley | E
+Rodolphus Lestrange | E
+Augustus Rookwood | E
+Walden Macnair | E
+Alecto Carrow | E
+Amycus Carrow | E
+Pius Thicknesse | E
+Arabella Figg | Mrs. Figg | E
+Ludo Bagman | E
+Bertha Jorkins | E
+Marge Dursley | Aunt Marge | E
+Stan Shunpike | E
+Salazar Slytherin | E
+Godric Gryffindor | E
+Helga Hufflepuff | E
+Rowena Ravenclaw | E
+Nicolas Flamel | E
+Newt Scamander | E
+Grawp | E
+Fang | E
+Bane | E
+Merope Gaunt | E
+Marvolo Gaunt | E
+Morfin Gaunt | E
+Tom Riddle Sr. | E
+Hepzibah Smith | E
+Charity Burbage | E
+Wilhelmina Grubbly-Plank | E
+Hokey | E
+Ernie Prang | E
+Dirk Cresswell | E
+Mafalda Hopkirk | E
+Mykew Gregorovitch | Gregorovitch | E
 Kreacher | L
 Viktor Krum | Krum | L
 Fleur Delacour | Fleur | L
@@ -172,12 +414,131 @@ Count Dooku | R
 Jar Jar Binks | R
 The Mandalorian | Mando; Din Djarin | R
 Ahsoka Tano | Ahsoka | R
+Cassian Andor | Andor | R
+Rose Tico | R
+Supreme Leader Snoke | Snoke | R
+General Hux | Hux | R
+Maz Kanata | R
+K-2SO | R
+Jango Fett | R
+Watto | R
+Captain Rex | Rex | R
+Grand Admiral Thrawn | Thrawn | R
+Moff Gideon | R
+Bo-Katan Kryze | Bo-Katan | R
+Greedo | R
+Ezra Bridger | R
+Hera Syndulla | R
+Sabine Wren | R
+Kanan Jarrus | R
+Cad Bane | R
+Asajj Ventress | Ventress | R
+Fennec Shand | R
+Cara Dune | R
+Cal Kestis | R
+Mon Mothma | R
 General Grievous | E
 Admiral Ackbar | E
 Jyn Erso | E
 Wedge Antilles | E
 Grand Moff Tarkin | Tarkin | E
 Captain Phasma | E
+Saw Gerrera | E
+Chirrut Îmwe | E
+Baze Malbus | E
+Bodhi Rook | E
+Orson Krennic | Director Krennic; Krennic | E
+Galen Erso | E
+Qi'ra | E
+Tobias Beckett | Beckett | E
+Enfys Nest | E
+Dryden Vos | E
+L3-37 | E
+Zam Wesell | E
+Sebulba | E
+Shmi Skywalker | E
+Owen Lars | Uncle Owen | E
+Beru Lars | Aunt Beru | E
+Biggs Darklighter | E
+Bail Organa | E
+Ki-Adi-Mundi | E
+Plo Koon | E
+Kit Fisto | E
+Aayla Secura | E
+Shaak Ti | E
+Luminara Unduli | E
+Barriss Offee | E
+Yaddle | E
+Commander Cody | E
+Savage Opress | E
+Hondo Ohnaka | E
+Zeb Orrelios | Zeb | E
+Chopper | C1-10P | E
+Greef Karga | E
+IG-11 | E
+The Armorer | E
+Cobb Vanth | E
+Kuiil | E
+Peli Motto | E
+Migs Mayfeld | E
+Luthen Rael | E
+Dedra Meero | E
+Syril Karn | E
+Bix Caleen | E
+Admiral Piett | E
+General Veers | E
+Moff Jerjerrod | E
+Nien Nunb | E
+Bib Fortuna | E
+Oola | E
+Dengar | E
+IG-88 | E
+4-LOM | E
+Zuckuss | E
+Porkins | E
+Vice Admiral Holdo | Holdo | E
+DJ | E
+Zorii Bliss | E
+Babu Frik | E
+Jannah | E
+Allegiant General Pryde | E
+Lor San Tekka | E
+Unkar Plutt | E
+Baylan Skoll | E
+Shin Hati | E
+Morgan Elsbeth | E
+Omega | E
+Hunter | E
+Wrecker | E
+Crosshair | E
+Echo | E
+Tech | E
+Nute Gunray | E
+Boss Nass | E
+Captain Panaka | E
+Darth Plagueis | E
+Darth Bane | E
+Rancor | E
+Sy Snootles | E
+BD-1 | E
+Merrin | E
+Cere Junda | E
+Greez Dritus | E
+Mother Talzin | E
+Fifth Brother | E
+Seventh Sister | E
+Grand Inquisitor | E
+Second Sister | E
+Reva | E
+Osha Aniseya | Osha | E
+Mae Aniseya | Mae | E
+Qimir | The Stranger | E
+Master Sol | Sol | E
+Rotta the Hutt | Rotta | E
+Ziro the Hutt | E
+Pre Vizsla | E
+Satine Kryze | Duchess Satine | E
+Depa Billaba | E
 Bossk | L
 Lobot | L
 Wicket | L
@@ -234,11 +595,72 @@ Emily Waltham | Emily | R
 Jack Geller | Jack | R
 Judy Geller | Judy | R
 Emma Geller | Emma | R
+Jill Green | R
+Amy Green | R
+Pete Becker | R
+Barry Farber | Barry | R
+Gavin Mitchell | R
+Will Colbert | R
+Phoebe Abbott | R
+Alice Knight | R
+Nora Bing | R
+Charles Bing | Helena Handbasket | R
+Julie | R
+Duncan | R
+David | R
+Frank Buffay Sr. | R
 Mr. Heckles | Heckles | E
 Estelle Leonard | Estelle | E
 Paolo | E
 Tag Jones | Tag | E
 Frank Buffay Jr. | Frank Jr | E
+Sandra Green | E
+Leonard Green | Dr. Green | E
+Gloria Tribbiani | E
+Joey Tribbiani Sr. | E
+Mary Angela | E
+Dina | E
+Tina Tribbiani | E
+Gina | E
+Cookie | E
+Veronica | E
+Mary Therese | E
+Fun Bobby | E
+Paul Stevens | E
+Elizabeth Stevens | E
+Mona | E
+Bonnie | E
+Cheryl | E
+Erin | E
+Kate Miller | E
+Danny | E
+Mark Robinson | E
+Joshua Burgin | E
+Joanna | E
+Sophie | E
+Mr. Zelner | E
+Russ | E
+Erica | E
+Gary | E
+Vince | E
+Jason | E
+Ethan | E
+Alan | E
+Timothy Burke | E
+Chip Matthews | E
+Amanda Buffamonteezi | E
+The Chick | E
+The Duck | E
+Hugsy | E
+Lily Buffay | E
+Frank Jr. Jr. | E
+Leslie Buffay | E
+Dr. Drake Ramoray | Drake Ramoray | E
+Aurora | E
+Ryan | E
+Kim Clozzi | E
+Paul the Wine Guy | E
+Mindy | E
 Janine Lacroix | Janine | L
 Charlie Wheeler | Charlie | L
 Kathy | L
@@ -271,12 +693,114 @@ Comic Book Guy | R
 Groundskeeper Willie | Willie | R
 Otto Mann | Otto | R
 Edna Krabappel | Mrs. Krabappel | R
+Mona Simpson | R
+Abraham Simpson | R
+Santa's Little Helper | R
+Snowball II | R
+Sideshow Mel | R
+Itchy | R
+Scratchy | R
+Martin Prince | R
+Jimbo Jones | Jimbo | R
+Kearney | R
+Dolph | R
+Todd Flanders | R
+Rod Flanders | R
+Maude Flanders | R
+Reverend Lovejoy | R
+Helen Lovejoy | R
+Superintendent Chalmers | R
+Agnes Skinner | R
+Mayor Quimby | R
+Fat Tony | R
+Snake | R
+Bumblebee Man | R
+Rainier Wolfcastle | R
+Duffman | R
+Kirk Van Houten | R
+Luann Van Houten | R
+Dr. Nick Riviera | Dr. Nick | R
+Kang | R
+Kodos | R
+Herb Powell | R
 Lenny Leonard | Lenny | E
 Carl Carlson | Carl | E
 Dr. Hibbert | Julius Hibbert | E
 Professor Frink | Frink | E
 Kent Brockman | E
 Troy McClure | E
+Sherri and Terri | E
+Brandine | E
+Elizabeth Hoover | Miss Hoover | E
+Lou | E
+Eddie | E
+Sea Captain | Captain McCallister | E
+Old Jewish Man | E
+Jasper | E
+Lunchlady Doris | E
+Uter | E
+Wendell | E
+Manjula | E
+Sanjay | E
+Jacqueline Bouvier | E
+Clancy Bouvier | E
+Ling Bouvier | E
+Bleeding Gums Murphy | E
+Squeaky-Voiced Teen | E
+Blinky | E
+Frank Grimes | Grimey | E
+Drederick Tatum | E
+Artie Ziff | E
+Lurleen Lumpkin | E
+Allison Taylor | E
+Lyle Lanley | E
+Hank Scorpio | E
+Jebediah Springfield | E
+Arnie Pye | E
+Judge Snyder | E
+Cookie Kwan | E
+Lindsey Naegle | E
+Ruth Powers | E
+Laura Powers | E
+Mr. Teeny | E
+Princess Kashmir | E
+Plopper | Spider-Pig | E
+Crazy Cat Lady | Eleanor Abernathy | E
+Larry Burns | E
+Rich Texan | E
+Database | E
+Akira | E
+Johnny Tightlips | E
+Legs | E
+Louie | E
+Dewey Largo | Mr. Largo | E
+Cecil Terwilliger | E
+Gabbo | E
+Poochie | E
+Roy | E
+Bill and Marty | E
+Sideshow Raheem | E
+Jessica Lovejoy | E
+Lewis | E
+Janey Powell | E
+Hugo Simpson | E
+Mrs. Glick | E
+Raphael | Wiseguy | E
+Shauna Chalmers | E
+Booberella | E
+Captain Lance Murdock | Lance Murdock | E
+Rex Banner | E
+Lugash | E
+Herman | E
+Gerald | One-Eyebrow Baby | E
+Bobo | E
+Mr. Sparkle | E
+Pinchy | E
+Stampy | E
+Jub-Jub | E
+Sarah Wiggum | E
+Bernice Hibbert | E
+Scott Christian | E
 Hans Moleman | L
 Disco Stu | L
 Cletus | L
@@ -305,11 +829,86 @@ Damien Thorn | Damien | R
 Carrie White | Carrie | R
 M3GAN | Megan | R
 Art the Clown | R
+Frankenstein's Monster | Frankenstein; The Monster | R
+The Wolf Man | R
+The Mummy | Imhotep | R
+Count Orlok | Nosferatu | R
+Regan MacNeil | Regan | R
+Kayako | R
+Tiffany Valentine | Tiffany | R
+The Creeper | R
+Buffalo Bill | R
+Annie Wilkes | R
+Xenomorph | The Alien | R
+The Predator | R
+The Thing | R
+The Invisible Man | R
+Pearl | R
+The Grabber | R
+Bughuul | Mr. Boogie | R
+Billy the Puppet | Billy | R
+Cujo | R
+Mrs. Bates | Norma Bates | R
 Valak | The Nun | E
 Captain Spaulding | E
 Pamela Voorhees | E
 Esther | E
 The Babadook | E
+Toshio | E
+The Blob | E
+The Bride of Frankenstein | E
+Harry Warden | E
+The Fisherman | Ben Willis | E
+Otis Driftwood | E
+Baby Firefly | E
+Mick Taylor | E
+Sam | E
+The Tethered | E
+The Strangers | E
+Angela Baker | E
+Herbert West | E
+Seth Brundle | Brundlefly | E
+Christine | E
+Slender Man | E
+The Gill-man | Creature from the Black Lagoon | E
+Mr. Hyde | Dr. Jekyll | E
+Krampus | E
+Billy Loomis | E
+Stu Macher | E
+Amanda Young | E
+Mark Hoffman | E
+Chop Top | E
+Drayton Sawyer | E
+The Djinn | Wishmaster | E
+Dr. Giggles | E
+Deadites | E
+Henrietta Knowby | E
+The Crooked Man | E
+Bathsheba | E
+Kandarian Demon | E
+Pyramid Head | E
+Mama | E
+Zuni Fetish Doll | E
+Jaws | The Shark; Bruce | E
+The Collector | E
+Dr. Frankenstein | Victor Frankenstein | E
+Asa Vajda | E
+Ghoulies | E
+Mr. Barlow | Kurt Barlow | E
+Zelda | E
+Church | E
+Gage Creed | E
+The Entity | E
+Dollface | E
+Man in the Mask | E
+Rose the Hat | E
+Chatterer | E
+Butterball | E
+The Smile Entity | E
+Stripe | E
+Black Phillip | E
+Lipstick-Face Demon | E
+The Bride in Black | E
 Leprechaun | L
 Pumpkinhead | L
 The Tall Man | L
@@ -342,12 +941,74 @@ Ben-Hur | R
 No Country for Old Men | R
 The King's Speech | R
 Moonlight | R
+Lawrence of Arabia | R
+Amadeus | R
+Platoon | R
+The Sting | R
+Annie Hall | R
+Unforgiven | R
+A Beautiful Mind | R
+Shakespeare in Love | R
+The Hurt Locker | R
+Birdman | Birdman or (The Unexpected Virtue of Ignorance) | R
+The Shape of Water | R
+Green Book | R
+Spotlight | R
+Nomadland | R
+CODA | R
+Anora | R
+The Artist | R
+Crash | R
+Gandhi | R
+The Deer Hunter | R
+West Side Story | R
+My Fair Lady | R
+Out of Africa | R
+The English Patient | R
+The Apartment | R
+All About Eve | R
+On the Waterfront | R
+The French Connection | R
+Midnight Cowboy | R
+Patton | R
+Driving Miss Daisy | R
+The Last Emperor | R
 American Beauty | E
 Dances with Wolves | E
 Chicago | E
 Million Dollar Baby | E
 Argo | E
 12 Years a Slave | E
+All Quiet on the Western Front | E
+Grand Hotel | E
+It Happened One Night | E
+Mutiny on the Bounty | E
+The Great Ziegfeld | E
+The Life of Emile Zola | E
+You Can't Take It with You | E
+Rebecca | E
+How Green Was My Valley | E
+Mrs. Miniver | E
+Going My Way | E
+The Lost Weekend | E
+The Best Years of Our Lives | E
+Gentleman's Agreement | E
+Hamlet | E
+All the King's Men | E
+An American in Paris | E
+The Greatest Show on Earth | E
+From Here to Eternity | E
+Around the World in 80 Days | Around the World in Eighty Days | E
+The Bridge on the River Kwai | E
+Gigi | E
+Tom Jones | E
+A Man for All Seasons | E
+In the Heat of the Night | E
+Oliver! | E
+Kramer vs. Kramer | Kramer versus Kramer | E
+Ordinary People | E
+Chariots of Fire | E
+Terms of Endearment | E
 Marty | L
 Wings | L
 Cavalcade | L
@@ -378,12 +1039,158 @@ That '70s Show | R
 Married... with Children | R
 Community | R
 New Girl | R
+Will & Grace | R
+Mork & Mindy | R
+Three's Company | R
+The Cosby Show | R
+Family Matters | R
+Full House | R
+Home Improvement | R
+Roseanne | R
+Everybody Hates Chris | R
+The Jeffersons | R
+All in the Family | R
+The Mary Tyler Moore Show | R
+The Dick Van Dyke Show | R
+The Andy Griffith Show | R
+The Honeymooners | R
+Gilligan's Island | R
+The Brady Bunch | R
+The Addams Family | R
+Bewitched | R
+Only Fools and Horses | R
+Blackadder | R
+Red Dwarf | R
+Mr. Bean | R
+Father Ted | R
+The IT Crowd | R
+Peep Show | R
+The Vicar of Dibley | R
+Keeping Up Appearances | R
+Gavin & Stacey | R
+The Inbetweeners | R
+Abbott Elementary | R
+The Good Place | R
 Happy Days | E
 I Love Lucy | E
 M*A*S*H | E
 The Golden Girls | E
 30 Rock | E
 Curb Your Enthusiasm | E
+Ted Lasso | E
+Superstore | E
+The Simpsons | E
+Family Guy | E
+King of the Hill | E
+Bob's Burgers | E
+Futurama | E
+American Dad! | E
+Archer | E
+Mom | E
+Young Sheldon | E
+The Middle | E
+The Goldbergs | E
+Black-ish | E
+Fresh Off the Boat | E
+Mike & Molly | E
+2 Broke Girls | E
+What We Do in the Shadows | E
+Veep | E
+Silicon Valley | E
+Broad City | E
+Atlanta | E
+Insecure | E
+Master of None | E
+Unbreakable Kimmy Schmidt | E
+Sex and the City | E
+Girls | E
+Last Man Standing | E
+The King of Queens | E
+My Wife and Kids | E
+Reba | E
+Martin | E
+Living Single | E
+Sister, Sister | E
+Good Times | E
+Sanford and Son | E
+The Bob Newhart Show | E
+Leave It to Beaver | E
+The Partridge Family | E
+The Munsters | E
+I Dream of Jeannie | E
+Get Smart | E
+The Beverly Hillbillies | E
+Hogan's Heroes | E
+Laverne & Shirley | E
+Diff'rent Strokes | E
+Who's the Boss? | E
+Growing Pains | E
+Family Ties | E
+Perfect Strangers | E
+Step by Step | E
+Boy Meets World | E
+Saved by the Bell | E
+Sabrina the Teenage Witch | E
+Mad About You | E
+Spin City | E
+3rd Rock from the Sun | E
+The Nanny | E
+Wings | E
+Murphy Brown | E
+WKRP in Cincinnati | E
+Barney Miller | E
+ALF | E
+iCarly | E
+Hannah Montana | E
+Wizards of Waverly Place | E
+That's So Raven | E
+The Suite Life of Zack & Cody | E
+Drake & Josh | E
+The Mindy Project | E
+Happy Endings | E
+The Last Man on Earth | E
+Ghosts | E
+Only Murders in the Building | E
+Hacks | E
+The Larry Sanders Show | E
+My Name Is Earl | E
+The Wonder Years | E
+Absolutely Fabulous | E
+Are You Being Served? | E
+Dad's Army | E
+Porridge | E
+Open All Hours | E
+Last of the Summer Wine | E
+Miranda | E
+Men Behaving Badly | E
+The Young Ones | E
+Yes Minister | E
+Steptoe and Son | E
+One Foot in the Grave | E
+Bottom | E
+Spaced | E
+Black Books | E
+Outnumbered | E
+Mrs. Brown's Boys | E
+Derry Girls | E
+Not Going Out | E
+Friday Night Dinner | E
+'Allo 'Allo! | E
+Rising Damp | E
+The Royle Family | E
+Phoenix Nights | E
+I'm Alan Partridge | E
+Extras | E
+Fleabag | E
+Detectorists | E
+My Family | E
+Birds of a Feather | E
+Coupling | E
+The Good Life | E
+Hi-de-Hi! | E
+Corner Gas | E
+Kim's Convenience | E
+Letterkenny | E
 Taxi | L
 Newhart | L
 Night Court | L
@@ -412,12 +1219,58 @@ Kaa | R
 Governor Ratcliffe | Ratcliffe | R
 Shan Yu | R
 Yzma | R
+Iago | R
+Tamatoa | R
+Te Kā | R
+King Candy | Turbo | R
+Bellwether | Dawn Bellwether | R
+Professor Callaghan | Callaghan; Yokai | R
+Duke of Weselton | Weselton | R
+Shenzi | R
+Banzai | R
+Ed | R
+Lucifer | R
+Anastasia and Drizella | Stepsisters; Ugly Stepsisters | R
+Flotsam and Jetsam | R
+Pain and Panic | R
+Sheriff of Nottingham | R
+Sir Hiss | R
+Percival McLeach | McLeach | R
+Monstro | R
+King Magnifico | Magnifico | R
+Commander Rourke | Rourke; Lyle Tiberius Rourke | R
 Clayton | E
 Madame Medusa | Medusa | E
 Prince John | E
 Professor Ratigan | Ratigan | E
 The Horned King | E
 Sykes | E
+The Coachman | E
+Fidget | E
+Mr. Smee | Smee | E
+The Stabbington Brothers | E
+Creeper | E
+Amos Slade | E
+Helga Sinclair | E
+Scroop | E
+Dr. Calico | E
+Mr. Snoops | E
+Jasper and Horace | E
+Si and Am | E
+The Headless Horseman | E
+Alameda Slim | E
+Bowler Hat Guy | E
+Doris | E
+Foxy Loxy | E
+Captain Gantu | Gantu | E
+Zira | E
+Morgana | E
+LeFou | E
+Kronk | E
+Willie the Giant | E
+Kakamora | E
+Druun | E
+Brutus and Nero | E
 Edgar | L
 Chernabog | L
 Stromboli | L
@@ -446,12 +1299,109 @@ Zatanna | R
 Raven | R
 Starfire | R
 Swamp Thing | R
+Batwoman | R
+Red Hood | Jason Todd | R
+Huntress | R
+Oracle | R
+Kid Flash | Wally West | R
+Superboy | Conner Kent | R
+Power Girl | R
+Stargirl | R
+Wonder Girl | R
+Mera | R
+Black Adam | R
+Constantine | John Constantine | R
+Captain Atom | R
+The Question | R
+Mister Miracle | R
+Steel | R
+Krypto | R
+Peacemaker | R
+Lobo | R
+Hal Jordan | R
+John Stewart | R
+Guy Gardner | R
+Kyle Rayner | R
+Jessica Cruz | R
+Red Robin | Tim Drake | R
+Damian Wayne | R
 Beast Boy | E
 Hawkgirl | E
 Booster Gold | E
 Firestorm | E
 Static | Static Shock | E
 Plastic Man | E
+Katana | E
+Vixen | E
+Jonah Hex | E
+The Spectre | E
+Phantom Stranger | E
+Doctor Mid-Nite | E
+Wildcat | E
+Sandman | E
+Jay Garrick | E
+Impulse | Bart Allen | E
+Aqualad | E
+Speedy | E
+Arsenal | Roy Harper | E
+Big Barda | E
+Orion | E
+Animal Man | E
+Adam Strange | E
+Starman | E
+Hourman | E
+Mister Terrific | E
+Simon Baz | E
+Kilowog | E
+Bumblebee | E
+Etrigan the Demon | Etrigan | E
+Deadman | E
+Ragman | E
+Azrael | E
+Spoiler | Stephanie Brown | E
+Batwing | E
+Cassandra Cain | E
+Ambush Bug | E
+Mary Marvel | E
+Thunder | E
+Icon | E
+Fire | E
+Ice | E
+Red Tornado | E
+Tempest | E
+Miss Martian | E
+Robotman | E
+Batman Beyond | Terry McGinnis | E
+Rorschach | E
+Doctor Manhattan | Dr. Manhattan | E
+Nite Owl | E
+Silk Spectre | E
+The Comedian | E
+Donna Troy | Troia | E
+Atom Smasher | E
+Jade | E
+Obsidian | E
+Bloodsport | E
+Ted Kord | E
+Jaime Reyes | E
+Dick Grayson | E
+Barbara Gordon | E
+Jesse Quick | E
+Hawkwoman | E
+Wonder Twins | Zan and Jayna | E
+Aquagirl | E
+Manhunter | E
+Shining Knight | E
+Vigilante | E
+Nightshade | E
+Blue Devil | E
+Geo-Force | E
+Halo | E
+Black Orchid | E
+Madame Xanadu | E
+Cyclone | E
+Damage | E
+Natasha Irons | E
 The Atom | L
 Doctor Fate | L
 Black Lightning | L
@@ -476,11 +1426,72 @@ Clayface | R
 Hush | R
 Deathstroke | R
 Talia al Ghul | R
+Deadshot | R
+Solomon Grundy | R
+Professor Pyg | R
+Court of Owls | R
+Ratcatcher | R
+Tweedledum and Tweedledee | R
+Lady Shiva | R
+Carmine Falcone | Falcone | R
+Clock King | R
+Joe Chill | R
+The Batman Who Laughs | R
+Lock-Up | R
+Electrocutioner | R
+Anarky | R
+Copperhead | R
 Man-Bat | E
 Victor Zsasz | Zsasz | E
 Black Mask | E
 Firefly | E
 The Ventriloquist | E
+Talon | E
+Maxie Zeus | E
+Cluemaster | E
+KGBeast | E
+Sal Maroni | Maroni | E
+Rupert Thorne | E
+Egghead | E
+King Tut | E
+Bookworm | E
+Doctor Phosphorus | E
+Great White Shark | E
+The Mad Monk | E
+Crazy Quilt | E
+Holiday | E
+Magpie | E
+Scarface | E
+Dollmaker | E
+Mutant Leader | E
+Spellbinder | E
+Inque | E
+Blight | E
+Owlman | E
+Doctor Death | E
+The Reaper | E
+Red Hood | E
+Joker's Daughter | E
+Gearhead | E
+Nocturna | E
+Signalman | E
+Black Spider | E
+Lady Vic | E
+Zeiss | E
+David Cain | E
+Penny Plunderer | E
+Roxy Rocket | E
+Baby Doll | E
+Cavalier | E
+Polka-Dot Man | E
+Louie the Lilac | E
+Shame | E
+False Face | E
+Minstrel | E
+Mister Bloom | E
+Abattoir | E
+Nyssa al Ghul | E
+Firebug | E
 Calendar Man | L
 Killer Moth | L
 Hugo Strange | L
@@ -506,10 +1517,45 @@ King Harold | R
 Queen Lillian | R
 Magic Mirror | R
 Rumpelstiltskin | R
+Humpty Dumpty | R
+Goldilocks | R
+Death | The Wolf | R
+Big Jack Horner | Jack Horner | R
+Perrito | R
+Snow White | R
+Cinderella | R
+Sleeping Beauty | R
+Rapunzel | R
+Captain Hook | R
+Robin Hood | Monsieur Hood | R
+Farkle | R
+Fergus | R
+Felicia | R
 Artie | Arthur Pendragon | E
 Merlin | E
 Doris | E
 Dronkeys | E
+Mama Bear | E
+Papa Bear | E
+Baby Bear | E
+Three Bears | E
+Jack and Jill | E
+Mabel | E
+Lancelot | E
+Pied Piper | E
+Butter Pants | E
+Gretched | E
+Muffin Man | E
+Geppetto | E
+Peter Pan | E
+Tinker Bell | E
+Cyclops | E
+Ethical Bug | E
+Mama Luna | E
+Imelda | E
+Golden Goose | E
+Merry Men | E
+Wicked Witch | E
 Mongo | L
 Cookie | L
 Brogan | L
@@ -538,12 +1584,54 @@ Emperor Zurg | Zurg | R
 Mrs. Potato Head | R
 Sarge | R
 Bonnie | R
+Lenny | R
+Mr. Spell | R
+Etch | R
+RC | R
+Hannah | R
+Molly | R
+Mrs. Davis | Andy's Mom | R
+Ducky | R
+Bunny | R
+Giggle McDimples | R
+Benson | R
+Dolly | R
+Chuckles | R
+Peas-in-a-Pod | R
+Buster | R
+Babyface | R
+Billy, Goat and Gruff | Bo Peep's sheep | R
 Wheezy | E
 Al McWhiggin | Al | E
 Duke Caboom | E
 Gabby Gabby | E
 Big Baby | E
 Mr. Pricklepants | E
+Stretch | E
+Chunk | E
+Twitch | E
+Sparks | E
+Bookworm | E
+Totoro | E
+Geri | Geri the Cleaner | E
+Sox | E
+Izzy Hawthorne | Izzy | E
+Alisha Hawthorne | E
+Mr. Shark | E
+Rocky Gibraltar | E
+Janie | E
+Hand-in-the-Box | E
+Snake | E
+Robot | E
+Barrel of Monkeys | E
+Harmony | E
+Margaret | E
+Dragon | E
+Mr. Mike | E
+Mrs. Nesbit | E
+Tour Guide Barbie | E
+Utility Belt Buzz | E
+Old Timer | E
 Trixie | L
 Buttercup | L
 Chatter Telephone | L
@@ -577,12 +1665,138 @@ Catelyn Stark | Catelyn | R
 Stannis Baratheon | Stannis | R
 Melisandre | Red Woman | R
 The Night King | R
+Lyanna Mormont | R
+Bronn | R
+Gregor Clegane | The Mountain | R
+Ygritte | R
+Tormund Giantsbane | Tormund | R
+Mance Rayder | R
+Gilly | R
+Shae | R
+Talisa Stark | Talisa | R
+Roose Bolton | R
+Walder Frey | R
+Euron Greyjoy | R
+Yara Greyjoy | R
+Ellaria Sand | R
+Tommen Baratheon | Tommen | R
+Renly Baratheon | Renly | R
+Shireen Baratheon | Shireen | R
+Viserys Targaryen | Viserys | R
+Rickon Stark | Rickon | R
+Jaqen H'ghar | R
+Syrio Forel | R
+High Sparrow | R
+Qyburn | R
+Grand Maester Pycelle | Pycelle | R
+Daario Naharis | R
+Barristan Selmy | R
+Drogon | R
+Ghost | R
 Davos Seaworth | Davos | E
 Oberyn Martell | Oberyn | E
 Margaery Tyrell | Margaery | E
 Jorah Mormont | Jorah | E
 Gendry | E
 Missandei | E
+Jeor Mormont | E
+Alliser Thorne | E
+Maester Aemon | E
+Lysa Arryn | E
+Robin Arryn | E
+Balon Greyjoy | E
+Doran Martell | E
+Myrcella Baratheon | E
+Rhaegar Targaryen | E
+Aerys Targaryen | The Mad King | E
+Lyanna Stark | E
+Benjen Stark | E
+Meera Reed | E
+Jojen Reed | E
+Osha | E
+The Waif | E
+Septa Unella | E
+Loras Tyrell | E
+Mace Tyrell | E
+Xaro Xhoan Daxos | E
+Doreah | E
+Ros | E
+Thoros of Myr | E
+Beric Dondarrion | E
+Yoren | E
+Rodrik Cassel | E
+Maester Luwin | E
+Old Nan | E
+Dickon Tarly | E
+Randyll Tarly | E
+Lancel Lannister | E
+Kevan Lannister | E
+Janos Slynt | E
+Olly | E
+Dolorous Edd | Eddison Tollett | E
+Grenn | E
+Pypar | Pyp | E
+Craster | E
+Three-Eyed Raven | E
+Wun Wun | E
+Nymeria | E
+Rhaegal | E
+Viserion | E
+Summer | E
+Shaggydog | E
+Grey Wind | E
+Lady | E
+Hizdahr zo Loraq | E
+Mirri Maz Duur | E
+Ilyn Payne | E
+Meryn Trant | E
+Myranda | E
+Obara Sand | E
+Nymeria Sand | E
+Tyene Sand | E
+Trystane Martell | E
+Selyse Baratheon | E
+Irri | E
+Rakharo | E
+Kraznys | E
+Locke | E
+Lady Crane | E
+Qhorin Halfhand | E
+Karl Tanner | E
+Orell | E
+Styr | E
+Rast | E
+Jory Cassel | E
+Septa Mordane | E
+Marillion | E
+Biter | E
+Polliver | E
+The Tickler | E
+Harwin | E
+Lommy | E
+Brynden Tully | The Blackfish | E
+Hoster Tully | E
+Lothar Frey | E
+Black Walder | E
+Roslin Frey | E
+Walda Frey | E
+Hallyne | E
+Mag the Mighty | E
+Leaf | E
+Quaithe | E
+Izembaro | E
+Ser Arthur Dayne | Arthur Dayne | E
+Howland Reed | E
+Yohn Royce | E
+Bowen Marsh | E
+Wyman Manderly | E
+Harald Karstark | E
+Rickard Karstark | E
+Ned Umber | E
+Alys Karstark | E
+Gared | E
+Will | E
+Waymar Royce | E
 Olenna Tyrell | Olenna | L
 Podrick Payne | Podrick | L
 Grey Worm | L
@@ -614,11 +1828,97 @@ Treebeard | R
 Gríma Wormtongue | Wormtongue | R
 Witch-king of Angmar | Witch-king | R
 Éomer | R
+Radagast | R
+Isildur | R
+Elendil | R
+The Balrog | Durin's Bane | R
+Shadowfax | R
+Nazgûl | Ringwraiths | R
+Lurtz | R
+Théodred | R
+Gamling | R
+Háma | R
+Quickbeam | R
+Goldberry | R
+Barliman Butterbur | Butterbur | R
+Fatty Bolger | Fredegar Bolger | R
+Lobelia Sackville-Baggins | Lobelia | R
+Bill the Pony | R
+Gaffer Gamgee | Hamfast Gamgee | R
+Old Man Willow | R
+Gwaihir | R
 Denethor | E
 Tom Bombadil | E
 Shelob | E
 Haldir | E
 Celeborn | E
+Bill Ferny | E
+Beregond | E
+Bergil | E
+Prince Imrahil | Imrahil | E
+Grishnákh | E
+Uglúk | E
+Shagrat | E
+Gorbag | E
+Mouth of Sauron | E
+Erkenbrand | E
+Gil-galad | E
+Círdan | E
+Barrow-wights | E
+Ioreth | E
+Elanor Gamgee | E
+Lotho Sackville-Baggins | E
+Ted Sandyman | E
+Déagol | E
+Elladan | E
+Elrohir | E
+Glóin | E
+Thranduil | E
+Madril | E
+Halbarad | E
+Smaug | E
+Morgoth | E
+Khamûl | E
+Brego | E
+Snowmane | E
+Hasufel | E
+Arod | E
+Damrod | E
+Mablung | E
+Elfhelm | E
+Éothain | E
+Freda | E
+Mrs. Maggot | E
+Old Noakes | E
+Dáin Ironfoot | Dain | E
+Balin | E
+Ori | E
+Durin | E
+Celebrían | E
+Thorin Oakenshield | Thorin | E
+Watcher in the Water | E
+Snaga | E
+Lugdush | E
+Mauhúr | E
+Sharku | E
+Grimbold | E
+Forlong | E
+Hirgon | E
+Angbor | E
+Dúnhere | E
+Ceorl | E
+Lagduf | E
+Ufthak | E
+Radbug | E
+Muzgash | E
+Robin Smallburrow | E
+Farmer Cotton | Tolman Cotton | E
+Folco Boffin | E
+Odo Proudfoot | Proudfoot | E
+Will Whitfoot | E
+Eglantine Took | E
+Paladin Took | E
+Saradoc Brandybuck | E
 Glorfindel | L
 Rosie Cotton | L
 Gothmog | L
@@ -689,11 +1989,91 @@ Sam Eagle | R
 Count von Count | The Count | R
 Scooter | R
 Rizzo the Rat | Rizzo | R
+Abby Cadabby | R
+Rosita | R
+Prairie Dawn | R
+Herry Monster | R
+Baby Bear | R
+Guy Smiley | R
+Two-Headed Monster | R
+Robin the Frog | Robin | R
+Uncle Deadly | R
+Crazy Harry | R
+Walter | R
+Lips | R
+Zoot | R
+Mahna Mahna | R
+Link Hogthrob | R
+Dr. Strangepork | R
+Bean Bunny | R
+Slimey the Worm | Slimey | R
 Dr. Teeth | E
 Camilla the Chicken | Camilla | E
 Pepe the King Prawn | Pepe | E
 Mr. Snuffleupagus | Snuffleupagus; Snuffy | E
 Telly Monster | Telly | E
+Sherlock Hemlock | E
+Hoots the Owl | E
+Barkley | E
+Julia | E
+Super Grover | E
+Murray Monster | E
+Frazzle | E
+Forgetful Jones | E
+Mr. Johnson | E
+Clifford | E
+Bobo the Bear | E
+Johnny Fiama | E
+Sal Minella | E
+Marvin Suggs | E
+The Snowths | E
+Wayne and Wanda | E
+Beauregard | E
+Thog | E
+Annie Sue | E
+Mildred Huxtable | E
+George the Janitor | E
+Hilda | E
+Constantine | E
+Andy and Randy Pig | E
+Baby Piggy | E
+Baby Kermit | E
+Baby Fozzie | E
+Baby Gonzo | E
+Grundgetta | E
+Dorothy | E
+Lefty the Salesman | E
+Kingston Livingston | E
+Polly Darton | E
+Big Mean Carl | E
+The Newsman | E
+Mean Mama | E
+Behemoth | E
+Gorgon Heap | E
+Spamela Hamderson | E
+Clueless Morgan | E
+Alice Snuffleupagus | E
+Granny Bird | E
+Bruno the Trashman | E
+Little Bird | E
+Countess von Backwards | E
+Benny Rabbit | E
+Louie | E
+Mae | E
+Tango | E
+Gabrielle | E
+Natasha | E
+Simon Soundman | E
+Biff and Sully | E
+Don Music | E
+Captain Vegetable | E
+Roosevelt Franklin | E
+The Amazing Mumford | E
+Bip Bippadotta | E
+Yip Yips | Martians | E
+Honkers | E
+Twiddlebugs | E
+Dinger | E
 Floyd Pepper | Floyd | L
 Janice | L
 Zoe | L
@@ -726,12 +2106,39 @@ The Polar Express | R
 Bridge of Spies | R
 Inferno | R
 Cloud Atlas | R
+Toy Story 2 | R
+Toy Story 3 | R
+Toy Story 4 | R
+That Thing You Do! | R
+The Ladykillers | R
+Saving Mr. Banks | R
+Extremely Loud & Incredibly Close | R
+A Beautiful Day in the Neighborhood | R
+Finch | R
+Pinocchio | R
+Dragnet | R
+Nothing in Common | R
+Punchline | R
+The Bonfire of the Vanities | R
 Turner & Hooch | E
 Charlie Wilson's War | E
 The Post | E
 A Man Called Otto | E
 News of the World | E
 Greyhound | E
+The Man with One Red Shoe | E
+Volunteers | E
+Every Time We Say Goodbye | E
+A Hologram for the King | E
+The Circle | E
+Asteroid City | E
+Here | E
+He Knows You're Alone | E
+Mazes and Monsters | E
+Radio Flyer | E
+The Phoenician Scheme | E
+The Simpsons Movie | E
+Ithaca | E
 Bachelor Party | L
 The Money Pit | L
 The 'Burbs | L
@@ -761,12 +2168,14 @@ Bridge of Spies | R
 The Color Purple | R
 Munich | R
 War Horse | R
+Amistad | R
 A.I. Artificial Intelligence | A.I. | E
 Indiana Jones and the Kingdom of the Crystal Skull | Kingdom of the Crystal Skull | E
 The Fabelmans | E
 Empire of the Sun | E
 The BFG | E
 The Post | E
+Twilight Zone: The Movie | E
 Duel | L
 1941 | L
 The Adventures of Tintin | Tintin | L
@@ -797,12 +2206,158 @@ Bluey | R
 The Powerpuff Girls | R
 Dexter's Laboratory | R
 King of the Hill | R
+American Dad! | R
+Archer | R
+BoJack Horseman | R
+Beavis and Butt-Head | R
+Daria | R
+Doug | R
+Hey Arnold! | R
+The Fairly OddParents | R
+Kim Possible | R
+Batman: The Animated Series | R
+Teen Titans | R
+Teen Titans Go! | R
+Ben 10 | R
+Samurai Jack | R
+Ed, Edd n Eddy | R
+Regular Show | R
+The Amazing World of Gumball | R
+Steven Universe | R
+X-Men: The Animated Series | R
+Transformers | R
+Inspector Gadget | R
+Captain Planet and the Planeteers | R
+Alvin and the Chipmunks | R
+The Smurfs | R
+Popeye | R
+Dragon Ball Z | R
+Naruto | R
+Sailor Moon | R
+Paw Patrol | R
+Fireman Sam | R
+Postman Pat | R
+Bob the Builder | R
 Animaniacs | E
 Pinky and the Brain | E
 Gravity Falls | E
 Rugrats | E
 Courage the Cowardly Dog | E
 DuckTales | E
+Arthur | E
+The Magic School Bus | E
+Recess | E
+The Legend of Korra | E
+Tiny Toon Adventures | E
+The Cleveland Show | E
+The Wild Thornberrys | E
+Rocket Power | E
+CatDog | E
+The Adventures of Jimmy Neutron | Jimmy Neutron | E
+Danny Phantom | E
+Invader Zim | E
+Gargoyles | E
+TaleSpin | E
+Darkwing Duck | E
+Chip 'n Dale: Rescue Rangers | Rescue Rangers | E
+Goof Troop | E
+Superman: The Animated Series | E
+Justice League | E
+Cow and Chicken | E
+Codename: Kids Next Door | E
+The Grim Adventures of Billy & Mandy | E
+Foster's Home for Imaginary Friends | E
+Over the Garden Wall | E
+Star vs. the Forces of Evil | E
+The Owl House | E
+Amphibia | E
+She-Ra | E
+Spider-Man: The Animated Series | E
+G.I. Joe | E
+My Little Pony | E
+Care Bears | E
+The Yogi Bear Show | Yogi Bear | E
+Top Cat | E
+The Pink Panther Show | E
+Woody Woodpecker | E
+Casper | E
+The Rocky and Bullwinkle Show | Rocky and Bullwinkle | E
+Wacky Races | E
+Hong Kong Phooey | E
+Jonny Quest | E
+Josie and the Pussycats | E
+Fat Albert | E
+Garfield and Friends | E
+Muppet Babies | E
+The Real Ghostbusters | E
+Sonic the Hedgehog | E
+Taz-Mania | E
+Freakazoid! | E
+Clifford the Big Red Dog | E
+Caillou | E
+Hey Duggee | E
+Danger Mouse | E
+Aaahh!!! Real Monsters | E
+Dragon Ball | E
+One Piece | E
+Digimon | E
+Yu-Gi-Oh! | E
+Attack on Titan | E
+Death Note | E
+Cowboy Bebop | E
+Neon Genesis Evangelion | E
+Fullmetal Alchemist | E
+Demon Slayer | E
+Jujutsu Kaisen | E
+My Hero Academia | E
+Astro Boy | E
+Speed Racer | E
+Voltron | E
+Doraemon | E
+Big Mouth | E
+Disenchantment | E
+F Is for Family | E
+Harley Quinn | E
+Invincible | E
+Arcane | E
+Castlevania | E
+Love, Death & Robots | E
+Aqua Teen Hunger Force | E
+The Boondocks | E
+The Loud House | E
+Mickey Mouse Clubhouse | E
+Doc McStuffins | E
+Sofia the First | E
+PJ Masks | E
+Daniel Tiger's Neighborhood | E
+Curious George | E
+Masha and the Bear | E
+Shaun the Sheep | E
+Pingu | E
+The Magic Roundabout | E
+Dogtanian and the Three Muskehounds | Dogtanian | E
+Batman Beyond | E
+Static Shock | E
+Young Justice | E
+Star Wars: The Clone Wars | The Clone Wars | E
+Star Wars Rebels | E
+Totally Spies! | E
+Code Lyoko | E
+Winx Club | E
+Total Drama | E
+Johnny Test | E
+Chowder | E
+Craig of the Creek | E
+Hilda | E
+Smiling Friends | E
+Robot Chicken | E
+Metalocalypse | E
+Æon Flux | Aeon Flux | E
+X-Men '97 | E
+Beast Wars | E
+The Penguins of Madagascar | E
+Kipper | E
+The Raccoons | E
 ThunderCats | L
 He-Man and the Masters of the Universe | He-Man | L
 Johnny Bravo | L
@@ -833,12 +2388,117 @@ The Great British Bake Off | Bake Off | R
 Queer Eye | R
 Hell's Kitchen | R
 Below Deck | R
+Top Chef | R
+Project Runway | R
+America's Next Top Model | R
+The Bachelorette | R
+Vanderpump Rules | R
+The Hills | R
+The Real World | R
+Teen Mom | R
+Catfish | R
+The Challenge | R
+Geordie Shore | R
+The Only Way Is Essex | TOWIE | R
+Made in Chelsea | R
+I'm a Celebrity... Get Me Out of Here! | I'm a Celebrity | R
+Gogglebox | R
+Come Dine with Me | R
+Wife Swap | R
+Supernanny | R
+Extreme Makeover: Home Edition | R
+MasterChef | R
+Kitchen Nightmares | R
+Deadliest Catch | R
+Pawn Stars | R
+Storage Wars | R
+The Biggest Loser | R
+The Masked Singer | R
+So You Think You Can Dance | R
+90 Day Fiancé | R
+Married at First Sight | R
+The Traitors | R
+Naked and Afraid | R
+Cops | R
 Pop Idol | E
 Fear Factor | E
 Duck Dynasty | E
 Selling Sunset | E
 The Osbournes | E
 Love Is Blind | E
+Dance Moms | E
+Say Yes to the Dress | E
+Laguna Beach | E
+Bachelor in Paradise | E
+Flavor of Love | E
+Rock of Love | E
+Pimp My Ride | E
+MTV Cribs | Cribs | E
+Punk'd | E
+16 and Pregnant | E
+Are You the One? | E
+Ex on the Beach | E
+Fixer Upper | E
+Property Brothers | E
+Love It or List It | E
+House Hunters | E
+Flip or Flop | E
+Cake Boss | E
+Cupcake Wars | E
+Chopped | E
+Nailed It! | E
+The Great British Sewing Bee | E
+Ice Road Truckers | E
+Dirty Jobs | E
+American Pickers | E
+Swamp People | E
+Gold Rush | E
+Alaskan Bush People | E
+Alone | E
+Man vs. Wild | E
+My 600-lb Life | E
+Hoarders | E
+Intervention | E
+Dog the Bounty Hunter | E
+Toddlers & Tiaras | E
+Here Comes Honey Boo Boo | E
+Sister Wives | E
+19 Kids and Counting | E
+Jon & Kate Plus 8 | E
+Little People, Big World | E
+The Circle | E
+Physical: 100 | E
+Squid Game: The Challenge | E
+Beast Games | E
+The Surreal Life | E
+Newlyweds: Nick and Jessica | E
+Making the Band | E
+Popstars | E
+Fame Academy | E
+Star Search | E
+America's Best Dance Crew | E
+Wipeout | E
+American Ninja Warrior | E
+Undercover Boss | E
+Secret Millionaire | E
+Bar Rescue | E
+Ink Master | E
+Southern Charm | E
+Perfect Match | E
+The Ultimatum: Marry or Move On | The Ultimatum | E
+Joe Millionaire | E
+Paradise Hotel | E
+Million Dollar Listing | E
+Gene Simmons Family Jewels | E
+Hogan Knows Best | E
+Shipwrecked | E
+Jackass | E
+Celebrity Big Brother | E
+Total Wipeout | E
+Siesta Key | E
+Summer House | E
+Love After Lockup | E
+Ghost Hunters | E
 Temptation Island | L
 The Simple Life | L
 Too Hot to Handle | L
@@ -870,12 +2530,69 @@ Arthur Christmas | R
 Klaus | R
 Fred Claus | R
 Last Christmas | R
+A Charlie Brown Christmas | R
+Christmas with the Kranks | R
+The Christmas Chronicles | R
+Office Christmas Party | R
+A Bad Moms Christmas | R
+The Night Before | R
+The Family Stone | R
+Nativity! | R
+The Santa Clause 2 | R
+The Santa Clause 3: The Escape Clause | The Santa Clause 3 | R
+Santa Claus: The Movie | R
+Home Alone 3 | R
+Violent Night | R
+Red One | R
+Spirited | R
+The Holdovers | R
+Trading Places | R
+Surviving Christmas | R
+The Princess Switch | R
+A Christmas Prince | R
 White Christmas | E
 Holiday Inn | E
 Krampus | E
 Gremlins | E
 Jack Frost | E
 Deck the Halls | E
+Jingle Jangle: A Christmas Journey | Jingle Jangle | E
+Daddy's Home 2 | E
+Scrooge | E
+Mickey's Christmas Carol | E
+Christmas in Connecticut | E
+The Bells of St. Mary's | E
+Meet Me in St. Louis | E
+Babes in Toyland | E
+Prancer | E
+Silent Night, Deadly Night | E
+Holidate | E
+Happiest Season | E
+The Man Who Invented Christmas | E
+A Boy Called Christmas | E
+Joyeux Noël | E
+Tokyo Godfathers | E
+Anna and the Apocalypse | E
+Unaccompanied Minors | E
+The Star | E
+The Nativity Story | E
+Get Santa | E
+Better Watch Out | E
+Rare Exports | E
+The Preacher's Wife | E
+Love Hard | E
+Falling for Christmas | E
+Mickey's Once Upon a Christmas | E
+Noel | E
+Rudolph the Red-Nosed Reindeer | E
+Frosty the Snowman | E
+The Snowman | E
+The Christmas Chronicles 2 | E
+Single All the Way | E
+Let It Snow | E
+Noelle | E
+Godmothered | E
+It's a Wonderful Knife | E
 The Bishop's Wife | L
 Black Christmas | L
 Ernest Saves Christmas | L
@@ -909,12 +2626,140 @@ Russian Doll | R
 Adolescence | R
 Never Have I Ever | R
 Arcane | R
+The Haunting of Hill House | R
+Outer Banks | R
+Ginny & Georgia | R
+The Night Agent | R
+Beef | R
+3 Body Problem | R
+Baby Reindeer | R
+Monster | Dahmer | R
+The Gentlemen | R
+Virgin River | R
+Shadow and Bone | R
+Locke & Key | R
+The Sandman | R
+One Piece | R
+Alice in Borderland | R
+Kingdom | R
+Elite | R
+Jessica Jones | R
+Luke Cage | R
+The Punisher | R
+Heartstopper | R
+Queen Charlotte: A Bridgerton Story | Queen Charlotte | R
+Maid | R
+Midnight Mass | R
+The Fall of the House of Usher | R
+Love, Death & Robots | R
+Making a Murderer | R
+Formula 1: Drive to Survive | Drive to Survive | R
+Nobody Wants This | R
 Daredevil | E
 Unbreakable Kimmy Schmidt | E
 The OA | E
 Grace and Frankie | E
 Big Mouth | E
 Altered Carbon | E
+The Haunting of Bly Manor | E
+Ripley | E
+The Diplomat | E
+Sweet Magnolias | E
+Firefly Lane | E
+Cowboy Bebop | E
+Narcos: Mexico | E
+Master of None | E
+The Kominsky Method | E
+Dead to Me | E
+The Politician | E
+Hollywood | E
+Ratched | E
+Maniac | E
+Atypical | E
+On My Block | E
+1899 | E
+Unorthodox | E
+The Watcher | E
+Inventing Anna | E
+GLOW | E
+Fuller House | E
+Girlboss | E
+Love | E
+F Is for Family | E
+Disenchantment | E
+Castlevania | E
+Blue Eye Samurai | E
+Tuca & Bertie | E
+Inside Job | E
+She-Ra and the Princesses of Power | E
+Voltron: Legendary Defender | E
+Trollhunters | E
+The Dragon Prince | E
+Iron Fist | E
+The Defenders | E
+Bloodline | E
+The Get Down | E
+Unbelievable | E
+When They See Us | E
+Wild Wild Country | E
+Chef's Table | E
+Cheer | E
+Too Hot to Handle | E
+Selling Sunset | E
+Love Is Blind | E
+Nailed It! | E
+The Circle | E
+Physical: 100 | E
+Is It Cake? | E
+Zero Day | E
+The Residence | E
+Black Doves | E
+The Perfect Couple | E
+Eric | E
+Sirens | E
+XO, Kitty | E
+The Lincoln Lawyer | E
+Lockwood & Co. | E
+Dead Boy Detectives | E
+Kaleidoscope | E
+Avatar: The Last Airbender | E
+Glamorous | E
+Lost in Space | E
+The Witcher: Blood Origin | E
+Raising Dion | E
+The Society | E
+Daybreak | E
+I Am Not Okay with This | E
+Space Force | E
+Kaos | E
+American Vandal | E
+Easy | E
+Santa Clarita Diet | E
+Marseille | E
+Chilling Adventures of Sabrina | E
+Grand Army | E
+The Irregulars | E
+Archive 81 | E
+Delhi Crime | E
+Sacred Games | E
+Sweet Home | E
+All of Us Are Dead | E
+Hellbound | E
+The Glory | E
+Club de Cuervos | E
+Fate: The Winx Saga | E
+Black Summer | E
+Gypsy | E
+Bonding | E
+Behind Her Eyes | E
+Clickbait | E
+Fool Me Once | E
+Bodkin | E
+The Recruit | E
+Painkiller | E
+The Brothers Sun | E
+Supacell | E
+Human Resources | E
 Hemlock Grove | L
 Lilyhammer | L
 Marco Polo | L
@@ -945,6 +2790,30 @@ Family Plot | E
 Suspicion | E
 Saboteur | E
 Topaz | E
+The Pleasure Garden | E
+The Mountain Eagle | E
+The Ring | E
+Downhill | E
+The Farmer's Wife | E
+Easy Virtue | E
+Champagne | E
+The Manxman | E
+Blackmail | E
+Juno and the Paycock | E
+Murder! | E
+The Skin Game | E
+Rich and Strange | E
+Number Seventeen | E
+Waltzes from Vienna | E
+Secret Agent | E
+Sabotage | E
+Young and Innocent | E
+Mr. & Mrs. Smith | E
+Stage Fright | E
+I Confess | E
+The Wrong Man | E
+The Paradine Case | E
+Under Capricorn | E
 The Lady Vanishes | L
 Foreign Correspondent | L
 The Trouble with Harry | L
@@ -973,12 +2842,142 @@ Seven of Nine | R
 Khan | Khan Noonien Singh | R
 Benjamin Sisko | Sisko | R
 Guinan | R
+Jonathan Archer | Captain Archer; Archer | R
+T'Pol | R
+Trip Tucker | Charles Tucker; Trip | R
+Chakotay | R
+Tom Paris | R
+B'Elanna Torres | R
+Kes | R
+Jadzia Dax | Dax | R
+Julian Bashir | Dr. Bashir; Bashir | R
+Miles O'Brien | O'Brien; Chief O'Brien | R
+Jake Sisko | R
+Nog | R
+Rom | R
+Martok | R
+Weyoun | R
+Michael Burnham | Burnham | R
+Saru | R
+Sylvia Tilly | Tilly | R
+Christine Chapel | Nurse Chapel; Chapel | R
+Janice Rand | R
+Lwaxana Troi | R
+Ro Laren | R
+Reginald Barclay | Barclay | R
+Lore | R
+Borg Queen | R
+Zefram Cochrane | R
+Sarek | R
+Hoshi Sato | R
+Malcolm Reed | R
+Travis Mayweather | R
+Phlox | R
+Ezri Dax | R
+Kai Winn | R
 Quark | E
 Odo | E
 Kira Nerys | Kira | E
 Tuvok | E
 Neelix | E
 The Doctor | EMH | E
+Gowron | E
+Philippa Georgiou | Georgiou | E
+Una Chin-Riley | E
+Carol Marcus | E
+Saavik | E
+Keiko O'Brien | E
+Morn | E
+Vic Fontaine | E
+Paul Stamets | Stamets | E
+Hugh Culber | Culber | E
+Gabriel Lorca | Lorca | E
+Cleveland Booker | Book | E
+La'an Noonien-Singh | La'an | E
+Alexander Rozhenko | E
+K'Ehleyr | E
+David Marcus | E
+Amanda Grayson | E
+Kor | E
+Kang | E
+Koloth | E
+Harry Mudd | E
+Cyrano Jones | E
+Gorn | E
+Soji Asha | E
+Raffi Musiker | E
+Cristóbal Rios | Rios | E
+Elnor | E
+Agnes Jurati | E
+Icheb | E
+Naomi Wildman | E
+Brad Boimler | Boimler | E
+Beckett Mariner | Mariner | E
+D'Vana Tendi | Tendi | E
+Sam Rutherford | Rutherford | E
+Carol Freeman | Captain Freeman | E
+Dal R'El | E
+Nero | E
+Krall | E
+Shinzon | E
+Tolian Soran | Soran | E
+Kruge | E
+General Chang | E
+Sybok | E
+V'Ger | E
+Hugh | E
+Liam Shaw | E
+Jack Crusher | E
+Edward Jellico | Jellico | E
+T'Pring | E
+Sela | E
+Leeta | E
+Ishka | E
+Kasidy Yates | E
+Kai Opaka | E
+Damar | E
+Brunt | E
+Grand Nagus Zek | Zek | E
+Michael Eddington | Eddington | E
+Thomas Riker | E
+Mot | E
+Seska | E
+Vorik | E
+Lon Suder | E
+Joe Carey | E
+Rachel Garrett | E
+Erik Pressman | E
+Locutus | E
+Admiral Cartwright | E
+Kyle Riker | E
+Robin Lefler | E
+Ensign Sito | E
+Dr. Pulaski | Katherine Pulaski; Pulaski | E
+Shelby | E
+Admiral Nechayev | E
+Spot | E
+Porthos | E
+Tribbles | E
+Lal | E
+Juliana Tainer | E
+Noonien Soong | E
+Arik Soong | E
+Altan Soong | E
+Erica Ortegas | E
+M'Benga | Joseph M'Benga | E
+Hemmer | E
+Pelia | E
+Sam Kirk | E
+Detmer | Keyla Detmer | E
+Owosekun | Joann Owosekun | E
+Ash Tyler | E
+L'Rell | E
+Voq | E
+Adira Tal | E
+Gray Tal | E
+Zora | E
+Rayner | E
+Vance | Charles Vance | E
 Garak | L
 Tasha Yar | L
 Christopher Pike | Pike | L
@@ -1009,12 +3008,104 @@ Tramp | R
 Max | R
 Pongo | R
 Hooch | R
+Goofy | R
+Perdita | R
+Nana | R
+Bruno | R
+Copper | R
+Dodger | R
+Spike | R
+Droopy | R
+Gnasher | R
+Dogmatix | Idefix | R
+Ren Höek | Ren | R
+Goddard | R
+Slinky Dog | Slinky | R
+Mr. Peabody | R
+Underdog | R
+Chase | R
+Marshall | R
+Skye | R
+Rubble | R
+Rocky | R
+Zuma | R
+Bingo | R
+Bandit | R
+Chilli | R
+Cujo | R
+Marmaduke | R
+Fang | R
+Einstein | R
+Huckleberry Hound | R
+Shadow | R
+Chance | R
+Air Bud | Buddy | R
 Benji | E
 Astro | E
 Eddie | E
 Scrappy-Doo | E
 Courage | E
 Muttley | E
+Balto | E
+White Fang | E
+Max (The Grinch) | Max the dog | E
+Gidget | E
+Frank the Pug | Frank | E
+Chief | E
+Tito | E
+Rita | E
+Georgette | E
+Jock | E
+Trusty | E
+Tyke | E
+Scamp | E
+Deputy Dawg | E
+McGruff the Crime Dog | McGruff | E
+Spuds MacKenzie | E
+Blue | E
+Fluffy | E
+Ace the Bat-Hound | E
+Dynomutt | E
+Petey | E
+Buck | E
+Togo | E
+Fly | E
+Rex | E
+Duke | E
+Sparky | E
+Zero | E
+Dante | E
+Bruiser | E
+Verdell | E
+Jerry Lee | E
+Augie Doggie | E
+Doggie Daddy | E
+Porkchop | E
+Pal | E
+Martha | E
+Dogtanian | E
+Hong Kong Phooey | E
+Patch | E
+Lucky | E
+Rolly | E
+Wellard | E
+Porthos | E
+Dogbert | E
+Pudsey | E
+Dougal | E
+Barkley | E
+Brain | E
+Fred Basset | E
+Mr. Pickles | E
+Bullet | E
+Hector | E
+Seymour | E
+Bouncer | E
+Precious | E
+Bolivar | E
+Ein | E
+Charlie | E
+Sam | Samantha | E
 Comet | L
 Wishbone | L
 Snowy | L
@@ -1045,12 +3136,74 @@ Marie | R
 Mittens | R
 Oliver | R
 Gumball | Gumball Watterson | R
+Mr. Bigglesworth | R
+Jonesy | R
+Church | R
+Mrs. Norris | R
+Hello Kitty | R
+Pink Panther | R
+Snagglepuss | R
+Meowth | R
+Sergeant Tibbs | R
+Sassy | R
+Milo | R
+Snowbell | R
+Mr. Tinkles | R
+Kitty Softpaws | R
+Nermal | R
+Arlene | R
+Benny the Ball | R
+Artemis | R
+Grizabella | R
+Macavity | R
+Pete | R
+Katz | R
+Goose | R
+Binx | Thackery Binx | R
+Scat Cat | R
+Rufus | R
+Mr. Jinx | R
 Bagpuss | E
 Jiji | E
 Catbus | E
 Luna | E
 Azrael | E
 Berlioz | E
+Choo-Choo | E
+Brain | E
+Muta | E
+The Baron | Baron Humbert von Gikkingen | E
+Persian | E
+Diana | E
+Tom Kitten | E
+Simon's Cat | E
+Rum Tum Tugger | E
+Mr. Mistoffelees | E
+Old Deuteronomy | E
+Skimbleshanks | E
+Jennyanydots | E
+Bustopher Jones | E
+Mungojerrie | E
+Rumpleteazer | E
+Krazy Kat | E
+Catbert | E
+Sylvester Jr. | E
+Butch | E
+Toodles Galore | E
+Nicole Watterson | E
+CatDog | E
+Orion | E
+Pyewacket | E
+Mehitabel | E
+Cat R. Waul | E
+Tiger | E
+Sagwa | E
+Spot | E
+Chococat | E
+Grumpy Cat | E
+Fritz the Cat | E
+Mog | E
+Oggy | E
 Toulouse | L
 Heathcliff | L
 Crookshanks | L
@@ -1080,12 +3233,73 @@ Holly Flax | Holly | R
 Roy Anderson | Roy | R
 Gabe Lewis | Gabe | R
 Karen Filippelli | Karen | R
+Bob Vance | R
+Deangelo Vickers | R
+Nate Nickerson | Nate | R
+Val Johnson | R
+Esther Bruegger | R
+Isabel Poreba | R
+Carol Stills | R
+Danny Cordray | R
+Robert Lipton | Senator Lipton | R
+Helene Beesly | R
+Cecelia Halpert | R
+Philip Halpert | R
+Phillip Schrute | R
+Sprinkles | R
+Brian Wittle | Brian | R
+Devon White | R
 Robert California | E
 David Wallace | E
 Jo Bennett | E
 Nellie Bertram | Nellie | E
 Todd Packer | E
 Clark Green | E
+Hunter | E
+Jessica | E
+Gil | E
+Stacy | E
+Hidetoshi Hasagawa | E
+Madge Madsen | E
+Lonny Collins | E
+Josh Porter | E
+Katy Moore | E
+Kenny Anderson | E
+Tony Gardner | E
+Donna | E
+Jake Palmer | E
+Mark | E
+Tom Halpert | E
+Pete Halpert | E
+Larry Meyers | E
+Concierge Marie | E
+Elizabeth | E
+Rolf Ahl | E
+Glenn | E
+Matt | E
+Jerry DiCanio | E
+Prison Mike | E
+Date Mike | E
+Michael Klump | E
+Bandit | E
+Princess Lady | E
+Garbage | E
+Teddy Wallace | E
+Rachael Wallace | E
+Jeb Schrute | E
+Fannie Schrute | E
+Brenda Matlowe | E
+Ed Truck | E
+Billy Merchant | E
+Nick | E
+Ben Franklin | E
+Martin Nash | E
+Mr. Brown | E
+Walter Bernard Sr. | E
+Walter Bernard Jr. | Walter Jr. | E
+Ellen Bernard | E
+Gerald Halpert | E
+Betsy Halpert | E
 Pete Miller | Plop | L
 Mose Schrute | Mose | L
 Hank Tate | Hank | L
@@ -1116,12 +3330,131 @@ Carnage | R
 Mysterio | R
 Vulture | R
 Electro | R
+Mephisto | R
+Crossbones | R
+Baron Mordo | R
+Malekith | R
+Surtur | R
+Ego | R
+Klaw | Ulysses Klaue | R
+Whiplash | R
+Obadiah Stane | Iron Monger | R
+The Mandarin | R
+Yellowjacket | Darren Cross | R
+Scorpion | R
+Rhino | R
+Shocker | R
+Hobgoblin | R
+Morbius | R
+Chameleon | R
+Mister Sinister | Mr. Sinister | R
+Purple Man | Kilgrave | R
+Arnim Zola | R
+Baron Strucker | R
+The Leader | R
+Enchantress | R
+Ebony Maw | R
+Dark Phoenix | R
+Gorr the God Butcher | Gorr | R
+Knull | R
+Justin Hammer | R
+Aldrich Killian | R
+Kaecilius | R
+Absorbing Man | R
+Mole Man | R
 Kraven the Hunter | Kraven | E
 The Lizard | E
 Abomination | E
 Taskmaster | E
 Bullseye | E
 Ronan the Accuser | Ronan | E
+Super-Skrull | E
+Annihilus | E
+Blackheart | E
+Batroc | E
+Hammerhead | E
+Tombstone | E
+Mister Negative | E
+Silvermane | E
+Jackal | E
+Morlun | E
+Cottonmouth | E
+Diamondback | E
+Viper | Madame Hydra | E
+Graviton | E
+Wrecker | E
+Maestro | E
+Onslaught | E
+Selene | E
+Shadow King | E
+Sebastian Shaw | E
+Toad | E
+Pyro | E
+Blob | E
+Omega Red | E
+Lady Deathstrike | E
+William Stryker | Stryker | E
+Bastion | E
+Cassandra Nova | E
+Exodus | E
+Stryfe | E
+High Evolutionary | E
+Immortus | E
+He Who Remains | E
+Proxima Midnight | E
+Corvus Glaive | E
+Cull Obsidian | E
+Diablo | E
+Puppet Master | E
+Wizard | E
+Moonstone | E
+Count Nefaria | E
+Fin Fang Foom | E
+Titanium Man | E
+Crimson Dynamo | E
+Ghost | E
+Yon-Rogg | E
+Executioner | E
+Laufey | E
+Grandmaster | E
+Collector | E
+Ayesha | E
+Nightmare | E
+Shuma-Gorath | E
+Shriek | E
+Mister Hyde | E
+Wendigo | E
+Terrax | E
+Typhoid Mary | E
+Jigsaw | E
+The Hood | E
+Deacon Frost | E
+Dracula | E
+Molecule Man | E
+Beyonder | E
+Swordsman | E
+Whirlwind | E
+Living Laser | E
+Madame Masque | E
+Zzzax | E
+Sauron | E
+Unus the Untouchable | E
+Mastermind | E
+Avalanche | E
+Mandrill | E
+Mister Fear | E
+Owl | E
+Nebula | E
+Doctor Faustus | E
+Sin | E
+Bushman | E
+Kurse | E
+Kro | E
+Dario Agger | E
+Death | E
+Ultimo | E
+Sentinels | E
+Master Mold | E
 MODOK | L
 Baron Zemo | Zemo | L
 Dormammu | L
@@ -1155,12 +3488,158 @@ Merida | R
 Miguel | Miguel Rivera | R
 Sadness | R
 Anger | R
+Jessie | R
+Rex | R
+Hamm | R
+Slinky Dog | R
+Mr. Potato Head | R
+Bo Peep | R
+Lotso | R
+Forky | R
+Sally Carrera | Sally | R
+Doc Hudson | R
+Luigi | R
+Guido | R
+Ramone | R
+Cruz Ramirez | R
+Frozone | R
+Kevin | R
+Dug | R
+Charles Muntz | Muntz | R
+Ellie Fredricksen | Ellie | R
+Anton Ego | Ego | R
+Colette Tatou | Colette | R
+Disgust | R
+Fear | R
+Riley Andersen | Riley | R
+Envy | R
+Ennui | R
+Gill | R
+Bruce | R
+Squirt | R
+Hank | R
+Celia Mae | Celia | R
+Roz | R
 Syndrome | E
 Randall Boggs | Randall | E
 Anxiety | E
 Bing Bong | E
 Crush | E
 EVE | E
+Héctor | E
+Ernesto de la Cruz | E
+Mamá Imelda | Imelda | E
+Joe Gardner | Joe | E
+22 | E
+Luca Paguro | Luca | E
+Alberto Scorfano | Alberto | E
+Mei Lee | Mei | E
+Ember Lumen | Ember | E
+Wade Ripple | Wade | E
+Ian Lightfoot | Ian | E
+Barley Lightfoot | Barley | E
+Bullseye | E
+Emperor Zurg | Zurg | E
+Sid Phillips | Sid | E
+Andy Davis | Andy | E
+Stinky Pete | E
+Wheezy | E
+Sarge | E
+Fillmore | E
+Flo | E
+Mack | E
+Chick Hicks | E
+The King | Strip Weathers | E
+Jackson Storm | E
+Francesco Bernoulli | E
+Finn McMissile | E
+Holley Shiftwell | E
+Mirage | E
+The Underminer | E
+Screenslaver | Evelyn Deavor | E
+Winston Deavor | E
+Alpha | E
+Chef Skinner | Skinner | E
+Auguste Gusteau | Gusteau | E
+Emile | E
+Django | E
+M-O | E
+AUTO | E
+Captain McCrea | E
+Embarrassment | E
+Bloat | E
+Peach | E
+Jacques | E
+Nigel | E
+Mr. Ray | E
+Darla | E
+Destiny | E
+Bailey | E
+Gerald | E
+Becky | E
+Henry J. Waternoose | Waternoose | E
+Dean Hardscrabble | Hardscrabble | E
+Art | E
+Squishy | E
+Queen Elinor | Elinor | E
+King Fergus | Fergus | E
+Mor'du | E
+The Witch | E
+Arlo | E
+Spot | E
+Mamá Coco | Coco | E
+Abuelita | E
+Pepita | E
+Terry | E
+Giulia Marcovaldo | Giulia | E
+Ercole Visconti | Ercole | E
+Ming Lee | Ming | E
+The Manticore | Corey | E
+Elio Solís | E
+Glordon | E
+Atta | E
+Dot | E
+P.T. Flea | E
+Molt | E
+Tuck and Roll | E
+Slim | E
+Francis | E
+Dim | E
+Rosie | E
+Gypsy | E
+Sox | E
+Izzy Hawthorne | E
+Mrs. Potato Head | E
+Ken | E
+Barbie | E
+Gabby Gabby | E
+Duke Caboom | E
+Bonnie | E
+Big Baby | E
+Al McWhiggin | E
+Aliens | E
+Lenny | E
+Tony Rydinger | E
+Abominable Snowman | Yeti | E
+Johnny Worthington | E
+Hamish, Hubert and Harris | The Triplets | E
+Laurel Lightfoot | E
+Massimo Marcovaldo | E
+Bernie Lumen | E
+Cinder Lumen | E
+Clod | E
+Gale Cumulus | E
+Aunt Olga | E
+Lord Grigon | E
+Ooooo | E
+Miriam Mendelsohn | E
+Priya | E
+Abby | E
+4*Town | E
+Daniela Paguro | E
+Lorenzo Paguro | E
+Uncle Ugo | E
+Bernardo Scorfano | E
 Flik | L
 Hopper | L
 Alfredo Linguini | Linguini | L
@@ -1187,11 +3666,66 @@ Granny | R
 Gossamer | R
 Michigan J. Frog | R
 Henery Hawk | R
+Petunia Pig | R
+Sylvester Jr. | R
+Hippety Hopper | R
+Charlie Dog | R
+Marc Antony | R
+Pussyfoot | R
+Rocky and Mugsy | R
+Hubie and Bertie | R
+Miss Prissy | R
+Egghead Jr. | R
+Slowpoke Rodriguez | R
+Gremlin | R
+Tasmanian She-Devil | R
+K-9 | R
 Ralph Wolf | E
 Sam Sheepdog | E
 Hector the Bulldog | Hector | E
 Penelope Pussycat | E
 Barnyard Dawg | E
+Spike and Chester | E
+Babbit and Catstello | E
+Count Bloodcount | E
+Toro the Bull | E
+Cool Cat | E
+Merlin the Magic Mouse | E
+Inki | E
+Sniffles | E
+Foxy | E
+Buddy | E
+Honey | E
+Beans | E
+Pete Puma | E
+Hugo the Abominable Snowman | E
+Nasty Canasta | E
+Blacque Jacque Shellacque | E
+Gabby Goat | E
+The Goofy Gophers | Mac and Tosh | E
+Conrad the Cat | E
+Egghead | E
+Instant Martians | E
+The Crusher | E
+Bunny | E
+Dodo | E
+Mr. Swackhammer | Swackhammer | E
+The Monstars | E
+A. Flea | E
+Willoughby | E
+Frisky Puppy | E
+Ralph Phillips | E
+Melissa Duck | E
+Tina Russo | E
+Big Chungus | E
+The Three Bears | E
+Sam Cat | E
+Junior Bear | E
+Ham and Ex | E
+Goopy Geer | E
+Piggy | E
+Little Kitty | E
+Gruesome Gorilla | E
 Cecil Turtle | L
 Beaky Buzzard | L
 Witch Hazel | L
@@ -1224,12 +3758,63 @@ Kevin Spacey | Spacey | R
 Jamie Foxx | R
 Nicolas Cage | R
 Colin Firth | R
+Clark Gable | Gable | R
+Spencer Tracy | Tracy | R
+James Stewart | Jimmy Stewart; Stewart | R
+Gary Cooper | Cooper | R
+James Cagney | Cagney | R
+Laurence Olivier | Olivier | R
+Gregory Peck | Peck | R
+Sidney Poitier | Poitier | R
+Charlton Heston | Heston | R
+John Wayne | Wayne | R
+Gene Hackman | Hackman | R
+Paul Newman | Newman | R
+Michael Douglas | R
+Ben Kingsley | Kingsley | R
+Robert Duvall | Duvall | R
+Henry Fonda | Fonda | R
+Jeremy Irons | Irons | R
+Geoffrey Rush | Rush | R
+Jack Lemmon | Lemmon | R
+Richard Dreyfuss | Dreyfuss | R
+Jon Voight | Voight | R
+Alec Guinness | Guinness | R
+William Holden | Holden | R
+Yul Brynner | Brynner | R
+Bing Crosby | Crosby | R
+David Niven | Niven | R
+Burt Lancaster | Lancaster | R
+George C. Scott | R
+Lee Marvin | Marvin | R
+Rex Harrison | R
 Adrien Brody | E
 Philip Seymour Hoffman | E
 Forest Whitaker | E
 Jeff Bridges | E
 Casey Affleck | E
 Humphrey Bogart | Bogart | E
+George Arliss | Arliss | E
+Lionel Barrymore | Barrymore | E
+Wallace Beery | Beery | E
+Fredric March | March | E
+Charles Laughton | Laughton | E
+Victor McLaglen | McLaglen | E
+Paul Muni | Muni | E
+Robert Donat | Donat | E
+Paul Lukas | Lukas | E
+Ray Milland | Milland | E
+Ronald Colman | Colman | E
+Broderick Crawford | Crawford | E
+José Ferrer | Ferrer | E
+Maximilian Schell | Schell | E
+Paul Scofield | Scofield | E
+Rod Steiger | Steiger | E
+Cliff Robertson | Robertson | E
+Art Carney | Carney | E
+Peter Finch | Finch | E
+F. Murray Abraham | E
+William Hurt | Hurt | E
 Roberto Benigni | Benigni | L
 Jean Dujardin | Dujardin | L
 Ernest Borgnine | Borgnine | L
@@ -1288,11 +3873,91 @@ Ultron | R
 Rosie | Rosie the Robot | R
 Gort | R
 M3GAN | Megan | R
+T-1000 | R
+Bishop | R
+Ash | R
+David | R
+Chappie | R
+TARS | R
+Robot B-9 | B-9; Lost in Space Robot | R
+K-9 | R
+Starscream | R
+Soundwave | R
+Ironhide | R
+Grimlock | R
+Roz | The Wild Robot | R
+Astro Boy | R
+Doraemon | R
+ED-209 | R
+Mechagodzilla | R
+Andrew Martin | R
+Lore | R
+Calculon | R
 Maria | E
 Sonny | E
 Ava | E
 Kryten | E
 Twiki | E
+CASE | E
+Jazz | E
+Ratchet | E
+Shockwave | E
+M-O | E
+AUTO | E
+Rodney Copperbottom | E
+Bigweld | E
+Fender | E
+IG-11 | E
+IG-88 | E
+Chopper | E
+L3-37 | E
+BD-1 | E
+D-O | E
+R5-D4 | E
+2-1B | E
+EV-9D9 | E
+4-LOM | E
+Huyang | E
+Droideka | E
+Dewey | E
+Louie | E
+Metal Mickey | E
+Johnny Cab | E
+Bubo | E
+Maximilian | E
+V.I.N.CENT. | E
+Atom | E
+Zeus | E
+GERTY | E
+Robot Devil | E
+Roberto | E
+Flexo | E
+URL | E
+Jenny Wakeman | XJ-9 | E
+Daryl | E
+Kyoko | E
+Dolores Abernathy | E
+Maeve Millay | E
+Bernard Lowe | E
+The Gunslinger | E
+Vicki | E
+Hymie | E
+Rhoda | E
+Cylons | E
+Teddy | E
+Clank | E
+Mega Man | E
+Hedonismbot | E
+Clamps | E
+Jet Jaguar | E
+Gipsy Danger | E
+Gundam | E
+Voltron | E
+Mazinger Z | E
+Giant Robo | E
+Tetsujin 28-go | Gigantor | E
+Robotboy | E
+Muffit | E
 Dot Matrix | L
 Gigolo Joe | L
 Box | L
@@ -1323,12 +3988,58 @@ Dr. Brenner | Martin Brenner; Papa | R
 Barb | Barbara Holland | R
 Argyle | R
 Mind Flayer | R
+Chrissy Cunningham | Chrissy | R
+Fred Benson | R
+Patrick McKinney | R
+Victor Creel | R
+Enzo | Dmitri Antonov; Dmitri | R
+Yuri Ismaylov | Yuri | R
+Lt. Colonel Jack Sullivan | Jack Sullivan; Sullivan | R
+Mayor Larry Kline | Larry Kline | R
+Heather Holloway | Heather | R
+Bruce Lowe | R
+Dart | R
+Demodogs | R
+Mr. Clarke | Scott Clarke | R
+Lonnie Byers | Lonnie | R
+Claudia Henderson | R
+Terry Ives | R
+Becky Ives | R
+Wayne Munson | R
+Grigori | R
+Vickie | R
+Tommy H. | Tommy Hagan | R
+Carol Perkins | Carol | R
+Troy | R
 Bob Newby | Bob | E
 Karen Wheeler | E
 Holly Wheeler | Holly | E
 Alexei | E
 Kali | Eight | E
 Ted Wheeler | E
+Derek Turnbow | E
+Dr. Kay | E
+Alice Creel | E
+Angela | E
+Mews | E
+Axel | E
+Mick | E
+Funshine | E
+Dottie | E
+Connie Frazier | E
+Officer Callahan | Callahan | E
+Officer Powell | Powell | E
+Flo | E
+Demobats | E
+Two | E
+Tammy Thompson | E
+Susan Hargrove | E
+Tom Holloway | E
+Janet Holloway | E
+Doris Driscoll | Mrs. Driscoll | E
+Agent Harmon | E
+Virginia Creel | E
+Neil Hargrove | E
 Benny Hammond | Benny | L
 Jason Carver | L
 Dr. Owens | L
@@ -1384,12 +4095,154 @@ Olivia Benson | R
 Veronica Mars | R
 Jack Frost | R
 John Luther | Luther | R
+Joe Friday | R
+Starsky | R
+Hutch | R
+Sonny Crockett | Crockett | R
+Ricardo Tubbs | Tubbs | R
+Patrick Jane | R
+Richard Castle | Castle | R
+Kate Beckett | Beckett | R
+Temperance Brennan | Bones | R
+Seeley Booth | Booth | R
+John Watson | Dr. Watson; Watson | R
+Robbie Lewis | Inspector Lewis; Lewis | R
+Gene Hunt | R
+Jim Bergerac | Bergerac | R
+Taggart | R
+John Rebus | Rebus | R
+Vera Stanhope | Vera | R
+Kurt Wallander | Wallander | R
+Saga Norén | R
+Maigret | Jules Maigret | R
+Father Brown | R
+Christopher Foyle | Foyle | R
+Steve McGarrett | McGarrett | R
+Leroy Jethro Gibbs | Gibbs | R
+Gil Grissom | Grissom | R
+Horatio Caine | R
+Dale Cooper | Agent Cooper | R
+Elliot Stabler | Stabler | R
+Andy Sipowicz | Sipowicz | R
+Harry Bosch | Bosch | R
+Brenda Leigh Johnson | R
+Inspector Gadget | R
+Frank Drebin | R
 Ironside | E
 Christine Cagney | Cagney | E
 Mary Beth Lacey | Lacey | E
 Jane Tennison | E
 Tom Barnaby | Barnaby | E
 Vic Mackey | E
+Remington Steele | E
+Nancy Drew | E
+Mike Hammer | E
+Peter Gunn | E
+Jessica Jones | E
+Burton Guster | Gus | E
+Teresa Lisbon | E
+Joan Watson | E
+Sam Tyler | E
+Inspector Japp | Japp | E
+Inspector Lestrade | Lestrade | E
+Lord Peter Wimsey | E
+Albert Campion | E
+Roderick Alleyn | Inspector Alleyn | E
+Tommy and Tuppence | E
+George Gently | Inspector George Gently | E
+Alec Hardy | E
+Ellie Miller | E
+Catherine Cawood | E
+Steve Arnott | E
+Kate Fleming | E
+Ted Hastings | E
+Stella Gibson | E
+Robin Ellacott | E
+Jackson Brodie | E
+Jimmy Perez | E
+Karen Pirie | E
+Agatha Raisin | E
+Richard Poole | E
+Humphrey Goodman | E
+Jack Mooney | E
+Neville Parker | E
+James Hathaway | Hathaway | E
+Jonathan Creek | E
+Dirk Gently | E
+Phryne Fisher | Miss Fisher | E
+Hamish Macbeth | E
+Brother Cadfael | Cadfael | E
+Inspector Wexford | Reg Wexford | E
+Alan Banks | DCI Banks | E
+Andy Dalziel | Dalziel | E
+Peter Pascoe | Pascoe | E
+Charles Wycliffe | Wycliffe | E
+Inspector Montalbano | Montalbano | E
+Mike Logan | E
+Ed Green | E
+Bobby Goren | E
+Bunk Moreland | Bunk | E
+Kima Greggs | E
+Lester Freamon | E
+Marty Hart | E
+Frank Pembleton | E
+John Munch | Munch | E
+Tim Bayliss | E
+Sharon Raydor | E
+Mac Taylor | E
+Tony DiNozzo | DiNozzo | E
+Nash Bridges | E
+Hank Voight | E
+Amy Santiago | E
+Rosa Diaz | E
+Terry Jeffords | E
+Raymond Holt | Captain Holt | E
+Charles Boyle | E
+Carl Kolchak | Kolchak | E
+Danny Williams | Danno | E
+Frank Cannon | Cannon | E
+Barnaby Jones | E
+Joe Mannix | Mannix | E
+Tony Baretta | Baretta | E
+Thomas Banacek | Banacek | E
+Sam McCloud | McCloud | E
+Rick Hunter | E
+Laura Holt | E
+Maddie Hayes | E
+David Addison | E
+Spenser | E
+Ellery Queen | E
+Nero Wolfe | E
+Archie Goodwin | E
+Frank and Joe Hardy | The Hardy Boys | E
+Conan Edogawa | Detective Conan | E
+L | E
+Barbara Havers | E
+Jane Rizzoli | E
+Hetty Wainthropp | E
+Annie Cartwright | E
+Ray Carling | E
+Chris Skelton | E
+Alex Drake | E
+Jack Taylor | E
+Will Graham | E
+Clarice Starling | E
+Mike Torello | E
+John Kennex | E
+Jim Brass | E
+Catherine Willows | E
+Nick Stokes | E
+Sara Sidle | E
+Calleigh Duquesne | E
+Eric Delko | E
+Don Flack | E
+Jo Danville | E
+Raymond Langston | E
+D.B. Russell | E
+Ziva David | E
+Tim McGee | E
+John Doggett | E
+Monica Reyes | E
 Inspector Lynley | Lynley | L
 Jimmy McNulty | McNulty | L
 Sarah Lund | L

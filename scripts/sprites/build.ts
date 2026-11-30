@@ -10,6 +10,7 @@ import { HAND_SIZES, MONSTER_SIZES, buildMonsterSprites } from "./monsters";
 import { buildSceneSprites } from "./scenes";
 import { buildUiSprites } from "./ui";
 import { buildLogoSprites } from "./logo";
+import { buildLeonScene } from "./scene-leon";
 
 const OUT = path.resolve(__dirname, "../../public/sprites");
 
@@ -22,7 +23,7 @@ function write(rel: string, buf: PixBuf) {
 }
 
 // icons before hero: icons cut from the hand-drawn hero art replace the procedural ones
-const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites, icons: buildIconSprites, hero: () => ({ ...buildHeroSprites(), ...buildHandHeroSprites() }), scenes: buildSceneSprites, monsters: buildMonsterSprites, logo: buildLogoSprites };
+const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites, icons: buildIconSprites, hero: () => ({ ...buildHeroSprites(), ...buildHandHeroSprites() }), scenes: buildSceneSprites, monsters: buildMonsterSprites, logo: buildLogoSprites, leon: buildLeonScene };
 
 async function main() {
   let count = 0;
