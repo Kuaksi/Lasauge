@@ -5,10 +5,10 @@ import { damerauLevenshtein, matchKey, normalize } from "../trivia/normalize";
 export const MIN_ANSWERS = 20;
 /** Allowed number of answers per tier in each question. */
 export const TIER_COUNTS = {
-  common: [5, 12],
-  uncommon: [4, 10],
-  rare: [3, 8],
-  epic: [2, 6],
+  common: [5, 15],
+  uncommon: [4, 20],
+  rare: [3, 40],
+  epic: [2, 120],
   legendary: [2, 3],
   mythic: [1, 2],
 } as const;

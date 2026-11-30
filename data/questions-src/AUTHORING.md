@@ -32,10 +32,10 @@ San Marino | M
 
 | Tier | Meaning | Count |
 |---|---|---|
-| C common | the first things most people say | 5–12 |
-| U uncommon | well known, second thoughts | 4–10 |
-| R rare | people know them but rarely say them | 3–8 |
-| E epic | needs real knowledge | 2–6 |
+| C common | the first things most people say | 5–15 |
+| U uncommon | well known, second thoughts | 4–20 |
+| R rare | people know them but rarely say them | 3–40 |
+| E epic | needs real knowledge (any other valid answer) | 2–120 |
 | L legendary | very few people would think of it | 2–3 |
 | M mythic | the 1–2 most obscure valid answers | 1–2 |
 
@@ -52,3 +52,10 @@ people type first; Mythic = still correct and checkable, but almost nobody would
    translations and abbreviations. The game also fixes small typos automatically.
 4. Prompts ≤ 100 characters, start with "Name a…" / "Name an…" / "Name one…".
 5. No near-duplicate prompts within or across categories.
+
+## Completeness (important)
+
+Players keep guessing until they hit a listed answer, so a VALID answer missing from the list feels
+broken. For finite sets (countries of a continent, US states, planets, Beatles members…) list EVERY
+valid answer. For huge sets (cities, animals, foods…) list every reasonably well-known answer
+(aim 60–150). Extra answers beyond the obvious ones go in R or E; L stays 2–3 and M stays 1–2.
