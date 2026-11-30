@@ -44,3 +44,11 @@ Re-run `pnpm sim --fit` after changing gear budgets, XP or skills, then `pnpm si
 - Blessings: correct daily answers may grant a day-long +% damage / HP / rewards (`src/lib/game/blessings.ts`).
 - `RAMP_PER_STAGE` (stages.ts) makes each stage ~1.2% tougher than the fitted curve, so the late game gets harder.
 - Sim after this change (avg 200 pts/day): ~11.8 stages by day 14, ~21 by day 28.
+
+## Class traits and ability effects
+
+`src/lib/combat/traits.ts`: Warrior *Iron Skin* (−15% damage taken, +10% HP), Wizard *Elementalist* (spell
+effects ×1.6), Hunter *Evasion* (12% dodge, arrows ignore 30% armor), Rogue *Shadow Reflexes* (15% dodge),
+Shaman *Static Shock* (damaging spells 15% stun). Abilities can carry side-effects (`proc` ops: freeze, burn,
+curse, blind, shock…). Every stun/freeze is resisted by higher-level enemies: `controlChance(level)` = 100% at
+level 1, ~50% at 21, ~33% at 41, ×0.75 for arch-bosses. Sim after the change: 11.8 stages by day 14, 20 by day 28.

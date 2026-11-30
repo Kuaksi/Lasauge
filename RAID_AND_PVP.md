@@ -85,7 +85,8 @@ they get a red badge on their Arena tab. Challenges expire after 24 hours (wager
   fought. Best of two; at 1–1 the faster win (fewer turns) takes it.
 - Both fights are recorded as seed + inputs on a server snapshot of both heroes and replayed by the server.
 - PvP scaling (`PVP`): damage ×0.6, HP ×3, healing ×0.7, crit chance capped at 35% and crit damage at 175%,
-  ±25% damage rolls, 30-round limit (then most HP % left wins), Mortal Wounds for warriors (−15% healing).
+  ±25% damage rolls, 30-round limit (then most HP % left wins), Mortal Wounds for warriors (−15% healing),
+  ability side-effects (freeze, burn…) at 60% of their PvE chance.
 - **Fair Fight** toggle: both heroes at the higher of the two levels with the same standard Rare gear — only
   class, talents and abilities matter.
 
@@ -93,12 +94,12 @@ they get a red badge on their Arena tab. Challenges expire after 24 hours (wager
 gear (random specs, each side moving first half the time). `pnpm pvp-sim --fit` re-fits the per-class damage
 multipliers in `pvp-tuning.json`. Current worst matchup per level (600 duels each):
 
-| Level | 5 | 8 | 12 | 20 | 30 | 45 |
-|---|---|---|---|---|---|---|
-| worst | 66/34 | 62/38 | 56/44 | 60/40 | 59/41 | 61/39 |
+| Level | 8 | 12 | 20 | 30 | 45 |
+|---|---|---|---|---|---|
+| worst | 64/36 | 54/46 | 58/42 | 58/42 | 60/40 |
 
-Levels 12–30 sit inside 40–60%. Below level 10 heroes only have 1–2 abilities and a few matchups still lean
-(up to 66/34); Fair Fight pulls both heroes to the higher level, which is the recommended way for a new player
+Levels 12–45 sit inside 40–60%. Below level 10 heroes only have 1–2 abilities and a few matchups still lean
+(up to 64/36); Fair Fight pulls both heroes to the higher level, which is the recommended way for a new player
 to duel a veteran.
 
 ### Mode B — Trivia Duel

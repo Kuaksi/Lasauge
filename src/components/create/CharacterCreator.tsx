@@ -17,6 +17,7 @@ import {
 import { CLASSES, CLASS_IDS, type ClassId } from "@/lib/character/classes";
 import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
 import { SPECS } from "@/lib/combat/abilities";
+import { CLASS_TRAITS } from "@/lib/combat/traits";
 import { NAME_MAX, suggestName, validateName } from "@/lib/character/names";
 import { play } from "@/lib/client/sfx";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
@@ -232,6 +233,9 @@ export function CharacterCreator() {
                 ))}
                 <li>
                   <span className="font-pixel text-[#8fd3ff]">Passive · {def.passive.name}</span> — {def.passive.desc}
+                </li>
+                <li>
+                  <span className="font-pixel text-[#9fe0a0]">Trait · {CLASS_TRAITS[cls].name}</span> — {CLASS_TRAITS[cls].desc}
                 </li>
               </ul>
               <p className="mt-3 font-pixel text-[12px] text-[#c9c3b6]">5 specializations to grow into:</p>

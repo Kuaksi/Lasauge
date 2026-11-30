@@ -34,7 +34,9 @@ export type AbilityOp =
   /** absorb shield, % of max HP */
   | { op: "shield"; pct: number }
   /** restore % of max MP */
-  | { op: "mana"; pct: number };
+  | { op: "mana"; pct: number }
+  /** a side-effect that happens with `chance` (wizards ×1.6); `label` is shown when it triggers */
+  | { op: "proc"; chance: number; label: string; then: AbilityOp };
 
 export interface AbilityDef {
   id: string;
@@ -58,6 +60,10 @@ type Def = Omit<AbilityDef, "cls" | "spec" | "tier" | "kind"> & { kind?: DamageK
 const hit = (mult: number, x: Partial<Extract<AbilityOp, { op: "hit" }>> = {}): AbilityOp => ({ op: "hit", mult, ...x });
 const dot = (mult: number, turns: number): AbilityOp => ({ op: "dot", mult, turns });
 const buff = (b: BuffId, turns: number): AbilityOp => ({ op: "buff", buff: b, turns });
+const freeze = (chance: number): AbilityOp => ({ op: "proc", chance, label: "❄ Frozen!", then: { op: "stun", turns: 1 } });
+const burn = (chance: number, mult = 0.5): AbilityOp => ({ op: "proc", chance, label: "🔥 Burning!", then: { op: "dot", mult, turns: 3 } });
+const curse = (chance: number, mult = 0.5): AbilityOp => ({ op: "proc", chance, label: "💀 Cursed!", then: { op: "dot", mult, turns: 3 } });
+const blind = (chance: number): AbilityOp => ({ op: "proc", chance, label: "☀ Blinded!", then: { op: "stun", turns: 1 } });
 
 export interface SpecDef {
   id: string;
@@ -72,9 +78,9 @@ export interface SpecDef {
 /** Starting abilities: [spec id, ability]. */
 const BASE: Record<ClassId, [string, Def][]> = {
   wizard: [
-    ["fire", { id: "fireball", name: "Fireball", icon: "🔥", cd: 2, mana: 18, desc: "Heavy fire damage.", ops: [hit(2.6)] }],
-    ["frost", { id: "frost-nova", name: "Frost Nova", icon: "❄", cd: 4, mana: 22, desc: "Damage + slow. Interrupts a charging boss.", ops: [hit(1.2), { op: "slow", turns: 2 }, { op: "interrupt" }], counter: "interrupt" }],
-    ["arcane", { id: "arcane-barrage", name: "Arcane Barrage", icon: "✨", cd: 3, mana: 20, desc: "Five quick arcane bolts.", ops: [hit(0.62, { times: 5 })] }],
+    ["fire", { id: "fireball", name: "Fireball", icon: "🔥", cd: 2, mana: 18, desc: "Heavy fire damage. 30% chance to set the enemy burning.", ops: [hit(2.6), burn(0.3)] }],
+    ["frost", { id: "frost-nova", name: "Frost Nova", icon: "❄", cd: 4, mana: 22, desc: "Damage + slow. Interrupts a charging boss. 40% chance to freeze it for a turn.", ops: [hit(1.2), { op: "slow", turns: 2 }, { op: "interrupt" }, freeze(0.4)], counter: "interrupt" }],
+    ["arcane", { id: "arcane-barrage", name: "Arcane Barrage", icon: "✨", cd: 3, mana: 20, desc: "Five quick arcane bolts. 25% chance of an Arcane Surge (+40% damage next turn).", ops: [hit(0.62, { times: 5 }), { op: "proc", chance: 0.25, label: "✨ Arcane Surge!", then: buff("damageUp", 1) }] }],
   ],
   rogue: [
     ["assassin", { id: "backstab", name: "Backstab", icon: "🗡", cd: 2, mana: 12, desc: "Big hit with +50% crit chance.", ops: [hit(2.4, { critBonus: 0.5 })] }],
@@ -102,26 +108,26 @@ export const SPECS: Record<ClassId, SpecDef[]> = {
   wizard: [
     { id: "fire", cls: "wizard", name: "Fire Mage", icon: "🔥", color: "#ff7a3d", blurb: "Burning damage over time and huge explosions.", abilities: [
       { id: "scorch", name: "Scorch", icon: "🔥", cd: 1, mana: 10, desc: "Quick flame + a small burn.", ops: [hit(1.5), dot(0.3, 3)] },
-      { id: "flame-pillar", name: "Flame Pillar", icon: "🌋", cd: 4, mana: 26, desc: "Pillar of fire that burns for 4 turns.", ops: [hit(2.2), dot(0.6, 4)] },
+      { id: "flame-pillar", name: "Flame Pillar", icon: "🌋", cd: 4, mana: 26, desc: "Pillar of fire that burns for 4 turns. 25% chance to stagger (skip a turn).", ops: [hit(2.2), dot(0.6, 4), { op: "proc", chance: 0.25, label: "🔥 Staggered!", then: { op: "stun", turns: 1 } }] },
       { id: "meteor", name: "Meteor", icon: "☄", cd: 7, mana: 40, desc: "A meteor for massive fire damage and a lasting burn.", ops: [hit(6.5), dot(0.8, 3)] },
     ] },
     { id: "frost", cls: "wizard", name: "Frost Mage", icon: "❄", color: "#7fd3ff", blurb: "Slows, freezes and shatters.", abilities: [
-      { id: "ice-lance", name: "Ice Lance", icon: "🧊", cd: 2, mana: 14, desc: "Double damage against slowed enemies.", ops: [hit(1.8, { vsSlowed: true })] },
+      { id: "ice-lance", name: "Ice Lance", icon: "🧊", cd: 2, mana: 14, desc: "Double damage against slowed enemies. 30% chance to freeze.", ops: [hit(1.8, { vsSlowed: true }), freeze(0.3)] },
       { id: "ice-barrier", name: "Ice Barrier", icon: "🛡", cd: 5, mana: 24, desc: "Absorb shield of 30% HP and Guard for 1 turn.", ops: [{ op: "shield", pct: 0.3 }, buff("guard", 1)], counter: "reduce" },
       { id: "blizzard", name: "Blizzard", icon: "🌨", cd: 7, mana: 42, desc: "Six icy strikes, then freeze the boss solid.", ops: [hit(0.95, { times: 6 }), { op: "slow", turns: 3 }, { op: "stun", turns: 1 }, { op: "interrupt" }], counter: "interrupt" },
     ] },
     { id: "arcane", cls: "wizard", name: "Arcane Mage", icon: "✨", color: "#c58bff", blurb: "Raw magic, mana tricks, one enormous blast.", abilities: [
-      { id: "arcane-missiles", name: "Arcane Missiles", icon: "💫", cd: 2, mana: 16, desc: "Five homing missiles.", ops: [hit(0.52, { times: 5 })] },
+      { id: "arcane-missiles", name: "Arcane Missiles", icon: "💫", cd: 2, mana: 16, desc: "Five homing missiles. 25% chance to refund 10% MP.", ops: [hit(0.52, { times: 5 }), { op: "proc", chance: 0.25, label: "✨ Clearcasting!", then: { op: "mana", pct: 0.1 } }] },
       { id: "evocation", name: "Evocation", icon: "🔮", cd: 6, mana: 0, desc: "Restore 50% MP and empower your spells for 2 turns.", ops: [{ op: "mana", pct: 0.5 }, buff("damageUp", 2)] },
       { id: "arcane-cataclysm", name: "Arcane Cataclysm", icon: "🌌", cd: 7, mana: 45, desc: "A blinding arcane explosion.", ops: [hit(7.5)] },
     ] },
     { id: "dark", cls: "wizard", name: "Dark Mage", icon: "🌑", color: "#8e5bb5", blurb: "Curses and life-draining shadow.", abilities: [
-      { id: "shadow-bolt", name: "Shadow Bolt", icon: "🌑", cd: 2, mana: 16, desc: "Shadow damage; heal for 15% of it.", ops: [hit(2.4), { op: "lifesteal", pct: 0.15 }] },
+      { id: "shadow-bolt", name: "Shadow Bolt", icon: "🌑", cd: 2, mana: 16, desc: "Shadow damage; heal for 15% of it. 30% chance to curse.", ops: [hit(2.4), { op: "lifesteal", pct: 0.15 }, curse(0.3)] },
       { id: "curse-of-agony", name: "Curse of Agony", icon: "💀", cd: 4, mana: 20, desc: "A curse that deals heavy damage over 5 turns.", ops: [dot(0.85, 5)] },
       { id: "void-eruption", name: "Void Eruption", icon: "🕳", cd: 7, mana: 42, desc: "Rip open the void: huge damage, a lingering curse, heal 25% of the hit.", ops: [hit(4.5), { op: "lifesteal", pct: 0.25 }, dot(1, 3)] },
     ] },
     { id: "light", cls: "wizard", name: "Light Mage", icon: "☀", color: "#ffe07a", blurb: "Holy fire that heals and protects.", abilities: [
-      { id: "holy-smite", name: "Holy Smite", icon: "✝", cd: 2, mana: 16, desc: "Holy damage and heal 6% HP.", ops: [hit(2.2), { op: "heal", pct: 0.06 }] },
+      { id: "holy-smite", name: "Holy Smite", icon: "✝", cd: 2, mana: 16, desc: "Holy damage and heal 6% HP. 25% chance to blind (skip a turn).", ops: [hit(2.2), { op: "heal", pct: 0.06 }, blind(0.25)] },
       { id: "divine-shield", name: "Divine Shield", icon: "🔆", cd: 6, mana: 26, desc: "Absorb shield of 40% HP.", ops: [{ op: "shield", pct: 0.4 }], counter: "reduce" },
       { id: "judgment-ray", name: "Judgment Ray", icon: "🌟", cd: 7, mana: 42, desc: "A beam of pure light; heal 25% HP.", ops: [hit(5.5), { op: "heal", pct: 0.25 }] },
     ] },
@@ -184,7 +190,7 @@ export const SPECS: Record<ClassId, SpecDef[]> = {
     { id: "storm", cls: "shaman", name: "Stormcaller", icon: "⚡", color: "#7fb8ff", blurb: "Lightning and thunder.", abilities: [
       { id: "lightning-bolt", name: "Lightning Bolt", icon: "🌩", cd: 1, mana: 12, desc: "A fast bolt.", ops: [hit(1.6)] },
       { id: "thunder-clap", name: "Thunder Clap", icon: "💥", cd: 4, mana: 20, desc: "Damage and stun for 1 turn.", ops: [hit(1.8), { op: "stun", turns: 1 }, { op: "interrupt" }], counter: "interrupt" },
-      { id: "thunderstorm", name: "Thunderstorm", icon: "⛈", cd: 7, mana: 40, desc: "Huge damage; heal for 30% of it.", ops: [hit(4.6), { op: "lifesteal", pct: 0.3 }] },
+      { id: "thunderstorm", name: "Thunderstorm", icon: "⛈", cd: 7, mana: 40, desc: "Huge damage; heal for 30% of it. 30% chance to stun.", ops: [hit(4.6), { op: "lifesteal", pct: 0.3 }, { op: "proc", chance: 0.3, label: "⚡ Shocked!", then: { op: "stun", turns: 1 } }] },
     ] },
     { id: "earth", cls: "shaman", name: "Earthwarden", icon: "🪨", color: "#b08a5a", blurb: "Stone shields and earthquakes.", abilities: [
       { id: "stone-fist", name: "Stone Fist", icon: "✊", cd: 2, mana: 14, desc: "A fist of rock.", ops: [hit(2.3)] },

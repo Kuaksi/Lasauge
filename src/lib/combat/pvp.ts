@@ -10,6 +10,7 @@ import { ABILITIES, type AbilityDef, type AbilityOp, type BuffId } from "./abili
 import type { Action, BattleEvent, HeroProfile, InputLog } from "./engine";
 import { createRng, type Rng } from "./rng";
 import { damageReduction } from "./stats";
+import { CLASS_TRAITS } from "./traits";
 import { PVP, classModAt } from "@/lib/arena/config";
 
 interface Side {
@@ -108,7 +109,7 @@ export class PvpBattle {
   private hit(att: Side, mult: number, kind: AbilityDef["kind"], source: string, out: BattleEvent[], o: { critBonus?: number; forceCrit?: boolean; ignoreArmor?: boolean; dot?: boolean } = {}) {
     const def = this.other(att);
     if (def.hp <= 0) return 0;
-    if (!o.dot && def.buffs.dodge > 0 && this.rng() < 0.8) {
+    if (!o.dot && ((def.buffs.dodge > 0 && this.rng() < 0.8) || (CLASS_TRAITS[def.p.cls].dodge > 0 && this.rng() < CLASS_TRAITS[def.p.cls].dodge))) {
       out.push(def === this.a ? { t: "dodge", target: "hero" } : { t: "banner", text: `${def.p.name} dodged!` });
       return 0;
     }
@@ -124,7 +125,8 @@ export class PvpBattle {
     if (crit) dmg *= Math.min(PVP.critMultCap, s.critMult);
     if (att.buffs.damageUp > 0) dmg *= 1.4;
     if (att.p.cls === "rogue" && (def.slowed > 0 || def.dotTurns > 0)) dmg *= 1.2;
-    if (!o.ignoreArmor) dmg *= 1 - damageReduction(def.p.stats.armor, att.p.level);
+    if (!o.ignoreArmor) dmg *= 1 - damageReduction(def.p.stats.armor * (1 - CLASS_TRAITS[att.p.cls].armorPen), att.p.level);
+    dmg *= CLASS_TRAITS[def.p.cls].damageTaken;
     if (def.defending) dmg *= PVP.defendMult;
     if (def.buffs.guard > 0) dmg *= 0.4;
     let amount = Math.max(1, Math.round(dmg));
@@ -168,7 +170,15 @@ export class PvpBattle {
     let forceCrit = false;
     if (s.p.cls === "wizard" && ++s.spells % 4 === 0) forceCrit = true;
     let dealt = 0;
-    for (const o of ab.ops as AbilityOp[]) {
+    const trait = CLASS_TRAITS[s.p.cls];
+    const ops = [...(ab.ops as AbilityOp[])];
+    if (trait.shock && ops.some((o) => o.op === "hit")) ops.push({ op: "proc", chance: trait.shock, label: "⚡ Static Shock!", then: { op: "stun", turns: 1 } });
+    for (let o of ops) {
+      if (o.op === "proc") {
+        if (this.rng() >= o.chance * trait.procMult * PVP.procMult) continue;
+        out.push({ t: "banner", text: o.label });
+        o = o.then;
+      }
       switch (o.op) {
         case "hit": {
           let mult = o.mult * power;

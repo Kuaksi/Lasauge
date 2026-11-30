@@ -1,5 +1,4 @@
 "use client";
-import { useEffect, useRef } from "react";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { SPECS } from "@/lib/combat/abilities";
 import { TALENT_TREES, canSpend, type TalentNode, type TalentRanks } from "@/lib/combat/talents";
@@ -18,19 +17,9 @@ export function TalentTree({ cls, level, ranks, pointsLeft, onSelect, selected }
   };
   const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
   const colorOf = (spec: string) => specs.find((s) => s.id === spec)?.color ?? "#ffffff";
-  // phones: the tree is drawn larger than the screen (bigger tap targets) and starts centred; swipe to pan
-  const scroller = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = scroller.current;
-    if (el) {
-      el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
-      el.scrollTop = (el.scrollHeight - el.clientHeight) / 2;
-    }
-  }, []);
-
   return (
-    <div ref={scroller} className="max-h-[80vh] overflow-auto rounded-[12px] overscroll-contain">
-    <svg viewBox="-560 -560 1120 1120" className="mx-auto block w-full min-w-[600px] max-w-[760px] select-none" role="group" aria-label={`${CLASSES[cls].name} talent tree`}>
+    <div className="rounded-[12px]">
+    <svg viewBox="-560 -560 1120 1120" className="mx-auto block aspect-square w-full max-w-[min(760px,calc(100dvh-10rem))] select-none" role="group" aria-label={`${CLASSES[cls].name} talent tree`}>
       <defs>
         <radialGradient id="tt-bg" cx="0" cy="0" r="560" gradientUnits="userSpaceOnUse">
           <stop offset="0" stopColor="#2a3346" />

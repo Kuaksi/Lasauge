@@ -11,6 +11,7 @@ import type { EnemySpec, StageSpec } from "./stages";
 import type { CombatStats } from "./stats";
 import { damageReduction } from "./stats";
 import { ABILITIES, type AbilityDef, type AbilityOp, type BuffId } from "./abilities";
+import { CLASS_TRAITS, controlChance } from "./traits";
 
 export const MAX_TURNS = 60;
 export const POTIONS_PER_FIGHT = 3;
@@ -193,7 +194,7 @@ export class Battle {
     if (this.hero.buffs.damageUp > 0) dmg *= 1.4;
     if (this.profile.cls === "rogue" && (b.slowTurns > 0 || b.poisonTurns > 0)) dmg *= 1.2; // Opportunist
     if (this.weakness) dmg *= kind === this.weakness ? 1.5 : 0.6;
-    if (!opts.ignoreArmor) dmg *= 1 - damageReduction(b.spec.armor, this.profile.level);
+    if (!opts.ignoreArmor) dmg *= 1 - damageReduction(b.spec.armor * (1 - CLASS_TRAITS[this.profile.cls].armorPen), this.profile.level);
     const amount = Math.max(1, Math.round(dmg));
     b.hp -= amount;
     out.push({ t: "dmg", target: "boss", amount, crit, source, dot: opts.dot });
@@ -234,8 +235,10 @@ export class Battle {
     const h = this.hero;
     const b = this.boss;
     if (h.buffs.dodge > 0 && this.rng() < 0.8) return void out.push({ t: "dodge", target: "hero" });
+    const trait = CLASS_TRAITS[this.profile.cls];
+    if (trait.dodge && this.rng() < trait.dodge) return void out.push({ t: "dodge", target: "hero" });
     let dmg = b.spec.attack * mult * (0.9 + this.rng() * 0.2) * (b.enraged ? 1.5 : 1) * (b.slowTurns > 0 ? 0.7 : 1);
-    dmg *= 1 - damageReduction(this.profile.stats.armor, b.spec.level);
+    dmg *= (1 - damageReduction(this.profile.stats.armor, b.spec.level)) * trait.damageTaken;
     if (h.defending) dmg *= charged ? DEFEND_VS_CHARGED : DEFEND_REDUCTION;
     if (charged && this.has("Take 30% less damage from charged attacks")) dmg *= 0.7;
     if (h.buffs.guard > 0) {
@@ -323,7 +326,23 @@ export class Battle {
       if (h.spells % 4 === 0) forceCrit = true; // Mana Surge
     }
     let dealt = 0;
-    for (const o of this.opsFor(ab)) {
+    const trait = CLASS_TRAITS[this.profile.cls];
+    const ops = this.opsFor(ab);
+    // Static Shock (shaman): damaging abilities may stun
+    if (trait.shock && ops.some((o) => o.op === "hit")) ops.push({ op: "proc", chance: trait.shock, label: "⚡ Static Shock!", then: { op: "stun", turns: 1 } });
+    for (let o of ops) {
+      if (o.op === "proc") {
+        if (this.rng() >= o.chance * trait.procMult) continue;
+        // stuns/freezes are resisted by higher-level bosses
+        if (o.then.op === "stun" && (b.hp <= 0 || this.rng() >= controlChance(b.spec.level, b.spec.isBoss && this.stage.isBoss))) continue;
+        out.push({ t: "banner", text: o.label });
+        o = o.then;
+        if (o.op === "stun") {
+          b.stunTurns = Math.max(b.stunTurns, o.turns);
+          out.push({ t: "stunned", target: "boss" });
+          continue;
+        }
+      }
       switch (o.op) {
         case "hit": {
           let mult = o.mult * power;
@@ -344,10 +363,10 @@ export class Battle {
           b.slowTurns = Math.max(b.slowTurns, o.turns);
           break;
         case "stun":
-          if (b.hp > 0) {
+          if (b.hp > 0 && this.rng() < controlChance(b.spec.level, b.spec.isBoss && this.stage.isBoss)) {
             b.stunTurns = Math.max(b.stunTurns, o.turns);
             out.push({ t: "stunned", target: "boss" });
-          }
+          } else if (b.hp > 0) out.push({ t: "banner", text: `${b.spec.def.name} resists!` });
           break;
         case "interrupt":
           if (b.charging && b.charging !== "slam") {

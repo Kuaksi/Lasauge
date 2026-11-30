@@ -3,6 +3,7 @@ import { sumStats, type ItemLike } from "@/lib/gear/items";
 import type { HeroProfile } from "./engine";
 import { deriveStats } from "./stats";
 import { resolveLoadout, specBonuses, talentBonuses } from "./talents";
+import { CLASS_TRAITS } from "./traits";
 import { MAX_PETS, PET_BY_ID, petPower } from "@/lib/game/pets";
 import { blessingPct, type Blessing } from "@/lib/game/blessings";
 import { activeSetBonuses } from "@/lib/gear/sets";
@@ -23,6 +24,7 @@ export function buildProfile(name: string, cls: ClassId, level: number, equipped
   const race = extras.race ?? DEFAULT_RACE;
   const party = partyPets(cls, extras.party);
   const bonus = talentBonuses(cls, talents);
+  if (CLASS_TRAITS[cls].hpPct) bonus.hpPct = (bonus.hpPct ?? 0) + CLASS_TRAITS[cls].hpPct;
   for (const p of party) bonus.hpPct = (bonus.hpPct ?? 0) + petPower(p).hpPct;
   const blessings = extras.blessings ?? [];
   bonus.attackPct = (bonus.attackPct ?? 0) + blessingPct(blessings, "might");

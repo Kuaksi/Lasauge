@@ -14,6 +14,7 @@ type SetRow = { id: string; name: string; build: string; count: number; bonuses:
 import { canSpend, type TalentNode, type TalentRanks } from "@/lib/combat/talents";
 import { ABILITIES, LOADOUT_SIZE, specOf } from "@/lib/combat/abilities";
 import { TalentTree } from "@/components/hero/TalentTree";
+import { CLASS_TRAITS } from "@/lib/combat/traits";
 import { play } from "@/lib/client/sfx";
 import type { PoseName } from "@/lib/sprites/hero-manifest";
 
@@ -138,10 +139,13 @@ export function HeroClient() {
         </div>
       </section>
 
-      <Panel title="Race" className="mt-10 lg:col-start-1 lg:row-start-2">
+      <Panel title="Race & Class" className="mt-10 lg:col-start-1 lg:row-start-2">
         <p className="font-pixel text-[16px]">{RACES[hero.appearance.race].icon} {RACES[hero.appearance.race].name}</p>
         <p className="mt-1 text-[13px] text-[#9fe0a0]">✦ {RACES[hero.appearance.race].perk}</p>
         <p className="mt-1 text-[11px] text-[#9aa3b5]">Your race is chosen for life.</p>
+        <p className="mt-3 font-pixel text-[14px]">{def.icon} {def.name}</p>
+        <p className="mt-1 text-[13px]"><span className="text-[#8fd3ff]">Passive · {def.passive.name}</span> — {def.passive.desc}</p>
+        <p className="mt-1 text-[13px]"><span className="text-[#9fe0a0]">Trait · {CLASS_TRAITS[hero.cls].name}</span> — {CLASS_TRAITS[hero.cls].desc}</p>
       </Panel>
 
       {stats && (

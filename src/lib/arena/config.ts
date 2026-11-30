@@ -23,6 +23,8 @@ export const PVP = {
   mortalWounds: 0.15,
   /** chance a slowed hero loses their turn */
   slowStumble: 0.1,
+  /** ability side-effects (freeze, burn…) are rarer between heroes */
+  procMult: 0.6,
   /** chance a stun lands in PvP */
   stunChance: 0.6,
   potions: 2,

@@ -72,6 +72,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
     boss!: Phaser.GameObjects.Sprite;
     bossShadow!: Phaser.GameObjects.Ellipse;
     pets: Phaser.GameObjects.Sprite[] = [];
+    lastEffect: string | null = null;
     nextPet = 0;
     shieldBubble?: Phaser.GameObjects.Ellipse;
     telegraph?: Phaser.GameObjects.Container;
@@ -341,10 +342,22 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
           await wait(this, 300);
           break;
         case "stunned":
-          this.floatText(ev.target === "hero" ? ht.x : bt.x, (ev.target === "hero" ? ht.y : bt.y) - 16, ev.target === "hero" ? "Rooted!" : "Stunned!", "#c9a26b", 15);
+          this.floatText(ev.target === "hero" ? ht.x : bt.x, (ev.target === "hero" ? ht.y : bt.y) - 16, ev.target === "hero" ? "Rooted!" : this.lastEffect ?? "Stunned!", this.lastEffect?.startsWith("❄") ? "#8fd3ff" : "#c9a26b", 15);
+          if (ev.target === "boss" && this.lastEffect?.startsWith("❄")) {
+            // frozen: ice-blue for a moment
+            this.boss.setTint(0x9fdcff);
+            this.burst(bt.x, bt.y, 0x9fdcff, 16, 40);
+            this.time.delayedCall(700, () => this.boss.clearTint());
+          }
+          this.lastEffect = null;
           await wait(this, 300);
           break;
         case "banner":
+          if (/^(❄|🔥|💀|☀|⚡|✨)/.test(ev.text)) {
+            this.lastEffect = ev.text.replace(/!$/, "!");
+            if (ev.text.startsWith("🔥")) this.burst(bt.x, bt.y, 0xff7a1f, 14, 36);
+            if (ev.text.startsWith("💀")) this.burst(bt.x, bt.y, 0x8e5bb5, 14, 36);
+          }
           opts.onBanner(ev.text);
           break;
         case "weakness":
