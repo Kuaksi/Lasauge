@@ -10,6 +10,7 @@ const P: Record<Tier, { main: string; light: string; dark: string; gem: string }
   epic: { main: "#7a3db8", light: "#a872e8", dark: "#4f2478", gem: "#e0a8ff" },
   legendary: { main: "#d9731f", light: "#ffae5c", dark: "#8f4512", gem: "#fff3b0" },
   mythic: { main: "#b81f3a", light: "#ff5c6e", dark: "#6e0f22", gem: "#6ff7ff" },
+  lasauge: { main: "#ffc21a", light: "#fff27a", dark: "#c27a00", gem: "#ff5cf0" },
 };
 const STEEL = { l: "#eef2f8", m: "#b4bccb", d: "#6c7384" };
 const WOOD = { l: "#a8743f", m: "#7a4c2a", d: "#4a2e1a" };

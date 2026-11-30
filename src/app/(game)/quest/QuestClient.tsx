@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
+import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
@@ -264,7 +265,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
     play("correct");
     const t = setTimeout(() => {
       setOpened(true);
-      playLoot(result.item?.tier ?? result.tier!);
+      if (result.item?.tier !== "lasauge") playLoot(result.item?.tier ?? result.tier!);
       if (result.pet) setTimeout(() => playLoot(result.pet!.rarity), 500);
       if (result.item && result.equipped && result.item.power > result.equipped.power) setTimeout(() => setUpgradeOpen(true), 900);
     }, prefersReducedMotion() ? 50 : 900);
@@ -300,7 +301,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
               <div className="shake absolute inset-0 flex items-center justify-center text-[72px]" style={{ animationIterationCount: "infinite" }} aria-label="Opening loot chest">🧰</div>
             ) : (
               <>
-                <Burst color={TIER_BY_ID[result.item?.tier ?? result.tier!].color} rainbow={result.item?.tier === "mythic"} count={result.item?.tier === "mythic" ? 40 : result.item?.tier === "legendary" ? 28 : result.item?.tier === "common" ? 8 : 16} />
+                <Burst color={TIER_BY_ID[result.item?.tier ?? result.tier!].color} rainbow={result.item?.tier === "mythic" || result.item?.tier === "lasauge"} count={result.item?.tier === "lasauge" ? 80 : result.item?.tier === "mythic" ? 40 : result.item?.tier === "legendary" ? 28 : result.item?.tier === "common" ? 8 : 16} />
                 <div className="pop-in absolute inset-0 flex items-center justify-center text-[64px]" aria-hidden>✨</div>
               </>
             )}
@@ -310,6 +311,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
               <ItemCard item={result.item} cls={cls} />
             </div>
           )}
+          {opened && result.item?.tier === "lasauge" && <LasaugeCelebration itemName={result.item.name} />}
         </div>
       ) : (
         <div className="mt-4 text-center">

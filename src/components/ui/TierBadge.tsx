@@ -11,6 +11,7 @@ export function TierBadge({ tier, className, size = "md" }: { tier: Tier; classN
         "inline-flex items-center gap-1 font-pixel border-2 border-[#1d2224] leading-none",
         sizes[size],
         tier === "mythic" && "glow-mythic",
+        tier === "lasauge" && "glow-lasauge",
         tier === "legendary" && "glow-legendary",
         className,
       )}

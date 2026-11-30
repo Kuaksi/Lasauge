@@ -15,6 +15,7 @@ import { prefersReducedMotion } from "@/lib/client/prefs";
 import { play, startMusic, stopMusic } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
+import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
 
 interface StartResponse {
   attemptId: string;
@@ -279,6 +280,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
                       <p className="font-pixel text-[15px]">+{end.rewards.xp} XP · +{end.rewards.essence} 💠 · +{end.rewards.gold} 🪙</p>
                       {end.levelUp && <p className="font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {end.levelUp.to}</p>}
                       {end.drops.map((d) => <ItemCard key={d.id} item={d} cls={hero.cls} className="pop-in text-left" />)}
+                      {end.drops.filter((d) => d.tier === "lasauge").map((d) => <LasaugeCelebration key={`c-${d.id}`} itemName={d.name} />)}
                     </>
                   ) : (
                     <p className="text-[14px]">The fight cost half an attempt. Upgrade your gear, learn abilities, and Defend when the boss charges!</p>

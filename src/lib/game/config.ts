@@ -2,8 +2,10 @@
  * All tunable game numbers live here. Change values, not code.
  */
 
-export const TIERS = ["common", "uncommon", "rare", "epic", "legendary", "mythic"] as const;
+export const TIERS = ["common", "uncommon", "rare", "epic", "legendary", "mythic", "lasauge"] as const;
 export type Tier = (typeof TIERS)[number];
+/** The 6 tiers answers (and pets) can have; LASAUGE! is gear-only. */
+export const ANSWER_TIERS = ["common", "uncommon", "rare", "epic", "legendary", "mythic"] as const satisfies readonly Tier[];
 
 export interface TierDef {
   id: Tier;
@@ -22,6 +24,8 @@ export interface TierDef {
 
 /** Ordered rarest → most common. */
 export const TIER_DEFS: TierDef[] = [
+  // Gear-only tier above Mythic: never an answer rarity (maxShare 0). Only 5 LASAUGE! items exist.
+  { id: "lasauge", label: "LASAUGE!", maxShare: 0, points: 100, color: "#ffd700", square: "🌟", glyph: "☀", gearMultiplier: 5, secondaryStats: 4 },
   { id: "mythic", label: "Mythic", maxShare: 0.01, points: 100, color: "#ff4d5e", square: "🟥", glyph: "✦", gearMultiplier: 3.8, secondaryStats: 3 },
   { id: "legendary", label: "Legendary", maxShare: 0.03, points: 75, color: "#ff9a2e", square: "🟧", glyph: "★", gearMultiplier: 2.9, secondaryStats: 3 },
   { id: "epic", label: "Epic", maxShare: 0.08, points: 50, color: "#b45cff", square: "🟪", glyph: "◆", gearMultiplier: 2.2, secondaryStats: 2 },
@@ -31,7 +35,7 @@ export const TIER_DEFS: TierDef[] = [
 ];
 
 export const TIER_BY_ID: Record<Tier, TierDef> = Object.fromEntries(TIER_DEFS.map((t) => [t.id, t])) as Record<Tier, TierDef>;
-export const TIER_RANK: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2, epic: 3, legendary: 4, mythic: 5 };
+export const TIER_RANK: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2, epic: 3, legendary: 4, mythic: 5, lasauge: 6 };
 
 export const WRONG_ANSWER = { points: 0, essence: 5, square: "⬛" } as const;
 
@@ -117,16 +121,32 @@ export const STREAK = {
  * Each row sums to 100. Columns: common, uncommon, rare, epic, legendary, mythic.
  */
 export const DROP_TABLE: Record<Tier, Record<Tier, number>> = {
-  common: { common: 80, uncommon: 18, rare: 2, epic: 0, legendary: 0, mythic: 0 },
-  uncommon: { common: 60, uncommon: 25, rare: 14, epic: 1, legendary: 0, mythic: 0 },
-  rare: { common: 45, uncommon: 30, rare: 20, epic: 4, legendary: 1, mythic: 0 },
-  epic: { common: 30, uncommon: 30, rare: 25, epic: 12, legendary: 2.5, mythic: 0.5 },
-  legendary: { common: 15, uncommon: 20, rare: 30, epic: 22, legendary: 10, mythic: 3 },
-  mythic: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22 },
+  common: { common: 80, uncommon: 18, rare: 2, epic: 0, legendary: 0, mythic: 0, lasauge: 0 },
+  uncommon: { common: 60, uncommon: 25, rare: 14, epic: 1, legendary: 0, mythic: 0, lasauge: 0 },
+  rare: { common: 45, uncommon: 30, rare: 20, epic: 4, legendary: 1, mythic: 0, lasauge: 0 },
+  epic: { common: 30, uncommon: 30, rare: 25, epic: 12, legendary: 2.5, mythic: 0.5, lasauge: 0 },
+  legendary: { common: 15, uncommon: 20, rare: 30, epic: 22, legendary: 10, mythic: 3, lasauge: 0 },
+  mythic: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22, lasauge: 0 },
+  lasauge: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22, lasauge: 0 },
+};
+
+/**
+ * LASAUGE! is rolled first, separately from the table (as a fraction, not %):
+ * 0.000001 % from a Common answer up to 0.01 % from a Mythic answer (×~6.3 per tier).
+ */
+export const LASAUGE_CHANCE: Record<Tier, number> = {
+  common: 1e-8,
+  uncommon: 6.3e-8,
+  rare: 4e-7,
+  epic: 2.5e-6,
+  legendary: 1.6e-5,
+  mythic: 1e-4,
+  lasauge: 1e-4,
 };
 
 /** Roll the gear tier that drops for an answer of the given rarity tier. */
 export function rollDropTier(answerTier: Tier, rand: () => number = Math.random): Tier {
+  if (rand() < LASAUGE_CHANCE[answerTier]) return "lasauge";
   const row = DROP_TABLE[answerTier];
   let r = rand() * 100;
   for (const t of TIERS) {

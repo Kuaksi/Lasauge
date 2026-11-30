@@ -18,6 +18,8 @@ export interface UniqueDef {
   lore: string;
   /** what the art should evoke (for artists; original designs, no copied sprites) */
   look: string;
+  /** "lasauge" = one of the 5 LASAUGE! items (the rarest tier); default Mythic */
+  tier?: "mythic" | "lasauge";
 }
 
 /** New any-class effects (engine implements these by exact text). */
@@ -68,6 +70,29 @@ export const UNIQUES: UniqueDef[] = [
   { id: "mjolnir-plate", name: "Mjolnir Assault Armor", slot: "chest", cls: null, effect: GENERIC_EFFECTS.braced, lore: "Finish the fight. (Halo)", look: "olive-green power armor with dark undersuit and segmented plates" },
   { id: "pickaxe-gauntlets", name: "Diamond-Tipped Gauntlets", slot: "gloves", cls: null, effect: GENERIC_EFFECTS.lifesteal, lore: "Never dig straight down. (Minecraft)", look: "chunky blocky cyan diamond gauntlets made of square pixels" },
 ];
+
+/**
+ * The 5 LASAUGE! items: COSMETIC ONLY (no stats, no effects) and anyone can get them (no ownership limit).
+ * Equipping one changes how that slot LOOKS; the real gear underneath keeps its stats.
+ */
+export const LASAUGE_EFFECTS = {
+  burger: "Cosmetic",
+  golf: "Cosmetic",
+  sauce: "Cosmetic",
+  wife: "Cosmetic: a swirl of pink hearts follows you",
+  flag: "Cosmetic",
+} as const;
+export const LASAUGE_BY_ID: Record<string, UniqueDef> = {};
+
+export const LASAUGE_ITEMS: UniqueDef[] = [
+  { id: "ph-burger-hat", name: "PH Burger Hat", slot: "helmet", cls: null, tier: "lasauge", effect: LASAUGE_EFFECTS.burger, lore: "Extra pickles. No regrets.", look: "a big juicy burger worn as a hat: sesame bun top, lettuce, tomato, cheese drip, patty, bottom bun around the head" },
+  { id: "carls-golf-club", name: "Carl's Golf Club", slot: "weapon", cls: null, tier: "lasauge", effect: LASAUGE_EFFECTS.golf, lore: "Carl never misses. Fore!", look: "a shiny golf driver: long silver shaft, black rubber grip, big glossy gold-and-black driver head with a little sparkle" },
+  { id: "lasauge-sauce", name: "Lasauge Sauce", slot: "offhand", cls: null, tier: "lasauge", effect: LASAUGE_EFFECTS.sauce, lore: "The secret recipe. Do not ask.", look: "a glowing squeeze bottle of bright red-orange sauce with a gold cap and a hand-drawn 'L' label, little sauce drops sparkling" },
+  { id: "wife-aggro", name: "Wife Aggro", slot: "ring", cls: null, tier: "lasauge", effect: LASAUGE_EFFECTS.wife, lore: "Nobody, not even a boss, ignores her.", look: "a gold wedding ring with a huge sparkling heart-cut pink diamond and a tiny angry face sparkle" },
+  { id: "nicaragua-cape", name: "Nicaraguan Flag Cape", slot: "cape", cls: null, tier: "lasauge", effect: LASAUGE_EFFECTS.flag, lore: "¡Pinolero hasta la muerte!", look: "a flowing cape in the flag of Nicaragua: blue-white-blue horizontal stripes with a small gold-ringed triangle emblem in the white middle stripe" },
+];
+
+for (const u of LASAUGE_ITEMS) LASAUGE_BY_ID[u.id] = u;
 
 export const UNIQUE_BY_ID: Record<string, UniqueDef> = Object.fromEntries(UNIQUES.map((u) => [u.id, u]));
 

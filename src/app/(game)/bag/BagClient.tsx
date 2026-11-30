@@ -65,9 +65,11 @@ export function BagClient() {
     };
   }, []);
 
-  const equipped = useMemo(() => new Map(inv?.items.filter((i) => i.equipped).map((i) => [i.slot, i]) ?? []), [inv]);
+  // real gear per slot; LASAUGE! cosmetics are worn on top and stay listed in the bag (marked "worn")
+  const equipped = useMemo(() => new Map(inv?.items.filter((i) => i.equipped && i.tier !== "lasauge").map((i) => [i.slot, i]) ?? []), [inv]);
+  const cosmetics = useMemo(() => inv?.items.filter((i) => i.equipped && i.tier === "lasauge") ?? [], [inv]);
   const bag = useMemo(() => {
-    const xs = inv?.items.filter((i) => !i.equipped) ?? [];
+    const xs = inv?.items.filter((i) => !i.equipped || i.tier === "lasauge") ?? [];
     const sorted = [...xs];
     if (sort === "power") sorted.sort((a, b) => b.power - a.power);
     if (sort === "tier") sorted.sort((a, b) => TIER_RANK[b.tier] - TIER_RANK[a.tier] || b.power - a.power);
@@ -76,7 +78,10 @@ export function BagClient() {
   }, [inv, sort]);
 
   if (!inv) return <p className="p-6 text-center font-pixel text-gold-300">Opening your bag…</p>;
-  const gear: EquippedTiers = Object.fromEntries([...equipped.entries()].map(([s, i]) => [s, i.uniqueId ? `mythic@${i.uniqueId}` : i.tier]));
+  const gear: EquippedTiers = {
+    ...Object.fromEntries([...equipped.entries()].map(([s, i]) => [s, i.uniqueId ? `${i.tier}@${i.uniqueId}` : i.tier])),
+    ...Object.fromEntries(cosmetics.map((i) => [i.slot, `lasauge@${i.cosmeticId}`])),
+  };
 
   async function act(fn: () => Promise<unknown>, sound: Parameters<typeof play>[0], msg?: string) {
     setBusy(true);
@@ -198,7 +203,8 @@ export function BagClient() {
             const it = bag[i];
             if (!it) return <li key={`empty-${i}`} className="aspect-square rounded-[6px] border-[3px] border-dashed border-[#b9c5c9] bg-[#dde5e8]/60" aria-hidden />;
             const isMarked = marked.has(it.id);
-            const better = (equipped.get(it.slot)?.power ?? -1) < it.power && !locked(it.slot);
+            const cosmetic = it.tier === "lasauge";
+            const better = !cosmetic && (equipped.get(it.slot)?.power ?? -1) < it.power && !locked(it.slot);
             return (
               <li key={it.id}>
                 <button
@@ -215,7 +221,8 @@ export function BagClient() {
                     } else setSelected(it);
                   }}
                 >
-                  <ItemIcon slot={it.slot} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.uniqueId} />
+                  <ItemIcon slot={it.slot} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.uniqueId ?? it.cosmeticId} />
+                  {cosmetic && it.equipped && <span className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded bg-k-blue px-1 font-pixel text-[10px] text-white">worn</span>}
                   {better && <span className="absolute right-0.5 top-0 font-pixel text-[13px] text-[#2f9e4a] [text-shadow:1px_1px_0_#fff]" aria-hidden>⬆</span>}
                   {isMarked && <span className="absolute inset-0 flex items-center justify-center bg-[#b3261e]/40 text-[24px] text-white" aria-hidden>✕</span>}
                 </button>
@@ -235,7 +242,16 @@ export function BagClient() {
           <div className="space-y-3">
             <ItemCard item={sel} cls={inv.cls} compareTo={!sel.equipped ? selEquipped : null} />
             {!sel.equipped && selEquipped && <p className="text-[12px] text-[#c9c3b6]">Compared with: {selEquipped.name} (Power {selEquipped.power})</p>}
-            {sel.equipped ? (
+            {sel.tier === "lasauge" ? (
+              <div className="space-y-2">
+                <p className="text-[13px] text-[#c9c3b6]">Cosmetic: worn over your gear, so your stats don&apos;t change.</p>
+                {sel.equipped ? (
+                  <Button block variant="dark" disabled={busy} onClick={() => act(() => post("/api/items/unequip", { itemId: sel.id }), "equip")}>Take off</Button>
+                ) : (
+                  <Button block disabled={busy || locked(sel.slot)} onClick={() => act(() => post("/api/items/equip", { itemId: sel.id }), "equip", "Looking good!")}>Wear it</Button>
+                )}
+              </div>
+            ) : sel.equipped ? (
               <div className="space-y-2">
                 {sel.upgradeLevel < GEAR.maxUpgrade ? (
                   <Button block variant="blue" disabled={busy || inv.essence < GEAR.upgradeCost(sel.upgradeLevel, sel.itemLevel)} onClick={() => act(() => post("/api/items/upgrade", { itemId: sel.id }), "upgrade", `Upgraded to +${sel.upgradeLevel + 1}!`)}>

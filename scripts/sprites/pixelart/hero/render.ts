@@ -19,6 +19,7 @@ export const TIER_KEYS: Record<Tier, Record<string, string>> = {
   epic: { "1": "#7a3db8", "2": "#a86ee6", "3": "#46226e", "4": "#f2c94c", "5": "#ffb8f4" },
   legendary: { "1": "#d9731f", "2": "#ffa64a", "3": "#86400f", "4": "#ffe08a", "5": "#fff6c8" },
   mythic: { "1": "#c21f44", "2": "#ff5c74", "3": "#6a0f2a", "4": "#ffe66d", "5": "#7ffcff" },
+  lasauge: { "1": "#ffc21a", "2": "#fff27a", "3": "#c27a00", "4": "#ffffff", "5": "#ff5cf0" },
 };
 
 export function validateRows(name: string, rows: string[] | undefined, palette: Record<string, string>, tiered: boolean): string[] {
@@ -67,7 +68,7 @@ export function renderHead(layer: HeadLayer, anchors: Record<PoseKey, Anchors>, 
 }
 
 /** Which detail grade (0–3) a tier uses. */
-export const GRADE_OF: Record<Tier, number> = { common: 0, uncommon: 0, rare: 1, epic: 2, legendary: 3, mythic: 3 };
+export const GRADE_OF: Record<Tier, number> = { common: 0, uncommon: 0, rare: 1, epic: 2, legendary: 3, mythic: 3, lasauge: 3 };
 export function gradeFor<T>(g: Graded<T>, tier: Tier | null): T {
   return Array.isArray(g) ? g[tier ? GRADE_OF[tier] : 0] : g;
 }

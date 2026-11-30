@@ -91,6 +91,7 @@ const ADJECTIVES: Record<Tier, string[]> = {
   epic: ["Frostwoven", "Voidtouched", "Dragonscale", "Starforged", "Shadowsilk", "Emberheart"],
   legendary: ["Sunforged", "Kingsguard", "Wyrmbone", "Celestial", "Doomforged", "Phoenix"],
   mythic: ["Glitchborn", "Worldbreaker", "Eternal", "Godslayer", "Paradox", "Infinite"],
+  lasauge: ["LASAUGE!"],
 };
 
 export const LEGACY_SUFFIXES = ["the Owl", "the Bear", "the Fox", "the Wolf", "the Hawk", "the Tiger", "the Whale", "the Crit", "the Speedrunner", "Lag", "the Respawn", "the Patch", "the Boss", "the Combo", "Frames", "the Pixel", "the Dragon", "Ages", "the Final Hit", "the Hidden Level"];
@@ -115,7 +116,7 @@ export function mainBudget(tier: Tier, itemLevel: number): number {
 }
 
 /** Chance that a drop of this tier belongs to a gear set. */
-export const SET_CHANCE: Record<Tier, number> = { common: 0, uncommon: 0, rare: 0.35, epic: 0.5, legendary: 0.65, mythic: 0 };
+export const SET_CHANCE: Record<Tier, number> = { common: 0, uncommon: 0, rare: 0.35, epic: 0.5, legendary: 0.65, mythic: 0, lasauge: 0 };
 const FOCUS_SUFFIX: Record<SetFocus, string> = { crit: "of Precision", armor: "of the Bulwark", haste: "of Swiftness", power: "of Power" };
 
 export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false): string {
@@ -128,7 +129,9 @@ export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false)
 export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; rand?: Rand; starter?: boolean; unique?: UniqueDef; noSet?: boolean }): GeneratedItem {
   const rand = opts.rand ?? Math.random;
   const { cls, slot, unique } = opts;
-  const tier: Tier = unique ? "mythic" : opts.tier;
+  const tier: Tier = unique ? (unique.tier ?? "mythic") : opts.tier;
+  // LASAUGE! items are cosmetic only: no stats, no effect; their art id lives in baseType
+  if (unique?.tier === "lasauge") return { slot, tier, baseType: unique.id, name: unique.name, itemLevel: Math.max(1, opts.itemLevel), stats: {}, uniqueEffect: null, setId: null, uniqueId: null };
   const itemLevel = Math.max(1, opts.itemLevel);
   const primary = CLASSES[cls].primary;
   const budget = mainBudget(tier, itemLevel) * (unique ? 1.1 : 1);

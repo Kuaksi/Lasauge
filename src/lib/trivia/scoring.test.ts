@@ -17,7 +17,7 @@ describe("tier thresholds", () => {
     expect(tierForShare(1)).toBe("common");
   });
   it("awards 100/75/50/35/20/10 points and 0 for wrong", () => {
-    expect(TIER_DEFS.map((t) => pointsFor(t.id))).toEqual([100, 75, 50, 35, 20, 10]);
+    expect(TIER_DEFS.filter((t) => t.id !== "lasauge").map((t) => pointsFor(t.id))).toEqual([100, 75, 50, 35, 20, 10]);
     expect(pointsFor(null)).toBe(0);
   });
 });
@@ -75,7 +75,7 @@ describe("formatShare", () => {
   });
 });
 
-import { DROP_TABLE, TIERS, rollDropTier } from "@/lib/game/config";
+import { ANSWER_TIERS as TIERS, DROP_TABLE, LASAUGE_CHANCE, rollDropTier } from "@/lib/game/config";
 
 describe("gear drop table", () => {
   it("each row sums to 100", () => {
@@ -87,6 +87,12 @@ describe("gear drop table", () => {
     for (const t of TIERS) expect(Object.values(DROP_TABLE[t]).reduce((a, b) => a + b, 0)).toBeCloseTo(100);
     const hi = (t: (typeof TIERS)[number]) => DROP_TABLE[t].legendary + DROP_TABLE[t].mythic;
     for (let i = 1; i < TIERS.length; i++) expect(hi(TIERS[i])).toBeGreaterThanOrEqual(hi(TIERS[i - 1]));
+  });
+  it("rolls LASAUGE! from 0.000001% (Common) to 0.01% (Mythic)", () => {
+    expect(LASAUGE_CHANCE.common).toBeCloseTo(1e-8, 12);
+    expect(LASAUGE_CHANCE.mythic).toBeCloseTo(1e-4, 8);
+    for (let i = 1; i < TIERS.length; i++) expect(LASAUGE_CHANCE[TIERS[i]]).toBeGreaterThan(LASAUGE_CHANCE[TIERS[i - 1]]);
+    expect(rollDropTier("mythic", () => 0)).toBe("lasauge");
   });
   it("rolls follow the table", () => {
     let s = 42;

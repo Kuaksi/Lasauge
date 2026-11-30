@@ -18,7 +18,12 @@ export async function equipItem(character: Character, itemId: string) {
     const meta = SLOT_META[item.slot as Slot];
     if (character.level < meta.unlockLevel) throw new HttpError(400, `${meta.label} slot unlocks at level ${meta.unlockLevel}.`);
     if (item.equipped) return item;
-    await tx.item.updateMany({ where: { characterId: character.id, slot: item.slot, equipped: true }, data: { equipped: false } });
+    // LASAUGE! cosmetics are worn over real gear: each only replaces the same kind in that slot
+    const cosmetic = item.tier === "lasauge";
+    await tx.item.updateMany({
+      where: { characterId: character.id, slot: item.slot, equipped: true, tier: cosmetic ? "lasauge" : { not: "lasauge" } },
+      data: { equipped: false },
+    });
     return tx.item.update({ where: { id: item.id }, data: { equipped: true } });
   });
 }

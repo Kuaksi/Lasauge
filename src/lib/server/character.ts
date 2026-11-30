@@ -49,9 +49,11 @@ export async function createCharacter(userId: string, input: { name: string; cls
   }
 }
 
-export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped" | "uniqueId">[]): EquippedTiers {
+export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped" | "uniqueId" | "baseType">[]): EquippedTiers {
   const out: EquippedTiers = {};
-  for (const it of items) if (it.equipped) out[it.slot as Slot] = it.uniqueId ? `mythic@${it.uniqueId}` : (it.tier as Tier);
+  for (const it of items) if (it.equipped && it.tier !== "lasauge") out[it.slot as Slot] = it.uniqueId ? `${it.tier as Tier}@${it.uniqueId}` : (it.tier as Tier);
+  // cosmetics override the look of their slot
+  for (const it of items) if (it.equipped && it.tier === "lasauge") out[it.slot as Slot] = `lasauge@${it.baseType}`;
   return out;
 }
 

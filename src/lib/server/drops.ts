@@ -3,7 +3,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import type { ClassId } from "@/lib/character/classes";
 import type { Slot, Tier } from "@/lib/game/config";
 import { generateItem } from "@/lib/gear/items";
-import { uniquesFor } from "@/lib/gear/uniques";
+import { LASAUGE_ITEMS, uniquesFor } from "@/lib/gear/uniques";
 
 /**
  * Create a gear drop. A Mythic roll becomes one of the one-of-a-kind uniques that nobody owns yet;
@@ -15,6 +15,12 @@ export async function createDrop(
 ) {
   let tier = opts.tier;
   let unique;
+  let slot = opts.slot;
+  if (tier === "lasauge") {
+    // one of the 5 cosmetic LASAUGE! items (anyone can get any of them), whatever slot the question was for
+    unique = LASAUGE_ITEMS[Math.floor(Math.random() * LASAUGE_ITEMS.length)];
+    slot = unique.slot;
+  }
   if (tier === "mythic") {
     const candidates = uniquesFor(opts.cls, opts.slot);
     const taken = new Set(
@@ -24,6 +30,6 @@ export async function createDrop(
     if (free.length) unique = free[Math.floor(Math.random() * free.length)];
     else tier = "legendary";
   }
-  const gen = generateItem({ cls: opts.cls, slot: opts.slot, tier, itemLevel: opts.itemLevel, unique });
+  const gen = generateItem({ cls: opts.cls, slot, tier, itemLevel: opts.itemLevel, unique });
   return tx.item.create({ data: { characterId: opts.characterId, ...gen, stats: gen.stats, source: opts.source } });
 }

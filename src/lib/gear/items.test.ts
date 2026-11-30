@@ -1,4 +1,4 @@
-import { UNIQUE_BY_ID } from "./uniques";
+import { LASAUGE_BY_ID, UNIQUE_BY_ID } from "./uniques";
 import { describe, expect, it } from "vitest";
 import { SLOTS, TIERS } from "@/lib/game/config";
 import { effectiveStats, generateItem, mainBudget, namePoolFor, powerScore } from "./items";
@@ -47,7 +47,15 @@ describe("item generation", () => {
   it("takes names from the curated gear list", () => {
     const it = generateItem({ cls: "hunter", slot: "helmet", tier: "mythic", itemLevel: 3, rand: seeded(3) });
     expect(namePoolFor("helmet", "mythic")).toContain(it.name);
-    for (const slot of SLOTS) for (const tier of TIERS) expect(namePoolFor(slot, tier).length).toBeGreaterThan(0);
+    for (const slot of SLOTS) for (const tier of TIERS) if (tier !== "lasauge") expect(namePoolFor(slot, tier).length).toBeGreaterThan(0);
+  });
+  it("makes LASAUGE! items cosmetic only (no stats, no effect)", () => {
+    const it = generateItem({ cls: "warrior", slot: "helmet", tier: "lasauge", itemLevel: 30, unique: LASAUGE_BY_ID["ph-burger-hat"] });
+    expect(it.tier).toBe("lasauge");
+    expect(it.stats).toEqual({});
+    expect(it.uniqueEffect).toBeNull();
+    expect(it.uniqueId).toBeNull();
+    expect(it.baseType).toBe("ph-burger-hat");
     expect(generateItem({ cls: "hunter", slot: "weapon", tier: "common", itemLevel: 1, starter: true }).name).toBe("Recruit's Bow");
   });
 });

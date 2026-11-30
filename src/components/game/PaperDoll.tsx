@@ -52,6 +52,7 @@ function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
 /** Aura strength from equipped gear: Legendary = gold glow, Mythic = rainbow flame aura. */
 export function auraFor(gear: EquippedTiers) {
   const tiers = Object.values(gear).map((k) => gearTier(k!));
+  if (tiers.includes("lasauge")) return { kind: "mythic" as const, radius: 3, runes: true, sparks: 0.8 };
   const mythic = tiers.filter((t) => t === "mythic").length;
   const legendary = tiers.filter((t) => t === "legendary").length;
   if (mythic > 0) return { kind: "mythic" as const, radius: Math.min(3, 1 + Math.floor(mythic / 2)), runes: mythic >= 3, sparks: 0.35 + mythic * 0.08 };
@@ -202,7 +203,7 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
     return () => cancelAnimationFrame(raf);
   }, [sheet, scale, facing, animate, pose, gearKey]);
 
-  return (
+  const canvas = (
     <canvas
       ref={canvasRef}
       width={FRAME * scale}
@@ -212,5 +213,22 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
       className={cn("pixelated", className)}
       style={{ width: FRAME * scale, height: FRAME * scale }}
     />
+  );
+  // LASAUGE! "Wife Aggro" ring (cosmetic): a swirl of pink hearts around the hero
+  if (!String(gear.ring ?? "").endsWith("@wife-aggro")) return canvas;
+  return (
+    <span className="relative inline-block" style={{ width: FRAME * scale, height: FRAME * scale }}>
+      {canvas}
+      {[0, 1, 2, 3, 4].map((i) => (
+        <span
+          key={i}
+          aria-hidden
+          className="wife-heart pointer-events-none absolute"
+          style={{ left: `${44 + 18 * Math.cos(i * 1.256)}%`, top: `${66 + 14 * Math.sin(i * 1.256)}%`, fontSize: Math.max(8, scale * 4), animationDelay: `${i * 0.4}s` }}
+        >
+          💗
+        </span>
+      ))}
+    </span>
   );
 }

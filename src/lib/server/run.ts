@@ -41,6 +41,8 @@ export interface ItemView {
   uniqueEffect: string | null;
   setId: string | null;
   uniqueId: string | null;
+  /** LASAUGE! cosmetic art id (cosmetic items only) */
+  cosmeticId: string | null;
   equipped: boolean;
   power: number;
 }
@@ -58,6 +60,7 @@ export function itemView(it: Item, cls: ReturnType<typeof fromDbClass>): ItemVie
     uniqueEffect: it.uniqueEffect,
     setId: it.setId,
     uniqueId: it.uniqueId,
+    cosmeticId: it.tier === "lasauge" ? it.baseType : null,
     equipped: it.equipped,
     power: powerScore(it, cls),
   };

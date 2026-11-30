@@ -4,7 +4,7 @@ import { SLOT_META, TIER_BY_ID } from "@/lib/game/config";
 import { STAT_LABELS, effectiveStats, type StatKey } from "@/lib/gear/items";
 import type { ItemView } from "@/lib/server/run";
 import { SET_BY_ID } from "@/lib/gear/sets";
-import { UNIQUE_BY_ID } from "@/lib/gear/uniques";
+import { LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import { ItemIcon } from "./ItemIcon";
 
 export function statLines(item: Pick<ItemView, "stats" | "upgradeLevel" | "slot" | "tier" | "itemLevel">) {
@@ -17,9 +17,9 @@ export function ItemCard({ item, cls, compareTo, className }: { item: ItemView; 
   const other = compareTo ? Object.fromEntries(statLines(compareTo).map((l) => [l.key, l.value])) : null;
   return (
     <div className={cn("flex gap-3", className)}>
-      <ItemIcon slot={item.slot} tier={item.tier} cls={cls} size={64} label={item.name} uniqueId={item.uniqueId} />
+      <ItemIcon slot={item.slot} tier={item.tier} cls={cls} size={64} label={item.name} uniqueId={item.uniqueId ?? item.cosmeticId} />
       <div className="min-w-0 flex-1">
-        <p className={cn("font-pixel text-[15px] leading-tight", item.tier === "mythic" && "mythic-text")} style={item.tier === "mythic" ? undefined : { color: TIER_BY_ID[item.tier].color }}>
+        <p className={cn("font-pixel text-[15px] leading-tight", item.tier === "mythic" && "mythic-text", item.tier === "lasauge" && "lasauge-text")} style={item.tier === "mythic" || item.tier === "lasauge" ? undefined : { color: TIER_BY_ID[item.tier].color }}>
           {item.name}
           {item.upgradeLevel > 0 && <span className="text-gold-300"> +{item.upgradeLevel}</span>}
         </p>
@@ -41,6 +41,9 @@ export function ItemCard({ item, cls, compareTo, className }: { item: ItemView; 
           ))}
         </ul>
         {item.uniqueEffect && <p className="mt-1 text-[13px] text-[#6ff7ff]">✦ {item.uniqueEffect}</p>}
+        {item.cosmeticId && LASAUGE_BY_ID[item.cosmeticId] && (
+          <p className="mt-0.5 text-[12px] italic text-[#ffe066]">Cosmetic only · {LASAUGE_BY_ID[item.cosmeticId].lore}</p>
+        )}
         {item.uniqueId && UNIQUE_BY_ID[item.uniqueId] && (
           <p className="mt-0.5 text-[12px] italic text-[#d8cdb4]">One of a kind. {UNIQUE_BY_ID[item.uniqueId].lore}</p>
         )}

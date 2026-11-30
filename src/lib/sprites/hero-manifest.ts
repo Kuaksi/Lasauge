@@ -51,8 +51,8 @@ export function itemIconUrl(slot: Slot, tier: Tier, cls: ClassId): string {
   return `/sprites/icons/${slot}-${ARMOR_FAMILY_BY_CLASS[cls]}-${tier}.png`;
 }
 
-/** What an equipped slot looks like: its tier, or `mythic@<uniqueId>` for a one-of-a-kind Mythic. */
-export type GearKey = Tier | `mythic@${string}`;
+/** What an equipped slot looks like: its tier, or `<tier>@<uniqueId>` for a one-of-a-kind item (Mythic / LASAUGE!). */
+export type GearKey = Tier | `${Tier}@${string}`;
 export type EquippedTiers = Partial<Record<Slot, GearKey>>;
-export const gearTier = (k: GearKey): Tier => (k.includes("@") ? "mythic" : (k as Tier));
+export const gearTier = (k: GearKey): Tier => k.split("@")[0] as Tier;
 export const gearUnique = (k: GearKey | undefined): string | null => (k && k.includes("@") ? k.split("@")[1] : null);

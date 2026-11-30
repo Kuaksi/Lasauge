@@ -19,6 +19,7 @@ export function ItemFrame({ tier, children, size = 64, className, label, badge }
         "item-frame relative flex items-center justify-center pixelated",
         tier === "legendary" && "glow-legendary",
         tier === "mythic" && "glow-mythic",
+        tier === "lasauge" && "glow-lasauge",
         className,
       )}
       data-tier={tier}

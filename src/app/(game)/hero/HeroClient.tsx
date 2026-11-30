@@ -206,7 +206,7 @@ export function HeroClient() {
                 >
                   <PetSprite sprite={p.sprite} size={44} locked={!p.owned} />
                   <span className="mt-0.5 w-full truncate text-center font-pixel text-[9px]">{p.owned ? p.name : "???"}</span>
-                  <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: { common: "#c9c3b6", uncommon: "#3fd35c", rare: "#3f9bff", epic: "#b45cff", legendary: "#ff9a2e", mythic: "#ff4d5e" }[p.rarity] }} aria-hidden />
+                  <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: { common: "#c9c3b6", uncommon: "#3fd35c", rare: "#3f9bff", epic: "#b45cff", legendary: "#ff9a2e", mythic: "#ff4d5e", lasauge: "#ffd700" }[p.rarity] }} aria-hidden />
                   {pets.activePetId === p.id && <span className="absolute left-0.5 top-0.5 text-[10px]" aria-hidden>⭐</span>}
                 </button>
               </li>

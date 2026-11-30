@@ -282,8 +282,9 @@ const TIER_PAL: Record<Tier, TierPal> = {
   epic: { main: "#7a3db8", light: "#9e62e0", dark: "#4f2478", trim: "#f2c94c", gem: "#ffb0f0" },
   legendary: { main: "#d9731f", light: "#f59a45", dark: "#8f4512", trim: "#ffe08a", gem: "#fff3b0" },
   mythic: { main: "#b81f3a", light: "#ff4d5e", dark: "#6e0f22", trim: "#ffe66d", gem: "#6ff7ff" },
+  lasauge: { main: "#ffc21a", light: "#fff27a", dark: "#c27a00", trim: "#ffffff", gem: "#ff5cf0" },
 };
-const TIER_LEVEL: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2, epic: 3, legendary: 4, mythic: 5 };
+const TIER_LEVEL: Record<Tier, number> = { common: 0, uncommon: 1, rare: 2, epic: 3, legendary: 4, mythic: 5, lasauge: 5 };
 const METAL = { light: "#eef2f8", main: "#b4bccb", dark: "#7a8296" };
 
 function sleeve(b: PixBuf, sx: number, sy: number, hx: number, hy: number, col: string, frac: number, width: number) {

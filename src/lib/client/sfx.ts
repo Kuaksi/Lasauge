@@ -100,10 +100,11 @@ export function playLoot(tier: Tier) {
     epic: [67, 72, 76, 79, 84, 88],
     legendary: [60, 64, 67, 72, 76, 79, 84, 88, 91],
     mythic: [60, 63, 67, 72, 75, 79, 84, 87, 91, 96],
+    lasauge: [48, 55, 60, 64, 67, 72, 76, 79, 84, 88, 91, 96, 100, 103, 108],
   };
   const seq = seqs[tier];
   seq.forEach((n, i) => tone(NOTE(n), i * 0.06, 0.14, i % 2 ? "triangle" : "square", 0.35));
-  if (tier === "legendary" || tier === "mythic") {
+  if (tier === "legendary" || tier === "mythic" || tier === "lasauge") {
     noise(seq.length * 0.06, 0.5, 0.25, 4000);
     tone(NOTE(seq[seq.length - 1]), seq.length * 0.06, 0.6, "triangle", 0.4);
   }

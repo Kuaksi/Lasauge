@@ -38,23 +38,25 @@ export const PET_POWER: Record<Tier, { strike: number; hpPct: number; crit: numb
   epic: { strike: 0.32, hpPct: 0.07, crit: 1.5 },
   legendary: { strike: 0.38, hpPct: 0.09, crit: 2 },
   mythic: { strike: 0.45, hpPct: 0.12, crit: 3 },
+  lasauge: { strike: 0.45, hpPct: 0.12, crit: 3 },
 };
 
 /** Chance that a correct daily answer of this rarity finds a pet egg. */
-export const EGG_CHANCE: Record<Tier, number> = { common: 0, uncommon: 0.03, rare: 0.06, epic: 0.12, legendary: 0.2, mythic: 0.35 };
+export const EGG_CHANCE: Record<Tier, number> = { common: 0, uncommon: 0.03, rare: 0.06, epic: 0.12, legendary: 0.2, mythic: 0.35, lasauge: 0.35 };
 
 /** Pet rarity odds (%) from an egg, by the answer rarity that found it. Mythic pets stay super rare. */
 export const PET_DROP: Record<Tier, Record<Tier, number>> = {
-  common: { common: 100, uncommon: 0, rare: 0, epic: 0, legendary: 0, mythic: 0 },
-  uncommon: { common: 60, uncommon: 35, rare: 5, epic: 0, legendary: 0, mythic: 0 },
-  rare: { common: 35, uncommon: 40, rare: 20, epic: 5, legendary: 0, mythic: 0 },
-  epic: { common: 15, uncommon: 30, rare: 35, epic: 17, legendary: 3, mythic: 0 },
-  legendary: { common: 0, uncommon: 20, rare: 35, epic: 30, legendary: 14, mythic: 1 },
-  mythic: { common: 0, uncommon: 0, rare: 30, epic: 40, legendary: 25, mythic: 5 },
+  common: { common: 100, uncommon: 0, rare: 0, epic: 0, legendary: 0, mythic: 0, lasauge: 0 },
+  uncommon: { common: 60, uncommon: 35, rare: 5, epic: 0, legendary: 0, mythic: 0, lasauge: 0 },
+  rare: { common: 35, uncommon: 40, rare: 20, epic: 5, legendary: 0, mythic: 0, lasauge: 0 },
+  epic: { common: 15, uncommon: 30, rare: 35, epic: 17, legendary: 3, mythic: 0, lasauge: 0 },
+  legendary: { common: 0, uncommon: 20, rare: 35, epic: 30, legendary: 14, mythic: 1, lasauge: 0 },
+  mythic: { common: 0, uncommon: 0, rare: 30, epic: 40, legendary: 25, mythic: 5, lasauge: 0 },
+  lasauge: { common: 0, uncommon: 0, rare: 30, epic: 40, legendary: 25, mythic: 5, lasauge: 0 },
 };
 
 /** Essence for hatching a pet you already own. */
-export const DUPLICATE_PET_ESSENCE: Record<Tier, number> = { common: 20, uncommon: 35, rare: 60, epic: 100, legendary: 180, mythic: 400 };
+export const DUPLICATE_PET_ESSENCE: Record<Tier, number> = { common: 20, uncommon: 35, rare: 60, epic: 100, legendary: 180, mythic: 400, lasauge: 400 };
 
 export function rollPet(answerTier: Tier, rand: () => number = Math.random): PetDef | null {
   if (rand() >= EGG_CHANCE[answerTier]) return null;

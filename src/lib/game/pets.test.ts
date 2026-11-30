@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { TIERS } from "./config";
+import { ANSWER_TIERS as TIERS } from "./config";
 import { EGG_CHANCE, PETS, PET_DROP, hatch, rollPet } from "./pets";
 
 let s = 99;
