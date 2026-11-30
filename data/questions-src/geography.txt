@@ -643,7 +643,7 @@ Regensburg | L
 Bielefeld | M
 Magdeburg | M
 
-## geo-0023 | easy | Name a Japanese city
+## geo-0023 | easy | Name a major Japanese city
 Tokyo | C
 Osaka | C
 Kyoto | C

@@ -4015,7 +4015,7 @@
     "id": "geo-0023",
     "category": "geography",
     "difficulty": "easy",
-    "prompt": "Name a Japanese city",
+    "prompt": "Name a major Japanese city",
     "answers": [
       {
         "canonical": "Tokyo",
