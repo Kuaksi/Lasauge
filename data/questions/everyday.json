@@ -1,0 +1,8311 @@
+[
+  {
+    "id": "life-0001",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a car brand",
+    "answers": [
+      {
+        "canonical": "Toyota",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ford",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "BMW",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mercedes-Benz",
+        "aliases": [
+          "Mercedes",
+          "Benz"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Honda",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Audi",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Volkswagen",
+        "aliases": [
+          "VW"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tesla",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chevrolet",
+        "aliases": [
+          "Chevy"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ferrari",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nissan",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Porsche",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hyundai",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kia",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lamborghini",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Volvo",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mazda",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Subaru",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jeep",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fiat",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peugeot",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Renault",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Land Rover",
+        "aliases": [
+          "Range Rover"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lexus",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jaguar",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mitsubishi",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cadillac",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bugatti",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rolls-Royce",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Škoda",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maserati",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alfa Romeo",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Koenigsegg",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lada",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Pagani",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0002",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a smartphone brand",
+    "answers": [
+      {
+        "canonical": "Apple",
+        "aliases": [
+          "iPhone"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Samsung",
+        "aliases": [
+          "Galaxy"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Google",
+        "aliases": [
+          "Pixel"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Huawei",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nokia",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Motorola",
+        "aliases": [
+          "Moto"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Xiaomi",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "OnePlus",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sony",
+        "aliases": [
+          "Xperia"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "LG",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "BlackBerry",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oppo",
+        "aliases": [],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "HTC",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vivo",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Honor",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nothing",
+        "aliases": [
+          "Nothing Phone"
+        ],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Realme",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lenovo",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "ZTE",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Asus",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alcatel",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fairphone",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tecno",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Infinix",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Meizu",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0003",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a social media app",
+    "answers": [
+      {
+        "canonical": "Facebook",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Instagram",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "TikTok",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Twitter",
+        "aliases": [
+          "X"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Snapchat",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "YouTube",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "WhatsApp",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "LinkedIn",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pinterest",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Reddit",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Threads",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Discord",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Telegram",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tumblr",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "BeReal",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bluesky",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Twitch",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "WeChat",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "MySpace",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vine",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mastodon",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clubhouse",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Weibo",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flickr",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Truth Social",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Google+",
+        "aliases": [
+          "Google Plus"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "VK",
+        "aliases": [
+          "VKontakte"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Friendster",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0004",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a clothing brand",
+    "answers": [
+      {
+        "canonical": "Nike",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Adidas",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gucci",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Levi's",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zara",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "H&M",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gap",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ralph Lauren",
+        "aliases": [
+          "Polo Ralph Lauren"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Calvin Klein",
+        "aliases": [
+          "CK"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tommy Hilfiger",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Puma",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Louis Vuitton",
+        "aliases": [
+          "LV"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Under Armour",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Prada",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uniqlo",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chanel",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The North Face",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lacoste",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Supreme",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hugo Boss",
+        "aliases": [
+          "Boss"
+        ],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Patagonia",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Versace",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burberry",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Old Navy",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Abercrombie & Fitch",
+        "aliases": [
+          "Abercrombie"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fila",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Balenciaga",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hollister",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Stone Island",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Moncler",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0005",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something you find in a kitchen",
+    "answers": [
+      {
+        "canonical": "Fridge",
+        "aliases": [
+          "Refrigerator"
+        ],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Oven",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Microwave",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sink",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stove",
+        "aliases": [
+          "Cooker",
+          "Hob"
+        ],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toaster",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kettle",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dishwasher",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Knife",
+        "aliases": [
+          "Knives"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fork",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spoon",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Plate",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Frying Pan",
+        "aliases": [
+          "Pan"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pot",
+        "aliases": [
+          "Saucepan"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cupboard",
+        "aliases": [
+          "Cabinet"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blender",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Coffee Maker",
+        "aliases": [
+          "Coffee Machine"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cutting Board",
+        "aliases": [
+          "Chopping Board"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spatula",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bowl",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Freezer",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oven Mitt",
+        "aliases": [
+          "Oven Glove"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Whisk",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Colander",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Can Opener",
+        "aliases": [
+          "Tin Opener"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ladle",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grater",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rolling Pin",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Garlic Press",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mandoline",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Salamander",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0006",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a board game you might play with family",
+    "answers": [
+      {
+        "canonical": "Monopoly",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scrabble",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chess",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Clue",
+        "aliases": [
+          "Cluedo"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Checkers",
+        "aliases": [
+          "Draughts"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Snakes and Ladders",
+        "aliases": [
+          "Chutes and Ladders"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Risk",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Game of Life",
+        "aliases": [
+          "Life"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Trivial Pursuit",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battleship",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Connect Four",
+        "aliases": [
+          "Connect 4"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sorry!",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Catan",
+        "aliases": [
+          "Settlers of Catan"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Backgammon",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Candy Land",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ludo",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Operation",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Guess Who?",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pictionary",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mouse Trap",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Go",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ticket to Ride",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stratego",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Othello",
+        "aliases": [
+          "Reversi"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pandemic",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carcassonne",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mahjong",
+        "aliases": [
+          "Mah-jongg"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mancala",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Twilight Imperium",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0007",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a game played with a deck of cards",
+    "answers": [
+      {
+        "canonical": "Poker",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Uno",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Solitaire",
+        "aliases": [
+          "Patience"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blackjack",
+        "aliases": [
+          "Twenty-One",
+          "21"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Go Fish",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Snap",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rummy",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bridge",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Old Maid",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crazy Eights",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "War",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hearts",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spades",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gin Rummy",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cribbage",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Baccarat",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Texas Hold'em",
+        "aliases": [
+          "Hold'em"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Exploding Kittens",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cards Against Humanity",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spit",
+        "aliases": [
+          "Speed"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Canasta",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Euchre",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "President",
+        "aliases": [
+          "Scum"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Skip-Bo",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pinochle",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Whist",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bezique",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Piquet",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Belote",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0008",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a color",
+    "answers": [
+      {
+        "canonical": "Red",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blue",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Green",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yellow",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Orange",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Purple",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pink",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Black",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "White",
+        "aliases": [],
+        "seedPopularity": 0.072,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brown",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gray",
+        "aliases": [
+          "Grey"
+        ],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Violet",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Turquoise",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gold",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Silver",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Beige",
+        "aliases": [],
+        "seedPopularity": 0.0288,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Maroon",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Navy",
+        "aliases": [
+          "Navy Blue"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Magenta",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cyan",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lavender",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Teal",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Indigo",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crimson",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scarlet",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burgundy",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lilac",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ochre",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chartreuse",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vermilion",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cerulean",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Puce",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Fuchsia",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0009",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a school subject",
+    "answers": [
+      {
+        "canonical": "Math",
+        "aliases": [
+          "Maths",
+          "Mathematics"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "English",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Science",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "History",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Geography",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Physical Education",
+        "aliases": [
+          "PE",
+          "Gym"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Art",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Music",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Biology",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chemistry",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Physics",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spanish",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "French",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Computer Science",
+        "aliases": [
+          "Computing",
+          "IT",
+          "ICT"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Religious Studies",
+        "aliases": [
+          "Religious Education",
+          "RE",
+          "Religion"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Drama",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Economics",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Psychology",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Literature",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Social Studies",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "German",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Latin",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Philosophy",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Home Economics",
+        "aliases": [
+          "Food Technology"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sociology",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Design and Technology",
+        "aliases": [
+          "D&T"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Civics",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Woodwork",
+        "aliases": [
+          "Woodshop",
+          "Shop"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Statistics",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Classics",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0010",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a job or profession",
+    "answers": [
+      {
+        "canonical": "Doctor",
+        "aliases": [],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Teacher",
+        "aliases": [],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nurse",
+        "aliases": [],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Police Officer",
+        "aliases": [
+          "Policeman",
+          "Cop"
+        ],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Firefighter",
+        "aliases": [
+          "Fireman"
+        ],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lawyer",
+        "aliases": [
+          "Attorney"
+        ],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Engineer",
+        "aliases": [],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chef",
+        "aliases": [
+          "Cook"
+        ],
+        "seedPopularity": 0.0743,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dentist",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pilot",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Farmer",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Accountant",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Plumber",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Electrician",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mechanic",
+        "aliases": [],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Waiter",
+        "aliases": [
+          "Waitress",
+          "Server"
+        ],
+        "seedPopularity": 0.0297,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hairdresser",
+        "aliases": [
+          "Barber"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Architect",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carpenter",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cashier",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pharmacist",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Veterinarian",
+        "aliases": [
+          "Vet"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Journalist",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Librarian",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Actuary",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Florist",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Optometrist",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taxidermist",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Locksmith",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cartographer",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sommelier",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chimney Sweep",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Farrier",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0011",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a holiday",
+    "answers": [
+      {
+        "canonical": "Christmas",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Halloween",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Easter",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thanksgiving",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Year's Day",
+        "aliases": [
+          "New Year",
+          "New Year's"
+        ],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Valentine's Day",
+        "aliases": [
+          "Valentine's"
+        ],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hanukkah",
+        "aliases": [
+          "Chanukah"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Independence Day",
+        "aliases": [
+          "Fourth of July",
+          "July 4th"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "St. Patrick's Day",
+        "aliases": [
+          "Saint Patrick's Day"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diwali",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mother's Day",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Father's Day",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ramadan",
+        "aliases": [
+          "Eid",
+          "Eid al-Fitr"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Labor Day",
+        "aliases": [
+          "Labour Day"
+        ],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chinese New Year",
+        "aliases": [
+          "Lunar New Year"
+        ],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Memorial Day",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boxing Day",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "April Fools' Day",
+        "aliases": [
+          "April Fools"
+        ],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kwanzaa",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Day of the Dead",
+        "aliases": [
+          "Día de los Muertos"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Passover",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mardi Gras",
+        "aliases": [
+          "Fat Tuesday"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Veterans Day",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bastille Day",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Holi",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yom Kippur",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Guy Fawkes Night",
+        "aliases": [
+          "Bonfire Night"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Groundhog Day",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Arbor Day",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Epiphany",
+        "aliases": [
+          "Three Kings' Day"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0012",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a language",
+    "answers": [
+      {
+        "canonical": "English",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spanish",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "French",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "German",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chinese",
+        "aliases": [
+          "Mandarin"
+        ],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italian",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Japanese",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portuguese",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Russian",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arabic",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hindi",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Korean",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dutch",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Greek",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Swedish",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Polish",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Turkish",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hebrew",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Latin",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cantonese",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vietnamese",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Swahili",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bengali",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Urdu",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Finnish",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tagalog",
+        "aliases": [
+          "Filipino"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Welsh",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Icelandic",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Basque",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Esperanto",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Klingon",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0013",
+    "category": "everyday",
+    "difficulty": "medium",
+    "prompt": "Name a currency",
+    "answers": [
+      {
+        "canonical": "US Dollar",
+        "aliases": [
+          "Dollar",
+          "USD"
+        ],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Euro",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pound Sterling",
+        "aliases": [
+          "Pound",
+          "British Pound",
+          "GBP"
+        ],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yen",
+        "aliases": [
+          "Japanese Yen"
+        ],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Peso",
+        "aliases": [],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rupee",
+        "aliases": [
+          "Indian Rupee"
+        ],
+        "seedPopularity": 0.0963,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canadian Dollar",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Australian Dollar",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Swiss Franc",
+        "aliases": [
+          "Franc"
+        ],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Yuan",
+        "aliases": [
+          "Renminbi",
+          "Chinese Yuan"
+        ],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ruble",
+        "aliases": [
+          "Rouble"
+        ],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bitcoin",
+        "aliases": [],
+        "seedPopularity": 0.0385,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Won",
+        "aliases": [
+          "South Korean Won"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Real",
+        "aliases": [
+          "Brazilian Real"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rand",
+        "aliases": [
+          "South African Rand"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Krona",
+        "aliases": [
+          "Swedish Krona"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Krone",
+        "aliases": [
+          "Danish Krone",
+          "Norwegian Krone"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lira",
+        "aliases": [
+          "Turkish Lira"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dirham",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shekel",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baht",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zloty",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rupiah",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dinar",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Forint",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ringgit",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Naira",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kwacha",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Lempira",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0014",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something you find in a bathroom",
+    "answers": [
+      {
+        "canonical": "Toilet",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shower",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bathtub",
+        "aliases": [
+          "Bath",
+          "Tub"
+        ],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sink",
+        "aliases": [
+          "Basin",
+          "Washbasin"
+        ],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toothbrush",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toilet Paper",
+        "aliases": [
+          "Toilet Roll"
+        ],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Towel",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mirror",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toothpaste",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Soap",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shampoo",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bath Mat",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hairdryer",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shower Curtain",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Conditioner",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Razor",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toilet Brush",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Scale",
+        "aliases": [
+          "Bathroom Scale",
+          "Scales"
+        ],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Plunger",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Floss",
+        "aliases": [
+          "Dental Floss"
+        ],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mouthwash",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Comb",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hairbrush",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Loofah",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Medicine Cabinet",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Towel Rail",
+        "aliases": [
+          "Towel Rack"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bidet",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rubber Duck",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Extractor Fan",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pumice Stone",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tweezers",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Toilet Seat Cover",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0015",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a fast food chain",
+    "answers": [
+      {
+        "canonical": "McDonald's",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Burger King",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "KFC",
+        "aliases": [
+          "Kentucky Fried Chicken"
+        ],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Subway",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taco Bell",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wendy's",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Domino's",
+        "aliases": [
+          "Domino's Pizza"
+        ],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pizza Hut",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Starbucks",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chick-fil-A",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Five Guys",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Popeyes",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dunkin'",
+        "aliases": [
+          "Dunkin' Donuts"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chipotle",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "In-N-Out",
+        "aliases": [
+          "In-N-Out Burger"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arby's",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sonic",
+        "aliases": [
+          "Sonic Drive-In"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jack in the Box",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dairy Queen",
+        "aliases": [
+          "DQ"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Papa John's",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shake Shack",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panda Express",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Little Caesars",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tim Hortons",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "White Castle",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wingstop",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carl's Jr.",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nando's",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Culver's",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Whataburger",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Jollibee",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bojangles",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0016",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a school or office supply",
+    "answers": [
+      {
+        "canonical": "Pen",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pencil",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eraser",
+        "aliases": [
+          "Rubber"
+        ],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ruler",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scissors",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Paper",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stapler",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Notebook",
+        "aliases": [],
+        "seedPopularity": 0.0765,
+        "tier": "common"
+      },
+      {
+        "canonical": "Glue",
+        "aliases": [
+          "Glue Stick"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Highlighter",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Marker",
+        "aliases": [
+          "Felt-tip Pen",
+          "Sharpie"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paper Clip",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sticky Notes",
+        "aliases": [
+          "Post-it Notes",
+          "Post-its"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pencil Sharpener",
+        "aliases": [
+          "Sharpener"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tape",
+        "aliases": [
+          "Sticky Tape",
+          "Scotch Tape",
+          "Sellotape"
+        ],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Calculator",
+        "aliases": [],
+        "seedPopularity": 0.0306,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Folder",
+        "aliases": [
+          "Binder"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crayons",
+        "aliases": [
+          "Crayon"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Envelope",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pencil Case",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hole Punch",
+        "aliases": [],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thumbtack",
+        "aliases": [
+          "Drawing Pin",
+          "Push Pin"
+        ],
+        "seedPopularity": 0.0153,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Correction Fluid",
+        "aliases": [
+          "Whiteout",
+          "Tippex"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Protractor",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rubber Band",
+        "aliases": [
+          "Elastic Band"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Compass",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Staple Remover",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Index Cards",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bulldog Clip",
+        "aliases": [
+          "Binder Clip"
+        ],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Letter Opener",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Set Square",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0017",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a piece of furniture",
+    "answers": [
+      {
+        "canonical": "Chair",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Table",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bed",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sofa",
+        "aliases": [
+          "Couch"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Desk",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wardrobe",
+        "aliases": [
+          "Closet"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dresser",
+        "aliases": [
+          "Chest of Drawers"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bookshelf",
+        "aliases": [
+          "Bookcase"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Armchair",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stool",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Coffee Table",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nightstand",
+        "aliases": [
+          "Bedside Table"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cabinet",
+        "aliases": [
+          "Cupboard"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bench",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Recliner",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ottoman",
+        "aliases": [
+          "Footstool"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bunk Bed",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Futon",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dining Table",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "TV Stand",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rocking Chair",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sideboard",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chaise Longue",
+        "aliases": [
+          "Chaise Lounge"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hammock",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crib",
+        "aliases": [
+          "Cot"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vanity",
+        "aliases": [
+          "Dressing Table"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Armoire",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Credenza",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hutch",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Davenport",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0018",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name an item of clothing",
+    "answers": [
+      {
+        "canonical": "T-shirt",
+        "aliases": [
+          "Tee"
+        ],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jeans",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shirt",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dress",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jacket",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Socks",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skirt",
+        "aliases": [],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sweater",
+        "aliases": [
+          "Jumper",
+          "Pullover"
+        ],
+        "seedPopularity": 0.0754,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shorts",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Coat",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hoodie",
+        "aliases": [
+          "Hooded Sweatshirt"
+        ],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pants",
+        "aliases": [
+          "Trousers"
+        ],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hat",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scarf",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Underwear",
+        "aliases": [
+          "Boxers",
+          "Briefs"
+        ],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gloves",
+        "aliases": [],
+        "seedPopularity": 0.0302,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Suit",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Blouse",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pajamas",
+        "aliases": [
+          "Pyjamas",
+          "PJs"
+        ],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vest",
+        "aliases": [
+          "Waistcoat"
+        ],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Leggings",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tie",
+        "aliases": [
+          "Necktie"
+        ],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bra",
+        "aliases": [],
+        "seedPopularity": 0.0151,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cardigan",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tank Top",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Swimsuit",
+        "aliases": [
+          "Bathing Suit",
+          "Swimming Costume"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Overalls",
+        "aliases": [
+          "Dungarees"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Raincoat",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kimono",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Poncho",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sarong",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cravat",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0019",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a tool you might find in a toolbox",
+    "answers": [
+      {
+        "canonical": "Hammer",
+        "aliases": [],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Screwdriver",
+        "aliases": [],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wrench",
+        "aliases": [
+          "Spanner"
+        ],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pliers",
+        "aliases": [],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tape Measure",
+        "aliases": [
+          "Measuring Tape"
+        ],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Saw",
+        "aliases": [
+          "Handsaw"
+        ],
+        "seedPopularity": 0.0993,
+        "tier": "common"
+      },
+      {
+        "canonical": "Drill",
+        "aliases": [
+          "Power Drill"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nails",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Screws",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Level",
+        "aliases": [
+          "Spirit Level"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Utility Knife",
+        "aliases": [
+          "Box Cutter",
+          "Stanley Knife"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Allen Key",
+        "aliases": [
+          "Hex Key"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Duct Tape",
+        "aliases": [],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chisel",
+        "aliases": [],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sandpaper",
+        "aliases": [],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Clamp",
+        "aliases": [],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "File",
+        "aliases": [],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vise Grips",
+        "aliases": [
+          "Locking Pliers",
+          "Mole Grips"
+        ],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Socket Set",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mallet",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wire Strippers",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crowbar",
+        "aliases": [
+          "Pry Bar"
+        ],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stud Finder",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bradawl",
+        "aliases": [
+          "Awl"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hacksaw",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Plumb Bob",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0020",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a room in a house",
+    "answers": [
+      {
+        "canonical": "Kitchen",
+        "aliases": [],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bedroom",
+        "aliases": [],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bathroom",
+        "aliases": [],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Living Room",
+        "aliases": [
+          "Lounge",
+          "Sitting Room"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dining Room",
+        "aliases": [],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Garage",
+        "aliases": [],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Basement",
+        "aliases": [
+          "Cellar"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Attic",
+        "aliases": [
+          "Loft"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Office",
+        "aliases": [
+          "Study"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Laundry Room",
+        "aliases": [
+          "Utility Room"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hallway",
+        "aliases": [
+          "Hall"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Den",
+        "aliases": [
+          "Family Room"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Guest Room",
+        "aliases": [
+          "Spare Room"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Playroom",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pantry",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Closet",
+        "aliases": [
+          "Walk-in Closet"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Porch",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Conservatory",
+        "aliases": [
+          "Sunroom"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nursery",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Library",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Games Room",
+        "aliases": [
+          "Game Room"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Home Gym",
+        "aliases": [
+          "Gym"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mudroom",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Foyer",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Larder",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Parlor",
+        "aliases": [
+          "Parlour"
+        ],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Scullery",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Boot Room",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0021",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something you find at the beach",
+    "answers": [
+      {
+        "canonical": "Sand",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sea",
+        "aliases": [
+          "Ocean"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Waves",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shells",
+        "aliases": [
+          "Seashells"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sun",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Umbrella",
+        "aliases": [
+          "Beach Umbrella",
+          "Parasol"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Towel",
+        "aliases": [
+          "Beach Towel"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sandcastle",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lifeguard",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Seagull",
+        "aliases": [
+          "Seagulls",
+          "Gull"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sunscreen",
+        "aliases": [
+          "Sun Cream",
+          "Suntan Lotion"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bucket and Spade",
+        "aliases": [
+          "Bucket",
+          "Spade"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crab",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Beach Ball",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Surfboard",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sunglasses",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rocks",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Seaweed",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pier",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deck Chair",
+        "aliases": [
+          "Beach Chair"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ice Cream",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jellyfish",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Driftwood",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Volleyball Net",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lighthouse",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tide Pool",
+        "aliases": [
+          "Rock Pool"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sand Dunes",
+        "aliases": [
+          "Dune"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Starfish",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kite",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sea Glass",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0022",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a cleaning product or tool",
+    "answers": [
+      {
+        "canonical": "Mop",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Broom",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vacuum Cleaner",
+        "aliases": [
+          "Vacuum",
+          "Hoover"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sponge",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bleach",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dish Soap",
+        "aliases": [
+          "Washing-up Liquid",
+          "Dishwashing Liquid"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Duster",
+        "aliases": [
+          "Feather Duster"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bucket",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cloth",
+        "aliases": [
+          "Rag"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dustpan",
+        "aliases": [
+          "Dustpan and Brush"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paper Towels",
+        "aliases": [
+          "Kitchen Roll"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Laundry Detergent",
+        "aliases": [
+          "Detergent",
+          "Washing Powder"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Glass Cleaner",
+        "aliases": [
+          "Windex"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scrub Brush",
+        "aliases": [
+          "Scrubbing Brush"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rubber Gloves",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Disinfectant Wipes",
+        "aliases": [
+          "Wipes",
+          "Clorox Wipes"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Toilet Cleaner",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Steel Wool",
+        "aliases": [
+          "Scourer"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Microfiber Cloth",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fabric Softener",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Squeegee",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lint Roller",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Furniture Polish",
+        "aliases": [
+          "Pledge"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Steam Cleaner",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baking Soda",
+        "aliases": [
+          "Bicarbonate of Soda"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vinegar",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Carpet Shampoo",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Swiffer",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chamois",
+        "aliases": [
+          "Shammy"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0023",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a shape",
+    "answers": [
+      {
+        "canonical": "Circle",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Square",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Triangle",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rectangle",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Star",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Heart",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Oval",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pentagon",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hexagon",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diamond",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Octagon",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sphere",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cube",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pyramid",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rhombus",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trapezoid",
+        "aliases": [
+          "Trapezium"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cylinder",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cone",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Parallelogram",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crescent",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Semicircle",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Heptagon",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Decagon",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ellipse",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kite",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Prism",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cross",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nonagon",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dodecahedron",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tetrahedron",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Icosahedron",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Rhombicosidodecahedron",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0024",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a style of hat or cap",
+    "answers": [
+      {
+        "canonical": "Baseball Cap",
+        "aliases": [
+          "Cap"
+        ],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Beanie",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cowboy Hat",
+        "aliases": [
+          "Stetson"
+        ],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Top Hat",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sombrero",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fedora",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Beret",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bucket Hat",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sun Hat",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bowler Hat",
+        "aliases": [
+          "Bowler",
+          "Derby"
+        ],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Visor",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Party Hat",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Witch's Hat",
+        "aliases": [
+          "Witch Hat"
+        ],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chef's Hat",
+        "aliases": [
+          "Toque"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hard Hat",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panama Hat",
+        "aliases": [
+          "Panama"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flat Cap",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trilby",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fez",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snapback",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Propeller Hat",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bonnet",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trucker Hat",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Newsboy Cap",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Deerstalker",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mortarboard",
+        "aliases": [
+          "Graduation Cap"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pork Pie Hat",
+        "aliases": [
+          "Porkpie"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ushanka",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Boater",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cloche",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0025",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a playground or party game",
+    "answers": [
+      {
+        "canonical": "Tag",
+        "aliases": [
+          "Tig",
+          "It"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hide and Seek",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Musical Chairs",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Simon Says",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Duck Duck Goose",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hopscotch",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Light Green Light",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Freeze Tag",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charades",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pin the Tail on the Donkey",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Marco Polo",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tug of War",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Capture the Flag",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hot Potato",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Leapfrog",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dodgeball",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Musical Statues",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "I Spy",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Telephone",
+        "aliases": [
+          "Chinese Whispers"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Red Rover",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rock Paper Scissors",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sardines",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Four Square",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jump Rope",
+        "aliases": [
+          "Skipping"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kick the Can",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "British Bulldog",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "What's the Time, Mr. Wolf?",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pass the Parcel",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tetherball",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0026",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a means of transport",
+    "answers": [
+      {
+        "canonical": "Car",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bus",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Train",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bicycle",
+        "aliases": [
+          "Bike"
+        ],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Airplane",
+        "aliases": [
+          "Plane",
+          "Aeroplane"
+        ],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boat",
+        "aliases": [],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Motorcycle",
+        "aliases": [
+          "Motorbike"
+        ],
+        "seedPopularity": 0.0836,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taxi",
+        "aliases": [
+          "Cab"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Subway",
+        "aliases": [
+          "Metro",
+          "Underground",
+          "Tube"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Truck",
+        "aliases": [
+          "Lorry"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Helicopter",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scooter",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ship",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tram",
+        "aliases": [
+          "Streetcar",
+          "Trolley"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ferry",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skateboard",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Van",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Walking",
+        "aliases": [
+          "On Foot"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hot Air Balloon",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Canoe",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Horse",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kayak",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gondola",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cable Car",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rickshaw",
+        "aliases": [
+          "Tuk-tuk"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monorail",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Segway",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hovercraft",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Blimp",
+        "aliases": [
+          "Airship"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Snowmobile",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Funicular",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0027",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a type of shoe or footwear",
+    "answers": [
+      {
+        "canonical": "Sneakers",
+        "aliases": [
+          "Trainers"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boots",
+        "aliases": [],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sandals",
+        "aliases": [],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "High Heels",
+        "aliases": [
+          "Heels"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Flip-flops",
+        "aliases": [
+          "Thongs"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Slippers",
+        "aliases": [],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Loafers",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Flats",
+        "aliases": [
+          "Ballet Flats"
+        ],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crocs",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stilettos",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wellington Boots",
+        "aliases": [
+          "Wellies",
+          "Rain Boots",
+          "Gumboots"
+        ],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oxfords",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cowboy Boots",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Clogs",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moccasins",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pumps",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Platform Shoes",
+        "aliases": [
+          "Platforms"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brogues",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Espadrilles",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mules",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wedges",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cleats",
+        "aliases": [
+          "Football Boots"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ugg Boots",
+        "aliases": [
+          "Uggs"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chelsea Boots",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brothel Creepers",
+        "aliases": [
+          "Creepers"
+        ],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mary Janes",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Monk Strap",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Geta",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0028",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a streaming service",
+    "answers": [
+      {
+        "canonical": "Netflix",
+        "aliases": [],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Disney+",
+        "aliases": [
+          "Disney Plus"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amazon Prime Video",
+        "aliases": [
+          "Prime Video",
+          "Amazon Prime"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hulu",
+        "aliases": [],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "HBO Max",
+        "aliases": [
+          "Max"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apple TV+",
+        "aliases": [
+          "Apple TV Plus"
+        ],
+        "seedPopularity": 0.0965,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spotify",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "YouTube",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paramount+",
+        "aliases": [
+          "Paramount Plus"
+        ],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Peacock",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Twitch",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crunchyroll",
+        "aliases": [],
+        "seedPopularity": 0.0386,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Apple Music",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tubi",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pluto TV",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sling TV",
+        "aliases": [
+          "Sling"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Discovery+",
+        "aliases": [
+          "Discovery Plus"
+        ],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "YouTube TV",
+        "aliases": [],
+        "seedPopularity": 0.0193,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deezer",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tidal",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "BritBox",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mubi",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Now TV",
+        "aliases": [
+          "Now"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fubo",
+        "aliases": [
+          "FuboTV"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shudder",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Criterion Channel",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Starz",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Quibi",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0029",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a soft drink brand",
+    "answers": [
+      {
+        "canonical": "Coca-Cola",
+        "aliases": [
+          "Coke"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pepsi",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sprite",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fanta",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dr Pepper",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "7 Up",
+        "aliases": [
+          "Seven Up"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mountain Dew",
+        "aliases": [
+          "Mtn Dew"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Bull",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diet Coke",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Schweppes",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Canada Dry",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Monster",
+        "aliases": [
+          "Monster Energy"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gatorade",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lipton Ice Tea",
+        "aliases": [
+          "Lipton"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Irn-Bru",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "A&W",
+        "aliases": [
+          "A&W Root Beer"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mug Root Beer",
+        "aliases": [
+          "Mug"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lucozade",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tango",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sunkist",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crush",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barq's",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Orangina",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fresca",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vimto",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "San Pellegrino",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Big Red",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Faygo",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Inca Kola",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Moxie",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0030",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something you take camping",
+    "answers": [
+      {
+        "canonical": "Tent",
+        "aliases": [],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sleeping Bag",
+        "aliases": [],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Flashlight",
+        "aliases": [
+          "Torch"
+        ],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Food",
+        "aliases": [],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Water",
+        "aliases": [
+          "Water Bottle"
+        ],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Matches",
+        "aliases": [],
+        "seedPopularity": 0.0896,
+        "tier": "common"
+      },
+      {
+        "canonical": "Backpack",
+        "aliases": [
+          "Rucksack"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lighter",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Camping Stove",
+        "aliases": [
+          "Stove"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bug Spray",
+        "aliases": [
+          "Insect Repellent"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "First Aid Kit",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pillow",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Marshmallows",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Map",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Compass",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lantern",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pocket Knife",
+        "aliases": [
+          "Swiss Army Knife",
+          "Penknife"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cooler",
+        "aliases": [
+          "Cool Box"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Camping Chair",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sunscreen",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Toilet Paper",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sleeping Mat",
+        "aliases": [
+          "Sleeping Pad",
+          "Air Mattress"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tent Pegs",
+        "aliases": [
+          "Stakes"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hatchet",
+        "aliases": [
+          "Axe"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tarp",
+        "aliases": [
+          "Tarpaulin"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mallet",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hammock",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rope",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Water Purifier",
+        "aliases": [
+          "Water Filter"
+        ],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Fire Starter",
+        "aliases": [
+          "Firelighters"
+        ],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bear Spray",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0031",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a type of weather",
+    "answers": [
+      {
+        "canonical": "Rain",
+        "aliases": [],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sun",
+        "aliases": [
+          "Sunny"
+        ],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Snow",
+        "aliases": [],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wind",
+        "aliases": [
+          "Windy"
+        ],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cloudy",
+        "aliases": [
+          "Clouds"
+        ],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Storm",
+        "aliases": [],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fog",
+        "aliases": [
+          "Foggy"
+        ],
+        "seedPopularity": 0.085,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hail",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thunderstorm",
+        "aliases": [
+          "Thunder"
+        ],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lightning",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sleet",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Drizzle",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hurricane",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tornado",
+        "aliases": [],
+        "seedPopularity": 0.034,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blizzard",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mist",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Frost",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Heatwave",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Drought",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Humid",
+        "aliases": [
+          "Humidity"
+        ],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Typhoon",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monsoon",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Overcast",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Showers",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gale",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black Ice",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Haboob",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Freezing Rain",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Derecho",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Graupel",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0032",
+    "category": "everyday",
+    "difficulty": "medium",
+    "prompt": "Name a type of dance",
+    "answers": [
+      {
+        "canonical": "Ballet",
+        "aliases": [],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Salsa",
+        "aliases": [],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tango",
+        "aliases": [],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Waltz",
+        "aliases": [],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hip Hop",
+        "aliases": [],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Breakdancing",
+        "aliases": [
+          "Breaking"
+        ],
+        "seedPopularity": 0.0865,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tap Dance",
+        "aliases": [
+          "Tap"
+        ],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Swing",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cha-cha",
+        "aliases": [
+          "Cha-cha-cha"
+        ],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Samba",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Line Dancing",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Disco",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Flamenco",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Foxtrot",
+        "aliases": [],
+        "seedPopularity": 0.0346,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belly Dance",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rumba",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jive",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Polka",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Square Dance",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Irish Dance",
+        "aliases": [
+          "Riverdance",
+          "Irish Step Dance"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Contemporary",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hula",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charleston",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lindy Hop",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Merengue",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bachata",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paso Doble",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quickstep",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bhangra",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kathak",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Krump",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mazurka",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0033",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something people carry in a handbag or purse",
+    "answers": [
+      {
+        "canonical": "Wallet",
+        "aliases": [],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Phone",
+        "aliases": [
+          "Mobile Phone",
+          "Cell Phone"
+        ],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Keys",
+        "aliases": [],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lipstick",
+        "aliases": [],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Money",
+        "aliases": [
+          "Cash"
+        ],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Makeup",
+        "aliases": [],
+        "seedPopularity": 0.0872,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tissues",
+        "aliases": [],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hairbrush",
+        "aliases": [
+          "Brush"
+        ],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mirror",
+        "aliases": [
+          "Compact Mirror"
+        ],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chewing Gum",
+        "aliases": [
+          "Gum"
+        ],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sunglasses",
+        "aliases": [],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lip Balm",
+        "aliases": [
+          "Chapstick"
+        ],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hand Sanitizer",
+        "aliases": [],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pen",
+        "aliases": [],
+        "seedPopularity": 0.0349,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mints",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hair Ties",
+        "aliases": [
+          "Hair Bands",
+          "Scrunchie"
+        ],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tampons",
+        "aliases": [
+          "Sanitary Pads"
+        ],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Receipts",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Water Bottle",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snacks",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phone Charger",
+        "aliases": [
+          "Charger"
+        ],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Perfume",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Headphones",
+        "aliases": [
+          "Earbuds"
+        ],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Painkillers",
+        "aliases": [
+          "Aspirin",
+          "Ibuprofen"
+        ],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Umbrella",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hand Cream",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Notebook",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plasters",
+        "aliases": [
+          "Band-Aids"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nail File",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Safety Pin",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sewing Kit",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0034",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a household chore",
+    "answers": [
+      {
+        "canonical": "Laundry",
+        "aliases": [
+          "Washing Clothes"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Washing the Dishes",
+        "aliases": [
+          "Dishes",
+          "Washing Up"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vacuuming",
+        "aliases": [
+          "Hoovering"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dusting",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mopping",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cooking",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taking Out the Trash",
+        "aliases": [
+          "Taking Out the Bins",
+          "Trash"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ironing",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Making the Bed",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mowing the Lawn",
+        "aliases": [
+          "Mowing"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sweeping",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cleaning the Bathroom",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grocery Shopping",
+        "aliases": [
+          "Shopping"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Folding Laundry",
+        "aliases": [
+          "Folding Clothes"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Washing Windows",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Walking the Dog",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Watering the Plants",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gardening",
+        "aliases": [
+          "Weeding"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Raking Leaves",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Unloading the Dishwasher",
+        "aliases": [
+          "Emptying the Dishwasher"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Changing the Sheets",
+        "aliases": [
+          "Changing the Bed"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cleaning the Fridge",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Washing the Car",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shoveling Snow",
+        "aliases": [
+          "Shovelling Snow"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scrubbing the Toilet",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Feeding the Pets",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cleaning the Gutters",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Defrosting the Freezer",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Polishing Silver",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Descaling the Kettle",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0035",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a piece of jewelry",
+    "answers": [
+      {
+        "canonical": "Ring",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Necklace",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Earrings",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bracelet",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Watch",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chain",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anklet",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pendant",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Brooch",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bangle",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Locket",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Engagement Ring",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wedding Ring",
+        "aliases": [
+          "Wedding Band"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tiara",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cufflinks",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Choker",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nose Ring",
+        "aliases": [
+          "Nose Stud"
+        ],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charm Bracelet",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crown",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Belly Button Ring",
+        "aliases": [
+          "Belly Ring",
+          "Navel Ring"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Toe Ring",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Signet Ring",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tie Clip",
+        "aliases": [
+          "Tie Pin"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hair Clip",
+        "aliases": [
+          "Barrette"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pearl Necklace",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cameo",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Armlet",
+        "aliases": [
+          "Arm Band"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Circlet",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Torc",
+        "aliases": [
+          "Torque"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0036",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a type of shop or store",
+    "answers": [
+      {
+        "canonical": "Supermarket",
+        "aliases": [
+          "Grocery Store"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bakery",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pharmacy",
+        "aliases": [
+          "Chemist",
+          "Drugstore"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bookstore",
+        "aliases": [
+          "Bookshop"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Butcher",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Clothing Store",
+        "aliases": [
+          "Clothes Shop"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Florist",
+        "aliases": [
+          "Flower Shop"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hardware Store",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shoe Shop",
+        "aliases": [
+          "Shoe Store"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toy Store",
+        "aliases": [
+          "Toy Shop"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pet Shop",
+        "aliases": [
+          "Pet Store"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Convenience Store",
+        "aliases": [
+          "Corner Shop"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Electronics Store",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jewelry Store",
+        "aliases": [
+          "Jeweller"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coffee Shop",
+        "aliases": [
+          "Cafe"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Department Store",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barbershop",
+        "aliases": [
+          "Barber"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hair Salon",
+        "aliases": [
+          "Hairdresser"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thrift Store",
+        "aliases": [
+          "Charity Shop"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Furniture Store",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Newsagent",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Liquor Store",
+        "aliases": [
+          "Off-Licence"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fishmonger",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stationery Store",
+        "aliases": [
+          "Stationer"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Greengrocer",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pawn Shop",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Haberdashery",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Delicatessen",
+        "aliases": [
+          "Deli"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tobacconist",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cobbler",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Ironmonger",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0037",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a popular toy for kids",
+    "answers": [
+      {
+        "canonical": "LEGO",
+        "aliases": [
+          "Lego Bricks"
+        ],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Barbie",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Teddy Bear",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yo-yo",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Doll",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ball",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kite",
+        "aliases": [],
+        "seedPopularity": 0.0822,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rubik's Cube",
+        "aliases": [],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Action Figure",
+        "aliases": [],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hot Wheels",
+        "aliases": [],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Slinky",
+        "aliases": [],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Play-Doh",
+        "aliases": [
+          "Playdough"
+        ],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jigsaw Puzzle",
+        "aliases": [
+          "Puzzle"
+        ],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nerf Gun",
+        "aliases": [
+          "Nerf"
+        ],
+        "seedPopularity": 0.0329,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spinning Top",
+        "aliases": [
+          "Top"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Etch A Sketch",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Furby",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tamagotchi",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mr. Potato Head",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hula Hoop",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Water Gun",
+        "aliases": [
+          "Squirt Gun",
+          "Water Pistol"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fidget Spinner",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rocking Horse",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marbles",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jack-in-the-box",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Beanie Babies",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Polly Pocket",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magic 8 Ball",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "View-Master",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lite-Brite",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lincoln Logs",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Spirograph",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0038",
+    "category": "everyday",
+    "difficulty": "medium",
+    "prompt": "Name something you find in a first aid kit",
+    "answers": [
+      {
+        "canonical": "Plasters",
+        "aliases": [
+          "Band-Aids",
+          "Adhesive Bandages"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bandage",
+        "aliases": [
+          "Bandages"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Antiseptic Wipes",
+        "aliases": [
+          "Alcohol Wipes"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scissors",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gauze",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tweezers",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Medical Tape",
+        "aliases": [
+          "Surgical Tape"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Painkillers",
+        "aliases": [
+          "Aspirin",
+          "Paracetamol",
+          "Ibuprofen"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gloves",
+        "aliases": [
+          "Disposable Gloves"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antiseptic Cream",
+        "aliases": [
+          "Antiseptic"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thermometer",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cotton Wool",
+        "aliases": [
+          "Cotton Balls"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Safety Pins",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Triangular Bandage",
+        "aliases": [
+          "Sling"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cold Pack",
+        "aliases": [
+          "Ice Pack"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eye Wash",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Burn Gel",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hydrocortisone Cream",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Antihistamine",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eye Pad",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Splint",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "CPR Mask",
+        "aliases": [
+          "Face Shield"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Space Blanket",
+        "aliases": [
+          "Foil Blanket",
+          "Emergency Blanket"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Elastic Bandage",
+        "aliases": [
+          "Crepe Bandage"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tourniquet",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "EpiPen",
+        "aliases": [
+          "Epinephrine Auto-injector"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Steri-Strips",
+        "aliases": [
+          "Butterfly Stitches"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Instruction Leaflet",
+        "aliases": [
+          "First Aid Manual"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0039",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name something you might find in a garage",
+    "answers": [
+      {
+        "canonical": "Car",
+        "aliases": [],
+        "seedPopularity": 0.1034,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tools",
+        "aliases": [
+          "Toolbox"
+        ],
+        "seedPopularity": 0.1034,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bicycle",
+        "aliases": [
+          "Bike"
+        ],
+        "seedPopularity": 0.1034,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lawn Mower",
+        "aliases": [],
+        "seedPopularity": 0.1034,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ladder",
+        "aliases": [],
+        "seedPopularity": 0.1034,
+        "tier": "common"
+      },
+      {
+        "canonical": "Workbench",
+        "aliases": [],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paint Cans",
+        "aliases": [
+          "Paint"
+        ],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Garden Hose",
+        "aliases": [
+          "Hose"
+        ],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shelves",
+        "aliases": [
+          "Shelving"
+        ],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Freezer",
+        "aliases": [],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Boxes",
+        "aliases": [
+          "Cardboard Boxes"
+        ],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tires",
+        "aliases": [
+          "Tyres"
+        ],
+        "seedPopularity": 0.0414,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rake",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shovel",
+        "aliases": [
+          "Spade"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Motorcycle",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Car Jack",
+        "aliases": [
+          "Jack"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wheelbarrow",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Extension Cord",
+        "aliases": [
+          "Extension Lead"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Garage Door Opener",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pressure Washer",
+        "aliases": [
+          "Power Washer"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leaf Blower",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oil Can",
+        "aliases": [
+          "Motor Oil"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jumper Cables",
+        "aliases": [
+          "Jump Leads"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Air Compressor",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pegboard",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vise",
+        "aliases": [
+          "Vice"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Workshop Vacuum",
+        "aliases": [
+          "Shop Vac"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "life-0040",
+    "category": "everyday",
+    "difficulty": "medium",
+    "prompt": "Name a part of a car",
+    "answers": [
+      {
+        "canonical": "Wheel",
+        "aliases": [
+          "Wheels"
+        ],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Engine",
+        "aliases": [],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Steering Wheel",
+        "aliases": [],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tires",
+        "aliases": [
+          "Tyres"
+        ],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brakes",
+        "aliases": [],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Seat",
+        "aliases": [
+          "Seats"
+        ],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Door",
+        "aliases": [
+          "Doors"
+        ],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Windshield",
+        "aliases": [
+          "Windscreen"
+        ],
+        "seedPopularity": 0.0748,
+        "tier": "common"
+      },
+      {
+        "canonical": "Headlights",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Trunk",
+        "aliases": [
+          "Boot"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hood",
+        "aliases": [
+          "Bonnet"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bumper",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mirror",
+        "aliases": [
+          "Rearview Mirror",
+          "Wing Mirror"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battery",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Seatbelt",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Windshield Wipers",
+        "aliases": [
+          "Wipers"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Exhaust",
+        "aliases": [
+          "Exhaust Pipe"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Radiator",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dashboard",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gearbox",
+        "aliases": [
+          "Transmission"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Horn",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Airbag",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Glovebox",
+        "aliases": [
+          "Glove Compartment"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spark Plug",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clutch",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alternator",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Muffler",
+        "aliases": [
+          "Silencer"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Axle",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Accelerator",
+        "aliases": [
+          "Gas Pedal"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Catalytic Converter",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Crankshaft",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Carburetor",
+        "aliases": [
+          "Carburettor"
+        ],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Differential",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  }
+]

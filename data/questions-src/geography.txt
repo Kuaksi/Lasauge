@@ -376,7 +376,7 @@ Tashkent | L
 Thimphu | M
 Bandar Seri Begawan | M
 
-## geo-0014 | medium | Name a mountain range
+## geo-0014 | easy | Name a mountain range
 Himalayas | Himalaya | C
 Alps | C
 Rocky Mountains | Rockies | C
@@ -643,7 +643,7 @@ Regensburg | L
 Bielefeld | M
 Magdeburg | M
 
-## geo-0023 | medium | Name a Japanese city
+## geo-0023 | easy | Name a Japanese city
 Tokyo | C
 Osaka | C
 Kyoto | C
@@ -669,7 +669,7 @@ Kumamoto | L
 Kitakyushu | M
 Hamamatsu | M
 
-## geo-0024 | medium | Name a city in Australia
+## geo-0024 | easy | Name a city in Australia
 Sydney | C
 Melbourne | C
 Brisbane | C
@@ -722,7 +722,7 @@ Karpathos | L
 Folegandros | M
 Samothrace | Samothraki | M
 
-## geo-0026 | medium | Name a lake
+## geo-0026 | easy | Name a lake
 Lake Superior | Superior | C
 Lake Michigan | C
 Lake Victoria | C
@@ -750,7 +750,7 @@ Great Bear Lake | L
 Lake Maracaibo | M
 Lake Kivu | M
 
-## geo-0027 | medium | Name a volcano
+## geo-0027 | easy | Name a volcano
 Mount Vesuvius | Vesuvius | C
 Mount Etna | Etna | C
 Mount St. Helens | St Helens | C
@@ -804,7 +804,7 @@ São Tomé and Príncipe | São Tomé | L
 Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | M
 Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | M
 
-## geo-0029 | medium | Name a US national park
+## geo-0029 | easy | Name a US national park
 Yellowstone | Yellowstone National Park | C
 Yosemite | Yosemite National Park | C
 Grand Canyon | Grand Canyon National Park | C
@@ -876,7 +876,7 @@ Skógafoss | U
 Seljalandsfoss | R
 Sutherland Falls | R
 Kaieteur Falls | R
-Plitvice Falls | Plitvice | R
+Krimml Waterfalls | Krimml Falls | R
 Reichenbach Falls | R
 Rhine Falls | E
 Tugela Falls | E
@@ -915,8 +915,227 @@ Oman | E
 Kuwait | E
 Cambodia | E
 Bahrain | E
+United Arab Emirates | UAE; Emirates | E
 Tonga | L
 Malaysia | L
 Lesotho | L
 Eswatini | Swaziland | M
 Andorra | M
+
+## geo-0033 | medium | Name a city in China
+Beijing | Peking | C
+Shanghai | C
+Hong Kong | C
+Shenzhen | C
+Guangzhou | Canton | C
+Wuhan | U
+Macau | Macao | U
+Chongqing | U
+Chengdu | U
+Xi'an | U
+Tianjin | R
+Nanjing | Nanking | R
+Hangzhou | R
+Harbin | R
+Lhasa | R
+Qingdao | Tsingtao | E
+Suzhou | E
+Kunming | E
+Shenyang | E
+Dalian | L
+Guilin | L
+Xiamen | L
+Urumqi | M
+Zhengzhou | M
+
+## geo-0034 | easy | Name a city in Spain
+Madrid | C
+Barcelona | C
+Seville | Sevilla | C
+Valencia | C
+Málaga | C
+Bilbao | U
+Granada | U
+Ibiza | U
+Toledo | U
+Pamplona | U
+San Sebastián | Donostia | R
+Córdoba | R
+Salamanca | R
+Zaragoza | R
+Palma | Palma de Mallorca | R
+Alicante | E
+Santiago de Compostela | Santiago | E
+Marbella | E
+Benidorm | E
+Cádiz | E
+Valladolid | L
+Murcia | L
+Girona | L
+Oviedo | M
+Badajoz | M
+
+## geo-0035 | medium | Name a city in India
+Mumbai | Bombay | C
+New Delhi | Delhi | C
+Bangalore | Bengaluru | C
+Kolkata | Calcutta | C
+Chennai | Madras | C
+Agra | U
+Jaipur | U
+Hyderabad | U
+Surat | R
+Varanasi | Benares | U
+Pune | Poona | R
+Ahmedabad | R
+Amritsar | R
+Udaipur | R
+Kochi | Cochin | R
+Lucknow | E
+Mysore | Mysuru | E
+Chandigarh | E
+Jodhpur | E
+Shimla | E
+Kanpur | L
+Darjeeling | L
+Rishikesh | L
+Bhopal | M
+Visakhapatnam | Vizag | M
+
+## geo-0036 | easy | Name a city in Canada
+Toronto | C
+Vancouver | C
+Montréal | C
+Ottawa | C
+Calgary | C
+Quebec City | Québec | U
+Edmonton | U
+Winnipeg | U
+Halifax | U
+Victoria | U
+Niagara Falls | R
+Saskatoon | R
+Regina | R
+Hamilton | R
+Banff | R
+St. John's | E
+Kelowna | E
+Whitehorse | E
+Yellowknife | E
+London | L
+Moncton | L
+Thunder Bay | L
+Iqaluit | M
+Charlottetown | M
+
+## geo-0037 | medium | Name a city in Mexico
+Mexico City | CDMX; Ciudad de México | C
+Cancún | C
+Tijuana | C
+Guadalajara | C
+Acapulco | C
+Monterrey | U
+Puerto Vallarta | U
+Cabo San Lucas | Cabo; Los Cabos | U
+Tulum | U
+Oaxaca | U
+Puebla | R
+Mérida | R
+Juárez | Ciudad Juárez | R
+Playa del Carmen | R
+Mazatlán | R
+Veracruz | E
+Ensenada | E
+San Miguel de Allende | E
+Chihuahua | E
+Guanajuato | L
+Zacatecas | L
+Querétaro | L
+Hermosillo | M
+Culiacán | M
+
+## geo-0038 | easy | Name a mountain peak
+Mount Everest | Everest | C
+K2 | C
+Kilimanjaro | Mount Kilimanjaro | C
+Mont Blanc | C
+Matterhorn | C
+Mount Fuji | Fuji | C
+Denali | Mount McKinley | U
+Aconcagua | U
+Mount Olympus | Olympus | U
+Ben Nevis | U
+Mount Rainier | Rainier | U
+Mount Elbrus | Elbrus | R
+Kangchenjunga | R
+Mount Kenya | R
+Pikes Peak | R
+Mount Whitney | Whitney | R
+Eiger | E
+Annapurna | E
+Mount Cook | Aoraki | E
+Mount Ararat | Ararat | E
+Snowdon | Yr Wyddfa | E
+Lhotse | L
+Vinson Massif | Mount Vinson | L
+Nanga Parbat | L
+Puncak Jaya | Carstensz Pyramid | M
+Chimborazo | M
+
+## geo-0039 | hard | Name the capital of an African country
+Cairo | C
+Nairobi | C
+Pretoria | C
+Cape Town | C
+Abuja | C
+Addis Ababa | U
+Rabat | U
+Tunis | U
+Algiers | U
+Accra | U
+Tripoli | U
+Kinshasa | R
+Dakar | R
+Kampala | R
+Kigali | R
+Khartoum | R
+Mogadishu | R
+Luanda | E
+Harare | E
+Windhoek | E
+Antananarivo | E
+Lusaka | E
+Gaborone | L
+Maputo | L
+Ouagadougou | L
+Bujumbura | M
+Nouakchott | M
+
+## geo-0040 | easy | Name a city in the United Kingdom
+London | C
+Manchester | C
+Liverpool | C
+Edinburgh | C
+Birmingham | C
+Glasgow | C
+Cardiff | U
+Belfast | U
+Leeds | U
+Bristol | U
+Oxford | U
+Cambridge | U
+Newcastle | Newcastle upon Tyne | R
+Sheffield | R
+Brighton | R
+Nottingham | R
+York | R
+Aberdeen | E
+Bath | E
+Southampton | E
+Leicester | E
+Dundee | E
+Inverness | L
+Swansea | L
+Norwich | L
+Exeter | M
+Derry | Londonderry | M

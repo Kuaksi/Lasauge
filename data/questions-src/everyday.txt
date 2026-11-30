@@ -1,0 +1,1284 @@
+## life-0001 | easy | Name a car brand
+Toyota | C
+Ford | C
+BMW | C
+Mercedes-Benz | Mercedes; Benz | C
+Honda | C
+Audi | C
+Volkswagen | VW | C
+Tesla | C
+Chevrolet | Chevy | U
+Ferrari | U
+Nissan | U
+Porsche | U
+Hyundai | U
+Kia | U
+Lamborghini | U
+Volvo | U
+Mazda | R
+Subaru | R
+Jeep | R
+Fiat | R
+Peugeot | R
+Renault | R
+Land Rover | Range Rover | R
+Lexus | R
+Jaguar | E
+Mitsubishi | E
+Cadillac | E
+Bugatti | E
+Rolls-Royce | E
+Škoda | E
+Maserati | L
+Alfa Romeo | L
+Koenigsegg | L
+Lada | M
+Pagani | M
+
+## life-0002 | easy | Name a smartphone brand
+Apple | iPhone | C
+Samsung | Galaxy | C
+Google | Pixel | C
+Huawei | C
+Nokia | C
+Motorola | Moto | C
+Xiaomi | U
+OnePlus | U
+Sony | Xperia | U
+LG | U
+BlackBerry | U
+Oppo | U
+HTC | R
+Vivo | R
+Honor | R
+Nothing | Nothing Phone | R
+Realme | R
+Lenovo | E
+ZTE | E
+Asus | E
+Alcatel | E
+Fairphone | L
+Tecno | L
+Infinix | L
+Meizu | M
+
+## life-0003 | easy | Name a social media app
+Facebook | C
+Instagram | C
+TikTok | C
+Twitter | X | C
+Snapchat | C
+YouTube | C
+WhatsApp | U
+LinkedIn | U
+Pinterest | U
+Reddit | U
+Threads | U
+Discord | U
+Telegram | U
+Tumblr | R
+BeReal | R
+Bluesky | R
+Twitch | R
+WeChat | R
+MySpace | R
+Vine | E
+Mastodon | E
+Clubhouse | E
+Weibo | E
+Flickr | E
+Truth Social | L
+Google+ | Google Plus | L
+VK | VKontakte | L
+Friendster | M
+
+## life-0004 | easy | Name a clothing brand
+Nike | C
+Adidas | C
+Gucci | C
+Levi's | C
+Zara | C
+H&M | C
+Gap | U
+Ralph Lauren | Polo Ralph Lauren | U
+Calvin Klein | CK | U
+Tommy Hilfiger | U
+Puma | U
+Louis Vuitton | LV | U
+Under Armour | U
+Prada | U
+Uniqlo | R
+Chanel | R
+The North Face | R
+Lacoste | R
+Supreme | R
+Hugo Boss | Boss | R
+Patagonia | R
+Versace | E
+Burberry | E
+Old Navy | E
+Abercrombie & Fitch | Abercrombie | E
+Fila | E
+Balenciaga | L
+Hollister | L
+Stone Island | L
+Moncler | M
+
+## life-0005 | easy | Name something you find in a kitchen
+Fridge | Refrigerator | C
+Oven | C
+Microwave | C
+Sink | C
+Stove | Cooker; Hob | C
+Toaster | C
+Kettle | C
+Dishwasher | C
+Knife | Knives | U
+Fork | U
+Spoon | U
+Plate | U
+Frying Pan | Pan | U
+Pot | Saucepan | U
+Cupboard | Cabinet | U
+Blender | U
+Coffee Maker | Coffee Machine | R
+Cutting Board | Chopping Board | R
+Spatula | R
+Bowl | R
+Freezer | R
+Oven Mitt | Oven Glove | R
+Whisk | E
+Colander | E
+Can Opener | Tin Opener | E
+Ladle | E
+Grater | E
+Rolling Pin | L
+Garlic Press | L
+Mandoline | L
+Salamander | M
+
+## life-0006 | easy | Name a board game you might play with family
+Monopoly | C
+Scrabble | C
+Chess | C
+Clue | Cluedo | C
+Checkers | Draughts | C
+Snakes and Ladders | Chutes and Ladders | C
+Risk | U
+The Game of Life | Life | U
+Trivial Pursuit | U
+Battleship | U
+Connect Four | Connect 4 | U
+Sorry! | U
+Catan | Settlers of Catan | U
+Backgammon | R
+Candy Land | R
+Ludo | R
+Operation | R
+Guess Who? | R
+Pictionary | R
+Mouse Trap | R
+Go | E
+Ticket to Ride | E
+Stratego | E
+Othello | Reversi | E
+Pandemic | E
+Carcassonne | L
+Mahjong | Mah-jongg | L
+Mancala | L
+Twilight Imperium | M
+
+## life-0007 | easy | Name a game played with a deck of cards
+Poker | C
+Uno | C
+Solitaire | Patience | C
+Blackjack | Twenty-One; 21 | C
+Go Fish | C
+Snap | C
+Rummy | U
+Bridge | U
+Old Maid | U
+Crazy Eights | U
+War | U
+Hearts | U
+Spades | U
+Gin Rummy | R
+Cribbage | R
+Baccarat | R
+Texas Hold'em | Hold'em | R
+Exploding Kittens | R
+Cards Against Humanity | R
+Spit | Speed | R
+Canasta | E
+Euchre | E
+President | Scum | E
+Skip-Bo | E
+Pinochle | E
+Whist | L
+Bezique | L
+Piquet | L
+Belote | M
+
+## life-0008 | easy | Name a color
+Red | C
+Blue | C
+Green | C
+Yellow | C
+Orange | C
+Purple | C
+Pink | C
+Black | C
+White | C
+Brown | U
+Gray | Grey | U
+Violet | U
+Turquoise | U
+Gold | U
+Silver | U
+Beige | U
+Maroon | R
+Navy | Navy Blue | R
+Magenta | R
+Cyan | R
+Lavender | R
+Teal | R
+Indigo | R
+Crimson | E
+Scarlet | E
+Burgundy | E
+Lilac | E
+Ochre | E
+Chartreuse | L
+Vermilion | L
+Cerulean | L
+Puce | M
+Fuchsia | M
+
+## life-0009 | easy | Name a school subject
+Math | Maths; Mathematics | C
+English | C
+Science | C
+History | C
+Geography | C
+Physical Education | PE; Gym | C
+Art | C
+Music | U
+Biology | U
+Chemistry | U
+Physics | U
+Spanish | U
+French | U
+Computer Science | Computing; IT; ICT | U
+Religious Studies | Religious Education; RE; Religion | R
+Drama | R
+Economics | R
+Psychology | R
+Literature | R
+Social Studies | R
+German | R
+Latin | E
+Philosophy | E
+Home Economics | Food Technology | E
+Sociology | E
+Design and Technology | D&T | E
+Civics | L
+Woodwork | Woodshop; Shop | L
+Statistics | L
+Classics | M
+
+## life-0010 | easy | Name a job or profession
+Doctor | C
+Teacher | C
+Nurse | C
+Police Officer | Policeman; Cop | C
+Firefighter | Fireman | C
+Lawyer | Attorney | C
+Engineer | C
+Chef | Cook | C
+Dentist | U
+Pilot | U
+Farmer | U
+Accountant | U
+Plumber | U
+Electrician | U
+Mechanic | U
+Waiter | Waitress; Server | U
+Hairdresser | Barber | R
+Architect | R
+Carpenter | R
+Cashier | R
+Pharmacist | R
+Veterinarian | Vet | R
+Journalist | R
+Librarian | R
+Actuary | E
+Florist | E
+Optometrist | E
+Taxidermist | E
+Locksmith | E
+Cartographer | L
+Sommelier | L
+Chimney Sweep | L
+Farrier | M
+
+## life-0011 | easy | Name a holiday
+Christmas | C
+Halloween | C
+Easter | C
+Thanksgiving | C
+New Year's Day | New Year; New Year's | C
+Valentine's Day | Valentine's | C
+Hanukkah | Chanukah | U
+Independence Day | Fourth of July; July 4th | U
+St. Patrick's Day | Saint Patrick's Day | U
+Diwali | U
+Mother's Day | U
+Father's Day | U
+Ramadan | Eid; Eid al-Fitr | U
+Labor Day | Labour Day | R
+Chinese New Year | Lunar New Year | R
+Memorial Day | R
+Boxing Day | R
+April Fools' Day | April Fools | R
+Kwanzaa | R
+Day of the Dead | Día de los Muertos | E
+Passover | E
+Mardi Gras | Fat Tuesday | E
+Veterans Day | E
+Bastille Day | E
+Holi | E
+Yom Kippur | L
+Guy Fawkes Night | Bonfire Night | L
+Groundhog Day | L
+Arbor Day | M
+Epiphany | Three Kings' Day | M
+
+## life-0012 | easy | Name a language
+English | C
+Spanish | C
+French | C
+German | C
+Chinese | Mandarin | C
+Italian | C
+Japanese | C
+Portuguese | U
+Russian | U
+Arabic | U
+Hindi | U
+Korean | U
+Dutch | U
+Greek | U
+Swedish | R
+Polish | R
+Turkish | R
+Hebrew | R
+Latin | R
+Cantonese | R
+Vietnamese | R
+Swahili | E
+Bengali | E
+Urdu | E
+Finnish | E
+Tagalog | Filipino | E
+Welsh | E
+Icelandic | L
+Basque | L
+Esperanto | L
+Klingon | M
+
+## life-0013 | medium | Name a currency
+US Dollar | Dollar; USD | C
+Euro | C
+Pound Sterling | Pound; British Pound; GBP | C
+Yen | Japanese Yen | C
+Peso | C
+Rupee | Indian Rupee | C
+Canadian Dollar | U
+Australian Dollar | U
+Swiss Franc | Franc | U
+Yuan | Renminbi; Chinese Yuan | U
+Ruble | Rouble | U
+Bitcoin | U
+Won | South Korean Won | R
+Real | Brazilian Real | R
+Rand | South African Rand | R
+Krona | Swedish Krona | R
+Krone | Danish Krone; Norwegian Krone | R
+Lira | Turkish Lira | R
+Dirham | E
+Shekel | E
+Baht | E
+Zloty | E
+Rupiah | E
+Dinar | E
+Forint | L
+Ringgit | L
+Naira | L
+Kwacha | M
+Lempira | M
+
+## life-0014 | easy | Name something you find in a bathroom
+Toilet | C
+Shower | C
+Bathtub | Bath; Tub | C
+Sink | Basin; Washbasin | C
+Toothbrush | C
+Toilet Paper | Toilet Roll | C
+Towel | C
+Mirror | C
+Toothpaste | U
+Soap | U
+Shampoo | U
+Bath Mat | U
+Hairdryer | U
+Shower Curtain | U
+Conditioner | U
+Razor | U
+Toilet Brush | R
+Scale | Bathroom Scale; Scales | R
+Plunger | R
+Floss | Dental Floss | R
+Mouthwash | R
+Comb | R
+Hairbrush | R
+Loofah | E
+Medicine Cabinet | E
+Towel Rail | Towel Rack | E
+Bidet | E
+Rubber Duck | E
+Extractor Fan | L
+Pumice Stone | L
+Tweezers | L
+Toilet Seat Cover | M
+
+## life-0015 | easy | Name a fast food chain
+McDonald's | C
+Burger King | C
+KFC | Kentucky Fried Chicken | C
+Subway | C
+Taco Bell | C
+Wendy's | C
+Domino's | Domino's Pizza | C
+Pizza Hut | C
+Starbucks | U
+Chick-fil-A | U
+Five Guys | U
+Popeyes | U
+Dunkin' | Dunkin' Donuts | U
+Chipotle | U
+In-N-Out | In-N-Out Burger | U
+Arby's | R
+Sonic | Sonic Drive-In | R
+Jack in the Box | R
+Dairy Queen | DQ | R
+Papa John's | R
+Shake Shack | R
+Panda Express | R
+Little Caesars | R
+Tim Hortons | E
+White Castle | E
+Wingstop | E
+Carl's Jr. | E
+Nando's | E
+Culver's | L
+Whataburger | L
+Jollibee | L
+Bojangles | M
+
+## life-0016 | easy | Name a school or office supply
+Pen | C
+Pencil | C
+Eraser | Rubber | C
+Ruler | C
+Scissors | C
+Paper | C
+Stapler | C
+Notebook | C
+Glue | Glue Stick | U
+Highlighter | U
+Marker | Felt-tip Pen; Sharpie | U
+Paper Clip | U
+Sticky Notes | Post-it Notes; Post-its | U
+Pencil Sharpener | Sharpener | U
+Tape | Sticky Tape; Scotch Tape; Sellotape | U
+Calculator | U
+Folder | Binder | R
+Crayons | Crayon | R
+Envelope | R
+Pencil Case | R
+Hole Punch | R
+Thumbtack | Drawing Pin; Push Pin | R
+Correction Fluid | Whiteout; Tippex | E
+Protractor | E
+Rubber Band | Elastic Band | E
+Compass | E
+Staple Remover | E
+Index Cards | L
+Bulldog Clip | Binder Clip | L
+Letter Opener | L
+Set Square | M
+
+## life-0017 | easy | Name a piece of furniture
+Chair | C
+Table | C
+Bed | C
+Sofa | Couch | C
+Desk | C
+Wardrobe | Closet | C
+Dresser | Chest of Drawers | C
+Bookshelf | Bookcase | U
+Armchair | U
+Stool | U
+Coffee Table | U
+Nightstand | Bedside Table | U
+Cabinet | Cupboard | U
+Bench | U
+Recliner | R
+Ottoman | Footstool | R
+Bunk Bed | R
+Futon | R
+Dining Table | R
+TV Stand | R
+Rocking Chair | R
+Sideboard | E
+Chaise Longue | Chaise Lounge | E
+Hammock | E
+Crib | Cot | E
+Vanity | Dressing Table | E
+Armoire | L
+Credenza | L
+Hutch | L
+Davenport | M
+
+## life-0018 | easy | Name an item of clothing
+T-shirt | Tee | C
+Jeans | C
+Shirt | C
+Dress | C
+Jacket | C
+Socks | C
+Skirt | C
+Sweater | Jumper; Pullover | C
+Shorts | U
+Coat | U
+Hoodie | Hooded Sweatshirt | U
+Pants | Trousers | U
+Hat | U
+Scarf | U
+Underwear | Boxers; Briefs | U
+Gloves | U
+Suit | R
+Blouse | R
+Pajamas | Pyjamas; PJs | R
+Vest | Waistcoat | R
+Leggings | R
+Tie | Necktie | R
+Bra | R
+Cardigan | E
+Tank Top | E
+Swimsuit | Bathing Suit; Swimming Costume | E
+Overalls | Dungarees | E
+Raincoat | E
+Kimono | L
+Poncho | L
+Sarong | L
+Cravat | M
+
+## life-0019 | easy | Name a tool you might find in a toolbox
+Hammer | C
+Screwdriver | C
+Wrench | Spanner | C
+Pliers | C
+Tape Measure | Measuring Tape | C
+Saw | Handsaw | C
+Drill | Power Drill | U
+Nails | U
+Screws | U
+Level | Spirit Level | U
+Utility Knife | Box Cutter; Stanley Knife | U
+Allen Key | Hex Key | U
+Duct Tape | R
+Chisel | R
+Sandpaper | R
+Clamp | R
+File | R
+Vise Grips | Locking Pliers; Mole Grips | E
+Socket Set | E
+Mallet | E
+Wire Strippers | E
+Crowbar | Pry Bar | E
+Stud Finder | L
+Bradawl | Awl | L
+Hacksaw | L
+Plumb Bob | M
+
+## life-0020 | easy | Name a room in a house
+Kitchen | C
+Bedroom | C
+Bathroom | C
+Living Room | Lounge; Sitting Room | C
+Dining Room | C
+Garage | C
+Basement | Cellar | U
+Attic | Loft | U
+Office | Study | U
+Laundry Room | Utility Room | U
+Hallway | Hall | U
+Den | Family Room | U
+Guest Room | Spare Room | R
+Playroom | R
+Pantry | R
+Closet | Walk-in Closet | R
+Porch | R
+Conservatory | Sunroom | R
+Nursery | R
+Library | E
+Games Room | Game Room | E
+Home Gym | Gym | E
+Mudroom | E
+Foyer | E
+Larder | L
+Parlor | Parlour | L
+Scullery | L
+Boot Room | M
+
+## life-0021 | easy | Name something you find at the beach
+Sand | C
+Sea | Ocean | C
+Waves | C
+Shells | Seashells | C
+Sun | C
+Umbrella | Beach Umbrella; Parasol | C
+Towel | Beach Towel | C
+Sandcastle | U
+Lifeguard | U
+Seagull | Seagulls; Gull | U
+Sunscreen | Sun Cream; Suntan Lotion | U
+Bucket and Spade | Bucket; Spade | U
+Crab | U
+Beach Ball | U
+Surfboard | R
+Sunglasses | R
+Rocks | R
+Seaweed | R
+Pier | R
+Deck Chair | Beach Chair | R
+Ice Cream | R
+Jellyfish | E
+Driftwood | E
+Volleyball Net | E
+Lighthouse | E
+Tide Pool | Rock Pool | E
+Sand Dunes | Dune | L
+Starfish | L
+Kite | L
+Sea Glass | M
+
+## life-0022 | easy | Name a cleaning product or tool
+Mop | C
+Broom | C
+Vacuum Cleaner | Vacuum; Hoover | C
+Sponge | C
+Bleach | C
+Dish Soap | Washing-up Liquid; Dishwashing Liquid | C
+Duster | Feather Duster | U
+Bucket | U
+Cloth | Rag | U
+Dustpan | Dustpan and Brush | U
+Paper Towels | Kitchen Roll | U
+Laundry Detergent | Detergent; Washing Powder | U
+Glass Cleaner | Windex | U
+Scrub Brush | Scrubbing Brush | R
+Rubber Gloves | R
+Disinfectant Wipes | Wipes; Clorox Wipes | R
+Toilet Cleaner | R
+Steel Wool | Scourer | R
+Microfiber Cloth | R
+Fabric Softener | R
+Squeegee | E
+Lint Roller | E
+Furniture Polish | Pledge | E
+Steam Cleaner | E
+Baking Soda | Bicarbonate of Soda | E
+Vinegar | L
+Carpet Shampoo | L
+Swiffer | L
+Chamois | Shammy | M
+
+## life-0023 | easy | Name a shape
+Circle | C
+Square | C
+Triangle | C
+Rectangle | C
+Star | C
+Heart | C
+Oval | C
+Pentagon | U
+Hexagon | U
+Diamond | U
+Octagon | U
+Sphere | U
+Cube | U
+Pyramid | U
+Rhombus | R
+Trapezoid | Trapezium | R
+Cylinder | R
+Cone | R
+Parallelogram | R
+Crescent | R
+Semicircle | R
+Heptagon | E
+Decagon | E
+Ellipse | E
+Kite | E
+Prism | E
+Cross | E
+Nonagon | L
+Dodecahedron | L
+Tetrahedron | L
+Icosahedron | M
+Rhombicosidodecahedron | M
+
+## life-0024 | easy | Name a style of hat or cap
+Baseball Cap | Cap | C
+Beanie | C
+Cowboy Hat | Stetson | C
+Top Hat | C
+Sombrero | C
+Fedora | C
+Beret | U
+Bucket Hat | U
+Sun Hat | U
+Bowler Hat | Bowler; Derby | U
+Visor | U
+Party Hat | U
+Witch's Hat | Witch Hat | U
+Chef's Hat | Toque | R
+Hard Hat | R
+Panama Hat | Panama | R
+Flat Cap | R
+Trilby | R
+Fez | R
+Snapback | R
+Propeller Hat | E
+Bonnet | E
+Trucker Hat | E
+Newsboy Cap | E
+Deerstalker | E
+Mortarboard | Graduation Cap | E
+Pork Pie Hat | Porkpie | L
+Ushanka | L
+Boater | L
+Cloche | M
+
+## life-0025 | easy | Name a playground or party game
+Tag | Tig; It | C
+Hide and Seek | C
+Musical Chairs | C
+Simon Says | C
+Duck Duck Goose | C
+Hopscotch | C
+Red Light Green Light | U
+Freeze Tag | U
+Charades | U
+Pin the Tail on the Donkey | U
+Marco Polo | U
+Tug of War | U
+Capture the Flag | U
+Hot Potato | R
+Leapfrog | R
+Dodgeball | R
+Musical Statues | R
+I Spy | R
+Telephone | Chinese Whispers | R
+Red Rover | R
+Rock Paper Scissors | E
+Sardines | E
+Four Square | E
+Jump Rope | Skipping | E
+Kick the Can | E
+British Bulldog | L
+What's the Time, Mr. Wolf? | L
+Pass the Parcel | L
+Tetherball | M
+
+## life-0026 | easy | Name a means of transport
+Car | C
+Bus | C
+Train | C
+Bicycle | Bike | C
+Airplane | Plane; Aeroplane | C
+Boat | C
+Motorcycle | Motorbike | C
+Taxi | Cab | U
+Subway | Metro; Underground; Tube | U
+Truck | Lorry | U
+Helicopter | U
+Scooter | U
+Ship | U
+Tram | Streetcar; Trolley | U
+Ferry | R
+Skateboard | R
+Van | R
+Walking | On Foot | R
+Hot Air Balloon | R
+Canoe | R
+Horse | R
+Kayak | E
+Gondola | E
+Cable Car | E
+Rickshaw | Tuk-tuk | E
+Monorail | E
+Segway | E
+Hovercraft | L
+Blimp | Airship | L
+Snowmobile | L
+Funicular | M
+
+## life-0027 | easy | Name a type of shoe or footwear
+Sneakers | Trainers | C
+Boots | C
+Sandals | C
+High Heels | Heels | C
+Flip-flops | Thongs | C
+Slippers | C
+Loafers | U
+Flats | Ballet Flats | U
+Crocs | U
+Stilettos | U
+Wellington Boots | Wellies; Rain Boots; Gumboots | U
+Oxfords | U
+Cowboy Boots | R
+Clogs | R
+Moccasins | R
+Pumps | R
+Platform Shoes | Platforms | R
+Brogues | R
+Espadrilles | E
+Mules | E
+Wedges | E
+Cleats | Football Boots | E
+Ugg Boots | Uggs | E
+Chelsea Boots | E
+Brothel Creepers | Creepers | L
+Mary Janes | L
+Monk Strap | L
+Geta | M
+
+## life-0028 | easy | Name a streaming service
+Netflix | C
+Disney+ | Disney Plus | C
+Amazon Prime Video | Prime Video; Amazon Prime | C
+Hulu | C
+HBO Max | Max | C
+Apple TV+ | Apple TV Plus | C
+Spotify | U
+YouTube | U
+Paramount+ | Paramount Plus | U
+Peacock | U
+Twitch | U
+Crunchyroll | U
+Apple Music | R
+Tubi | R
+Pluto TV | R
+Sling TV | Sling | R
+Discovery+ | Discovery Plus | R
+YouTube TV | R
+Deezer | E
+Tidal | E
+BritBox | E
+Mubi | E
+Now TV | Now | E
+Fubo | FuboTV | E
+Shudder | L
+Criterion Channel | L
+Starz | L
+Quibi | M
+
+## life-0029 | easy | Name a soft drink brand
+Coca-Cola | Coke | C
+Pepsi | C
+Sprite | C
+Fanta | C
+Dr Pepper | C
+7 Up | Seven Up | C
+Mountain Dew | Mtn Dew | C
+Red Bull | U
+Diet Coke | U
+Schweppes | U
+Canada Dry | U
+Monster | Monster Energy | U
+Gatorade | U
+Lipton Ice Tea | Lipton | U
+Irn-Bru | R
+A&W | A&W Root Beer | R
+Mug Root Beer | Mug | R
+Lucozade | R
+Tango | R
+Sunkist | R
+Crush | R
+Barq's | E
+Orangina | E
+Fresca | E
+Vimto | E
+San Pellegrino | E
+Big Red | L
+Faygo | L
+Inca Kola | L
+Moxie | M
+
+## life-0030 | easy | Name something you take camping
+Tent | C
+Sleeping Bag | C
+Flashlight | Torch | C
+Food | C
+Water | Water Bottle | C
+Matches | C
+Backpack | Rucksack | U
+Lighter | U
+Camping Stove | Stove | U
+Bug Spray | Insect Repellent | U
+First Aid Kit | U
+Pillow | U
+Marshmallows | U
+Map | R
+Compass | R
+Lantern | R
+Pocket Knife | Swiss Army Knife; Penknife | R
+Cooler | Cool Box | R
+Camping Chair | R
+Sunscreen | R
+Toilet Paper | R
+Sleeping Mat | Sleeping Pad; Air Mattress | E
+Tent Pegs | Stakes | E
+Hatchet | Axe | E
+Tarp | Tarpaulin | E
+Mallet | E
+Hammock | E
+Rope | L
+Water Purifier | Water Filter | L
+Fire Starter | Firelighters | L
+Bear Spray | M
+
+## life-0031 | easy | Name a type of weather
+Rain | C
+Sun | Sunny | C
+Snow | C
+Wind | Windy | C
+Cloudy | Clouds | C
+Storm | C
+Fog | Foggy | C
+Hail | U
+Thunderstorm | Thunder | U
+Lightning | U
+Sleet | U
+Drizzle | U
+Hurricane | U
+Tornado | U
+Blizzard | R
+Mist | R
+Frost | R
+Heatwave | R
+Drought | R
+Humid | Humidity | R
+Typhoon | E
+Monsoon | E
+Overcast | E
+Showers | E
+Gale | E
+Black Ice | E
+Haboob | L
+Freezing Rain | L
+Derecho | L
+Graupel | M
+
+## life-0032 | medium | Name a type of dance
+Ballet | C
+Salsa | C
+Tango | C
+Waltz | C
+Hip Hop | C
+Breakdancing | Breaking | C
+Tap Dance | Tap | U
+Swing | U
+Cha-cha | Cha-cha-cha | U
+Samba | U
+Line Dancing | U
+Disco | U
+Flamenco | U
+Foxtrot | U
+Belly Dance | R
+Rumba | R
+Jive | R
+Polka | R
+Square Dance | R
+Irish Dance | Riverdance; Irish Step Dance | R
+Contemporary | R
+Hula | R
+Charleston | E
+Lindy Hop | E
+Merengue | E
+Bachata | E
+Paso Doble | E
+Quickstep | E
+Bhangra | L
+Kathak | L
+Krump | L
+Mazurka | M
+
+## life-0033 | easy | Name something people carry in a handbag or purse
+Wallet | C
+Phone | Mobile Phone; Cell Phone | C
+Keys | C
+Lipstick | C
+Money | Cash | C
+Makeup | C
+Tissues | U
+Hairbrush | Brush | U
+Mirror | Compact Mirror | U
+Chewing Gum | Gum | U
+Sunglasses | U
+Lip Balm | Chapstick | U
+Hand Sanitizer | U
+Pen | U
+Mints | R
+Hair Ties | Hair Bands; Scrunchie | R
+Tampons | Sanitary Pads | R
+Receipts | R
+Water Bottle | R
+Snacks | R
+Phone Charger | Charger | R
+Perfume | R
+Headphones | Earbuds | E
+Painkillers | Aspirin; Ibuprofen | E
+Umbrella | E
+Hand Cream | E
+Notebook | E
+Plasters | Band-Aids | L
+Nail File | L
+Safety Pin | L
+Sewing Kit | M
+
+## life-0034 | easy | Name a household chore
+Laundry | Washing Clothes | C
+Washing the Dishes | Dishes; Washing Up | C
+Vacuuming | Hoovering | C
+Dusting | C
+Mopping | C
+Cooking | C
+Taking Out the Trash | Taking Out the Bins; Trash | C
+Ironing | U
+Making the Bed | U
+Mowing the Lawn | Mowing | U
+Sweeping | U
+Cleaning the Bathroom | U
+Grocery Shopping | Shopping | U
+Folding Laundry | Folding Clothes | U
+Washing Windows | R
+Walking the Dog | R
+Watering the Plants | R
+Gardening | Weeding | R
+Raking Leaves | R
+Unloading the Dishwasher | Emptying the Dishwasher | R
+Changing the Sheets | Changing the Bed | R
+Cleaning the Fridge | E
+Washing the Car | E
+Shoveling Snow | Shovelling Snow | E
+Scrubbing the Toilet | E
+Feeding the Pets | E
+Cleaning the Gutters | L
+Defrosting the Freezer | L
+Polishing Silver | L
+Descaling the Kettle | M
+
+## life-0035 | easy | Name a piece of jewelry
+Ring | C
+Necklace | C
+Earrings | C
+Bracelet | C
+Watch | C
+Chain | U
+Anklet | U
+Pendant | U
+Brooch | U
+Bangle | U
+Locket | U
+Engagement Ring | U
+Wedding Ring | Wedding Band | U
+Tiara | R
+Cufflinks | R
+Choker | R
+Nose Ring | Nose Stud | R
+Charm Bracelet | R
+Crown | R
+Belly Button Ring | Belly Ring; Navel Ring | E
+Toe Ring | E
+Signet Ring | E
+Tie Clip | Tie Pin | E
+Hair Clip | Barrette | E
+Pearl Necklace | E
+Cameo | L
+Armlet | Arm Band | L
+Circlet | L
+Torc | Torque | M
+
+## life-0036 | easy | Name a type of shop or store
+Supermarket | Grocery Store | C
+Bakery | C
+Pharmacy | Chemist; Drugstore | C
+Bookstore | Bookshop | C
+Butcher | C
+Clothing Store | Clothes Shop | C
+Florist | Flower Shop | U
+Hardware Store | U
+Shoe Shop | Shoe Store | U
+Toy Store | Toy Shop | U
+Pet Shop | Pet Store | U
+Convenience Store | Corner Shop | U
+Electronics Store | U
+Jewelry Store | Jeweller | R
+Coffee Shop | Cafe | R
+Department Store | R
+Barbershop | Barber | R
+Hair Salon | Hairdresser | R
+Thrift Store | Charity Shop | R
+Furniture Store | R
+Newsagent | E
+Liquor Store | Off-Licence | E
+Fishmonger | E
+Stationery Store | Stationer | E
+Greengrocer | E
+Pawn Shop | E
+Haberdashery | L
+Delicatessen | Deli | L
+Tobacconist | L
+Cobbler | M
+Ironmonger | M
+
+## life-0037 | easy | Name a popular toy for kids
+LEGO | Lego Bricks | C
+Barbie | C
+Teddy Bear | C
+Yo-yo | C
+Doll | C
+Ball | C
+Kite | C
+Rubik's Cube | U
+Action Figure | U
+Hot Wheels | U
+Slinky | U
+Play-Doh | Playdough | U
+Jigsaw Puzzle | Puzzle | U
+Nerf Gun | Nerf | U
+Spinning Top | Top | R
+Etch A Sketch | R
+Furby | R
+Tamagotchi | R
+Mr. Potato Head | R
+Hula Hoop | R
+Water Gun | Squirt Gun; Water Pistol | R
+Fidget Spinner | R
+Rocking Horse | E
+Marbles | E
+Jack-in-the-box | E
+Beanie Babies | E
+Polly Pocket | E
+Magic 8 Ball | E
+View-Master | L
+Lite-Brite | L
+Lincoln Logs | L
+Spirograph | M
+
+## life-0038 | medium | Name something you find in a first aid kit
+Plasters | Band-Aids; Adhesive Bandages | C
+Bandage | Bandages | C
+Antiseptic Wipes | Alcohol Wipes | C
+Scissors | C
+Gauze | C
+Tweezers | C
+Medical Tape | Surgical Tape | U
+Painkillers | Aspirin; Paracetamol; Ibuprofen | U
+Gloves | Disposable Gloves | U
+Antiseptic Cream | Antiseptic | U
+Thermometer | U
+Cotton Wool | Cotton Balls | U
+Safety Pins | U
+Triangular Bandage | Sling | R
+Cold Pack | Ice Pack | R
+Eye Wash | R
+Burn Gel | R
+Hydrocortisone Cream | R
+Antihistamine | R
+Eye Pad | E
+Splint | E
+CPR Mask | Face Shield | E
+Space Blanket | Foil Blanket; Emergency Blanket | E
+Elastic Bandage | Crepe Bandage | E
+Tourniquet | L
+EpiPen | Epinephrine Auto-injector | L
+Steri-Strips | Butterfly Stitches | L
+Instruction Leaflet | First Aid Manual | M
+
+## life-0039 | easy | Name something you might find in a garage
+Car | C
+Tools | Toolbox | C
+Bicycle | Bike | C
+Lawn Mower | C
+Ladder | C
+Workbench | U
+Paint Cans | Paint | U
+Garden Hose | Hose | U
+Shelves | Shelving | U
+Freezer | U
+Boxes | Cardboard Boxes | U
+Tires | Tyres | U
+Rake | R
+Shovel | Spade | R
+Motorcycle | R
+Car Jack | Jack | R
+Wheelbarrow | R
+Extension Cord | Extension Lead | R
+Garage Door Opener | E
+Pressure Washer | Power Washer | E
+Leaf Blower | E
+Oil Can | Motor Oil | E
+Jumper Cables | Jump Leads | E
+Air Compressor | L
+Pegboard | L
+Vise | Vice | L
+Workshop Vacuum | Shop Vac | M
+
+## life-0040 | medium | Name a part of a car
+Wheel | Wheels | C
+Engine | C
+Steering Wheel | C
+Tires | Tyres | C
+Brakes | C
+Seat | Seats | C
+Door | Doors | C
+Windshield | Windscreen | C
+Headlights | U
+Trunk | Boot | U
+Hood | Bonnet | U
+Bumper | U
+Mirror | Rearview Mirror; Wing Mirror | U
+Battery | U
+Seatbelt | U
+Windshield Wipers | Wipers | U
+Exhaust | Exhaust Pipe | R
+Radiator | R
+Dashboard | R
+Gearbox | Transmission | R
+Horn | R
+Airbag | R
+Glovebox | Glove Compartment | R
+Spark Plug | E
+Clutch | E
+Alternator | E
+Muffler | Silencer | E
+Axle | E
+Accelerator | Gas Pedal | E
+Catalytic Converter | L
+Crankshaft | L
+Carburetor | Carburettor | L
+Differential | M

@@ -1,0 +1,1205 @@
+## game-0001 | easy | Name a Pokémon
+Pikachu | C
+Charizard | C
+Bulbasaur | C
+Squirtle | C
+Charmander | C
+Jigglypuff | C
+Eevee | C
+Mewtwo | C
+Snorlax | U
+Psyduck | U
+Gengar | U
+Meowth | U
+Mew | U
+Lucario | U
+Magikarp | U
+Gyarados | R
+Dragonite | R
+Vaporeon | R
+Machamp | R
+Onix | R
+Togepi | R
+Ditto | R
+Greninja | E
+Blaziken | E
+Garchomp | E
+Rayquaza | E
+Wooper | L
+Spheal | L
+Stunfisk | M
+Dhelmise | M
+
+## game-0002 | easy | Name a character from the Super Mario games
+Mario | C
+Luigi | C
+Princess Peach | Peach | C
+Bowser | King Koopa | C
+Yoshi | C
+Toad | C
+Wario | U
+Waluigi | U
+Princess Daisy | Daisy | U
+Donkey Kong | DK | U
+Rosalina | U
+Bowser Jr. | Bowser Junior | U
+Toadette | R
+Koopa Troopa | Koopa | R
+Goomba | R
+Boo | R
+Birdo | R
+Shy Guy | R
+Kamek | E
+Lakitu | E
+Professor E. Gadd | E. Gadd | E
+Pauline | E
+Dry Bones | E
+King Boo | E
+Petey Piranha | L
+Nabbit | L
+Wart | M
+
+## game-0003 | easy | Name a Nintendo game console
+Nintendo Switch | Switch | C
+Wii | Nintendo Wii | C
+Nintendo 64 | N64 | C
+Game Boy | C
+Nintendo DS | DS | C
+NES | Nintendo Entertainment System | C
+Super Nintendo | SNES; Super Nintendo Entertainment System | U
+GameCube | Nintendo GameCube | U
+Wii U | U
+Nintendo 3DS | 3DS | U
+Game Boy Advance | GBA | U
+Nintendo Switch 2 | Switch 2 | U
+Game Boy Color | GBC | R
+Nintendo DSi | DSi | R
+Nintendo 2DS | 2DS | R
+Nintendo Switch Lite | Switch Lite | R
+Game Boy Advance SP | GBA SP | R
+Virtual Boy | E
+Famicom | Family Computer | E
+New Nintendo 3DS | E
+Game Boy Pocket | E
+Nintendo DS Lite | DS Lite | E
+Game & Watch | L
+Super Famicom | L
+Game Boy Micro | M
+Color TV-Game | M
+
+## game-0004 | easy | Name a video game console not made by Nintendo
+PlayStation 5 | PS5 | C
+PlayStation 4 | PS4 | C
+PlayStation 2 | PS2 | C
+PlayStation | PS1; PSX; PlayStation 1 | C
+Xbox One | C
+Xbox 360 | C
+Xbox Series X | C
+Xbox | Original Xbox | C
+PlayStation 3 | PS3 | U
+PSP | PlayStation Portable | U
+Sega Genesis | Genesis; Mega Drive; Sega Mega Drive | U
+Dreamcast | Sega Dreamcast | U
+Xbox Series S | U
+Atari 2600 | U
+PS Vita | PlayStation Vita; Vita | U
+Steam Deck | R
+Sega Saturn | Saturn | R
+Game Gear | Sega Game Gear | R
+Master System | Sega Master System | R
+Atari Jaguar | Jaguar | R
+Neo Geo | E
+TurboGrafx-16 | TurboGrafx; PC Engine | E
+3DO | 3DO Interactive Multiplayer | E
+ColecoVision | E
+Intellivision | E
+Magnavox Odyssey | Odyssey | L
+Atari Lynx | Lynx | L
+Ouya | L
+Vectrex | M
+N-Gage | Nokia N-Gage | M
+
+## game-0005 | easy | Name a mob in Minecraft
+Creeper | C
+Zombie | C
+Skeleton | C
+Enderman | C
+Spider | C
+Pig | C
+Cow | C
+Sheep | C
+Chicken | C
+Villager | U
+Ender Dragon | U
+Wither | U
+Witch | U
+Slime | U
+Wolf | Dog | U
+Iron Golem | U
+Horse | U
+Ghast | R
+Blaze | R
+Zombified Piglin | Zombie Piglin; Zombie Pigman | R
+Piglin | R
+Axolotl | R
+Warden | R
+Cat | R
+Mooshroom | R
+Phantom | E
+Guardian | E
+Shulker | E
+Silverfish | E
+Evoker | E
+Endermite | E
+Strider | L
+Vex | L
+Hoglin | L
+Zoglin | M
+Elder Guardian | M
+
+## game-0006 | medium | Name a video game published by Rockstar Games
+Grand Theft Auto V | GTA V | C
+Red Dead Redemption 2 | RDR2; Red Dead 2 | C
+Grand Theft Auto: San Andreas | GTA San Andreas; San Andreas | C
+Grand Theft Auto: Vice City | GTA Vice City; Vice City | C
+Red Dead Redemption | RDR; Red Dead | C
+Grand Theft Auto IV | GTA IV | C
+Grand Theft Auto III | GTA III | U
+Bully | Canis Canem Edit | U
+Max Payne 3 | U
+L.A. Noire | U
+GTA Online | Grand Theft Auto Online | U
+Midnight Club | U
+Manhunt | R
+Grand Theft Auto | GTA 1; Grand Theft Auto 1 | R
+Grand Theft Auto: Liberty City Stories | Liberty City Stories; GTA Liberty City Stories | R
+Grand Theft Auto: Vice City Stories | Vice City Stories; GTA Vice City Stories | R
+Grand Theft Auto: Chinatown Wars | Chinatown Wars; GTA Chinatown Wars | R
+Red Dead Online | R
+Grand Theft Auto 2 | GTA 2 | R
+The Warriors | E
+Red Dead Revolver | E
+Manhunt 2 | E
+Max Payne 2 | Max Payne 2: The Fall of Max Payne | E
+Midnight Club: Los Angeles | E
+Rockstar Games Presents Table Tennis | Table Tennis; Rockstar Table Tennis | L
+State of Emergency | L
+Grand Theft Auto: London 1969 | London 1969; GTA London | L
+Smuggler's Run | M
+
+## game-0007 | easy | Name a Call of Duty game
+Call of Duty: Modern Warfare | Modern Warfare; Call of Duty 4; MW; COD 4 | C
+Call of Duty: Black Ops | Black Ops; BO1 | C
+Call of Duty: Warzone | Warzone | C
+Call of Duty: Modern Warfare 2 | Modern Warfare 2; MW2 | C
+Call of Duty: Black Ops II | Black Ops 2; BO2 | C
+Call of Duty: World at War | World at War; WaW | C
+Call of Duty: Modern Warfare 3 | Modern Warfare 3; MW3 | U
+Call of Duty: Ghosts | Ghosts | U
+Call of Duty: Black Ops III | Black Ops 3; BO3 | U
+Call of Duty: WWII | WWII; WW2; Call of Duty World War 2 | U
+Call of Duty: Advanced Warfare | Advanced Warfare | U
+Call of Duty: Black Ops Cold War | Black Ops Cold War; Cold War | U
+Call of Duty: Black Ops 6 | Black Ops 6; BO6 | U
+Call of Duty: Infinite Warfare | Infinite Warfare | R
+Call of Duty: Vanguard | Vanguard | R
+Call of Duty: Black Ops 4 | Black Ops 4; BO4 | R
+Call of Duty: Mobile | COD Mobile | R
+Call of Duty 2 | COD 2 | R
+Call of Duty: Black Ops 7 | Black Ops 7; BO7 | R
+Call of Duty | Call of Duty 1; COD 1 | E
+Call of Duty 3 | COD 3 | E
+Call of Duty: Modern Warfare Remastered | Modern Warfare Remastered | E
+Call of Duty: Finest Hour | Finest Hour | E
+Call of Duty: United Offensive | United Offensive | L
+Call of Duty 2: Big Red One | Big Red One | L
+Call of Duty: Black Ops Declassified | Black Ops Declassified | L
+Call of Duty: Roads to Victory | Roads to Victory | M
+
+## game-0008 | medium | Name an item from The Legend of Zelda games
+Master Sword | C
+Hylian Shield | C
+Boomerang | C
+Bow | Hero's Bow; Bow and Arrow | C
+Bomb | Bombs | C
+Triforce | C
+Ocarina | Ocarina of Time | C
+Rupee | Rupees | U
+Hookshot | U
+Heart Container | U
+Bottle | Empty Bottle | U
+Slingshot | Fairy Slingshot | U
+Paraglider | U
+Sheikah Slate | U
+Iron Boots | R
+Hover Boots | R
+Lens of Truth | R
+Deku Stick | R
+Megaton Hammer | Hammer | R
+Mirror Shield | R
+Lantern | R
+Deku Nut | Deku Nuts | E
+Pegasus Boots | E
+Clawshot | E
+Fire Rod | E
+Wind Waker | E
+Gale Boomerang | L
+Roc's Feather | L
+Spinner | L
+Bug-Catching Net | Bug Net | M
+
+## game-0009 | easy | Name a character from The Legend of Zelda games
+Link | C
+Princess Zelda | Zelda | C
+Ganondorf | Ganon | C
+Navi | C
+Epona | C
+Sheik | U
+Impa | U
+Midna | U
+Tingle | U
+Skull Kid | U
+Great Deku Tree | Deku Tree | U
+Princess Ruto | Ruto | R
+Saria | R
+Darunia | R
+Malon | R
+Mipha | R
+Prince Sidon | Sidon | R
+Beedle | E
+Revali | E
+Urbosa | E
+Daruk | E
+Tetra | E
+Zant | E
+Ghirahim | L
+Vaati | L
+Kaepora Gaebora | L
+Happy Mask Salesman | M
+Groose | M
+
+## game-0010 | easy | Name a Street Fighter character
+Ryu | C
+Ken | Ken Masters | C
+Chun-Li | C
+Guile | C
+Blanka | C
+Zangief | C
+M. Bison | Bison; Dictator | C
+E. Honda | Honda; Edmond Honda | U
+Dhalsim | U
+Sagat | U
+Akuma | Gouki | U
+Cammy | U
+Vega | Claw | U
+Balrog | Boxer | U
+Sakura | R
+Dan | Dan Hibiki | R
+Juri | R
+Fei Long | R
+Dee Jay | R
+T. Hawk | R
+Guy | E
+Cody | E
+Rose | E
+Ibuki | E
+Luke | E
+Gen | L
+Rolento | L
+Makoto | L
+Necalli | M
+
+## game-0011 | easy | Name a Mortal Kombat character
+Scorpion | C
+Sub-Zero | C
+Raiden | Rayden | C
+Liu Kang | C
+Sonya Blade | Sonya | C
+Johnny Cage | C
+Kitana | C
+Mileena | U
+Shao Kahn | U
+Goro | U
+Kano | U
+Jax | Jax Briggs | U
+Shang Tsung | U
+Kung Lao | U
+Reptile | R
+Baraka | R
+Smoke | R
+Noob Saibot | R
+Jade | R
+Cassie Cage | R
+Sindel | E
+Quan Chi | E
+Ermac | E
+Kabal | E
+Nightwolf | E
+Shinnok | L
+Kotal Kahn | L
+D'Vorah | L
+Stryker | M
+
+## game-0012 | easy | Name a Sonic the Hedgehog character
+Sonic | Sonic the Hedgehog | C
+Tails | Miles Prower | C
+Knuckles | Knuckles the Echidna | C
+Dr. Eggman | Eggman; Dr. Robotnik; Robotnik | C
+Amy Rose | Amy | C
+Shadow | Shadow the Hedgehog | C
+Rouge | Rouge the Bat | U
+Silver | Silver the Hedgehog | U
+Metal Sonic | U
+Cream | Cream the Rabbit | U
+Big the Cat | Big | U
+Blaze | Blaze the Cat | R
+Chaos | R
+Espio | R
+Vector | Vector the Crocodile | R
+Charmy | Charmy Bee | R
+E-123 Omega | Omega | E
+Cheese | E
+Tikal | E
+Infinite | E
+Jet | Jet the Hawk | L
+Mighty | Mighty the Armadillo | L
+Orbot | L
+Ray the Flying Squirrel | Ray | M
+Cubot | M
+
+## game-0013 | medium | Name a classic arcade game
+Pac-Man | C
+Space Invaders | C
+Donkey Kong | C
+Galaga | C
+Asteroids | C
+Pong | C
+Frogger | C
+Centipede | U
+Ms. Pac-Man | U
+Street Fighter II | Street Fighter | U
+Mortal Kombat | U
+Dig Dug | U
+Q*bert | U
+Missile Command | R
+Defender | R
+Galaxian | R
+Teenage Mutant Ninja Turtles | TMNT | R
+Double Dragon | R
+Bubble Bobble | R
+Gauntlet | E
+Paperboy | E
+Joust | E
+Dragon's Lair | E
+Out Run | E
+Tempest | L
+Robotron: 2084 | Robotron | L
+BurgerTime | L
+Berzerk | M
+
+## game-0014 | easy | Name a video game company
+Nintendo | C
+Sony | PlayStation; Sony Interactive Entertainment | C
+Microsoft | Xbox | C
+Electronic Arts | EA | C
+Ubisoft | C
+Activision | C
+Rockstar Games | Rockstar | C
+Sega | U
+Capcom | U
+Square Enix | Square; Enix | U
+Bandai Namco | Namco | U
+Blizzard | Blizzard Entertainment | U
+Epic Games | Epic | U
+Valve | U
+Bethesda | R
+Konami | R
+Riot Games | Riot | R
+Mojang | R
+Naughty Dog | R
+Bungie | R
+CD Projekt | CD Projekt Red | E
+FromSoftware | E
+Take-Two Interactive | Take-Two; 2K | E
+Game Freak | E
+Insomniac Games | Insomniac | E
+id Software | L
+Supercell | L
+Treyarch | L
+Atlus | M
+
+## game-0015 | easy | Name a popular mobile game
+Candy Crush | Candy Crush Saga | C
+Angry Birds | C
+Pokémon Go | C
+Clash of Clans | C
+Subway Surfers | C
+Temple Run | C
+Flappy Bird | U
+Fruit Ninja | U
+Clash Royale | U
+Among Us | U
+Plants vs. Zombies | U
+Brawl Stars | U
+Words With Friends | U
+PUBG Mobile | R
+Call of Duty: Mobile | COD Mobile | R
+Cut the Rope | R
+Doodle Jump | R
+Free Fire | Garena Free Fire | R
+Crossy Road | R
+Genshin Impact | E
+Hay Day | E
+Jetpack Joyride | E
+Coin Master | E
+Geometry Dash | E
+Monument Valley | L
+Hill Climb Racing | L
+Royal Match | L
+Mobile Legends | Mobile Legends: Bang Bang | M
+
+## game-0016 | hard | Name a battle royale video game
+Fortnite | C
+PUBG | PlayerUnknown's Battlegrounds; PUBG Battlegrounds | C
+Apex Legends | Apex | C
+Call of Duty: Warzone | Warzone | C
+Fall Guys | C
+Free Fire | Garena Free Fire | U
+H1Z1 | Z1 Battle Royale | U
+Tetris 99 | U
+Call of Duty: Blackout | Blackout | U
+Stumble Guys | U
+Battlefield V Firestorm | Firestorm | R
+Realm Royale | R
+Super Mario 35 | R
+Naraka: Bladepoint | Naraka | R
+Hyper Scape | R
+Spellbreak | E
+Totally Accurate Battlegrounds | TABG | E
+Super Animal Royale | E
+The Culling | E
+Rumbleverse | L
+Darwin Project | L
+Ring of Elysium | L
+Islands of Nyne | M
+
+## game-0017 | easy | Name a racing video game series
+Mario Kart | C
+Gran Turismo | C
+Need for Speed | C
+Forza | Forza Horizon; Forza Motorsport | C
+Crash Team Racing | CTR | C
+Burnout | U
+F1 | Formula 1 | U
+Asphalt | U
+Dirt | Colin McRae Dirt | U
+Project Gotham Racing | PGR | U
+Ridge Racer | U
+F-Zero | R
+Wipeout | R
+Diddy Kong Racing | R
+Midnight Club | R
+The Crew | R
+Trackmania | R
+Grid | Race Driver: Grid | E
+Cruis'n USA | Cruis'n | E
+Daytona USA | E
+Hot Wheels Unleashed | E
+Colin McRae Rally | E
+Excite Truck | L
+Sonic Racing | Sonic & Sega All-Stars Racing; Team Sonic Racing | L
+Real Racing | L
+Initial D Arcade Stage | Initial D | M
+
+## game-0018 | easy | Name a sports video game series
+FIFA | EA Sports FC; EA FC | C
+Madden NFL | Madden | C
+NBA 2K | 2K | C
+Wii Sports | C
+Tony Hawk's Pro Skater | Tony Hawk | C
+Pro Evolution Soccer | PES; eFootball | U
+NHL | EA Sports NHL | U
+MLB The Show | U
+Mario Tennis | U
+Rocket League | U
+Mario Golf | U
+NBA Jam | R
+NBA Live | R
+Fight Night | R
+Skate | R
+Mario Strikers | R
+WWE 2K | WWE; SmackDown | R
+SSX | E
+PGA Tour | Tiger Woods PGA Tour | E
+Football Manager | E
+Punch-Out!! | Mike Tyson's Punch-Out | E
+Mario & Sonic at the Olympic Games | Mario and Sonic | E
+NFL Blitz | L
+Virtua Tennis | L
+EA Sports UFC | UFC | L
+Backyard Baseball | M
+
+## game-0019 | easy | Name a famous video game character
+Mario | C
+Sonic | Sonic the Hedgehog | C
+Pikachu | C
+Link | C
+Lara Croft | C
+Pac-Man | C
+Master Chief | C
+Kratos | U
+Donkey Kong | U
+Steve | U
+Crash Bandicoot | Crash | U
+Kirby | U
+Luigi | U
+Spyro | U
+Samus Aran | Samus | R
+Solid Snake | Snake | R
+Cloud Strife | Cloud | R
+Mega Man | R
+Geralt | Geralt of Rivia | R
+Nathan Drake | R
+Ezio | Ezio Auditore | R
+Arthur Morgan | E
+Gordon Freeman | E
+Doomguy | Doom Slayer | E
+Rayman | E
+Agent 47 | E
+Sackboy | L
+Bayonetta | L
+Aloy | L
+Sly Cooper | M
+
+## game-0020 | medium | Name a human character from Pokémon
+Ash Ketchum | Ash | C
+Misty | C
+Brock | C
+Professor Oak | Oak | C
+Jessie | C
+James | C
+Gary Oak | Gary; Blue | U
+Nurse Joy | U
+Officer Jenny | U
+Giovanni | U
+Red | U
+May | U
+Dawn | R
+Serena | R
+Cynthia | R
+Iris | R
+Tracey | R
+Max | R
+Sabrina | E
+Erika | E
+Lt. Surge | E
+Lance | E
+Cilan | E
+Clemont | L
+Lillie | L
+Professor Kukui | Kukui | L
+Delia Ketchum | Delia | M
+
+## game-0021 | medium | Name a starter Pokémon
+notes: First partner Pokémon from the main-series games, base forms (plus Pikachu and Eevee from Yellow / Let's Go)
+Bulbasaur | C
+Charmander | C
+Squirtle | C
+Pikachu | C
+Eevee | C
+Mudkip | U
+Cyndaquil | U
+Totodile | U
+Chikorita | U
+Torchic | U
+Piplup | U
+Treecko | R
+Froakie | R
+Rowlet | R
+Litten | R
+Turtwig | R
+Chimchar | R
+Oshawott | R
+Popplio | E
+Tepig | E
+Snivy | E
+Fennekin | E
+Scorbunny | E
+Grookey | E
+Sobble | L
+Chespin | L
+Sprigatito | L
+Fuecoco | M
+Quaxly | M
+
+## game-0022 | easy | Name a horror video game
+Resident Evil | C
+Silent Hill | C
+Five Nights at Freddy's | FNAF | C
+Outlast | C
+Dead Space | C
+Until Dawn | U
+Amnesia: The Dark Descent | Amnesia | U
+Alien: Isolation | U
+Phasmophobia | U
+Dead by Daylight | U
+Little Nightmares | U
+Poppy Playtime | U
+The Evil Within | R
+Slender: The Eight Pages | Slender; Slenderman | R
+Bendy and the Ink Machine | Bendy | R
+Layers of Fear | R
+Alan Wake | R
+Lethal Company | R
+Granny | R
+Fatal Frame | Project Zero | E
+SOMA | E
+P.T. | E
+Doki Doki Literature Club | DDLC | E
+F.E.A.R. | E
+Dino Crisis | L
+Clock Tower | L
+Condemned | Condemned: Criminal Origins | L
+Siren | Forbidden Siren | M
+
+## game-0023 | easy | Name a video game series published by Nintendo
+The Legend of Zelda | Zelda | C
+Super Mario | Mario | C
+Pokémon | C
+Mario Kart | C
+Super Smash Bros. | Smash Bros; Smash | C
+Animal Crossing | C
+Donkey Kong | U
+Kirby | U
+Metroid | U
+Splatoon | U
+Mario Party | U
+Pikmin | U
+Fire Emblem | R
+Star Fox | R
+Luigi's Mansion | R
+Wii Sports | R
+Paper Mario | R
+Xenoblade Chronicles | Xenoblade | E
+F-Zero | E
+WarioWare | E
+Kid Icarus | E
+EarthBound | Mother | E
+Punch-Out!! | E
+Advance Wars | L
+Golden Sun | L
+Ice Climber | Ice Climbers | L
+Excitebike | M
+
+## game-0024 | easy | Name a block in Minecraft
+Dirt | C
+Grass Block | Grass | C
+Stone | C
+Cobblestone | C
+Wood | Log; Oak Log | C
+TNT | C
+Sand | C
+Diamond Ore | U
+Obsidian | U
+Planks | Wooden Planks; Oak Planks; Wood Planks | U
+Crafting Table | Workbench | U
+Glass | U
+Bedrock | U
+Furnace | U
+Chest | U
+Gravel | R
+Iron Ore | R
+Coal Ore | R
+Netherrack | R
+Wool | R
+Bookshelf | R
+Glowstone | E
+Soul Sand | E
+End Stone | E
+Deepslate | E
+Redstone Ore | E
+Note Block | L
+Sea Lantern | L
+Observer | L
+Sculk Sensor | M
+
+## game-0025 | medium | Name an item in Mario Kart
+Banana | Banana Peel | C
+Green Shell | C
+Red Shell | C
+Blue Shell | Spiny Shell; Spiny | C
+Mushroom | C
+Star | Super Star | C
+Lightning | Lightning Bolt | U
+Bob-omb | Bomb | U
+Golden Mushroom | U
+Bullet Bill | U
+Blooper | Squid; Ink | U
+Fake Item Box | R
+Boo | R
+Super Horn | Horn | R
+Fire Flower | R
+Coin | R
+Thunder Cloud | R
+Boomerang Flower | E
+Piranha Plant | E
+Super Leaf | E
+Mega Mushroom | E
+POW Block | E
+Feather | L
+Lucky 7 | L
+Crazy Eight | L
+Bowser's Shell | Bowser Shell | M
+Chain Chomp | M
+
+## game-0026 | medium | Name an Overwatch hero
+Tracer | C
+Mercy | C
+Reinhardt | C
+Genji | C
+D.Va | C
+Widowmaker | C
+Soldier: 76 | Soldier | U
+Reaper | U
+Hanzo | U
+Mei | U
+Winston | U
+Junkrat | U
+Pharah | U
+Lúcio | R
+Bastion | R
+Roadhog | R
+Cassidy | McCree | R
+Ana | R
+Moira | R
+Zarya | R
+Torbjörn | E
+Symmetra | E
+Sombra | E
+Zenyatta | E
+Kiriko | E
+Brigitte | E
+Wrecking Ball | Hammond | L
+Lifeweaver | L
+Ramattra | L
+Mauga | M
+
+## game-0027 | medium | Name an original Fortnite outfit (skin)
+notes: Epic's own Fortnite characters, not collaboration skins
+Jonesy | C
+Peely | C
+Raven | C
+Midas | C
+Fishstick | C
+Skull Trooper | U
+Renegade Raider | U
+Drift | U
+Meowscles | U
+Black Knight | U
+Cuddle Team Leader | U
+Aura | R
+Crystal | R
+Ghoul Trooper | R
+Brite Bomber | R
+The Foundation | R
+Dark Voyager | R
+Lynx | E
+Tomatohead | E
+Jules | E
+Raptor | E
+Omega | E
+Leviathan | L
+Carbide | L
+Toona Fish | L
+Calamity | M
+
+## game-0028 | medium | Name a Legendary or Mythical Pokémon
+Mewtwo | C
+Mew | C
+Lugia | C
+Rayquaza | C
+Articuno | C
+Zapdos | C
+Moltres | C
+Ho-Oh | U
+Groudon | U
+Kyogre | U
+Celebi | U
+Arceus | U
+Jirachi | U
+Dialga | R
+Palkia | R
+Giratina | R
+Entei | R
+Suicune | R
+Raikou | R
+Deoxys | R
+Darkrai | R
+Latios | E
+Latias | E
+Zekrom | E
+Reshiram | E
+Zacian | E
+Solgaleo | E
+Zeraora | L
+Cresselia | L
+Marshadow | L
+Terapagos | M
+Volcanion | M
+
+## game-0029 | easy | Name a character from Animal Crossing
+Tom Nook | Nook | C
+Isabelle | C
+K.K. Slider | K.K.; Totakeke | C
+Blathers | C
+Timmy | C
+Tommy | C
+Celeste | U
+Mabel | U
+Sable | U
+Redd | Crazy Redd; Jolly Redd | U
+Kapp'n | U
+Mr. Resetti | Resetti | U
+Daisy Mae | U
+Gulliver | R
+Brewster | R
+Pelly | R
+Phyllis | R
+Label | R
+Rover | R
+Raymond | R
+Flick | E
+C.J. | E
+Leif | E
+Harvey | E
+Pete | E
+Wisp | L
+Saharah | L
+Katrina | L
+Digby | M
+
+## game-0030 | hard | Name a video game made by Valve
+Half-Life | C
+Half-Life 2 | C
+Portal | C
+Portal 2 | C
+Counter-Strike | CS | C
+Team Fortress 2 | TF2 | C
+Counter-Strike: Global Offensive | CS:GO | U
+Counter-Strike 2 | CS2 | U
+Dota 2 | Dota | U
+Left 4 Dead | L4D | U
+Left 4 Dead 2 | L4D2 | U
+Half-Life: Alyx | Alyx | U
+Counter-Strike: Source | CS Source | R
+Half-Life 2: Episode One | Episode One | R
+Half-Life 2: Episode Two | Episode Two | R
+Day of Defeat | R
+Team Fortress Classic | TFC | R
+Artifact | E
+Counter-Strike: Condition Zero | Condition Zero | E
+The Lab | E
+Aperture Desk Job | E
+Ricochet | L
+Deathmatch Classic | L
+Day of Defeat: Source | L
+Half-Life: Source | M
+
+## game-0031 | easy | Name a game released on the Nintendo Switch
+Animal Crossing: New Horizons | Animal Crossing; New Horizons | C
+The Legend of Zelda: Breath of the Wild | Breath of the Wild; BOTW | C
+Mario Kart 8 Deluxe | Mario Kart 8; Mario Kart | C
+Super Smash Bros. Ultimate | Smash Ultimate; Smash Bros | C
+Super Mario Odyssey | Mario Odyssey | C
+The Legend of Zelda: Tears of the Kingdom | Tears of the Kingdom; TOTK | C
+Pokémon Scarlet and Violet | Pokémon Scarlet; Pokémon Violet | U
+Pokémon Sword and Shield | Pokémon Sword; Pokémon Shield | U
+Splatoon 3 | U
+Super Mario Bros. Wonder | Mario Wonder | U
+Luigi's Mansion 3 | U
+Super Mario Party | U
+Splatoon 2 | U
+Kirby and the Forgotten Land | R
+Pokémon Legends: Arceus | Legends Arceus | R
+Metroid Dread | R
+Ring Fit Adventure | R
+Pikmin 4 | R
+Fire Emblem: Three Houses | Three Houses | R
+Xenoblade Chronicles 2 | E
+Astral Chain | E
+Octopath Traveler | E
+Nintendo Switch Sports | Switch Sports | E
+1-2-Switch | E
+ARMS | L
+Bayonetta 3 | L
+Clubhouse Games: 51 Worldwide Classics | Clubhouse Games | L
+Labo | Nintendo Labo | M
+
+## game-0032 | hard | Name a video game series made or published by Sega
+Sonic the Hedgehog | Sonic | C
+Yakuza | Like a Dragon | C
+Super Monkey Ball | Monkey Ball | C
+Crazy Taxi | C
+Streets of Rage | C
+Total War | U
+Football Manager | U
+Persona | U
+Virtua Fighter | U
+Golden Axe | U
+Jet Set Radio | U
+Shenmue | R
+Altered Beast | R
+The House of the Dead | R
+Phantasy Star | R
+Out Run | R
+Ecco the Dolphin | Ecco | E
+Shinobi | E
+NiGHTS into Dreams | NiGHTS | E
+Daytona USA | E
+Puyo Puyo | E
+Valkyria Chronicles | L
+Space Channel 5 | L
+Alex Kidd | L
+Samba de Amigo | M
+ChuChu Rocket! | M
+
+## game-0033 | medium | Name a Tekken character
+Heihachi Mishima | Heihachi | C
+Kazuya Mishima | Kazuya | C
+Jin Kazama | Jin | C
+Paul Phoenix | Paul | C
+King | C
+Nina Williams | Nina | C
+Yoshimitsu | C
+Marshall Law | Law | U
+Hwoarang | U
+Eddy Gordo | Eddy | U
+Ling Xiaoyu | Xiaoyu | U
+Bryan Fury | Bryan | U
+Kuma | U
+Lei Wulong | Lei | R
+Anna Williams | Anna | R
+Panda | R
+Armor King | R
+Lili | R
+Asuka Kazama | Asuka | R
+Devil Jin | E
+Steve Fox | Steve | E
+Christie Monteiro | Christie | E
+Jack | Jack-8 | E
+Feng Wei | Feng | E
+Leroy Smith | Leroy | L
+Dragunov | Sergei Dragunov | L
+Alisa Bosconovitch | Alisa | L
+Azucena | M
+
+## game-0034 | medium | Name an animatronic from Five Nights at Freddy's
+Freddy Fazbear | Freddy | C
+Bonnie | C
+Chica | C
+Foxy | C
+Golden Freddy | C
+Springtrap | U
+Balloon Boy | BB | U
+The Puppet | Marionette | U
+Mangle | U
+Toy Freddy | U
+Toy Bonnie | U
+Toy Chica | R
+Circus Baby | Baby | R
+Glamrock Freddy | R
+Funtime Freddy | R
+Funtime Foxy | R
+Nightmare Fredbear | Fredbear | R
+Ennard | E
+Ballora | E
+Roxanne Wolf | Roxy | E
+Montgomery Gator | Monty | E
+Glamrock Chica | E
+Plushtrap | L
+Lefty | L
+Molten Freddy | L
+Scrap Baby | M
+
+## game-0035 | easy | Name a video game with "Mario" in its title
+Super Mario Bros. | Super Mario Brothers | C
+Mario Kart | Mario Kart 8; Mario Kart Wii; Mario Kart 64 | C
+Super Mario 64 | Mario 64 | C
+Mario Party | C
+Super Mario Odyssey | Mario Odyssey | C
+Super Mario World | C
+Super Mario Galaxy | Mario Galaxy | C
+Super Mario Bros. 3 | Mario 3 | U
+Paper Mario | U
+Super Mario Sunshine | Mario Sunshine | U
+New Super Mario Bros. | NSMB | U
+Mario Tennis | U
+Super Mario Maker | Mario Maker | U
+Mario Golf | U
+Dr. Mario | Doctor Mario | R
+Mario & Luigi: Superstar Saga | Mario & Luigi | R
+Super Mario Bros. Wonder | Mario Wonder | R
+Super Mario 3D World | 3D World | R
+Super Mario RPG | R
+Mario Strikers | Super Mario Strikers | R
+Super Mario Kart | R
+Mario + Rabbids Kingdom Battle | Mario + Rabbids | E
+Super Mario Land | E
+Super Mario 3D Land | 3D Land | E
+Super Mario Run | E
+Mario Bros. | L
+Mario Paint | L
+Mario's Picross | M
+
+## game-0036 | medium | Name a Resident Evil character
+Leon S. Kennedy | Leon; Leon Kennedy | C
+Jill Valentine | Jill | C
+Chris Redfield | Chris | C
+Albert Wesker | Wesker | C
+Ada Wong | Ada | C
+Claire Redfield | Claire | C
+Nemesis | U
+Mr. X | Tyrant | U
+Lady Dimitrescu | Alcina Dimitrescu | U
+Ethan Winters | Ethan | U
+Rebecca Chambers | Rebecca | U
+Barry Burton | Barry | U
+Ashley Graham | Ashley | R
+Carlos Oliveira | Carlos | R
+Sherry Birkin | Sherry | R
+William Birkin | Birkin | R
+Jack Baker | R
+Sheva Alomar | Sheva | R
+Mia Winters | Mia | E
+Hunk | E
+Karl Heisenberg | Heisenberg | E
+Mother Miranda | Miranda | E
+Piers Nivans | Piers | E
+Luis Sera | Luis | L
+Billy Coen | Billy | L
+Jack Krauser | Krauser | L
+Ramon Salazar | Salazar | M
+
+## game-0037 | medium | Name a video game series published by EA
+FIFA | EA Sports FC; EA FC | C
+The Sims | C
+Madden NFL | Madden | C
+Battlefield | C
+Need for Speed | C
+Apex Legends | Apex | C
+Mass Effect | U
+Plants vs. Zombies | U
+SimCity | U
+Dead Space | U
+Dragon Age | U
+Star Wars Battlefront | Battlefront | U
+NHL | EA Sports NHL | R
+Medal of Honor | R
+Titanfall | R
+Star Wars Jedi | Jedi: Fallen Order; Jedi: Survivor | R
+Burnout | R
+Spore | R
+Command & Conquer | E
+Mirror's Edge | E
+It Takes Two | E
+SSX | E
+Skate | E
+Crysis | L
+Fight Night | L
+Unravel | L
+Anthem | M
+
+## game-0038 | easy | Name an item from the Pokémon games
+Poké Ball | C
+Potion | C
+Master Ball | C
+Great Ball | C
+Ultra Ball | C
+Rare Candy | C
+Super Potion | U
+Revive | U
+Pokédex | U
+Hyper Potion | U
+Max Potion | U
+Fire Stone | U
+Full Restore | R
+Antidote | R
+Repel | R
+Escape Rope | R
+Moon Stone | R
+Thunder Stone | R
+Water Stone | R
+Max Revive | E
+Leftovers | E
+Exp. Share | E
+Lucky Egg | E
+Everstone | E
+Oran Berry | E
+PP Up | L
+Choice Scarf | L
+Focus Sash | L
+Silph Scope | M
+
+## game-0039 | easy | Name a Super Smash Bros. fighter
+Mario | C
+Link | C
+Pikachu | C
+Kirby | C
+Donkey Kong | DK | C
+Fox | Fox McCloud | C
+Sonic | C
+Samus | Samus Aran | C
+Yoshi | U
+Bowser | U
+Luigi | U
+Captain Falcon | U
+Jigglypuff | U
+Ness | U
+Princess Peach | Peach | U
+Ganondorf | Ganon | U
+Pit | R
+Marth | R
+Meta Knight | R
+King Dedede | Dedede | R
+Snake | Solid Snake | R
+Cloud | Cloud Strife | R
+Steve | R
+Sheik | E
+Ike | E
+Lucario | E
+Mega Man | E
+Pac-Man | E
+Sephiroth | E
+Olimar | L
+Wii Fit Trainer | L
+Min Min | L
+Mr. Game & Watch | Game & Watch | M
+R.O.B. | M
+
+## game-0040 | medium | Name a game series published by Sony PlayStation
+God of War | C
+Uncharted | C
+The Last of Us | C
+Marvel's Spider-Man | Spider-Man | C
+Gran Turismo | C
+Horizon | Horizon Zero Dawn; Horizon Forbidden West | U
+Ghost of Tsushima | U
+Ratchet & Clank | U
+Crash Bandicoot | Crash | U
+Spyro the Dragon | Spyro | U
+LittleBigPlanet | U
+Jak and Daxter | R
+Sly Cooper | R
+Infamous | R
+Killzone | R
+Days Gone | R
+Bloodborne | R
+Astro Bot | E
+Twisted Metal | E
+Demon's Souls | E
+Resistance | E
+Returnal | E
+Ape Escape | L
+MediEvil | L
+The Last Guardian | L
+Concord | M

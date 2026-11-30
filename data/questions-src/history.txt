@@ -1,0 +1,1087 @@
+## hist-0001 | easy | Name a US president
+notes: Presidents through 2025
+George Washington | Washington | C
+Abraham Lincoln | Lincoln | C
+Barack Obama | Obama | C
+Donald Trump | Trump | C
+John F. Kennedy | JFK; Kennedy; John Kennedy | C
+Joe Biden | Biden | C
+Thomas Jefferson | Jefferson | C
+Ronald Reagan | Reagan | U
+Bill Clinton | Clinton | U
+Franklin D. Roosevelt | FDR; Franklin Roosevelt | U
+Theodore Roosevelt | Teddy Roosevelt | U
+George W. Bush | George Bush Jr; Dubya | U
+Richard Nixon | Nixon | U
+Jimmy Carter | Carter | R
+George H. W. Bush | George Bush Sr | R
+Dwight D. Eisenhower | Eisenhower; Ike | R
+Harry S. Truman | Truman | R
+John Adams | R
+Andrew Jackson | Jackson | R
+Ulysses S. Grant | Grant | E
+Gerald Ford | Ford | E
+Lyndon B. Johnson | LBJ; Lyndon Johnson | E
+James Madison | Madison | E
+Woodrow Wilson | Wilson | E
+James Monroe | Monroe | E
+John Quincy Adams | L
+William Howard Taft | Taft | L
+James K. Polk | Polk | L
+Millard Fillmore | Fillmore | M
+Chester A. Arthur | Chester Arthur | M
+
+## hist-0002 | easy | Name an ancient civilization
+Ancient Egypt | Egyptians; Egypt | C
+Ancient Rome | Romans; Rome; Roman Empire | C
+Ancient Greece | Greeks; Greece | C
+Maya | Mayans; Maya civilization | C
+Aztecs | Aztec; Aztec Empire | C
+Inca | Incas; Inca Empire | C
+Mesopotamia | Mesopotamians | U
+Persia | Persians; Persian Empire | U
+Ancient China | Chinese | U
+Babylon | Babylonians | U
+Vikings | Norse | U
+Sumer | Sumerians | R
+Phoenicia | Phoenicians | R
+Carthage | Carthaginians | R
+Indus Valley Civilization | Harappan; Indus Valley | R
+Celts | Celtic | R
+Assyria | Assyrians | E
+Olmecs | Olmec | E
+Etruscans | Etruscan | E
+Minoans | Minoan | E
+Hittites | Hittite | E
+Mycenaeans | Mycenaean | L
+Kingdom of Kush | Kush; Nubians | L
+Akkadian Empire | Akkadians; Akkad | L
+Norte Chico | Caral | M
+Elam | Elamites | M
+
+## hist-0003 | easy | Name a country that fought in World War II
+Germany | Nazi Germany | C
+United States | USA; US; America | C
+United Kingdom | UK; Britain; Great Britain; England | C
+Japan | C
+Soviet Union | USSR; Russia | C
+France | C
+Italy | C
+Poland | U
+China | U
+Canada | U
+Australia | U
+Netherlands | Holland | U
+Hungary | R
+Romania | R
+Finland | R
+New Zealand | R
+Greece | R
+Belgium | R
+Norway | E
+Yugoslavia | E
+Bulgaria | E
+South Africa | E
+India | E
+Brazil | L
+Thailand | L
+Mexico | L
+Mongolia | M
+Ethiopia | M
+
+## hist-0004 | easy | Name a famous inventor
+Thomas Edison | Edison | C
+Alexander Graham Bell | Graham Bell | C
+Nikola Tesla | Tesla | C
+Wright brothers | Orville Wright; Wilbur Wright; Wright | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+Henry Ford | C
+Leonardo da Vinci | da Vinci; Leonardo | U
+Johannes Gutenberg | Gutenberg | U
+James Watt | Watt | U
+Steve Jobs | Jobs | U
+Guglielmo Marconi | Marconi | U
+Eli Whitney | Whitney | R
+Alfred Nobel | Nobel | R
+Samuel Morse | Morse | R
+Louis Braille | Braille | R
+Archimedes | R
+Tim Berners-Lee | Berners-Lee | E
+John Logie Baird | Logie Baird | E
+Karl Benz | Benz | E
+George Westinghouse | Westinghouse | E
+Rudolf Diesel | Diesel | E
+Hedy Lamarr | Lamarr | L
+Elisha Otis | Otis | L
+Charles Babbage | Babbage | L
+Garrett Morgan | M
+Philo Farnsworth | Farnsworth | M
+
+## hist-0005 | easy | Name a famous explorer
+Christopher Columbus | Columbus | C
+Marco Polo | C
+Ferdinand Magellan | Magellan | C
+Lewis and Clark | Meriwether Lewis; William Clark | C
+Vasco da Gama | da Gama | C
+Neil Armstrong | Armstrong | C
+James Cook | Captain Cook | U
+Amerigo Vespucci | Vespucci | U
+Leif Erikson | Leif Ericson | U
+Hernán Cortés | Cortes | U
+Roald Amundsen | Amundsen | U
+Ernest Shackleton | Shackleton | R
+Francis Drake | Sir Francis Drake; Drake | R
+Edmund Hillary | Hillary | R
+Ponce de León | Juan Ponce de León | R
+Walter Raleigh | Sir Walter Raleigh; Raleigh | R
+Robert Falcon Scott | Captain Scott | E
+Francisco Pizarro | Pizarro | E
+Henry Hudson | Hudson | E
+David Livingstone | Livingstone | E
+Ibn Battuta | E
+Jacques Cartier | Cartier | L
+Zheng He | L
+Bartolomeu Dias | Dias | L
+Abel Tasman | Tasman | M
+Matthew Henson | Henson | M
+
+## hist-0006 | easy | Name an empire from history
+Roman Empire | Rome; Romans | C
+British Empire | C
+Ottoman Empire | Ottomans | C
+Mongol Empire | Mongols | C
+Persian Empire | Persia; Achaemenid Empire | C
+Aztec Empire | Aztecs | U
+Inca Empire | Incas | U
+Byzantine Empire | Byzantium; Eastern Roman Empire | U
+Holy Roman Empire | U
+Russian Empire | Tsarist Russia | U
+Egyptian Empire | Ancient Egypt | U
+Spanish Empire | R
+Han Dynasty | Han Empire | R
+Mughal Empire | Mughals | R
+Japanese Empire | Empire of Japan | R
+French Empire | Napoleonic Empire | R
+Austro-Hungarian Empire | Austria-Hungary | E
+Babylonian Empire | Babylon | E
+Carolingian Empire | E
+Macedonian Empire | Empire of Alexander the Great | E
+Mali Empire | L
+Assyrian Empire | Assyria | L
+Khmer Empire | L
+Songhai Empire | M
+Maurya Empire | Mauryan Empire | M
+
+## hist-0007 | easy | Name a famous queen from history
+Queen Elizabeth II | Elizabeth II | C
+Cleopatra | Cleopatra VII | C
+Queen Victoria | Victoria | C
+Elizabeth I | Queen Elizabeth I | C
+Marie Antoinette | C
+Mary, Queen of Scots | Mary Stuart | U
+Anne Boleyn | U
+Catherine the Great | Catherine II | U
+Nefertiti | U
+Isabella I of Castile | Queen Isabella; Isabella | U
+Queen Mary I | Bloody Mary; Mary Tudor | R
+Boudica | Boudicca | R
+Catherine of Aragon | R
+Hatshepsut | R
+Eleanor of Aquitaine | E
+Queen Anne | Anne | E
+Catherine de' Medici | E
+Maria Theresa | E
+Liliuokalani | Queen Liliʻuokalani | E
+Christina of Sweden | Queen Christina | L
+Empress Wu | Wu Zetian | L
+Zenobia | M
+Njinga | Queen Nzinga; Nzinga | M
+
+## hist-0008 | easy | Name a famous king from history
+Henry VIII | King Henry VIII | C
+King Arthur | Arthur | C
+Louis XIV | Sun King | C
+Tutankhamun | King Tut | C
+Charlemagne | Charles the Great | C
+Alexander the Great | Alexander III of Macedon | C
+Richard the Lionheart | Richard I | U
+King David | U
+King Solomon | Solomon | U
+William the Conqueror | William I | U
+Charles III | King Charles III | U
+Louis XVI | U
+Ramesses II | Ramses II; Ramesses the Great | R
+Alfred the Great | R
+King John | R
+Henry V | R
+Frederick the Great | R
+Peter the Great | Peter I | R
+Robert the Bruce | Robert I of Scotland | E
+George III | King George III | E
+Philip II of Spain | Philip II | E
+Canute | Cnut; Cnut the Great | E
+Kamehameha I | Kamehameha the Great; Kamehameha | L
+Hammurabi | L
+Leopold II of Belgium | Leopold II | L
+Mansa Musa | Musa I of Mali | M
+
+## hist-0009 | medium | Name a Roman emperor
+Augustus | Octavian; Caesar Augustus | C
+Nero | C
+Caligula | C
+Marcus Aurelius | C
+Constantine the Great | Constantine | C
+Hadrian | U
+Commodus | U
+Tiberius | U
+Claudius | U
+Trajan | R
+Vespasian | R
+Diocletian | R
+Titus | R
+Domitian | R
+Septimius Severus | E
+Caracalla | E
+Galba | E
+Justinian I | Justinian | E
+Antoninus Pius | L
+Elagabalus | Heliogabalus | L
+Aurelian | L
+Pertinax | M
+Romulus Augustulus | M
+
+## hist-0010 | medium | Name an Egyptian pharaoh
+Tutankhamun | King Tut; Tutankhamen | C
+Cleopatra | Cleopatra VII | C
+Ramesses II | Ramses II; Ramses; Ramesses; Ramesses the Great | C
+Khufu | Cheops | C
+Akhenaten | Amenhotep IV | C
+Hatshepsut | U
+Thutmose III | Tuthmosis III | U
+Khafre | Chephren | U
+Menkaure | Mycerinus | U
+Seti I | R
+Djoser | Zoser | R
+Narmer | Menes | R
+Amenhotep III | R
+Ptolemy I Soter | Ptolemy I | E
+Sneferu | Snefru | E
+Thutmose I | E
+Ramesses III | E
+Merneptah | L
+Psamtik I | Psammetichus I | L
+Pepi II | L
+Hor-Aha | M
+Nectanebo II | M
+
+## hist-0011 | easy | Name a famous battle
+Battle of Waterloo | Waterloo | C
+Battle of Gettysburg | Gettysburg | C
+D-Day | Normandy landings; Battle of Normandy; Operation Overlord | C
+Battle of Hastings | Hastings | C
+Pearl Harbor | Attack on Pearl Harbor | C
+Battle of Stalingrad | Stalingrad | C
+Battle of Thermopylae | Thermopylae | U
+Battle of the Bulge | U
+Battle of Britain | U
+Battle of Midway | Midway | U
+Battle of Agincourt | Agincourt | U
+Battle of Trafalgar | Trafalgar | R
+Battle of the Alamo | Alamo | R
+Battle of Iwo Jima | Iwo Jima | R
+Battle of Little Bighorn | Little Bighorn; Custer's Last Stand | R
+Battle of Verdun | Verdun | R
+Battle of the Somme | Somme | E
+Battle of Marathon | Marathon | E
+Battle of Bunker Hill | Bunker Hill | E
+Battle of Yorktown | Yorktown | E
+Battle of Antietam | Antietam | E
+Battle of Tours | Battle of Poitiers | L
+Battle of Austerlitz | Austerlitz | L
+Battle of Cannae | Cannae | L
+Battle of Bosworth Field | Bosworth | M
+Battle of Lepanto | Lepanto | M
+
+## hist-0012 | easy | Name a war from history
+World War II | WWII; Second World War; WW2 | C
+World War I | WWI; First World War; Great War; WW1 | C
+American Civil War | Civil War | C
+Vietnam War | C
+Korean War | C
+American Revolutionary War | Revolutionary War; American War of Independence | C
+Cold War | U
+Gulf War | U
+Hundred Years' War | U
+War of 1812 | U
+Napoleonic Wars | U
+Iraq War | U
+Crusades | R
+Trojan War | R
+Peloponnesian War | R
+Wars of the Roses | R
+Afghanistan War | War in Afghanistan | R
+Punic Wars | E
+Spanish Civil War | E
+Crimean War | E
+Boer War | E
+Mexican-American War | E
+Thirty Years' War | L
+Seven Years' War | L
+Falklands War | L
+Eighty Years' War | M
+Opium Wars | M
+
+## hist-0013 | medium | Name a US First Lady
+Michelle Obama | C
+Jacqueline Kennedy | Jackie Kennedy; Jackie O; Jackie Onassis | C
+Eleanor Roosevelt | C
+Hillary Clinton | C
+Melania Trump | C
+Martha Washington | U
+Laura Bush | U
+Nancy Reagan | U
+Jill Biden | U
+Barbara Bush | U
+Abigail Adams | R
+Mary Todd Lincoln | R
+Dolley Madison | R
+Rosalynn Carter | R
+Betty Ford | E
+Lady Bird Johnson | E
+Pat Nixon | E
+Mamie Eisenhower | E
+Edith Wilson | L
+Bess Truman | L
+Lou Hoover | L
+Grace Coolidge | M
+Frances Cleveland | M
+
+## hist-0014 | medium | Name a British prime minister
+notes: Prime ministers through 2025
+Winston Churchill | Churchill | C
+Margaret Thatcher | Thatcher | C
+Tony Blair | Blair | C
+Boris Johnson | Boris | C
+Theresa May | C
+David Cameron | Cameron | C
+Rishi Sunak | Sunak | U
+Keir Starmer | Starmer | U
+Gordon Brown | U
+Liz Truss | Truss | U
+John Major | U
+Neville Chamberlain | Chamberlain | R
+Clement Attlee | Attlee | R
+Harold Wilson | R
+Robert Walpole | Walpole | R
+Benjamin Disraeli | Disraeli | E
+William Gladstone | Gladstone | E
+William Pitt the Younger | Pitt the Younger | E
+Anthony Eden | Eden | E
+Harold Macmillan | Macmillan | E
+Edward Heath | Ted Heath | E
+James Callaghan | Callaghan | L
+David Lloyd George | Lloyd George | L
+Ramsay MacDonald | L
+Alec Douglas-Home | Douglas-Home | M
+Spencer Perceval | Perceval | M
+
+## hist-0015 | medium | Name an ancient Greek philosopher
+Socrates | C
+Plato | C
+Aristotle | C
+Pythagoras | C
+Diogenes | Diogenes of Sinope | C
+Epicurus | U
+Heraclitus | U
+Thales | Thales of Miletus | U
+Democritus | U
+Zeno | Zeno of Elea; Zeno of Citium | U
+Parmenides | R
+Epictetus | R
+Empedocles | R
+Protagoras | R
+Hypatia | R
+Anaximander | E
+Anaxagoras | E
+Xenophanes | E
+Plotinus | E
+Gorgias | L
+Pyrrho | L
+Theophrastus | L
+Anaximenes | M
+Leucippus | M
+
+## hist-0016 | medium | Name a famous military general or commander
+Napoleon Bonaparte | Napoleon | C
+Alexander the Great | C
+Julius Caesar | Caesar | C
+Hannibal | Hannibal Barca | C
+Genghis Khan | C
+George Patton | Patton | C
+Douglas MacArthur | MacArthur | U
+Dwight D. Eisenhower | Eisenhower | U
+Robert E. Lee | U
+Ulysses S. Grant | Grant | U
+Erwin Rommel | Rommel | U
+Bernard Montgomery | Monty; Montgomery | R
+Duke of Wellington | Wellington; Arthur Wellesley | R
+Sun Tzu | Sunzi | R
+Horatio Nelson | Lord Nelson; Admiral Nelson | R
+Joan of Arc | R
+George Washington | R
+Saladin | E
+Attila the Hun | Attila | E
+William Tecumseh Sherman | Sherman | E
+Georgy Zhukov | Zhukov | E
+Stonewall Jackson | E
+Scipio Africanus | Scipio | L
+Khalid ibn al-Walid | L
+Isoroku Yamamoto | Yamamoto | L
+Belisarius | M
+Subutai | M
+
+## hist-0017 | easy | Name a Founding Father of the United States
+George Washington | Washington | C
+Thomas Jefferson | Jefferson | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+John Adams | C
+Alexander Hamilton | Hamilton | C
+James Madison | Madison | U
+John Hancock | Hancock | U
+Samuel Adams | Sam Adams | U
+John Jay | Jay | U
+Patrick Henry | U
+Thomas Paine | Paine | R
+James Monroe | Monroe | R
+Gouverneur Morris | R
+George Mason | R
+Roger Sherman | E
+Benjamin Rush | E
+John Dickinson | E
+Robert Morris | E
+Richard Henry Lee | L
+Elbridge Gerry | L
+Charles Carroll | L
+Button Gwinnett | M
+Caesar Rodney | M
+
+## hist-0018 | easy | Name a Greek god or goddess
+Zeus | C
+Poseidon | C
+Hades | C
+Athena | Athene | C
+Apollo | C
+Aphrodite | C
+Ares | C
+Hermes | U
+Hera | U
+Artemis | U
+Dionysus | U
+Hephaestus | U
+Demeter | R
+Persephone | R
+Eros | R
+Nike | R
+Hestia | R
+Gaia | Gaea | E
+Cronus | Kronos | E
+Pan | E
+Helios | E
+Nemesis | E
+Hecate | Hekate | L
+Selene | L
+Morpheus | L
+Tyche | M
+Eos | M
+
+## hist-0019 | easy | Name a civil rights leader or activist
+Martin Luther King Jr. | Martin Luther King; MLK | C
+Rosa Parks | C
+Malcolm X | C
+Nelson Mandela | Mandela | C
+Mahatma Gandhi | Gandhi | C
+Harriet Tubman | Tubman | C
+Frederick Douglass | Douglass | U
+John Lewis | U
+Jesse Jackson | U
+Medgar Evers | U
+W. E. B. Du Bois | Du Bois | U
+Booker T. Washington | R
+Thurgood Marshall | R
+Cesar Chavez | Chavez | R
+Ruby Bridges | R
+Coretta Scott King | R
+Ralph Abernathy | E
+Fannie Lou Hamer | E
+Bayard Rustin | E
+Ida B. Wells | E
+Harvey Milk | E
+Claudette Colvin | L
+A. Philip Randolph | L
+Diane Nash | L
+Stokely Carmichael | Kwame Ture | M
+Dorothy Height | M
+
+## hist-0020 | easy | Name a national leader during World War II
+notes: Heads of state or government during the war
+Winston Churchill | Churchill | C
+Adolf Hitler | Hitler | C
+Franklin D. Roosevelt | FDR; Roosevelt | C
+Joseph Stalin | Stalin | C
+Benito Mussolini | Mussolini | C
+Harry S. Truman | Truman | U
+Charles de Gaulle | de Gaulle | U
+Hirohito | Emperor Hirohito | U
+Hideki Tojo | Tojo | U
+Neville Chamberlain | Chamberlain | U
+Chiang Kai-shek | R
+Philippe Pétain | Pétain | R
+Francisco Franco | Franco | R
+King George VI | George VI | R
+Josip Broz Tito | Tito | E
+Haile Selassie | E
+Mackenzie King | William Lyon Mackenzie King | E
+Vidkun Quisling | Quisling | E
+John Curtin | L
+Miklós Horthy | Horthy | L
+Ion Antonescu | Antonescu | L
+Getúlio Vargas | Vargas | M
+Risto Ryti | Ryti | M
+
+## hist-0021 | medium | Name a castle anywhere in the world
+Windsor Castle | Windsor | C
+Neuschwanstein Castle | Neuschwanstein | C
+Edinburgh Castle | C
+Tower of London | C
+Balmoral Castle | Balmoral | C
+Bran Castle | Dracula's Castle | U
+Himeji Castle | Himeji | U
+Warwick Castle | U
+Prague Castle | U
+Leeds Castle | U
+Blarney Castle | R
+Stirling Castle | R
+Dover Castle | R
+Alhambra | R
+Hohenzollern Castle | R
+Caernarfon Castle | E
+Conwy Castle | E
+Malbork Castle | E
+Château de Chambord | Chambord | E
+Eilean Donan | E
+Osaka Castle | E
+Castel Sant'Angelo | L
+Bamburgh Castle | L
+Kronborg | L
+Urquhart Castle | M
+Wawel Castle | M
+
+## hist-0022 | easy | Name an English or British monarch
+Elizabeth II | Queen Elizabeth II | C
+Henry VIII | King Henry VIII | C
+Queen Victoria | Victoria | C
+Charles III | King Charles III | C
+Elizabeth I | Queen Elizabeth I | C
+William the Conqueror | William I | C
+Richard III | U
+George III | U
+Edward VIII | U
+George VI | U
+Richard the Lionheart | Richard I | U
+King John | U
+Henry V | R
+Mary I | Bloody Mary; Mary Tudor | R
+James I | R
+Charles I | R
+Charles II | R
+Queen Anne | Anne | E
+Edward VI | E
+George V | E
+Edward VII | E
+Henry VII | E
+William IV | L
+Edward the Confessor | L
+Harold Godwinson | Harold II | L
+Lady Jane Grey | M
+Stephen | King Stephen | M
+
+## hist-0023 | easy | Name a real pirate from history
+Blackbeard | Edward Teach; Edward Thatch | C
+Captain Kidd | William Kidd | C
+Henry Morgan | Captain Morgan | C
+Anne Bonny | C
+Calico Jack | John Rackham; Jack Rackham | C
+Mary Read | U
+Francis Drake | Sir Francis Drake; Drake | U
+Bartholomew Roberts | Black Bart | U
+Jean Lafitte | Lafitte | U
+Black Sam Bellamy | Samuel Bellamy; Sam Bellamy | U
+Barbarossa | Hayreddin Barbarossa | R
+Ching Shih | Zheng Yi Sao | R
+Grace O'Malley | Gráinne Mhaol | R
+Stede Bonnet | R
+Henry Every | Henry Avery; Long Ben | E
+Charles Vane | E
+Edward Low | Ned Low | E
+Benjamin Hornigold | Hornigold | E
+François l'Olonnais | L'Olonnais | L
+William Dampier | Dampier | L
+Black Caesar | L
+Olivier Levasseur | La Buse | M
+Howell Davis | M
+
+## hist-0024 | easy | Name a famous ship from history
+Titanic | RMS Titanic | C
+Mayflower | C
+Santa María | C
+Lusitania | RMS Lusitania | C
+Bismarck | C
+USS Arizona | Arizona | U
+HMS Victory | Victory | U
+Niña | U
+Pinta | U
+HMS Beagle | Beagle | U
+Mary Rose | U
+Endeavour | HMS Endeavour | R
+USS Constitution | Old Ironsides | R
+Cutty Sark | R
+HMS Bounty | Bounty | R
+Yamato | R
+Endurance | E
+Golden Hind | E
+Queen Mary | RMS Queen Mary | E
+Vasa | E
+Edmund Fitzgerald | SS Edmund Fitzgerald | E
+USS Monitor | Monitor | L
+Andrea Doria | SS Andrea Doria | L
+Amistad | La Amistad | L
+Essex | Whaleship Essex | M
+Batavia | M
+
+## hist-0025 | medium | Name a world leader who was assassinated
+Abraham Lincoln | Lincoln | C
+John F. Kennedy | JFK; Kennedy; John Kennedy | C
+Julius Caesar | Caesar | C
+Mahatma Gandhi | Gandhi | C
+Archduke Franz Ferdinand | Franz Ferdinand | C
+Indira Gandhi | U
+James Garfield | Garfield | U
+William McKinley | McKinley | U
+Yitzhak Rabin | Rabin | U
+Benazir Bhutto | Bhutto | U
+Anwar Sadat | Sadat | R
+Shinzo Abe | Abe | R
+Rajiv Gandhi | R
+Olof Palme | Palme | R
+Caligula | R
+Patrice Lumumba | Lumumba | E
+Alexander II of Russia | Tsar Alexander II; Alexander II | E
+Philip II of Macedon | E
+Spencer Perceval | Perceval | E
+Park Chung-hee | E
+Henry IV of France | Henri IV | L
+Ngo Dinh Diem | Diem | L
+Liaquat Ali Khan | L
+Jovenel Moïse | M
+Domitian | M
+
+## hist-0026 | easy | Name a dictator from the 20th or 21st century
+Adolf Hitler | Hitler | C
+Joseph Stalin | Stalin | C
+Benito Mussolini | Mussolini | C
+Saddam Hussein | Saddam | C
+Kim Jong-un | C
+Mao Zedong | Mao; Chairman Mao; Mao Tse-tung | C
+Fidel Castro | Castro | U
+Pol Pot | U
+Idi Amin | U
+Muammar Gaddafi | Gaddafi; Qaddafi | U
+Francisco Franco | Franco | U
+Augusto Pinochet | Pinochet | R
+Kim Il-sung | R
+Kim Jong-il | R
+Robert Mugabe | Mugabe | R
+Nicolae Ceaușescu | Ceaușescu | R
+Bashar al-Assad | Assad | E
+Manuel Noriega | Noriega | E
+Ferdinand Marcos | Marcos | E
+Mobutu Sese Seko | Mobutu | E
+António de Oliveira Salazar | Salazar | E
+Fulgencio Batista | Batista | L
+Rafael Trujillo | Trujillo | L
+Enver Hoxha | Hoxha | L
+François Duvalier | Papa Doc | M
+Suharto | M
+
+## hist-0027 | hard | Name an ancient Greek city-state
+Athens | C
+Sparta | C
+Corinth | C
+Thebes | C
+Delphi | C
+Argos | U
+Syracuse | U
+Mycenae | U
+Miletus | U
+Megara | R
+Ephesus | R
+Rhodes | R
+Byzantium | R
+Plataea | E
+Aegina | E
+Samos | E
+Eretria | E
+Elis | E
+Chalcis | L
+Sicyon | L
+Halicarnassus | L
+Massalia | M
+Tegea | M
+
+## hist-0028 | easy | Name a famous revolution from history
+French Revolution | C
+American Revolution | C
+Russian Revolution | October Revolution; Bolshevik Revolution | C
+Industrial Revolution | C
+Cuban Revolution | C
+Chinese Communist Revolution | Chinese Revolution | U
+Haitian Revolution | U
+Mexican Revolution | U
+Iranian Revolution | Islamic Revolution | U
+Glorious Revolution | U
+Cultural Revolution | R
+Velvet Revolution | R
+Texas Revolution | R
+Scientific Revolution | R
+Agricultural Revolution | Neolithic Revolution | R
+Hungarian Revolution of 1956 | Hungarian Revolution | E
+Carnation Revolution | E
+Orange Revolution | E
+Egyptian Revolution of 2011 | Egyptian Revolution | E
+Xinhai Revolution | 1911 Revolution | L
+Russian Revolution of 1905 | 1905 Revolution | L
+Rose Revolution | L
+Revolutions of 1848 | Spring of Nations | M
+Sandinista Revolution | Nicaraguan Revolution | M
+
+## hist-0029 | easy | Name a Renaissance artist
+Leonardo da Vinci | Leonardo; da Vinci | C
+Michelangelo | Michelangelo Buonarroti | C
+Raphael | Raffaello Sanzio | C
+Donatello | C
+Sandro Botticelli | Botticelli | C
+Titian | Tiziano | U
+Albrecht Dürer | Dürer | U
+Jan van Eyck | van Eyck | U
+Hieronymus Bosch | Bosch | U
+Filippo Brunelleschi | Brunelleschi | R
+Giotto | Giotto di Bondone | R
+Pieter Bruegel the Elder | Bruegel; Brueghel | R
+Hans Holbein the Younger | Holbein | R
+Tintoretto | R
+Masaccio | E
+Fra Angelico | E
+Paolo Veronese | Veronese | E
+Andrea Mantegna | Mantegna | E
+Piero della Francesca | E
+Giorgione | L
+Lorenzo Ghiberti | Ghiberti | L
+Giovanni Bellini | Bellini | L
+Paolo Uccello | Uccello | M
+Sofonisba Anguissola | Anguissola | M
+
+## hist-0030 | medium | Name a country that was once part of the British Empire
+notes: Former colonies, protectorates, dominions or mandates
+India | C
+United States | USA; US; America | C
+Canada | C
+Australia | C
+New Zealand | C
+South Africa | C
+Ireland | U
+Kenya | U
+Nigeria | U
+Jamaica | U
+Egypt | U
+Pakistan | U
+Singapore | R
+Malaysia | R
+Ghana | R
+Sri Lanka | Ceylon | R
+Bangladesh | R
+Zimbabwe | Rhodesia | R
+Cyprus | E
+Malta | E
+Uganda | E
+Myanmar | Burma | E
+Iraq | E
+Belize | L
+Guyana | L
+Botswana | L
+Gambia | M
+Fiji | M
+
+## hist-0031 | medium | Name a figure from the American Civil War
+Abraham Lincoln | Lincoln | C
+Ulysses S. Grant | Grant | C
+Robert E. Lee | Lee | C
+Stonewall Jackson | Thomas Jackson | C
+Jefferson Davis | C
+William Tecumseh Sherman | Sherman | U
+Frederick Douglass | Douglass | U
+Harriet Tubman | Tubman | U
+John Wilkes Booth | Booth | U
+Clara Barton | U
+George McClellan | McClellan | R
+George Meade | Meade | R
+James Longstreet | Longstreet | R
+J. E. B. Stuart | Stuart | R
+George Pickett | Pickett | R
+Philip Sheridan | Sheridan | E
+David Farragut | Farragut | E
+Ambrose Burnside | Burnside | E
+Joseph Hooker | Fighting Joe Hooker | E
+Nathan Bedford Forrest | Bedford Forrest | E
+Joshua Chamberlain | L
+P. G. T. Beauregard | Beauregard | L
+Robert Gould Shaw | L
+John S. Mosby | Mosby | M
+Mary Chesnut | M
+
+## hist-0032 | medium | Name a pope
+notes: Popes through 2025
+Pope Francis | Francis | C
+John Paul II | Pope John Paul II | C
+Benedict XVI | Pope Benedict XVI | C
+Saint Peter | Peter; St Peter | C
+Leo XIV | Pope Leo XIV | C
+John XXIII | Pope John XXIII | U
+Paul VI | Pope Paul VI | U
+John Paul I | Pope John Paul I | U
+Pius XII | Pope Pius XII | U
+Gregory the Great | Gregory I | R
+Urban II | R
+Alexander VI | Rodrigo Borgia | R
+Innocent III | R
+Julius II | R
+Leo X | E
+Pius IX | E
+Leo XIII | E
+Leo the Great | Leo I | E
+Clement VII | E
+Sixtus IV | L
+Boniface VIII | L
+Gregory VII | L
+Celestine V | M
+Formosus | M
+
+## hist-0033 | easy | Name a famous historical document
+Declaration of Independence | C
+Magna Carta | C
+US Constitution | Constitution; United States Constitution | C
+Bill of Rights | C
+Emancipation Proclamation | C
+Gettysburg Address | U
+Communist Manifesto | The Communist Manifesto | U
+Treaty of Versailles | U
+Dead Sea Scrolls | U
+Universal Declaration of Human Rights | UDHR | U
+Code of Hammurabi | R
+Domesday Book | R
+Ninety-five Theses | 95 Theses | R
+Federalist Papers | R
+Mayflower Compact | R
+Articles of Confederation | E
+Declaration of the Rights of Man and of the Citizen | Rights of Man | E
+Monroe Doctrine | E
+Zimmermann Telegram | E
+Book of Kells | E
+Balfour Declaration | L
+Edict of Nantes | L
+Peace of Westphalia | Treaty of Westphalia | L
+Twelve Tables | M
+Edict of Milan | M
+
+## hist-0034 | medium | Name a famous Native American from history
+Sitting Bull | C
+Crazy Horse | C
+Geronimo | C
+Pocahontas | C
+Sacagawea | C
+Tecumseh | U
+Squanto | Tisquantum | U
+Chief Joseph | U
+Red Cloud | U
+Cochise | U
+Sequoyah | R
+Jim Thorpe | R
+Pontiac | R
+Black Hawk | R
+Massasoit | R
+Osceola | E
+Quanah Parker | E
+Black Elk | E
+Wilma Mankiller | E
+Standing Bear | L
+Manuelito | L
+Metacom | King Philip | L
+Hiawatha | M
+Ohiyesa | Charles Eastman | M
+
+## hist-0035 | medium | Name a pioneer of early aviation
+Wright brothers | Orville Wright; Wilbur Wright; Wright | C
+Amelia Earhart | Earhart | C
+Charles Lindbergh | Lindbergh | C
+Red Baron | Manfred von Richthofen; Richthofen | C
+Howard Hughes | C
+Chuck Yeager | Yeager | U
+Louis Blériot | Blériot | U
+Bessie Coleman | U
+Montgolfier brothers | Montgolfier | U
+Igor Sikorsky | Sikorsky | R
+Alberto Santos-Dumont | Santos-Dumont | R
+Glenn Curtiss | Curtiss | R
+Amy Johnson | R
+Otto Lilienthal | Lilienthal | E
+Jimmy Doolittle | Doolittle | E
+Eddie Rickenbacker | Rickenbacker | E
+Wiley Post | E
+Antoine de Saint-Exupéry | Saint-Exupéry | L
+Beryl Markham | L
+Harriet Quimby | L
+George Cayley | Sir George Cayley | M
+Samuel Langley | Langley | M
+
+## hist-0036 | hard | Name a suffragist or women's rights pioneer
+Susan B. Anthony | Susan Anthony | C
+Emmeline Pankhurst | Pankhurst | C
+Elizabeth Cady Stanton | Cady Stanton | C
+Sojourner Truth | C
+Gloria Steinem | Steinem | C
+Ruth Bader Ginsburg | RBG | U
+Mary Wollstonecraft | Wollstonecraft | U
+Emily Davison | Emily Wilding Davison | U
+Lucretia Mott | U
+Alice Paul | U
+Betty Friedan | R
+Simone de Beauvoir | R
+Millicent Fawcett | R
+Ida B. Wells | R
+Christabel Pankhurst | R
+Carrie Chapman Catt | E
+Lucy Stone | E
+Sylvia Pankhurst | E
+Kate Sheppard | E
+Olympe de Gouges | L
+Victoria Woodhull | L
+Amelia Bloomer | L
+Annie Kenney | M
+Matilda Joslyn Gage | M
+
+## hist-0037 | hard | Name a historical ruler known as "the Great"
+Alexander the Great | Alexander | C
+Peter the Great | C
+Catherine the Great | C
+Alfred the Great | C
+Frederick the Great | C
+Charlemagne | Charles the Great | U
+Cyrus the Great | U
+Constantine the Great | U
+Herod the Great | U
+Ramesses the Great | Ramesses II; Ramses II | R
+Akbar the Great | Akbar | R
+Darius the Great | Darius I | R
+Ashoka the Great | Ashoka | R
+Kamehameha the Great | Kamehameha I | E
+Casimir the Great | Casimir III | E
+Cnut the Great | Canute the Great | E
+Otto the Great | Otto I | E
+Ivan the Great | Ivan III | L
+Antiochus the Great | Antiochus III | L
+Theodoric the Great | L
+Shapur the Great | Shapur II | M
+Llywelyn the Great | M
+
+## hist-0038 | medium | Name a US Supreme Court justice
+notes: Justices through 2025
+Ruth Bader Ginsburg | RBG; Ginsburg | C
+Clarence Thomas | C
+Sonia Sotomayor | Sotomayor | C
+Brett Kavanaugh | Kavanaugh | C
+Amy Coney Barrett | Barrett | C
+John Roberts | Roberts | C
+Thurgood Marshall | U
+Antonin Scalia | Scalia | U
+Sandra Day O'Connor | O'Connor | U
+Ketanji Brown Jackson | U
+Neil Gorsuch | Gorsuch | U
+Samuel Alito | Alito | U
+Elena Kagan | Kagan | U
+Stephen Breyer | Breyer | R
+Anthony Kennedy | R
+John Marshall | R
+Earl Warren | R
+William Rehnquist | Rehnquist | E
+Oliver Wendell Holmes Jr. | Oliver Wendell Holmes | E
+David Souter | Souter | E
+John Paul Stevens | E
+Louis Brandeis | Brandeis | L
+William Howard Taft | Taft | L
+John Jay | L
+Roger Taney | Taney | M
+Harry Blackmun | Blackmun | M
+
+## hist-0039 | easy | Name a famous figure from the Wild West
+Billy the Kid | C
+Jesse James | C
+Wyatt Earp | C
+Buffalo Bill | Buffalo Bill Cody; William Cody | C
+Annie Oakley | C
+Wild Bill Hickok | C
+Doc Holliday | U
+Calamity Jane | U
+Butch Cassidy | U
+Sundance Kid | U
+Davy Crockett | U
+Kit Carson | R
+Bat Masterson | R
+Pat Garrett | R
+Belle Starr | R
+Judge Roy Bean | Roy Bean | E
+Bass Reeves | E
+John Wesley Hardin | E
+Black Bart | Charles Boles | E
+Johnny Ringo | L
+Ike Clanton | L
+Pearl Hart | L
+Black Jack Ketchum | M
+Tom Horn | M
+
+## hist-0040 | easy | Name a city from the ancient world
+Rome | C
+Athens | C
+Troy | C
+Babylon | C
+Pompeii | C
+Sparta | C
+Carthage | U
+Alexandria | U
+Jerusalem | U
+Constantinople | Byzantium | U
+Thebes | U
+Memphis | U
+Petra | R
+Persepolis | R
+Ur | R
+Nineveh | R
+Tenochtitlan | R
+Knossos | E
+Teotihuacan | E
+Jericho | E
+Mohenjo-daro | E
+Herculaneum | E
+Uruk | L
+Palmyra | L
+Babylon's rival Assur | Assur; Ashur | L
+Harappa | M
+Çatalhöyük | M

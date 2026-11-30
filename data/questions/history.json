@@ -1,0 +1,7434 @@
+[
+  {
+    "id": "hist-0001",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a US president",
+    "answers": [
+      {
+        "canonical": "George Washington",
+        "aliases": [
+          "Washington"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Abraham Lincoln",
+        "aliases": [
+          "Lincoln"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Barack Obama",
+        "aliases": [
+          "Obama"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Donald Trump",
+        "aliases": [
+          "Trump"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "John F. Kennedy",
+        "aliases": [
+          "JFK",
+          "Kennedy",
+          "John Kennedy"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Joe Biden",
+        "aliases": [
+          "Biden"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thomas Jefferson",
+        "aliases": [
+          "Jefferson"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ronald Reagan",
+        "aliases": [
+          "Reagan"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bill Clinton",
+        "aliases": [
+          "Clinton"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Franklin D. Roosevelt",
+        "aliases": [
+          "FDR",
+          "Franklin Roosevelt"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Theodore Roosevelt",
+        "aliases": [
+          "Teddy Roosevelt"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "George W. Bush",
+        "aliases": [
+          "George Bush Jr",
+          "Dubya"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Richard Nixon",
+        "aliases": [
+          "Nixon"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jimmy Carter",
+        "aliases": [
+          "Carter"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "George H. W. Bush",
+        "aliases": [
+          "George Bush Sr"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dwight D. Eisenhower",
+        "aliases": [
+          "Eisenhower",
+          "Ike"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Harry S. Truman",
+        "aliases": [
+          "Truman"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "John Adams",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Andrew Jackson",
+        "aliases": [
+          "Jackson"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ulysses S. Grant",
+        "aliases": [
+          "Grant"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gerald Ford",
+        "aliases": [
+          "Ford"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lyndon B. Johnson",
+        "aliases": [
+          "LBJ",
+          "Lyndon Johnson"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James Madison",
+        "aliases": [
+          "Madison"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Woodrow Wilson",
+        "aliases": [
+          "Wilson"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James Monroe",
+        "aliases": [
+          "Monroe"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Quincy Adams",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "William Howard Taft",
+        "aliases": [
+          "Taft"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "James K. Polk",
+        "aliases": [
+          "Polk"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Millard Fillmore",
+        "aliases": [
+          "Fillmore"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Chester A. Arthur",
+        "aliases": [
+          "Chester Arthur"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Presidents through 2025"
+  },
+  {
+    "id": "hist-0002",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name an ancient civilization",
+    "answers": [
+      {
+        "canonical": "Ancient Egypt",
+        "aliases": [
+          "Egyptians",
+          "Egypt"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ancient Rome",
+        "aliases": [
+          "Romans",
+          "Rome",
+          "Roman Empire"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ancient Greece",
+        "aliases": [
+          "Greeks",
+          "Greece"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Maya",
+        "aliases": [
+          "Mayans",
+          "Maya civilization"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aztecs",
+        "aliases": [
+          "Aztec",
+          "Aztec Empire"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Inca",
+        "aliases": [
+          "Incas",
+          "Inca Empire"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mesopotamia",
+        "aliases": [
+          "Mesopotamians"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Persia",
+        "aliases": [
+          "Persians",
+          "Persian Empire"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ancient China",
+        "aliases": [
+          "Chinese"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Babylon",
+        "aliases": [
+          "Babylonians"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vikings",
+        "aliases": [
+          "Norse"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sumer",
+        "aliases": [
+          "Sumerians"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phoenicia",
+        "aliases": [
+          "Phoenicians"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carthage",
+        "aliases": [
+          "Carthaginians"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Indus Valley Civilization",
+        "aliases": [
+          "Harappan",
+          "Indus Valley"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Celts",
+        "aliases": [
+          "Celtic"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Assyria",
+        "aliases": [
+          "Assyrians"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Olmecs",
+        "aliases": [
+          "Olmec"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Etruscans",
+        "aliases": [
+          "Etruscan"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Minoans",
+        "aliases": [
+          "Minoan"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hittites",
+        "aliases": [
+          "Hittite"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mycenaeans",
+        "aliases": [
+          "Mycenaean"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kingdom of Kush",
+        "aliases": [
+          "Kush",
+          "Nubians"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Akkadian Empire",
+        "aliases": [
+          "Akkadians",
+          "Akkad"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Norte Chico",
+        "aliases": [
+          "Caral"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Elam",
+        "aliases": [
+          "Elamites"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0003",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a country that fought in World War II",
+    "answers": [
+      {
+        "canonical": "Germany",
+        "aliases": [
+          "Nazi Germany"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Soviet Union",
+        "aliases": [
+          "USSR",
+          "Russia"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Poland",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "China",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hungary",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Romania",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yugoslavia",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bulgaria",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brazil",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Thailand",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mexico",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mongolia",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Ethiopia",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0004",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous inventor",
+    "answers": [
+      {
+        "canonical": "Thomas Edison",
+        "aliases": [
+          "Edison"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alexander Graham Bell",
+        "aliases": [
+          "Graham Bell"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nikola Tesla",
+        "aliases": [
+          "Tesla"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wright brothers",
+        "aliases": [
+          "Orville Wright",
+          "Wilbur Wright",
+          "Wright"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Benjamin Franklin",
+        "aliases": [
+          "Franklin",
+          "Ben Franklin"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Henry Ford",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Leonardo da Vinci",
+        "aliases": [
+          "da Vinci",
+          "Leonardo"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Johannes Gutenberg",
+        "aliases": [
+          "Gutenberg"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "James Watt",
+        "aliases": [
+          "Watt"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Steve Jobs",
+        "aliases": [
+          "Jobs"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Guglielmo Marconi",
+        "aliases": [
+          "Marconi"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eli Whitney",
+        "aliases": [
+          "Whitney"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alfred Nobel",
+        "aliases": [
+          "Nobel"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Samuel Morse",
+        "aliases": [
+          "Morse"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Louis Braille",
+        "aliases": [
+          "Braille"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Archimedes",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tim Berners-Lee",
+        "aliases": [
+          "Berners-Lee"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Logie Baird",
+        "aliases": [
+          "Logie Baird"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Karl Benz",
+        "aliases": [
+          "Benz"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "George Westinghouse",
+        "aliases": [
+          "Westinghouse"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rudolf Diesel",
+        "aliases": [
+          "Diesel"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hedy Lamarr",
+        "aliases": [
+          "Lamarr"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Elisha Otis",
+        "aliases": [
+          "Otis"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Charles Babbage",
+        "aliases": [
+          "Babbage"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Garrett Morgan",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Philo Farnsworth",
+        "aliases": [
+          "Farnsworth"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0005",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous explorer",
+    "answers": [
+      {
+        "canonical": "Christopher Columbus",
+        "aliases": [
+          "Columbus"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marco Polo",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ferdinand Magellan",
+        "aliases": [
+          "Magellan"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lewis and Clark",
+        "aliases": [
+          "Meriwether Lewis",
+          "William Clark"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vasco da Gama",
+        "aliases": [
+          "da Gama"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neil Armstrong",
+        "aliases": [
+          "Armstrong"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "James Cook",
+        "aliases": [
+          "Captain Cook"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amerigo Vespucci",
+        "aliases": [
+          "Vespucci"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Leif Erikson",
+        "aliases": [
+          "Leif Ericson"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hernán Cortés",
+        "aliases": [
+          "Cortes"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Roald Amundsen",
+        "aliases": [
+          "Amundsen"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ernest Shackleton",
+        "aliases": [
+          "Shackleton"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Francis Drake",
+        "aliases": [
+          "Sir Francis Drake",
+          "Drake"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Edmund Hillary",
+        "aliases": [
+          "Hillary"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ponce de León",
+        "aliases": [
+          "Juan Ponce de León"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Walter Raleigh",
+        "aliases": [
+          "Sir Walter Raleigh",
+          "Raleigh"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robert Falcon Scott",
+        "aliases": [
+          "Captain Scott"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Francisco Pizarro",
+        "aliases": [
+          "Pizarro"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry Hudson",
+        "aliases": [
+          "Hudson"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "David Livingstone",
+        "aliases": [
+          "Livingstone"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ibn Battuta",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jacques Cartier",
+        "aliases": [
+          "Cartier"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Zheng He",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bartolomeu Dias",
+        "aliases": [
+          "Dias"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Abel Tasman",
+        "aliases": [
+          "Tasman"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Matthew Henson",
+        "aliases": [
+          "Henson"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0006",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name an empire from history",
+    "answers": [
+      {
+        "canonical": "Roman Empire",
+        "aliases": [
+          "Rome",
+          "Romans"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "British Empire",
+        "aliases": [],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ottoman Empire",
+        "aliases": [
+          "Ottomans"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mongol Empire",
+        "aliases": [
+          "Mongols"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Persian Empire",
+        "aliases": [
+          "Persia",
+          "Achaemenid Empire"
+        ],
+        "seedPopularity": 0.1113,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aztec Empire",
+        "aliases": [
+          "Aztecs"
+        ],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Inca Empire",
+        "aliases": [
+          "Incas"
+        ],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Byzantine Empire",
+        "aliases": [
+          "Byzantium",
+          "Eastern Roman Empire"
+        ],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Holy Roman Empire",
+        "aliases": [],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Russian Empire",
+        "aliases": [
+          "Tsarist Russia"
+        ],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Egyptian Empire",
+        "aliases": [
+          "Ancient Egypt"
+        ],
+        "seedPopularity": 0.0445,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spanish Empire",
+        "aliases": [],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Han Dynasty",
+        "aliases": [
+          "Han Empire"
+        ],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mughal Empire",
+        "aliases": [
+          "Mughals"
+        ],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Japanese Empire",
+        "aliases": [
+          "Empire of Japan"
+        ],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "French Empire",
+        "aliases": [
+          "Napoleonic Empire"
+        ],
+        "seedPopularity": 0.0223,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Austro-Hungarian Empire",
+        "aliases": [
+          "Austria-Hungary"
+        ],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Babylonian Empire",
+        "aliases": [
+          "Babylon"
+        ],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carolingian Empire",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Macedonian Empire",
+        "aliases": [
+          "Empire of Alexander the Great"
+        ],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mali Empire",
+        "aliases": [],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Assyrian Empire",
+        "aliases": [
+          "Assyria"
+        ],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Khmer Empire",
+        "aliases": [],
+        "seedPopularity": 0.0056,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Songhai Empire",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Maurya Empire",
+        "aliases": [
+          "Mauryan Empire"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0007",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous queen from history",
+    "answers": [
+      {
+        "canonical": "Queen Elizabeth II",
+        "aliases": [
+          "Elizabeth II"
+        ],
+        "seedPopularity": 0.1186,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cleopatra",
+        "aliases": [
+          "Cleopatra VII"
+        ],
+        "seedPopularity": 0.1186,
+        "tier": "common"
+      },
+      {
+        "canonical": "Queen Victoria",
+        "aliases": [
+          "Victoria"
+        ],
+        "seedPopularity": 0.1186,
+        "tier": "common"
+      },
+      {
+        "canonical": "Elizabeth I",
+        "aliases": [
+          "Queen Elizabeth I"
+        ],
+        "seedPopularity": 0.1186,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marie Antoinette",
+        "aliases": [],
+        "seedPopularity": 0.1186,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mary, Queen of Scots",
+        "aliases": [
+          "Mary Stuart"
+        ],
+        "seedPopularity": 0.0474,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anne Boleyn",
+        "aliases": [],
+        "seedPopularity": 0.0474,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Catherine the Great",
+        "aliases": [
+          "Catherine II"
+        ],
+        "seedPopularity": 0.0474,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nefertiti",
+        "aliases": [],
+        "seedPopularity": 0.0474,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Isabella I of Castile",
+        "aliases": [
+          "Queen Isabella",
+          "Isabella"
+        ],
+        "seedPopularity": 0.0474,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Queen Mary I",
+        "aliases": [
+          "Bloody Mary",
+          "Mary Tudor"
+        ],
+        "seedPopularity": 0.0237,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boudica",
+        "aliases": [
+          "Boudicca"
+        ],
+        "seedPopularity": 0.0237,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Catherine of Aragon",
+        "aliases": [],
+        "seedPopularity": 0.0237,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hatshepsut",
+        "aliases": [],
+        "seedPopularity": 0.0237,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eleanor of Aquitaine",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Queen Anne",
+        "aliases": [
+          "Anne"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Catherine de' Medici",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maria Theresa",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Liliuokalani",
+        "aliases": [
+          "Queen Liliʻuokalani"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Christina of Sweden",
+        "aliases": [
+          "Queen Christina"
+        ],
+        "seedPopularity": 0.0059,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Empress Wu",
+        "aliases": [
+          "Wu Zetian"
+        ],
+        "seedPopularity": 0.0059,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Zenobia",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Njinga",
+        "aliases": [
+          "Queen Nzinga",
+          "Nzinga"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0008",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous king from history",
+    "answers": [
+      {
+        "canonical": "Henry VIII",
+        "aliases": [
+          "King Henry VIII"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "King Arthur",
+        "aliases": [
+          "Arthur"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Louis XIV",
+        "aliases": [
+          "Sun King"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tutankhamun",
+        "aliases": [
+          "King Tut"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charlemagne",
+        "aliases": [
+          "Charles the Great"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alexander the Great",
+        "aliases": [
+          "Alexander III of Macedon"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Richard the Lionheart",
+        "aliases": [
+          "Richard I"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "King David",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "King Solomon",
+        "aliases": [
+          "Solomon"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "William the Conqueror",
+        "aliases": [
+          "William I"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charles III",
+        "aliases": [
+          "King Charles III"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Louis XVI",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ramesses II",
+        "aliases": [
+          "Ramses II",
+          "Ramesses the Great"
+        ],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alfred the Great",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "King John",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henry V",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Frederick the Great",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peter the Great",
+        "aliases": [
+          "Peter I"
+        ],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robert the Bruce",
+        "aliases": [
+          "Robert I of Scotland"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "George III",
+        "aliases": [
+          "King George III"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Philip II of Spain",
+        "aliases": [
+          "Philip II"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Canute",
+        "aliases": [
+          "Cnut",
+          "Cnut the Great"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kamehameha I",
+        "aliases": [
+          "Kamehameha the Great",
+          "Kamehameha"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hammurabi",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Leopold II of Belgium",
+        "aliases": [
+          "Leopold II"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mansa Musa",
+        "aliases": [
+          "Musa I of Mali"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0009",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a Roman emperor",
+    "answers": [
+      {
+        "canonical": "Augustus",
+        "aliases": [
+          "Octavian",
+          "Caesar Augustus"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nero",
+        "aliases": [],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Caligula",
+        "aliases": [],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marcus Aurelius",
+        "aliases": [],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Constantine the Great",
+        "aliases": [
+          "Constantine"
+        ],
+        "seedPopularity": 0.1222,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hadrian",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Commodus",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tiberius",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Claudius",
+        "aliases": [],
+        "seedPopularity": 0.0489,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Trajan",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vespasian",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Diocletian",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Titus",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Domitian",
+        "aliases": [],
+        "seedPopularity": 0.0244,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Septimius Severus",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caracalla",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Galba",
+        "aliases": [],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Justinian I",
+        "aliases": [
+          "Justinian"
+        ],
+        "seedPopularity": 0.0122,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antoninus Pius",
+        "aliases": [],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Elagabalus",
+        "aliases": [
+          "Heliogabalus"
+        ],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Aurelian",
+        "aliases": [],
+        "seedPopularity": 0.0061,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pertinax",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Romulus Augustulus",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0010",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name an Egyptian pharaoh",
+    "answers": [
+      {
+        "canonical": "Tutankhamun",
+        "aliases": [
+          "King Tut",
+          "Tutankhamen"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cleopatra",
+        "aliases": [
+          "Cleopatra VII"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ramesses II",
+        "aliases": [
+          "Ramses II",
+          "Ramses",
+          "Ramesses",
+          "Ramesses the Great"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Khufu",
+        "aliases": [
+          "Cheops"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Akhenaten",
+        "aliases": [
+          "Amenhotep IV"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hatshepsut",
+        "aliases": [],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thutmose III",
+        "aliases": [
+          "Tuthmosis III"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Khafre",
+        "aliases": [
+          "Chephren"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Menkaure",
+        "aliases": [
+          "Mycerinus"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Seti I",
+        "aliases": [],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Djoser",
+        "aliases": [
+          "Zoser"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Narmer",
+        "aliases": [
+          "Menes"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Amenhotep III",
+        "aliases": [],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ptolemy I Soter",
+        "aliases": [
+          "Ptolemy I"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sneferu",
+        "aliases": [
+          "Snefru"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thutmose I",
+        "aliases": [],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ramesses III",
+        "aliases": [],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Merneptah",
+        "aliases": [],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Psamtik I",
+        "aliases": [
+          "Psammetichus I"
+        ],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pepi II",
+        "aliases": [],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hor-Aha",
+        "aliases": [],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Nectanebo II",
+        "aliases": [],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0011",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous battle",
+    "answers": [
+      {
+        "canonical": "Battle of Waterloo",
+        "aliases": [
+          "Waterloo"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Battle of Gettysburg",
+        "aliases": [
+          "Gettysburg"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "D-Day",
+        "aliases": [
+          "Normandy landings",
+          "Battle of Normandy",
+          "Operation Overlord"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Battle of Hastings",
+        "aliases": [
+          "Hastings"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pearl Harbor",
+        "aliases": [
+          "Attack on Pearl Harbor"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Battle of Stalingrad",
+        "aliases": [
+          "Stalingrad"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Battle of Thermopylae",
+        "aliases": [
+          "Thermopylae"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battle of the Bulge",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battle of Britain",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battle of Midway",
+        "aliases": [
+          "Midway"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battle of Agincourt",
+        "aliases": [
+          "Agincourt"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battle of Trafalgar",
+        "aliases": [
+          "Trafalgar"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Battle of the Alamo",
+        "aliases": [
+          "Alamo"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Battle of Iwo Jima",
+        "aliases": [
+          "Iwo Jima"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Battle of Little Bighorn",
+        "aliases": [
+          "Little Bighorn",
+          "Custer's Last Stand"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Battle of Verdun",
+        "aliases": [
+          "Verdun"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Battle of the Somme",
+        "aliases": [
+          "Somme"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Battle of Marathon",
+        "aliases": [
+          "Marathon"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Battle of Bunker Hill",
+        "aliases": [
+          "Bunker Hill"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Battle of Yorktown",
+        "aliases": [
+          "Yorktown"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Battle of Antietam",
+        "aliases": [
+          "Antietam"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Battle of Tours",
+        "aliases": [
+          "Battle of Poitiers"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Battle of Austerlitz",
+        "aliases": [
+          "Austerlitz"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Battle of Cannae",
+        "aliases": [
+          "Cannae"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Battle of Bosworth Field",
+        "aliases": [
+          "Bosworth"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Battle of Lepanto",
+        "aliases": [
+          "Lepanto"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0012",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a war from history",
+    "answers": [
+      {
+        "canonical": "World War II",
+        "aliases": [
+          "WWII",
+          "Second World War",
+          "WW2"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "World War I",
+        "aliases": [
+          "WWI",
+          "First World War",
+          "Great War",
+          "WW1"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "American Civil War",
+        "aliases": [
+          "Civil War"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vietnam War",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Korean War",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "American Revolutionary War",
+        "aliases": [
+          "Revolutionary War",
+          "American War of Independence"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cold War",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gulf War",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hundred Years' War",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "War of 1812",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Napoleonic Wars",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Iraq War",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crusades",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trojan War",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peloponnesian War",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wars of the Roses",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Afghanistan War",
+        "aliases": [
+          "War in Afghanistan"
+        ],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Punic Wars",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spanish Civil War",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crimean War",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boer War",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mexican-American War",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thirty Years' War",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Seven Years' War",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Falklands War",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eighty Years' War",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Opium Wars",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0013",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a US First Lady",
+    "answers": [
+      {
+        "canonical": "Michelle Obama",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jacqueline Kennedy",
+        "aliases": [
+          "Jackie Kennedy",
+          "Jackie O",
+          "Jackie Onassis"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eleanor Roosevelt",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hillary Clinton",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Melania Trump",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Martha Washington",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Laura Bush",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nancy Reagan",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jill Biden",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barbara Bush",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Abigail Adams",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mary Todd Lincoln",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dolley Madison",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rosalynn Carter",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Betty Ford",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lady Bird Johnson",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pat Nixon",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mamie Eisenhower",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edith Wilson",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bess Truman",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lou Hoover",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Grace Coolidge",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Frances Cleveland",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0014",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a British prime minister",
+    "answers": [
+      {
+        "canonical": "Winston Churchill",
+        "aliases": [
+          "Churchill"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Margaret Thatcher",
+        "aliases": [
+          "Thatcher"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tony Blair",
+        "aliases": [
+          "Blair"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boris Johnson",
+        "aliases": [
+          "Boris"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Theresa May",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "David Cameron",
+        "aliases": [
+          "Cameron"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rishi Sunak",
+        "aliases": [
+          "Sunak"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Keir Starmer",
+        "aliases": [
+          "Starmer"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gordon Brown",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Liz Truss",
+        "aliases": [
+          "Truss"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Major",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neville Chamberlain",
+        "aliases": [
+          "Chamberlain"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Clement Attlee",
+        "aliases": [
+          "Attlee"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Harold Wilson",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robert Walpole",
+        "aliases": [
+          "Walpole"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Benjamin Disraeli",
+        "aliases": [
+          "Disraeli"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "William Gladstone",
+        "aliases": [
+          "Gladstone"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "William Pitt the Younger",
+        "aliases": [
+          "Pitt the Younger"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anthony Eden",
+        "aliases": [
+          "Eden"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harold Macmillan",
+        "aliases": [
+          "Macmillan"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edward Heath",
+        "aliases": [
+          "Ted Heath"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James Callaghan",
+        "aliases": [
+          "Callaghan"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "David Lloyd George",
+        "aliases": [
+          "Lloyd George"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ramsay MacDonald",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alec Douglas-Home",
+        "aliases": [
+          "Douglas-Home"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Spencer Perceval",
+        "aliases": [
+          "Perceval"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Prime ministers through 2025"
+  },
+  {
+    "id": "hist-0015",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name an ancient Greek philosopher",
+    "answers": [
+      {
+        "canonical": "Socrates",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Plato",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aristotle",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pythagoras",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Diogenes",
+        "aliases": [
+          "Diogenes of Sinope"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Epicurus",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Heraclitus",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thales",
+        "aliases": [
+          "Thales of Miletus"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Democritus",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Zeno",
+        "aliases": [
+          "Zeno of Elea",
+          "Zeno of Citium"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Parmenides",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Epictetus",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Empedocles",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Protagoras",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hypatia",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Anaximander",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anaxagoras",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xenophanes",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plotinus",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gorgias",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pyrrho",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Theophrastus",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Anaximenes",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Leucippus",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0016",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a famous military general or commander",
+    "answers": [
+      {
+        "canonical": "Napoleon Bonaparte",
+        "aliases": [
+          "Napoleon"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alexander the Great",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Julius Caesar",
+        "aliases": [
+          "Caesar"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hannibal",
+        "aliases": [
+          "Hannibal Barca"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Genghis Khan",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "George Patton",
+        "aliases": [
+          "Patton"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Douglas MacArthur",
+        "aliases": [
+          "MacArthur"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dwight D. Eisenhower",
+        "aliases": [
+          "Eisenhower"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Robert E. Lee",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ulysses S. Grant",
+        "aliases": [
+          "Grant"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Erwin Rommel",
+        "aliases": [
+          "Rommel"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bernard Montgomery",
+        "aliases": [
+          "Monty",
+          "Montgomery"
+        ],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Duke of Wellington",
+        "aliases": [
+          "Wellington",
+          "Arthur Wellesley"
+        ],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sun Tzu",
+        "aliases": [
+          "Sunzi"
+        ],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Horatio Nelson",
+        "aliases": [
+          "Lord Nelson",
+          "Admiral Nelson"
+        ],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Joan of Arc",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "George Washington",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Saladin",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Attila the Hun",
+        "aliases": [
+          "Attila"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "William Tecumseh Sherman",
+        "aliases": [
+          "Sherman"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Georgy Zhukov",
+        "aliases": [
+          "Zhukov"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stonewall Jackson",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scipio Africanus",
+        "aliases": [
+          "Scipio"
+        ],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Khalid ibn al-Walid",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Isoroku Yamamoto",
+        "aliases": [
+          "Yamamoto"
+        ],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Belisarius",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Subutai",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0017",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a Founding Father of the United States",
+    "answers": [
+      {
+        "canonical": "George Washington",
+        "aliases": [
+          "Washington"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thomas Jefferson",
+        "aliases": [
+          "Jefferson"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Benjamin Franklin",
+        "aliases": [
+          "Franklin",
+          "Ben Franklin"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "John Adams",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alexander Hamilton",
+        "aliases": [
+          "Hamilton"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "James Madison",
+        "aliases": [
+          "Madison"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Hancock",
+        "aliases": [
+          "Hancock"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Samuel Adams",
+        "aliases": [
+          "Sam Adams"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Jay",
+        "aliases": [
+          "Jay"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Patrick Henry",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thomas Paine",
+        "aliases": [
+          "Paine"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "James Monroe",
+        "aliases": [
+          "Monroe"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gouverneur Morris",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "George Mason",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Roger Sherman",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Benjamin Rush",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Dickinson",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Robert Morris",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Richard Henry Lee",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Elbridge Gerry",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Charles Carroll",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Button Gwinnett",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Caesar Rodney",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0018",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a Greek god or goddess",
+    "answers": [
+      {
+        "canonical": "Zeus",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Poseidon",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hades",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Athena",
+        "aliases": [
+          "Athene"
+        ],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apollo",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aphrodite",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ares",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hermes",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hera",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Artemis",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dionysus",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hephaestus",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Demeter",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Persephone",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eros",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nike",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hestia",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gaia",
+        "aliases": [
+          "Gaea"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cronus",
+        "aliases": [
+          "Kronos"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Helios",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nemesis",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hecate",
+        "aliases": [
+          "Hekate"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Selene",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Morpheus",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tyche",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Eos",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0019",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a civil rights leader or activist",
+    "answers": [
+      {
+        "canonical": "Martin Luther King Jr.",
+        "aliases": [
+          "Martin Luther King",
+          "MLK"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rosa Parks",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Malcolm X",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nelson Mandela",
+        "aliases": [
+          "Mandela"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mahatma Gandhi",
+        "aliases": [
+          "Gandhi"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Harriet Tubman",
+        "aliases": [
+          "Tubman"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frederick Douglass",
+        "aliases": [
+          "Douglass"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Lewis",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jesse Jackson",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Medgar Evers",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "W. E. B. Du Bois",
+        "aliases": [
+          "Du Bois"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Booker T. Washington",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thurgood Marshall",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cesar Chavez",
+        "aliases": [
+          "Chavez"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ruby Bridges",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coretta Scott King",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ralph Abernathy",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fannie Lou Hamer",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bayard Rustin",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ida B. Wells",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harvey Milk",
+        "aliases": [],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Claudette Colvin",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "A. Philip Randolph",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Diane Nash",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Stokely Carmichael",
+        "aliases": [
+          "Kwame Ture"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Dorothy Height",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0020",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a national leader during World War II",
+    "answers": [
+      {
+        "canonical": "Winston Churchill",
+        "aliases": [
+          "Churchill"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Adolf Hitler",
+        "aliases": [
+          "Hitler"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Franklin D. Roosevelt",
+        "aliases": [
+          "FDR",
+          "Roosevelt"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Joseph Stalin",
+        "aliases": [
+          "Stalin"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Benito Mussolini",
+        "aliases": [
+          "Mussolini"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Harry S. Truman",
+        "aliases": [
+          "Truman"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charles de Gaulle",
+        "aliases": [
+          "de Gaulle"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hirohito",
+        "aliases": [
+          "Emperor Hirohito"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hideki Tojo",
+        "aliases": [
+          "Tojo"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neville Chamberlain",
+        "aliases": [
+          "Chamberlain"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chiang Kai-shek",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Philippe Pétain",
+        "aliases": [
+          "Pétain"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Francisco Franco",
+        "aliases": [
+          "Franco"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "King George VI",
+        "aliases": [
+          "George VI"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Josip Broz Tito",
+        "aliases": [
+          "Tito"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Haile Selassie",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mackenzie King",
+        "aliases": [
+          "William Lyon Mackenzie King"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vidkun Quisling",
+        "aliases": [
+          "Quisling"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Curtin",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Miklós Horthy",
+        "aliases": [
+          "Horthy"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ion Antonescu",
+        "aliases": [
+          "Antonescu"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Getúlio Vargas",
+        "aliases": [
+          "Vargas"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Risto Ryti",
+        "aliases": [
+          "Ryti"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Heads of state or government during the war"
+  },
+  {
+    "id": "hist-0021",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a castle anywhere in the world",
+    "answers": [
+      {
+        "canonical": "Windsor Castle",
+        "aliases": [
+          "Windsor"
+        ],
+        "seedPopularity": 0.1139,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neuschwanstein Castle",
+        "aliases": [
+          "Neuschwanstein"
+        ],
+        "seedPopularity": 0.1139,
+        "tier": "common"
+      },
+      {
+        "canonical": "Edinburgh Castle",
+        "aliases": [],
+        "seedPopularity": 0.1139,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tower of London",
+        "aliases": [],
+        "seedPopularity": 0.1139,
+        "tier": "common"
+      },
+      {
+        "canonical": "Balmoral Castle",
+        "aliases": [
+          "Balmoral"
+        ],
+        "seedPopularity": 0.1139,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bran Castle",
+        "aliases": [
+          "Dracula's Castle"
+        ],
+        "seedPopularity": 0.0455,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Himeji Castle",
+        "aliases": [
+          "Himeji"
+        ],
+        "seedPopularity": 0.0455,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Warwick Castle",
+        "aliases": [],
+        "seedPopularity": 0.0455,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Prague Castle",
+        "aliases": [],
+        "seedPopularity": 0.0455,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Leeds Castle",
+        "aliases": [],
+        "seedPopularity": 0.0455,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blarney Castle",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stirling Castle",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dover Castle",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alhambra",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hohenzollern Castle",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caernarfon Castle",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Conwy Castle",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Malbork Castle",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Château de Chambord",
+        "aliases": [
+          "Chambord"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eilean Donan",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Osaka Castle",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Castel Sant'Angelo",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bamburgh Castle",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kronborg",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Urquhart Castle",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Wawel Castle",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0022",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name an English or British monarch",
+    "answers": [
+      {
+        "canonical": "Elizabeth II",
+        "aliases": [
+          "Queen Elizabeth II"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Henry VIII",
+        "aliases": [
+          "King Henry VIII"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Queen Victoria",
+        "aliases": [
+          "Victoria"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charles III",
+        "aliases": [
+          "King Charles III"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Elizabeth I",
+        "aliases": [
+          "Queen Elizabeth I"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "William the Conqueror",
+        "aliases": [
+          "William I"
+        ],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Richard III",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "George III",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Edward VIII",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "George VI",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Richard the Lionheart",
+        "aliases": [
+          "Richard I"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "King John",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Henry V",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mary I",
+        "aliases": [
+          "Bloody Mary",
+          "Mary Tudor"
+        ],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "James I",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charles I",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charles II",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Queen Anne",
+        "aliases": [
+          "Anne"
+        ],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edward VI",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "George V",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edward VII",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry VII",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "William IV",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Edward the Confessor",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Harold Godwinson",
+        "aliases": [
+          "Harold II"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lady Jane Grey",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Stephen",
+        "aliases": [
+          "King Stephen"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0023",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a real pirate from history",
+    "answers": [
+      {
+        "canonical": "Blackbeard",
+        "aliases": [
+          "Edward Teach",
+          "Edward Thatch"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Captain Kidd",
+        "aliases": [
+          "William Kidd"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Henry Morgan",
+        "aliases": [
+          "Captain Morgan"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Anne Bonny",
+        "aliases": [],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Calico Jack",
+        "aliases": [
+          "John Rackham",
+          "Jack Rackham"
+        ],
+        "seedPopularity": 0.1193,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mary Read",
+        "aliases": [],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Francis Drake",
+        "aliases": [
+          "Sir Francis Drake",
+          "Drake"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bartholomew Roberts",
+        "aliases": [
+          "Black Bart"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jean Lafitte",
+        "aliases": [
+          "Lafitte"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Black Sam Bellamy",
+        "aliases": [
+          "Samuel Bellamy",
+          "Sam Bellamy"
+        ],
+        "seedPopularity": 0.0477,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barbarossa",
+        "aliases": [
+          "Hayreddin Barbarossa"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ching Shih",
+        "aliases": [
+          "Zheng Yi Sao"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grace O'Malley",
+        "aliases": [
+          "Gráinne Mhaol"
+        ],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stede Bonnet",
+        "aliases": [],
+        "seedPopularity": 0.0239,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henry Every",
+        "aliases": [
+          "Henry Avery",
+          "Long Ben"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Charles Vane",
+        "aliases": [],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edward Low",
+        "aliases": [
+          "Ned Low"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Benjamin Hornigold",
+        "aliases": [
+          "Hornigold"
+        ],
+        "seedPopularity": 0.0119,
+        "tier": "epic"
+      },
+      {
+        "canonical": "François l'Olonnais",
+        "aliases": [
+          "L'Olonnais"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "William Dampier",
+        "aliases": [
+          "Dampier"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Black Caesar",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Olivier Levasseur",
+        "aliases": [
+          "La Buse"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Howell Davis",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0024",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous ship from history",
+    "answers": [
+      {
+        "canonical": "Titanic",
+        "aliases": [
+          "RMS Titanic"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mayflower",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Santa María",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lusitania",
+        "aliases": [
+          "RMS Lusitania"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bismarck",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "USS Arizona",
+        "aliases": [
+          "Arizona"
+        ],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "HMS Victory",
+        "aliases": [
+          "Victory"
+        ],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Niña",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pinta",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "HMS Beagle",
+        "aliases": [
+          "Beagle"
+        ],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mary Rose",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Endeavour",
+        "aliases": [
+          "HMS Endeavour"
+        ],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "USS Constitution",
+        "aliases": [
+          "Old Ironsides"
+        ],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cutty Sark",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "HMS Bounty",
+        "aliases": [
+          "Bounty"
+        ],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Yamato",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Endurance",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Golden Hind",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Queen Mary",
+        "aliases": [
+          "RMS Queen Mary"
+        ],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vasa",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edmund Fitzgerald",
+        "aliases": [
+          "SS Edmund Fitzgerald"
+        ],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "USS Monitor",
+        "aliases": [
+          "Monitor"
+        ],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Andrea Doria",
+        "aliases": [
+          "SS Andrea Doria"
+        ],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Amistad",
+        "aliases": [
+          "La Amistad"
+        ],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Essex",
+        "aliases": [
+          "Whaleship Essex"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Batavia",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0025",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a world leader who was assassinated",
+    "answers": [
+      {
+        "canonical": "Abraham Lincoln",
+        "aliases": [
+          "Lincoln"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "John F. Kennedy",
+        "aliases": [
+          "JFK",
+          "Kennedy",
+          "John Kennedy"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Julius Caesar",
+        "aliases": [
+          "Caesar"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mahatma Gandhi",
+        "aliases": [
+          "Gandhi"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Archduke Franz Ferdinand",
+        "aliases": [
+          "Franz Ferdinand"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Indira Gandhi",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "James Garfield",
+        "aliases": [
+          "Garfield"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "William McKinley",
+        "aliases": [
+          "McKinley"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Yitzhak Rabin",
+        "aliases": [
+          "Rabin"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Benazir Bhutto",
+        "aliases": [
+          "Bhutto"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anwar Sadat",
+        "aliases": [
+          "Sadat"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shinzo Abe",
+        "aliases": [
+          "Abe"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rajiv Gandhi",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Olof Palme",
+        "aliases": [
+          "Palme"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caligula",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Patrice Lumumba",
+        "aliases": [
+          "Lumumba"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alexander II of Russia",
+        "aliases": [
+          "Tsar Alexander II",
+          "Alexander II"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Philip II of Macedon",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spencer Perceval",
+        "aliases": [
+          "Perceval"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Park Chung-hee",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry IV of France",
+        "aliases": [
+          "Henri IV"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ngo Dinh Diem",
+        "aliases": [
+          "Diem"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Liaquat Ali Khan",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Jovenel Moïse",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Domitian",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0026",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a dictator from the 20th or 21st century",
+    "answers": [
+      {
+        "canonical": "Adolf Hitler",
+        "aliases": [
+          "Hitler"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Joseph Stalin",
+        "aliases": [
+          "Stalin"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Benito Mussolini",
+        "aliases": [
+          "Mussolini"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Saddam Hussein",
+        "aliases": [
+          "Saddam"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kim Jong-un",
+        "aliases": [],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mao Zedong",
+        "aliases": [
+          "Mao",
+          "Chairman Mao",
+          "Mao Tse-tung"
+        ],
+        "seedPopularity": 0.1033,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fidel Castro",
+        "aliases": [
+          "Castro"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pol Pot",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Idi Amin",
+        "aliases": [],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Muammar Gaddafi",
+        "aliases": [
+          "Gaddafi",
+          "Qaddafi"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Francisco Franco",
+        "aliases": [
+          "Franco"
+        ],
+        "seedPopularity": 0.0413,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Augusto Pinochet",
+        "aliases": [
+          "Pinochet"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kim Il-sung",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kim Jong-il",
+        "aliases": [],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robert Mugabe",
+        "aliases": [
+          "Mugabe"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nicolae Ceaușescu",
+        "aliases": [
+          "Ceaușescu"
+        ],
+        "seedPopularity": 0.0207,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bashar al-Assad",
+        "aliases": [
+          "Assad"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manuel Noriega",
+        "aliases": [
+          "Noriega"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ferdinand Marcos",
+        "aliases": [
+          "Marcos"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mobutu Sese Seko",
+        "aliases": [
+          "Mobutu"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "António de Oliveira Salazar",
+        "aliases": [
+          "Salazar"
+        ],
+        "seedPopularity": 0.0103,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fulgencio Batista",
+        "aliases": [
+          "Batista"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rafael Trujillo",
+        "aliases": [
+          "Trujillo"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Enver Hoxha",
+        "aliases": [
+          "Hoxha"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "François Duvalier",
+        "aliases": [
+          "Papa Doc"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Suharto",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0027",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Name an ancient Greek city-state",
+    "answers": [
+      {
+        "canonical": "Athens",
+        "aliases": [],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sparta",
+        "aliases": [],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Corinth",
+        "aliases": [],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thebes",
+        "aliases": [],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Delphi",
+        "aliases": [],
+        "seedPopularity": 0.1237,
+        "tier": "common"
+      },
+      {
+        "canonical": "Argos",
+        "aliases": [],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Syracuse",
+        "aliases": [],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mycenae",
+        "aliases": [],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Miletus",
+        "aliases": [],
+        "seedPopularity": 0.0495,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Megara",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ephesus",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rhodes",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Byzantium",
+        "aliases": [],
+        "seedPopularity": 0.0247,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Plataea",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aegina",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Samos",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eretria",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Elis",
+        "aliases": [],
+        "seedPopularity": 0.0124,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chalcis",
+        "aliases": [],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sicyon",
+        "aliases": [],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Halicarnassus",
+        "aliases": [],
+        "seedPopularity": 0.0062,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Massalia",
+        "aliases": [],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Tegea",
+        "aliases": [],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0028",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous revolution from history",
+    "answers": [
+      {
+        "canonical": "French Revolution",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "American Revolution",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Russian Revolution",
+        "aliases": [
+          "October Revolution",
+          "Bolshevik Revolution"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Industrial Revolution",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cuban Revolution",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chinese Communist Revolution",
+        "aliases": [
+          "Chinese Revolution"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Haitian Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mexican Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Iranian Revolution",
+        "aliases": [
+          "Islamic Revolution"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Glorious Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cultural Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Velvet Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Texas Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Scientific Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Agricultural Revolution",
+        "aliases": [
+          "Neolithic Revolution"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hungarian Revolution of 1956",
+        "aliases": [
+          "Hungarian Revolution"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carnation Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Orange Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Egyptian Revolution of 2011",
+        "aliases": [
+          "Egyptian Revolution"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xinhai Revolution",
+        "aliases": [
+          "1911 Revolution"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Russian Revolution of 1905",
+        "aliases": [
+          "1905 Revolution"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rose Revolution",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Revolutions of 1848",
+        "aliases": [
+          "Spring of Nations"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Sandinista Revolution",
+        "aliases": [
+          "Nicaraguan Revolution"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0029",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a Renaissance artist",
+    "answers": [
+      {
+        "canonical": "Leonardo da Vinci",
+        "aliases": [
+          "Leonardo",
+          "da Vinci"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Michelangelo",
+        "aliases": [
+          "Michelangelo Buonarroti"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Raphael",
+        "aliases": [
+          "Raffaello Sanzio"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Donatello",
+        "aliases": [],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sandro Botticelli",
+        "aliases": [
+          "Botticelli"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Titian",
+        "aliases": [
+          "Tiziano"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Albrecht Dürer",
+        "aliases": [
+          "Dürer"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jan van Eyck",
+        "aliases": [
+          "van Eyck"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hieronymus Bosch",
+        "aliases": [
+          "Bosch"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Filippo Brunelleschi",
+        "aliases": [
+          "Brunelleschi"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Giotto",
+        "aliases": [
+          "Giotto di Bondone"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pieter Bruegel the Elder",
+        "aliases": [
+          "Bruegel",
+          "Brueghel"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hans Holbein the Younger",
+        "aliases": [
+          "Holbein"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tintoretto",
+        "aliases": [],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Masaccio",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fra Angelico",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paolo Veronese",
+        "aliases": [
+          "Veronese"
+        ],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Andrea Mantegna",
+        "aliases": [
+          "Mantegna"
+        ],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Piero della Francesca",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Giorgione",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lorenzo Ghiberti",
+        "aliases": [
+          "Ghiberti"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Giovanni Bellini",
+        "aliases": [
+          "Bellini"
+        ],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Paolo Uccello",
+        "aliases": [
+          "Uccello"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Sofonisba Anguissola",
+        "aliases": [
+          "Anguissola"
+        ],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0030",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a country that was once part of the British Empire",
+    "answers": [
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kenya",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nigeria",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Egypt",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pakistan",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Malaysia",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ghana",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sri Lanka",
+        "aliases": [
+          "Ceylon"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bangladesh",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [
+          "Rhodesia"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uganda",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Myanmar",
+        "aliases": [
+          "Burma"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Iraq",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Belize",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Guyana",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Botswana",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gambia",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Fiji",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Former colonies, protectorates, dominions or mandates"
+  },
+  {
+    "id": "hist-0031",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a figure from the American Civil War",
+    "answers": [
+      {
+        "canonical": "Abraham Lincoln",
+        "aliases": [
+          "Lincoln"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ulysses S. Grant",
+        "aliases": [
+          "Grant"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Robert E. Lee",
+        "aliases": [
+          "Lee"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stonewall Jackson",
+        "aliases": [
+          "Thomas Jackson"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jefferson Davis",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "William Tecumseh Sherman",
+        "aliases": [
+          "Sherman"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Frederick Douglass",
+        "aliases": [
+          "Douglass"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Harriet Tubman",
+        "aliases": [
+          "Tubman"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Wilkes Booth",
+        "aliases": [
+          "Booth"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Clara Barton",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "George McClellan",
+        "aliases": [
+          "McClellan"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "George Meade",
+        "aliases": [
+          "Meade"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "James Longstreet",
+        "aliases": [
+          "Longstreet"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "J. E. B. Stuart",
+        "aliases": [
+          "Stuart"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "George Pickett",
+        "aliases": [
+          "Pickett"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Philip Sheridan",
+        "aliases": [
+          "Sheridan"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "David Farragut",
+        "aliases": [
+          "Farragut"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ambrose Burnside",
+        "aliases": [
+          "Burnside"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Joseph Hooker",
+        "aliases": [
+          "Fighting Joe Hooker"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nathan Bedford Forrest",
+        "aliases": [
+          "Bedford Forrest"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Joshua Chamberlain",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "P. G. T. Beauregard",
+        "aliases": [
+          "Beauregard"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Robert Gould Shaw",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "John S. Mosby",
+        "aliases": [
+          "Mosby"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mary Chesnut",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0032",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a pope",
+    "answers": [
+      {
+        "canonical": "Pope Francis",
+        "aliases": [
+          "Francis"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "John Paul II",
+        "aliases": [
+          "Pope John Paul II"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Benedict XVI",
+        "aliases": [
+          "Pope Benedict XVI"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Saint Peter",
+        "aliases": [
+          "Peter",
+          "St Peter"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "Leo XIV",
+        "aliases": [
+          "Pope Leo XIV"
+        ],
+        "seedPopularity": 0.1207,
+        "tier": "common"
+      },
+      {
+        "canonical": "John XXIII",
+        "aliases": [
+          "Pope John XXIII"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paul VI",
+        "aliases": [
+          "Pope Paul VI"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Paul I",
+        "aliases": [
+          "Pope John Paul I"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pius XII",
+        "aliases": [
+          "Pope Pius XII"
+        ],
+        "seedPopularity": 0.0483,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gregory the Great",
+        "aliases": [
+          "Gregory I"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Urban II",
+        "aliases": [],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alexander VI",
+        "aliases": [
+          "Rodrigo Borgia"
+        ],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Innocent III",
+        "aliases": [],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Julius II",
+        "aliases": [],
+        "seedPopularity": 0.0241,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Leo X",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pius IX",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leo XIII",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leo the Great",
+        "aliases": [
+          "Leo I"
+        ],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clement VII",
+        "aliases": [],
+        "seedPopularity": 0.0121,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sixtus IV",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Boniface VIII",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gregory VII",
+        "aliases": [],
+        "seedPopularity": 0.006,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Celestine V",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Formosus",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Popes through 2025"
+  },
+  {
+    "id": "hist-0033",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous historical document",
+    "answers": [
+      {
+        "canonical": "Declaration of Independence",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Magna Carta",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "US Constitution",
+        "aliases": [
+          "Constitution",
+          "United States Constitution"
+        ],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bill of Rights",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Emancipation Proclamation",
+        "aliases": [],
+        "seedPopularity": 0.1152,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gettysburg Address",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Communist Manifesto",
+        "aliases": [
+          "The Communist Manifesto"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Treaty of Versailles",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dead Sea Scrolls",
+        "aliases": [],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Universal Declaration of Human Rights",
+        "aliases": [
+          "UDHR"
+        ],
+        "seedPopularity": 0.0461,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Code of Hammurabi",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Domesday Book",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ninety-five Theses",
+        "aliases": [
+          "95 Theses"
+        ],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Federalist Papers",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mayflower Compact",
+        "aliases": [],
+        "seedPopularity": 0.023,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Articles of Confederation",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Declaration of the Rights of Man and of the Citizen",
+        "aliases": [
+          "Rights of Man"
+        ],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monroe Doctrine",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zimmermann Telegram",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Book of Kells",
+        "aliases": [],
+        "seedPopularity": 0.0115,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Balfour Declaration",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Edict of Nantes",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Peace of Westphalia",
+        "aliases": [
+          "Treaty of Westphalia"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Twelve Tables",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Edict of Milan",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0034",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a famous Native American from history",
+    "answers": [
+      {
+        "canonical": "Sitting Bull",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Crazy Horse",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Geronimo",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pocahontas",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sacagawea",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tecumseh",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Squanto",
+        "aliases": [
+          "Tisquantum"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chief Joseph",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Red Cloud",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cochise",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sequoyah",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jim Thorpe",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pontiac",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Black Hawk",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Massasoit",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Osceola",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quanah Parker",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black Elk",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wilma Mankiller",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Standing Bear",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Manuelito",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Metacom",
+        "aliases": [
+          "King Philip"
+        ],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hiawatha",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Ohiyesa",
+        "aliases": [
+          "Charles Eastman"
+        ],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0035",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a pioneer of early aviation",
+    "answers": [
+      {
+        "canonical": "Wright brothers",
+        "aliases": [
+          "Orville Wright",
+          "Wilbur Wright",
+          "Wright"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amelia Earhart",
+        "aliases": [
+          "Earhart"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charles Lindbergh",
+        "aliases": [
+          "Lindbergh"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Baron",
+        "aliases": [
+          "Manfred von Richthofen",
+          "Richthofen"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Howard Hughes",
+        "aliases": [],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chuck Yeager",
+        "aliases": [
+          "Yeager"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Louis Blériot",
+        "aliases": [
+          "Blériot"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bessie Coleman",
+        "aliases": [],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Montgolfier brothers",
+        "aliases": [
+          "Montgolfier"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Igor Sikorsky",
+        "aliases": [
+          "Sikorsky"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alberto Santos-Dumont",
+        "aliases": [
+          "Santos-Dumont"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Glenn Curtiss",
+        "aliases": [
+          "Curtiss"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Amy Johnson",
+        "aliases": [],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Otto Lilienthal",
+        "aliases": [
+          "Lilienthal"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jimmy Doolittle",
+        "aliases": [
+          "Doolittle"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eddie Rickenbacker",
+        "aliases": [
+          "Rickenbacker"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wiley Post",
+        "aliases": [],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antoine de Saint-Exupéry",
+        "aliases": [
+          "Saint-Exupéry"
+        ],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Beryl Markham",
+        "aliases": [],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Harriet Quimby",
+        "aliases": [],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "George Cayley",
+        "aliases": [
+          "Sir George Cayley"
+        ],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Samuel Langley",
+        "aliases": [
+          "Langley"
+        ],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0036",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Name a suffragist or women's rights pioneer",
+    "answers": [
+      {
+        "canonical": "Susan B. Anthony",
+        "aliases": [
+          "Susan Anthony"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Emmeline Pankhurst",
+        "aliases": [
+          "Pankhurst"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Elizabeth Cady Stanton",
+        "aliases": [
+          "Cady Stanton"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sojourner Truth",
+        "aliases": [],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gloria Steinem",
+        "aliases": [
+          "Steinem"
+        ],
+        "seedPopularity": 0.1165,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ruth Bader Ginsburg",
+        "aliases": [
+          "RBG"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mary Wollstonecraft",
+        "aliases": [
+          "Wollstonecraft"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Emily Davison",
+        "aliases": [
+          "Emily Wilding Davison"
+        ],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lucretia Mott",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alice Paul",
+        "aliases": [],
+        "seedPopularity": 0.0466,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Betty Friedan",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Simone de Beauvoir",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Millicent Fawcett",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ida B. Wells",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Christabel Pankhurst",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carrie Chapman Catt",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lucy Stone",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sylvia Pankhurst",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kate Sheppard",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Olympe de Gouges",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Victoria Woodhull",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Amelia Bloomer",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Annie Kenney",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Matilda Joslyn Gage",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0037",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Name a historical ruler known as \"the Great\"",
+    "answers": [
+      {
+        "canonical": "Alexander the Great",
+        "aliases": [
+          "Alexander"
+        ],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Peter the Great",
+        "aliases": [],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Catherine the Great",
+        "aliases": [],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alfred the Great",
+        "aliases": [],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frederick the Great",
+        "aliases": [],
+        "seedPopularity": 0.1253,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charlemagne",
+        "aliases": [
+          "Charles the Great"
+        ],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cyrus the Great",
+        "aliases": [],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Constantine the Great",
+        "aliases": [],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Herod the Great",
+        "aliases": [],
+        "seedPopularity": 0.0501,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ramesses the Great",
+        "aliases": [
+          "Ramesses II",
+          "Ramses II"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Akbar the Great",
+        "aliases": [
+          "Akbar"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Darius the Great",
+        "aliases": [
+          "Darius I"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ashoka the Great",
+        "aliases": [
+          "Ashoka"
+        ],
+        "seedPopularity": 0.0251,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kamehameha the Great",
+        "aliases": [
+          "Kamehameha I"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Casimir the Great",
+        "aliases": [
+          "Casimir III"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cnut the Great",
+        "aliases": [
+          "Canute the Great"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Otto the Great",
+        "aliases": [
+          "Otto I"
+        ],
+        "seedPopularity": 0.0125,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ivan the Great",
+        "aliases": [
+          "Ivan III"
+        ],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Antiochus the Great",
+        "aliases": [
+          "Antiochus III"
+        ],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Theodoric the Great",
+        "aliases": [],
+        "seedPopularity": 0.0063,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Shapur the Great",
+        "aliases": [
+          "Shapur II"
+        ],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Llywelyn the Great",
+        "aliases": [],
+        "seedPopularity": 0.0021,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0038",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a US Supreme Court justice",
+    "answers": [
+      {
+        "canonical": "Ruth Bader Ginsburg",
+        "aliases": [
+          "RBG",
+          "Ginsburg"
+        ],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "Clarence Thomas",
+        "aliases": [],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sonia Sotomayor",
+        "aliases": [
+          "Sotomayor"
+        ],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brett Kavanaugh",
+        "aliases": [
+          "Kavanaugh"
+        ],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amy Coney Barrett",
+        "aliases": [
+          "Barrett"
+        ],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "John Roberts",
+        "aliases": [
+          "Roberts"
+        ],
+        "seedPopularity": 0.0982,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thurgood Marshall",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antonin Scalia",
+        "aliases": [
+          "Scalia"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sandra Day O'Connor",
+        "aliases": [
+          "O'Connor"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ketanji Brown Jackson",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neil Gorsuch",
+        "aliases": [
+          "Gorsuch"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Samuel Alito",
+        "aliases": [
+          "Alito"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Elena Kagan",
+        "aliases": [
+          "Kagan"
+        ],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stephen Breyer",
+        "aliases": [
+          "Breyer"
+        ],
+        "seedPopularity": 0.0196,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Anthony Kennedy",
+        "aliases": [],
+        "seedPopularity": 0.0196,
+        "tier": "rare"
+      },
+      {
+        "canonical": "John Marshall",
+        "aliases": [],
+        "seedPopularity": 0.0196,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Earl Warren",
+        "aliases": [],
+        "seedPopularity": 0.0196,
+        "tier": "rare"
+      },
+      {
+        "canonical": "William Rehnquist",
+        "aliases": [
+          "Rehnquist"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oliver Wendell Holmes Jr.",
+        "aliases": [
+          "Oliver Wendell Holmes"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "David Souter",
+        "aliases": [
+          "Souter"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Paul Stevens",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Louis Brandeis",
+        "aliases": [
+          "Brandeis"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "William Howard Taft",
+        "aliases": [
+          "Taft"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "John Jay",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Roger Taney",
+        "aliases": [
+          "Taney"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Harry Blackmun",
+        "aliases": [
+          "Blackmun"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Justices through 2025"
+  },
+  {
+    "id": "hist-0039",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a famous figure from the Wild West",
+    "answers": [
+      {
+        "canonical": "Billy the Kid",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jesse James",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wyatt Earp",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Buffalo Bill",
+        "aliases": [
+          "Buffalo Bill Cody",
+          "William Cody"
+        ],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Annie Oakley",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wild Bill Hickok",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Doc Holliday",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Calamity Jane",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Butch Cassidy",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sundance Kid",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Davy Crockett",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kit Carson",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bat Masterson",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pat Garrett",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Belle Starr",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Judge Roy Bean",
+        "aliases": [
+          "Roy Bean"
+        ],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bass Reeves",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Wesley Hardin",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black Bart",
+        "aliases": [
+          "Charles Boles"
+        ],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Johnny Ringo",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ike Clanton",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pearl Hart",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Black Jack Ketchum",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Tom Horn",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0040",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a city from the ancient world",
+    "answers": [
+      {
+        "canonical": "Rome",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Athens",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Troy",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Babylon",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pompeii",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sparta",
+        "aliases": [],
+        "seedPopularity": 0.0992,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carthage",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alexandria",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jerusalem",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Constantinople",
+        "aliases": [
+          "Byzantium"
+        ],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thebes",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Memphis",
+        "aliases": [],
+        "seedPopularity": 0.0397,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Petra",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Persepolis",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ur",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nineveh",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tenochtitlan",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Knossos",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Teotihuacan",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jericho",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mohenjo-daro",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Herculaneum",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uruk",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Palmyra",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Babylon's rival Assur",
+        "aliases": [
+          "Assur",
+          "Ashur"
+        ],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Harappa",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Çatalhöyük",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  }
+]

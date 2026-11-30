@@ -1,0 +1,7821 @@
+[
+  {
+    "id": "game-0001",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Pokémon",
+    "answers": [
+      {
+        "canonical": "Pikachu",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charizard",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bulbasaur",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Squirtle",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charmander",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jigglypuff",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eevee",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mewtwo",
+        "aliases": [],
+        "seedPopularity": 0.0785,
+        "tier": "common"
+      },
+      {
+        "canonical": "Snorlax",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Psyduck",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gengar",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Meowth",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mew",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lucario",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Magikarp",
+        "aliases": [],
+        "seedPopularity": 0.0314,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gyarados",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dragonite",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vaporeon",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Machamp",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Onix",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Togepi",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ditto",
+        "aliases": [],
+        "seedPopularity": 0.0157,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Greninja",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blaziken",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Garchomp",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rayquaza",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wooper",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Spheal",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Stunfisk",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Dhelmise",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0002",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a character from the Super Mario games",
+    "answers": [
+      {
+        "canonical": "Mario",
+        "aliases": [],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Luigi",
+        "aliases": [],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Princess Peach",
+        "aliases": [
+          "Peach"
+        ],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bowser",
+        "aliases": [
+          "King Koopa"
+        ],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yoshi",
+        "aliases": [],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toad",
+        "aliases": [],
+        "seedPopularity": 0.0969,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wario",
+        "aliases": [],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Waluigi",
+        "aliases": [],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Princess Daisy",
+        "aliases": [
+          "Daisy"
+        ],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [
+          "DK"
+        ],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rosalina",
+        "aliases": [],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bowser Jr.",
+        "aliases": [
+          "Bowser Junior"
+        ],
+        "seedPopularity": 0.0388,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toadette",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Koopa Troopa",
+        "aliases": [
+          "Koopa"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Goomba",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boo",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Birdo",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shy Guy",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kamek",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lakitu",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Professor E. Gadd",
+        "aliases": [
+          "E. Gadd"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pauline",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dry Bones",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "King Boo",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Petey Piranha",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nabbit",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wart",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0003",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Nintendo game console",
+    "answers": [
+      {
+        "canonical": "Nintendo Switch",
+        "aliases": [
+          "Switch"
+        ],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wii",
+        "aliases": [
+          "Nintendo Wii"
+        ],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nintendo 64",
+        "aliases": [
+          "N64"
+        ],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "Game Boy",
+        "aliases": [],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nintendo DS",
+        "aliases": [
+          "DS"
+        ],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "NES",
+        "aliases": [
+          "Nintendo Entertainment System"
+        ],
+        "seedPopularity": 0.0997,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Nintendo",
+        "aliases": [
+          "SNES",
+          "Super Nintendo Entertainment System"
+        ],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "GameCube",
+        "aliases": [
+          "Nintendo GameCube"
+        ],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wii U",
+        "aliases": [],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nintendo 3DS",
+        "aliases": [
+          "3DS"
+        ],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Game Boy Advance",
+        "aliases": [
+          "GBA"
+        ],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nintendo Switch 2",
+        "aliases": [
+          "Switch 2"
+        ],
+        "seedPopularity": 0.0399,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Game Boy Color",
+        "aliases": [
+          "GBC"
+        ],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nintendo DSi",
+        "aliases": [
+          "DSi"
+        ],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nintendo 2DS",
+        "aliases": [
+          "2DS"
+        ],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nintendo Switch Lite",
+        "aliases": [
+          "Switch Lite"
+        ],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Game Boy Advance SP",
+        "aliases": [
+          "GBA SP"
+        ],
+        "seedPopularity": 0.0199,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Virtual Boy",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Famicom",
+        "aliases": [
+          "Family Computer"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "New Nintendo 3DS",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Game Boy Pocket",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nintendo DS Lite",
+        "aliases": [
+          "DS Lite"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Game & Watch",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Super Famicom",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Game Boy Micro",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Color TV-Game",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0004",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a video game console not made by Nintendo",
+    "answers": [
+      {
+        "canonical": "PlayStation 5",
+        "aliases": [
+          "PS5"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "PlayStation 4",
+        "aliases": [
+          "PS4"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "PlayStation 2",
+        "aliases": [
+          "PS2"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "PlayStation",
+        "aliases": [
+          "PS1",
+          "PSX",
+          "PlayStation 1"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Xbox One",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Xbox 360",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Xbox Series X",
+        "aliases": [],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "Xbox",
+        "aliases": [
+          "Original Xbox"
+        ],
+        "seedPopularity": 0.0801,
+        "tier": "common"
+      },
+      {
+        "canonical": "PlayStation 3",
+        "aliases": [
+          "PS3"
+        ],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "PSP",
+        "aliases": [
+          "PlayStation Portable"
+        ],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sega Genesis",
+        "aliases": [
+          "Genesis",
+          "Mega Drive",
+          "Sega Mega Drive"
+        ],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dreamcast",
+        "aliases": [
+          "Sega Dreamcast"
+        ],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Xbox Series S",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Atari 2600",
+        "aliases": [],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "PS Vita",
+        "aliases": [
+          "PlayStation Vita",
+          "Vita"
+        ],
+        "seedPopularity": 0.032,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Steam Deck",
+        "aliases": [],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sega Saturn",
+        "aliases": [
+          "Saturn"
+        ],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Game Gear",
+        "aliases": [
+          "Sega Game Gear"
+        ],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Master System",
+        "aliases": [
+          "Sega Master System"
+        ],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Atari Jaguar",
+        "aliases": [
+          "Jaguar"
+        ],
+        "seedPopularity": 0.016,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Neo Geo",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "TurboGrafx-16",
+        "aliases": [
+          "TurboGrafx",
+          "PC Engine"
+        ],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "3DO",
+        "aliases": [
+          "3DO Interactive Multiplayer"
+        ],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "ColecoVision",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Intellivision",
+        "aliases": [],
+        "seedPopularity": 0.008,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magnavox Odyssey",
+        "aliases": [
+          "Odyssey"
+        ],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Atari Lynx",
+        "aliases": [
+          "Lynx"
+        ],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ouya",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vectrex",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "N-Gage",
+        "aliases": [
+          "Nokia N-Gage"
+        ],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0005",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a mob in Minecraft",
+    "answers": [
+      {
+        "canonical": "Creeper",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zombie",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skeleton",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Enderman",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spider",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pig",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cow",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sheep",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chicken",
+        "aliases": [],
+        "seedPopularity": 0.0686,
+        "tier": "common"
+      },
+      {
+        "canonical": "Villager",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ender Dragon",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wither",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Witch",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Slime",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wolf",
+        "aliases": [
+          "Dog"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Iron Golem",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Horse",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ghast",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Blaze",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zombified Piglin",
+        "aliases": [
+          "Zombie Piglin",
+          "Zombie Pigman"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Piglin",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Axolotl",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Warden",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cat",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mooshroom",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phantom",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Guardian",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shulker",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Silverfish",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Evoker",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Endermite",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Strider",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vex",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hoglin",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Zoglin",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Elder Guardian",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0006",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a video game published by Rockstar Games",
+    "answers": [
+      {
+        "canonical": "Grand Theft Auto V",
+        "aliases": [
+          "GTA V"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Dead Redemption 2",
+        "aliases": [
+          "RDR2",
+          "Red Dead 2"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grand Theft Auto: San Andreas",
+        "aliases": [
+          "GTA San Andreas",
+          "San Andreas"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grand Theft Auto: Vice City",
+        "aliases": [
+          "GTA Vice City",
+          "Vice City"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Dead Redemption",
+        "aliases": [
+          "RDR",
+          "Red Dead"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grand Theft Auto IV",
+        "aliases": [
+          "GTA IV"
+        ],
+        "seedPopularity": 0.0955,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grand Theft Auto III",
+        "aliases": [
+          "GTA III"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bully",
+        "aliases": [
+          "Canis Canem Edit"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Max Payne 3",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "L.A. Noire",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "GTA Online",
+        "aliases": [
+          "Grand Theft Auto Online"
+        ],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Midnight Club",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Manhunt",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grand Theft Auto",
+        "aliases": [
+          "GTA 1",
+          "Grand Theft Auto 1"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grand Theft Auto: Liberty City Stories",
+        "aliases": [
+          "Liberty City Stories",
+          "GTA Liberty City Stories"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grand Theft Auto: Vice City Stories",
+        "aliases": [
+          "Vice City Stories",
+          "GTA Vice City Stories"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grand Theft Auto: Chinatown Wars",
+        "aliases": [
+          "Chinatown Wars",
+          "GTA Chinatown Wars"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Red Dead Online",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grand Theft Auto 2",
+        "aliases": [
+          "GTA 2"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Warriors",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red Dead Revolver",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manhunt 2",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Max Payne 2",
+        "aliases": [
+          "Max Payne 2: The Fall of Max Payne"
+        ],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Midnight Club: Los Angeles",
+        "aliases": [],
+        "seedPopularity": 0.0096,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rockstar Games Presents Table Tennis",
+        "aliases": [
+          "Table Tennis",
+          "Rockstar Table Tennis"
+        ],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "State of Emergency",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Grand Theft Auto: London 1969",
+        "aliases": [
+          "London 1969",
+          "GTA London"
+        ],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Smuggler's Run",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0007",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Call of Duty game",
+    "answers": [
+      {
+        "canonical": "Call of Duty: Modern Warfare",
+        "aliases": [
+          "Modern Warfare",
+          "Call of Duty 4",
+          "MW",
+          "COD 4"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops",
+        "aliases": [
+          "Black Ops",
+          "BO1"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Warzone",
+        "aliases": [
+          "Warzone"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Modern Warfare 2",
+        "aliases": [
+          "Modern Warfare 2",
+          "MW2"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops II",
+        "aliases": [
+          "Black Ops 2",
+          "BO2"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: World at War",
+        "aliases": [
+          "World at War",
+          "WaW"
+        ],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Modern Warfare 3",
+        "aliases": [
+          "Modern Warfare 3",
+          "MW3"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Ghosts",
+        "aliases": [
+          "Ghosts"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops III",
+        "aliases": [
+          "Black Ops 3",
+          "BO3"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: WWII",
+        "aliases": [
+          "WWII",
+          "WW2",
+          "Call of Duty World War 2"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Advanced Warfare",
+        "aliases": [
+          "Advanced Warfare"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops Cold War",
+        "aliases": [
+          "Black Ops Cold War",
+          "Cold War"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops 6",
+        "aliases": [
+          "Black Ops 6",
+          "BO6"
+        ],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Infinite Warfare",
+        "aliases": [
+          "Infinite Warfare"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty: Vanguard",
+        "aliases": [
+          "Vanguard"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops 4",
+        "aliases": [
+          "Black Ops 4",
+          "BO4"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty: Mobile",
+        "aliases": [
+          "COD Mobile"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty 2",
+        "aliases": [
+          "COD 2"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops 7",
+        "aliases": [
+          "Black Ops 7",
+          "BO7"
+        ],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty",
+        "aliases": [
+          "Call of Duty 1",
+          "COD 1"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Call of Duty 3",
+        "aliases": [
+          "COD 3"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Call of Duty: Modern Warfare Remastered",
+        "aliases": [
+          "Modern Warfare Remastered"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Call of Duty: Finest Hour",
+        "aliases": [
+          "Finest Hour"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Call of Duty: United Offensive",
+        "aliases": [
+          "United Offensive"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Call of Duty 2: Big Red One",
+        "aliases": [
+          "Big Red One"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Call of Duty: Black Ops Declassified",
+        "aliases": [
+          "Black Ops Declassified"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Call of Duty: Roads to Victory",
+        "aliases": [
+          "Roads to Victory"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0008",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name an item from The Legend of Zelda games",
+    "answers": [
+      {
+        "canonical": "Master Sword",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hylian Shield",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Boomerang",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bow",
+        "aliases": [
+          "Hero's Bow",
+          "Bow and Arrow"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bomb",
+        "aliases": [
+          "Bombs"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Triforce",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ocarina",
+        "aliases": [
+          "Ocarina of Time"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rupee",
+        "aliases": [
+          "Rupees"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hookshot",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Heart Container",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bottle",
+        "aliases": [
+          "Empty Bottle"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Slingshot",
+        "aliases": [
+          "Fairy Slingshot"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paraglider",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sheikah Slate",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Iron Boots",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hover Boots",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lens of Truth",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deku Stick",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Megaton Hammer",
+        "aliases": [
+          "Hammer"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mirror Shield",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lantern",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deku Nut",
+        "aliases": [
+          "Deku Nuts"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pegasus Boots",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clawshot",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fire Rod",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wind Waker",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gale Boomerang",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Roc's Feather",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Spinner",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bug-Catching Net",
+        "aliases": [
+          "Bug Net"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0009",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a character from The Legend of Zelda games",
+    "answers": [
+      {
+        "canonical": "Link",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Princess Zelda",
+        "aliases": [
+          "Zelda"
+        ],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ganondorf",
+        "aliases": [
+          "Ganon"
+        ],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Navi",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Epona",
+        "aliases": [],
+        "seedPopularity": 0.1066,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sheik",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Impa",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Midna",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tingle",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Skull Kid",
+        "aliases": [],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Great Deku Tree",
+        "aliases": [
+          "Deku Tree"
+        ],
+        "seedPopularity": 0.0426,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Princess Ruto",
+        "aliases": [
+          "Ruto"
+        ],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Saria",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Darunia",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Malon",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mipha",
+        "aliases": [],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Prince Sidon",
+        "aliases": [
+          "Sidon"
+        ],
+        "seedPopularity": 0.0213,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Beedle",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Revali",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Urbosa",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Daruk",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tetra",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zant",
+        "aliases": [],
+        "seedPopularity": 0.0107,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ghirahim",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vaati",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kaepora Gaebora",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Happy Mask Salesman",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Groose",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0010",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Street Fighter character",
+    "answers": [
+      {
+        "canonical": "Ryu",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ken",
+        "aliases": [
+          "Ken Masters"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chun-Li",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Guile",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blanka",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zangief",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "M. Bison",
+        "aliases": [
+          "Bison",
+          "Dictator"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "E. Honda",
+        "aliases": [
+          "Honda",
+          "Edmond Honda"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dhalsim",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sagat",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Akuma",
+        "aliases": [
+          "Gouki"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cammy",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vega",
+        "aliases": [
+          "Claw"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Balrog",
+        "aliases": [
+          "Boxer"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sakura",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dan",
+        "aliases": [
+          "Dan Hibiki"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Juri",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fei Long",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dee Jay",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "T. Hawk",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Guy",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cody",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rose",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ibuki",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Luke",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gen",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rolento",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Makoto",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Necalli",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0011",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Mortal Kombat character",
+    "answers": [
+      {
+        "canonical": "Scorpion",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sub-Zero",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Raiden",
+        "aliases": [
+          "Rayden"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Liu Kang",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sonya Blade",
+        "aliases": [
+          "Sonya"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Johnny Cage",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kitana",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mileena",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shao Kahn",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Goro",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kano",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jax",
+        "aliases": [
+          "Jax Briggs"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shang Tsung",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kung Lao",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Reptile",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Baraka",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Smoke",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Noob Saibot",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jade",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cassie Cage",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sindel",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quan Chi",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ermac",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kabal",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nightwolf",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shinnok",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kotal Kahn",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "D'Vorah",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Stryker",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0012",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Sonic the Hedgehog character",
+    "answers": [
+      {
+        "canonical": "Sonic",
+        "aliases": [
+          "Sonic the Hedgehog"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tails",
+        "aliases": [
+          "Miles Prower"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Knuckles",
+        "aliases": [
+          "Knuckles the Echidna"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dr. Eggman",
+        "aliases": [
+          "Eggman",
+          "Dr. Robotnik",
+          "Robotnik"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amy Rose",
+        "aliases": [
+          "Amy"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shadow",
+        "aliases": [
+          "Shadow the Hedgehog"
+        ],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rouge",
+        "aliases": [
+          "Rouge the Bat"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Silver",
+        "aliases": [
+          "Silver the Hedgehog"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Metal Sonic",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cream",
+        "aliases": [
+          "Cream the Rabbit"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Big the Cat",
+        "aliases": [
+          "Big"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blaze",
+        "aliases": [
+          "Blaze the Cat"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chaos",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Espio",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vector",
+        "aliases": [
+          "Vector the Crocodile"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charmy",
+        "aliases": [
+          "Charmy Bee"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "E-123 Omega",
+        "aliases": [
+          "Omega"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cheese",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tikal",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Infinite",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jet",
+        "aliases": [
+          "Jet the Hawk"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mighty",
+        "aliases": [
+          "Mighty the Armadillo"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Orbot",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ray the Flying Squirrel",
+        "aliases": [
+          "Ray"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Cubot",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0013",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a classic arcade game",
+    "answers": [
+      {
+        "canonical": "Pac-Man",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Space Invaders",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Galaga",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Asteroids",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pong",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frogger",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Centipede",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ms. Pac-Man",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Street Fighter II",
+        "aliases": [
+          "Street Fighter"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mortal Kombat",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dig Dug",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Q*bert",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Missile Command",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Defender",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Galaxian",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Teenage Mutant Ninja Turtles",
+        "aliases": [
+          "TMNT"
+        ],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Double Dragon",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bubble Bobble",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gauntlet",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paperboy",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Joust",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dragon's Lair",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Out Run",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tempest",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Robotron: 2084",
+        "aliases": [
+          "Robotron"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "BurgerTime",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Berzerk",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0014",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a video game company",
+    "answers": [
+      {
+        "canonical": "Nintendo",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sony",
+        "aliases": [
+          "PlayStation",
+          "Sony Interactive Entertainment"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Microsoft",
+        "aliases": [
+          "Xbox"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Electronic Arts",
+        "aliases": [
+          "EA"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ubisoft",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Activision",
+        "aliases": [],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rockstar Games",
+        "aliases": [
+          "Rockstar"
+        ],
+        "seedPopularity": 0.0857,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sega",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Capcom",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Square Enix",
+        "aliases": [
+          "Square",
+          "Enix"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bandai Namco",
+        "aliases": [
+          "Namco"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blizzard",
+        "aliases": [
+          "Blizzard Entertainment"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Epic Games",
+        "aliases": [
+          "Epic"
+        ],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Valve",
+        "aliases": [],
+        "seedPopularity": 0.0343,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bethesda",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Konami",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Riot Games",
+        "aliases": [
+          "Riot"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mojang",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Naughty Dog",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bungie",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "CD Projekt",
+        "aliases": [
+          "CD Projekt Red"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "FromSoftware",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Take-Two Interactive",
+        "aliases": [
+          "Take-Two",
+          "2K"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Game Freak",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Insomniac Games",
+        "aliases": [
+          "Insomniac"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "id Software",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Supercell",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Treyarch",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Atlus",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0015",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a popular mobile game",
+    "answers": [
+      {
+        "canonical": "Candy Crush",
+        "aliases": [
+          "Candy Crush Saga"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Angry Birds",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pokémon Go",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Clash of Clans",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Subway Surfers",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Temple Run",
+        "aliases": [],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Flappy Bird",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fruit Ninja",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Clash Royale",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Among Us",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Plants vs. Zombies",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Brawl Stars",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Words With Friends",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "PUBG Mobile",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Call of Duty: Mobile",
+        "aliases": [
+          "COD Mobile"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cut the Rope",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Doodle Jump",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Free Fire",
+        "aliases": [
+          "Garena Free Fire"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crossy Road",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Genshin Impact",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hay Day",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jetpack Joyride",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Coin Master",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Geometry Dash",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monument Valley",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hill Climb Racing",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Royal Match",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mobile Legends",
+        "aliases": [
+          "Mobile Legends: Bang Bang"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0016",
+    "category": "gaming",
+    "difficulty": "hard",
+    "prompt": "Name a battle royale video game",
+    "answers": [
+      {
+        "canonical": "Fortnite",
+        "aliases": [],
+        "seedPopularity": 0.1167,
+        "tier": "common"
+      },
+      {
+        "canonical": "PUBG",
+        "aliases": [
+          "PlayerUnknown's Battlegrounds",
+          "PUBG Battlegrounds"
+        ],
+        "seedPopularity": 0.1167,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apex Legends",
+        "aliases": [
+          "Apex"
+        ],
+        "seedPopularity": 0.1167,
+        "tier": "common"
+      },
+      {
+        "canonical": "Call of Duty: Warzone",
+        "aliases": [
+          "Warzone"
+        ],
+        "seedPopularity": 0.1167,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fall Guys",
+        "aliases": [],
+        "seedPopularity": 0.1167,
+        "tier": "common"
+      },
+      {
+        "canonical": "Free Fire",
+        "aliases": [
+          "Garena Free Fire"
+        ],
+        "seedPopularity": 0.0467,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "H1Z1",
+        "aliases": [
+          "Z1 Battle Royale"
+        ],
+        "seedPopularity": 0.0467,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tetris 99",
+        "aliases": [],
+        "seedPopularity": 0.0467,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Call of Duty: Blackout",
+        "aliases": [
+          "Blackout"
+        ],
+        "seedPopularity": 0.0467,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stumble Guys",
+        "aliases": [],
+        "seedPopularity": 0.0467,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Battlefield V Firestorm",
+        "aliases": [
+          "Firestorm"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Realm Royale",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Mario 35",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Naraka: Bladepoint",
+        "aliases": [
+          "Naraka"
+        ],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hyper Scape",
+        "aliases": [],
+        "seedPopularity": 0.0233,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spellbreak",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Totally Accurate Battlegrounds",
+        "aliases": [
+          "TABG"
+        ],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Super Animal Royale",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Culling",
+        "aliases": [],
+        "seedPopularity": 0.0117,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rumbleverse",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Darwin Project",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ring of Elysium",
+        "aliases": [],
+        "seedPopularity": 0.0058,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Islands of Nyne",
+        "aliases": [],
+        "seedPopularity": 0.0019,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0017",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a racing video game series",
+    "answers": [
+      {
+        "canonical": "Mario Kart",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gran Turismo",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Need for Speed",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Forza",
+        "aliases": [
+          "Forza Horizon",
+          "Forza Motorsport"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Crash Team Racing",
+        "aliases": [
+          "CTR"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Burnout",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "F1",
+        "aliases": [
+          "Formula 1"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Asphalt",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dirt",
+        "aliases": [
+          "Colin McRae Dirt"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Project Gotham Racing",
+        "aliases": [
+          "PGR"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ridge Racer",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "F-Zero",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wipeout",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Diddy Kong Racing",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Midnight Club",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Crew",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trackmania",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grid",
+        "aliases": [
+          "Race Driver: Grid"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cruis'n USA",
+        "aliases": [
+          "Cruis'n"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Daytona USA",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hot Wheels Unleashed",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Colin McRae Rally",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Excite Truck",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sonic Racing",
+        "aliases": [
+          "Sonic & Sega All-Stars Racing",
+          "Team Sonic Racing"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Real Racing",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Initial D Arcade Stage",
+        "aliases": [
+          "Initial D"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0018",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a sports video game series",
+    "answers": [
+      {
+        "canonical": "FIFA",
+        "aliases": [
+          "EA Sports FC",
+          "EA FC"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Madden NFL",
+        "aliases": [
+          "Madden"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "NBA 2K",
+        "aliases": [
+          "2K"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wii Sports",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tony Hawk's Pro Skater",
+        "aliases": [
+          "Tony Hawk"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pro Evolution Soccer",
+        "aliases": [
+          "PES",
+          "eFootball"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "NHL",
+        "aliases": [
+          "EA Sports NHL"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "MLB The Show",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mario Tennis",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rocket League",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mario Golf",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "NBA Jam",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "NBA Live",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fight Night",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skate",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mario Strikers",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "WWE 2K",
+        "aliases": [
+          "WWE",
+          "SmackDown"
+        ],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "SSX",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "PGA Tour",
+        "aliases": [
+          "Tiger Woods PGA Tour"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Football Manager",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Punch-Out!!",
+        "aliases": [
+          "Mike Tyson's Punch-Out"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mario & Sonic at the Olympic Games",
+        "aliases": [
+          "Mario and Sonic"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "NFL Blitz",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Virtua Tennis",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "EA Sports UFC",
+        "aliases": [
+          "UFC"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Backyard Baseball",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0019",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a famous video game character",
+    "answers": [
+      {
+        "canonical": "Mario",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sonic",
+        "aliases": [
+          "Sonic the Hedgehog"
+        ],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pikachu",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Link",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lara Croft",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pac-Man",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Master Chief",
+        "aliases": [],
+        "seedPopularity": 0.0843,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kratos",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Steve",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crash Bandicoot",
+        "aliases": [
+          "Crash"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kirby",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luigi",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spyro",
+        "aliases": [],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Samus Aran",
+        "aliases": [
+          "Samus"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Solid Snake",
+        "aliases": [
+          "Snake"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cloud Strife",
+        "aliases": [
+          "Cloud"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mega Man",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Geralt",
+        "aliases": [
+          "Geralt of Rivia"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nathan Drake",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ezio",
+        "aliases": [
+          "Ezio Auditore"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Arthur Morgan",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gordon Freeman",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Doomguy",
+        "aliases": [
+          "Doom Slayer"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rayman",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Agent 47",
+        "aliases": [],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sackboy",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bayonetta",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Aloy",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sly Cooper",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0020",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a human character from Pokémon",
+    "answers": [
+      {
+        "canonical": "Ash Ketchum",
+        "aliases": [
+          "Ash"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Misty",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brock",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Professor Oak",
+        "aliases": [
+          "Oak"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jessie",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "James",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gary Oak",
+        "aliases": [
+          "Gary",
+          "Blue"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nurse Joy",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Officer Jenny",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Giovanni",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Red",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "May",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dawn",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Serena",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cynthia",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Iris",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tracey",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Max",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sabrina",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Erika",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lt. Surge",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lance",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cilan",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clemont",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lillie",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Professor Kukui",
+        "aliases": [
+          "Kukui"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Delia Ketchum",
+        "aliases": [
+          "Delia"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0021",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a starter Pokémon",
+    "answers": [
+      {
+        "canonical": "Bulbasaur",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charmander",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Squirtle",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pikachu",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eevee",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mudkip",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cyndaquil",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Totodile",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chikorita",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Torchic",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Piplup",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Treecko",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Froakie",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rowlet",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Litten",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Turtwig",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chimchar",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oshawott",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Popplio",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tepig",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Snivy",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fennekin",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scorbunny",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grookey",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sobble",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chespin",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sprigatito",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Fuecoco",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Quaxly",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "First partner Pokémon from the main-series games, base forms (plus Pikachu and Eevee from Yellow / Let's Go)"
+  },
+  {
+    "id": "game-0022",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a horror video game",
+    "answers": [
+      {
+        "canonical": "Resident Evil",
+        "aliases": [],
+        "seedPopularity": 0.1014,
+        "tier": "common"
+      },
+      {
+        "canonical": "Silent Hill",
+        "aliases": [],
+        "seedPopularity": 0.1014,
+        "tier": "common"
+      },
+      {
+        "canonical": "Five Nights at Freddy's",
+        "aliases": [
+          "FNAF"
+        ],
+        "seedPopularity": 0.1014,
+        "tier": "common"
+      },
+      {
+        "canonical": "Outlast",
+        "aliases": [],
+        "seedPopularity": 0.1014,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dead Space",
+        "aliases": [],
+        "seedPopularity": 0.1014,
+        "tier": "common"
+      },
+      {
+        "canonical": "Until Dawn",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amnesia: The Dark Descent",
+        "aliases": [
+          "Amnesia"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alien: Isolation",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Phasmophobia",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dead by Daylight",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Little Nightmares",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Poppy Playtime",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Evil Within",
+        "aliases": [],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slender: The Eight Pages",
+        "aliases": [
+          "Slender",
+          "Slenderman"
+        ],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bendy and the Ink Machine",
+        "aliases": [
+          "Bendy"
+        ],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Layers of Fear",
+        "aliases": [],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alan Wake",
+        "aliases": [],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lethal Company",
+        "aliases": [],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Granny",
+        "aliases": [],
+        "seedPopularity": 0.0203,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fatal Frame",
+        "aliases": [
+          "Project Zero"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "SOMA",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "P.T.",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Doki Doki Literature Club",
+        "aliases": [
+          "DDLC"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "F.E.A.R.",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dino Crisis",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Clock Tower",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Condemned",
+        "aliases": [
+          "Condemned: Criminal Origins"
+        ],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Siren",
+        "aliases": [
+          "Forbidden Siren"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0023",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a video game series published by Nintendo",
+    "answers": [
+      {
+        "canonical": "The Legend of Zelda",
+        "aliases": [
+          "Zelda"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario",
+        "aliases": [
+          "Mario"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pokémon",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mario Kart",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Smash Bros.",
+        "aliases": [
+          "Smash Bros",
+          "Smash"
+        ],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Animal Crossing",
+        "aliases": [],
+        "seedPopularity": 0.0984,
+        "tier": "common"
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kirby",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Metroid",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Splatoon",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mario Party",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pikmin",
+        "aliases": [],
+        "seedPopularity": 0.0393,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fire Emblem",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Star Fox",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Luigi's Mansion",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wii Sports",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paper Mario",
+        "aliases": [],
+        "seedPopularity": 0.0197,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Xenoblade Chronicles",
+        "aliases": [
+          "Xenoblade"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "F-Zero",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "WarioWare",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kid Icarus",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "EarthBound",
+        "aliases": [
+          "Mother"
+        ],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Punch-Out!!",
+        "aliases": [],
+        "seedPopularity": 0.0098,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Advance Wars",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Golden Sun",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ice Climber",
+        "aliases": [
+          "Ice Climbers"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Excitebike",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0024",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a block in Minecraft",
+    "answers": [
+      {
+        "canonical": "Dirt",
+        "aliases": [],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grass Block",
+        "aliases": [
+          "Grass"
+        ],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stone",
+        "aliases": [],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cobblestone",
+        "aliases": [],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wood",
+        "aliases": [
+          "Log",
+          "Oak Log"
+        ],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "TNT",
+        "aliases": [],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sand",
+        "aliases": [],
+        "seedPopularity": 0.0829,
+        "tier": "common"
+      },
+      {
+        "canonical": "Diamond Ore",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Obsidian",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Planks",
+        "aliases": [
+          "Wooden Planks",
+          "Oak Planks",
+          "Wood Planks"
+        ],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crafting Table",
+        "aliases": [
+          "Workbench"
+        ],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Glass",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bedrock",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Furnace",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chest",
+        "aliases": [],
+        "seedPopularity": 0.0331,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gravel",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Iron Ore",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coal Ore",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Netherrack",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wool",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bookshelf",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Glowstone",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soul Sand",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "End Stone",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Deepslate",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Redstone Ore",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Note Block",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sea Lantern",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Observer",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sculk Sensor",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0025",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name an item in Mario Kart",
+    "answers": [
+      {
+        "canonical": "Banana",
+        "aliases": [
+          "Banana Peel"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Green Shell",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Red Shell",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blue Shell",
+        "aliases": [
+          "Spiny Shell",
+          "Spiny"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mushroom",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Star",
+        "aliases": [
+          "Super Star"
+        ],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lightning",
+        "aliases": [
+          "Lightning Bolt"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bob-omb",
+        "aliases": [
+          "Bomb"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Golden Mushroom",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bullet Bill",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blooper",
+        "aliases": [
+          "Squid",
+          "Ink"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fake Item Box",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boo",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Horn",
+        "aliases": [
+          "Horn"
+        ],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fire Flower",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coin",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thunder Cloud",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boomerang Flower",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Piranha Plant",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Super Leaf",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mega Mushroom",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "POW Block",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Feather",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lucky 7",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Crazy Eight",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bowser's Shell",
+        "aliases": [
+          "Bowser Shell"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Chain Chomp",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0026",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name an Overwatch hero",
+    "answers": [
+      {
+        "canonical": "Tracer",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mercy",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Reinhardt",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Genji",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "D.Va",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Widowmaker",
+        "aliases": [],
+        "seedPopularity": 0.0912,
+        "tier": "common"
+      },
+      {
+        "canonical": "Soldier: 76",
+        "aliases": [
+          "Soldier"
+        ],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Reaper",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hanzo",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mei",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Winston",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Junkrat",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pharah",
+        "aliases": [],
+        "seedPopularity": 0.0365,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lúcio",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bastion",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Roadhog",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cassidy",
+        "aliases": [
+          "McCree"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ana",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moira",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zarya",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Torbjörn",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Symmetra",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sombra",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zenyatta",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kiriko",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brigitte",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wrecking Ball",
+        "aliases": [
+          "Hammond"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lifeweaver",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ramattra",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mauga",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0027",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name an original Fortnite outfit (skin)",
+    "answers": [
+      {
+        "canonical": "Jonesy",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Peely",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Raven",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Midas",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fishstick",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skull Trooper",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Renegade Raider",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Drift",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Meowscles",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Black Knight",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cuddle Team Leader",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aura",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crystal",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ghoul Trooper",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brite Bomber",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Foundation",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dark Voyager",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lynx",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tomatohead",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jules",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Raptor",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Omega",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leviathan",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Carbide",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Toona Fish",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Calamity",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Epic's own Fortnite characters, not collaboration skins"
+  },
+  {
+    "id": "game-0028",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a Legendary or Mythical Pokémon",
+    "answers": [
+      {
+        "canonical": "Mewtwo",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mew",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lugia",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rayquaza",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Articuno",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zapdos",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Moltres",
+        "aliases": [],
+        "seedPopularity": 0.0849,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ho-Oh",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Groudon",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kyogre",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Celebi",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arceus",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jirachi",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dialga",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Palkia",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Giratina",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Entei",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Suicune",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Raikou",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deoxys",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Darkrai",
+        "aliases": [],
+        "seedPopularity": 0.017,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Latios",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Latias",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zekrom",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Reshiram",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zacian",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Solgaleo",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zeraora",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cresselia",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Marshadow",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Terapagos",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Volcanion",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0029",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a character from Animal Crossing",
+    "answers": [
+      {
+        "canonical": "Tom Nook",
+        "aliases": [
+          "Nook"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Isabelle",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "K.K. Slider",
+        "aliases": [
+          "K.K.",
+          "Totakeke"
+        ],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blathers",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Timmy",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tommy",
+        "aliases": [],
+        "seedPopularity": 0.092,
+        "tier": "common"
+      },
+      {
+        "canonical": "Celeste",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mabel",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sable",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Redd",
+        "aliases": [
+          "Crazy Redd",
+          "Jolly Redd"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kapp'n",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mr. Resetti",
+        "aliases": [
+          "Resetti"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Daisy Mae",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gulliver",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brewster",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pelly",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phyllis",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Label",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rover",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Raymond",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flick",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "C.J.",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leif",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harvey",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pete",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wisp",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saharah",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Katrina",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Digby",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0030",
+    "category": "gaming",
+    "difficulty": "hard",
+    "prompt": "Name a video game made by Valve",
+    "answers": [
+      {
+        "canonical": "Half-Life",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Half-Life 2",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portal",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portal 2",
+        "aliases": [],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Counter-Strike",
+        "aliases": [
+          "CS"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Team Fortress 2",
+        "aliases": [
+          "TF2"
+        ],
+        "seedPopularity": 0.1003,
+        "tier": "common"
+      },
+      {
+        "canonical": "Counter-Strike: Global Offensive",
+        "aliases": [
+          "CS:GO"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Counter-Strike 2",
+        "aliases": [
+          "CS2"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dota 2",
+        "aliases": [
+          "Dota"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Left 4 Dead",
+        "aliases": [
+          "L4D"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Left 4 Dead 2",
+        "aliases": [
+          "L4D2"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Half-Life: Alyx",
+        "aliases": [
+          "Alyx"
+        ],
+        "seedPopularity": 0.0401,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Counter-Strike: Source",
+        "aliases": [
+          "CS Source"
+        ],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Half-Life 2: Episode One",
+        "aliases": [
+          "Episode One"
+        ],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Half-Life 2: Episode Two",
+        "aliases": [
+          "Episode Two"
+        ],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Day of Defeat",
+        "aliases": [],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Team Fortress Classic",
+        "aliases": [
+          "TFC"
+        ],
+        "seedPopularity": 0.0201,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Artifact",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Counter-Strike: Condition Zero",
+        "aliases": [
+          "Condition Zero"
+        ],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Lab",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aperture Desk Job",
+        "aliases": [],
+        "seedPopularity": 0.01,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ricochet",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Deathmatch Classic",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Day of Defeat: Source",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Half-Life: Source",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0031",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a game released on the Nintendo Switch",
+    "answers": [
+      {
+        "canonical": "Animal Crossing: New Horizons",
+        "aliases": [
+          "Animal Crossing",
+          "New Horizons"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Legend of Zelda: Breath of the Wild",
+        "aliases": [
+          "Breath of the Wild",
+          "BOTW"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mario Kart 8 Deluxe",
+        "aliases": [
+          "Mario Kart 8",
+          "Mario Kart"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Smash Bros. Ultimate",
+        "aliases": [
+          "Smash Ultimate",
+          "Smash Bros"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario Odyssey",
+        "aliases": [
+          "Mario Odyssey"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Legend of Zelda: Tears of the Kingdom",
+        "aliases": [
+          "Tears of the Kingdom",
+          "TOTK"
+        ],
+        "seedPopularity": 0.0938,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pokémon Scarlet and Violet",
+        "aliases": [
+          "Pokémon Scarlet",
+          "Pokémon Violet"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pokémon Sword and Shield",
+        "aliases": [
+          "Pokémon Sword",
+          "Pokémon Shield"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Splatoon 3",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Super Mario Bros. Wonder",
+        "aliases": [
+          "Mario Wonder"
+        ],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luigi's Mansion 3",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Super Mario Party",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Splatoon 2",
+        "aliases": [],
+        "seedPopularity": 0.0375,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kirby and the Forgotten Land",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pokémon Legends: Arceus",
+        "aliases": [
+          "Legends Arceus"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Metroid Dread",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ring Fit Adventure",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pikmin 4",
+        "aliases": [],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fire Emblem: Three Houses",
+        "aliases": [
+          "Three Houses"
+        ],
+        "seedPopularity": 0.0188,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Xenoblade Chronicles 2",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Astral Chain",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Octopath Traveler",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nintendo Switch Sports",
+        "aliases": [
+          "Switch Sports"
+        ],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "1-2-Switch",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "ARMS",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bayonetta 3",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Clubhouse Games: 51 Worldwide Classics",
+        "aliases": [
+          "Clubhouse Games"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Labo",
+        "aliases": [
+          "Nintendo Labo"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0032",
+    "category": "gaming",
+    "difficulty": "hard",
+    "prompt": "Name a video game series made or published by Sega",
+    "answers": [
+      {
+        "canonical": "Sonic the Hedgehog",
+        "aliases": [
+          "Sonic"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yakuza",
+        "aliases": [
+          "Like a Dragon"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Monkey Ball",
+        "aliases": [
+          "Monkey Ball"
+        ],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Crazy Taxi",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Streets of Rage",
+        "aliases": [],
+        "seedPopularity": 0.1101,
+        "tier": "common"
+      },
+      {
+        "canonical": "Total War",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Football Manager",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Persona",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Virtua Fighter",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Golden Axe",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jet Set Radio",
+        "aliases": [],
+        "seedPopularity": 0.044,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shenmue",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Altered Beast",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The House of the Dead",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phantasy Star",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Out Run",
+        "aliases": [],
+        "seedPopularity": 0.022,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ecco the Dolphin",
+        "aliases": [
+          "Ecco"
+        ],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shinobi",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "NiGHTS into Dreams",
+        "aliases": [
+          "NiGHTS"
+        ],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Daytona USA",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puyo Puyo",
+        "aliases": [],
+        "seedPopularity": 0.011,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Valkyria Chronicles",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Space Channel 5",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alex Kidd",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Samba de Amigo",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "ChuChu Rocket!",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0033",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a Tekken character",
+    "answers": [
+      {
+        "canonical": "Heihachi Mishima",
+        "aliases": [
+          "Heihachi"
+        ],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kazuya Mishima",
+        "aliases": [
+          "Kazuya"
+        ],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jin Kazama",
+        "aliases": [
+          "Jin"
+        ],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Paul Phoenix",
+        "aliases": [
+          "Paul"
+        ],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "King",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nina Williams",
+        "aliases": [
+          "Nina"
+        ],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yoshimitsu",
+        "aliases": [],
+        "seedPopularity": 0.0888,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marshall Law",
+        "aliases": [
+          "Law"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hwoarang",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eddy Gordo",
+        "aliases": [
+          "Eddy"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ling Xiaoyu",
+        "aliases": [
+          "Xiaoyu"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bryan Fury",
+        "aliases": [
+          "Bryan"
+        ],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kuma",
+        "aliases": [],
+        "seedPopularity": 0.0355,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lei Wulong",
+        "aliases": [
+          "Lei"
+        ],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Anna Williams",
+        "aliases": [
+          "Anna"
+        ],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panda",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Armor King",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lili",
+        "aliases": [],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Asuka Kazama",
+        "aliases": [
+          "Asuka"
+        ],
+        "seedPopularity": 0.0178,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Devil Jin",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Steve Fox",
+        "aliases": [
+          "Steve"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Christie Monteiro",
+        "aliases": [
+          "Christie"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jack",
+        "aliases": [
+          "Jack-8"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Feng Wei",
+        "aliases": [
+          "Feng"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leroy Smith",
+        "aliases": [
+          "Leroy"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dragunov",
+        "aliases": [
+          "Sergei Dragunov"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alisa Bosconovitch",
+        "aliases": [
+          "Alisa"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Azucena",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0034",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name an animatronic from Five Nights at Freddy's",
+    "answers": [
+      {
+        "canonical": "Freddy Fazbear",
+        "aliases": [
+          "Freddy"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bonnie",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chica",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Foxy",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Golden Freddy",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Springtrap",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Balloon Boy",
+        "aliases": [
+          "BB"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Puppet",
+        "aliases": [
+          "Marionette"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mangle",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toy Freddy",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toy Bonnie",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Toy Chica",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Circus Baby",
+        "aliases": [
+          "Baby"
+        ],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Glamrock Freddy",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Funtime Freddy",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Funtime Foxy",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nightmare Fredbear",
+        "aliases": [
+          "Fredbear"
+        ],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ennard",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ballora",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Roxanne Wolf",
+        "aliases": [
+          "Roxy"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montgomery Gator",
+        "aliases": [
+          "Monty"
+        ],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glamrock Chica",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plushtrap",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lefty",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Molten Freddy",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Scrap Baby",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0035",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a video game with \"Mario\" in its title",
+    "answers": [
+      {
+        "canonical": "Super Mario Bros.",
+        "aliases": [
+          "Super Mario Brothers"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mario Kart",
+        "aliases": [
+          "Mario Kart 8",
+          "Mario Kart Wii",
+          "Mario Kart 64"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario 64",
+        "aliases": [
+          "Mario 64"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mario Party",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario Odyssey",
+        "aliases": [
+          "Mario Odyssey"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario World",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario Galaxy",
+        "aliases": [
+          "Mario Galaxy"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Mario Bros. 3",
+        "aliases": [
+          "Mario 3"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paper Mario",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Super Mario Sunshine",
+        "aliases": [
+          "Mario Sunshine"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "New Super Mario Bros.",
+        "aliases": [
+          "NSMB"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mario Tennis",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Super Mario Maker",
+        "aliases": [
+          "Mario Maker"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mario Golf",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dr. Mario",
+        "aliases": [
+          "Doctor Mario"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mario & Luigi: Superstar Saga",
+        "aliases": [
+          "Mario & Luigi"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Mario Bros. Wonder",
+        "aliases": [
+          "Mario Wonder"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Mario 3D World",
+        "aliases": [
+          "3D World"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Mario RPG",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mario Strikers",
+        "aliases": [
+          "Super Mario Strikers"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Super Mario Kart",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mario + Rabbids Kingdom Battle",
+        "aliases": [
+          "Mario + Rabbids"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Super Mario Land",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Super Mario 3D Land",
+        "aliases": [
+          "3D Land"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Super Mario Run",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mario Bros.",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mario Paint",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mario's Picross",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0036",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a Resident Evil character",
+    "answers": [
+      {
+        "canonical": "Leon S. Kennedy",
+        "aliases": [
+          "Leon",
+          "Leon Kennedy"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jill Valentine",
+        "aliases": [
+          "Jill"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chris Redfield",
+        "aliases": [
+          "Chris"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Albert Wesker",
+        "aliases": [
+          "Wesker"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ada Wong",
+        "aliases": [
+          "Ada"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Claire Redfield",
+        "aliases": [
+          "Claire"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nemesis",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mr. X",
+        "aliases": [
+          "Tyrant"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lady Dimitrescu",
+        "aliases": [
+          "Alcina Dimitrescu"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ethan Winters",
+        "aliases": [
+          "Ethan"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rebecca Chambers",
+        "aliases": [
+          "Rebecca"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barry Burton",
+        "aliases": [
+          "Barry"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ashley Graham",
+        "aliases": [
+          "Ashley"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carlos Oliveira",
+        "aliases": [
+          "Carlos"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sherry Birkin",
+        "aliases": [
+          "Sherry"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "William Birkin",
+        "aliases": [
+          "Birkin"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jack Baker",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sheva Alomar",
+        "aliases": [
+          "Sheva"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mia Winters",
+        "aliases": [
+          "Mia"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hunk",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Karl Heisenberg",
+        "aliases": [
+          "Heisenberg"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mother Miranda",
+        "aliases": [
+          "Miranda"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Piers Nivans",
+        "aliases": [
+          "Piers"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Luis Sera",
+        "aliases": [
+          "Luis"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Billy Coen",
+        "aliases": [
+          "Billy"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Jack Krauser",
+        "aliases": [
+          "Krauser"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ramon Salazar",
+        "aliases": [
+          "Salazar"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0037",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a video game series published by EA",
+    "answers": [
+      {
+        "canonical": "FIFA",
+        "aliases": [
+          "EA Sports FC",
+          "EA FC"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Sims",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Madden NFL",
+        "aliases": [
+          "Madden"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Battlefield",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Need for Speed",
+        "aliases": [],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apex Legends",
+        "aliases": [
+          "Apex"
+        ],
+        "seedPopularity": 0.0974,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mass Effect",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Plants vs. Zombies",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "SimCity",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dead Space",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dragon Age",
+        "aliases": [],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Star Wars Battlefront",
+        "aliases": [
+          "Battlefront"
+        ],
+        "seedPopularity": 0.039,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "NHL",
+        "aliases": [
+          "EA Sports NHL"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Medal of Honor",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Titanfall",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Star Wars Jedi",
+        "aliases": [
+          "Jedi: Fallen Order",
+          "Jedi: Survivor"
+        ],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Burnout",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spore",
+        "aliases": [],
+        "seedPopularity": 0.0195,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Command & Conquer",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mirror's Edge",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "It Takes Two",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "SSX",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Skate",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crysis",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Fight Night",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Unravel",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Anthem",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0038",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name an item from the Pokémon games",
+    "answers": [
+      {
+        "canonical": "Poké Ball",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Potion",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Master Ball",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Great Ball",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ultra Ball",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rare Candy",
+        "aliases": [],
+        "seedPopularity": 0.0946,
+        "tier": "common"
+      },
+      {
+        "canonical": "Super Potion",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Revive",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pokédex",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hyper Potion",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Max Potion",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fire Stone",
+        "aliases": [],
+        "seedPopularity": 0.0379,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Full Restore",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Antidote",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Repel",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Escape Rope",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moon Stone",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thunder Stone",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Water Stone",
+        "aliases": [],
+        "seedPopularity": 0.0189,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Max Revive",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leftovers",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Exp. Share",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lucky Egg",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Everstone",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oran Berry",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "PP Up",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Choice Scarf",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Focus Sash",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Silph Scope",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0039",
+    "category": "gaming",
+    "difficulty": "easy",
+    "prompt": "Name a Super Smash Bros. fighter",
+    "answers": [
+      {
+        "canonical": "Mario",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Link",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pikachu",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kirby",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [
+          "DK"
+        ],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fox",
+        "aliases": [
+          "Fox McCloud"
+        ],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sonic",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Samus",
+        "aliases": [
+          "Samus Aran"
+        ],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yoshi",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bowser",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luigi",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Captain Falcon",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jigglypuff",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ness",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Princess Peach",
+        "aliases": [
+          "Peach"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ganondorf",
+        "aliases": [
+          "Ganon"
+        ],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pit",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Marth",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Meta Knight",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "King Dedede",
+        "aliases": [
+          "Dedede"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snake",
+        "aliases": [
+          "Solid Snake"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cloud",
+        "aliases": [
+          "Cloud Strife"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Steve",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sheik",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ike",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lucario",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mega Man",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pac-Man",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sephiroth",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Olimar",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wii Fit Trainer",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Min Min",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mr. Game & Watch",
+        "aliases": [
+          "Game & Watch"
+        ],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "R.O.B.",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "game-0040",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a game series published by Sony PlayStation",
+    "answers": [
+      {
+        "canonical": "God of War",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Uncharted",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Last of Us",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marvel's Spider-Man",
+        "aliases": [
+          "Spider-Man"
+        ],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gran Turismo",
+        "aliases": [],
+        "seedPopularity": 0.1079,
+        "tier": "common"
+      },
+      {
+        "canonical": "Horizon",
+        "aliases": [
+          "Horizon Zero Dawn",
+          "Horizon Forbidden West"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ghost of Tsushima",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ratchet & Clank",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crash Bandicoot",
+        "aliases": [
+          "Crash"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spyro the Dragon",
+        "aliases": [
+          "Spyro"
+        ],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "LittleBigPlanet",
+        "aliases": [],
+        "seedPopularity": 0.0432,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jak and Daxter",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sly Cooper",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Infamous",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Killzone",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Days Gone",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bloodborne",
+        "aliases": [],
+        "seedPopularity": 0.0216,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Astro Bot",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Twisted Metal",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Demon's Souls",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Resistance",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Returnal",
+        "aliases": [],
+        "seedPopularity": 0.0108,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ape Escape",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "MediEvil",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "The Last Guardian",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Concord",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  }
+]
