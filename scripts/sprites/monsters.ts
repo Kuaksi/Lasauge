@@ -224,6 +224,11 @@ const SPRITES: Record<string, { draw: Drawer; pal: Pal; size: number }> = {
   "humanoid-dread": { draw: humanoid, size: 48, pal: { main: "#2a2433", light: "#5a5070", dark: "#140d18", accent: "#ff4d5e", eye: "#ff4d5e" } },
   "wyrm-lag": { draw: wyrm, size: 128, pal: { main: "#4a4650", light: "#8a8494", dark: "#2a2630", accent: "#ff8a1f", eye: "#ff3b2e" } },
   "lich-patch": { draw: lich, size: 128, pal: { main: "#3a2a5e", light: "#6a5a90", dark: "#1e1236", accent: "#3fd3ff", eye: "#3fffb0" } },
+  // weekly raid bosses (hand-authored 96x96 in pixelart/monsters/raid-*.ts; procedural fallback only)
+  "raid-lagspike": { draw: humanoid, size: 128, pal: { main: "#4b5389", light: "#97a3d2", dark: "#2a2c55", accent: "#3cc3e6", eye: "#ff3f78" } },
+  "raid-patchlich": { draw: lich, size: 128, pal: { main: "#dfc596", light: "#fcf1d0", dark: "#6b4a34", accent: "#22a65a", eye: "#7dff8c" } },
+  "raid-mimic": { draw: golem, size: 128, pal: { main: "#8c4a27", light: "#c47d3e", dark: "#57291b", accent: "#e2a92e", eye: "#ffe14a" } },
+  "raid-respawn": { draw: humanoid, size: 128, pal: { main: "#bcc3b8", light: "#f6f7ea", dark: "#727d90", accent: "#2f86ff", eye: "#8ee4ff" } },
 };
 
 

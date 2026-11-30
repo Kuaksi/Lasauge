@@ -18,5 +18,9 @@
  "humanoid-mage": 32,
  "humanoid-dread": 32,
  "wyrm-lag": 96,
- "lich-patch": 96
+ "lich-patch": 96,
+ "raid-lagspike": 96,
+ "raid-patchlich": 96,
+ "raid-mimic": 96,
+ "raid-respawn": 96
 }
