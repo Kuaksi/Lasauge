@@ -164,6 +164,11 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
   const fired = useRef(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  // The clock is set ONCE per question (from the server's time left) and never restarts on wrong guesses.
+  const submitRef = useRef(onSubmit);
+  useEffect(() => {
+    submitRef.current = onSubmit;
+  }, [onSubmit]);
   useEffect(() => {
     inputRef.current?.focus();
     deadline.current = Date.now() + q.msLeft;
@@ -173,11 +178,12 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
       if (l <= 5000 && l > 0 && Math.ceil(l / 1000) !== Math.ceil((l + 100) / 1000)) play("tick");
       if (l <= 0 && !fired.current) {
         fired.current = true;
-        void onSubmit(inputRef.current?.value ?? "", true);
+        void submitRef.current(inputRef.current?.value ?? "", true);
       }
     }, 100);
     return () => clearInterval(iv);
-  }, [onSubmit, q.msLeft]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only when a new question is served
+  }, [q.index]);
 
   const secs = Math.ceil(left / 1000);
   const pct = (left / q.timerMs) * 100;
