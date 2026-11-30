@@ -39,6 +39,8 @@ async function post<T>(url: string, body: unknown): Promise<T> {
   return data as T;
 }
 
+const DOLL_SCALE = 4;
+
 export function BagClient() {
   const { hero, refresh } = useGame();
   const toast = useToast();
@@ -125,8 +127,11 @@ export function BagClient() {
               if (cell === "doll") {
                 if (r !== 1 || c !== 1) return null;
                 return (
-                  <div key="doll" className="relative col-span-2 row-span-2 flex items-end justify-center overflow-hidden rounded-full bg-[radial-gradient(circle,#f3e4c0_55%,transparent_70%)]">
-                    <PaperDoll appearance={hero.appearance} cls={inv.cls} gear={gear} scale={2} label={`${hero.name} wearing your gear`} />
+                  <div key="doll" className="relative col-span-2 row-span-2 overflow-hidden rounded-full bg-[radial-gradient(circle,#f3e4c0_55%,transparent_70%)]">
+                    {/* the hero sits low in its 64-px frame (body centre ≈ x32, y48): shift so it's centred in the circle */}
+                    <div className="absolute" style={{ left: `calc(50% - ${32 * DOLL_SCALE}px)`, top: `calc(50% - ${47 * DOLL_SCALE}px)` }}>
+                      <PaperDoll appearance={hero.appearance} cls={inv.cls} gear={gear} scale={DOLL_SCALE} label={`${hero.name} wearing your gear`} />
+                    </div>
                   </div>
                 );
               }
