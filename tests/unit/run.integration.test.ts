@@ -9,6 +9,7 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 const { db } = await import("@/lib/server/db");
 const { startRun, submitAnswer, getQuestState, serveNext, runResults } = await import("@/lib/server/run");
 const { ensureDailySet } = await import("@/lib/server/daily");
+const { bonusState, startBonus, answerBonus } = await import("@/lib/server/bonus");
 const { dayKeyFor } = await import("@/lib/time/day");
 type AnswerResult = import("@/lib/server/run").AnswerResult;
 
@@ -132,5 +133,32 @@ describe("daily run", () => {
     const res = await runResults(a, day, { emailVerified: true, appUrl: "x" });
     expect(res).not.toBeNull();
     expect(res!.answers[0].others).toContainEqual(expect.objectContaining({ name: b.name, answer: "Knights of the Round" }));
+  });
+
+  it("sells bonus questions for Essence after the daily quest (no leaderboard points)", async () => {
+    const c = await makeCharacter(11);
+    const day = "2026-11-01";
+    let t = new Date("2026-11-01T21:00:00Z");
+    await startRun(c, day, t);
+    await expect(startBonus(c, day, t)).rejects.toThrow(/daily quest first/);
+    for (let i = 1; i < 7; i++) {
+      t = new Date(t.getTime() + 40_000);
+      await serveNext(c, day, t);
+    }
+    t = new Date(t.getTime() + 40_000);
+    await getQuestState(c, day, t);
+    await db.character.update({ where: { id: c.id }, data: { essence: 100 } });
+    const s0 = await bonusState(c, day, t);
+    expect(s0.unlocked).toBe(true);
+    expect(s0.cost).toBe(30);
+    const s1 = await startBonus(c, day, t);
+    expect(s1.current).not.toBeNull();
+    expect(s1.essence).toBe(70);
+    expect((await answerBonus(c, day, 0, "definitely not an answer", new Date(t.getTime() + 2000))) as { retry?: boolean }).toMatchObject({ retry: true });
+    const res = (await answerBonus(c, day, 0, "Ifrit", new Date(t.getTime() + 3000))) as AnswerResult;
+    expect(res.correct).toBe(true);
+    const run = await db.run.findUniqueOrThrow({ where: { characterId_dayKey: { characterId: c.id, dayKey: day } } });
+    expect(run.totalScore).toBe(0); // bonus points never reach the leaderboard
+    expect((await bonusState(c, day, t)).cost).toBe(45);
   });
 });

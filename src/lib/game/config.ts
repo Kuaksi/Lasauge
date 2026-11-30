@@ -144,6 +144,21 @@ export const LASAUGE_CHANCE: Record<Tier, number> = {
   lasauge: 1e-4,
 };
 
+/** Bonus questions bought with Essence after the daily quest. */
+export const BONUS = {
+  /** Essence price of the nth bonus question today: base + step × n */
+  baseCost: 30,
+  costStep: 15,
+  /** anything better than Common is this many times less likely than on a daily question */
+  lootDivisor: 30,
+} as const;
+
+/** Bonus-question drop: same roll, but any non-Common result only sticks 1 time in 30. */
+export function rollBonusDropTier(answerTier: Tier, rand: () => number = Math.random): Tier {
+  const t = rollDropTier(answerTier, rand);
+  return t === "common" || rand() < 1 / BONUS.lootDivisor ? t : "common";
+}
+
 /** Roll the gear tier that drops for an answer of the given rarity tier. */
 export function rollDropTier(answerTier: Tier, rand: () => number = Math.random): Tier {
   if (rand() < LASAUGE_CHANCE[answerTier]) return "lasauge";

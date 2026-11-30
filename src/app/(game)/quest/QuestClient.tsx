@@ -9,6 +9,7 @@ import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
 import { play, playLoot } from "@/lib/client/sfx";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import type { RetryResult } from "@/lib/server/run";
+import type { BonusState } from "@/lib/server/bonus";
 import type { AnswerResult, QuestState, RunResults } from "@/lib/server/run";
 
 type Phase = { kind: "loading" } | { kind: "intro" } | { kind: "question" } | { kind: "reveal"; result: AnswerResult } | { kind: "results" } | { kind: "error"; message: string };
@@ -110,7 +111,12 @@ export function QuestClient() {
       {phase.kind === "intro" && <Intro state={state} onStart={start} busy={busy} />}
       {phase.kind === "question" && state.current && <QuestionCard key={state.current.index} q={state.current} total={state.total} onSubmit={submit} busy={busy} />}
       {phase.kind === "reveal" && <Reveal result={phase.result} cls={hero.cls} onNext={() => next(phase.result)} busy={busy} />}
-      {phase.kind === "results" && results && <Results results={results} cls={hero.cls} />}
+      {phase.kind === "results" && results && (
+        <>
+          <BonusQuestions cls={hero.cls} onChange={() => void refresh()} />
+          <Results results={results} cls={hero.cls} />
+        </>
+      )}
     </div>
   );
 }
@@ -156,7 +162,7 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   );
 }
 
-function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState["current"]>; total: number; onSubmit: (a: string, final?: boolean) => Promise<string | null>; busy: boolean }) {
+function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullable<QuestState["current"]>, "index" | "slot" | "prompt" | "difficulty" | "msLeft" | "timerMs">; total: number; onSubmit: (a: string, final?: boolean) => Promise<string | null>; busy: boolean; heading?: string }) {
   const [value, setValue] = useState("");
   const [miss, setMiss] = useState<{ text: string; msg: string; n: number } | null>(null);
   const deadline = useRef(0);
@@ -194,7 +200,7 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
         <span className="border-2 border-[#1d2224] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
           {meta.emoji} {meta.label} Drop
         </span>
-        <span className="font-pixel text-[13px] text-[#c9c3b6]">Q{q.index + 1}/{total} · {q.difficulty}</span>
+        <span className="font-pixel text-[13px] text-[#c9c3b6]">{heading ?? `Q${q.index + 1}/${total}`} · {q.difficulty}</span>
       </div>
       <h1 className="mt-4 text-[22px] font-bold leading-snug text-[#fff7e6]">{q.prompt}</h1>
       <div className="mt-4 flex items-center gap-2">
@@ -259,7 +265,7 @@ function QuestionCard({ q, total, onSubmit, busy }: { q: NonNullable<QuestState[
   );
 }
 
-function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Parameters<typeof ItemCard>[0]["cls"]; onNext: () => void; busy: boolean }) {
+function Reveal({ result, cls, onNext, busy, nextLabel }: { result: AnswerResult; cls: Parameters<typeof ItemCard>[0]["cls"]; onNext: () => void; busy: boolean; nextLabel?: string }) {
   const [opened, setOpened] = useState(false);
   const [upgradeOpen, setUpgradeOpen] = useState(false);
   const toast = useToast();
@@ -337,7 +343,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
         </div>
       )}
       <Button size="lg" block className="mt-4" onClick={onNext} disabled={busy || (result.correct && !opened)}>
-        {result.runFinished ? "See Results" : "Next Question"}
+        {nextLabel ?? (result.runFinished ? "See Results" : "Next Question")}
       </Button>
 
       {result.item && result.equipped && (
@@ -438,5 +444,73 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
         </ul>
       </Panel>
     </div>
+  );
+}
+
+/** Extra questions bought with Essence after the daily quest: XP + loot (30× rarer), no leaderboard points. */
+function BonusQuestions({ cls, onChange }: { cls: Parameters<typeof ItemCard>[0]["cls"]; onChange: () => void }) {
+  const [state, setState] = useState<BonusState | null>(null);
+  const [reveal, setReveal] = useState<AnswerResult | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    let alive = true;
+    api<BonusState>("/api/bonus").then((s) => alive && setState(s)).catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+  if (!state?.unlocked) return null;
+
+  async function buy() {
+    setBusy(true);
+    setError(null);
+    try {
+      setState(await api<BonusState>("/api/bonus/start", {}));
+      onChange();
+    } catch (e) {
+      setError((e as Error).message);
+    }
+    setBusy(false);
+  }
+  async function answer(text: string, final = false): Promise<string | null> {
+    if (!state?.current || busy) return null;
+    setBusy(true);
+    try {
+      const res = await api<AnswerResult | RetryResult>("/api/bonus/answer", { index: state.current.index, answer: text, final });
+      setBusy(false);
+      if ("retry" in res) {
+        play("wrong");
+        return res.message;
+      }
+      setReveal(res);
+      onChange();
+    } catch (e) {
+      setBusy(false);
+      setError((e as Error).message);
+    }
+    return null;
+  }
+  async function done() {
+    setReveal(null);
+    setState(await api<BonusState>("/api/bonus"));
+  }
+
+  if (reveal) return <Reveal result={reveal} cls={cls} onNext={() => void done()} busy={busy} nextLabel="Done" />;
+  if (state.current)
+    return <QuestionCard key={`bonus-${state.current.index}`} q={state.current} total={0} heading={`Bonus #${state.current.index + 1}`} onSubmit={answer} busy={busy} />;
+  return (
+    <Panel title="Bonus Questions" className="mt-10">
+      <p className="text-[14px] leading-snug">
+        Want more? Spend <b>Essence</b> on extra questions. You get XP and loot, but good loot is <b>30× rarer</b> than on daily questions, and they don&apos;t count for the leaderboards.
+      </p>
+      <Button block className="mt-3" icon="💠" onClick={() => void buy()} disabled={busy || state.essence < state.cost}>
+        Bonus question · {state.cost} Essence
+      </Button>
+      <p className="mt-1.5 text-center text-[12px] text-[#c9c3b6]">
+        You have {state.essence} 💠 · {state.played} played today · price goes up each time
+      </p>
+      {error && <p className="mt-1 text-center text-[13px] text-[#ff8f8f]">{error}</p>}
+    </Panel>
   );
 }

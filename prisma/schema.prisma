@@ -129,6 +129,7 @@ model Character {
   @@index([class])
   @@index([highestStage])
   @@index([xp])
+  bonusQuestions   BonusQuestion[]
 }
 
 // ───────────────────────────────── Trivia ─────────────────────────────────
@@ -323,4 +324,27 @@ model CharacterPet {
   source      String    @default("daily")
 
   @@id([characterId, petId])
+}
+
+/// Extra questions bought with Essence after the daily quest (no leaderboard points, much worse loot odds).
+model BonusQuestion {
+  id          String    @id @default(cuid())
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  dayKey      String
+  /// nth bonus question today (0-based) — the Essence price rises with it
+  index       Int
+  questionId  String
+  slot        String
+  servedAt    DateTime  @default(now())
+  submittedAt DateTime?
+  rawText     String?
+  answerId    String?
+  tier        String?
+  points      Int       @default(0)
+  tries       Int       @default(0)
+  itemId      String?
+
+  @@unique([characterId, dayKey, index])
+  @@index([characterId, questionId])
 }
