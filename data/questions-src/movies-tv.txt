@@ -4867,6 +4867,23 @@ Mose Schrute | Mose | L
 Hank Tate | Hank | L
 Charles Miner | M
 Cathy Simms | M
+William Beesly | E
+Comstock | E
+Cameron Whitman | E
+Jada Philbin | E
+Justine | E
+Michael Scarn | Agent Michael Scarn | E
+Goldenface | E
+Recyclops | E
+Belsnickel | E
+Cynthia | E
+Teri Hudson | E
+Vikram | E
+Hannah Smoterich-Barr | E
+Jordan Garfield | E
+A.J. | E
+Merv Bronte | E
+Penny Beesly | E
 
 ## film-0032 | medium | Name a Marvel villain
 Thanos | C
@@ -5022,6 +5039,83 @@ Baron Zemo | Zemo | L
 Dormammu | L
 Arcade | M
 Mojo | M
+Morgan le Fay | E
+Skurge | E
+Mangog | E
+Ulik | E
+Hate-Monger | E
+Flag-Smasher | E
+King Cobra | E
+Anaconda | E
+Tiger Shark | E
+Attuma | E
+Unicorn | E
+Spymaster | E
+Ezekiel Stane | E
+Melter | E
+Grim Reaper | E
+Egghead | E
+Bi-Beast | E
+Thunderbolt Ross | E
+U-Foes | E
+Beetle | E
+Boomerang | E
+Hydro-Man | E
+Tinkerer | E
+Jack O'Lantern | E
+Demogoblin | E
+The Spot | E
+White Rabbit | E
+Calypso | E
+Scream | E
+Riot | E
+Kindred | E
+Doppelganger | E
+Black Tom Cassidy | E
+Donald Pierce | E
+Proteus | E
+Vulcan | E
+Deathbird | E
+Belasco | E
+Nimrod | E
+Bolivar Trask | E
+Graydon Creed | E
+Callisto | E
+Mesmero | E
+Mad Thinker | E
+Dragon Man | E
+Psycho-Man | E
+Blastaar | E
+Red Ghost | E
+Awesome Android | E
+Trapster | E
+Korvac | E
+Supreme Intelligence | E
+Gladiator | E
+Stilt-Man | E
+Korath | E
+Umar | E
+Zarathos | E
+Lilith | E
+Chthon | E
+Super-Adaptoid | E
+Steel Serpent | E
+Shades | E
+Mariah Dillard | Black Mariah | E
+Bushmaster | E
+The Inventor | E
+Arthur Harrow | E
+Wenwu | E
+Agatha Harkness | E
+Dreykov | E
+The Void | E
+Red Hulk | E
+Ezekiel Sims | E
+Ajax | E
+Silver Samurai | E
+Ogun | E
+Romulus | E
+Ymir | E
 
 ## film-0033 | easy | Name a Pixar character
 notes: Characters from Pixar feature films
@@ -5207,6 +5301,130 @@ Hopper | L
 Alfredo Linguini | Linguini | L
 Heimlich | M
 Dante | M
+Beta | E
+Gamma | E
+Nostalgia | E
+Bloofy | E
+Pouchy | E
+Lance Slashblade | E
+Bree | E
+Val Ortiz | E
+Riley's Mom | E
+Riley's Dad | E
+Jangles | E
+Rainbow Unicorn | E
+Fungus | E
+George Sanderson | E
+Needleman and Smitty | E
+Don Carlton | E
+Terri and Terry | E
+Sherri Squibbles | E
+Professor Knight | E
+Archie the Scare Pig | E
+Bubbles | E
+Gurgle | E
+Deb | E
+Anchor | E
+Chum | E
+P. Sherman | E
+Coral | E
+Tad | E
+Pearl | E
+Sheldon | E
+Fluke and Rudder | E
+Rick Dicker | E
+Voyd | E
+Gazerbeam | E
+Mr. Huph | E
+Kari | E
+Honey Best | E
+Lizzie | E
+Mia and Tia | E
+Minny and Van | E
+Harv | E
+Professor Z | E
+Grem and Acer | E
+Rod Torque Redline | E
+Miles Axlerod | E
+Natalie Certain | E
+Miss Fritter | E
+Tex Dinoco | E
+Horst | E
+Mustafa | E
+Git | E
+Shelby Forthright | E
+Lord Dingwall | E
+Lord MacGuffin | E
+Lord Macintosh | E
+Angus | E
+Tía Victoria | E
+Papá Julio | E
+Rosita | E
+Chicharrón | E
+Frida Kahlo | E
+Terry and Jerry | E
+Moonwind | E
+Dorothea Williams | E
+Libba Gardner | E
+Dez | E
+Mr. Mittens | E
+Machiavelli | E
+Ciccio and Guido | E
+Jin Lee | E
+Tyler Nguyen-Baker | E
+Grandma Wu | E
+Robaire | E
+Brook Ripple | E
+Fern Grouchwood | E
+Colt Bronco | E
+Wilden Lightfoot | E
+Guinevere | E
+Butch | E
+Ramsey | E
+Nash | E
+Poppa | E
+Momma | E
+Libby | E
+Thunderclap | E
+Questa | E
+Helix | E
+Thumper | E
+Etch | E
+Mr. Spell | E
+Chuckles | E
+Mr. Pricklepants | E
+Trixie | E
+Buttercup | E
+Dolly | E
+Stretch | E
+Chunk | E
+Sparks | E
+Giggle McDimples | E
+Bunny and Ducky | E
+Benson | E
+Combat Carl | E
+Babyface | E
+Scud | E
+Hannah | E
+RC | E
+Molly | E
+Mrs. Davis | E
+Mo Morrison | E
+Darby Steel | E
+Commander Burnside | E
+Twitch | E
+Mr. Shark | E
+Red | E
+Sheriff | E
+Sterling | E
+Smokey | E
+Hal | E
+Frank | E
+Rocky | E
+John | E
+Mary | E
+The Queen | E
+Manny | E
 
 ## film-0034 | easy | Name a Looney Tunes character
 Bugs Bunny | C
@@ -5293,6 +5511,15 @@ Beaky Buzzard | L
 Witch Hazel | L
 Bosko | M
 Claude Cat | M
+Minah Bird | E
+Colonel Rimfire | E
+Pound | E
+Bupkus | E
+Bang | E
+Blanko | E
+Nawt | E
+Owl Jolson | E
+Tom Turk | E
 
 ## film-0035 | hard | Name an actor who won the Oscar for Best Actor
 notes: As of the 2025 ceremony
@@ -5525,6 +5752,64 @@ Gigolo Joe | L
 Box | L
 Huey | M
 Tik-Tok | M
+T-X | E
+Rev-9 | E
+Cameron | E
+KITT | E
+Vision | E
+Sentinels | E
+Robot Santa | E
+Ultra Magnus | E
+Galvatron | E
+Unicron | E
+Arcee | E
+Hot Rod | E
+Wheeljack | E
+Jetfire | E
+Sideswipe | E
+Cliffjumper | E
+Prowl | E
+Blaster | E
+Devastator | E
+Sentinel Prime | E
+The Fallen | E
+Lockdown | E
+Rhinox | E
+Optimus Primal | E
+Dinobot | E
+Mirage | E
+Evangelion Unit-01 | E
+Getter Robo | E
+Striker Eureka | E
+Crimson Typhoon | E
+Cherno Alpha | E
+Noisy Boy | E
+VIKI | E
+Number Six | E
+B-4 | E
+Nomad | E
+Kamelion | E
+Handles | E
+Talkie Toaster | E
+Dr. Theopolis | E
+B.O.B. | E
+AP-5 | E
+R4-P17 | E
+Q9-0 | E
+HK-47 | E
+0-0-0 | E
+BT-1 | E
+KIPP | E
+Fembots | E
+Cappy | E
+Piper Pinwheeler | E
+Madame Gasket | E
+PAL | E
+7723 | E
+BURN-E | E
+GO-4 | E
+Tobor the Great | E
+MOGUERA | E
 
 ## film-0038 | easy | Name a Stranger Things character
 notes: As of 2025
@@ -5607,6 +5892,11 @@ Jason Carver | L
 Dr. Owens | L
 Suzie | M
 Keith | M
+Gareth | E
+Jeff | E
+Tina | E
+Sara Hopper | E
+Marsha Holland | E
 
 ## film-0039 | hard | Name a film that won the Oscar for Best Animated Feature
 notes: As of the 2025 ceremony
@@ -5810,3 +6100,122 @@ Jimmy McNulty | McNulty | L
 Sarah Lund | L
 Cormoran Strike | M
 Adam Dalgliesh | Dalgliesh | M
+Quincy | E
+Chin Ho Kelly | E
+Mike Stone | E
+Steve Keller | E
+Stewart McMillan | McMillan | E
+Jonathan Hart | E
+Jennifer Hart | E
+Rick Simon | E
+A.J. Simon | E
+Mark Sloan | E
+Father Dowling | E
+Sledge Hammer | E
+T.J. Hooker | E
+Frank Furillo | E
+Bobby Simone | E
+John Kelly | E
+Rey Curtis | E
+Joe Fontana | E
+Cyrus Lupo | E
+Kevin Bernard | E
+Phil Cerreta | E
+Max Greevey | E
+Anita Van Buren | E
+Fin Tutuola | E
+Amanda Rollins | E
+Nick Amaro | E
+Dominick Carisi | E
+Alexandra Eames | E
+Zach Nichols | E
+Cedric Daniels | E
+Roland Pryzbylewski | E
+Claudette Wyms | E
+Dutch Wagenbach | E
+Wayne Hays | E
+Ani Bezzerides | E
+Ray Velcoro | E
+Liz Danvers | E
+Evangeline Navarro | E
+Mare Sheehan | E
+Sarah Linden | E
+Stephen Holder | E
+Fitz | Eddie Fitzgerald | E
+Tony Hill | E
+Peter Boyd | E
+John Barnaby | E
+Endeavour Morse | Endeavour | E
+Fred Thursday | E
+Sidney Chambers | E
+Geordie Keating | E
+Mervin Wilson | E
+Edmund Reid | E
+Sandra Pullman | E
+Jack Halford | E
+Joseph Chandler | E
+Eddie Shoestring | E
+Jack Regan | E
+George Carter | E
+Bodie and Doyle | E
+George Dixon | E
+Sexton Blake | E
+Rosemary and Thyme | E
+Jack Irish | E
+Jay Swan | E
+Martin Beck | E
+Martin Rohde | E
+Tom Mathias | E
+Laure Berthaud | E
+Stephan Derrick | E
+Kommissar Rex | E
+Horst Schimanski | E
+Kosuke Kindaichi | E
+Kogoro Mouri | E
+Lucifer Morningstar | E
+Chloe Decker | E
+Lilly Rush | E
+Jack Malone | E
+Aaron Hotchner | E
+Spencer Reid | E
+Derek Morgan | E
+David Rossi | E
+Jason Gideon | E
+Emily Prentiss | E
+Don Eppes | E
+Danny Reagan | E
+Jay Halstead | E
+Charlie Cale | E
+Pepper Anderson | E
+Dan Tanna | E
+Holden Ford | E
+Bill Tench | E
+Carlton Lassiter | E
+Juliet O'Hara | E
+Leland Stottlemeyer | E
+Randy Disher | E
+Javier Esposito | E
+Kevin Ryan | E
+Kimball Cho | E
+Wayne Rigsby | E
+Grace Van Pelt | E
+Thomas Gregson | E
+Molly Solverson | E
+Lou Solverson | E
+Dennis Box | E
+Sister Boniface | E
+Professor T | E
+Annika Strandhed | E
+Van der Valk | E
+William Murdoch | E
+Benton Fraser | E
+Ray Vecchio | E
+John Cardinal | E
+Nick Burkhardt | E
+Clive Babineaux | E
+Charlie Crews | E
+Jerry Edgar | E
+Cassie Stuart | E
+Sunny Khan | E
+Marcella Backland | E
+Henry Crabbe | E
