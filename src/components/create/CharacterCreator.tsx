@@ -2,7 +2,6 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
-import { TorchFlame } from "@/components/game/TorchFlame";
 import { Button, Panel, cn } from "@/components/ui";
 import {
   BODY_TYPES,
@@ -25,6 +24,20 @@ import { SkillPreview } from "./SkillPreview";
 
 const STEPS = ["Class", "Look", "Name", "Begin"] as const;
 const STARTER: EquippedTiers = { weapon: "common", helmet: "common", chest: "common", pants: "common", amulet: "common" };
+/** hero size in the creator preview (the 32-px chibi drawn 5×) */
+/** Scene width in CSS px → hero scale (whole steps keep the pixels crisp; ~1.25× the scene scale). */
+function useSceneFit() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [w, setW] = useState(390);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setW(e.contentRect.width));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  return { ref, dollScale: Math.min(5, Math.max(2, Math.ceil((w / 200) * 1.25))) };
+}
 const STAT_NAMES = { str: "STR", agi: "AGI", int: "INT", spi: "SPI" } as const;
 
 type NameState = { status: "idle" | "checking" | "ok" | "bad"; reason?: string | null };
@@ -35,6 +48,7 @@ export function CharacterCreator() {
   const [cls, setCls] = useState<ClassId>("wizard");
   const [look, setLook] = useState<Appearance>(DEFAULT_APPEARANCE);
   const [facing, setFacing] = useState<"left" | "right">("right");
+  const { ref: sceneRef, dollScale } = useSceneFit();
   const [rolling, setRolling] = useState(false);
   const [name, setName] = useState("");
   const [submitting, setSubmitting] = useState(false);
@@ -150,25 +164,22 @@ export function CharacterCreator() {
   );
 
   return (
-    <div className="relative min-h-[100dvh] pb-6 sm:min-h-full">
+    <div className="relative mx-auto min-h-[100dvh] w-full max-w-[960px] pb-6 sm:min-h-full">
       {flash && <div className="pixel-flash pointer-events-none fixed inset-0 z-[200] bg-white" aria-hidden />}
       {stepper}
 
-      {/* Scene: guild hall + hero on pedestal */}
+      {/* Scene: inside PH Burgers (200×85 hand-drawn), always scaled to fill the full width — never cropped */}
       <div
-        className="pixelated relative mx-auto mt-2 h-[300px] w-full overflow-hidden"
-        style={{ backgroundImage: "url(/sprites/scenes/guild-hall.png)", backgroundSize: "384px 640px", backgroundPosition: "center -188px", backgroundRepeat: "no-repeat", backgroundColor: "#2a2434" }}
+        ref={sceneRef}
+        className="pixelated relative mt-2 w-full overflow-hidden bg-[#2a2434]"
+        style={{ aspectRatio: "200 / 85", backgroundImage: "url(/sprites/scenes/ph-burgers.png)", backgroundSize: "100% 100%" }}
       >
-        <div className="absolute left-1/2 top-0 h-full w-[384px] -translate-x-1/2">
-          <TorchFlame x={8 * 4 + 2} y={64 * 4 - 188} />
-          <TorchFlame x={88 * 4 + 2} y={64 * 4 - 188} />
-          <div className={cn("absolute left-1/2 -translate-x-1/2", rolling && "shake")} style={{ top: 300 - 61 * 3 }}>
-            <PaperDoll appearance={look} cls={cls} gear={STARTER} scale={3} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
-          </div>
+        <div className={cn("absolute left-1/2 -translate-x-1/2", rolling && "shake")} style={{ top: `calc(${(80 / 85) * 100}% - ${61 * dollScale}px)` }}>
+          <PaperDoll appearance={look} cls={cls} gear={STARTER} scale={dollScale} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
           {step === 1 && (
             <>
-              <button type="button" aria-label="Face left" onClick={() => { setFacing("left"); play("click"); }} className="btn-pixel absolute left-14 top-[150px] h-10 w-10 bg-night-700 text-gold-300">◀</button>
-              <button type="button" aria-label="Face right" onClick={() => { setFacing("right"); play("click"); }} className="btn-pixel absolute right-14 top-[150px] h-10 w-10 bg-night-700 text-gold-300">▶</button>
+              <button type="button" aria-label="Face left" onClick={() => { setFacing("left"); play("click"); }} className="btn-pixel absolute -left-6 bottom-[10%] h-10 w-10 bg-night-700 text-gold-300">◀</button>
+              <button type="button" aria-label="Face right" onClick={() => { setFacing("right"); play("click"); }} className="btn-pixel absolute -right-6 bottom-[10%] h-10 w-10 bg-night-700 text-gold-300">▶</button>
             </>
           )}
         </div>
