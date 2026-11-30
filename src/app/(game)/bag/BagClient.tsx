@@ -1,4 +1,5 @@
 "use client";
+import { LASAUGE_ITEMS } from "@/lib/gear/uniques";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
 import { ItemIcon } from "@/components/game/ItemIcon";
@@ -50,6 +51,7 @@ export function BagClient() {
   const [salvageMode, setSalvageMode] = useState(false);
   const [marked, setMarked] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
+  const [tab, setTab] = useState<"gear" | "cosmetics">("gear");
 
   const load = useCallback(async () => {
     const res = await fetch("/api/items", { cache: "no-store" });
@@ -68,8 +70,10 @@ export function BagClient() {
   // real gear per slot; LASAUGE! cosmetics are worn on top and stay listed in the bag (marked "worn")
   const equipped = useMemo(() => new Map(inv?.items.filter((i) => i.equipped && i.tier !== "lasauge").map((i) => [i.slot, i]) ?? []), [inv]);
   const cosmetics = useMemo(() => inv?.items.filter((i) => i.equipped && i.tier === "lasauge") ?? [], [inv]);
+  /** every LASAUGE! cosmetic the hero owns (they live in their own collection, not the gear bag) */
+  const ownedCosmetics = useMemo(() => inv?.items.filter((i) => i.tier === "lasauge") ?? [], [inv]);
   const bag = useMemo(() => {
-    const xs = inv?.items.filter((i) => !i.equipped || i.tier === "lasauge") ?? [];
+    const xs = inv?.items.filter((i) => !i.equipped && i.tier !== "lasauge") ?? [];
     const sorted = [...xs];
     if (sort === "power") sorted.sort((a, b) => b.power - a.power);
     if (sort === "tier") sorted.sort((a, b) => TIER_RANK[b.tier] - TIER_RANK[a.tier] || b.power - a.power);
@@ -174,11 +178,51 @@ export function BagClient() {
         </div>
       </div>
 
+      {/* tabs: gear bag / cosmetics collection */}
+      <div role="tablist" aria-label="Bag sections" className="mt-3 flex gap-1.5 lg:mt-0">
+        {(["gear", "cosmetics"] as const).map((t) => (
+          <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={cn("btn-pixel px-3 py-1.5 font-pixel text-[13px]", tab === t ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>
+            {t === "gear" ? `🎒 Gear ${bag.length}/${inv.bagSize}` : `✨ Cosmetics ${ownedCosmetics.length}/${LASAUGE_ITEMS.length}`}
+          </button>
+        ))}
+      </div>
+
+      {tab === "cosmetics" && (
+        <div className="frame-parchment mt-2">
+          <h2 className="font-pixel text-[16px]">LASAUGE! collection</h2>
+          <p className="mb-2 text-[12px] text-[#6b4426]">Cosmetics don&apos;t change your stats or use bag space. Some are hidden around town…</p>
+          <ul className="grid grid-cols-5 gap-1.5">
+            {LASAUGE_ITEMS.map((u) => {
+              const it = ownedCosmetics.find((i) => i.cosmeticId === u.id);
+              return (
+                <li key={u.id}>
+                  <button
+                    type="button"
+                    disabled={!it}
+                    onClick={() => it && setSelected(it)}
+                    aria-label={it ? `${u.name}${it.equipped ? ", worn" : ""}` : "Not found yet"}
+                    className={cn("relative flex aspect-square w-full flex-col items-center justify-center rounded-[6px] focus-pixel", it ? "glow-lasauge bg-[#2a1f3d]" : "bg-[#dde5e8]")}
+                  >
+                    {it ? (
+                      <ItemIcon slot={it.slot} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.cosmeticId} />
+                    ) : (
+                      <span className="font-pixel text-[22px] text-[#9aa3b5]" aria-hidden>?</span>
+                    )}
+                    {it?.equipped && <span className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded bg-k-blue px-1 font-pixel text-[10px] text-white">worn</span>}
+                  </button>
+                  <p className="mt-0.5 truncate text-center font-pixel text-[10px]">{it ? u.name : "???"}</p>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
+
       {/* bag */}
-      <div className="frame-parchment mt-3 lg:mt-0">
+      {tab === "gear" && <div className="frame-parchment mt-2">
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-pixel text-[16px]">
-            Bag <span className={cn("text-[13px]", overfull ? "text-[#b3261e]" : "text-[#6b4426]")}>{bag.length}/{inv.bagSize}</span>
+            Gear <span className={cn("text-[13px]", overfull ? "text-[#b3261e]" : "text-[#6b4426]")}>{bag.length}/{inv.bagSize}</span>
           </h2>
           <div className="flex gap-1.5">
             <select aria-label="Sort bag" value={sort} onChange={(e) => setSort(e.target.value as keyof typeof SORTS)} className="border-2 border-[#1d2224] bg-[#ffffff] px-1 py-1 font-pixel text-[12px]">
@@ -235,7 +279,7 @@ export function BagClient() {
             Salvage {marked.size} for {bag.filter((i) => marked.has(i.id)).reduce((s, i) => s + GEAR.salvageValue[i.tier] + i.upgradeLevel * 5, 0)} 💠
           </Button>
         )}
-      </div>
+      </div>}
 
       <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && locked(sel.slot) ? `Unlocks at Lv ${SLOT_META[sel.slot].unlockLevel}` : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
         {sel && (
