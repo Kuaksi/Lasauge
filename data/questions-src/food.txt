@@ -2732,7 +2732,7 @@ White bread | C
 Sourdough | C
 Baguette | French bread | C
 Rye bread | Rye | C
-Whole wheat bread | Whole wheat; Wholemeal; Brown bread | C
+Whole wheat bread | Whole wheat; Wholemeal; Brown bread; Wholemeal bread | C
 Bagel | C
 Pita | Pitta | C
 Ciabatta | U
@@ -2742,7 +2742,7 @@ Brioche | U
 Cornbread | U
 Tortilla | U
 Garlic bread | U
-Pumpernickel | R
+Pumpernickel | Schwarzbrot | R
 Challah | R
 Soda bread | R
 English muffin | R
@@ -2751,9 +2751,9 @@ Multigrain bread | Multigrain | R
 Chapati | Roti; Chapatti | E
 Lavash | E
 Injera | E
-Matzo | Matzah | E
+Matzo | Matzah; Matza | E
 Fougasse | E
-Roll | Bread roll; Rolls | R
+Roll | Bread roll; Rolls; Bun; Dinner roll | R
 Pretzel | R
 Flatbread | R
 Babka | R
@@ -2769,7 +2769,7 @@ Arepa | E
 Milk bread | Shokupan; Hokkaido milk bread | E
 Bolillo | E
 Pan de muerto | E
-Pao de queijo | Cheese bread | E
+Pao de queijo | Cheese bread; Brazilian cheese bread | E
 Pandesal | E
 Bialy | E
 Kaiser roll | E
@@ -2801,8 +2801,8 @@ Johnnycake | E
 Kulcha | E
 Tandoori roti | E
 Roti canai | E
-Bao | E
-Mantou | E
+Bao | Bao bun; Gua bao | E
+Mantou | Steamed bun | E
 Pane di Altamura | E
 Vienna bread | E
 Wheaten bread | E
@@ -2821,18 +2821,149 @@ Lefse | L
 Barmbrack | L
 Rugbrød | Rugbrod | M
 Bammy | M
+Bâtard | E
+Boule | E
+Ficelle | E
+Pain au levain | E
+Michetta | E
+Pane pugliese | E
+Pane di Matera | E
+Taralli | E
+Friselle | E
+Coppia ferrarese | E
+Schiacciata | E
+Pinsa | E
+Pan de cristal | E
+Pan gallego | E
+Mollete | E
+Telera | E
+Pan de agua | E
+Pan sobao | E
+Pan de coco | E
+Pan de yuca | E
+Marraqueta | E
+Hallulla | E
+Pan amasado | E
+Corn tortilla | E
+Pupusa | E
+Ensaymada | E
+Monay | E
+Melon pan | E
+Anpan | E
+Pineapple bun | E
+Cocktail bun | E
+Char siu bao | E
+Shaobing | E
+Youtiao | E
+Scallion pancake | E
+Phulka | E
+Bhakri | E
+Thalepeeth | E
+Appam | E
+Luchi | E
+Sheermal | E
+Baqarkhani | E
+Taftan | E
+Tandoor bread | E
+Non | E
+Tonis puri | E
+Khubz | E
+Manakish | E
+Saj | E
+Eish baladi | E
+Harcha | E
+Khobz | E
+Msemen | E
+Batbout | E
+Kesra | E
+Matlouh | E
+Kitcha | E
+Ambasha | E
+Mandazi | E
+Puff-puff | E
+Agege bread | E
+Kumasi bread | E
+Vetkoek | E
+Roosterkoek | E
+Potbrood | E
+Mosbolletjies | E
+Rusk | E
+Sandwich bread | E
+Sliced bread | E
+Texas toast | E
+Hamburger bun | E
+Hot dog bun | E
+Hoagie roll | E
+Pretzel roll | E
+Onion roll | E
+Parker House roll | E
+Brioche bun | E
+Pullman loaf | E
+Sally Lunn | E
+Anadama bread | E
+Boston brown bread | E
+Hawaiian bread | E
+Amish friendship bread | E
+Salt-rising bread | E
+Marble rye | E
+Jewish rye | E
+Vollkornbrot | E
+Mischbrot | E
+Bauernbrot | E
+Brezel | E
+Laugenbrötchen | E
+Semmel | E
+Kipferl | E
+Hefezopf | E
+Dinkelbrot | E
+Knäckebröd | E
+Limpa | E
+Vörtbröd | E
+Tunnbröd | E
+Ruisleipä | E
+Reikäleipä | E
+Karjalanpiirakka | E
+Flatbrød | E
+Lompe | E
+Rúgbrauð | E
+Seeded bread | E
+Granary bread | E
+Farmhouse loaf | E
+Split tin | E
+Tin loaf | E
+Batch loaf | E
+Cob | E
+Bap | E
+Barm cake | E
+Stottie cake | E
+Oatcake | E
+Bannock | E
+Scottish morning roll | E
+Rowie | E
+Blaa | E
+Boxty | E
+Potato farl | E
+Soda farl | E
+Teacake | E
+Bath bun | E
+Chelsea bun | E
+Crumpet | E
+Pikelet | E
+Fruit loaf | E
+Peshwari naan | E
+Keema naan | E
 
 ## food-0019 | easy | Name a type of sandwich
 BLT | Bacon lettuce and tomato | C
 Grilled cheese | Cheese toastie; Toastie | C
 Club sandwich | Club | C
-Peanut butter and jelly | PB&J; PBJ | C
-Ham and cheese | C
+Peanut butter and jelly | PB&J; PBJ; Peanut butter and jam | C
+Ham and cheese | Ham and cheese sandwich | C
 Philly cheesesteak | Cheesesteak | C
 Reuben | U
 Tuna melt | U
 Panini | U
-Sloppy Joe | U
+Sloppy Joe | Sloppy joes | U
 Po' boy | U
 Cuban sandwich | Cuban | U
 Meatball sub | U
@@ -2843,13 +2974,13 @@ Muffuletta | R
 French dip | R
 Patty melt | R
 Croque madame | E
-Chip butty | E
+Chip butty | Chip sandwich | E
 Francesinha | E
 Bocadillo | E
 Jambon-beurre | E
 Torta | E
 Italian sub | Sub; Submarine; Hoagie; Hero; Grinder | R
-Egg salad sandwich | Egg salad | R
+Egg salad sandwich | Egg salad; Egg mayo sandwich; Egg mayonnaise | R
 Tuna sandwich | Tuna salad sandwich | R
 Chicken salad sandwich | R
 Turkey sandwich | R
@@ -2859,13 +2990,13 @@ Chicken sandwich | Fried chicken sandwich | R
 Lobster roll | R
 Cucumber sandwich | R
 Pastrami sandwich | Pastrami on rye | R
-Gyro | E
-Fish finger sandwich | Fish finger butty | E
+Gyro | Gyros | E
+Fish finger sandwich | Fish finger butty; Fish stick sandwich | E
 Bacon butty | Bacon sandwich; Bacon sarnie | E
 Egg and cress | E
 Cheese and pickle | E
 Coronation chicken | E
-Smorrebrod | Open sandwich | E
+Smorrebrod | Open sandwich; Smørrebrød | E
 Tramezzino | E
 Pan bagnat | E
 Medianoche | E
@@ -2917,6 +3048,95 @@ Mitraillette | L
 Chivito | L
 Hot Brown | Kentucky Hot Brown | M
 Spiedie | M
+Cheeseburger | R
+Hot dog | E
+Shawarma | E
+Doner kebab | E
+Torta ahogada | E
+Pepito | E
+Arepa | E
+Mortadella sandwich | E
+Butifarra sandwich | E
+Pan con tomate | E
+Pan con lechón | E
+Bifana | E
+Prego | E
+Tosta mista | E
+Bocadillo de calamares | E
+Serranito | E
+Montadito | E
+Panino con porchetta | E
+Pani ca meusa | E
+Fischbrötchen | E
+Leberkäsesemmel | E
+Schnitzel sandwich | E
+Mett sandwich | E
+Broodje kroket | E
+Broodje haring | E
+Uitsmijter | E
+Langos | E
+Pljeskavica | E
+Souvlaki pita | E
+Balık ekmek | E
+Kumru | E
+Islak burger | E
+Sabich | E
+Arayes | E
+Bunny chow | E
+Chip roll | E
+Vegemite sandwich | E
+Fairy bread | E
+Fruit sandwich | E
+Gilgeori toast | E
+Kaya toast | E
+Roti john | E
+Gua bao | E
+Frita | E
+Tripleta | E
+Sándwich de miga | E
+Lomito | E
+Bondiola sandwich | E
+Milanesa sandwich | E
+Completo | E
+Pan con chicharrón | E
+Pambazo sandwich | E
+Cemita poblana | E
+Crab roll | E
+Shrimp roll | E
+Clam roll | E
+Nashville hot chicken sandwich | E
+Buffalo chicken sandwich | E
+Brisket sandwich | E
+Pork tenderloin sandwich | E
+Loose meat sandwich | E
+Horseshoe sandwich | E
+St. Paul sandwich | E
+Roast pork sandwich | E
+Sausage and peppers sandwich | E
+Eggplant parm sub | E
+Croissant sandwich | E
+Bagel and lox | E
+Liverwurst sandwich | E
+Tongue sandwich | E
+Fried egg sandwich | E
+Bacon egg and cheese | E
+Western sandwich | E
+Avocado sandwich | E
+Hummus sandwich | E
+Tomato sandwich | E
+Banana sandwich | E
+Peanut butter and banana sandwich | E
+Ice cream sandwich | E
+Crisp sandwich | E
+Jam sandwich | E
+Marmite sandwich | E
+Cheese and tomato | E
+Ploughman's sandwich | E
+Sausage butty | E
+Chip barm | E
+Spam sandwich | E
+Thanksgiving sandwich | E
+Tuna mayo | E
 
 ## food-0020 | easy | Name a kind of soup
 Tomato soup | C
@@ -2934,7 +3154,7 @@ Mushroom soup | Cream of mushroom | U
 Butternut squash soup | U
 Borscht | R
 Gumbo | R
-Potato leek soup | Leek and potato; Potato soup | R
+Potato leek soup | Leek and potato; Potato soup; Leek and potato soup | R
 Bouillabaisse | R
 Tom yum | R
 Wonton soup | R
@@ -2946,7 +3166,7 @@ Cock-a-leekie | E
 Caldo verde | E
 Scotch broth | E
 Chicken soup | R
-Ramen | R
+Ramen | Ramen soup | R
 Matzo ball soup | R
 Broccoli cheddar soup | R
 Pumpkin soup | R
@@ -2962,7 +3182,7 @@ Menudo | E
 Laksa | E
 Tom kha | E
 Oxtail soup | E
-Goulash | Gulyas | E
+Goulash | Gulyas; Goulash soup | E
 Harira | E
 Bird's nest soup | E
 Shark fin soup | E
@@ -3017,10 +3237,188 @@ Solyanka | L
 Ajiaco | L
 Tarator | M
 Ukha | M
+Cream of tomato | E
+Chicken and sweetcorn soup | E
+Sweetcorn soup | E
+Bean and bacon soup | E
+Ham and pea soup | E
+Navy bean soup | E
+White bean soup | E
+Red lentil soup | E
+Chicken tortilla soup | E
+Taco soup | E
+Chicken and dumplings | E
+Leek soup | E
+Nettle soup | E
+Spinach soup | E
+Courgette soup | E
+Beetroot soup | E
+Parsnip soup | E
+Carrot soup | E
+Red pepper soup | E
+Kale soup | E
+Bread soup | E
+Cheese soup | E
+Beer cheese soup | E
+Baked potato soup | E
+Crab bisque | E
+Shrimp bisque | E
+Tomato bisque | E
+Fish chowder | E
+Salmon chowder | E
+Conch chowder | E
+Velouté | E
+Potage | E
+Pistou | E
+Garbure | E
+Bourride | E
+Billi bi | E
+Potage Parmentier | E
+Soupe de poisson | E
+Waterzooi | E
+Erwtensoep | E
+Kartoffelsuppe | E
+Linsensuppe | E
+Leberknödelsuppe | E
+Frittatensuppe | E
+Zurek | E
+Rosół | E
+Krupnik | E
+Kapuśniak | E
+Flaki | E
+Kulajda | E
+Česnečka | E
+Halászlé | E
+Jókai bableves | E
+Ciorbă | E
+Ciorbă de burtă | E
+Magiritsa | E
+Psarosoupa | E
+Kakavia | E
+Tarhana | E
+Mercimek çorbası | E
+Yayla çorbası | E
+İşkembe çorbası | E
+Ezogelin | E
+Ash reshteh | E
+Abgoosht | E
+Lagman | E
+Shurpa | E
+Kharcho | E
+Khash | E
+Rassolnik | E
+Botvinya | E
+Svekolnik | E
+Sorrel soup | E
+Fruit soup | E
+Blueberry soup | E
+Rose hip soup | E
+Lohikeitto | E
+Fiskesuppe | E
+Kjötsúpa | E
+Caldo gallego | E
+Sopa castellana | E
+Porrusalda | E
+Marmitako | E
+Açorda | E
+Canja | E
+Sopa da pedra | E
+Chorba | E
+Bissara | E
+Molokhia | E
+Groundnut soup | E
+Light soup | E
+Palm nut soup | E
+Okra soup | E
+Ogbono soup | E
+Afang soup | E
+Edikang ikong | E
+Banga soup | E
+Ewedu | E
+Fish head soup | E
+Sopa de mondongo | E
+Sopa de frijoles | E
+Sopa de lentejas | E
+Sopa de caracol | E
+Caldo de siete mares | E
+Caldo tlalpeño | E
+Chupe | E
+Parihuela | E
+Aguadito | E
+Cazuela | E
+Mote de queso | E
+Fanesca | E
+Locro de papa | E
+Encebollado | E
+Sopa de maní | E
+Chairo | E
+Caldo de feijão | E
+Tacacá | E
+Fish tea | E
+Mannish water | E
+Cow foot soup | E
+Red pea soup | E
+Soup joumou | E
+Conch soup | E
+Tomato egg drop soup | E
+Corn soup | E
+Lotus root soup | E
+Winter melon soup | E
+Seaweed soup | E
+Fish maw soup | E
+Snake soup | E
+Bak kut teh | E
+Soto ayam | E
+Sop buntut | E
+Rawon | E
+Sayur asem | E
+Sayur lodeh | E
+Bakso | E
+Boat noodles | E
+Canh chua | E
+Bun rieu | E
+Hu tieu | E
+Mi quang | E
+Tinola | E
+Bulalo | E
+Nilaga | E
+Batchoy | E
+Mami | E
+Sopas | E
+Pancit molo | E
+Arroz caldo | E
+Kimchi jjigae | E
+Doenjang jjigae | E
+Sundubu jjigae | E
+Budae jjigae | E
+Galbitang | E
+Seolleongtang | E
+Gomtang | E
+Haejangguk | E
+Yukgaejang | E
+Gamjatang | E
+Maeuntang | E
+Mandu guk | E
+Kongnamul guk | E
+Butajiru | E
+Thukpa | E
+Thenthuk | E
+Sambar | E
+Paya | E
+Mashawa | E
+Curry laksa | E
+Asam laksa | E
+Sarawak laksa | E
+Mohinga | E
+Khao soi | E
+Red bean soup | E
+Mung bean soup | E
+Black sesame soup | E
+Tong sui | E
 
 ## food-0021 | medium | Name a type of bean or legume
-Kidney bean | Kidney beans | C
-Black bean | Black beans | C
+Kidney bean | Kidney beans; Rajma; Red kidney bean | C
+Black bean | Black beans; Black turtle bean | C
 Chickpea | Chickpeas; Garbanzo; Garbanzo bean | C
 Green bean | Green beans; String bean; French bean; Haricot vert | C
 Lentil | Lentils | C
@@ -3028,9 +3426,9 @@ Pinto bean | Pinto beans | C
 Lima bean | Butter bean | U
 Soybean | Soya bean; Soy; Edamame | U
 Navy bean | Haricot bean | U
-Pea | Peas | U
+Pea | Peas; Garden pea; Petits pois; English pea | U
 Peanut | U
-Cannellini | Cannellini bean | R
+Cannellini | Cannellini bean; White kidney bean | R
 Fava bean | Broad bean | R
 Black-eyed pea | Black-eyed bean; Cowpea; Black-eyed peas | R
 Mung bean | Moong; Green gram | R
@@ -3040,13 +3438,13 @@ Great Northern bean | Great Northern | E
 Lupin | Lupini | E
 Flageolet | E
 Runner bean | Scarlet runner bean | R
-Split peas | Split pea | R
+Split peas | Split pea; Yellow split peas | R
 Puy lentil | French lentil | E
-Beluga lentil | E
-Red lentil | E
+Beluga lentil | Black lentil | E
+Red lentil | Masoor dal | E
 Urad bean | Urad dal; Black gram | E
 Chana dal | Bengal gram | E
-Horse gram | E
+Horse gram | Kulthi | E
 Rice bean | E
 Velvet bean | E
 Jack bean | E
@@ -3061,23 +3459,43 @@ Fenugreek | E
 Marrowfat pea | E
 Grass pea | E
 Anasazi bean | E
-Mayocoba bean | Peruvian bean | E
+Mayocoba bean | Peruvian bean; Peruano; Canary bean | E
 Gigante bean | Gigantes | E
 Romano bean | E
 Wax bean | Yellow bean | E
 White bean | White beans | E
-Calypso bean | E
+Calypso bean | Orca bean; Yin yang bean | E
 Christmas lima | E
 Yellow-eye bean | E
 Appaloosa bean | E
 Rattlesnake bean | E
 Small red bean | E
 Pink bean | E
-Pigeon pea | Toor dal; Arhar | L
+Pigeon pea | Toor dal; Arhar; Gungo pea | L
 Tepary bean | L
 Winged bean | L
 Bambara groundnut | M
-Moth bean | M
+Moth bean | Matki | M
+Snow pea | E
+Sugar snap pea | E
+Kala chana | E
+Brown lentil | E
+Green lentil | E
+Castelluccio lentil | E
+Purple hull pea | E
+Crowder pea | E
+Field pea | E
+Lady pea | E
+Flor de mayo | E
+Ayocote | E
+Royal Corona bean | E
+Jacob's cattle bean | E
+Dragon tongue bean | E
+Soissons bean | E
+Lingot bean | E
+Locust bean | E
+African yam bean | E
+Carlin pea | E
 
 ## food-0022 | easy | Name a fish that people eat
 Salmon | C
@@ -3088,31 +3506,31 @@ Tilapia | C
 Catfish | C
 Haddock | U
 Halibut | U
-Mackerel | U
-Sardine | Sardines; Pilchard | U
+Mackerel | Saba | U
+Sardine | Sardines; Pilchard; Iwashi | U
 Swordfish | U
-Sea bass | Branzino; Branzini | U
+Sea bass | Branzino; Branzini; Loup de mer; Bronzini | U
 Anchovy | Anchovies | U
-Mahi-mahi | Dorado | R
+Mahi-mahi | Dorado; Dolphinfish; Mahi | R
 Snapper | Red snapper | R
-Herring | R
-Flounder | Fluke | R
+Herring | Nishin | R
+Flounder | Fluke; Hirame | R
 Sole | Dover sole | R
-Pollock | R
+Pollock | Alaska pollock; Pollack | R
 Perch | R
 Hake | R
-Monkfish | E
+Monkfish | Anglerfish | E
 Turbot | E
-Grouper | E
+Grouper | Hamour; Lapu-lapu | E
 Plaice | E
 Carp | E
-Barramundi | E
+Barramundi | Bhetki; Asian sea bass | E
 Bass | R
 Walleye | R
 Pike | R
-Eel | R
+Eel | Unagi | R
 Mullet | Red mullet | R
-Sea bream | Bream | R
+Sea bream | Bream; Dorade; Gilthead bream; Tai | R
 Bluefish | E
 Patagonian toothfish | Chilean sea bass | E
 Orange roughy | E
@@ -3133,7 +3551,7 @@ Sprat | E
 Whitebait | E
 Shad | E
 Sturgeon | E
-Zander | E
+Zander | Pike perch | E
 Tilefish | E
 Cobia | E
 Yellowtail | Amberjack; Hamachi | E
@@ -3155,12 +3573,12 @@ Triggerfish | E
 Parrotfish | E
 Lionfish | E
 Kingfish | E
-King mackerel | E
+King mackerel | Surmai; Seer fish | E
 Spanish mackerel | E
 Albacore | E
 Yellowfin tuna | E
 Bluefin tuna | E
-Skipjack | E
+Skipjack | Katsuo | E
 Sockeye | E
 Coho | E
 Chinook | King salmon | E
@@ -3191,6 +3609,72 @@ Wahoo | L
 Arctic char | L
 Hilsa | M
 Opah | M
+Brown trout | E
+Sea trout | E
+Grey mullet | E
+Megrim | E
+Lemon sole | E
+Petrale sole | E
+Cusk | E
+Blue whiting | E
+Gemfish | E
+Flathead | E
+Yellowtail snapper | E
+Trevally | E
+Jackfish | E
+Horse mackerel | E
+Barracuda | E
+Bigeye tuna | E
+Chum salmon | E
+Grass carp | E
+Silver carp | E
+Bighead carp | E
+Crucian carp | E
+Catla | E
+Mrigal | E
+Rawas | E
+Pearl spot | E
+Galunggong | E
+Pacific saury | E
+Ayu | E
+Pufferfish | E
+Kampachi | E
+Conger eel | E
+Capelin | E
+Sillago | E
+Splendid alfonsino | E
+Blackthroat seaperch | E
+Atka mackerel | E
+Eulachon | E
+Vendace | E
+Cisco | E
+Burbot | E
+Yellow perch | E
+Sauger | E
+Sunfish | E
+Paddlefish | E
+Sterlet | E
+Wolffish | E
+Lamprey | E
+Hagfish | E
+Dogfish | E
+Mako shark | E
+Stingray | E
+Porgy | E
+Black drum | E
+Croaker | E
+Weakfish | E
+Tautog | E
+White bass | E
+Dentex | E
+Scorpionfish | E
+Weever | E
+Bogue | E
+Lumpfish | E
+Pacific ocean perch | E
+Ocean trout | E
+Coral trout | E
+Mulloway | E
 
 ## food-0023 | easy | Name a breakfast cereal brand
 Cheerios | C
@@ -3208,7 +3692,7 @@ Trix | U
 Apple Jacks | U
 Honey Bunches of Oats | U
 Fruity Pebbles | Pebbles | U
-Weetabix | U
+Weetabix | Weet-Bix | U
 Golden Grahams | Golden Nuggets | R
 Reese's Puffs | R
 Life | Cinnamon Life | R
@@ -3269,6 +3753,45 @@ Boo Berry | L
 Quisp | L
 Kaboom | M
 Mr. T Cereal | M
+Raisin Bran Crunch | E
+Oatmeal Crisp | E
+Kashi | E
+Great Grains | E
+Marshmallow Mateys | E
+Tootie Fruities | E
+Golden Puffs | E
+Puffed Wheat | E
+Puffed Rice | E
+King Vitaman | E
+Nature's Path | E
+Cascadian Farm | E
+Magic Spoon | E
+Uncle Sam | E
+Weetos | E
+Oatibix | E
+Ricicles | E
+Start | E
+Sultana Bran | E
+Lion cereal | E
+Clusters | E
+Fitness | E
+Trésor | E
+Miel Pops | E
+Chocos | E
+Nutri-Grain | E
+Uncle Tobys | E
+Milo cereal | E
+Dorset Cereals | E
+Jordans | E
+Urkel-Os | E
+Freakies | E
+Sir Grapefellow | E
+Crazy Cow | E
+Nerds Cereal | E
+Smurf-Berry Crunch | E
+Pac-Man cereal | E
+Donkey Kong cereal | E
+Ghostbusters cereal | E
 
 ## food-0024 | easy | Name a sweet or savory pie
 Apple pie | C
@@ -3335,10 +3858,87 @@ Coconut custard pie | E
 Butterscotch pie | E
 Fried pie | Hand pie | E
 Tourtière | L
-Pastilla | Bastilla | L
+Pastilla | Bastilla; B'stilla | L
 Stargazy pie | L
 Vinegar pie | M
 Sugar pie | Tarte au sucre | M
+Lemon chess pie | E
+Chocolate chess pie | E
+Oatmeal pie | E
+Possum pie | E
+Sawdust pie | E
+Transparent pie | E
+Funeral pie | E
+Green tomato pie | E
+Mock apple pie | E
+Tomato pie | E
+Mince and cheese pie | E
+Steak and mushroom pie | E
+Chicken and leek pie | E
+Chicken and ham pie | E
+Corned beef pie | E
+Potato pie | E
+Meat and potato pie | E
+Pork and apple pie | E
+Rabbit pie | E
+Pigeon pie | E
+Eel pie | E
+Cornish pasty | E
+Pie and mash | E
+Fidget pie | E
+Bedfordshire clanger | E
+Gala pie | E
+Cumberland pie | E
+Homity pie | E
+Butter pie | E
+Bridie | E
+Turkey pot pie | E
+Beef pot pie | E
+Pie floater | E
+Natchitoches meat pie | E
+Empanada | E
+Pâté chinois | E
+Butter tart | E
+Flapper pie | E
+Saskatoon pie | E
+Bumbleberry pie | E
+Razzleberry pie | E
+Sour cherry pie | E
+Concord grape pie | E
+Boysenberry pie | E
+Marionberry pie | E
+Elderberry pie | E
+Mulberry pie | E
+Cranberry pie | E
+Caramel apple pie | E
+Chocolate pecan pie | E
+Chocolate meringue pie | E
+Ice cream pie | E
+Whoopie pie | E
+Cream pie | E
+Egg custard pie | E
+Treacle tart | E
+Bakewell tart | E
+Tarte Tatin | E
+Tiropita | E
+Pithivier | E
+Pâté en croûte | E
+Pirozhki | E
+Burek | E
+Pastel de choclo | E
+Torta pasqualina | E
+Pizza rustica | E
+Cheese pie | E
+Onion pie | E
+Mushroom pie | E
+Vegetable pie | E
+Bean pie | E
+Macaroni pie | E
+Jamaican patty | E
+Steak and cheese pie | E
+Pepper steak pie | E
+Chicken balti pie | E
+Beef Wellington | E
 
 ## food-0025 | easy | Name an ice cream flavor
 Vanilla | C

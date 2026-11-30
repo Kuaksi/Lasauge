@@ -17182,13 +17182,13 @@
       {
         "canonical": "White bread",
         "aliases": [],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
         "canonical": "Sourdough",
         "aliases": [],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
@@ -17196,7 +17196,7 @@
         "aliases": [
           "French bread"
         ],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
@@ -17204,7 +17204,7 @@
         "aliases": [
           "Rye"
         ],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
@@ -17212,15 +17212,16 @@
         "aliases": [
           "Whole wheat",
           "Wholemeal",
-          "Brown bread"
+          "Brown bread",
+          "Wholemeal bread"
         ],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
         "canonical": "Bagel",
         "aliases": [],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
@@ -17228,19 +17229,19 @@
         "aliases": [
           "Pitta"
         ],
-        "seedPopularity": 0.0527,
+        "seedPopularity": 0.0312,
         "tier": "common"
       },
       {
         "canonical": "Ciabatta",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Focaccia",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
@@ -17248,61 +17249,63 @@
         "aliases": [
           "Nan"
         ],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Brioche",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Cornbread",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Tortilla",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Garlic bread",
         "aliases": [],
-        "seedPopularity": 0.0211,
+        "seedPopularity": 0.0125,
         "tier": "uncommon"
       },
       {
         "canonical": "Pumpernickel",
-        "aliases": [],
-        "seedPopularity": 0.0105,
+        "aliases": [
+          "Schwarzbrot"
+        ],
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Challah",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Soda bread",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "English muffin",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Banana bread",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
@@ -17310,7 +17313,7 @@
         "aliases": [
           "Multigrain"
         ],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
@@ -17319,114 +17322,117 @@
           "Roti",
           "Chapatti"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Lavash",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Injera",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Matzo",
         "aliases": [
-          "Matzah"
+          "Matzah",
+          "Matza"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Fougasse",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Roll",
         "aliases": [
           "Bread roll",
-          "Rolls"
+          "Rolls",
+          "Bun",
+          "Dinner roll"
         ],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Pretzel",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Flatbread",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Babka",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Panettone",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Stollen",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Monkey bread",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Hot cross bun",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Paratha",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Potato bread",
         "aliases": [],
-        "seedPopularity": 0.0105,
+        "seedPopularity": 0.0062,
         "tier": "rare"
       },
       {
         "canonical": "Puri",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Bhatura",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Arepa",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
@@ -17435,45 +17441,46 @@
           "Shokupan",
           "Hokkaido milk bread"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Bolillo",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pan de muerto",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pao de queijo",
         "aliases": [
-          "Cheese bread"
+          "Cheese bread",
+          "Brazilian cheese bread"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pandesal",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Bialy",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Kaiser roll",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
@@ -17481,19 +17488,19 @@
         "aliases": [
           "Cinnamon raisin bread"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Malt loaf",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Bloomer",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
@@ -17501,13 +17508,13 @@
         "aliases": [
           "Dutch crunch"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Cottage loaf",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
@@ -17515,7 +17522,7 @@
         "aliases": [
           "Grissini"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
@@ -17523,241 +17530,246 @@
         "aliases": [
           "Knackebrot"
         ],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Ezekiel bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Simit",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pide",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Khachapuri",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pain de mie",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pain de campagne",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Damper",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Zopf",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Borodinsky",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Kulich",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Barbari",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Sangak",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Piadina",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Italian bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Spelt bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Oat bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Sprouted bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Johnnycake",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Kulcha",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Tandoori roti",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Roti canai",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Bao",
-        "aliases": [],
-        "seedPopularity": 0.0053,
+        "aliases": [
+          "Bao bun",
+          "Gua bao"
+        ],
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Mantou",
-        "aliases": [],
-        "seedPopularity": 0.0053,
+        "aliases": [
+          "Steamed bun"
+        ],
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pane di Altamura",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Vienna bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Wheaten bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pumpkin bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Zucchini bread",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pain d'epi",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Taboon",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Markook",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Ka'ak",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Tsoureki",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Lagana",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pogaca",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Lepinja",
         "aliases": [],
-        "seedPopularity": 0.0053,
+        "seedPopularity": 0.0031,
         "tier": "epic"
       },
       {
         "canonical": "Pane carasau",
         "aliases": [],
-        "seedPopularity": 0.0026,
+        "seedPopularity": 0.0016,
         "tier": "legendary"
       },
       {
         "canonical": "Lefse",
         "aliases": [],
-        "seedPopularity": 0.0026,
+        "seedPopularity": 0.0016,
         "tier": "legendary"
       },
       {
         "canonical": "Barmbrack",
         "aliases": [],
-        "seedPopularity": 0.0026,
+        "seedPopularity": 0.0016,
         "tier": "legendary"
       },
       {
@@ -17765,14 +17777,800 @@
         "aliases": [
           "Rugbrod"
         ],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0005,
         "tier": "mythic"
       },
       {
         "canonical": "Bammy",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0005,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Bâtard",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boule",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ficelle",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pain au levain",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Michetta",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pane pugliese",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pane di Matera",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taralli",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Friselle",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Coppia ferrarese",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Schiacciata",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pinsa",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan de cristal",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan gallego",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mollete",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Telera",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan de agua",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan sobao",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan de coco",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan de yuca",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marraqueta",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hallulla",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan amasado",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Corn tortilla",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pupusa",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ensaymada",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monay",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Melon pan",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anpan",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pineapple bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cocktail bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Char siu bao",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shaobing",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Youtiao",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scallion pancake",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Phulka",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bhakri",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thalepeeth",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Appam",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Luchi",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sheermal",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baqarkhani",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taftan",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tandoor bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Non",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonis puri",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khubz",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manakish",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saj",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eish baladi",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harcha",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khobz",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Msemen",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Batbout",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kesra",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Matlouh",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kitcha",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ambasha",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mandazi",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puff-puff",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Agege bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kumasi bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vetkoek",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Roosterkoek",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potbrood",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mosbolletjies",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rusk",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sandwich bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sliced bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Texas toast",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hamburger bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hot dog bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hoagie roll",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pretzel roll",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Onion roll",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parker House roll",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brioche bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pullman loaf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sally Lunn",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anadama bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boston brown bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hawaiian bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Amish friendship bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Salt-rising bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marble rye",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jewish rye",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vollkornbrot",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mischbrot",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bauernbrot",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brezel",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Laugenbrötchen",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Semmel",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kipferl",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hefezopf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dinkelbrot",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Knäckebröd",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Limpa",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vörtbröd",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tunnbröd",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ruisleipä",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Reikäleipä",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Karjalanpiirakka",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flatbrød",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lompe",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rúgbrauð",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seeded bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Granary bread",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Farmhouse loaf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Split tin",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tin loaf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Batch loaf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cob",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bap",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Barm cake",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stottie cake",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oatcake",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bannock",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scottish morning roll",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rowie",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blaa",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boxty",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potato farl",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soda farl",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Teacake",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bath bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chelsea bun",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crumpet",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pikelet",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fruit loaf",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Peshwari naan",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Keema naan",
+        "aliases": [],
+        "seedPopularity": 0.0031,
+        "tier": "epic"
       }
     ]
   },
@@ -17787,7 +18585,7 @@
         "aliases": [
           "Bacon lettuce and tomato"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
@@ -17796,7 +18594,7 @@
           "Cheese toastie",
           "Toastie"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
@@ -17804,22 +18602,25 @@
         "aliases": [
           "Club"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
         "canonical": "Peanut butter and jelly",
         "aliases": [
           "PB&J",
-          "PBJ"
+          "PBJ",
+          "Peanut butter and jam"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
         "canonical": "Ham and cheese",
-        "aliases": [],
-        "seedPopularity": 0.0547,
+        "aliases": [
+          "Ham and cheese sandwich"
+        ],
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
@@ -17827,37 +18628,39 @@
         "aliases": [
           "Cheesesteak"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0367,
         "tier": "common"
       },
       {
         "canonical": "Reuben",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Tuna melt",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Panini",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Sloppy Joe",
-        "aliases": [],
-        "seedPopularity": 0.0219,
+        "aliases": [
+          "Sloppy joes"
+        ],
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Po' boy",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
@@ -17865,85 +18668,87 @@
         "aliases": [
           "Cuban"
         ],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Meatball sub",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.0147,
         "tier": "uncommon"
       },
       {
         "canonical": "Monte Cristo",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Croque monsieur",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Banh mi",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Muffuletta",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "French dip",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Patty melt",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Croque madame",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Chip butty",
-        "aliases": [],
-        "seedPopularity": 0.0055,
+        "aliases": [
+          "Chip sandwich"
+        ],
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Francesinha",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Bocadillo",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Jambon-beurre",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Torta",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -17955,15 +18760,17 @@
           "Hero",
           "Grinder"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Egg salad sandwich",
         "aliases": [
-          "Egg salad"
+          "Egg salad",
+          "Egg mayo sandwich",
+          "Egg mayonnaise"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
@@ -17971,31 +18778,31 @@
         "aliases": [
           "Tuna salad sandwich"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Chicken salad sandwich",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Turkey sandwich",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Roast beef sandwich",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Pulled pork sandwich",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
@@ -18003,19 +18810,19 @@
         "aliases": [
           "Fried chicken sandwich"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Lobster roll",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Cucumber sandwich",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
@@ -18023,21 +18830,24 @@
         "aliases": [
           "Pastrami on rye"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.0073,
         "tier": "rare"
       },
       {
         "canonical": "Gyro",
-        "aliases": [],
-        "seedPopularity": 0.0055,
+        "aliases": [
+          "Gyros"
+        ],
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Fish finger sandwich",
         "aliases": [
-          "Fish finger butty"
+          "Fish finger butty",
+          "Fish stick sandwich"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18046,51 +18856,52 @@
           "Bacon sandwich",
           "Bacon sarnie"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Egg and cress",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Cheese and pickle",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Coronation chicken",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Smorrebrod",
         "aliases": [
-          "Open sandwich"
+          "Open sandwich",
+          "Smørrebrød"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Tramezzino",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Pan bagnat",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Medianoche",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18098,13 +18909,13 @@
         "aliases": [
           "Peanut butter and banana"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Fluffernutter",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18112,49 +18923,49 @@
         "aliases": [
           "Bologna sandwich"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Italian beef",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Beef on weck",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Rachel",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Dagwood",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Jibarito",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Choripan",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Katsu sando",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18162,43 +18973,43 @@
         "aliases": [
           "Egg sando"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Vada pav",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Bombay sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Roujiamo",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Chacarero",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Barros Luco",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Lampredotto",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18206,37 +19017,37 @@
         "aliases": [
           "Smoked meat sandwich"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Chopped cheese",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Gatsby",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Caprese sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Breakfast sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Steak sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
@@ -18244,139 +19055,139 @@
         "aliases": [
           "Burger"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Pimento cheese sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Chicken parm sub",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Corned beef sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Egg sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Cheese sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Ham sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Falafel sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Prawn mayonnaise",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Sausage sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Shrimp po' boy",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Oyster po' boy",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Fish sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Veggie sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Turkey club",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Toast sandwich",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Pambazo",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Cemita",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Zapiekanka",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Smorgastarta",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0037,
         "tier": "epic"
       },
       {
         "canonical": "Bauru",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0018,
         "tier": "legendary"
       },
       {
         "canonical": "Mitraillette",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0018,
         "tier": "legendary"
       },
       {
         "canonical": "Chivito",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0018,
         "tier": "legendary"
       },
       {
@@ -18384,14 +19195,548 @@
         "aliases": [
           "Kentucky Hot Brown"
         ],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0006,
         "tier": "mythic"
       },
       {
         "canonical": "Spiedie",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0006,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Cheeseburger",
+        "aliases": [],
+        "seedPopularity": 0.0073,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hot dog",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shawarma",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Doner kebab",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Torta ahogada",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pepito",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arepa",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mortadella sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butifarra sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan con tomate",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan con lechón",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bifana",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Prego",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tosta mista",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bocadillo de calamares",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Serranito",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montadito",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Panino con porchetta",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pani ca meusa",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fischbrötchen",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leberkäsesemmel",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Schnitzel sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mett sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Broodje kroket",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Broodje haring",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uitsmijter",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Langos",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pljeskavica",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Souvlaki pita",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Balık ekmek",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kumru",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Islak burger",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sabich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arayes",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bunny chow",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chip roll",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vegemite sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fairy bread",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fruit sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gilgeori toast",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kaya toast",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Roti john",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gua bao",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Frita",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tripleta",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sándwich de miga",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lomito",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bondiola sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Milanesa sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Completo",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pan con chicharrón",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pambazo sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cemita poblana",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crab roll",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shrimp roll",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clam roll",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nashville hot chicken sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Buffalo chicken sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brisket sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pork tenderloin sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Loose meat sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Horseshoe sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "St. Paul sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Roast pork sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sausage and peppers sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eggplant parm sub",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Croissant sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bagel and lox",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Liverwurst sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tongue sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fried egg sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bacon egg and cheese",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Western sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Avocado sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hummus sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tomato sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Banana sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Peanut butter and banana sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ice cream sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crisp sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jam sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marmite sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cheese and tomato",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ploughman's sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sausage butty",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chip barm",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spam sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thanksgiving sandwich",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tuna mayo",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "epic"
       }
     ]
   },
@@ -18404,7 +19749,7 @@
       {
         "canonical": "Tomato soup",
         "aliases": [],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
@@ -18412,13 +19757,13 @@
         "aliases": [
           "Chicken noodle"
         ],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
         "canonical": "Minestrone",
         "aliases": [],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
@@ -18427,7 +19772,7 @@
           "French onion",
           "Onion soup"
         ],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
@@ -18435,31 +19780,31 @@
         "aliases": [
           "Chowder"
         ],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
         "canonical": "Vegetable soup",
         "aliases": [],
-        "seedPopularity": 0.0535,
+        "seedPopularity": 0.0274,
         "tier": "common"
       },
       {
         "canonical": "Gazpacho",
         "aliases": [],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
         "canonical": "Miso soup",
         "aliases": [],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
         "canonical": "Lentil soup",
         "aliases": [],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
@@ -18469,13 +19814,13 @@
           "Split pea",
           "Pea and ham"
         ],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
         "canonical": "Pho",
         "aliases": [],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
@@ -18483,136 +19828,139 @@
         "aliases": [
           "Cream of mushroom"
         ],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
         "canonical": "Butternut squash soup",
         "aliases": [],
-        "seedPopularity": 0.0214,
+        "seedPopularity": 0.011,
         "tier": "uncommon"
       },
       {
         "canonical": "Borscht",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Gumbo",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Potato leek soup",
         "aliases": [
           "Leek and potato",
-          "Potato soup"
+          "Potato soup",
+          "Leek and potato soup"
         ],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Bouillabaisse",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Tom yum",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Wonton soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Hot and sour soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Vichyssoise",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Mulligatawny",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Avgolemono",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cock-a-leekie",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Caldo verde",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Scotch broth",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Chicken soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Ramen",
-        "aliases": [],
-        "seedPopularity": 0.0107,
+        "aliases": [
+          "Ramen soup"
+        ],
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Matzo ball soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Broccoli cheddar soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Pumpkin soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Egg drop soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Tortilla soup",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
@@ -18620,7 +19968,7 @@
         "aliases": [
           "Bisque"
         ],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
@@ -18628,231 +19976,232 @@
         "aliases": [
           "Wedding soup"
         ],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Corn chowder",
         "aliases": [],
-        "seedPopularity": 0.0107,
+        "seedPopularity": 0.0055,
         "tier": "rare"
       },
       {
         "canonical": "Carrot and coriander",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Black bean soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Pozole",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Menudo",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Laksa",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Tom kha",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Oxtail soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Goulash",
         "aliases": [
-          "Gulyas"
+          "Gulyas",
+          "Goulash soup"
         ],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Harira",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Bird's nest soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Shark fin soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Ribollita",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Pasta e fagioli",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Stracciatella",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Zuppa toscana",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cabbage soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Sancocho",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Egusi soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Pepper soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Shchi",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Okroshka",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Fasolada",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Locro",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Soto",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Sinigang",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Bun bo Hue",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Samgyetang",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Miyeok-guk",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Tteokguk",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Rasam",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cioppino",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "She-crab soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Turtle soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Watercress soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Salmorejo",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Ajo blanco",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
@@ -18860,158 +20209,1226 @@
         "aliases": [
           "Sopa de ajo"
         ],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Consomme",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Beef barley soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Chicken and rice soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cream of chicken",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cream of celery",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cauliflower soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Asparagus soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Celery soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Tomato basil soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Bean soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Fish soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Seafood chowder",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Manhattan clam chowder",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Mushroom barley soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Sweet potato soup",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Callaloo",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Pepperpot",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Caldo de pollo",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Caldo de res",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Sopa de fideo",
         "aliases": [],
-        "seedPopularity": 0.0054,
+        "seedPopularity": 0.0027,
         "tier": "epic"
       },
       {
         "canonical": "Cullen skink",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0014,
         "tier": "legendary"
       },
       {
         "canonical": "Solyanka",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0014,
         "tier": "legendary"
       },
       {
         "canonical": "Ajiaco",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0014,
         "tier": "legendary"
       },
       {
         "canonical": "Tarator",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0005,
         "tier": "mythic"
       },
       {
         "canonical": "Ukha",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0005,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Cream of tomato",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken and sweetcorn soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sweetcorn soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bean and bacon soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ham and pea soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Navy bean soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "White bean soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red lentil soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken tortilla soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taco soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken and dumplings",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leek soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nettle soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spinach soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Courgette soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Beetroot soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parsnip soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carrot soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red pepper soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kale soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bread soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cheese soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Beer cheese soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baked potato soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crab bisque",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shrimp bisque",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tomato bisque",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fish chowder",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Salmon chowder",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Conch chowder",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Velouté",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potage",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pistou",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Garbure",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bourride",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Billi bi",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potage Parmentier",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soupe de poisson",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Waterzooi",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Erwtensoep",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kartoffelsuppe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Linsensuppe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leberknödelsuppe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Frittatensuppe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zurek",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rosół",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Krupnik",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kapuśniak",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flaki",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kulajda",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Česnečka",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Halászlé",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jókai bableves",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ciorbă",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ciorbă de burtă",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magiritsa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Psarosoupa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kakavia",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tarhana",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mercimek çorbası",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yayla çorbası",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "İşkembe çorbası",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ezogelin",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ash reshteh",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Abgoosht",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lagman",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shurpa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kharcho",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khash",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rassolnik",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Botvinya",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Svekolnik",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sorrel soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fruit soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blueberry soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rose hip soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lohikeitto",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fiskesuppe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kjötsúpa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caldo gallego",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa castellana",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Porrusalda",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marmitako",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Açorda",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Canja",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa da pedra",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chorba",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bissara",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Molokhia",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Groundnut soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Light soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Palm nut soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Okra soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ogbono soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Afang soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Edikang ikong",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Banga soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ewedu",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fish head soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa de mondongo",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa de frijoles",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa de lentejas",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa de caracol",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caldo de siete mares",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caldo tlalpeño",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chupe",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parihuela",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aguadito",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cazuela",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mote de queso",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fanesca",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Locro de papa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Encebollado",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopa de maní",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chairo",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caldo de feijão",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tacacá",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fish tea",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mannish water",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cow foot soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red pea soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soup joumou",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Conch soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tomato egg drop soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Corn soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lotus root soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Winter melon soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seaweed soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fish maw soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Snake soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bak kut teh",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soto ayam",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sop buntut",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rawon",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sayur asem",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sayur lodeh",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bakso",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boat noodles",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Canh chua",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bun rieu",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hu tieu",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mi quang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tinola",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bulalo",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nilaga",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Batchoy",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mami",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sopas",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pancit molo",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arroz caldo",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kimchi jjigae",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Doenjang jjigae",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sundubu jjigae",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Budae jjigae",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Galbitang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seolleongtang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gomtang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Haejangguk",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yukgaejang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gamjatang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maeuntang",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mandu guk",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kongnamul guk",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butajiru",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thukpa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thenthuk",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sambar",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paya",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mashawa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Curry laksa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Asam laksa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sarawak laksa",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mohinga",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khao soi",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red bean soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mung bean soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black sesame soup",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tong sui",
+        "aliases": [],
+        "seedPopularity": 0.0027,
+        "tier": "epic"
       }
     ]
   },
@@ -19024,17 +21441,20 @@
       {
         "canonical": "Kidney bean",
         "aliases": [
-          "Kidney beans"
+          "Kidney beans",
+          "Rajma",
+          "Red kidney bean"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
         "canonical": "Black bean",
         "aliases": [
-          "Black beans"
+          "Black beans",
+          "Black turtle bean"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
@@ -19044,7 +21464,7 @@
           "Garbanzo",
           "Garbanzo bean"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
@@ -19055,7 +21475,7 @@
           "French bean",
           "Haricot vert"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
@@ -19063,7 +21483,7 @@
         "aliases": [
           "Lentils"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
@@ -19071,7 +21491,7 @@
         "aliases": [
           "Pinto beans"
         ],
-        "seedPopularity": 0.0759,
+        "seedPopularity": 0.0659,
         "tier": "common"
       },
       {
@@ -19079,7 +21499,7 @@
         "aliases": [
           "Butter bean"
         ],
-        "seedPopularity": 0.0303,
+        "seedPopularity": 0.0263,
         "tier": "uncommon"
       },
       {
@@ -19089,7 +21509,7 @@
           "Soy",
           "Edamame"
         ],
-        "seedPopularity": 0.0303,
+        "seedPopularity": 0.0263,
         "tier": "uncommon"
       },
       {
@@ -19097,29 +21517,33 @@
         "aliases": [
           "Haricot bean"
         ],
-        "seedPopularity": 0.0303,
+        "seedPopularity": 0.0263,
         "tier": "uncommon"
       },
       {
         "canonical": "Pea",
         "aliases": [
-          "Peas"
+          "Peas",
+          "Garden pea",
+          "Petits pois",
+          "English pea"
         ],
-        "seedPopularity": 0.0303,
+        "seedPopularity": 0.0263,
         "tier": "uncommon"
       },
       {
         "canonical": "Peanut",
         "aliases": [],
-        "seedPopularity": 0.0303,
+        "seedPopularity": 0.0263,
         "tier": "uncommon"
       },
       {
         "canonical": "Cannellini",
         "aliases": [
-          "Cannellini bean"
+          "Cannellini bean",
+          "White kidney bean"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19127,7 +21551,7 @@
         "aliases": [
           "Broad bean"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19137,7 +21561,7 @@
           "Cowpea",
           "Black-eyed peas"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19146,7 +21570,7 @@
           "Moong",
           "Green gram"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19155,7 +21579,7 @@
           "Azuki",
           "Red bean"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19164,7 +21588,7 @@
           "Borlotti",
           "Cranberry bean"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19172,7 +21596,7 @@
         "aliases": [
           "Great Northern"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19180,13 +21604,13 @@
         "aliases": [
           "Lupini"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Flageolet",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19194,15 +21618,16 @@
         "aliases": [
           "Scarlet runner bean"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
         "canonical": "Split peas",
         "aliases": [
-          "Split pea"
+          "Split pea",
+          "Yellow split peas"
         ],
-        "seedPopularity": 0.0152,
+        "seedPopularity": 0.0132,
         "tier": "rare"
       },
       {
@@ -19210,19 +21635,23 @@
         "aliases": [
           "French lentil"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Beluga lentil",
-        "aliases": [],
-        "seedPopularity": 0.0076,
+        "aliases": [
+          "Black lentil"
+        ],
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Red lentil",
-        "aliases": [],
-        "seedPopularity": 0.0076,
+        "aliases": [
+          "Masoor dal"
+        ],
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19231,7 +21660,7 @@
           "Urad dal",
           "Black gram"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19239,37 +21668,39 @@
         "aliases": [
           "Bengal gram"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Horse gram",
-        "aliases": [],
-        "seedPopularity": 0.0076,
+        "aliases": [
+          "Kulthi"
+        ],
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Rice bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Velvet bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Jack bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Sword bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19277,7 +21708,7 @@
         "aliases": [
           "Lablab"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19286,7 +21717,7 @@
           "Long bean",
           "Snake bean"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19294,57 +21725,59 @@
         "aliases": [
           "Cluster bean"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Carob",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Tamarind",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Alfalfa",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Fenugreek",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Marrowfat pea",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Grass pea",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Anasazi bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Mayocoba bean",
         "aliases": [
-          "Peruvian bean"
+          "Peruvian bean",
+          "Peruano",
+          "Canary bean"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19352,13 +21785,13 @@
         "aliases": [
           "Gigantes"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Romano bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19366,7 +21799,7 @@
         "aliases": [
           "Yellow bean"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
@@ -19374,83 +21807,209 @@
         "aliases": [
           "White beans"
         ],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Calypso bean",
-        "aliases": [],
-        "seedPopularity": 0.0076,
+        "aliases": [
+          "Orca bean",
+          "Yin yang bean"
+        ],
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Christmas lima",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Yellow-eye bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Appaloosa bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Rattlesnake bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Small red bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Pink bean",
         "aliases": [],
-        "seedPopularity": 0.0076,
+        "seedPopularity": 0.0066,
         "tier": "epic"
       },
       {
         "canonical": "Pigeon pea",
         "aliases": [
           "Toor dal",
-          "Arhar"
+          "Arhar",
+          "Gungo pea"
         ],
-        "seedPopularity": 0.0038,
+        "seedPopularity": 0.0033,
         "tier": "legendary"
       },
       {
         "canonical": "Tepary bean",
         "aliases": [],
-        "seedPopularity": 0.0038,
+        "seedPopularity": 0.0033,
         "tier": "legendary"
       },
       {
         "canonical": "Winged bean",
         "aliases": [],
-        "seedPopularity": 0.0038,
+        "seedPopularity": 0.0033,
         "tier": "legendary"
       },
       {
         "canonical": "Bambara groundnut",
         "aliases": [],
-        "seedPopularity": 0.0013,
+        "seedPopularity": 0.0011,
         "tier": "mythic"
       },
       {
         "canonical": "Moth bean",
-        "aliases": [],
-        "seedPopularity": 0.0013,
+        "aliases": [
+          "Matki"
+        ],
+        "seedPopularity": 0.0011,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Snow pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sugar snap pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kala chana",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brown lentil",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Green lentil",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Castelluccio lentil",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Purple hull pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crowder pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Field pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lady pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flor de mayo",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ayocote",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Royal Corona bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jacob's cattle bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dragon tongue bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soissons bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lingot bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Locust bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "African yam bean",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carlin pea",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
       }
     ]
   },
@@ -19463,19 +22022,19 @@
       {
         "canonical": "Salmon",
         "aliases": [],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
         "canonical": "Tuna",
         "aliases": [],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
         "canonical": "Cod",
         "aliases": [],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
@@ -19483,61 +22042,66 @@
         "aliases": [
           "Rainbow trout"
         ],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
         "canonical": "Tilapia",
         "aliases": [],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
         "canonical": "Catfish",
         "aliases": [],
-        "seedPopularity": 0.0508,
+        "seedPopularity": 0.038,
         "tier": "common"
       },
       {
         "canonical": "Haddock",
         "aliases": [],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Halibut",
         "aliases": [],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Mackerel",
-        "aliases": [],
-        "seedPopularity": 0.0203,
+        "aliases": [
+          "Saba"
+        ],
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Sardine",
         "aliases": [
           "Sardines",
-          "Pilchard"
+          "Pilchard",
+          "Iwashi"
         ],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Swordfish",
         "aliases": [],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Sea bass",
         "aliases": [
           "Branzino",
-          "Branzini"
+          "Branzini",
+          "Loup de mer",
+          "Bronzini"
         ],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
@@ -19545,15 +22109,17 @@
         "aliases": [
           "Anchovies"
         ],
-        "seedPopularity": 0.0203,
+        "seedPopularity": 0.0152,
         "tier": "uncommon"
       },
       {
         "canonical": "Mahi-mahi",
         "aliases": [
-          "Dorado"
+          "Dorado",
+          "Dolphinfish",
+          "Mahi"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -19561,21 +22127,24 @@
         "aliases": [
           "Red snapper"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Herring",
-        "aliases": [],
-        "seedPopularity": 0.0102,
+        "aliases": [
+          "Nishin"
+        ],
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Flounder",
         "aliases": [
-          "Fluke"
+          "Fluke",
+          "Hirame"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -19583,85 +22152,98 @@
         "aliases": [
           "Dover sole"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Pollock",
-        "aliases": [],
-        "seedPopularity": 0.0102,
+        "aliases": [
+          "Alaska pollock",
+          "Pollack"
+        ],
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Perch",
         "aliases": [],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Hake",
         "aliases": [],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Monkfish",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Anglerfish"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Turbot",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Grouper",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Hamour",
+          "Lapu-lapu"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Plaice",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Carp",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Barramundi",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Bhetki",
+          "Asian sea bass"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bass",
         "aliases": [],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Walleye",
         "aliases": [],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Pike",
         "aliases": [],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Eel",
-        "aliases": [],
-        "seedPopularity": 0.0102,
+        "aliases": [
+          "Unagi"
+        ],
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
@@ -19669,21 +22251,24 @@
         "aliases": [
           "Red mullet"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Sea bream",
         "aliases": [
-          "Bream"
+          "Bream",
+          "Dorade",
+          "Gilthead bream",
+          "Tai"
         ],
-        "seedPopularity": 0.0102,
+        "seedPopularity": 0.0076,
         "tier": "rare"
       },
       {
         "canonical": "Bluefish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19691,19 +22276,19 @@
         "aliases": [
           "Chilean sea bass"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Orange roughy",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Pompano",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19711,25 +22296,25 @@
         "aliases": [
           "Black cod"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Rockfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Lingcod",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Whiting",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19737,91 +22322,93 @@
         "aliases": [
           "Saithe"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Skate",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Dab",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Brill",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Gurnard",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Crappie",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bluegill",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Smelt",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Sprat",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Whitebait",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Shad",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Sturgeon",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Zander",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Pike perch"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Tilefish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Cobia",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19830,19 +22417,19 @@
           "Amberjack",
           "Hamachi"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bonito",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Escolar",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19850,7 +22437,7 @@
         "aliases": [
           "Bangus"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19859,61 +22446,61 @@
           "Basa",
           "Swai"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Rohu",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Pomfret",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Kingklip",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Snoek",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Steelhead",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Grayling",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Whitefish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Marlin",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Shark",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -19921,79 +22508,84 @@
         "aliases": [
           "Red drum"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Triggerfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Parrotfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Lionfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Kingfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "King mackerel",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Surmai",
+          "Seer fish"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Spanish mackerel",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Albacore",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Yellowfin tuna",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bluefin tuna",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Skipjack",
-        "aliases": [],
-        "seedPopularity": 0.0051,
+        "aliases": [
+          "Katsuo"
+        ],
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Sockeye",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Coho",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
@@ -20001,170 +22593,566 @@
         "aliases": [
           "King salmon"
         ],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Pink salmon",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Lake trout",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Brook trout",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Tench",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Roach",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Gar",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Snakehead",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Butterfish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Sheepshead",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Black sea bass",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Striped bass",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Largemouth bass",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Hoki",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Ling",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Mahseer",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Arapaima",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bombay duck",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Buffalo fish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Pickerel",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Bonefish",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Tarpon",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "Snook",
         "aliases": [],
-        "seedPopularity": 0.0051,
+        "seedPopularity": 0.0038,
         "tier": "epic"
       },
       {
         "canonical": "John Dory",
         "aliases": [],
-        "seedPopularity": 0.0025,
+        "seedPopularity": 0.0019,
         "tier": "legendary"
       },
       {
         "canonical": "Wahoo",
         "aliases": [],
-        "seedPopularity": 0.0025,
+        "seedPopularity": 0.0019,
         "tier": "legendary"
       },
       {
         "canonical": "Arctic char",
         "aliases": [],
-        "seedPopularity": 0.0025,
+        "seedPopularity": 0.0019,
         "tier": "legendary"
       },
       {
         "canonical": "Hilsa",
         "aliases": [],
-        "seedPopularity": 0.0008,
+        "seedPopularity": 0.0006,
         "tier": "mythic"
       },
       {
         "canonical": "Opah",
         "aliases": [],
-        "seedPopularity": 0.0008,
+        "seedPopularity": 0.0006,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Brown trout",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sea trout",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grey mullet",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Megrim",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lemon sole",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Petrale sole",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cusk",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blue whiting",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gemfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flathead",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yellowtail snapper",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trevally",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jackfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Horse mackerel",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Barracuda",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bigeye tuna",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chum salmon",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grass carp",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Silver carp",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bighead carp",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crucian carp",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Catla",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mrigal",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rawas",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pearl spot",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Galunggong",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pacific saury",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ayu",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pufferfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kampachi",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Conger eel",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Capelin",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sillago",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Splendid alfonsino",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blackthroat seaperch",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Atka mackerel",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eulachon",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vendace",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cisco",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burbot",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yellow perch",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sauger",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sunfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paddlefish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sterlet",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wolffish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lamprey",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hagfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dogfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mako shark",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stingray",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Porgy",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black drum",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Croaker",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Weakfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tautog",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "White bass",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dentex",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scorpionfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Weever",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bogue",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lumpfish",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pacific ocean perch",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ocean trout",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Coral trout",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mulloway",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "epic"
       }
     ]
   },
@@ -20177,7 +23165,7 @@
       {
         "canonical": "Cheerios",
         "aliases": [],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
@@ -20185,13 +23173,13 @@
         "aliases": [
           "Frosties"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
         "canonical": "Corn Flakes",
         "aliases": [],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
@@ -20199,13 +23187,13 @@
         "aliases": [
           "Fruit Loops"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
         "canonical": "Lucky Charms",
         "aliases": [],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
@@ -20213,7 +23201,7 @@
         "aliases": [
           "Rice Bubbles"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
@@ -20222,7 +23210,7 @@
           "Cini Minis",
           "Curiously Cinnamon"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
@@ -20230,43 +23218,43 @@
         "aliases": [
           "Captain Crunch"
         ],
-        "seedPopularity": 0.0547,
+        "seedPopularity": 0.0451,
         "tier": "common"
       },
       {
         "canonical": "Special K",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Raisin Bran",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Cocoa Puffs",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Trix",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Apple Jacks",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Honey Bunches of Oats",
         "aliases": [],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
@@ -20274,13 +23262,15 @@
         "aliases": [
           "Pebbles"
         ],
-        "seedPopularity": 0.0219,
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
         "canonical": "Weetabix",
-        "aliases": [],
-        "seedPopularity": 0.0219,
+        "aliases": [
+          "Weet-Bix"
+        ],
+        "seedPopularity": 0.018,
         "tier": "uncommon"
       },
       {
@@ -20288,13 +23278,13 @@
         "aliases": [
           "Golden Nuggets"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Reese's Puffs",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
@@ -20302,19 +23292,19 @@
         "aliases": [
           "Cinnamon Life"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Kix",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Corn Pops",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
@@ -20322,43 +23312,43 @@
         "aliases": [
           "Sugar Smacks"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Grape-Nuts",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Count Chocula",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Wheaties",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Shredded Wheat",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Crispix",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Cookie Crisp",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
@@ -20366,13 +23356,13 @@
         "aliases": [
           "Cocoa Krispies"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Honey Nut Cheerios",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
@@ -20380,7 +23370,7 @@
         "aliases": [
           "Mini-Wheats"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
@@ -20390,25 +23380,25 @@
           "Rice Chex",
           "Wheat Chex"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Honeycomb",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Krave",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Bran Flakes",
         "aliases": [],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
@@ -20416,13 +23406,13 @@
         "aliases": [
           "Crunchy Nut Corn Flakes"
         ],
-        "seedPopularity": 0.0109,
+        "seedPopularity": 0.009,
         "tier": "rare"
       },
       {
         "canonical": "Cracklin' Oat Bran",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
@@ -20431,19 +23421,19 @@
           "Super Golden Crisp",
           "Sugar Crisp"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Shreddies",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "All-Bran",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
@@ -20451,43 +23441,43 @@
         "aliases": [
           "Honey Monster Puffs"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Ready Brek",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Alpen",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "French Toast Crunch",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Oreo O's",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Cocoa Pebbles",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Waffle Crisp",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
@@ -20495,67 +23485,67 @@
         "aliases": [
           "Cap'n Crunch's Crunch Berries"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Basic 4",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Total",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Product 19",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Fiber One",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Cream of Wheat",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Oatmeal Squares",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Puffins",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Mueslix",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Just Right",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Alpha-Bits",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
@@ -20563,110 +23553,344 @@
         "aliases": [
           "Nesquik"
         ],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Chocapic",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Honey Loops",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Fruit 'n Fibre",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Peanut Butter Crunch",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Smorz",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Cinnamon Grahams",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Frosted Cheerios",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Multi-Grain Cheerios",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Apple Cinnamon Cheerios",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Raisin Nut Bran",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Fruit Brute",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Yummy Mummy",
         "aliases": [],
-        "seedPopularity": 0.0055,
+        "seedPopularity": 0.0045,
         "tier": "epic"
       },
       {
         "canonical": "Franken Berry",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0023,
         "tier": "legendary"
       },
       {
         "canonical": "Boo Berry",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0023,
         "tier": "legendary"
       },
       {
         "canonical": "Quisp",
         "aliases": [],
-        "seedPopularity": 0.0027,
+        "seedPopularity": 0.0023,
         "tier": "legendary"
       },
       {
         "canonical": "Kaboom",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0008,
         "tier": "mythic"
       },
       {
         "canonical": "Mr. T Cereal",
         "aliases": [],
-        "seedPopularity": 0.0009,
+        "seedPopularity": 0.0008,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Raisin Bran Crunch",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oatmeal Crisp",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kashi",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Great Grains",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marshmallow Mateys",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tootie Fruities",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Golden Puffs",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puffed Wheat",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puffed Rice",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "King Vitaman",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nature's Path",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cascadian Farm",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magic Spoon",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uncle Sam",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Weetos",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oatibix",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ricicles",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Start",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sultana Bran",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lion cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Clusters",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fitness",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trésor",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Miel Pops",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chocos",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nutri-Grain",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Uncle Tobys",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Milo cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dorset Cereals",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jordans",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Urkel-Os",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Freakies",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sir Grapefellow",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crazy Cow",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nerds Cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Smurf-Berry Crunch",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pac-Man cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Donkey Kong cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ghostbusters cereal",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "epic"
       }
     ]
   },
@@ -20679,37 +23903,37 @@
       {
         "canonical": "Apple pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
         "canonical": "Pumpkin pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
         "canonical": "Cherry pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
         "canonical": "Pecan pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
         "canonical": "Key lime pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
         "canonical": "Blueberry pie",
         "aliases": [],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
@@ -20717,7 +23941,7 @@
         "aliases": [
           "Lemon meringue"
         ],
-        "seedPopularity": 0.0618,
+        "seedPopularity": 0.0419,
         "tier": "common"
       },
       {
@@ -20725,55 +23949,55 @@
         "aliases": [
           "Pot pie"
         ],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Shepherd's pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Banana cream pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Sweet potato pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Meat pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Cottage pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Mince pie",
         "aliases": [],
-        "seedPopularity": 0.0247,
+        "seedPopularity": 0.0167,
         "tier": "uncommon"
       },
       {
         "canonical": "Steak and kidney pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Pork pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
@@ -20781,25 +24005,25 @@
         "aliases": [
           "Rhubarb pie"
         ],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Chess pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Boston cream pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Peach pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
@@ -20807,13 +24031,13 @@
         "aliases": [
           "Mud pie"
         ],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Shoofly pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -20821,25 +24045,25 @@
         "aliases": [
           "Banoffee"
         ],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Fish pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Coconut cream pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Grasshopper pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -20847,19 +24071,19 @@
         "aliases": [
           "Chocolate pie"
         ],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "French silk pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Custard pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
@@ -20867,37 +24091,37 @@
         "aliases": [
           "Steak and ale pie"
         ],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Strawberry pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Blackberry pie",
         "aliases": [],
-        "seedPopularity": 0.0124,
+        "seedPopularity": 0.0084,
         "tier": "rare"
       },
       {
         "canonical": "Cheese and onion pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Chicken and mushroom pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Game pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -20905,19 +24129,19 @@
         "aliases": [
           "Spinach pie"
         ],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Tamale pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Buttermilk pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -20925,43 +24149,43 @@
         "aliases": [
           "Hoosier pie"
         ],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Peanut butter pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Black bottom pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Derby pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Scotch pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Gooseberry pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Bacon and egg pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -20969,103 +24193,103 @@
         "aliases": [
           "Coulibiac"
         ],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Raspberry pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Plum pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Pear pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Mixed berry pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Apricot pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Huckleberry pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Atlantic beach pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Frito pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Beef pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Mutton pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Chicken pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Dutch apple pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Grape pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Pineapple pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Coconut custard pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Butterscotch pie",
         "aliases": [],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
@@ -21073,33 +24297,34 @@
         "aliases": [
           "Hand pie"
         ],
-        "seedPopularity": 0.0062,
+        "seedPopularity": 0.0042,
         "tier": "epic"
       },
       {
         "canonical": "Tourtière",
         "aliases": [],
-        "seedPopularity": 0.0031,
+        "seedPopularity": 0.0021,
         "tier": "legendary"
       },
       {
         "canonical": "Pastilla",
         "aliases": [
-          "Bastilla"
+          "Bastilla",
+          "B'stilla"
         ],
-        "seedPopularity": 0.0031,
+        "seedPopularity": 0.0021,
         "tier": "legendary"
       },
       {
         "canonical": "Stargazy pie",
         "aliases": [],
-        "seedPopularity": 0.0031,
+        "seedPopularity": 0.0021,
         "tier": "legendary"
       },
       {
         "canonical": "Vinegar pie",
         "aliases": [],
-        "seedPopularity": 0.001,
+        "seedPopularity": 0.0007,
         "tier": "mythic"
       },
       {
@@ -21107,8 +24332,470 @@
         "aliases": [
           "Tarte au sucre"
         ],
-        "seedPopularity": 0.001,
+        "seedPopularity": 0.0007,
         "tier": "mythic"
+      },
+      {
+        "canonical": "Lemon chess pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chocolate chess pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oatmeal pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Possum pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sawdust pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Transparent pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Funeral pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Green tomato pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mock apple pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tomato pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mince and cheese pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Steak and mushroom pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken and leek pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken and ham pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Corned beef pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Potato pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Meat and potato pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pork and apple pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rabbit pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pigeon pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eel pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cornish pasty",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pie and mash",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fidget pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bedfordshire clanger",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gala pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cumberland pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Homity pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butter pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bridie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Turkey pot pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Beef pot pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pie floater",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Natchitoches meat pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Empanada",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pâté chinois",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butter tart",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Flapper pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saskatoon pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bumbleberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Razzleberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sour cherry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Concord grape pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Boysenberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marionberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Elderberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mulberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cranberry pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caramel apple pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chocolate pecan pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chocolate meringue pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ice cream pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Whoopie pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cream pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Egg custard pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Treacle tart",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bakewell tart",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tarte Tatin",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tiropita",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pithivier",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pâté en croûte",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pirozhki",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burek",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pastel de choclo",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Torta pasqualina",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pizza rustica",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cheese pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Onion pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mushroom pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vegetable pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bean pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Macaroni pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jamaican patty",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Steak and cheese pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pepper steak pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chicken balti pie",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Beef Wellington",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "epic"
       }
     ]
   },
