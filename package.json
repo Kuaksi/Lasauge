@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "vercel-build": "prisma migrate deploy && tsx prisma/seed.ts --if-empty && next build",
     "start": "next start",
     "lint": "eslint",
     "questions:build": "tsx scripts/questions-build.ts",
