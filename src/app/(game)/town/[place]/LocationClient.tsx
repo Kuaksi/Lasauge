@@ -28,6 +28,7 @@ export function LocationClient({ place }: { place: LocationDef["id"] }) {
 
   async function claim(id: SecretId) {
     if (id === "burger") playClip("ph-burger", 0.6);
+    else if (id === "golf") playClip("golf-club", 0.6);
     else playLoot("rare");
     const r = await fetch(`/api/secret/${id}`, { method: "POST" });
     if (!r.ok) return;
