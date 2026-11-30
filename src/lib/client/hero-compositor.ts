@@ -1,7 +1,7 @@
 "use client";
 import { EYE_COLORS, HAIR_COLORS, KEY_COLORS, SKIN_TONES, type Appearance } from "@/lib/character/appearance";
 import type { ClassId } from "@/lib/character/classes";
-import { ARMOR_FAMILY_BY_CLASS, FRAME, POSES, heroSheet, type EquippedTiers } from "@/lib/sprites/hero-manifest";
+import { ARMOR_FAMILY_BY_CLASS, FRAME, FRONT_FRAMES, POSES, gearTier, gearUnique, heroSheet, type EquippedTiers, type GearKey, type HeroView } from "@/lib/sprites/hero-manifest";
 
 /**
  * Builds a composited hero sheet (2 rows × POSES.length frames: row 0 eyes open, row 1 blinking)
@@ -41,12 +41,14 @@ export interface HeroLook {
   appearance: Appearance;
   cls: ClassId;
   gear: EquippedTiers;
+  /** default "side" */
+  view?: HeroView;
 }
 
 export function heroLookKey(look: HeroLook): string {
   const a = look.appearance;
   const g = look.gear;
-  return [a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
+  return [look.view ?? "side", a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
 }
 
 /** row: a fixed sheet row, or "blink" (row 0 open / row 1 closed, following the output row). */
@@ -54,26 +56,39 @@ export type Layer = { url: string; row: number | "blink" };
 
 export function heroLayerUrls(look: HeroLook): Layer[] {
   const { appearance: a, cls, gear } = look;
+  const view = look.view ?? "side";
   const fam = ARMOR_FAMILY_BY_CLASS[cls];
-  const layers: Layer[] = [{ url: heroSheet.hair(a.hairStyle), row: 0 }];
-  if (gear.cape) layers.push({ url: heroSheet.armor("cape", fam, gear.cape), row: 0 });
-  layers.push(
-    { url: heroSheet.body(a.bodyType), row: 0 },
-    { url: heroSheet.face(a.face), row: "blink" },
-  );
-  // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
-  if (!gear.helmet) layers.push({ url: heroSheet.hair(a.hairStyle), row: 1 });
-  if (gear.pants) layers.push({ url: heroSheet.armor("pants", fam, gear.pants), row: 0 });
-  if (gear.boots) layers.push({ url: heroSheet.armor("boots", fam, gear.boots), row: 0 });
-  if (gear.chest) layers.push({ url: heroSheet.armor("chest", fam, gear.chest), row: 0 });
-  if (gear.belt) layers.push({ url: heroSheet.armor("belt", fam, gear.belt), row: 0 });
-  if (gear.gloves) layers.push({ url: heroSheet.armor("gloves", fam, gear.gloves), row: 0 });
-  if (gear.helmet) layers.push({ url: heroSheet.armor("helmet", fam, gear.helmet), row: 0 });
-  if (gear.offhand) layers.push({ url: heroSheet.offhand(cls, gear.offhand), row: 0 });
-  if (gear.weapon) layers.push({ url: heroSheet.weapon(cls, gear.weapon), row: 0 });
-  if (gear.amulet) layers.push({ url: heroSheet.amulet(gear.amulet), row: 0 });
-  return layers;
+  /** A Mythic unique has its own art; everything else is drawn per tier. */
+  const piece = (k: GearKey, normal: (t: ReturnType<typeof gearTier>) => string) => {
+    const u = gearUnique(k);
+    return u ? heroSheet.unique(u, view) : normal(gearTier(k));
+  };
+  const armor = (slot: "chest" | "helmet" | "pants" | "cape" | "gloves" | "boots" | "belt") => {
+    const k = gear[slot];
+    return k ? { url: piece(k, (t) => heroSheet.armor(slot, fam, t, view)), row: 0 as const } : null;
+  };
+  const layers: (Layer | null)[] = [
+    { url: heroSheet.hair(a.hairStyle, view), row: 0 },
+    armor("cape"),
+    { url: heroSheet.body(a.bodyType, view), row: 0 },
+    { url: heroSheet.face(a.face, view), row: "blink" },
+    // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
+    gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 1 },
+    armor("pants"),
+    armor("boots"),
+    armor("chest"),
+    armor("belt"),
+    armor("gloves"),
+    armor("helmet"),
+    gear.offhand ? { url: piece(gear.offhand, (t) => heroSheet.offhand(cls, t, view)), row: 0 } : null,
+    gear.weapon ? { url: piece(gear.weapon, (t) => heroSheet.weapon(cls, t, view)), row: 0 } : null,
+    gear.amulet ? { url: piece(gear.amulet, (t) => heroSheet.amulet(t, view)), row: 0 } : null,
+  ];
+  return layers.filter((l): l is Layer => !!l);
 }
+
+/** Frames per row in a composed sheet. */
+export const framesFor = (view: HeroView = "side") => (view === "front" ? FRONT_FRAMES : POSES.length);
 
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
@@ -83,16 +98,21 @@ export function composeHero(look: HeroLook): Promise<HTMLCanvasElement> {
   if (!p) {
     p = (async () => {
       const layers = heroLayerUrls(look);
-      const images = await Promise.all(layers.map((l) => loadImage(l.url)));
+      // A missing layer (art not drawn yet) is skipped instead of breaking the whole hero.
+      const images = await Promise.all(layers.map((l) => loadImage(l.url).catch(() => null)));
       const canvas = document.createElement("canvas");
-      canvas.width = FRAME * POSES.length;
+      canvas.width = FRAME * framesFor(look.view);
       canvas.height = FRAME * 2;
       const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
       ctx.imageSmoothingEnabled = false;
       for (let row = 0; row < 2; row++) {
         layers.forEach((l, i) => {
+          const img = images[i];
+          if (!img) return;
           const srcRow = l.row === "blink" ? row : l.row;
-          ctx.drawImage(images[i], 0, srcRow * FRAME, canvas.width, FRAME, 0, row * FRAME, canvas.width, FRAME);
+          if (img.height < (srcRow + 1) * FRAME) return;
+          const w = Math.min(canvas.width, img.width);
+          ctx.drawImage(img, 0, srcRow * FRAME, w, FRAME, 0, row * FRAME, w, FRAME);
         });
       }
       const data = ctx.getImageData(0, 0, canvas.width, canvas.height);

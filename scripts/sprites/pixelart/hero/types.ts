@@ -1,6 +1,6 @@
 /**
- * Hand-authored 48×48 hero paper-doll layers in the DARK FANTASY style (concept C, chosen by the player),
- * drawn 1:1 inside the game's 64×64 frames. Hero faces RIGHT. Rows are strings of exactly 48 chars; '.' = transparent.
+ * Hand-authored 32×32 hero paper-doll layers in STYLE B (cute cozy chibi, chosen by the player),
+ * drawn 1:1 inside the game's 64×64 frames (feet on frame row 61). Side view faces RIGHT. Rows are strings of exactly 32 chars; '.' = transparent.
  *
  * Key colors (palette-swapped at runtime — use these exact hexes in `palette`):
  *   skin  #ff80ff (highlight) #ff40ff (base) #c000c0 (shade)

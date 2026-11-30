@@ -1,3 +1,17 @@
+# Hero paper doll — STYLE B (cute cozy chibi)
+
+The player chose concept B (`../hero-concepts/sdv-b.ts` — LOOK at it first:
+`pnpm -s tsx scripts/sprites/pixelart/preview.ts scripts/sprites/pixelart/hero-concepts/sdv-b.ts out.png`).
+Original art in a cozy farm-sim spirit (Stardew-like feel), never copied sprites.
+
+- Grid: **32×32**, drawn 1:1 into the 64×64 game frame at offset (16,30); feet on grid row 31.
+- Hero ≈ 16 px wide × 24 px tall: BIG round head ≈ 14 px wide, tiny body, stubby limbs.
+- Outline: soft dark brown `#4a2a26` (not black). Warm pastel palette, light from the top-left,
+  2–3 tone shading, big shiny 2-px-tall eyes with a white highlight, rosy cheeks.
+- Two views: SIDE (facing right; poses idle/attack/cast/hurt — battle) and FRONT (facing the viewer;
+  one idle frame — hub, Hero, Bag). Anchors for both views live in `anchors.ts` / `front/anchors.ts`.
+- The old dark-fantasy 48-px art is in `archive-dark/` for reference only — do not edit or reuse it.
+
 # Hand-authored 48×48 hero layers — DARK FANTASY style
 
 Hero = layered paper doll. Grid **48×48**, facing **RIGHT**, top-down 3/4 RPG view, drawn 1:1 inside the

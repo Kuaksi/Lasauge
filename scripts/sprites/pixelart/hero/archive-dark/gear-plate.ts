@@ -1,6 +1,6 @@
 // DARK FANTASY plate gear (Warrior / dark knight family). Hand-authored 48×48 literal rows.
 // Tier keys 1–5 (tabard / painted plates, trim, rune glow) are filled per tier by the build.
-import type { HeadLayer, PosedLayer } from "./types";
+import type { HeadLayer, PosedLayer } from "../types";
 
 const chest: PosedLayer = {
   palette: {"k": "#0c0911", "a": "#17161f", "b": "#272734", "c": "#3d4052", "d": "#646b80", "e": "#a9b3c7", "W": "#f3f6ff", "l": "#2b1a1d", "L": "#4d3029", "n": "#160f18", "m": "#2a1d2c", "q": "#4a3a33", "r": "#8f7d66", "s": "#d6c7a6"},

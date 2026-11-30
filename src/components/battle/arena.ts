@@ -39,8 +39,8 @@ const wait = (scene: Phaser.Scene, ms: number) => new Promise<void>((r) => scene
 
 export async function createArena(parent: HTMLElement, opts: ArenaOptions): Promise<ArenaController> {
   const PhaserLib = (await import("phaser")).default;
-  const heroSheet = await composeHero(opts.heroLook);
-  const echoSheets = await Promise.all(opts.echoes.slice(0, 18).map((e) => composeHero(e).catch(() => null)));
+  const heroSheet = await composeHero({ ...opts.heroLook, view: "side" });
+  const echoSheets = await Promise.all(opts.echoes.slice(0, 18).map((e) => composeHero({ ...e, view: "side" }).catch(() => null)));
   const bossDef = opts.stage.enemies[0].def;
   const bossSize = MONSTER_SIZE(bossDef.sprite);
   const R = opts.reducedMotion;

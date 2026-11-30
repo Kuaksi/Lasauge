@@ -1,6 +1,6 @@
 // Hand-authored DARK FANTASY hero weapons, off-hands and amulet (48x48 literal rows, see README.md).
 // Tier keys 1-5 are filled by the build (1 main, 2 light, 3 dark, 4 trim, 5 gem/glow); Z = white-hot glow core.
-import type { PosedLayer } from "./types";
+import type { PosedLayer } from "../types";
 
 type Cls = "wizard" | "rogue" | "warrior" | "shaman" | "hunter";
 

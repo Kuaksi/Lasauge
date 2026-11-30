@@ -25,7 +25,7 @@
  *
  * frontHand / backHand = centre pixel of the fist / palm interior (where a weapon grip or off-hand item sits).
  */
-import type { Anchors, PoseKey } from "./types";
+import type { Anchors, PoseKey } from "../types";
 
 export const anchors: Record<PoseKey, Anchors> = {
   idle: { head: [0, 0], frontHand: [36, 26], backHand: [13, 28] },

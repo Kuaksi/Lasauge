@@ -1,6 +1,6 @@
 // Base hero body (DARK FANTASY): skin key colors + plain dark under-tunic, trousers and boots.
 // Hand-authored 48×48 literal rows; see anchors.ts for the skeleton.
-import type { PosedLayer } from "./types";
+import type { PosedLayer } from "../types";
 
 export const bodies: PosedLayer[] = [
   {

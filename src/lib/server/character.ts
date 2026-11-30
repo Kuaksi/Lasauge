@@ -49,9 +49,9 @@ export async function createCharacter(userId: string, input: { name: string; cls
   }
 }
 
-export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped">[]): EquippedTiers {
+export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped" | "uniqueId">[]): EquippedTiers {
   const out: EquippedTiers = {};
-  for (const it of items) if (it.equipped) out[it.slot as Slot] = it.tier as Tier;
+  for (const it of items) if (it.equipped) out[it.slot as Slot] = it.uniqueId ? `mythic@${it.uniqueId}` : (it.tier as Tier);
   return out;
 }
 

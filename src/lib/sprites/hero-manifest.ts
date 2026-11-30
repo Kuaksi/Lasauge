@@ -27,14 +27,20 @@ export const ARMOR_FAMILY_BY_CLASS: Record<ClassId, ArmorFamily> = {
   warrior: "plate",
 };
 
+/** "side" = facing right with all poses (battle); "front" = facing the viewer, 4 idle frames (hub, Hero, Bag). */
+export type HeroView = "side" | "front";
+export const FRONT_FRAMES = 4;
+const base = (view: HeroView) => (view === "front" ? "/sprites/hero/front/" : "/sprites/hero/");
+
 export const heroSheet = {
-  body: (bodyType: number) => `/sprites/hero/body-${bodyType}.png`,
-  face: (face: number) => `/sprites/hero/face-${face}.png`,
-  hair: (style: number) => `/sprites/hero/hair-${style}.png`,
-  armor: (slot: "chest" | "helmet" | "pants" | "cape" | "gloves" | "boots" | "belt", family: ArmorFamily, tier: Tier) => `/sprites/hero/${slot}-${family}-${tier}.png`,
-  weapon: (cls: ClassId, tier: Tier) => `/sprites/hero/weapon-${cls}-${tier}.png`,
-  offhand: (cls: ClassId, tier: Tier) => `/sprites/hero/offhand-${cls}-${tier}.png`,
-  amulet: (tier: Tier) => `/sprites/hero/amulet-${tier}.png`,
+  body: (bodyType: number, view: HeroView = "side") => `${base(view)}body-${bodyType}.png`,
+  face: (face: number, view: HeroView = "side") => `${base(view)}face-${face}.png`,
+  hair: (style: number, view: HeroView = "side") => `${base(view)}hair-${style}.png`,
+  armor: (slot: "chest" | "helmet" | "pants" | "cape" | "gloves" | "boots" | "belt", family: ArmorFamily, tier: Tier, view: HeroView = "side") => `${base(view)}${slot}-${family}-${tier}.png`,
+  weapon: (cls: ClassId, tier: Tier, view: HeroView = "side") => `${base(view)}weapon-${cls}-${tier}.png`,
+  offhand: (cls: ClassId, tier: Tier, view: HeroView = "side") => `${base(view)}offhand-${cls}-${tier}.png`,
+  amulet: (tier: Tier, view: HeroView = "side") => `${base(view)}amulet-${tier}.png`,
+  unique: (id: string, view: HeroView = "side") => `${base(view)}unique-${id}.png`,
 };
 
 /** 16×16 item icon for a slot/tier (variant = class for weapon/off-hand, armor family for armor). */
@@ -44,4 +50,8 @@ export function itemIconUrl(slot: Slot, tier: Tier, cls: ClassId): string {
   return `/sprites/icons/${slot}-${ARMOR_FAMILY_BY_CLASS[cls]}-${tier}.png`;
 }
 
-export type EquippedTiers = Partial<Record<Slot, Tier>>;
+/** What an equipped slot looks like: its tier, or `mythic@<uniqueId>` for a one-of-a-kind Mythic. */
+export type GearKey = Tier | `mythic@${string}`;
+export type EquippedTiers = Partial<Record<Slot, GearKey>>;
+export const gearTier = (k: GearKey): Tier => (k.includes("@") ? "mythic" : (k as Tier));
+export const gearUnique = (k: GearKey | undefined): string | null => (k && k.includes("@") ? k.split("@")[1] : null);

@@ -5,7 +5,7 @@ import type { ClassId } from "@/lib/character/classes";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { composeHero } from "@/lib/client/hero-compositor";
 import { TIER_BY_ID } from "@/lib/game/config";
-import { FRAME, POSE_INDEX, type EquippedTiers, type PoseName } from "@/lib/sprites/hero-manifest";
+import { FRAME, POSE_INDEX, gearTier, type EquippedTiers, type HeroView, type PoseName } from "@/lib/sprites/hero-manifest";
 import { cn } from "@/components/ui";
 
 export interface PaperDollProps {
@@ -19,6 +19,8 @@ export interface PaperDollProps {
   pose?: PoseName;
   className?: string;
   label?: string;
+  /** "front" (default, faces the viewer) or "side". Non-idle poses always use the side view. */
+  view?: HeroView;
 }
 
 const IDLE: PoseName[] = ["idle0", "idle1", "idle2", "idle3"];
@@ -49,7 +51,7 @@ function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
 
 /** Aura strength from equipped gear: Legendary = gold glow, Mythic = rainbow flame aura. */
 export function auraFor(gear: EquippedTiers) {
-  const tiers = Object.values(gear);
+  const tiers = Object.values(gear).map((k) => gearTier(k!));
   const mythic = tiers.filter((t) => t === "mythic").length;
   const legendary = tiers.filter((t) => t === "legendary").length;
   if (mythic > 0) return { kind: "mythic" as const, radius: Math.min(3, 1 + Math.floor(mythic / 2)), runes: mythic >= 3, sparks: 0.35 + mythic * 0.08 };
@@ -58,20 +60,21 @@ export function auraFor(gear: EquippedTiers) {
 }
 
 /** Animated, layered hero render (breathing + blinking + gear glow). */
-export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "right", animate = true, pose, className, label }: PaperDollProps) {
+export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "right", animate = true, pose, className, label, view = "front" }: PaperDollProps) {
+  const effView: HeroView = pose && !pose.startsWith("idle") ? "side" : view;
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [sheet, setSheet] = useState<HTMLCanvasElement | null>(null);
   const gearKey = JSON.stringify(gear);
 
   useEffect(() => {
     let alive = true;
-    composeHero({ appearance, cls, gear: JSON.parse(gearKey) as EquippedTiers })
+    composeHero({ appearance, cls, gear: JSON.parse(gearKey) as EquippedTiers, view: effView })
       .then((s) => alive && setSheet(s))
       .catch(() => {});
     return () => {
       alive = false;
     };
-  }, [appearance, cls, gearKey]);
+  }, [appearance, cls, gearKey, effView]);
 
   useEffect(() => {
     const canvas = canvasRef.current;

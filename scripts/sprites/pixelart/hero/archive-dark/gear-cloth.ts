@@ -3,7 +3,7 @@
 // chest = layered long coat with high collar, wide cuffed sleeves and jagged flared hem; pants = cloth trousers;
 // boots = soft wrapped boots; gloves = fingerless wraps; belt = sash with rune buckle;
 // cape = tattered hooded mantle (drawn behind the body); helmet = pointed hood (face left open).
-import type { HeadLayer, PosedLayer } from "./types";
+import type { HeadLayer, PosedLayer } from "../types";
 
 const chest: PosedLayer = {
   palette: {"D": "#2e2440", "d": "#1e1628", "k": "#1a0e20", "q": "#463a5c"},

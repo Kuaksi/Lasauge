@@ -21,7 +21,7 @@ interface BoardRow { characterId: string; name: string; cls: ClassId; level: num
 
 async function decorate(rows: { characterId: string; score: number }[]): Promise<BoardRow[]> {
   if (!rows.length) return [];
-  const chars = await db.character.findMany({ where: { id: { in: rows.map((r) => r.characterId) } }, include: { items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true } } } });
+  const chars = await db.character.findMany({ where: { id: { in: rows.map((r) => r.characterId) } }, include: { items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true, uniqueId: true } } } });
   const byId = new Map(chars.map((c) => [c.id, c]));
   return rows
     .filter((r) => byId.has(r.characterId))

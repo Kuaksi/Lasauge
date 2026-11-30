@@ -74,7 +74,7 @@ export function BagClient() {
   }, [inv, sort]);
 
   if (!inv) return <p className="p-6 text-center font-pixel text-gold-300">Opening your bag…</p>;
-  const gear: EquippedTiers = Object.fromEntries([...equipped.entries()].map(([s, i]) => [s, i.tier]));
+  const gear: EquippedTiers = Object.fromEntries([...equipped.entries()].map(([s, i]) => [s, i.uniqueId ? `mythic@${i.uniqueId}` : i.tier]));
 
   async function act(fn: () => Promise<unknown>, sound: Parameters<typeof play>[0], msg?: string) {
     setBusy(true);

@@ -2,10 +2,10 @@ import { PixBuf, hex } from "../../../../src/lib/sprites/pixbuf";
 import type { Tier } from "../../../../src/lib/game/config";
 import type { Anchors, FrontLayer, Graded, HeadLayer, PosedLayer, PoseKey } from "./types";
 
-export const G = 48; // authored grid (dark-fantasy hero style, concept C)
+export const G = 32; // authored grid (style B: cute chibi, ~16×24 heroes)
 export const SCALE = 1; // drawn 1:1 inside the 64×64 game frame
 /** where the 48×48 grid sits inside the 64×64 frame (feet land on the frame's ground line) */
-export const OFFSET = { x: 8, y: 14 };
+export const OFFSET = { x: 16, y: 30 };
 /** Game pose order → authored pose. */
 export const POSE_MAP: PoseKey[] = ["idle", "idle", "idle", "idle", "attack", "attack", "attack", "cast", "cast", "hurt"];
 /** idle frames 2–3 breathe (upper body drops 1 px at the 32-px grid) */
@@ -38,7 +38,7 @@ function plot(out: PixBuf, rows: string[], palette: Record<string, string>, tier
       if (ch === ".") return;
       const color = palette[ch] ?? (tier ? TIER_KEYS[tier][ch] : undefined);
       if (!color) return;
-      const yy = y + dy + (bobRows && y < 30 ? bobRows : 0);
+      const yy = y + dy + (bobRows && y < 22 ? bobRows : 0);
       const xx = x + dx;
       if (xx < 0 || yy < 0 || xx >= G || yy >= G) return;
       out.rect(ox + OFFSET.x + xx * SCALE, oy + OFFSET.y + yy * SCALE, SCALE, SCALE, hex(color));
