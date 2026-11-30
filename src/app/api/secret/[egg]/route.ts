@@ -1,5 +1,5 @@
 import { fromDbClass } from "@/lib/character/classes";
-import { SECRETS, SECRET_IDS, type SecretId } from "@/lib/game/secrets";
+import { SECRETS, SECRET_IDS, TITLE_SECRETS, type SecretId, type TitleSecretId } from "@/lib/game/secrets";
 import { HttpError, handler, json, limit, requireApiCharacter } from "@/lib/server/api";
 import { db } from "@/lib/server/db";
 import { createDrop } from "@/lib/server/drops";
@@ -13,6 +13,19 @@ export const POST = handler(async (req, ctx: { params: Promise<{ egg: string }> 
   const { character } = await requireApiCharacter(req);
   await limit(req, "secret", 20, 60_000, character.id);
   const egg = (await ctx.params).egg as SecretId;
+  const titleSecret = Object.hasOwn(TITLE_SECRETS, egg) ? TITLE_SECRETS[egg as unknown as TitleSecretId] : null;
+  if (titleSecret) {
+    // title finds: add the title once; it becomes the active title if the hero has none
+    const { title } = titleSecret;
+    const isNew = await db.$transaction(async (tx) => {
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`${character.id}:secret-${egg}`}))`;
+      const c = await tx.character.findUniqueOrThrow({ where: { id: character.id }, select: { titles: true, activeTitle: true } });
+      if (c.titles.includes(title)) return false;
+      await tx.character.update({ where: { id: character.id }, data: { titles: { push: title }, ...(c.activeTitle ? {} : { activeTitle: title }) } });
+      return true;
+    });
+    return json({ title, isNew });
+  }
   if (!SECRET_IDS.includes(egg)) throw new HttpError(404, "Nothing here.");
   const cls = fromDbClass(character.class);
   const source = `secret-${egg}`;

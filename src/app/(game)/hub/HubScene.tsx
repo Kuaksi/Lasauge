@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { useWalk } from "@/components/game/useWalk";
 import { fillScale, useViewportHeight } from "@/components/game/useViewport";
@@ -12,6 +13,8 @@ import { useGame } from "@/components/game/GameContext";
 import { Button, cn } from "@/components/ui";
 import { playClip } from "@/lib/client/sfx";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
+import { TITLE_SECRETS } from "@/lib/game/secrets";
+import { play } from "@/lib/client/sfx";
 
 /** scene size in pixels and the x the view centres on (just right of the cathedral, so phones see the shop + quest board) */
 const SCENE = { w: 400, h: 96, focusX: 212 };
@@ -44,6 +47,22 @@ export function HubScene() {
     setBurger(data.item ? "new" : "had");
     if (data.item) void refresh();
     setTimeout(() => setBurger((b) => (b === "had" ? null : b)), 2500);
+  }
+  // 🦶 shh: tap the cat 3 times
+  const catTaps = useRef<number[]>([]);
+  const [foot, setFoot] = useState<{ isNew: boolean } | null>(null);
+  async function tapCat() {
+    const now = Date.now();
+    catTaps.current = [...catTaps.current.filter((t) => now - t < 2500), now];
+    if (catTaps.current.length < 3) return;
+    catTaps.current = [];
+    play("hit");
+    setFoot({ isNew: false });
+    const res = await fetch("/api/secret/foot", { method: "POST" });
+    if (!res.ok) return;
+    const data = (await res.json()) as { isNew: boolean };
+    setFoot({ isNew: data.isNew });
+    if (data.isNew) void refresh();
   }
   const isPC = useIsPC();
   const wrap = useRef<HTMLDivElement>(null);
@@ -142,12 +161,21 @@ export function HubScene() {
             </div>
           )}
           {/* wandering cat */}
-          <div aria-hidden className="cat-walk pointer-events-none absolute" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
+          <div aria-hidden onClick={(e) => { e.stopPropagation(); void tapCat(); }} className="cat-walk absolute cursor-default" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
         </div>
         <span aria-hidden className="pointer-events-none absolute bottom-1.5 right-2 rounded bg-black/35 px-1.5 py-0.5 font-pixel text-[11px] text-white/85">
           {isPC ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}
         </span>
         {burger === "new" && <LasaugeCelebration itemName="PH Burger Hat" />}
+        {foot && createPortal(
+          <button type="button" aria-label="Close" onClick={() => setFoot(null)} className="fixed inset-0 z-[150] flex flex-col items-center justify-center gap-3 bg-black/70 p-6">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={TITLE_SECRETS.foot.image} alt="Bryan's Foot" className="foot-pop w-[min(70vw,320px)] rounded-[12px] border-4 border-[#1d2224] shadow-[0_6px_0_#1d2224]" />
+            <span className="font-pixel text-[22px] text-gold-300 [text-shadow:2px_2px_0_#000]">🦶 You found Bryan&apos;s Foot!</span>
+            <span className="font-pixel text-[13px] text-white">{foot.isNew ? "New title unlocked: “Bryan’s Foot”" : "Tap anywhere to close"}</span>
+          </button>,
+          document.body,
+        )}
         {banner && (
           <div role="status" className="pop-in absolute inset-x-3 top-3 rounded-[10px] bg-k-green px-3 py-2 text-center text-[14px] font-bold text-white shadow-[0_4px_0_#4a9e2a]">
             {banner}
@@ -169,6 +197,9 @@ export function HubScene() {
       <style>{`
         .cat-walk { width: 48px; height: 48px; background: url(/sprites/scenes/cat.png) 0 0 / 288px 48px; image-rendering: pixelated;
           animation: cat-frames 0.5s steps(4) infinite, cat-path 22s linear infinite; }
+        .foot-pop { animation: foot-pop 0.55s cubic-bezier(.2,1.6,.4,1) both, foot-wiggle 0.9s ease-in-out 0.55s infinite; }
+        @keyframes foot-pop { from { transform: scale(0) rotate(-40deg); } to { transform: scale(1) rotate(0); } }
+        @keyframes foot-wiggle { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
         .walk-bob { animation: walk-bob 0.32s steps(2) infinite; }
         @keyframes walk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
         @keyframes cat-frames { from { background-position-x: 0; } to { background-position-x: -192px; } }

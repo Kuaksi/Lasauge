@@ -8,3 +8,9 @@ export const SECRETS = {
 } as const;
 export type SecretId = keyof typeof SECRETS;
 export const SECRET_IDS = Object.keys(SECRETS) as SecretId[];
+
+/** Hidden finds that give a title instead of an item (once per hero). Bryan's Foot: tap the town cat 3 times. */
+export const TITLE_SECRETS = {
+  foot: { title: "Bryan's Foot", image: "/secrets/bryans-foot.webp" },
+} as const;
+export type TitleSecretId = keyof typeof TITLE_SECRETS;
