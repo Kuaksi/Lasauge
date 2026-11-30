@@ -24,3 +24,35 @@ Poses: `idle` (relaxed, weapon held), `attack` (strike/lunge), `cast` (arm raise
 Head-only layers (face, hair, helmet) are drawn ONCE in the idle head position and shifted by `anchors[pose].head`.
 
 Preview the whole doll (renders all layers that exist): `pnpm tsx scripts/sprites/pixelart/hero/preview.ts <out.png> [cls] [family] [tier] [hair] [face]`.
+
+## Detail grades (more rare = more detailed)
+
+Every gear layer can be an array of 4 grades instead of one layer (`Graded<T>` in types.ts):
+
+| index | tiers | look |
+|---|---|---|
+| 0 | common, uncommon | plain & practical: simple shapes, few colors, no ornaments, no glow (tier keys 1/2/3 only, little or no 4/5) |
+| 1 | rare | same silhouette family but with trim, rivets/stitching, a buckle or small emblem (adds key 4) |
+| 2 | epic | clearly fancier: layered pieces, engraved trim, a small glowing gem/rune (keys 4 + 5) |
+| 3 | legendary, mythic | most elaborate: bigger silhouette features (spikes, wings, crests, flowing tatters, filigree), several gems/runes glowing (lots of 4 + 5) |
+
+Each grade must look like a DIFFERENT item, not a recolor. Keep every grade inside the body's silhouette budget
+(don't make sprites huge — legendary may add a few px of spikes/crests at most).
+
+## Front view (`front/`)
+
+Hub, Hero and Bag show the hero FACING THE VIEWER. Front layers are `FrontLayer` (one 48×48 idle frame; rows2 =
+second row set). Skeleton + hand positions are documented in `front/anchors.ts`. Files mirror the side ones:
+`front/body.ts` (bodies), `front/faces.ts` (rows = open, rows2 = blink), `front/hair.ts` (rows = back hair,
+rows2 = front hair), `front/gear-<family>.ts` (`gear: Record<slot, Graded<FrontLayer>>`), `front/weapons.ts`
+(`weapons`, `offhands`, `amulet`, each `Graded<FrontLayer>`).
+
+## Helmets hide hair
+
+The game skips the FRONT hair (hair rows2) whenever a helmet is worn, so helmets must fully cover the skull;
+back hair (rows) is still drawn behind the body.
+
+## Preview
+
+`pnpm -s tsx scripts/sprites/pixelart/hero/preview.ts <out.png> <side|front> <cls> <family> <tiers> <hair> <face> [uniqueIds]`
+— tiers may be a comma list, e.g. `common,rare,epic,legendary` renders all four grades side by side.

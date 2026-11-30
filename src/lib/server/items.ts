@@ -7,6 +7,7 @@ import { fromDbClass } from "@/lib/character/classes";
 import { GEAR, type Tier } from "@/lib/game/config";
 import { buildProfile } from "@/lib/combat/profile";
 import { itemView } from "./run";
+import { activeSetBonuses } from "@/lib/gear/sets";
 
 /** Equip an item from the bag, unequipping whatever was in that slot. */
 export async function equipItem(character: Character, itemId: string) {
@@ -35,6 +36,7 @@ export async function inventory(character: Character) {
     bagSize: character.bagSize,
     items: items.map((i) => itemView(i, cls)),
     stats,
+    sets: activeSetBonuses(equipped).map(({ set, count }) => ({ id: set.id, name: set.name, build: set.build, count, bonuses: set.bonuses.map((b) => ({ pieces: b.pieces, text: b.text })) })),
   };
 }
 

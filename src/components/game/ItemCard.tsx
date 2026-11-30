@@ -3,6 +3,8 @@ import type { ClassId } from "@/lib/character/classes";
 import { SLOT_META, TIER_BY_ID } from "@/lib/game/config";
 import { STAT_LABELS, effectiveStats, type StatKey } from "@/lib/gear/items";
 import type { ItemView } from "@/lib/server/run";
+import { SET_BY_ID } from "@/lib/gear/sets";
+import { UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import { ItemIcon } from "./ItemIcon";
 
 export function statLines(item: Pick<ItemView, "stats" | "upgradeLevel" | "slot" | "tier" | "itemLevel">) {
@@ -39,6 +41,17 @@ export function ItemCard({ item, cls, compareTo, className }: { item: ItemView; 
           ))}
         </ul>
         {item.uniqueEffect && <p className="mt-1 text-[13px] text-[#6ff7ff]">✦ {item.uniqueEffect}</p>}
+        {item.uniqueId && UNIQUE_BY_ID[item.uniqueId] && (
+          <p className="mt-0.5 text-[12px] italic text-[#d8cdb4]">One of a kind. {UNIQUE_BY_ID[item.uniqueId].lore}</p>
+        )}
+        {item.setId && SET_BY_ID[item.setId] && (
+          <div className="mt-1 text-[12px] text-[#9fe0a0]">
+            <p className="font-pixel">{SET_BY_ID[item.setId].name} set · {SET_BY_ID[item.setId].build} build</p>
+            {SET_BY_ID[item.setId].bonuses.map((b) => (
+              <p key={b.pieces} className="text-[#c9c3b6]">({b.pieces}) {b.text}</p>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

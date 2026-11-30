@@ -1,11 +1,11 @@
 import "server-only";
+import { createDrop } from "./drops";
 import { randomInt } from "node:crypto";
 import { parseAppearance } from "@/lib/character/appearance";
 import { fromDbClass } from "@/lib/character/classes";
 import { replay, type InputLog } from "@/lib/combat/engine";
 import { buildProfile } from "@/lib/combat/profile";
 import { BOSS_FIRST_CLEAR_TIER, TOTAL_STAGES, ZONES, stageSpec } from "@/lib/combat/stages";
-import { generateItem } from "@/lib/gear/items";
 import { TIERS, rollDropTier, unlockedSlots, type Tier } from "@/lib/game/config";
 import { dayKeyFor } from "@/lib/time/day";
 import type { Character } from "@/generated/prisma/client";
@@ -135,14 +135,12 @@ export async function finishBattle(character: Character, attemptId: string, inpu
     const zoneIdx = stage.zone.id - 1;
     if (stage.isBoss && firstClear) {
       const slot = slots[randomInt(0, slots.length)];
-      const gen = generateItem({ cls, slot, tier: BOSS_FIRST_CLEAR_TIER[zoneIdx], itemLevel: xp.level });
-      drops.push(await tx.item.create({ data: { characterId: c.id, ...gen, stats: gen.stats, source: "boss" } }));
+      drops.push(await createDrop(tx, { characterId: c.id, cls, slot, tier: BOSS_FIRST_CLEAR_TIER[zoneIdx], itemLevel: xp.level, source: "boss" }));
     }
     if (Math.random() < DROP_CHANCE) {
       const slot = slots[randomInt(0, slots.length)];
       const tier = rollDropTier(ZONE_DROP_BASE[zoneIdx]);
-      const gen = generateItem({ cls, slot, tier: TIERS.includes(tier) ? tier : "common", itemLevel: xp.level });
-      drops.push(await tx.item.create({ data: { characterId: c.id, ...gen, stats: gen.stats, source: "battle" } }));
+      drops.push(await createDrop(tx, { characterId: c.id, cls, slot, tier: TIERS.includes(tier) ? tier : "common", itemLevel: xp.level, source: "battle" }));
     }
     return {
       result: "win" as const,

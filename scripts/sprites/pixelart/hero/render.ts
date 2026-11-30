@@ -1,6 +1,6 @@
 import { PixBuf, hex } from "../../../../src/lib/sprites/pixbuf";
 import type { Tier } from "../../../../src/lib/game/config";
-import type { Anchors, HeadLayer, PosedLayer, PoseKey } from "./types";
+import type { Anchors, FrontLayer, Graded, HeadLayer, PosedLayer, PoseKey } from "./types";
 
 export const G = 48; // authored grid (dark-fantasy hero style, concept C)
 export const SCALE = 1; // drawn 1:1 inside the 64×64 game frame
@@ -63,5 +63,21 @@ export function renderHead(layer: HeadLayer, anchors: Record<PoseKey, Anchors>, 
       plot(out, rows, layer.palette, tier, i * FRAME_PX, ri * FRAME_PX, dx, dy + BOB[i], 0);
     }),
   );
+  return out;
+}
+
+/** Which detail grade (0–3) a tier uses. */
+export const GRADE_OF: Record<Tier, number> = { common: 0, uncommon: 0, rare: 1, epic: 2, legendary: 3, mythic: 3 };
+export function gradeFor<T>(g: Graded<T>, tier: Tier | null): T {
+  return Array.isArray(g) ? g[tier ? GRADE_OF[tier] : 0] : g;
+}
+
+/** Front view: 4 breathing frames (256×64); with rows2 → two rows. */
+export const FRONT_FRAMES = 4;
+const FRONT_BOB = [0, 0, 1, 1];
+export function renderFront(layer: FrontLayer, tier: Tier | null = null, twoRows = false): PixBuf {
+  const rowsList = twoRows ? [layer.rows, layer.rows2 ?? layer.rows] : [layer.rows];
+  const out = new PixBuf(FRAME_PX * FRONT_FRAMES, FRAME_PX * rowsList.length);
+  rowsList.forEach((rows, ri) => FRONT_BOB.forEach((b, i) => plot(out, rows, layer.palette, tier, i * FRAME_PX, ri * FRAME_PX, 0, 0, b)));
   return out;
 }

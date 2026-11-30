@@ -1,9 +1,10 @@
 import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
-import { generateItem, powerScore } from "@/lib/gear/items";
+import { powerScore } from "@/lib/gear/items";
 import { TRIVIA_SLOTS, SLOT_META, TIER_BY_ID, TRIVIA, WRONG_ANSWER, rollDropTier, tierForShare, type Slot, type Tier } from "@/lib/game/config";
 import { formatDayShort, msUntilReset } from "@/lib/time/day";
 import { matchAnswer, normalize } from "@/lib/trivia/normalize";
+import { createDrop } from "./drops";
 import { estimatedShare, pointsFor } from "@/lib/trivia/scoring";
 import type { Character, Item, Submission } from "@/generated/prisma/client";
 import { HttpError } from "./api";
@@ -38,6 +39,8 @@ export interface ItemView {
   upgradeLevel: number;
   stats: Record<string, number>;
   uniqueEffect: string | null;
+  setId: string | null;
+  uniqueId: string | null;
   equipped: boolean;
   power: number;
 }
@@ -53,6 +56,8 @@ export function itemView(it: Item, cls: ReturnType<typeof fromDbClass>): ItemVie
     upgradeLevel: it.upgradeLevel,
     stats: it.stats as Record<string, number>,
     uniqueEffect: it.uniqueEffect,
+    setId: it.setId,
+    uniqueId: it.uniqueId,
     equipped: it.equipped,
     power: powerScore(it, cls),
   };
@@ -229,8 +234,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
         SELECT COALESCE(SUM("count"), 0) AS total FROM "AnswerDailyCount" WHERE "dayKey" = ${dayKey} AND "questionId" = ${question.id}`;
       share = estimatedShare(Number(count), Number(total), answer.seedPopularity);
       tier = (answer.tier as Tier | null) ?? tierForShare(share);
-      const gen = generateItem({ cls, slot: sub.slot as Slot, tier: rollDropTier(tier), itemLevel: fresh.level });
-      item = await tx.item.create({ data: { characterId: fresh.id, ...gen, stats: gen.stats, source: "trivia" } });
+      item = await createDrop(tx, { characterId: fresh.id, cls, slot: sub.slot as Slot, tier: rollDropTier(tier), itemLevel: fresh.level, source: "trivia" });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });
       const egg = rollPet(tier);
       if (egg) petDrop = await grantPet(tx, fresh.id, egg, "daily");

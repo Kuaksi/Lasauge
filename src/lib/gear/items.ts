@@ -2,6 +2,8 @@ import { CLASSES, type ClassId, type PrimaryStat } from "@/lib/character/classes
 import { GEAR, TIER_BY_ID, type Slot, type Tier } from "@/lib/game/config";
 import { ARMOR_FAMILY_BY_CLASS } from "@/lib/sprites/hero-manifest";
 import gearNames from "../../../data/gear-names.json";
+import { SETS, type GearSet, type SetFocus } from "./sets";
+import type { UniqueDef } from "./uniques";
 
 /** Curated item names (data/gear-names.json, imported from the design sheet), keyed by our slot ids. */
 const SHEET_SLOT: Record<Slot, string> = {
@@ -37,6 +39,10 @@ export interface GeneratedItem {
   itemLevel: number;
   stats: ItemStats;
   uniqueEffect: string | null;
+  /** gear set this piece belongs to (rare+) */
+  setId: string | null;
+  /** Mythic unique id (one-of-a-kind) */
+  uniqueId: string | null;
 }
 
 export interface ItemLike {
@@ -45,6 +51,7 @@ export interface ItemLike {
   itemLevel: number;
   upgradeLevel: number;
   stats: unknown;
+  setId?: string | null;
 }
 
 const BASES: Record<Exclude<Slot, "weapon">, Record<"cloth" | "leather" | "plate", string[]>> = {
@@ -86,7 +93,7 @@ const ADJECTIVES: Record<Tier, string[]> = {
   mythic: ["Glitchborn", "Worldbreaker", "Eternal", "Godslayer", "Paradox", "Infinite"],
 };
 
-const SUFFIXES = ["the Owl", "the Bear", "the Fox", "the Wolf", "the Hawk", "the Tiger", "the Whale", "the Crit", "the Speedrunner", "Lag", "the Respawn", "the Patch", "the Boss", "the Combo", "Frames", "the Pixel", "the Dragon", "Ages", "the Final Hit", "the Hidden Level"];
+export const LEGACY_SUFFIXES = ["the Owl", "the Bear", "the Fox", "the Wolf", "the Hawk", "the Tiger", "the Whale", "the Crit", "the Speedrunner", "Lag", "the Respawn", "the Patch", "the Boss", "the Combo", "Frames", "the Pixel", "the Dragon", "Ages", "the Final Hit", "the Hidden Level"];
 
 /** Mythic unique effects, per class. Engine reads these by exact text. */
 export const UNIQUE_EFFECTS: Record<ClassId, string[]> = {
@@ -102,9 +109,14 @@ export const PRIMARY_STATS: PrimaryStat[] = ["str", "agi", "int", "spi"];
 type Rand = () => number;
 const pick = <T,>(rand: Rand, xs: readonly T[]): T => xs[Math.floor(rand() * xs.length)];
 
+/** Stat budget: grows with rarity AND item level (= your level when it dropped), so higher-level drops give more. */
 export function mainBudget(tier: Tier, itemLevel: number): number {
-  return TIER_BY_ID[tier].gearMultiplier * (10 + itemLevel * 2);
+  return TIER_BY_ID[tier].gearMultiplier * (6 + itemLevel * 3);
 }
+
+/** Chance that a drop of this tier belongs to a gear set. */
+export const SET_CHANCE: Record<Tier, number> = { common: 0, uncommon: 0, rare: 0.35, epic: 0.5, legendary: 0.65, mythic: 0 };
+const FOCUS_SUFFIX: Record<SetFocus, string> = { crit: "of Precision", armor: "of the Bulwark", haste: "of Swiftness", power: "of Power" };
 
 export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false): string {
   if (slot === "weapon") return first ? WEAPON_BASES[cls][0] : pick(rand, WEAPON_BASES[cls]);
@@ -113,12 +125,15 @@ export function baseTypeFor(cls: ClassId, slot: Slot, rand: Rand, first = false)
   return first ? list[0] : pick(rand, list);
 }
 
-export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; rand?: Rand; starter?: boolean }): GeneratedItem {
+export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemLevel: number; rand?: Rand; starter?: boolean; unique?: UniqueDef; noSet?: boolean }): GeneratedItem {
   const rand = opts.rand ?? Math.random;
-  const { cls, slot, tier } = opts;
+  const { cls, slot, unique } = opts;
+  const tier: Tier = unique ? "mythic" : opts.tier;
   const itemLevel = Math.max(1, opts.itemLevel);
   const primary = CLASSES[cls].primary;
-  const budget = mainBudget(tier, itemLevel);
+  const budget = mainBudget(tier, itemLevel) * (unique ? 1.1 : 1);
+  const set: GearSet | null = !opts.starter && !unique && !opts.noSet && rand() < SET_CHANCE[tier] ? pick(rand, SETS) : null;
+  const focus: SetFocus = set?.focus ?? pick(rand, ["crit", "armor", "haste", "power"] as SetFocus[]);
   const stats: ItemStats = {};
   const add = (k: StatKey, v: number) => {
     stats[k] = Math.round(((stats[k] ?? 0) + v) * 10) / 10;
@@ -154,23 +169,26 @@ export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemL
     }
   }
 
+  // Secondary stats all go into the item's focus — that's what makes crit / tank / speed / damage builds.
   const secondaryCount = TIER_BY_ID[tier].secondaryStats;
-  const pool: StatKey[] = ["sta", "crit", "haste", "armor", primary];
+  const focusStat: StatKey = focus === "power" ? primary : focus === "armor" ? (rand() < 0.5 ? "armor" : "sta") : focus;
   const secondaryScale = slot === "amulet" || slot === "ring" ? 1.6 : 1;
   for (let i = 0; i < secondaryCount; i++) {
-    const k = pick(rand, pool);
+    const k = focusStat;
     if (k === "crit" || k === "haste") add(k, Math.round(Math.max(1, budget * 0.04 * secondaryScale) * 10) / 10);
     else add(k, Math.round(budget * 0.25 * secondaryScale));
   }
 
   const baseType = opts.starter ? baseTypeFor(cls, slot, rand, true) : baseTypeFor(cls, slot, rand);
   const namePool = opts.starter ? [] : namePoolFor(slot, tier);
+  if (unique) return { slot, tier, baseType: "Unique", name: unique.name, itemLevel, stats, uniqueEffect: unique.effect, setId: null, uniqueId: unique.id };
   const adj = opts.starter ? "Recruit's" : pick(rand, ADJECTIVES[tier]);
-  const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` of ${pick(rand, SUFFIXES)}` : "";
+  const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` ${FOCUS_SUFFIX[focus]}` : "";
   const tierWord = tier === "common" ? "" : `${TIER_BY_ID[tier].label} `;
   const generatedName = `${tierWord}${adj} ${baseType}${suffix}`;
+  const name = set ? `${set.name} ${baseType}` : namePool.length ? pick(rand, namePool) : generatedName;
   const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || slot === "ring" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
-  return { slot, tier, baseType, name: namePool.length ? pick(rand, namePool) : generatedName, itemLevel, stats, uniqueEffect };
+  return { slot, tier, baseType, name, itemLevel, stats, uniqueEffect, setId: set?.id ?? null, uniqueId: null };
 }
 
 /** Item stats with upgrade levels applied (+6% per level). */

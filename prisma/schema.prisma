@@ -264,6 +264,10 @@ model Item {
   upgradeLevel Int       @default(0)
   stats        Json
   uniqueEffect String?
+  /// gear set (builds): 2/4/6-piece bonuses
+  setId        String?
+  /// Mythic unique: only ONE copy of each exists on the server
+  uniqueId     String?   @unique
   equipped     Boolean   @default(false)
   source       String    @default("trivia")
   createdAt    DateTime  @default(now())

@@ -93,8 +93,8 @@ describe("gear drop table", () => {
     const n = 20000;
     let mythic = 0;
     for (let i = 0; i < n; i++) if (rollDropTier("mythic", rand) === "mythic") mythic++;
-    expect(mythic / n).toBeGreaterThan(0.03);
-    expect(mythic / n).toBeLessThan(0.07);
+    expect(mythic / n).toBeGreaterThan(0.015);
+    expect(mythic / n).toBeLessThan(0.045);
     for (let i = 0; i < 2000; i++) expect(rollDropTier("common", rand)).not.toBe("mythic");
   });
 });

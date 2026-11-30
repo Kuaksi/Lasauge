@@ -1,3 +1,4 @@
+import { UNIQUE_BY_ID } from "./uniques";
 import { describe, expect, it } from "vitest";
 import { SLOTS, TIERS } from "@/lib/game/config";
 import { effectiveStats, generateItem, mainBudget, namePoolFor, powerScore } from "./items";
@@ -6,8 +7,19 @@ const seeded = (s: number) => () => ((s = (s * 16807) % 2147483647) / 2147483647
 
 describe("item generation", () => {
   it("scales the main stat budget by tier and item level", () => {
-    expect(mainBudget("common", 1)).toBeCloseTo(12);
-    expect(mainBudget("mythic", 10)).toBeCloseTo(3.8 * 30);
+    expect(mainBudget("common", 1)).toBeCloseTo(9);
+    expect(mainBudget("mythic", 10)).toBeCloseTo(3.8 * 36);
+    expect(mainBudget("rare", 30)).toBeGreaterThan(mainBudget("rare", 10) * 2.5);
+  });
+  it("makes Mythic uniques with their own name and effect, and set pieces at rare+", () => {
+    const u = generateItem({ cls: "warrior", slot: "weapon", tier: "mythic", itemLevel: 10, rand: seeded(5), unique: UNIQUE_BY_ID["evils-bane"] });
+    expect(u.name).toBe("Blade of Evil's Bane");
+    expect(u.uniqueId).toBe("evils-bane");
+    expect(u.uniqueEffect).toBe("Cleave hits twice");
+    let sets = 0;
+    for (let i = 0; i < 200; i++) if (generateItem({ cls: "rogue", slot: "chest", tier: "epic", itemLevel: 5, rand: seeded(100 + i) }).setId) sets++;
+    expect(sets).toBeGreaterThan(50);
+    expect(generateItem({ cls: "rogue", slot: "chest", tier: "common", itemLevel: 5, rand: seeded(3) }).setId).toBeNull();
   });
   it("gives weapons attack and armor slots armor", () => {
     const w = generateItem({ cls: "warrior", slot: "weapon", tier: "rare", itemLevel: 5, rand: seeded(1) });

@@ -32,3 +32,20 @@ export interface HeadLayer {
   /** optional second row set (face: eyes closed / hair: front bangs drawn over the face) */
   rows2?: string[];
 }
+
+/**
+ * FRONT VIEW (hub / Hero / Bag screens): the hero faces the viewer. One idle frame per layer, authored on the same
+ * 48×48 grid and placed the same way in the 64×64 frame; the build derives 4 breathing frames.
+ * rows2 = second row set (face: blink / hair: front bangs over the face).
+ */
+export interface FrontLayer {
+  palette: Record<string, string>;
+  rows: string[];
+  rows2?: string[];
+}
+
+/**
+ * Detail grades: gear may be authored as an array of 4 grades instead of one layer, each MORE detailed than the last.
+ *   [0] common + uncommon   [1] rare   [2] epic   [3] legendary + mythic
+ */
+export type Graded<T> = T | [T, T, T, T];

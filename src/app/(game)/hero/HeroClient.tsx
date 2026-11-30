@@ -8,6 +8,8 @@ import { useGame } from "@/components/game/GameContext";
 import { Button, Modal, Panel, cn, useToast } from "@/components/ui";
 import { CLASSES } from "@/lib/character/classes";
 import type { CombatStats } from "@/lib/combat/stats";
+
+type SetRow = { id: string; name: string; build: string; count: number; bonuses: { pieces: number; text: string }[] };
 import { ROW_LEVELS, TALENT_TREES, ULTIMATES, canSpend, type TalentNode, type TalentRanks } from "@/lib/combat/talents";
 import { play } from "@/lib/client/sfx";
 import type { PoseName } from "@/lib/sprites/hero-manifest";
@@ -25,6 +27,7 @@ export function HeroClient() {
   const { hero, refresh } = useGame();
   const toast = useToast();
   const [stats, setStats] = useState<CombatStats | null>(null);
+  const [sets, setSets] = useState<SetRow[]>([]);
   const [talents, setTalents] = useState<TalentState | null>(null);
   const [facing, setFacing] = useState<"left" | "right">("right");
   const [pose, setPose] = useState<PoseName | undefined>();
@@ -38,7 +41,7 @@ export function HeroClient() {
     let alive = true;
     Promise.all([fetch("/api/items").then((r) => r.json()), fetch("/api/talents").then((r) => r.json()), fetch("/api/pets").then((r) => r.json())]).then(([inv, t, p]) => {
       if (!alive) return;
-      setStats((inv as { stats: CombatStats }).stats);
+      { setStats((inv as { stats: CombatStats }).stats); setSets((inv as { sets?: SetRow[] }).sets ?? []); }
       setTalents(t as TalentState);
       setPets(p as { activePetId: string | null; pets: PetRow[] });
     });
@@ -61,7 +64,7 @@ export function HeroClient() {
     play("upgrade");
     setTalents(data as TalentState);
     const inv = await fetch("/api/items").then((r) => r.json());
-    setStats((inv as { stats: CombatStats }).stats);
+    { setStats((inv as { stats: CombatStats }).stats); setSets((inv as { sets?: SetRow[] }).sets ?? []); }
     void refresh();
   }
 
@@ -81,7 +84,7 @@ export function HeroClient() {
     setPets((p) => (p ? { ...p, activePetId: id } : p));
     setPetInfo(null);
     const inv = await fetch("/api/items").then((r) => r.json());
-    setStats((inv as { stats: CombatStats }).stats);
+    { setStats((inv as { stats: CombatStats }).stats); setSets((inv as { sets?: SetRow[] }).sets ?? []); }
     void refresh();
   }
 
@@ -145,6 +148,20 @@ export function HeroClient() {
               </div>
             ))}
           </dl>
+          {sets.length > 0 && (
+            <div className="mt-3 space-y-2 text-[13px]">
+              {sets.map((s) => (
+                <div key={s.id}>
+                  <p className="font-pixel text-[#9fe0a0]">{s.name} set ({s.count}/6) · {s.build} build</p>
+                  {s.bonuses.map((b) => (
+                    <p key={b.pieces} className={s.count >= b.pieces ? "text-[#e8e0d0]" : "text-[#6f6a78]"}>
+                      {s.count >= b.pieces ? "✓" : "·"} ({b.pieces}) {b.text}
+                    </p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
         </Panel>
       )}
 

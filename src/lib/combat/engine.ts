@@ -136,6 +136,10 @@ export interface HeroState {
   buffs: { shieldWall: number; smoke: number; battleCry: number; totem: number; deathMark: number; petFrenzy: number };
   spells: number;
   secondWindUsed: boolean;
+  /** Mythic "Revive once" already used */
+  reviveUsed: boolean;
+  /** hero has landed a hit this fight (for "first attack always crits") */
+  firstHitDone: boolean;
 }
 
 export class Battle {
@@ -160,12 +164,14 @@ export class Battle {
       maxMp: s.mp,
       shield: 0,
       cooldowns: [0, 0, 0, 0],
-      potions: POTIONS_PER_FIGHT,
+      potions: POTIONS_PER_FIGHT + (profile.uniqueEffects.includes("+1 potion per fight") ? 1 : 0),
       defending: false,
       stunned: false,
       buffs: { shieldWall: 0, smoke: 0, battleCry: 0, totem: 0, deathMark: 0, petFrenzy: 0 },
       spells: 0,
       secondWindUsed: false,
+      reviveUsed: false,
+      firstHitDone: false,
     };
     const e = stage.enemies[0];
     this.boss = {
@@ -217,6 +223,10 @@ export class Battle {
     const s = this.profile.stats;
     let dmg = s.attack * mult * (0.9 + this.rng() * 0.2);
     let crit = !!opts.forceCrit || this.hero.buffs.deathMark > 0 || this.rng() < s.critChance + (opts.critBonus ?? 0);
+    if (!opts.dot && !this.hero.firstHitDone) {
+      this.hero.firstHitDone = true;
+      if (this.has("Your first attack each fight always crits")) crit = true;
+    }
     if (opts.dot) crit = false;
     if (crit) dmg *= s.critMult;
     if (this.hero.buffs.battleCry > 0) dmg *= 1.4;
@@ -226,6 +236,7 @@ export class Battle {
     const amount = Math.max(1, Math.round(dmg));
     b.hp -= amount;
     out.push({ t: "dmg", target: "boss", amount, crit, source, dot: opts.dot });
+    if (this.has("Heal for 8% of damage dealt") && this.hero.hp > 0) this.heal(amount * 0.08, out);
     if (b.hp <= 0) this.bossDown(out);
     return amount;
   }
@@ -265,6 +276,7 @@ export class Battle {
     let dmg = b.spec.attack * mult * (0.9 + this.rng() * 0.2) * (b.enraged ? 1.5 : 1) * (b.slowTurns > 0 ? 0.7 : 1);
     dmg *= 1 - damageReduction(this.profile.stats.armor, b.spec.level);
     if (h.defending) dmg *= charged ? DEFEND_VS_CHARGED : DEFEND_REDUCTION;
+    if (charged && this.has("Take 30% less damage from charged attacks")) dmg *= 0.7;
     if (h.buffs.shieldWall > 0) {
       dmg *= 0.4;
       if (this.has("Shield Wall reflects damage")) this.hit(0.5, "physical", "reflect", out);
@@ -277,6 +289,13 @@ export class Battle {
     }
     h.hp -= amount;
     out.push({ t: "dmg", target: "hero", amount, crit: false, source });
+    if (h.hp <= 0 && !h.reviveUsed && this.has("Revive once with 30% HP")) {
+      h.reviveUsed = true;
+      h.hp = Math.round(h.maxHp * 0.3);
+      out.push({ t: "heal", target: "hero", amount: h.hp });
+      out.push({ t: "banner", text: "Extra life!" });
+      return;
+    }
     if (this.profile.cls === "warrior" && !h.secondWindUsed && h.hp > 0 && h.hp < h.maxHp * 0.3) {
       h.secondWindUsed = true;
       this.heal(h.maxHp * 0.25, out);
@@ -404,7 +423,7 @@ export class Battle {
     } else if (a === "potion") {
       h.potions--;
       out.push({ t: "action", action: "potion", name: "Potion" });
-      this.heal(h.maxHp * POTION_HEAL, out);
+      this.heal(h.maxHp * POTION_HEAL * (this.has("Potions heal twice as much") ? 2 : 1), out);
     } else this.cast(Number(a[1]), out);
   }
 
