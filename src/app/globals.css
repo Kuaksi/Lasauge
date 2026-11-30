@@ -69,7 +69,8 @@ body {
 .device {
   position: relative;
   width: 100%;
-  max-width: 430px;
+  /* phones: the whole screen width */
+  max-width: none;
   min-height: 100dvh;
   margin: 0 auto;
   background: var(--color-night-900);
@@ -77,6 +78,7 @@ body {
 }
 @media (min-width: 640px) {
   .device {
+    max-width: 430px;
     min-height: min(100dvh, 900px);
     height: min(100dvh - 32px, 900px);
     margin: 16px auto;

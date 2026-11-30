@@ -3,6 +3,8 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
+import { useWalk } from "@/components/game/useWalk";
+import { fillScale, useViewportHeight } from "@/components/game/useViewport";
 import { PetSprite } from "@/components/game/PetSprite";
 import { anchors as LEON } from "@/lib/sprites/leon-anchors";
 import { OPEN_DOORS } from "@/lib/sprites/locations";
@@ -27,77 +29,6 @@ function useIsPC() {
   );
 }
 
-/** walkable plaza (scene px) and walking speed */
-const WALK = { min: 18, max: 384, speed: 46 };
-
-/**
- * Hero walking: hold ←/→ (or A/D) on PC, or tap the plaza to walk there. Side view while moving,
- * back to the front view when standing still. On phones the camera follows the hero.
- */
-function useWalk() {
-  const [x, setX] = useState<number>(LEON.heroFeet.x);
-  /** the pet trails behind the hero, smoothed in the same animation frame (no CSS transition = no stutter) */
-  const [petX, setPetX] = useState<number>(LEON.heroFeet.x - 28);
-  const pet = useRef<number>(LEON.heroFeet.x - 28);
-  const face = useRef<"left" | "right">("right");
-  const [facing, setFacing] = useState<"left" | "right">("right");
-  const [moving, setMoving] = useState(false);
-  const target = useRef<number | null>(null);
-  const keys = useRef({ left: false, right: false });
-  const pos = useRef<number>(LEON.heroFeet.x);
-  useEffect(() => {
-    const down = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
-      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.current.left = true;
-      else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.current.right = true;
-      else return;
-      target.current = null;
-      e.preventDefault();
-    };
-    const up = (e: KeyboardEvent) => {
-      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.current.left = false;
-      if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.current.right = false;
-    };
-    window.addEventListener("keydown", down);
-    window.addEventListener("keyup", up);
-    let raf = 0;
-    let last = performance.now();
-    const tick = (now: number) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
-      let dir = (keys.current.right ? 1 : 0) - (keys.current.left ? 1 : 0);
-      if (!dir && target.current !== null) {
-        const d = target.current - pos.current;
-        if (Math.abs(d) < 1) target.current = null;
-        else dir = Math.sign(d);
-      }
-      if (dir) {
-        pos.current = Math.max(WALK.min, Math.min(WALK.max, pos.current + dir * WALK.speed * dt));
-        setX(Math.round(pos.current * 4) / 4);
-        setFacing(dir < 0 ? "left" : "right");
-        face.current = dir < 0 ? "left" : "right";
-      }
-      const want = pos.current + (face.current === "right" ? -26 : 26);
-      const next = pet.current + (want - pet.current) * Math.min(1, dt * 5);
-      if (Math.abs(next - pet.current) > 0.01) {
-        pet.current = next;
-        setPetX(Math.round(next * 4) / 4);
-      }
-      setMoving(!!dir);
-      raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("keydown", down);
-      window.removeEventListener("keyup", up);
-    };
-  }, []);
-  const walkTo = (sceneX: number) => {
-    target.current = Math.max(WALK.min, Math.min(WALK.max, sceneX));
-  };
-  return { x, petX, facing, moving, walkTo };
-}
 
 /** the burger on the PH Burgers sign (scene px) — a secret */
 const SECRET_BURGER = { x: 239, y: 43, w: 11, h: 11 };
@@ -124,12 +55,17 @@ export function HubScene() {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  const S = isPC && wrapW ? wrapW / SCENE.w : 4;
+  const vh = useViewportHeight();
+  // PC: the whole plaza fits the page width; phones: the plaza fills the screen height (buttons stay visible)
+  const S = isPC && wrapW ? wrapW / SCENE.w : fillScale(vh, SCENE.h, 170, 4, 5.5);
   /** hero size grows with the scene (whole steps keep pixels crisp) */
   const HS = Math.max(3, Math.round(S * 0.78));
-  const walk = useWalk();
+  /** pet size grows with the scene too */
+  const PS = Math.round(11 * S);
+  const walk = useWalk({ start: LEON.heroFeet.x, min: 18, max: 384 });
   // phones see ~100 scene px: the camera follows the hero (PC shows the whole plaza)
-  const camX = isPC ? SCENE.w / 2 : Math.max(48, Math.min(352, walk.x + 12));
+  const half = wrapW ? wrapW / (2 * S) : 48;
+  const camX = isPC ? SCENE.w / 2 : Math.max(half, Math.min(SCENE.w - half, walk.x + 12));
   const params = useSearchParams();
   const [dismissed, setDismissed] = useState(false);
   const banner = dismissed
@@ -149,7 +85,7 @@ export function HubScene() {
   const questLabel = hero.quest.finished ? "See today's results" : hero.quest.started ? "Continue Daily Quest" : "Start Daily Quest";
 
   return (
-    <div>
+    <div className="flex min-h-[calc(100dvh-170px)] flex-col justify-center lg:min-h-0 lg:justify-start">
       {/* León, Nicaragua town square: a 400×96 hand-drawn scene shown ×4 and centred just right of the cathedral */}
       <div ref={wrap} className="pixelated relative w-full overflow-hidden bg-[#7ec3e6] lg:left-1/2 lg:w-[calc(100vw-13rem-3rem)] lg:-translate-x-1/2 lg:rounded-[10px]" style={{ height: SCENE.h * S }}>
         <div
@@ -201,8 +137,8 @@ export function HubScene() {
             <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
           </div>
           {hero.pet && (
-            <div className="bob pointer-events-none absolute" style={{ left: walk.petX * S - 22, top: LEON.heroFeet.y * S - 44 }}>
-              <span className={cn("inline-block", walk.facing === "right" && "-scale-x-100")}><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
+            <div className="bob pointer-events-none absolute" style={{ left: walk.petX * S - PS / 2, top: LEON.heroFeet.y * S - PS }}>
+              <span className={cn("inline-block", walk.facing === "right" && "-scale-x-100")}><PetSprite sprite={hero.pet.sprite} size={PS} label={`Your pet ${hero.pet.name}`} /></span>
             </div>
           )}
           {/* wandering cat */}
