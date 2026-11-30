@@ -1,0 +1,8757 @@
+[
+  {
+    "id": "sci-0001",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a chemical element from the periodic table",
+    "answers": [
+      {
+        "canonical": "Oxygen",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hydrogen",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carbon",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gold",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iron",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Helium",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nitrogen",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Silver",
+        "aliases": [],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Copper",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sodium",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Calcium",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uranium",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aluminium",
+        "aliases": [
+          "Aluminum"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neon",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lead",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chlorine",
+        "aliases": [],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Potassium",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mercury",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zinc",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Magnesium",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Platinum",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sulfur",
+        "aliases": [
+          "Sulphur"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Plutonium",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tin",
+        "aliases": [],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Titanium",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Argon",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lithium",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Iodine",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cobalt",
+        "aliases": [],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tungsten",
+        "aliases": [
+          "Wolfram"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Molybdenum",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Praseodymium",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ytterbium",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Oganesson",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Protactinium",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0002",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a bone in the human body",
+    "answers": [
+      {
+        "canonical": "Femur",
+        "aliases": [
+          "thigh bone"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skull",
+        "aliases": [
+          "cranium"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rib",
+        "aliases": [
+          "ribs"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vertebra",
+        "aliases": [
+          "vertebrae",
+          "spine",
+          "backbone"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tibia",
+        "aliases": [
+          "shin bone"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Humerus",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pelvis",
+        "aliases": [
+          "hip bone"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fibula",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Radius",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ulna",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Collarbone",
+        "aliases": [
+          "clavicle"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kneecap",
+        "aliases": [
+          "patella"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jawbone",
+        "aliases": [
+          "mandible",
+          "jaw"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sternum",
+        "aliases": [
+          "breastbone"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scapula",
+        "aliases": [
+          "shoulder blade"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coccyx",
+        "aliases": [
+          "tailbone"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phalanges",
+        "aliases": [
+          "phalanx",
+          "finger bone",
+          "toe bone"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sacrum",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Maxilla",
+        "aliases": [
+          "upper jaw"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Metacarpal",
+        "aliases": [
+          "metacarpals"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Metatarsal",
+        "aliases": [
+          "metatarsals"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hyoid",
+        "aliases": [
+          "hyoid bone"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stapes",
+        "aliases": [
+          "stirrup"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Calcaneus",
+        "aliases": [
+          "heel bone"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ilium",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hamate",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Scaphoid",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sphenoid",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pisiform",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Lacrimal bone",
+        "aliases": [
+          "lacrimal"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0003",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name an organ in the human body",
+    "answers": [
+      {
+        "canonical": "Heart",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brain",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Liver",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lungs",
+        "aliases": [
+          "lung"
+        ],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kidney",
+        "aliases": [
+          "kidneys"
+        ],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stomach",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skin",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pancreas",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Intestines",
+        "aliases": [
+          "intestine",
+          "bowel"
+        ],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bladder",
+        "aliases": [
+          "urinary bladder"
+        ],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spleen",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gallbladder",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Appendix",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eyes",
+        "aliases": [
+          "eye"
+        ],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thyroid",
+        "aliases": [
+          "thyroid gland"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Esophagus",
+        "aliases": [
+          "oesophagus",
+          "gullet"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tongue",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uterus",
+        "aliases": [
+          "womb"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Prostate",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ovaries",
+        "aliases": [
+          "ovary"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Adrenal glands",
+        "aliases": [
+          "adrenal gland"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thymus",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pituitary gland",
+        "aliases": [
+          "pituitary"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Larynx",
+        "aliases": [
+          "voice box"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonsils",
+        "aliases": [
+          "tonsil"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pineal gland",
+        "aliases": [
+          "pineal"
+        ],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Parathyroid glands",
+        "aliases": [
+          "parathyroid"
+        ],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mesentery",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0004",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a famous scientist from any era",
+    "answers": [
+      {
+        "canonical": "Albert Einstein",
+        "aliases": [
+          "Einstein"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Isaac Newton",
+        "aliases": [
+          "Newton"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Charles Darwin",
+        "aliases": [
+          "Darwin"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marie Curie",
+        "aliases": [
+          "Curie"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stephen Hawking",
+        "aliases": [
+          "Hawking"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Galileo Galilei",
+        "aliases": [
+          "Galileo"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nikola Tesla",
+        "aliases": [
+          "Tesla"
+        ],
+        "seedPopularity": 0.0842,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thomas Edison",
+        "aliases": [
+          "Edison"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Louis Pasteur",
+        "aliases": [
+          "Pasteur"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nicolaus Copernicus",
+        "aliases": [
+          "Copernicus"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Richard Feynman",
+        "aliases": [
+          "Feynman"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Niels Bohr",
+        "aliases": [
+          "Bohr"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alexander Fleming",
+        "aliases": [
+          "Fleming"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Carl Sagan",
+        "aliases": [
+          "Sagan"
+        ],
+        "seedPopularity": 0.0337,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Johannes Kepler",
+        "aliases": [
+          "Kepler"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gregor Mendel",
+        "aliases": [
+          "Mendel"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Michael Faraday",
+        "aliases": [
+          "Faraday"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rosalind Franklin",
+        "aliases": [],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dmitri Mendeleev",
+        "aliases": [
+          "Mendeleev"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Max Planck",
+        "aliases": [
+          "Planck"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robert Oppenheimer",
+        "aliases": [
+          "J. Robert Oppenheimer",
+          "Oppenheimer"
+        ],
+        "seedPopularity": 0.0168,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Werner Heisenberg",
+        "aliases": [
+          "Heisenberg"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Erwin Schrödinger",
+        "aliases": [
+          "Schrödinger"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antoine Lavoisier",
+        "aliases": [
+          "Lavoisier"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James Clerk Maxwell",
+        "aliases": [
+          "Maxwell"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ernest Rutherford",
+        "aliases": [
+          "Rutherford"
+        ],
+        "seedPopularity": 0.0084,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paul Dirac",
+        "aliases": [
+          "Dirac"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Emmy Noether",
+        "aliases": [
+          "Noether"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lise Meitner",
+        "aliases": [
+          "Meitner"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alfred Wegener",
+        "aliases": [
+          "Wegener"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Barbara McClintock",
+        "aliases": [
+          "McClintock"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0005",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a moon in our solar system",
+    "answers": [
+      {
+        "canonical": "The Moon",
+        "aliases": [
+          "Luna",
+          "Earth's moon"
+        ],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Titan",
+        "aliases": [],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Europa",
+        "aliases": [],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Io",
+        "aliases": [],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ganymede",
+        "aliases": [],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Phobos",
+        "aliases": [],
+        "seedPopularity": 0.1022,
+        "tier": "common"
+      },
+      {
+        "canonical": "Deimos",
+        "aliases": [],
+        "seedPopularity": 0.0409,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Callisto",
+        "aliases": [],
+        "seedPopularity": 0.0409,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Enceladus",
+        "aliases": [],
+        "seedPopularity": 0.0409,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Triton",
+        "aliases": [],
+        "seedPopularity": 0.0409,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charon",
+        "aliases": [],
+        "seedPopularity": 0.0409,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Miranda",
+        "aliases": [],
+        "seedPopularity": 0.0204,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oberon",
+        "aliases": [],
+        "seedPopularity": 0.0204,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Titania",
+        "aliases": [],
+        "seedPopularity": 0.0204,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mimas",
+        "aliases": [],
+        "seedPopularity": 0.0204,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Iapetus",
+        "aliases": [],
+        "seedPopularity": 0.0204,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rhea",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dione",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tethys",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ariel",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Umbriel",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hyperion",
+        "aliases": [],
+        "seedPopularity": 0.0102,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Proteus",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nereid",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Amalthea",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dactyl",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Kerberos",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0006",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a unit used to measure length or distance",
+    "answers": [
+      {
+        "canonical": "Meter",
+        "aliases": [
+          "metre"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Centimeter",
+        "aliases": [
+          "centimetre"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kilometer",
+        "aliases": [
+          "kilometre",
+          "km"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Inch",
+        "aliases": [
+          "inches"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Foot",
+        "aliases": [
+          "feet"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mile",
+        "aliases": [
+          "miles"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Millimeter",
+        "aliases": [
+          "millimetre"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yard",
+        "aliases": [
+          "yards"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Light-year",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nautical mile",
+        "aliases": [],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Micrometer",
+        "aliases": [
+          "micrometre",
+          "micron"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nanometer",
+        "aliases": [
+          "nanometre"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Furlong",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Astronomical unit",
+        "aliases": [
+          "AU"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Parsec",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Angstrom",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "League",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fathom",
+        "aliases": [],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hand",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chain",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rod",
+        "aliases": [
+          "perch",
+          "pole"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cubit",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Decimeter",
+        "aliases": [
+          "decimetre"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Picometer",
+        "aliases": [
+          "picometre"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Fermi",
+        "aliases": [
+          "femtometer",
+          "femtometre"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mil",
+        "aliases": [
+          "thou"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Planck length",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Ell",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0007",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a disease caused by a virus",
+    "answers": [
+      {
+        "canonical": "Flu",
+        "aliases": [
+          "influenza"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Common cold",
+        "aliases": [
+          "cold"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "COVID-19",
+        "aliases": [
+          "covid",
+          "coronavirus"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Measles",
+        "aliases": [],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chickenpox",
+        "aliases": [
+          "varicella"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "HIV",
+        "aliases": [
+          "AIDS"
+        ],
+        "seedPopularity": 0.0972,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mumps",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Polio",
+        "aliases": [
+          "poliomyelitis"
+        ],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Smallpox",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rabies",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ebola",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Herpes",
+        "aliases": [],
+        "seedPopularity": 0.0389,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shingles",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rubella",
+        "aliases": [
+          "German measles"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dengue fever",
+        "aliases": [
+          "dengue"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zika",
+        "aliases": [
+          "Zika virus"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Yellow fever",
+        "aliases": [],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hepatitis B",
+        "aliases": [
+          "hep B"
+        ],
+        "seedPopularity": 0.0194,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mononucleosis",
+        "aliases": [
+          "mono",
+          "glandular fever"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Norovirus",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "SARS",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "MERS",
+        "aliases": [],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mpox",
+        "aliases": [
+          "monkeypox"
+        ],
+        "seedPopularity": 0.0097,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marburg virus disease",
+        "aliases": [
+          "Marburg"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lassa fever",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chikungunya",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hantavirus pulmonary syndrome",
+        "aliases": [
+          "hantavirus"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Rift Valley fever",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0008",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a constellation in the night sky",
+    "answers": [
+      {
+        "canonical": "Orion",
+        "aliases": [],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ursa Major",
+        "aliases": [
+          "Great Bear",
+          "Big Dipper",
+          "Plough"
+        ],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ursa Minor",
+        "aliases": [
+          "Little Bear",
+          "Little Dipper"
+        ],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cassiopeia",
+        "aliases": [],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scorpius",
+        "aliases": [
+          "Scorpio"
+        ],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Leo",
+        "aliases": [],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gemini",
+        "aliases": [],
+        "seedPopularity": 0.0782,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taurus",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aries",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pisces",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cancer",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sagittarius",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Virgo",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Libra",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aquarius",
+        "aliases": [],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Capricornus",
+        "aliases": [
+          "Capricorn"
+        ],
+        "seedPopularity": 0.0313,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Andromeda",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pegasus",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Draco",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cygnus",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Perseus",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hercules",
+        "aliases": [],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crux",
+        "aliases": [
+          "Southern Cross"
+        ],
+        "seedPopularity": 0.0156,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lyra",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Centaurus",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Canis Major",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aquila",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cepheus",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ophiuchus",
+        "aliases": [],
+        "seedPopularity": 0.0078,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monoceros",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Camelopardalis",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vulpecula",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Microscopium",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Horologium",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0009",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a metal alloy",
+    "answers": [
+      {
+        "canonical": "Steel",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bronze",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brass",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stainless steel",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pewter",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sterling silver",
+        "aliases": [],
+        "seedPopularity": 0.1012,
+        "tier": "common"
+      },
+      {
+        "canonical": "Solder",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "White gold",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rose gold",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cast iron",
+        "aliases": [],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amalgam",
+        "aliases": [
+          "dental amalgam"
+        ],
+        "seedPopularity": 0.0405,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Electrum",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nichrome",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cupronickel",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gunmetal",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Damascus steel",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Duralumin",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Invar",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alnico",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nitinol",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monel",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bell metal",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Constantan",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Babbitt metal",
+        "aliases": [
+          "babbitt"
+        ],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Inconel",
+        "aliases": [],
+        "seedPopularity": 0.0051,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Galinstan",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Wood's metal",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0010",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a substance that is a gas at room temperature",
+    "answers": [
+      {
+        "canonical": "Oxygen",
+        "aliases": [],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nitrogen",
+        "aliases": [],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hydrogen",
+        "aliases": [],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Helium",
+        "aliases": [],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carbon dioxide",
+        "aliases": [
+          "CO2"
+        ],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Methane",
+        "aliases": [],
+        "seedPopularity": 0.0954,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carbon monoxide",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neon",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Argon",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chlorine",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ozone",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ammonia",
+        "aliases": [],
+        "seedPopularity": 0.0382,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Propane",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Butane",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nitrous oxide",
+        "aliases": [
+          "laughing gas"
+        ],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Radon",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fluorine",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Xenon",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Krypton",
+        "aliases": [],
+        "seedPopularity": 0.0191,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sulfur dioxide",
+        "aliases": [
+          "sulphur dioxide"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hydrogen sulfide",
+        "aliases": [
+          "hydrogen sulphide"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ethylene",
+        "aliases": [
+          "ethene"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Acetylene",
+        "aliases": [
+          "ethyne"
+        ],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ethane",
+        "aliases": [],
+        "seedPopularity": 0.0095,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sulfur hexafluoride",
+        "aliases": [
+          "sulphur hexafluoride"
+        ],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Phosphine",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Silane",
+        "aliases": [],
+        "seedPopularity": 0.0048,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Arsine",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Diborane",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0011",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a muscle in the human body",
+    "answers": [
+      {
+        "canonical": "Biceps",
+        "aliases": [
+          "bicep"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Triceps",
+        "aliases": [
+          "tricep"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Abs",
+        "aliases": [
+          "abdominals",
+          "rectus abdominis",
+          "six-pack"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Quadriceps",
+        "aliases": [
+          "quads",
+          "quad"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hamstrings",
+        "aliases": [
+          "hamstring"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Glutes",
+        "aliases": [
+          "gluteus maximus",
+          "glute"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Calf",
+        "aliases": [
+          "calves",
+          "gastrocnemius"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pectorals",
+        "aliases": [
+          "pecs",
+          "pectoralis major"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Deltoid",
+        "aliases": [
+          "delts",
+          "deltoids"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diaphragm",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lats",
+        "aliases": [
+          "latissimus dorsi"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Trapezius",
+        "aliases": [
+          "traps"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Obliques",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sartorius",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Masseter",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Soleus",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rhomboids",
+        "aliases": [
+          "rhomboid"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Serratus anterior",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Erector spinae",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sternocleidomastoid",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tibialis anterior",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Piriformis",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Psoas",
+        "aliases": [
+          "iliopsoas",
+          "psoas major"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brachioradialis",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Orbicularis oculi",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stapedius",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Buccinator",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Platysma",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Levator labii superioris alaeque nasi",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Popliteus",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0012",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a branch of science",
+    "answers": [
+      {
+        "canonical": "Biology",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chemistry",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Physics",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Astronomy",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Geology",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zoology",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Botany",
+        "aliases": [],
+        "seedPopularity": 0.0795,
+        "tier": "common"
+      },
+      {
+        "canonical": "Psychology",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ecology",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Genetics",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anatomy",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Meteorology",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neuroscience",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Microbiology",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Astrophysics",
+        "aliases": [],
+        "seedPopularity": 0.0318,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oceanography",
+        "aliases": [],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paleontology",
+        "aliases": [
+          "palaeontology"
+        ],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Biochemistry",
+        "aliases": [],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Seismology",
+        "aliases": [],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Entomology",
+        "aliases": [],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Volcanology",
+        "aliases": [
+          "vulcanology"
+        ],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ornithology",
+        "aliases": [],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Quantum physics",
+        "aliases": [
+          "quantum mechanics"
+        ],
+        "seedPopularity": 0.0159,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mycology",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Herpetology",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ichthyology",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glaciology",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Crystallography",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Virology",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Malacology",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Limnology",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Speleology",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dendrochronology",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Palynology",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0013",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a piece of equipment found in a science lab",
+    "answers": [
+      {
+        "canonical": "Microscope",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Test tube",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Beaker",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bunsen burner",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thermometer",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pipette",
+        "aliases": [
+          "pipet"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Petri dish",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Flask",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Safety goggles",
+        "aliases": [
+          "goggles"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Funnel",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Centrifuge",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Graduated cylinder",
+        "aliases": [
+          "measuring cylinder"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Test tube rack",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tongs",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lab coat",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Burette",
+        "aliases": [
+          "buret"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Conical flask",
+        "aliases": [
+          "Erlenmeyer flask"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Balance",
+        "aliases": [
+          "scale",
+          "scales"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Magnifying glass",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spatula",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fume hood",
+        "aliases": [
+          "fume cupboard"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Crucible",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spectrometer",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Desiccator",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Autoclave",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mortar and pestle",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Volumetric flask",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Retort stand",
+        "aliases": [
+          "ring stand",
+          "clamp stand"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Evaporating dish",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Watch glass",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Calorimeter",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kipp's apparatus",
+        "aliases": [
+          "Kipp generator"
+        ],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Soxhlet extractor",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0014",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a type of rock or mineral",
+    "answers": [
+      {
+        "canonical": "Granite",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marble",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Diamond",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Quartz",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Limestone",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sandstone",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Basalt",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Obsidian",
+        "aliases": [],
+        "seedPopularity": 0.0747,
+        "tier": "common"
+      },
+      {
+        "canonical": "Slate",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chalk",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Coal",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pumice",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Flint",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shale",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Talc",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gypsum",
+        "aliases": [],
+        "seedPopularity": 0.0299,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mica",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Feldspar",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pyrite",
+        "aliases": [
+          "fool's gold",
+          "iron pyrite"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gneiss",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Schist",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Calcite",
+        "aliases": [],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Halite",
+        "aliases": [
+          "rock salt"
+        ],
+        "seedPopularity": 0.0149,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Magnetite",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hematite",
+        "aliases": [
+          "haematite"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dolomite",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quartzite",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Andesite",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Galena",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kimberlite",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gabbro",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rhyolite",
+        "aliases": [],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Komatiite",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Stishovite",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0015",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a precious or semi-precious gemstone",
+    "answers": [
+      {
+        "canonical": "Diamond",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ruby",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Emerald",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sapphire",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Amethyst",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pearl",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Opal",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Topaz",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jade",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Garnet",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Turquoise",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aquamarine",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Peridot",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Onyx",
+        "aliases": [],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tanzanite",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Citrine",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lapis lazuli",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moonstone",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Amber",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Agate",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tourmaline",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alexandrite",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zircon",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spinel",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jasper",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Morganite",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tiger's eye",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kunzite",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tsavorite",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Benitoite",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Painite",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Taaffeite",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0016",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a structure inside or around the eyeball",
+    "answers": [
+      {
+        "canonical": "Pupil",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iris",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Retina",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cornea",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lens",
+        "aliases": [],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eyelid",
+        "aliases": [
+          "eyelids"
+        ],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eyelash",
+        "aliases": [
+          "eyelashes"
+        ],
+        "seedPopularity": 0.0894,
+        "tier": "common"
+      },
+      {
+        "canonical": "Optic nerve",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sclera",
+        "aliases": [
+          "white of the eye"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tear duct",
+        "aliases": [
+          "tear ducts",
+          "lacrimal duct"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Macula",
+        "aliases": [],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rods",
+        "aliases": [
+          "rod cells"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cones",
+        "aliases": [
+          "cone cells"
+        ],
+        "seedPopularity": 0.0358,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fovea",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vitreous humor",
+        "aliases": [
+          "vitreous humour",
+          "vitreous"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aqueous humor",
+        "aliases": [
+          "aqueous humour"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Conjunctiva",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Choroid",
+        "aliases": [],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Blind spot",
+        "aliases": [
+          "optic disc"
+        ],
+        "seedPopularity": 0.0179,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ciliary body",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lacrimal gland",
+        "aliases": [
+          "tear gland"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Suspensory ligament",
+        "aliases": [
+          "zonules"
+        ],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anterior chamber",
+        "aliases": [],
+        "seedPopularity": 0.0089,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Schlemm's canal",
+        "aliases": [
+          "canal of Schlemm"
+        ],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bruch's membrane",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Descemet's membrane",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bowman's layer",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Hyaloid canal",
+        "aliases": [
+          "Cloquet's canal"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0017",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a part of the human brain",
+    "answers": [
+      {
+        "canonical": "Cerebrum",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cerebellum",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frontal lobe",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brainstem",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hippocampus",
+        "aliases": [],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cortex",
+        "aliases": [
+          "cerebral cortex"
+        ],
+        "seedPopularity": 0.0936,
+        "tier": "common"
+      },
+      {
+        "canonical": "Temporal lobe",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Parietal lobe",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Occipital lobe",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amygdala",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hypothalamus",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thalamus",
+        "aliases": [],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pituitary gland",
+        "aliases": [
+          "pituitary"
+        ],
+        "seedPopularity": 0.0374,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Medulla oblongata",
+        "aliases": [
+          "medulla"
+        ],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pons",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Corpus callosum",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Midbrain",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Limbic system",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pineal gland",
+        "aliases": [
+          "pineal"
+        ],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Broca's area",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wernicke's area",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Basal ganglia",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Prefrontal cortex",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Substantia nigra",
+        "aliases": [],
+        "seedPopularity": 0.0094,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Insula",
+        "aliases": [
+          "insular cortex"
+        ],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Fornix",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Caudate nucleus",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Claustrum",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Habenula",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0018",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a famous astronaut or cosmonaut",
+    "answers": [
+      {
+        "canonical": "Neil Armstrong",
+        "aliases": [
+          "Armstrong"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Buzz Aldrin",
+        "aliases": [
+          "Aldrin",
+          "Edwin Aldrin"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Yuri Gagarin",
+        "aliases": [
+          "Gagarin"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sally Ride",
+        "aliases": [],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "John Glenn",
+        "aliases": [
+          "Glenn"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chris Hadfield",
+        "aliases": [
+          "Hadfield"
+        ],
+        "seedPopularity": 0.0878,
+        "tier": "common"
+      },
+      {
+        "canonical": "Michael Collins",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Valentina Tereshkova",
+        "aliases": [
+          "Tereshkova"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alan Shepard",
+        "aliases": [
+          "Shepard"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jim Lovell",
+        "aliases": [
+          "James Lovell",
+          "Lovell"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tim Peake",
+        "aliases": [
+          "Peake"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Christa McAuliffe",
+        "aliases": [
+          "McAuliffe"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scott Kelly",
+        "aliases": [],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mae Jemison",
+        "aliases": [
+          "Jemison"
+        ],
+        "seedPopularity": 0.0351,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Alexei Leonov",
+        "aliases": [
+          "Leonov"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gus Grissom",
+        "aliases": [
+          "Virgil Grissom",
+          "Grissom"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gene Cernan",
+        "aliases": [
+          "Eugene Cernan",
+          "Cernan"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peggy Whitson",
+        "aliases": [
+          "Whitson"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sunita Williams",
+        "aliases": [
+          "Suni Williams"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eileen Collins",
+        "aliases": [],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thomas Pesquet",
+        "aliases": [
+          "Pesquet"
+        ],
+        "seedPopularity": 0.0176,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Samantha Cristoforetti",
+        "aliases": [
+          "Cristoforetti"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yang Liwei",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Frank Borman",
+        "aliases": [
+          "Borman"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ed White",
+        "aliases": [
+          "Edward White"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alan Bean",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mark Kelly",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Harrison Schmitt",
+        "aliases": [
+          "Schmitt"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Charlie Duke",
+        "aliases": [
+          "Charles Duke"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wally Schirra",
+        "aliases": [
+          "Walter Schirra",
+          "Schirra"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Deke Slayton",
+        "aliases": [
+          "Donald Slayton"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Helen Sharman",
+        "aliases": [
+          "Sharman"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0019",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a spacecraft, space probe, rover or space telescope",
+    "answers": [
+      {
+        "canonical": "Hubble Space Telescope",
+        "aliases": [
+          "Hubble"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "James Webb Space Telescope",
+        "aliases": [
+          "James Webb",
+          "JWST",
+          "Webb"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apollo 11",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Voyager 1",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sputnik",
+        "aliases": [
+          "Sputnik 1"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "International Space Station",
+        "aliases": [
+          "ISS"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Voyager 2",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Curiosity",
+        "aliases": [
+          "Curiosity rover"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Perseverance",
+        "aliases": [
+          "Perseverance rover"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Space Shuttle Challenger",
+        "aliases": [
+          "Challenger"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Space Shuttle Columbia",
+        "aliases": [
+          "Columbia"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Apollo 13",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "New Horizons",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cassini",
+        "aliases": [
+          "Cassini-Huygens"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Juno",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kepler Space Telescope",
+        "aliases": [
+          "Kepler"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Space Shuttle Discovery",
+        "aliases": [
+          "Discovery"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Space Shuttle Endeavour",
+        "aliases": [
+          "Endeavour"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mir",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skylab",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spirit",
+        "aliases": [
+          "Spirit rover"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Opportunity",
+        "aliases": [
+          "Opportunity rover"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rosetta",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vostok 1",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pioneer 10",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parker Solar Probe",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Galileo probe",
+        "aliases": [
+          "Galileo"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Philae",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mariner 4",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Venera 7",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Hayabusa2",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0020",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a vitamin or dietary mineral",
+    "answers": [
+      {
+        "canonical": "Vitamin C",
+        "aliases": [
+          "ascorbic acid"
+        ],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vitamin D",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Iron",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Calcium",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vitamin A",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vitamin B12",
+        "aliases": [
+          "cobalamin",
+          "B12"
+        ],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zinc",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vitamin E",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vitamin K",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Magnesium",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Potassium",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vitamin B6",
+        "aliases": [
+          "B6",
+          "pyridoxine"
+        ],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Folic acid",
+        "aliases": [
+          "folate",
+          "vitamin B9"
+        ],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sodium",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Iodine",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Biotin",
+        "aliases": [
+          "vitamin B7"
+        ],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Niacin",
+        "aliases": [
+          "vitamin B3",
+          "nicotinic acid"
+        ],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Selenium",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Riboflavin",
+        "aliases": [
+          "vitamin B2"
+        ],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thiamine",
+        "aliases": [
+          "thiamin",
+          "vitamin B1"
+        ],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phosphorus",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Copper",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manganese",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pantothenic acid",
+        "aliases": [
+          "vitamin B5"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fluoride",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chromium",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chloride",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Molybdenum",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0021",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a type of natural disaster",
+    "answers": [
+      {
+        "canonical": "Earthquake",
+        "aliases": [],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tornado",
+        "aliases": [],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hurricane",
+        "aliases": [],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tsunami",
+        "aliases": [],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Flood",
+        "aliases": [],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Volcanic eruption",
+        "aliases": [
+          "volcano"
+        ],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wildfire",
+        "aliases": [
+          "forest fire",
+          "bushfire"
+        ],
+        "seedPopularity": 0.0871,
+        "tier": "common"
+      },
+      {
+        "canonical": "Drought",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Avalanche",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Landslide",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Typhoon",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cyclone",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blizzard",
+        "aliases": [],
+        "seedPopularity": 0.0348,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Heat wave",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mudslide",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sandstorm",
+        "aliases": [
+          "dust storm"
+        ],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hailstorm",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sinkhole",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ice storm",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thunderstorm",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Storm surge",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lahar",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pyroclastic flow",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Derecho",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cold wave",
+        "aliases": [
+          "cold snap"
+        ],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Limnic eruption",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Jökulhlaup",
+        "aliases": [
+          "glacial outburst flood"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Haboob",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Waterspout",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Meteorite impact",
+        "aliases": [
+          "asteroid impact"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0022",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a phobia (an intense irrational fear)",
+    "answers": [
+      {
+        "canonical": "Arachnophobia",
+        "aliases": [
+          "fear of spiders"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Claustrophobia",
+        "aliases": [
+          "fear of enclosed spaces",
+          "fear of small spaces"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Acrophobia",
+        "aliases": [
+          "fear of heights"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Agoraphobia",
+        "aliases": [],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aquaphobia",
+        "aliases": [
+          "fear of water",
+          "hydrophobia"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ophidiophobia",
+        "aliases": [
+          "fear of snakes"
+        ],
+        "seedPopularity": 0.0919,
+        "tier": "common"
+      },
+      {
+        "canonical": "Coulrophobia",
+        "aliases": [
+          "fear of clowns"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aerophobia",
+        "aliases": [
+          "fear of flying",
+          "aviophobia"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Trypanophobia",
+        "aliases": [
+          "fear of needles"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Glossophobia",
+        "aliases": [
+          "fear of public speaking"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nyctophobia",
+        "aliases": [
+          "fear of the dark",
+          "achluophobia"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Emetophobia",
+        "aliases": [
+          "fear of vomiting"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cynophobia",
+        "aliases": [
+          "fear of dogs"
+        ],
+        "seedPopularity": 0.0368,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thanatophobia",
+        "aliases": [
+          "fear of death"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hemophobia",
+        "aliases": [
+          "fear of blood",
+          "haemophobia"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mysophobia",
+        "aliases": [
+          "germaphobia",
+          "fear of germs"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Triskaidekaphobia",
+        "aliases": [
+          "fear of the number 13"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Astraphobia",
+        "aliases": [
+          "fear of thunder and lightning"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Entomophobia",
+        "aliases": [
+          "fear of insects"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dentophobia",
+        "aliases": [
+          "fear of dentists"
+        ],
+        "seedPopularity": 0.0184,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hippopotomonstrosesquippedaliophobia",
+        "aliases": [
+          "fear of long words"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ailurophobia",
+        "aliases": [
+          "fear of cats"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nomophobia",
+        "aliases": [
+          "fear of being without a phone"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ornithophobia",
+        "aliases": [
+          "fear of birds"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Musophobia",
+        "aliases": [
+          "fear of mice"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arachibutyrophobia",
+        "aliases": [
+          "fear of peanut butter sticking to the roof of your mouth"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pogonophobia",
+        "aliases": [
+          "fear of beards"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Omphalophobia",
+        "aliases": [
+          "fear of belly buttons"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hexakosioihexekontahexaphobia",
+        "aliases": [
+          "fear of the number 666"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Paraskevidekatriaphobia",
+        "aliases": [
+          "fear of Friday the 13th",
+          "friggatriskaidekaphobia"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0023",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a part of the heart or circulatory system",
+    "answers": [
+      {
+        "canonical": "Heart",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Artery",
+        "aliases": [
+          "arteries"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vein",
+        "aliases": [
+          "veins"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Blood",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aorta",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Capillary",
+        "aliases": [
+          "capillaries"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ventricle",
+        "aliases": [
+          "ventricles"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Atrium",
+        "aliases": [
+          "atria"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Valve",
+        "aliases": [
+          "heart valve"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Red blood cell",
+        "aliases": [
+          "red blood cells",
+          "erythrocyte"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "White blood cell",
+        "aliases": [
+          "white blood cells",
+          "leukocyte"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Platelet",
+        "aliases": [
+          "platelets"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Plasma",
+        "aliases": [
+          "blood plasma"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vena cava",
+        "aliases": [
+          "superior vena cava",
+          "inferior vena cava"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pulmonary artery",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pulmonary vein",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carotid artery",
+        "aliases": [
+          "carotid"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jugular vein",
+        "aliases": [
+          "jugular"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coronary artery",
+        "aliases": [
+          "coronary arteries"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mitral valve",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Septum",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tricuspid valve",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aortic valve",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pulmonary valve",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sinoatrial node",
+        "aliases": [
+          "SA node",
+          "pacemaker"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Femoral artery",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hemoglobin",
+        "aliases": [
+          "haemoglobin"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Atrioventricular node",
+        "aliases": [
+          "AV node"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bundle of His",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Purkinje fibers",
+        "aliases": [
+          "Purkinje fibres"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chordae tendineae",
+        "aliases": [
+          "heart strings"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Papillary muscles",
+        "aliases": [
+          "papillary muscle"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0024",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name an invention from the 1800s",
+    "answers": [
+      {
+        "canonical": "Telephone",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Light bulb",
+        "aliases": [
+          "incandescent light bulb"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Car",
+        "aliases": [
+          "automobile",
+          "motor car"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Photography",
+        "aliases": [
+          "camera"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Steam locomotive",
+        "aliases": [
+          "locomotive",
+          "steam train"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Telegraph",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Phonograph",
+        "aliases": [
+          "gramophone"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sewing machine",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dynamite",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bicycle",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Radio",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Typewriter",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Motion picture camera",
+        "aliases": [
+          "cinematograph",
+          "film camera"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stethoscope",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Revolver",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Refrigerator",
+        "aliases": [
+          "fridge"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Diesel engine",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Internal combustion engine",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Braille",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "X-ray imaging",
+        "aliases": [
+          "x-ray"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barbed wire",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Postage stamp",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pasteurization",
+        "aliases": [
+          "pasteurisation"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Friction match",
+        "aliases": [
+          "match",
+          "matches"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vulcanized rubber",
+        "aliases": [
+          "vulcanization",
+          "vulcanised rubber"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Portland cement",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Safety pin",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lawn mower",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Escalator",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dishwasher",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Zipper",
+        "aliases": [
+          "zip"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0025",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a part of the ear, inside or outside",
+    "answers": [
+      {
+        "canonical": "Eardrum",
+        "aliases": [
+          "tympanic membrane"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Earlobe",
+        "aliases": [
+          "lobe"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ear canal",
+        "aliases": [
+          "auditory canal"
+        ],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cochlea",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Inner ear",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Middle ear",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Outer ear",
+        "aliases": [],
+        "seedPopularity": 0.0834,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hammer",
+        "aliases": [
+          "malleus"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anvil",
+        "aliases": [
+          "incus"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stirrup",
+        "aliases": [
+          "stapes"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Semicircular canals",
+        "aliases": [
+          "semicircular canal"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eustachian tube",
+        "aliases": [
+          "auditory tube"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pinna",
+        "aliases": [
+          "auricle"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Auditory nerve",
+        "aliases": [
+          "cochlear nerve",
+          "vestibulocochlear nerve"
+        ],
+        "seedPopularity": 0.0334,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ossicles",
+        "aliases": [
+          "ossicle"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oval window",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Round window",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vestibule",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hair cells",
+        "aliases": [
+          "hair cell"
+        ],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tragus",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Helix",
+        "aliases": [],
+        "seedPopularity": 0.0167,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Organ of Corti",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Utricle",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saccule",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Basilar membrane",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antihelix",
+        "aliases": [
+          "anthelix"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Concha",
+        "aliases": [],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tympanic cavity",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Scala tympani",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Scala vestibuli",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Stria vascularis",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Tensor tympani",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0026",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a famous mathematician",
+    "answers": [
+      {
+        "canonical": "Pythagoras",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Isaac Newton",
+        "aliases": [
+          "Newton"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Euclid",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Archimedes",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alan Turing",
+        "aliases": [
+          "Turing"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Leonhard Euler",
+        "aliases": [
+          "Euler"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carl Friedrich Gauss",
+        "aliases": [
+          "Gauss"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fibonacci",
+        "aliases": [
+          "Leonardo of Pisa"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "René Descartes",
+        "aliases": [
+          "Descartes"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blaise Pascal",
+        "aliases": [
+          "Pascal"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pierre de Fermat",
+        "aliases": [
+          "Fermat"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gottfried Wilhelm Leibniz",
+        "aliases": [
+          "Leibniz"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ada Lovelace",
+        "aliases": [
+          "Lovelace"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Srinivasa Ramanujan",
+        "aliases": [
+          "Ramanujan"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Nash",
+        "aliases": [
+          "Nash"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bernhard Riemann",
+        "aliases": [
+          "Riemann"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "David Hilbert",
+        "aliases": [
+          "Hilbert"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kurt Gödel",
+        "aliases": [
+          "Gödel"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henri Poincaré",
+        "aliases": [
+          "Poincaré"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hypatia",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Andrew Wiles",
+        "aliases": [
+          "Wiles"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Georg Cantor",
+        "aliases": [
+          "Cantor"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Évariste Galois",
+        "aliases": [
+          "Galois"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Emmy Noether",
+        "aliases": [
+          "Noether"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paul Erdős",
+        "aliases": [
+          "Erdős"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Al-Khwarizmi",
+        "aliases": [
+          "Muhammad ibn Musa al-Khwarizmi"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Terence Tao",
+        "aliases": [
+          "Terry Tao"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pierre-Simon Laplace",
+        "aliases": [
+          "Laplace"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grigori Perelman",
+        "aliases": [
+          "Perelman"
+        ],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Brahmagupta",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Augustin-Louis Cauchy",
+        "aliases": [
+          "Cauchy"
+        ],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alexander Grothendieck",
+        "aliases": [
+          "Grothendieck"
+        ],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Niels Henrik Abel",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0027",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a part of the human digestive system",
+    "answers": [
+      {
+        "canonical": "Stomach",
+        "aliases": [],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mouth",
+        "aliases": [],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Esophagus",
+        "aliases": [
+          "oesophagus",
+          "gullet",
+          "food pipe"
+        ],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Small intestine",
+        "aliases": [],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Large intestine",
+        "aliases": [],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Liver",
+        "aliases": [],
+        "seedPopularity": 0.0902,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rectum",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anus",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pancreas",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gallbladder",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Appendix",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Teeth",
+        "aliases": [
+          "tooth"
+        ],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tongue",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Colon",
+        "aliases": [],
+        "seedPopularity": 0.0361,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Duodenum",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Salivary glands",
+        "aliases": [
+          "salivary gland"
+        ],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pharynx",
+        "aliases": [
+          "throat"
+        ],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Epiglottis",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bile duct",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ileum",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jejunum",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cecum",
+        "aliases": [
+          "caecum"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Villi",
+        "aliases": [
+          "villus"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pyloric sphincter",
+        "aliases": [
+          "pylorus"
+        ],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sigmoid colon",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sphincter of Oddi",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ampulla of Vater",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Peyer's patches",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Brunner's glands",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Crypts of Lieberkühn",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0028",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a part of a living cell",
+    "answers": [
+      {
+        "canonical": "Nucleus",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cell membrane",
+        "aliases": [
+          "plasma membrane"
+        ],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mitochondria",
+        "aliases": [
+          "mitochondrion"
+        ],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cytoplasm",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cell wall",
+        "aliases": [],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ribosome",
+        "aliases": [
+          "ribosomes"
+        ],
+        "seedPopularity": 0.0927,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chloroplast",
+        "aliases": [
+          "chloroplasts"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vacuole",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Golgi apparatus",
+        "aliases": [
+          "Golgi body",
+          "Golgi"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Endoplasmic reticulum",
+        "aliases": [
+          "ER"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lysosome",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "DNA",
+        "aliases": [],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chromosome",
+        "aliases": [
+          "chromosomes"
+        ],
+        "seedPopularity": 0.0371,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nucleolus",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Centriole",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cytoskeleton",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vesicle",
+        "aliases": [],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nuclear membrane",
+        "aliases": [
+          "nuclear envelope"
+        ],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flagellum",
+        "aliases": [
+          "flagella"
+        ],
+        "seedPopularity": 0.0185,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peroxisome",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cilia",
+        "aliases": [
+          "cilium"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Centrosome",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chromatin",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Microtubule",
+        "aliases": [
+          "microtubules"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plasmid",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plastid",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pilus",
+        "aliases": [
+          "pili"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Microfilament",
+        "aliases": [
+          "actin filament"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Glyoxysome",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Amyloplast",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0029",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a hormone in the human body",
+    "answers": [
+      {
+        "canonical": "Insulin",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Adrenaline",
+        "aliases": [
+          "epinephrine"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Testosterone",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Estrogen",
+        "aliases": [
+          "oestrogen"
+        ],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cortisol",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Serotonin",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dopamine",
+        "aliases": [],
+        "seedPopularity": 0.0863,
+        "tier": "common"
+      },
+      {
+        "canonical": "Melatonin",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oxytocin",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Growth hormone",
+        "aliases": [
+          "human growth hormone",
+          "HGH"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Progesterone",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thyroxine",
+        "aliases": [
+          "T4"
+        ],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Glucagon",
+        "aliases": [],
+        "seedPopularity": 0.0345,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Leptin",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ghrelin",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vasopressin",
+        "aliases": [
+          "antidiuretic hormone",
+          "ADH"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Noradrenaline",
+        "aliases": [
+          "norepinephrine"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Prolactin",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aldosterone",
+        "aliases": [],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "hCG",
+        "aliases": [
+          "human chorionic gonadotropin"
+        ],
+        "seedPopularity": 0.0173,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Calcitonin",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parathyroid hormone",
+        "aliases": [
+          "PTH"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Erythropoietin",
+        "aliases": [
+          "EPO"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Follicle-stimulating hormone",
+        "aliases": [
+          "FSH"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Luteinizing hormone",
+        "aliases": [
+          "LH",
+          "luteinising hormone"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thyroid-stimulating hormone",
+        "aliases": [
+          "TSH"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Secretin",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gastrin",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cholecystokinin",
+        "aliases": [
+          "CCK"
+        ],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Relaxin",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Inhibin",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0030",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a type of medical doctor or specialist",
+    "answers": [
+      {
+        "canonical": "Surgeon",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dentist",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pediatrician",
+        "aliases": [
+          "paediatrician"
+        ],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cardiologist",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dermatologist",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Psychiatrist",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neurologist",
+        "aliases": [],
+        "seedPopularity": 0.0808,
+        "tier": "common"
+      },
+      {
+        "canonical": "Oncologist",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gynecologist",
+        "aliases": [
+          "gynaecologist"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ophthalmologist",
+        "aliases": [
+          "eye doctor"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Radiologist",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anesthesiologist",
+        "aliases": [
+          "anaesthetist",
+          "anesthetist"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Orthopedic surgeon",
+        "aliases": [
+          "orthopedist",
+          "orthopaedic surgeon"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Obstetrician",
+        "aliases": [],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "General practitioner",
+        "aliases": [
+          "GP",
+          "family doctor"
+        ],
+        "seedPopularity": 0.0323,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Urologist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Endocrinologist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gastroenterologist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Podiatrist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pathologist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "ENT",
+        "aliases": [
+          "otolaryngologist",
+          "ear nose and throat doctor"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rheumatologist",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nephrologist",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pulmonologist",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hematologist",
+        "aliases": [
+          "haematologist"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Immunologist",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Allergist",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Geriatrician",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Neonatologist",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Proctologist",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Intensivist",
+        "aliases": [],
+        "seedPopularity": 0.004,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Otologist",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Hepatologist",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0031",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a subatomic particle",
+    "answers": [
+      {
+        "canonical": "Proton",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neutron",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Electron",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Quark",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Photon",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neutrino",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Positron",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Higgs boson",
+        "aliases": [
+          "Higgs",
+          "God particle"
+        ],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Muon",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gluon",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antiproton",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Up quark",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Down quark",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tau",
+        "aliases": [
+          "tau lepton",
+          "tauon"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "W boson",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Z boson",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pion",
+        "aliases": [
+          "pi meson"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alpha particle",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Top quark",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bottom quark",
+        "aliases": [
+          "beauty quark"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Charm quark",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Strange quark",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kaon",
+        "aliases": [
+          "K meson"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antineutron",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lambda baryon",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Omega baryon",
+        "aliases": [
+          "omega minus"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eta meson",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "J/psi meson",
+        "aliases": [
+          "J/psi"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Xi baryon",
+        "aliases": [
+          "cascade particle"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0032",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a star other than the Sun",
+    "answers": [
+      {
+        "canonical": "Polaris",
+        "aliases": [
+          "North Star",
+          "Pole Star"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sirius",
+        "aliases": [
+          "Dog Star"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Betelgeuse",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alpha Centauri",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Proxima Centauri",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vega",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rigel",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antares",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aldebaran",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arcturus",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Altair",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Deneb",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Canopus",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Capella",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Procyon",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spica",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pollux",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Castor",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Regulus",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bellatrix",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fomalhaut",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mira",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Algol",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alnilam",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Barnard's Star",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Achernar",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eta Carinae",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "UY Scuti",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tau Ceti",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Wolf 359",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Kapteyn's Star",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0033",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a famous comet or asteroid",
+    "answers": [
+      {
+        "canonical": "Halley's Comet",
+        "aliases": [
+          "Halley",
+          "Comet Halley"
+        ],
+        "seedPopularity": 0.1089,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ceres",
+        "aliases": [],
+        "seedPopularity": 0.1089,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hale-Bopp",
+        "aliases": [
+          "Comet Hale-Bopp"
+        ],
+        "seedPopularity": 0.1089,
+        "tier": "common"
+      },
+      {
+        "canonical": "Vesta",
+        "aliases": [],
+        "seedPopularity": 0.1089,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shoemaker-Levy 9",
+        "aliases": [
+          "Comet Shoemaker-Levy 9"
+        ],
+        "seedPopularity": 0.1089,
+        "tier": "common"
+      },
+      {
+        "canonical": "Apophis",
+        "aliases": [],
+        "seedPopularity": 0.0436,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bennu",
+        "aliases": [],
+        "seedPopularity": 0.0436,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ryugu",
+        "aliases": [],
+        "seedPopularity": 0.0436,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pallas",
+        "aliases": [],
+        "seedPopularity": 0.0436,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eros",
+        "aliases": [],
+        "seedPopularity": 0.0436,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oumuamua",
+        "aliases": [],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Itokawa",
+        "aliases": [],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Comet NEOWISE",
+        "aliases": [
+          "NEOWISE"
+        ],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Swift-Tuttle",
+        "aliases": [
+          "Comet Swift-Tuttle"
+        ],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hygiea",
+        "aliases": [],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "67P/Churyumov-Gerasimenko",
+        "aliases": [
+          "Churyumov-Gerasimenko",
+          "67P"
+        ],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dimorphos",
+        "aliases": [],
+        "seedPopularity": 0.0218,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hyakutake",
+        "aliases": [
+          "Comet Hyakutake"
+        ],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Encke",
+        "aliases": [
+          "Comet Encke",
+          "Encke's Comet"
+        ],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tempel 1",
+        "aliases": [],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Psyche",
+        "aliases": [],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ida",
+        "aliases": [],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Didymos",
+        "aliases": [],
+        "seedPopularity": 0.0109,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kohoutek",
+        "aliases": [
+          "Comet Kohoutek"
+        ],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gaspra",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Toutatis",
+        "aliases": [],
+        "seedPopularity": 0.0054,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Biela's Comet",
+        "aliases": [
+          "Biela",
+          "Comet Biela"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mathilde",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0034",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a part of the human face",
+    "answers": [
+      {
+        "canonical": "Eyes",
+        "aliases": [
+          "eye"
+        ],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nose",
+        "aliases": [],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mouth",
+        "aliases": [],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lips",
+        "aliases": [
+          "lip"
+        ],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ears",
+        "aliases": [
+          "ear"
+        ],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chin",
+        "aliases": [],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cheeks",
+        "aliases": [
+          "cheek"
+        ],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Forehead",
+        "aliases": [],
+        "seedPopularity": 0.0788,
+        "tier": "common"
+      },
+      {
+        "canonical": "Eyebrows",
+        "aliases": [
+          "eyebrow"
+        ],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eyelashes",
+        "aliases": [
+          "eyelash",
+          "lashes"
+        ],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Teeth",
+        "aliases": [
+          "tooth"
+        ],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jaw",
+        "aliases": [],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eyelids",
+        "aliases": [
+          "eyelid"
+        ],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nostrils",
+        "aliases": [
+          "nostril"
+        ],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tongue",
+        "aliases": [],
+        "seedPopularity": 0.0315,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Temples",
+        "aliases": [
+          "temple"
+        ],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cheekbones",
+        "aliases": [
+          "cheekbone"
+        ],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gums",
+        "aliases": [
+          "gum"
+        ],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bridge of the nose",
+        "aliases": [
+          "nose bridge"
+        ],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Iris",
+        "aliases": [],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pupil",
+        "aliases": [],
+        "seedPopularity": 0.0158,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Philtrum",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Septum",
+        "aliases": [
+          "nasal septum"
+        ],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cupid's bow",
+        "aliases": [],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Earlobe",
+        "aliases": [
+          "earlobes"
+        ],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jowls",
+        "aliases": [
+          "jowl"
+        ],
+        "seedPopularity": 0.0079,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glabella",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Columella",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tragus",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nasolabial folds",
+        "aliases": [
+          "smile lines",
+          "laugh lines"
+        ],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mentolabial sulcus",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0035",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a body part that humans have two of",
+    "answers": [
+      {
+        "canonical": "Eyes",
+        "aliases": [
+          "eye"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ears",
+        "aliases": [
+          "ear"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hands",
+        "aliases": [
+          "hand"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Feet",
+        "aliases": [
+          "foot"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Arms",
+        "aliases": [
+          "arm"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Legs",
+        "aliases": [
+          "leg"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lungs",
+        "aliases": [
+          "lung"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kidneys",
+        "aliases": [
+          "kidney"
+        ],
+        "seedPopularity": 0.0736,
+        "tier": "common"
+      },
+      {
+        "canonical": "Knees",
+        "aliases": [
+          "knee"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Elbows",
+        "aliases": [
+          "elbow"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shoulders",
+        "aliases": [
+          "shoulder"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Eyebrows",
+        "aliases": [
+          "eyebrow"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nostrils",
+        "aliases": [
+          "nostril"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hips",
+        "aliases": [
+          "hip"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wrists",
+        "aliases": [
+          "wrist"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ankles",
+        "aliases": [
+          "ankle"
+        ],
+        "seedPopularity": 0.0294,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ovaries",
+        "aliases": [
+          "ovary"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Testicles",
+        "aliases": [
+          "testicle",
+          "testes"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cheeks",
+        "aliases": [
+          "cheek"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thumbs",
+        "aliases": [
+          "thumb"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Collarbones",
+        "aliases": [
+          "collarbone",
+          "clavicles"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kneecaps",
+        "aliases": [
+          "kneecap",
+          "patellae"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Thighs",
+        "aliases": [
+          "thigh"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Heels",
+        "aliases": [
+          "heel"
+        ],
+        "seedPopularity": 0.0147,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Adrenal glands",
+        "aliases": [
+          "adrenal gland"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonsils",
+        "aliases": [
+          "tonsil"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fallopian tubes",
+        "aliases": [
+          "fallopian tube"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ureters",
+        "aliases": [
+          "ureter"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shoulder blades",
+        "aliases": [
+          "shoulder blade",
+          "scapulae"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Armpits",
+        "aliases": [
+          "armpit"
+        ],
+        "seedPopularity": 0.0074,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cerebral hemispheres",
+        "aliases": [
+          "brain hemispheres"
+        ],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Temples",
+        "aliases": [
+          "temple"
+        ],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Parotid glands",
+        "aliases": [
+          "parotid gland"
+        ],
+        "seedPopularity": 0.0037,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Eustachian tubes",
+        "aliases": [
+          "eustachian tube"
+        ],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Seminal vesicles",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0036",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a unit of time",
+    "answers": [
+      {
+        "canonical": "Second",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Minute",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hour",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Day",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Week",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Month",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Year",
+        "aliases": [],
+        "seedPopularity": 0.0856,
+        "tier": "common"
+      },
+      {
+        "canonical": "Decade",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Century",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Millennium",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Millisecond",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fortnight",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Microsecond",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nanosecond",
+        "aliases": [],
+        "seedPopularity": 0.0342,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Picosecond",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Femtosecond",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eon",
+        "aliases": [
+          "aeon"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Era",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Epoch",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Leap year",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Attosecond",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jiffy",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sidereal day",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Olympiad",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lustrum",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Planck time",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Shake",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Zeptosecond",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Yoctosecond",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Quinquennium",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0037",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name an acid (chemistry or biology)",
+    "answers": [
+      {
+        "canonical": "Hydrochloric acid",
+        "aliases": [
+          "hydrochloric",
+          "HCl"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sulfuric acid",
+        "aliases": [
+          "sulphuric acid",
+          "sulfuric"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Citric acid",
+        "aliases": [
+          "citric"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Acetic acid",
+        "aliases": [
+          "ethanoic acid"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lactic acid",
+        "aliases": [
+          "lactic"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nitric acid",
+        "aliases": [
+          "nitric"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carbonic acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Phosphoric acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Formic acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ascorbic acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Folic acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hydrofluoric acid",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "DNA",
+        "aliases": [
+          "deoxyribonucleic acid"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malic acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tartaric acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uric acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Boric acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Salicylic acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oxalic acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Benzoic acid",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Acetylsalicylic acid",
+        "aliases": [
+          "aspirin"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butyric acid",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hydrocyanic acid",
+        "aliases": [
+          "prussic acid"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Perchloric acid",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hyaluronic acid",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glycolic acid",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fluoroantimonic acid",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Picric acid",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Oleic acid",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Caproic acid",
+        "aliases": [
+          "hexanoic acid"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Valeric acid",
+        "aliases": [
+          "pentanoic acid"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0038",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Name a famous female scientist",
+    "answers": [
+      {
+        "canonical": "Marie Curie",
+        "aliases": [
+          "Curie"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rosalind Franklin",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ada Lovelace",
+        "aliases": [
+          "Lovelace"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jane Goodall",
+        "aliases": [
+          "Goodall"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Katherine Johnson",
+        "aliases": [],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rachel Carson",
+        "aliases": [
+          "Carson"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lise Meitner",
+        "aliases": [
+          "Meitner"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dorothy Hodgkin",
+        "aliases": [
+          "Dorothy Crowfoot Hodgkin"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grace Hopper",
+        "aliases": [
+          "Grace Murray Hopper"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mae Jemison",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jennifer Doudna",
+        "aliases": [
+          "Doudna"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vera Rubin",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dian Fossey",
+        "aliases": [
+          "Fossey"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barbara McClintock",
+        "aliases": [
+          "McClintock"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chien-Shiung Wu",
+        "aliases": [
+          "Madame Wu"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Emmy Noether",
+        "aliases": [
+          "Noether"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hypatia",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Irène Joliot-Curie",
+        "aliases": [
+          "Joliot-Curie"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mary Anning",
+        "aliases": [
+          "Anning"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jocelyn Bell Burnell",
+        "aliases": [
+          "Jocelyn Bell"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henrietta Swan Leavitt",
+        "aliases": [
+          "Henrietta Leavitt",
+          "Leavitt"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caroline Herschel",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Emmanuelle Charpentier",
+        "aliases": [
+          "Charpentier"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tu Youyou",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gertrude Elion",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rita Levi-Montalcini",
+        "aliases": [
+          "Levi-Montalcini"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cecilia Payne-Gaposchkin",
+        "aliases": [
+          "Cecilia Payne"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Maria Goeppert Mayer",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Annie Jump Cannon",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Inge Lehmann",
+        "aliases": [
+          "Lehmann"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Mary Somerville",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0039",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a famous astronomer or astrophysicist",
+    "answers": [
+      {
+        "canonical": "Galileo Galilei",
+        "aliases": [
+          "Galileo"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nicolaus Copernicus",
+        "aliases": [
+          "Copernicus"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Johannes Kepler",
+        "aliases": [
+          "Kepler"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Edwin Hubble",
+        "aliases": [
+          "Hubble"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carl Sagan",
+        "aliases": [
+          "Sagan"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stephen Hawking",
+        "aliases": [
+          "Hawking"
+        ],
+        "seedPopularity": 0.091,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tycho Brahe",
+        "aliases": [
+          "Tycho",
+          "Brahe"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Edmond Halley",
+        "aliases": [
+          "Halley",
+          "Edmund Halley"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "William Herschel",
+        "aliases": [],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Neil deGrasse Tyson",
+        "aliases": [
+          "deGrasse Tyson"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ptolemy",
+        "aliases": [
+          "Claudius Ptolemy"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Patrick Moore",
+        "aliases": [
+          "Sir Patrick Moore"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Isaac Newton",
+        "aliases": [
+          "Newton"
+        ],
+        "seedPopularity": 0.0364,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vera Rubin",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Clyde Tombaugh",
+        "aliases": [
+          "Tombaugh"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Christiaan Huygens",
+        "aliases": [
+          "Huygens"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Giovanni Cassini",
+        "aliases": [
+          "Cassini",
+          "Giovanni Domenico Cassini"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charles Messier",
+        "aliases": [
+          "Messier"
+        ],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jocelyn Bell Burnell",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caroline Herschel",
+        "aliases": [],
+        "seedPopularity": 0.0182,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hipparchus",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aristarchus of Samos",
+        "aliases": [
+          "Aristarchus"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arthur Eddington",
+        "aliases": [
+          "Eddington"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henrietta Leavitt",
+        "aliases": [],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Urbain Le Verrier",
+        "aliases": [
+          "Le Verrier"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fred Hoyle",
+        "aliases": [
+          "Hoyle"
+        ],
+        "seedPopularity": 0.0091,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ulugh Beg",
+        "aliases": [],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Percival Lowell",
+        "aliases": [
+          "Lowell"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Harlow Shapley",
+        "aliases": [
+          "Shapley"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Annie Jump Cannon",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Johann Galle",
+        "aliases": [
+          "Galle"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0040",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a type or feature of cloud in the sky",
+    "answers": [
+      {
+        "canonical": "Cumulus",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cirrus",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stratus",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cumulonimbus",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nimbus",
+        "aliases": [],
+        "seedPopularity": 0.1043,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nimbostratus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stratocumulus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Altocumulus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Altostratus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cirrostratus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cirrocumulus",
+        "aliases": [],
+        "seedPopularity": 0.0417,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mammatus",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lenticular cloud",
+        "aliases": [
+          "lenticular",
+          "lenticularis"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Contrail",
+        "aliases": [
+          "vapour trail",
+          "vapor trail"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fog",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Noctilucent cloud",
+        "aliases": [
+          "noctilucent"
+        ],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shelf cloud",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Funnel cloud",
+        "aliases": [],
+        "seedPopularity": 0.0209,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nacreous cloud",
+        "aliases": [
+          "polar stratospheric cloud",
+          "mother of pearl cloud"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pileus",
+        "aliases": [
+          "cap cloud"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wall cloud",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kelvin-Helmholtz cloud",
+        "aliases": [
+          "fluctus",
+          "Kelvin-Helmholtz"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Castellanus",
+        "aliases": [],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Roll cloud",
+        "aliases": [
+          "volutus"
+        ],
+        "seedPopularity": 0.0104,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Asperitas",
+        "aliases": [],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pyrocumulus",
+        "aliases": [
+          "flammagenitus"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Morning Glory cloud",
+        "aliases": [
+          "Morning Glory"
+        ],
+        "seedPopularity": 0.0052,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cavum",
+        "aliases": [
+          "hole punch cloud",
+          "fallstreak hole"
+        ],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      },
+      {
+        "canonical": "Velum",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ]
+  }
+]

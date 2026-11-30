@@ -1,0 +1,1445 @@
+## music-0001 | easy | Name a Beatles song
+Hey Jude | C
+Yesterday | C
+Let It Be | C
+Help! | C
+Yellow Submarine | C
+Here Comes the Sun | C
+All You Need Is Love | C
+Come Together | C
+I Want to Hold Your Hand | U
+She Loves You | U
+Strawberry Fields Forever | U
+Penny Lane | U
+Love Me Do | U
+Can't Buy Me Love | U
+A Hard Day's Night | U
+Eleanor Rigby | U
+Lucy in the Sky with Diamonds | U
+Blackbird | U
+Something | R
+Ticket to Ride | R
+Get Back | R
+Twist and Shout | R
+Revolution | R
+While My Guitar Gently Weeps | R
+Day Tripper | R
+In My Life | R
+Paperback Writer | E
+Norwegian Wood (This Bird Has Flown) | Norwegian Wood | E
+Ob-La-Di, Ob-La-Da | E
+Helter Skelter | E
+Drive My Car | E
+Michelle | E
+I Am the Walrus | L
+Octopus's Garden | L
+Nowhere Man | L
+Rocky Raccoon | M
+Happiness Is a Warm Gun | M
+
+## music-0002 | easy | Name a musical instrument
+Piano | C
+Guitar | C
+Drums | Drum | C
+Violin | Fiddle | C
+Trumpet | C
+Flute | C
+Saxophone | Sax | C
+Cello | C
+Clarinet | U
+Harp | U
+Bass guitar | Bass | U
+Ukulele | U
+Trombone | U
+Harmonica | U
+Keyboard | U
+Tuba | U
+Accordion | U
+Xylophone | U
+Oboe | R
+Banjo | R
+Viola | R
+Organ | R
+Tambourine | R
+Double bass | Upright bass; Contrabass | R
+Bagpipes | R
+French horn | R
+Bassoon | E
+Mandolin | E
+Sitar | E
+Didgeridoo | E
+Glockenspiel | E
+Triangle | E
+Theremin | L
+Harpsichord | L
+Lute | L
+Hurdy-gurdy | M
+Erhu | M
+
+## music-0003 | easy | Name a rapper
+Eminem | Slim Shady | C
+Drake | C
+Jay-Z | C
+Kanye West | Kanye; Ye | C
+Snoop Dogg | Snoop | C
+Tupac Shakur | Tupac; 2Pac | C
+Kendrick Lamar | Kendrick | C
+Nicki Minaj | C
+50 Cent | U
+The Notorious B.I.G. | Biggie; Biggie Smalls | U
+Lil Wayne | U
+Dr. Dre | U
+Ice Cube | U
+Cardi B | U
+Travis Scott | U
+Post Malone | U
+J. Cole | U
+Pitbull | U
+Nas | R
+Missy Elliott | R
+LL Cool J | R
+Busta Rhymes | R
+Megan Thee Stallion | R
+Lil Nas X | R
+Ludacris | R
+Ice-T | R
+Tyler, the Creator | E
+Wiz Khalifa | E
+Lauryn Hill | E
+Mac Miller | E
+Chance the Rapper | E
+Stormzy | E
+Rakim | L
+MF DOOM | L
+Big Daddy Kane | L
+Kool Moe Dee | M
+Slick Rick | M
+
+## music-0004 | easy | Name a pop boy band
+One Direction | 1D | C
+Backstreet Boys | C
+NSYNC | C
+Take That | C
+Westlife | C
+BTS | C
+New Kids on the Block | NKOTB | C
+Jonas Brothers | C
+Boyz II Men | U
+Boyzone | U
+The Wanted | U
+The Jackson 5 | Jackson Five | U
+98 Degrees | U
+New Edition | U
+Menudo | U
+Big Time Rush | U
+Blue | U
+5 Seconds of Summer | 5SOS | R
+McFly | R
+Busted | R
+5ive | Five | R
+O-Town | R
+East 17 | R
+The Osmonds | R
+Bay City Rollers | R
+JLS | E
+EXO | E
+Seventeen | E
+Stray Kids | E
+Why Don't We | E
+A1 | E
+LFO | L
+911 | L
+Dream Street | L
+Natural | M
+PrettyMuch | M
+
+## music-0005 | easy | Name a music genre
+Rock | C
+Pop | C
+Jazz | C
+Hip hop | Rap | C
+Country | C
+Classical | C
+Blues | C
+Reggae | C
+Metal | Heavy metal | C
+Electronic | EDM; Electronic dance music | C
+R&B | Rhythm and blues | U
+Soul | U
+Punk | Punk rock | U
+Funk | U
+Disco | U
+Folk | U
+Techno | U
+Gospel | U
+Grunge | U
+House | R
+Indie | Indie rock | R
+K-pop | R
+Reggaeton | R
+Salsa | R
+Opera | R
+Ska | R
+Dubstep | R
+Drum and bass | DnB | E
+Trance | E
+Bluegrass | E
+Bossa nova | E
+Flamenco | E
+Grime | E
+Shoegaze | L
+Zydeco | L
+Afrobeat | L
+Skiffle | M
+Vaporwave | M
+
+## music-0006 | easy | Name a Michael Jackson song
+notes: Solo songs, including duets
+Thriller | C
+Billie Jean | C
+Beat It | C
+Smooth Criminal | C
+Bad | C
+Man in the Mirror | C
+Black or White | C
+Don't Stop 'Til You Get Enough | U
+Rock with You | U
+Heal the World | U
+Earth Song | U
+The Way You Make Me Feel | U
+Remember the Time | U
+You Are Not Alone | U
+Wanna Be Startin' Somethin' | U
+They Don't Care About Us | R
+Dirty Diana | R
+Human Nature | R
+P.Y.T. | Pretty Young Thing | R
+Off the Wall | R
+Scream | R
+Ben | R
+Say Say Say | R
+Liberian Girl | E
+Jam | E
+Leave Me Alone | E
+Blood on the Dance Floor | E
+Will You Be There | E
+In the Closet | E
+Stranger in Moscow | L
+Speed Demon | L
+Another Part of Me | L
+Childhood | M
+Morphine | M
+
+## music-0007 | easy | Name a Queen song
+Bohemian Rhapsody | C
+We Will Rock You | C
+We Are the Champions | C
+Don't Stop Me Now | C
+Another One Bites the Dust | C
+Under Pressure | C
+Radio Ga Ga | C
+Somebody to Love | U
+I Want to Break Free | U
+Killer Queen | U
+Crazy Little Thing Called Love | U
+The Show Must Go On | U
+Who Wants to Live Forever | U
+A Kind of Magic | U
+Bicycle Race | U
+Fat Bottomed Girls | R
+I Want It All | R
+Flash | Flash's Theme | R
+Innuendo | R
+Hammer to Fall | R
+These Are the Days of Our Lives | R
+Love of My Life | R
+You're My Best Friend | R
+Seven Seas of Rhye | E
+Too Much Love Will Kill You | E
+Friends Will Be Friends | E
+Tie Your Mother Down | E
+Breakthru | E
+Now I'm Here | E
+The Invisible Man | L
+One Vision | L
+Spread Your Wings | L
+'39 | M
+The Prophet's Song | M
+
+## music-0008 | easy | Name a famous DJ
+Calvin Harris | C
+David Guetta | Guetta | C
+Avicii | C
+Tiësto | C
+Marshmello | C
+Skrillex | C
+DJ Khaled | C
+Martin Garrix | U
+Deadmau5 | Deadmouse | U
+Diplo | U
+Steve Aoki | U
+Armin van Buuren | U
+Kygo | U
+Zedd | U
+Fatboy Slim | U
+Hardwell | R
+Afrojack | R
+Alan Walker | R
+Fisher | R
+Paul Oakenfold | R
+Carl Cox | R
+DJ Snake | R
+Kaskade | R
+Pete Tong | E
+Frankie Knuckles | E
+Grandmaster Flash | E
+DJ Jazzy Jeff | Jazzy Jeff | E
+Annie Mac | E
+Peggy Gou | E
+Larry Levan | L
+Sasha | L
+DJ Kool Herc | Kool Herc | L
+Jeff Mills | M
+Richie Hawtin | M
+
+## music-0009 | medium | Name a country that has competed in the Eurovision Song Contest
+notes: Any country that has competed at least once, including historic ones
+United Kingdom | UK; Britain; Great Britain; England | C
+Sweden | C
+Ireland | C
+France | C
+Germany | C
+Italy | C
+Spain | C
+Norway | C
+Ukraine | U
+Finland | U
+Netherlands | Holland | U
+Israel | U
+Australia | U
+Denmark | U
+Portugal | U
+Greece | U
+Switzerland | U
+Belgium | U
+Russia | R
+Iceland | R
+Austria | R
+Poland | R
+Cyprus | R
+Malta | R
+Turkey | Türkiye | R
+Croatia | R
+Serbia | E
+Azerbaijan | E
+Armenia | E
+Estonia | E
+Moldova | E
+Luxembourg | E
+Monaco | L
+San Marino | L
+Andorra | L
+Morocco | M
+Yugoslavia | M
+
+## music-0010 | easy | Name a classical composer
+Wolfgang Amadeus Mozart | Mozart | C
+Ludwig van Beethoven | Beethoven | C
+Johann Sebastian Bach | Bach | C
+Frédéric Chopin | Chopin | C
+Antonio Vivaldi | Vivaldi | C
+Pyotr Ilyich Tchaikovsky | Tchaikovsky | C
+George Frideric Handel | Handel | U
+Joseph Haydn | Haydn | U
+Franz Schubert | Schubert | U
+Johannes Brahms | Brahms | U
+Richard Wagner | Wagner | U
+Claude Debussy | Debussy | U
+Giuseppe Verdi | Verdi | U
+Giacomo Puccini | Puccini | U
+Franz Liszt | Liszt | R
+Sergei Rachmaninoff | Rachmaninoff; Rachmaninov | R
+Felix Mendelssohn | Mendelssohn | R
+Johann Strauss II | Johann Strauss; Strauss | R
+Igor Stravinsky | Stravinsky | R
+Edward Elgar | Elgar | R
+Antonín Dvořák | Dvořák | R
+Gustav Mahler | Mahler | R
+Edvard Grieg | Grieg | E
+Gustav Holst | Holst | E
+Gioachino Rossini | Rossini | E
+Robert Schumann | Schumann | E
+Maurice Ravel | Ravel | E
+Sergei Prokofiev | Prokofiev | E
+Claudio Monteverdi | Monteverdi | L
+Jean Sibelius | Sibelius | L
+Erik Satie | Satie | L
+Hildegard of Bingen | Hildegard | M
+Giovanni Pierluigi da Palestrina | Palestrina | M
+
+## music-0011 | easy | Name a K-pop group
+BTS | Bangtan Boys | C
+Blackpink | C
+Twice | C
+EXO | C
+Stray Kids | C
+NewJeans | C
+Big Bang | C
+Seventeen | U
+Red Velvet | U
+aespa | U
+ITZY | U
+TXT | Tomorrow X Together | U
+Girls' Generation | SNSD | U
+NCT | U
+IVE | U
+Le Sserafim | U
+Super Junior | R
+2NE1 | R
+Mamamoo | R
+GOT7 | R
+Monsta X | R
+ATEEZ | R
+(G)I-DLE | i-dle | R
+SHINee | R
+Wonder Girls | E
+ENHYPEN | E
+TVXQ | DBSK; Dong Bang Shin Ki | E
+f(x) | E
+Oh My Girl | E
+Apink | E
+H.O.T. | L
+Sechs Kies | L
+S.E.S. | L
+Seo Taiji and Boys | M
+Fin.K.L | M
+
+## music-0012 | easy | Name an Elvis Presley song
+Hound Dog | C
+Jailhouse Rock | C
+Can't Help Falling in Love | C
+Suspicious Minds | C
+Love Me Tender | C
+Blue Suede Shoes | C
+All Shook Up | C
+Heartbreak Hotel | C
+Return to Sender | U
+Burning Love | U
+A Little Less Conversation | U
+In the Ghetto | U
+Viva Las Vegas | U
+Don't Be Cruel | U
+It's Now or Never | U
+Always on My Mind | U
+Are You Lonesome Tonight? | R
+(Let Me Be Your) Teddy Bear | Teddy Bear | R
+(You're the) Devil in Disguise | Devil in Disguise | R
+Blue Christmas | R
+That's All Right | R
+Guitar Man | R
+Good Luck Charm | R
+Wooden Heart | R
+Kentucky Rain | E
+An American Trilogy | E
+Way Down | E
+Moody Blue | E
+Hard Headed Woman | E
+Crying in the Chapel | E
+Mystery Train | L
+Too Much | L
+Wear My Ring Around Your Neck | L
+Rubberneckin' | M
+Bossa Nova Baby | M
+
+## music-0013 | easy | Name a female solo pop singer
+Taylor Swift | Swift | C
+Beyoncé | C
+Madonna | C
+Lady Gaga | Gaga | C
+Rihanna | C
+Britney Spears | Britney | C
+Ariana Grande | C
+Katy Perry | C
+Adele | C
+Billie Eilish | Eilish | C
+Dua Lipa | U
+Christina Aguilera | Aguilera | U
+Shakira | U
+Kylie Minogue | Kylie | U
+Mariah Carey | Mariah | U
+Whitney Houston | Whitney | U
+Miley Cyrus | Miley | U
+Selena Gomez | U
+Olivia Rodrigo | U
+Sabrina Carpenter | U
+Pink | P!nk | R
+Jennifer Lopez | J.Lo | R
+Celine Dion | R
+Kelly Clarkson | R
+Sia | R
+Doja Cat | R
+Avril Lavigne | R
+Cher | R
+Janet Jackson | E
+Ellie Goulding | E
+Charli XCX | E
+Lorde | E
+Demi Lovato | E
+Camila Cabello | E
+Paula Abdul | L
+Robyn | L
+Tove Lo | L
+Kim Wilde | M
+Natalie Imbruglia | M
+
+## music-0014 | easy | Name a rock band
+The Beatles | C
+Queen | C
+The Rolling Stones | Stones | C
+Led Zeppelin | C
+AC/DC | C
+Nirvana | C
+Pink Floyd | C
+Guns N' Roses | Guns and Roses; GNR | C
+Metallica | C
+Foo Fighters | C
+U2 | U
+Coldplay | U
+Red Hot Chili Peppers | RHCP; Chili Peppers | U
+The Who | U
+Aerosmith | U
+Bon Jovi | U
+Oasis | U
+Linkin Park | U
+The Doors | U
+Kiss | U
+Arctic Monkeys | R
+Green Day | R
+Black Sabbath | R
+Radiohead | R
+Van Halen | R
+Def Leppard | R
+Fleetwood Mac | R
+The Killers | R
+Rush | E
+Deep Purple | E
+The Clash | E
+Pearl Jam | E
+Muse | E
+The Strokes | E
+Jethro Tull | L
+Thin Lizzy | L
+Steppenwolf | L
+Wishbone Ash | M
+Blue Öyster Cult | M
+
+## music-0015 | easy | Name an ABBA song
+Dancing Queen | C
+Mamma Mia | C
+Waterloo | C
+Super Trouper | C
+Gimme! Gimme! Gimme! (A Man After Midnight) | Gimme Gimme Gimme | C
+Money, Money, Money | C
+Take a Chance on Me | C
+The Winner Takes It All | C
+Fernando | U
+Chiquitita | U
+SOS | U
+Voulez-Vous | U
+Knowing Me, Knowing You | U
+Thank You for the Music | U
+Does Your Mother Know | U
+I Have a Dream | U
+Lay All Your Love on Me | R
+The Name of the Game | R
+Ring Ring | R
+Honey, Honey | R
+One of Us | R
+Summer Night City | R
+Angeleyes | E
+Eagle | E
+Head over Heels | E
+Under Attack | E
+Hasta Mañana | L
+Slipping Through My Fingers | L
+I Do, I Do, I Do, I Do, I Do | L
+Tiger | M
+Hole in Your Soul | M
+
+## music-0016 | easy | Name a song from a Disney film
+notes: Songs from Disney and Pixar films
+Let It Go | C
+Hakuna Matata | C
+Circle of Life | C
+A Whole New World | C
+Under the Sea | C
+Be Our Guest | C
+Can You Feel the Love Tonight | C
+You've Got a Friend in Me | C
+How Far I'll Go | U
+We Don't Talk About Bruno | U
+Part of Your World | U
+Friend Like Me | U
+The Bare Necessities | U
+Colors of the Wind | U
+Beauty and the Beast | Tale as Old as Time | U
+Supercalifragilisticexpialidocious | U
+I Just Can't Wait to Be King | U
+Kiss the Girl | U
+When You Wish Upon a Star | R
+Do You Want to Build a Snowman? | R
+Reflection | R
+I'll Make a Man Out of You | R
+Go the Distance | R
+Prince Ali | R
+You're Welcome | R
+Bibbidi-Bobbidi-Boo | R
+I See the Light | E
+Poor Unfortunate Souls | E
+Gaston | E
+Be Prepared | E
+Zero to Hero | E
+Heigh-Ho | E
+Almost There | L
+Someday My Prince Will Come | L
+Whistle While You Work | L
+The Siamese Cat Song | M
+Les Poissons | M
+
+## music-0017 | easy | Name a Christmas song or carol
+Jingle Bells | C
+Silent Night | C
+All I Want for Christmas Is You | C
+Last Christmas | C
+White Christmas | C
+Rudolph the Red-Nosed Reindeer | C
+Deck the Halls | C
+We Wish You a Merry Christmas | C
+Feliz Navidad | U
+Jingle Bell Rock | U
+Frosty the Snowman | U
+Santa Claus Is Comin' to Town | U
+Let It Snow! Let It Snow! Let It Snow! | Let It Snow | U
+O Holy Night | U
+Joy to the World | U
+Rockin' Around the Christmas Tree | U
+Do They Know It's Christmas? | U
+Silver Bells | U
+Hark! The Herald Angels Sing | R
+O Come, All Ye Faithful | R
+Away in a Manger | R
+The Little Drummer Boy | R
+Fairytale of New York | R
+Merry Christmas Everyone | R
+Winter Wonderland | R
+Have Yourself a Merry Little Christmas | R
+Good King Wenceslas | E
+The Twelve Days of Christmas | 12 Days of Christmas | E
+Mistletoe and Wine | E
+Wonderful Christmastime | E
+Driving Home for Christmas | E
+Happy Xmas (War Is Over) | Happy Xmas | E
+In the Bleak Midwinter | L
+Stop the Cavalry | L
+Ding Dong Merrily on High | L
+Coventry Carol | M
+Gaudete | M
+
+## music-0018 | easy | Name a Taylor Swift song
+notes: As of 2025
+Shake It Off | C
+Love Story | C
+Blank Space | C
+You Belong with Me | C
+Anti-Hero | C
+Cruel Summer | C
+We Are Never Ever Getting Back Together | C
+Bad Blood | C
+Style | U
+Look What You Made Me Do | U
+All Too Well | U
+Lover | U
+Wildest Dreams | U
+22 | U
+I Knew You Were Trouble | U
+Fortnight | U
+Mine | R
+Enchanted | R
+Our Song | R
+Teardrops on My Guitar | R
+Cardigan | R
+Willow | R
+Karma | R
+Delicate | R
+Fifteen | E
+Champagne Problems | E
+Exile | E
+Mean | E
+Getaway Car | E
+Back to December | E
+The Last Great American Dynasty | L
+Tim McGraw | L
+Picture to Burn | L
+Seven | M
+Clara Bow | M
+
+## music-0019 | easy | Name an Elton John song
+Rocket Man | C
+Tiny Dancer | C
+Your Song | C
+Candle in the Wind | C
+I'm Still Standing | C
+Can You Feel the Love Tonight | C
+Crocodile Rock | C
+Don't Go Breaking My Heart | C
+Bennie and the Jets | U
+Goodbye Yellow Brick Road | U
+Sacrifice | U
+Circle of Life | U
+Daniel | U
+Saturday Night's Alright for Fighting | U
+I Guess That's Why They Call It the Blues | U
+Cold Heart | U
+Don't Let the Sun Go Down on Me | R
+Sorry Seems to Be the Hardest Word | R
+Nikita | R
+Levon | R
+Philadelphia Freedom | R
+Island Girl | R
+Are You Ready for Love | R
+Blue Eyes | R
+Honky Cat | E
+Pinball Wizard | E
+Something About the Way You Look Tonight | E
+Funeral for a Friend | E
+The Bitch Is Back | E
+Step into Christmas | E
+Border Song | L
+Mona Lisas and Mad Hatters | L
+Skyline Pigeon | L
+Lady Samantha | M
+Grey Seal | M
+
+## music-0020 | medium | Name a famous guitarist
+Jimi Hendrix | Hendrix | C
+Eric Clapton | Clapton | C
+Slash | C
+Jimmy Page | C
+Eddie Van Halen | C
+Brian May | C
+Keith Richards | C
+Carlos Santana | Santana | U
+Angus Young | U
+David Gilmour | Gilmour | U
+Jeff Beck | U
+B.B. King | U
+Kurt Cobain | Cobain | U
+Stevie Ray Vaughan | U
+Chuck Berry | U
+The Edge | R
+Tony Iommi | Iommi | R
+Mark Knopfler | Knopfler | R
+Joe Satriani | Satriani | R
+Steve Vai | R
+Prince | R
+John Mayer | R
+Pete Townshend | Townshend | R
+Kirk Hammett | Hammett | E
+Randy Rhoads | E
+Duane Allman | E
+Les Paul | E
+Django Reinhardt | Django | E
+Yngwie Malmsteen | Malmsteen | E
+Andrés Segovia | Segovia | L
+Robert Johnson | L
+Johnny Marr | L
+Wes Montgomery | M
+Paco de Lucía | M
+
+## music-0021 | medium | Name a Bob Marley song
+notes: Bob Marley or Bob Marley and the Wailers
+One Love | One Love/People Get Ready | C
+No Woman, No Cry | C
+Three Little Birds | Every Little Thing Gonna Be Alright | C
+Buffalo Soldier | C
+Redemption Song | C
+Is This Love | C
+Jamming | C
+Get Up, Stand Up | C
+Could You Be Loved | U
+I Shot the Sheriff | U
+Stir It Up | U
+Exodus | U
+Waiting in Vain | U
+Natural Mystic | U
+Sun Is Shining | R
+Lively Up Yourself | R
+Iron Lion Zion | R
+Satisfy My Soul | R
+Punky Reggae Party | R
+Concrete Jungle | E
+Trenchtown Rock | E
+Easy Skanking | E
+Africa Unite | E
+Small Axe | L
+Duppy Conqueror | L
+Soul Rebel | L
+Rat Race | M
+Kaya | M
+
+## music-0022 | easy | Name a Madonna song
+Like a Virgin | C
+Like a Prayer | C
+Material Girl | C
+Vogue | C
+Holiday | C
+Papa Don't Preach | C
+La Isla Bonita | C
+Hung Up | U
+Into the Groove | U
+Frozen | U
+Music | U
+Express Yourself | U
+Ray of Light | U
+Lucky Star | U
+4 Minutes | U
+Borderline | R
+Crazy for You | R
+Live to Tell | R
+Cherish | R
+Justify My Love | R
+Don't Cry for Me Argentina | R
+Take a Bow | R
+Open Your Heart | R
+True Blue | E
+Who's That Girl | E
+Beautiful Stranger | E
+American Pie | E
+Die Another Day | E
+Erotica | E
+Rescue Me | L
+Secret | L
+Bedtime Story | L
+Burning Up | M
+Everybody | M
+
+## music-0023 | medium | Name a Rolling Stones song
+(I Can't Get No) Satisfaction | Satisfaction | C
+Paint It Black | C
+Sympathy for the Devil | C
+Start Me Up | C
+Gimme Shelter | C
+Angie | C
+Brown Sugar | C
+Jumpin' Jack Flash | C
+You Can't Always Get What You Want | U
+Wild Horses | U
+Honky Tonk Women | U
+Miss You | U
+Ruby Tuesday | U
+Under My Thumb | U
+Beast of Burden | R
+Get Off of My Cloud | R
+It's Only Rock 'n Roll (But I Like It) | It's Only Rock 'n Roll | R
+Tumbling Dice | R
+Let's Spend the Night Together | R
+19th Nervous Breakdown | R
+Mother's Little Helper | E
+Emotional Rescue | E
+Street Fighting Man | E
+Lady Jane | E
+Dead Flowers | E
+Waiting on a Friend | L
+Happy | L
+Shattered | L
+Moonlight Mile | M
+Sister Morphine | M
+
+## music-0024 | easy | Name a girl group
+Spice Girls | C
+Destiny's Child | C
+Little Mix | C
+Girls Aloud | C
+The Supremes | C
+TLC | C
+Fifth Harmony | C
+The Pussycat Dolls | C
+Sugababes | U
+All Saints | U
+The Bangles | U
+Bananarama | U
+The Ronettes | U
+En Vogue | U
+Salt-N-Pepa | U
+Blackpink | U
+Atomic Kitten | U
+The Go-Go's | U
+Twice | R
+The Shirelles | R
+The Pointer Sisters | R
+Wilson Phillips | R
+Sister Sledge | R
+The Saturdays | R
+B*Witched | R
+Eternal | R
+SWV | E
+Xscape | E
+3LW | E
+The Shangri-Las | E
+Martha and the Vandellas | E
+The Andrews Sisters | E
+Shakespears Sister | L
+Mis-Teeq | L
+The Chiffons | L
+Honeyz | M
+Cleopatra | M
+
+## music-0025 | hard | Name an opera
+The Magic Flute | Die Zauberflöte | C
+Carmen | C
+La Traviata | C
+The Marriage of Figaro | Le nozze di Figaro | C
+Madama Butterfly | C
+La Bohème | C
+The Barber of Seville | Il barbiere di Siviglia | C
+Aida | U
+Tosca | U
+Don Giovanni | U
+Rigoletto | U
+Turandot | U
+Otello | U
+Pagliacci | R
+Cavalleria rusticana | R
+Fidelio | R
+Nabucco | R
+Lohengrin | R
+Tristan und Isolde | Tristan and Isolde | R
+Così fan tutte | R
+Das Rheingold | R
+Eugene Onegin | E
+Porgy and Bess | E
+Die Fledermaus | E
+Dido and Aeneas | E
+Peter Grimes | E
+Parsifal | E
+L'Orfeo | Orfeo | L
+Wozzeck | L
+Salome | L
+Akhnaten | M
+Einstein on the Beach | M
+
+## music-0026 | easy | Name a Beyoncé song
+notes: Solo career songs
+Single Ladies (Put a Ring on It) | Single Ladies | C
+Crazy in Love | C
+Halo | C
+Irreplaceable | C
+Formation | C
+Drunk in Love | C
+Run the World (Girls) | Run the World | C
+If I Were a Boy | C
+Love on Top | U
+Texas Hold 'Em | U
+Break My Soul | U
+Partition | U
+Sweet Dreams | U
+Déjà Vu | U
+Beautiful Liar | U
+Baby Boy | U
+Naughty Girl | R
+Hold Up | R
+Sorry | R
+Listen | R
+Diva | R
+Best Thing I Never Had | R
+XO | R
+7/11 | R
+Freedom | E
+Cuff It | E
+Countdown | E
+Ego | E
+Video Phone | E
+Me, Myself and I | E
+Flawless | L
+Pretty Hurts | L
+Daddy Lessons | L
+Green Light | M
+Upgrade U | M
+
+## music-0027 | hard | Name an artist who recorded for Motown
+Stevie Wonder | C
+Marvin Gaye | C
+The Supremes | C
+Diana Ross | C
+The Jackson 5 | Jackson Five | C
+Smokey Robinson | C
+The Temptations | C
+Lionel Richie | U
+The Four Tops | U
+The Commodores | U
+Martha and the Vandellas | U
+The Miracles | Smokey Robinson and the Miracles | U
+Gladys Knight & the Pips | Gladys Knight | U
+Rick James | R
+Mary Wells | R
+Tammi Terrell | R
+The Marvelettes | R
+Boyz II Men | R
+Michael Jackson | R
+Jr. Walker & the All Stars | Junior Walker | E
+Edwin Starr | E
+Kim Weston | E
+The Spinners | E
+DeBarge | E
+Teena Marie | E
+Brenda Holloway | L
+Jimmy Ruffin | L
+David Ruffin | L
+The Contours | M
+Shorty Long | M
+
+## music-0028 | easy | Name a stage musical
+notes: Broadway or West End musicals
+The Phantom of the Opera | C
+Les Misérables | Les Mis | C
+Hamilton | C
+Cats | C
+Wicked | C
+The Lion King | C
+Chicago | C
+Grease | C
+Mamma Mia! | U
+The Sound of Music | U
+West Side Story | U
+Rent | U
+The Book of Mormon | U
+Hairspray | U
+Annie | U
+Fiddler on the Roof | U
+Oklahoma! | U
+Jersey Boys | U
+My Fair Lady | R
+Evita | R
+Miss Saigon | R
+A Chorus Line | R
+Cabaret | R
+Dear Evan Hansen | R
+Hello, Dolly! | R
+Jesus Christ Superstar | R
+Into the Woods | E
+Sweeney Todd | E
+Spring Awakening | E
+Hadestown | E
+Avenue Q | E
+Kinky Boots | E
+Guys and Dolls | L
+Carousel | L
+Pippin | L
+Show Boat | M
+Assassins | M
+
+## music-0029 | easy | Name a country music singer
+Dolly Parton | Parton | C
+Johnny Cash | C
+Garth Brooks | C
+Shania Twain | C
+Willie Nelson | C
+Taylor Swift | C
+Carrie Underwood | C
+Kenny Rogers | C
+Luke Bryan | U
+Blake Shelton | U
+Keith Urban | U
+Tim McGraw | U
+Faith Hill | U
+Reba McEntire | Reba | U
+Morgan Wallen | U
+Patsy Cline | U
+Loretta Lynn | R
+Hank Williams | R
+George Strait | R
+Kenny Chesney | R
+Kacey Musgraves | R
+Chris Stapleton | R
+Brad Paisley | R
+Alan Jackson | R
+Merle Haggard | E
+Tammy Wynette | E
+Waylon Jennings | E
+Randy Travis | E
+Glen Campbell | E
+Miranda Lambert | E
+Conway Twitty | L
+Buck Owens | L
+George Jones | L
+Jimmie Rodgers | M
+Hank Snow | M
+
+## music-0030 | easy | Name an Ed Sheeran song
+notes: As of 2025
+Shape of You | C
+Perfect | C
+Thinking Out Loud | C
+Photograph | C
+Bad Habits | C
+The A Team | C
+Castle on the Hill | C
+Shivers | C
+Galway Girl | U
+Sing | U
+Lego House | U
+Don't | U
+Happier | U
+Give Me Love | U
+Eyes Closed | U
+Overpass Graffiti | U
+Kiss Me | R
+I See Fire | R
+Supermarket Flowers | R
+Dive | R
+Bloodstream | R
+Beautiful People | R
+I Don't Care | R
+Azizam | R
+Small Bump | E
+You Need Me, I Don't Need You | E
+Celestial | E
+2step | E
+Tenerife Sea | E
+Afire Love | L
+Drunk | L
+Nancy Mulligan | L
+Wake Me Up | M
+Boat | M
+
+## music-0031 | easy | Name a Rihanna song
+Umbrella | C
+Diamonds | C
+We Found Love | C
+Work | C
+Only Girl (In the World) | Only Girl | C
+Rude Boy | C
+Don't Stop the Music | C
+Pon de Replay | C
+S&M | U
+Disturbia | U
+Stay | U
+What's My Name? | U
+Shut Up and Drive | U
+Where Have You Been | U
+Take a Bow | U
+SOS | U
+Love on the Brain | U
+Needed Me | R
+Bitch Better Have My Money | R
+FourFiveSeconds | R
+Unfaithful | R
+Russian Roulette | R
+Hate That I Love You | R
+Rehab | R
+Man Down | R
+Kiss It Better | E
+Te Amo | E
+California King Bed | E
+Lift Me Up | E
+Cheers (Drink to That) | Cheers | E
+Phresh Out the Runway | L
+Hard | L
+Birthday Cake | L
+If It's Lovin' That You Want | M
+Break It Off | M
+
+## music-0032 | medium | Name a Bee Gees song
+Stayin' Alive | C
+How Deep Is Your Love | C
+Night Fever | C
+Tragedy | C
+You Should Be Dancing | C
+Jive Talkin' | U
+Massachusetts | U
+More Than a Woman | U
+Too Much Heaven | U
+To Love Somebody | U
+Words | U
+I Started a Joke | R
+How Can You Mend a Broken Heart | R
+Nights on Broadway | R
+You Win Again | R
+Lonely Days | R
+New York Mining Disaster 1941 | E
+I've Gotta Get a Message to You | E
+Love You Inside Out | E
+Run to Me | E
+First of May | L
+Alone | L
+Spicks and Specks | L
+World | M
+Holiday | M
+
+## music-0033 | medium | Name a famous drummer
+Ringo Starr | Ringo | C
+Phil Collins | C
+Dave Grohl | Grohl | C
+Travis Barker | C
+Keith Moon | C
+John Bonham | Bonham | C
+Lars Ulrich | Ulrich | C
+Neil Peart | Peart | U
+Charlie Watts | U
+Roger Taylor | U
+Tommy Lee | U
+Buddy Rich | U
+Ginger Baker | U
+Chad Smith | U
+Questlove | U
+Stewart Copeland | Copeland | R
+Mick Fleetwood | R
+Taylor Hawkins | R
+Sheila E. | R
+Karen Carpenter | R
+Joey Jordison | R
+Danny Carey | R
+Meg White | R
+Bill Bruford | Bruford | E
+Gene Krupa | Krupa | E
+Max Roach | E
+Art Blakey | Blakey | E
+Mitch Mitchell | E
+Carl Palmer | E
+Elvin Jones | L
+Tony Williams | L
+Ian Paice | Paice | L
+Clyde Stubblefield | Stubblefield | M
+Hal Blaine | M
+
+## music-0034 | medium | Name a Whitney Houston song
+I Will Always Love You | C
+I Wanna Dance with Somebody (Who Loves Me) | I Wanna Dance with Somebody | C
+Greatest Love of All | C
+How Will I Know | C
+I Have Nothing | C
+Saving All My Love for You | C
+One Moment in Time | U
+It's Not Right but It's Okay | U
+I'm Every Woman | U
+Run to You | U
+My Love Is Your Love | U
+So Emotional | U
+When You Believe | R
+Exhale (Shoop Shoop) | Exhale | R
+Heartbreak Hotel | R
+Million Dollar Bill | R
+Didn't We Almost Have It All | R
+Queen of the Night | R
+Where Do Broken Hearts Go | E
+I'm Your Baby Tonight | E
+All the Man That I Need | E
+Love Will Save the Day | E
+You Give Good Love | L
+I Belong to You | L
+Step by Step | L
+Miracle | M
+I Look to You | M
+
+## music-0035 | easy | Name a music festival
+Glastonbury | C
+Coachella | C
+Woodstock | C
+Lollapalooza | C
+Tomorrowland | C
+Reading Festival | Reading and Leeds | C
+Bonnaroo | U
+Download Festival | U
+Ultra Music Festival | U
+Isle of Wight Festival | U
+Rock in Rio | U
+South by Southwest | SXSW | U
+Primavera Sound | U
+Roskilde Festival | Roskilde | U
+Electric Daisy Carnival | EDC | R
+Sziget Festival | Sziget | R
+Creamfields | R
+Wacken Open Air | Wacken | R
+Stagecoach | R
+Governors Ball | R
+Austin City Limits | ACL | R
+Rolling Loud | R
+Monterey Pop Festival | E
+Benicàssim | FIB | E
+Exit Festival | E
+Montreux Jazz Festival | E
+Newport Folk Festival | E
+Pinkpop | E
+Parklife | L
+Boomtown | L
+Altamont Free Concert | Altamont | L
+Rock Werchter | M
+Fuji Rock Festival | Fuji Rock | M
+
+## music-0036 | medium | Name a famous jazz musician
+Louis Armstrong | Armstrong; Satchmo | C
+Miles Davis | C
+Duke Ellington | Ellington | C
+Ella Fitzgerald | Fitzgerald | C
+John Coltrane | Coltrane | C
+Billie Holiday | C
+Charlie Parker | U
+Dizzy Gillespie | Gillespie | U
+Nina Simone | U
+Herbie Hancock | U
+Thelonious Monk | U
+Count Basie | Basie | U
+Benny Goodman | U
+Dave Brubeck | Brubeck | U
+Chet Baker | R
+Charles Mingus | Mingus | R
+Sarah Vaughan | R
+Stan Getz | Getz | R
+Glenn Miller | R
+Art Tatum | Tatum | R
+Oscar Peterson | R
+Wynton Marsalis | R
+Bill Evans | E
+Sonny Rollins | Rollins | E
+Django Reinhardt | Django; Reinhardt | E
+Ornette Coleman | E
+Cab Calloway | Calloway | E
+Jelly Roll Morton | E
+Bix Beiderbecke | Beiderbecke | L
+Coleman Hawkins | L
+Sidney Bechet | Bechet | L
+King Oliver | M
+Bud Powell | M
+
+## music-0037 | hard | Name a country that has won the Eurovision Song Contest
+notes: Winners as of 2025
+Sweden | C
+Ireland | C
+United Kingdom | UK; Britain; Great Britain; England | C
+Ukraine | C
+Italy | C
+Netherlands | Holland | C
+France | U
+Norway | U
+Israel | U
+Denmark | U
+Switzerland | U
+Germany | U
+Finland | U
+Spain | R
+Luxembourg | R
+Austria | R
+Portugal | R
+Greece | R
+Serbia | R
+Russia | R
+Estonia | E
+Latvia | E
+Turkey | Türkiye | E
+Azerbaijan | E
+Belgium | L
+Yugoslavia | L
+Monaco | M
+
+## music-0038 | easy | Name an Adele song
+Hello | C
+Someone Like You | C
+Rolling in the Deep | C
+Skyfall | C
+Easy on Me | C
+Set Fire to the Rain | C
+Chasing Pavements | C
+Make You Feel My Love | U
+When We Were Young | U
+Send My Love (To Your New Lover) | Send My Love | U
+Rumour Has It | U
+Hometown Glory | U
+Turning Tables | U
+Water Under the Bridge | U
+Oh My God | R
+I Drink Wine | R
+Daydreamer | R
+Million Years Ago | R
+Love in the Dark | R
+All I Ask | R
+Hold On | E
+Remedy | E
+Don't You Remember | E
+Cold Shoulder | E
+Lovesong | L
+River Lea | L
+To Be Loved | L
+Strangers by Nature | M
+Sweetest Devotion | M
+
+## music-0039 | easy | Name a female rapper
+Nicki Minaj | C
+Cardi B | C
+Missy Elliott | C
+Megan Thee Stallion | C
+Lil' Kim | C
+Queen Latifah | C
+Doja Cat | U
+Ice Spice | U
+Lauryn Hill | U
+Iggy Azalea | U
+Eve | U
+Latto | U
+Saweetie | U
+GloRilla | U
+Doechii | R
+Da Brat | R
+Foxy Brown | R
+MC Lyte | R
+Remy Ma | R
+Azealia Banks | R
+Little Simz | R
+Salt | Cheryl James | R
+Rapsody | E
+Trina | E
+Sexyy Red | E
+Coi Leray | E
+Ms. Dynamite | E
+Rah Digga | E
+Roxanne Shanté | L
+The Lady of Rage | L
+Yo-Yo | L
+Sha-Rock | M
+Monie Love | M
+
+## music-0040 | easy | Name a Coldplay song
+Yellow | C
+Viva la Vida | C
+Fix You | C
+The Scientist | C
+Clocks | C
+Paradise | C
+A Sky Full of Stars | C
+Something Just Like This | C
+Hymn for the Weekend | U
+Adventure of a Lifetime | U
+Speed of Sound | U
+Trouble | U
+Shiver | U
+Magic | U
+My Universe | U
+In My Place | U
+Every Teardrop Is a Waterfall | R
+Higher Power | R
+Talk | R
+Violet Hill | R
+Princess of China | R
+Lovers in Japan | R
+Orphans | R
+Up&Up | R
+Don't Panic | E
+Lost! | E
+Charlie Brown | E
+Midnight | E
+Strawberry Swing | E
+Feelslikeimfallinginlove | E
+Life in Technicolor | L
+Ink | L
+Everglow | L
+Brothers & Sisters | M
+Christmas Lights | M

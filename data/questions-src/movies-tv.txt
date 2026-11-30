@@ -1,0 +1,1397 @@
+## film-0001 | easy | Name a Walt Disney Animation Studios film
+notes: Walt Disney Animation Studios features only (not Pixar)
+The Lion King | C
+Frozen | C
+Aladdin | C
+The Little Mermaid | C
+Beauty and the Beast | C
+Snow White and the Seven Dwarfs | Snow White | C
+Cinderella | C
+Moana | U
+Tangled | U
+Mulan | U
+Pocahontas | U
+Bambi | U
+Peter Pan | U
+Sleeping Beauty | U
+Zootopia | Zootropolis | U
+Encanto | U
+Pinocchio | R
+Lilo & Stitch | R
+Hercules | R
+The Jungle Book | R
+Lady and the Tramp | R
+One Hundred and One Dalmatians | 101 Dalmatians | R
+Wreck-It Ralph | R
+Big Hero 6 | R
+Tarzan | E
+The Hunchback of Notre Dame | E
+The Princess and the Frog | E
+Bolt | E
+The Aristocats | E
+Robin Hood | E
+Fantasia | L
+The Emperor's New Groove | L
+Treasure Planet | L
+The Black Cauldron | M
+Atlantis: The Lost Empire | Atlantis | M
+
+## film-0002 | easy | Name a Pixar movie
+notes: Pixar feature films as of 2025
+Toy Story | C
+Finding Nemo | C
+Cars | C
+Monsters, Inc. | C
+The Incredibles | C
+Up | C
+Inside Out | C
+WALL-E | U
+Ratatouille | U
+Coco | U
+Monsters University | U
+Brave | U
+Finding Dory | U
+Toy Story 3 | U
+Inside Out 2 | U
+A Bug's Life | R
+Toy Story 2 | R
+Incredibles 2 | R
+Toy Story 4 | R
+Cars 2 | R
+Soul | R
+Luca | R
+Turning Red | R
+Cars 3 | E
+Onward | E
+Elemental | E
+The Good Dinosaur | L
+Lightyear | L
+Elio | M
+
+## film-0003 | easy | Name a Marvel superhero
+Spider-Man | Peter Parker | C
+Iron Man | Tony Stark | C
+Captain America | Steve Rogers | C
+Thor | C
+Hulk | Bruce Banner; The Incredible Hulk | C
+Black Widow | Natasha Romanoff | C
+Wolverine | Logan | C
+Black Panther | T'Challa | U
+Doctor Strange | U
+Ant-Man | Scott Lang | U
+Hawkeye | Clint Barton | U
+Deadpool | U
+Captain Marvel | Carol Danvers | U
+Scarlet Witch | Wanda Maximoff | U
+Groot | U
+Star-Lord | Peter Quill | U
+Vision | R
+Falcon | Sam Wilson | R
+Rocket Raccoon | Rocket | R
+Storm | R
+Daredevil | R
+Gamora | R
+Cyclops | R
+Silver Surfer | R
+Moon Knight | E
+Shang-Chi | E
+She-Hulk | E
+Ghost Rider | E
+Ms. Marvel | Kamala Khan | E
+Luke Cage | E
+Nightcrawler | L
+Iron Fist | L
+Black Bolt | L
+Squirrel Girl | M
+Speedball | M
+
+## film-0004 | easy | Name a Harry Potter character
+Harry Potter | Harry | C
+Hermione Granger | Hermione | C
+Ron Weasley | Ron | C
+Albus Dumbledore | Dumbledore | C
+Lord Voldemort | Voldemort; Tom Riddle; He Who Must Not Be Named | C
+Severus Snape | Snape | C
+Rubeus Hagrid | Hagrid | C
+Draco Malfoy | Draco | C
+Sirius Black | Sirius | U
+Ginny Weasley | Ginny | U
+Neville Longbottom | Neville | U
+Dobby | U
+Minerva McGonagall | McGonagall | U
+Bellatrix Lestrange | Bellatrix | U
+Luna Lovegood | Luna | U
+Fred Weasley | Fred | U
+George Weasley | George | U
+Dolores Umbridge | Umbridge | U
+Remus Lupin | Lupin | R
+Lucius Malfoy | Lucius | R
+Cedric Diggory | Cedric | R
+Molly Weasley | R
+Arthur Weasley | R
+Percy Weasley | R
+Cho Chang | R
+Argus Filch | Filch | R
+Peter Pettigrew | Wormtail | E
+Gilderoy Lockhart | Lockhart | E
+Nymphadora Tonks | Tonks | E
+Kingsley Shacklebolt | Shacklebolt | E
+Moaning Myrtle | E
+Alastor Moody | Mad-Eye Moody | E
+Kreacher | L
+Viktor Krum | Krum | L
+Fleur Delacour | Fleur | L
+Xenophilius Lovegood | M
+Bathilda Bagshot | M
+
+## film-0005 | easy | Name a Star Wars character
+Luke Skywalker | Luke | C
+Darth Vader | Vader; Anakin Skywalker; Anakin | C
+Han Solo | C
+Princess Leia | Leia; Leia Organa | C
+Yoda | C
+Chewbacca | Chewie | C
+R2-D2 | C
+C-3PO | C
+Obi-Wan Kenobi | Obi-Wan; Ben Kenobi | C
+Emperor Palpatine | Palpatine; Darth Sidious | U
+Darth Maul | U
+Boba Fett | U
+Jabba the Hutt | Jabba | U
+Kylo Ren | Ben Solo | U
+Rey | U
+Lando Calrissian | Lando | U
+Padmé Amidala | Padmé | U
+BB-8 | U
+Grogu | Baby Yoda | U
+Finn | R
+Poe Dameron | R
+Mace Windu | R
+Qui-Gon Jinn | R
+Count Dooku | R
+Jar Jar Binks | R
+The Mandalorian | Mando; Din Djarin | R
+Ahsoka Tano | Ahsoka | R
+General Grievous | E
+Admiral Ackbar | E
+Jyn Erso | E
+Wedge Antilles | E
+Grand Moff Tarkin | Tarkin | E
+Captain Phasma | E
+Bossk | L
+Lobot | L
+Wicket | L
+Salacious Crumb | M
+Max Rebo | M
+
+## film-0006 | medium | Name a James Bond film
+notes: Official Eon films as of 2025, plus Never Say Never Again
+Goldfinger | C
+Skyfall | C
+Casino Royale | C
+GoldenEye | C
+Dr. No | C
+Spectre | C
+No Time to Die | C
+From Russia with Love | U
+Thunderball | U
+Live and Let Die | U
+Moonraker | U
+Die Another Day | U
+Quantum of Solace | U
+The Spy Who Loved Me | U
+You Only Live Twice | R
+Diamonds Are Forever | R
+Tomorrow Never Dies | R
+The World Is Not Enough | R
+The Man with the Golden Gun | R
+Octopussy | R
+For Your Eyes Only | E
+A View to a Kill | E
+Licence to Kill | E
+On Her Majesty's Secret Service | OHMSS | L
+The Living Daylights | L
+Never Say Never Again | M
+
+## film-0007 | easy | Name a character from Friends
+Rachel Green | Rachel | C
+Ross Geller | Ross | C
+Monica Geller | Monica | C
+Chandler Bing | Chandler | C
+Joey Tribbiani | Joey | C
+Phoebe Buffay | Phoebe | C
+Janice | U
+Gunther | U
+Mike Hannigan | Mike | U
+Richard Burke | Richard | U
+Marcel | U
+Ugly Naked Guy | U
+Ursula | U
+Carol Willick | Carol | R
+Susan Bunch | Susan | R
+Ben Geller | Ben | R
+Emily Waltham | Emily | R
+Jack Geller | Jack | R
+Judy Geller | Judy | R
+Emma Geller | Emma | R
+Mr. Heckles | Heckles | E
+Estelle Leonard | Estelle | E
+Paolo | E
+Tag Jones | Tag | E
+Frank Buffay Jr. | Frank Jr | E
+Janine Lacroix | Janine | L
+Charlie Wheeler | Charlie | L
+Kathy | L
+Mr. Treeger | Treeger | M
+Eddie Menuek | Eddie | M
+
+## film-0008 | easy | Name a character from The Simpsons
+Homer Simpson | Homer | C
+Marge Simpson | Marge | C
+Bart Simpson | Bart | C
+Lisa Simpson | Lisa | C
+Maggie Simpson | Maggie | C
+Mr. Burns | Montgomery Burns | C
+Ned Flanders | Flanders | C
+Moe Szyslak | Moe | U
+Apu Nahasapeemapetilon | Apu | U
+Krusty the Clown | Krusty | U
+Milhouse Van Houten | Milhouse | U
+Chief Wiggum | Clancy Wiggum | U
+Ralph Wiggum | Ralph | U
+Waylon Smithers | Smithers | U
+Barney Gumble | Barney | U
+Sideshow Bob | U
+Grampa Simpson | Abe Simpson; Grandpa Simpson | U
+Principal Skinner | Seymour Skinner; Skinner | R
+Nelson Muntz | Nelson | R
+Patty Bouvier | Patty | R
+Selma Bouvier | Selma | R
+Comic Book Guy | R
+Groundskeeper Willie | Willie | R
+Otto Mann | Otto | R
+Edna Krabappel | Mrs. Krabappel | R
+Lenny Leonard | Lenny | E
+Carl Carlson | Carl | E
+Dr. Hibbert | Julius Hibbert | E
+Professor Frink | Frink | E
+Kent Brockman | E
+Troy McClure | E
+Hans Moleman | L
+Disco Stu | L
+Cletus | L
+Gil Gunderson | Gil | M
+Lionel Hutz | M
+
+## film-0009 | easy | Name a horror movie villain
+Freddy Krueger | Freddy | C
+Jason Voorhees | Jason | C
+Michael Myers | C
+Chucky | C
+Pennywise | C
+Leatherface | C
+Dracula | C
+Ghostface | U
+Hannibal Lecter | Hannibal | U
+Pinhead | U
+Jigsaw | John Kramer | U
+Norman Bates | U
+Annabelle | U
+Samara Morgan | Samara; Sadako | U
+Candyman | R
+Jack Torrance | R
+Pazuzu | R
+Damien Thorn | Damien | R
+Carrie White | Carrie | R
+M3GAN | Megan | R
+Art the Clown | R
+Valak | The Nun | E
+Captain Spaulding | E
+Pamela Voorhees | E
+Esther | E
+The Babadook | E
+Leprechaun | L
+Pumpkinhead | L
+The Tall Man | L
+Victor Crowley | M
+Cropsy | M
+
+## film-0010 | medium | Name a film that won the Oscar for Best Picture
+notes: As of the 2025 ceremony
+Titanic | C
+The Godfather | C
+Gladiator | C
+Forrest Gump | C
+Parasite | C
+Oppenheimer | C
+Schindler's List | C
+Casablanca | C
+Braveheart | U
+The Silence of the Lambs | U
+Rocky | U
+Gone with the Wind | U
+The Lord of the Rings: The Return of the King | The Return of the King | U
+Slumdog Millionaire | U
+The Departed | U
+Everything Everywhere All at Once | U
+The Godfather Part II | Godfather 2 | R
+One Flew Over the Cuckoo's Nest | R
+The Sound of Music | R
+Rain Man | R
+Ben-Hur | R
+No Country for Old Men | R
+The King's Speech | R
+Moonlight | R
+American Beauty | E
+Dances with Wolves | E
+Chicago | E
+Million Dollar Baby | E
+Argo | E
+12 Years a Slave | E
+Marty | L
+Wings | L
+Cavalcade | L
+Cimarron | M
+The Broadway Melody | M
+
+## film-0011 | easy | Name a TV sitcom
+Friends | C
+The Office | C
+Seinfeld | C
+The Big Bang Theory | C
+How I Met Your Mother | C
+Modern Family | C
+Brooklyn Nine-Nine | Brooklyn 99 | C
+Parks and Recreation | Parks and Rec | U
+Two and a Half Men | U
+Frasier | U
+Cheers | U
+Fawlty Towers | U
+Arrested Development | U
+Schitt's Creek | U
+It's Always Sunny in Philadelphia | Always Sunny | U
+Everybody Loves Raymond | R
+Scrubs | R
+The Fresh Prince of Bel-Air | Fresh Prince | R
+Malcolm in the Middle | R
+That '70s Show | R
+Married... with Children | R
+Community | R
+New Girl | R
+Happy Days | E
+I Love Lucy | E
+M*A*S*H | E
+The Golden Girls | E
+30 Rock | E
+Curb Your Enthusiasm | E
+Taxi | L
+Newhart | L
+Night Court | L
+Car 54, Where Are You? | M
+The Phil Silvers Show | M
+
+## film-0012 | easy | Name a Disney villain
+notes: Villains from Walt Disney animated films
+Scar | C
+Ursula | C
+Maleficent | C
+Jafar | C
+Cruella de Vil | Cruella | C
+Captain Hook | Hook | C
+The Evil Queen | Queen Grimhilde; Wicked Queen | C
+Gaston | U
+Hades | U
+Mother Gothel | U
+Shere Khan | U
+Lady Tremaine | Wicked Stepmother | U
+Queen of Hearts | U
+Prince Hans | Hans | U
+Claude Frollo | Frollo | R
+Dr. Facilier | Shadow Man | R
+Kaa | R
+Governor Ratcliffe | Ratcliffe | R
+Shan Yu | R
+Yzma | R
+Clayton | E
+Madame Medusa | Medusa | E
+Prince John | E
+Professor Ratigan | Ratigan | E
+The Horned King | E
+Sykes | E
+Edgar | L
+Chernabog | L
+Stromboli | L
+Madam Mim | M
+Honest John | M
+
+## film-0013 | easy | Name a DC Comics superhero
+Superman | Clark Kent | C
+Batman | Bruce Wayne | C
+Wonder Woman | Diana Prince | C
+The Flash | Barry Allen | C
+Aquaman | C
+Green Lantern | C
+Robin | C
+Cyborg | U
+Supergirl | U
+Shazam | U
+Green Arrow | U
+Batgirl | U
+Martian Manhunter | U
+Nightwing | U
+Hawkman | R
+Black Canary | R
+Blue Beetle | R
+Zatanna | R
+Raven | R
+Starfire | R
+Swamp Thing | R
+Beast Boy | E
+Hawkgirl | E
+Booster Gold | E
+Firestorm | E
+Static | Static Shock | E
+Plastic Man | E
+The Atom | L
+Doctor Fate | L
+Black Lightning | L
+Elongated Man | M
+Metamorpho | M
+
+## film-0014 | medium | Name a Batman villain
+The Joker | C
+The Penguin | C
+Catwoman | C
+The Riddler | C
+Bane | C
+Two-Face | C
+Harley Quinn | C
+Poison Ivy | U
+Scarecrow | U
+Mr. Freeze | U
+Ra's al Ghul | U
+Killer Croc | U
+Mad Hatter | R
+Clayface | R
+Hush | R
+Deathstroke | R
+Talia al Ghul | R
+Man-Bat | E
+Victor Zsasz | Zsasz | E
+Black Mask | E
+Firefly | E
+The Ventriloquist | E
+Calendar Man | L
+Killer Moth | L
+Hugo Strange | L
+Kite Man | M
+Condiment King | M
+
+## film-0015 | easy | Name a character from Shrek
+notes: Shrek films, including the Puss in Boots spin-offs
+Shrek | C
+Donkey | C
+Princess Fiona | Fiona | C
+Puss in Boots | Puss | C
+Lord Farquaad | Farquaad | C
+Gingerbread Man | Gingy | C
+Dragon | U
+Pinocchio | U
+Fairy Godmother | U
+Prince Charming | U
+Big Bad Wolf | U
+Three Blind Mice | U
+Three Little Pigs | R
+King Harold | R
+Queen Lillian | R
+Magic Mirror | R
+Rumpelstiltskin | R
+Artie | Arthur Pendragon | E
+Merlin | E
+Doris | E
+Dronkeys | E
+Mongo | L
+Cookie | L
+Brogan | L
+Thelonious | M
+Kitty Softpaws | M
+
+## film-0016 | easy | Name a Toy Story character
+Woody | C
+Buzz Lightyear | Buzz | C
+Jessie | C
+Mr. Potato Head | C
+Rex | C
+Slinky Dog | Slinky | C
+Hamm | C
+Bo Peep | U
+Andy | Andy Davis | U
+Lotso | Lots-o'-Huggin' Bear | U
+Aliens | Little Green Men | U
+Bullseye | U
+Forky | U
+Sid | Sid Phillips | U
+Stinky Pete | Prospector | R
+Ken | R
+Barbie | R
+Emperor Zurg | Zurg | R
+Mrs. Potato Head | R
+Sarge | R
+Bonnie | R
+Wheezy | E
+Al McWhiggin | Al | E
+Duke Caboom | E
+Gabby Gabby | E
+Big Baby | E
+Mr. Pricklepants | E
+Trixie | L
+Buttercup | L
+Chatter Telephone | L
+Scud | M
+Combat Carl | M
+
+## film-0017 | easy | Name a Game of Thrones character
+Jon Snow | C
+Daenerys Targaryen | Daenerys; Dany; Khaleesi | C
+Tyrion Lannister | Tyrion | C
+Cersei Lannister | Cersei | C
+Arya Stark | Arya | C
+Sansa Stark | Sansa | C
+Ned Stark | Eddard Stark | C
+Joffrey Baratheon | Joffrey | C
+Jaime Lannister | Jaime | U
+Bran Stark | Bran | U
+The Hound | Sandor Clegane | U
+Littlefinger | Petyr Baelish | U
+Khal Drogo | Drogo | U
+Robb Stark | Robb | U
+Hodor | U
+Theon Greyjoy | Theon | U
+Brienne of Tarth | Brienne | U
+Ramsay Bolton | Ramsay | U
+Samwell Tarly | Sam | R
+Varys | R
+Tywin Lannister | Tywin | R
+Robert Baratheon | R
+Catelyn Stark | Catelyn | R
+Stannis Baratheon | Stannis | R
+Melisandre | Red Woman | R
+The Night King | R
+Davos Seaworth | Davos | E
+Oberyn Martell | Oberyn | E
+Margaery Tyrell | Margaery | E
+Jorah Mormont | Jorah | E
+Gendry | E
+Missandei | E
+Olenna Tyrell | Olenna | L
+Podrick Payne | Podrick | L
+Grey Worm | L
+Hot Pie | M
+Edmure Tully | Edmure | M
+
+## film-0018 | easy | Name a Lord of the Rings character
+notes: The Lord of the Rings books or films
+Frodo Baggins | Frodo | C
+Gandalf | C
+Aragorn | Strider | C
+Legolas | C
+Gimli | C
+Gollum | Sméagol | C
+Samwise Gamgee | Sam; Samwise | C
+Bilbo Baggins | Bilbo | C
+Sauron | U
+Saruman | U
+Boromir | U
+Merry | Meriadoc Brandybuck | U
+Pippin | Peregrin Took | U
+Arwen | U
+Elrond | U
+Galadriel | U
+Théoden | R
+Éowyn | R
+Faramir | R
+Treebeard | R
+Gríma Wormtongue | Wormtongue | R
+Witch-king of Angmar | Witch-king | R
+Éomer | R
+Denethor | E
+Tom Bombadil | E
+Shelob | E
+Haldir | E
+Celeborn | E
+Glorfindel | L
+Rosie Cotton | L
+Gothmog | L
+Ghân-buri-Ghân | M
+Farmer Maggot | M
+
+## film-0019 | easy | Name a Marvel Cinematic Universe film
+notes: As of 2025 (through The Fantastic Four: First Steps)
+The Avengers | C
+Avengers: Endgame | Endgame | C
+Avengers: Infinity War | Infinity War | C
+Iron Man | C
+Black Panther | C
+Guardians of the Galaxy | C
+Spider-Man: No Way Home | No Way Home | C
+Spider-Man: Homecoming | Homecoming | C
+Thor: Ragnarok | Ragnarok | U
+Captain America: Civil War | Civil War | U
+Captain America: The Winter Soldier | The Winter Soldier | U
+Doctor Strange | U
+Captain Marvel | U
+Ant-Man | U
+Deadpool & Wolverine | U
+Guardians of the Galaxy Vol. 2 | Guardians of the Galaxy 2 | U
+Guardians of the Galaxy Vol. 3 | Guardians of the Galaxy 3 | U
+Thor | U
+Iron Man 2 | R
+Iron Man 3 | R
+Avengers: Age of Ultron | Age of Ultron | R
+Captain America: The First Avenger | The First Avenger | R
+Black Widow | R
+Spider-Man: Far From Home | Far From Home | R
+Shang-Chi and the Legend of the Ten Rings | Shang-Chi | R
+The Fantastic Four: First Steps | First Steps | R
+Eternals | E
+Thor: The Dark World | The Dark World | E
+The Incredible Hulk | E
+Ant-Man and the Wasp | E
+Thor: Love and Thunder | Love and Thunder | E
+Black Panther: Wakanda Forever | Wakanda Forever | E
+The Marvels | L
+Ant-Man and the Wasp: Quantumania | Quantumania | L
+Doctor Strange in the Multiverse of Madness | Multiverse of Madness | L
+Captain America: Brave New World | Brave New World | M
+Thunderbolts | M
+
+## film-0020 | easy | Name a Muppet character
+notes: The Muppets or Sesame Street
+Kermit the Frog | Kermit | C
+Miss Piggy | C
+Fozzie Bear | Fozzie | C
+Gonzo | The Great Gonzo | C
+Animal | C
+Elmo | C
+Cookie Monster | C
+Big Bird | C
+Oscar the Grouch | Oscar | U
+Bert | U
+Ernie | U
+Swedish Chef | U
+Statler | U
+Waldorf | U
+Beaker | U
+Grover | U
+Dr. Bunsen Honeydew | Bunsen; Bunsen Honeydew | R
+Rowlf the Dog | Rowlf | R
+Sam Eagle | R
+Count von Count | The Count | R
+Scooter | R
+Rizzo the Rat | Rizzo | R
+Dr. Teeth | E
+Camilla the Chicken | Camilla | E
+Pepe the King Prawn | Pepe | E
+Mr. Snuffleupagus | Snuffleupagus; Snuffy | E
+Telly Monster | Telly | E
+Floyd Pepper | Floyd | L
+Janice | L
+Zoe | L
+Sweetums | M
+Lew Zealand | M
+
+## film-0021 | medium | Name a Tom Hanks movie
+notes: Films he acted in, including voice roles
+Forrest Gump | C
+Toy Story | C
+Cast Away | C
+Saving Private Ryan | C
+Big | C
+The Green Mile | C
+Philadelphia | C
+Apollo 13 | C
+The Da Vinci Code | U
+Catch Me If You Can | U
+The Terminal | U
+Sleepless in Seattle | U
+Captain Phillips | U
+Splash | U
+You've Got Mail | U
+Sully | U
+Angels & Demons | R
+A League of Their Own | R
+Elvis | R
+Road to Perdition | R
+The Polar Express | R
+Bridge of Spies | R
+Inferno | R
+Cloud Atlas | R
+Turner & Hooch | E
+Charlie Wilson's War | E
+The Post | E
+A Man Called Otto | E
+News of the World | E
+Greyhound | E
+Bachelor Party | L
+The Money Pit | L
+The 'Burbs | L
+Joe Versus the Volcano | M
+Larry Crowne | M
+
+## film-0022 | medium | Name a film directed by Steven Spielberg
+Jaws | C
+E.T. the Extra-Terrestrial | E.T. | C
+Jurassic Park | C
+Schindler's List | C
+Saving Private Ryan | C
+Raiders of the Lost Ark | C
+Catch Me If You Can | U
+Close Encounters of the Third Kind | Close Encounters | U
+Indiana Jones and the Last Crusade | The Last Crusade | U
+Indiana Jones and the Temple of Doom | Temple of Doom | U
+War of the Worlds | U
+Minority Report | U
+Ready Player One | U
+Lincoln | U
+The Lost World: Jurassic Park | The Lost World | R
+West Side Story | R
+Hook | R
+The Terminal | R
+Bridge of Spies | R
+The Color Purple | R
+Munich | R
+War Horse | R
+A.I. Artificial Intelligence | A.I. | E
+Indiana Jones and the Kingdom of the Crystal Skull | Kingdom of the Crystal Skull | E
+The Fabelmans | E
+Empire of the Sun | E
+The BFG | E
+The Post | E
+Duel | L
+1941 | L
+The Adventures of Tintin | Tintin | L
+The Sugarland Express | M
+Always | M
+
+## film-0023 | easy | Name an animated TV series
+The Simpsons | C
+Family Guy | C
+SpongeBob SquarePants | SpongeBob | C
+Tom and Jerry | C
+Scooby-Doo | C
+Looney Tunes | C
+South Park | C
+The Flintstones | U
+Rick and Morty | U
+The Jetsons | U
+Futurama | U
+Pokémon | U
+Bob's Burgers | U
+Phineas and Ferb | U
+Teenage Mutant Ninja Turtles | TMNT; Ninja Turtles | U
+Adventure Time | R
+Dora the Explorer | Dora | R
+Avatar: The Last Airbender | R
+Peppa Pig | R
+Bluey | R
+The Powerpuff Girls | R
+Dexter's Laboratory | R
+King of the Hill | R
+Animaniacs | E
+Pinky and the Brain | E
+Gravity Falls | E
+Rugrats | E
+Courage the Cowardly Dog | E
+DuckTales | E
+ThunderCats | L
+He-Man and the Masters of the Universe | He-Man | L
+Johnny Bravo | L
+Rocko's Modern Life | M
+The Ren & Stimpy Show | Ren and Stimpy | M
+
+## film-0024 | easy | Name a reality TV show
+Survivor | C
+Big Brother | C
+The Bachelor | C
+Keeping Up with the Kardashians | Kardashians | C
+American Idol | C
+Love Island | C
+Jersey Shore | C
+The Voice | U
+The Amazing Race | U
+Dancing with the Stars | U
+America's Got Talent | U
+The X Factor | U
+RuPaul's Drag Race | Drag Race | U
+The Apprentice | U
+The Real Housewives | U
+Britain's Got Talent | R
+Strictly Come Dancing | R
+Shark Tank | R
+Dragons' Den | R
+The Great British Bake Off | Bake Off | R
+Queer Eye | R
+Hell's Kitchen | R
+Below Deck | R
+Pop Idol | E
+Fear Factor | E
+Duck Dynasty | E
+Selling Sunset | E
+The Osbournes | E
+Love Is Blind | E
+Temptation Island | L
+The Simple Life | L
+Too Hot to Handle | L
+An American Family | M
+The Joe Schmo Show | M
+
+## film-0025 | easy | Name a Christmas movie
+Home Alone | C
+Elf | C
+It's a Wonderful Life | C
+The Polar Express | C
+The Grinch | How the Grinch Stole Christmas | C
+Love Actually | C
+A Christmas Carol | C
+Miracle on 34th Street | C
+The Santa Clause | U
+National Lampoon's Christmas Vacation | Christmas Vacation | U
+A Christmas Story | U
+The Nightmare Before Christmas | U
+Jingle All the Way | U
+Home Alone 2: Lost in New York | Home Alone 2 | U
+Die Hard | U
+The Muppet Christmas Carol | U
+Scrooged | R
+Bad Santa | R
+Four Christmases | R
+The Holiday | R
+Arthur Christmas | R
+Klaus | R
+Fred Claus | R
+Last Christmas | R
+White Christmas | E
+Holiday Inn | E
+Krampus | E
+Gremlins | E
+Jack Frost | E
+Deck the Halls | E
+The Bishop's Wife | L
+Black Christmas | L
+Ernest Saves Christmas | L
+Santa Claus Conquers the Martians | M
+The Shop Around the Corner | M
+
+## film-0026 | medium | Name a Netflix original series
+notes: Shows that premiered as Netflix originals, as of 2025
+Stranger Things | C
+Squid Game | C
+The Crown | C
+Wednesday | C
+Bridgerton | C
+Money Heist | La Casa de Papel | C
+Orange Is the New Black | C
+House of Cards | C
+Ozark | U
+Narcos | U
+The Witcher | U
+Lupin | U
+Dark | U
+13 Reasons Why | Thirteen Reasons Why | U
+The Umbrella Academy | U
+Sex Education | U
+Emily in Paris | U
+BoJack Horseman | R
+Mindhunter | R
+Tiger King | R
+The Queen's Gambit | R
+Russian Doll | R
+Adolescence | R
+Never Have I Ever | R
+Arcane | R
+Daredevil | E
+Unbreakable Kimmy Schmidt | E
+The OA | E
+Grace and Frankie | E
+Big Mouth | E
+Altered Carbon | E
+Hemlock Grove | L
+Lilyhammer | L
+Marco Polo | L
+Sense8 | M
+Godless | M
+
+## film-0027 | hard | Name an Alfred Hitchcock film
+Psycho | C
+The Birds | C
+Vertigo | C
+Rear Window | C
+North by Northwest | C
+Rebecca | U
+Dial M for Murder | U
+Strangers on a Train | U
+Rope | U
+To Catch a Thief | U
+The Man Who Knew Too Much | U
+Notorious | R
+Marnie | R
+Spellbound | R
+Lifeboat | R
+Frenzy | R
+The 39 Steps | R
+Shadow of a Doubt | E
+Torn Curtain | E
+Family Plot | E
+Suspicion | E
+Saboteur | E
+Topaz | E
+The Lady Vanishes | L
+Foreign Correspondent | L
+The Trouble with Harry | L
+The Lodger | M
+Jamaica Inn | M
+
+## film-0028 | medium | Name a Star Trek character
+Captain Kirk | James T. Kirk; Kirk | C
+Spock | C
+Jean-Luc Picard | Picard; Captain Picard | C
+Data | C
+Scotty | Montgomery Scott | C
+Leonard McCoy | Bones; McCoy; Dr. McCoy | C
+Uhura | C
+Sulu | Hikaru Sulu | U
+Chekov | Pavel Chekov | U
+Worf | U
+Geordi La Forge | Geordi | U
+Q | U
+Kathryn Janeway | Janeway; Captain Janeway | U
+William Riker | Riker; Number One | U
+Deanna Troi | Troi | R
+Beverly Crusher | R
+Wesley Crusher | R
+Seven of Nine | R
+Khan | Khan Noonien Singh | R
+Benjamin Sisko | Sisko | R
+Guinan | R
+Quark | E
+Odo | E
+Kira Nerys | Kira | E
+Tuvok | E
+Neelix | E
+The Doctor | EMH | E
+Garak | L
+Tasha Yar | L
+Christopher Pike | Pike | L
+Gul Dukat | Dukat | M
+Harry Kim | M
+
+## film-0029 | easy | Name a famous dog from film, TV or cartoons
+Lassie | C
+Scooby-Doo | Scooby | C
+Snoopy | C
+Beethoven | C
+Toto | C
+Pluto | C
+Clifford | Clifford the Big Red Dog | C
+Brian Griffin | Brian | U
+Santa's Little Helper | U
+Hachiko | Hachi | U
+Marley | U
+Old Yeller | U
+Bolt | U
+Bluey | U
+Gromit | U
+Rin Tin Tin | R
+Dug | R
+Odie | R
+Lady | R
+Tramp | R
+Max | R
+Pongo | R
+Hooch | R
+Benji | E
+Astro | E
+Eddie | E
+Scrappy-Doo | E
+Courage | E
+Muttley | E
+Comet | L
+Wishbone | L
+Snowy | L
+Krypto | M
+K-9 | M
+
+## film-0030 | medium | Name a famous cartoon or movie cat
+Garfield | C
+Tom | Tom Cat | C
+Sylvester | C
+The Cat in the Hat | C
+Cheshire Cat | C
+Puss in Boots | C
+Felix the Cat | Felix | C
+Top Cat | U
+Scratchy | U
+Salem | U
+Lucifer | U
+Figaro | U
+Thomas O'Malley | O'Malley | U
+Duchess | U
+Doraemon | U
+Snowball II | Snowball | R
+Mr. Jinks | R
+Stimpy | R
+Jess | R
+Marie | R
+Mittens | R
+Oliver | R
+Gumball | Gumball Watterson | R
+Bagpuss | E
+Jiji | E
+Catbus | E
+Luna | E
+Azrael | E
+Berlioz | E
+Toulouse | L
+Heathcliff | L
+Crookshanks | L
+Dinah | M
+Si and Am | M
+
+## film-0031 | easy | Name a character from The Office (US)
+Michael Scott | Michael | C
+Dwight Schrute | Dwight | C
+Jim Halpert | Jim | C
+Pam Beesly | Pam; Pam Halpert | C
+Andy Bernard | Andy | C
+Kevin Malone | Kevin | C
+Angela Martin | Angela | C
+Stanley Hudson | Stanley | U
+Creed Bratton | Creed | U
+Oscar Martinez | Oscar | U
+Ryan Howard | Ryan | U
+Kelly Kapoor | Kelly | U
+Toby Flenderson | Toby | U
+Meredith Palmer | Meredith | U
+Phyllis Vance | Phyllis | U
+Erin Hannon | Erin | R
+Darryl Philbin | Darryl | R
+Jan Levinson | Jan | R
+Holly Flax | Holly | R
+Roy Anderson | Roy | R
+Gabe Lewis | Gabe | R
+Karen Filippelli | Karen | R
+Robert California | E
+David Wallace | E
+Jo Bennett | E
+Nellie Bertram | Nellie | E
+Todd Packer | E
+Clark Green | E
+Pete Miller | Plop | L
+Mose Schrute | Mose | L
+Hank Tate | Hank | L
+Charles Miner | M
+Cathy Simms | M
+
+## film-0032 | medium | Name a Marvel villain
+Thanos | C
+Loki | C
+Magneto | C
+Green Goblin | C
+Doctor Doom | C
+Venom | C
+Red Skull | C
+Doctor Octopus | Doc Ock; Otto Octavius | U
+Ultron | U
+Galactus | U
+Kingpin | U
+Mystique | U
+Erik Killmonger | Killmonger | U
+Hela | U
+Sandman | U
+Kang the Conqueror | Kang | R
+Apocalypse | R
+Sabretooth | R
+Juggernaut | R
+Carnage | R
+Mysterio | R
+Vulture | R
+Electro | R
+Kraven the Hunter | Kraven | E
+The Lizard | E
+Abomination | E
+Taskmaster | E
+Bullseye | E
+Ronan the Accuser | Ronan | E
+MODOK | L
+Baron Zemo | Zemo | L
+Dormammu | L
+Arcade | M
+Mojo | M
+
+## film-0033 | easy | Name a Pixar character
+notes: Characters from Pixar feature films
+Woody | C
+Buzz Lightyear | Buzz | C
+Nemo | C
+Dory | C
+Lightning McQueen | C
+Mike Wazowski | Mike | C
+Sulley | James P. Sullivan | C
+WALL-E | U
+Remy | U
+Mater | Tow Mater | U
+Mr. Incredible | Bob Parr | U
+Elastigirl | Helen Parr | U
+Carl Fredricksen | Carl | U
+Joy | U
+Marlin | U
+Boo | U
+Edna Mode | U
+Dash | R
+Violet | R
+Jack-Jack | R
+Russell | R
+Merida | R
+Miguel | Miguel Rivera | R
+Sadness | R
+Anger | R
+Syndrome | E
+Randall Boggs | Randall | E
+Anxiety | E
+Bing Bong | E
+Crush | E
+EVE | E
+Flik | L
+Hopper | L
+Alfredo Linguini | Linguini | L
+Heimlich | M
+Dante | M
+
+## film-0034 | easy | Name a Looney Tunes character
+Bugs Bunny | C
+Daffy Duck | C
+Porky Pig | C
+Tweety | Tweety Bird | C
+Sylvester | Sylvester the Cat | C
+Road Runner | C
+Wile E. Coyote | C
+Tasmanian Devil | Taz | U
+Elmer Fudd | U
+Yosemite Sam | U
+Speedy Gonzales | U
+Foghorn Leghorn | U
+Pepé Le Pew | U
+Marvin the Martian | U
+Lola Bunny | R
+Granny | R
+Gossamer | R
+Michigan J. Frog | R
+Henery Hawk | R
+Ralph Wolf | E
+Sam Sheepdog | E
+Hector the Bulldog | Hector | E
+Penelope Pussycat | E
+Barnyard Dawg | E
+Cecil Turtle | L
+Beaky Buzzard | L
+Witch Hazel | L
+Bosko | M
+Claude Cat | M
+
+## film-0035 | hard | Name an actor who won the Oscar for Best Actor
+notes: As of the 2025 ceremony
+Leonardo DiCaprio | DiCaprio | C
+Tom Hanks | Hanks | C
+Denzel Washington | C
+Jack Nicholson | Nicholson | C
+Marlon Brando | Brando | C
+Anthony Hopkins | C
+Daniel Day-Lewis | Day-Lewis | C
+Al Pacino | Pacino | C
+Joaquin Phoenix | U
+Matthew McConaughey | McConaughey | U
+Russell Crowe | U
+Eddie Redmayne | Redmayne | U
+Rami Malek | Malek | U
+Gary Oldman | Oldman | U
+Will Smith | U
+Cillian Murphy | U
+Robert De Niro | De Niro | R
+Dustin Hoffman | R
+Sean Penn | R
+Brendan Fraser | R
+Kevin Spacey | Spacey | R
+Jamie Foxx | R
+Nicolas Cage | R
+Colin Firth | R
+Adrien Brody | E
+Philip Seymour Hoffman | E
+Forest Whitaker | E
+Jeff Bridges | E
+Casey Affleck | E
+Humphrey Bogart | Bogart | E
+Roberto Benigni | Benigni | L
+Jean Dujardin | Dujardin | L
+Ernest Borgnine | Borgnine | L
+Emil Jannings | Jannings | M
+Warner Baxter | M
+
+## film-0036 | medium | Name a Studio Ghibli film
+notes: Studio Ghibli features (Nausicaä counted)
+Spirited Away | C
+My Neighbor Totoro | My Neighbour Totoro; Totoro | C
+Princess Mononoke | C
+Howl's Moving Castle | C
+Kiki's Delivery Service | C
+Ponyo | C
+Grave of the Fireflies | U
+Castle in the Sky | Laputa | U
+The Wind Rises | U
+The Boy and the Heron | U
+Porco Rosso | U
+The Secret World of Arrietty | Arrietty | R
+Whisper of the Heart | R
+The Tale of the Princess Kaguya | Princess Kaguya | R
+The Cat Returns | R
+When Marnie Was There | R
+Pom Poko | E
+Only Yesterday | E
+Tales from Earthsea | E
+From Up on Poppy Hill | E
+My Neighbors the Yamadas | L
+Earwig and the Witch | L
+Nausicaä of the Valley of the Wind | Nausicaä | L
+Ocean Waves | M
+The Red Turtle | M
+
+## film-0037 | easy | Name a famous robot from film or TV
+R2-D2 | C
+C-3PO | C
+WALL-E | C
+The Terminator | T-800 | C
+RoboCop | C
+Optimus Prime | C
+Bender | C
+EVE | U
+Johnny 5 | Number 5 | U
+Baymax | U
+The Iron Giant | U
+HAL 9000 | HAL | U
+Megatron | U
+Bumblebee | U
+Data | U
+Robby the Robot | R
+BB-8 | R
+Marvin the Paranoid Android | Marvin | R
+K-2SO | R
+Ultron | R
+Rosie | Rosie the Robot | R
+Gort | R
+M3GAN | Megan | R
+Maria | E
+Sonny | E
+Ava | E
+Kryten | E
+Twiki | E
+Dot Matrix | L
+Gigolo Joe | L
+Box | L
+Huey | M
+Tik-Tok | M
+
+## film-0038 | easy | Name a Stranger Things character
+notes: As of 2025
+Eleven | El; Jane Hopper | C
+Mike Wheeler | Mike | C
+Dustin Henderson | Dustin | C
+Lucas Sinclair | Lucas | C
+Will Byers | Will | C
+Jim Hopper | Hopper; Chief Hopper | C
+Joyce Byers | Joyce | C
+Steve Harrington | Steve | U
+Nancy Wheeler | Nancy | U
+Jonathan Byers | Jonathan | U
+Max Mayfield | Max | U
+Vecna | Henry Creel; One | U
+Eddie Munson | Eddie | U
+Robin Buckley | Robin | U
+Demogorgon | U
+Billy Hargrove | Billy | R
+Erica Sinclair | Erica | R
+Murray Bauman | Murray | R
+Dr. Brenner | Martin Brenner; Papa | R
+Barb | Barbara Holland | R
+Argyle | R
+Mind Flayer | R
+Bob Newby | Bob | E
+Karen Wheeler | E
+Holly Wheeler | Holly | E
+Alexei | E
+Kali | Eight | E
+Ted Wheeler | E
+Benny Hammond | Benny | L
+Jason Carver | L
+Dr. Owens | L
+Suzie | M
+Keith | M
+
+## film-0039 | hard | Name a film that won the Oscar for Best Animated Feature
+notes: As of the 2025 ceremony
+Shrek | C
+Frozen | C
+Toy Story 3 | C
+Up | C
+Finding Nemo | C
+Coco | C
+Spirited Away | C
+The Incredibles | U
+Ratatouille | U
+WALL-E | U
+Inside Out | U
+Zootopia | Zootropolis | U
+Encanto | U
+Spider-Man: Into the Spider-Verse | Into the Spider-Verse | U
+Toy Story 4 | R
+Big Hero 6 | R
+Brave | R
+Soul | R
+Happy Feet | R
+Wallace & Gromit: The Curse of the Were-Rabbit | The Curse of the Were-Rabbit | E
+The Boy and the Heron | E
+Guillermo del Toro's Pinocchio | Pinocchio | L
+Rango | L
+Flow | M
+
+## film-0040 | medium | Name a famous TV detective
+notes: Detective characters from TV series
+Sherlock Holmes | Sherlock | C
+Columbo | C
+Hercule Poirot | Poirot | C
+Miss Marple | Marple | C
+Jessica Fletcher | C
+Thomas Magnum | Magnum; Magnum P.I. | C
+Inspector Morse | Morse | U
+Kojak | U
+Jake Peralta | U
+Adrian Monk | Monk | U
+Rust Cohle | U
+Jim Rockford | Rockford | U
+Shawn Spencer | U
+Fox Mulder | Mulder | R
+Dana Scully | Scully | R
+Lennie Briscoe | R
+Olivia Benson | R
+Veronica Mars | R
+Jack Frost | R
+John Luther | Luther | R
+Ironside | E
+Christine Cagney | Cagney | E
+Mary Beth Lacey | Lacey | E
+Jane Tennison | E
+Tom Barnaby | Barnaby | E
+Vic Mackey | E
+Inspector Lynley | Lynley | L
+Jimmy McNulty | McNulty | L
+Sarah Lund | L
+Cormoran Strike | M
+Adam Dalgliesh | Dalgliesh | M
