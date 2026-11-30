@@ -137,3 +137,21 @@ export function stopMusic() {
   if (musicTimer) clearInterval(musicTimer);
   musicTimer = null;
 }
+
+/** Recorded sound clips in /public/sounds (ogg + mp3 so every browser can play one). */
+const clipCache = new Map<string, HTMLAudioElement>();
+export function playClip(name: "epic-answer", volume = 0.9) {
+  if (getPrefs().muted || typeof Audio === "undefined") return;
+  try {
+    let a = clipCache.get(name);
+    if (!a) {
+      a = new Audio();
+      a.src = a.canPlayType('audio/ogg; codecs="opus"') ? `/sounds/${name}.ogg` : `/sounds/${name}.mp3`;
+      a.preload = "auto";
+      clipCache.set(name, a);
+    }
+    a.volume = volume;
+    a.currentTime = 0;
+    void a.play().catch(() => {});
+  } catch {}
+}

@@ -5,8 +5,8 @@ import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
-import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
-import { play, playLoot } from "@/lib/client/sfx";
+import { SLOT_META, TIER_BY_ID, TIER_RANK, TRIVIA, type Tier } from "@/lib/game/config";
+import { play, playClip, playLoot } from "@/lib/client/sfx";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import type { RetryResult } from "@/lib/server/run";
 import type { BonusState } from "@/lib/server/bonus";
@@ -273,7 +273,9 @@ function Reveal({ result, cls, onNext, busy, nextLabel }: { result: AnswerResult
       play("wrong");
       return;
     }
-    play("correct");
+    // Epic, Legendary or Mythic answer → the special recorded sound
+    if (result.tier && TIER_RANK[result.tier] >= TIER_RANK.epic) playClip("epic-answer");
+    else play("correct");
     const t = setTimeout(() => {
       setOpened(true);
       if (result.item?.tier !== "lasauge") playLoot(result.item?.tier ?? result.tier!);
