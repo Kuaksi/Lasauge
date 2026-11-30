@@ -6,6 +6,7 @@ import { Logo } from "@/components/ui/Logo";
 import { useGame } from "./GameContext";
 
 const TABS = [
+  { href: "/hub", label: "Town", icon: "🏛" },
   { href: "/hero", label: "Hero", icon: "🧙" },
   { href: "/quest", label: "Quest", icon: "📜" },
   { href: "/battle", label: "Battle", icon: "⚔" },
@@ -21,18 +22,18 @@ export function BottomNav() {
   const { hero } = useGame();
   const questAvailable = !hero.quest.finished;
   return (
-    <nav aria-label="Main" className="sticky bottom-0 z-40 border-t-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#1d2224] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#1d2224]">
+    <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 sm:sticky sm:inset-x-auto border-t-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#1d2224] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#1d2224]">
       <Link href="/hub" aria-label="Lasauge — town square" className="hidden px-3 pb-3 pt-5 focus-pixel lg:block"><Logo scale={1} /></Link>
-      <ul className="grid grid-cols-7 lg:grid-cols-1 lg:gap-1 lg:px-2">
+      <ul className="grid grid-cols-8 lg:grid-cols-1 lg:gap-1 lg:px-2">
         {TABS.map((t) => {
-          const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/"));
+          const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/")) || (t.href === "/hub" && path.startsWith("/town/"));
           return (
             <li key={t.href} className={cn("pcOnly" in t && "hidden lg:block")}>
               <Link
                 href={t.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative flex flex-col items-center gap-0.5 py-2 font-pixel text-[11px] focus-pixel lg:flex-row lg:gap-3 lg:rounded lg:px-3 lg:py-2.5 lg:text-[16px] lg:hover:bg-black/20",
+                  "relative flex flex-col items-center gap-0.5 py-2 font-pixel text-[10px] min-[420px]:text-[11px] focus-pixel lg:flex-row lg:gap-3 lg:rounded lg:px-3 lg:py-2.5 lg:text-[16px] lg:hover:bg-black/20",
                   active ? "text-gold-300 lg:bg-black/30" : "text-[#b9c5c9]",
                 )}
               >
