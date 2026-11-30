@@ -17,7 +17,8 @@ export function ItemFrame({ tier, children, size = 64, className, label, badge }
     <div
       className={cn(
         "item-frame relative flex items-center justify-center pixelated",
-        tier === "legendary" && "glow-legendary",
+        tier === "epic" && "glow-epic",
+        tier === "legendary" && "glow-legendary shine-legendary",
         tier === "mythic" && "glow-mythic",
         tier === "lasauge" && "glow-lasauge",
         className,

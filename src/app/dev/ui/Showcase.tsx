@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { ItemCard } from "@/components/game/ItemCard";
 import { Button, ItemFrame, Modal, Panel, Parchment, StatBar, TierBadge, Tooltip, useToast } from "@/components/ui";
 import { TIERS } from "@/lib/game/config";
 
@@ -43,6 +44,9 @@ export function Showcase() {
           ))}
           <ItemFrame tier="empty" />
         </div>
+        <div className="mt-4 space-y-3" data-testid="item-cards">
+          {SAMPLE_ITEMS.map((it) => <ItemCard key={it.id} item={it} cls="warrior" />)}
+        </div>
       </Panel>
 
       <Panel title="Bars">
@@ -71,3 +75,13 @@ export function Showcase() {
     </main>
   );
 }
+
+const sample = (id: string, tier: "rare" | "epic" | "legendary" | "mythic", name: string, slot: "weapon" | "helmet" = "weapon") => ({
+  id, slot, tier, name, baseType: "Longsword", itemLevel: 24, upgradeLevel: 0, stats: { str: 30, sta: 22, attack: 40 },
+  uniqueEffect: null, setId: null, uniqueId: null, cosmeticId: null, equipped: false, power: 180,
+});
+const SAMPLE_ITEMS = [
+  sample("r", "rare", "Rare Tempered Longsword of Power"),
+  sample("e", "epic", "Valyrian Steel Longsword"),
+  sample("l", "legendary", "Kratos' Greathelm", "helmet"),
+];

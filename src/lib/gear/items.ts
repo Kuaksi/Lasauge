@@ -2,6 +2,7 @@ import { CLASSES, type ClassId, type PrimaryStat } from "@/lib/character/classes
 import { GEAR, TIER_BY_ID, type Slot, type Tier } from "@/lib/game/config";
 import { ARMOR_FAMILY_BY_CLASS } from "@/lib/sprites/hero-manifest";
 import gearNames from "../../../data/gear-names.json";
+import { EPIC_REFS, LEGENDARY_REFS } from "./references";
 import { SETS, type GearSet, type SetFocus } from "./sets";
 import type { UniqueDef } from "./uniques";
 
@@ -189,7 +190,10 @@ export function generateItem(opts: { cls: ClassId; slot: Slot; tier: Tier; itemL
   const suffix = TIER_BY_ID[tier].secondaryStats >= 1 && !opts.starter ? ` ${FOCUS_SUFFIX[focus]}` : "";
   const tierWord = tier === "common" ? "" : `${TIER_BY_ID[tier].label} `;
   const generatedName = `${tierWord}${adj} ${baseType}${suffix}`;
-  const name = set ? `${set.name} ${baseType}` : namePool.length ? pick(rand, namePool) : generatedName;
+  // Epic / Legendary: movie & game references (sets keep their set name)
+  const refName =
+    opts.starter || set ? null : tier === "epic" ? `${pick(rand, EPIC_REFS).prefix} ${baseType}` : tier === "legendary" ? `${pick(rand, LEGENDARY_REFS[cls]).prefix} ${baseType}` : null;
+  const name = set ? `${set.name} ${baseType}` : refName ?? (namePool.length ? pick(rand, namePool) : generatedName);
   const uniqueEffect = tier === "mythic" && (slot === "amulet" || slot === "weapon" || slot === "ring" || rand() < 0.5) ? pick(rand, UNIQUE_EFFECTS[cls]) : null;
   return { slot, tier, baseType, name, itemLevel, stats, uniqueEffect, setId: set?.id ?? null, uniqueId: null };
 }
