@@ -1,12 +1,10 @@
 import { expect, test } from "@playwright/test";
-import { latestMailLink, signUp, uniqueEmail } from "./helpers";
+import { signUp } from "./helpers";
 
 test.setTimeout(180_000);
 
-test("core loop: sign up → create hero → daily trivia → equip gear → boss stage fight", async ({ page, request }) => {
-  const email = uniqueEmail("loop");
-  await signUp(page, email);
-  await page.goto(await latestMailLink(request, email, /verify/i));
+test("core loop: sign up → create hero → daily trivia → equip gear → boss stage fight", async ({ page }) => {
+  await signUp(page, "loop");
 
   // character
   await page.goto("/create");
@@ -44,7 +42,7 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
 
   // bag: equip whatever is there
   await page.goto("/bag");
-  await expect(page.getByText(/^Bag/)).toBeVisible();
+  await expect(page.getByRole("tablist", { name: "Bag sections" })).toBeVisible();
   const bagItem = page.locator("ul li button").first();
   if (await bagItem.isVisible().catch(() => false)) {
     await bagItem.click();

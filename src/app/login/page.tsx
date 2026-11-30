@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AuthShell } from "@/components/auth/AuthShell";
 import { getSession } from "@/lib/auth/session";
@@ -10,7 +9,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   if (await getSession()) redirect("/hub");
   const { next } = await searchParams;
   return (
-    <AuthShell title="Welcome Back" footer={<>New here? <Link className="text-gold-300 underline" href="/signup">Create an account</Link></>}>
+    <AuthShell title="Who Are You?">
       <LoginForm next={next} />
     </AuthShell>
   );

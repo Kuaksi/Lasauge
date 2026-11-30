@@ -1,52 +1,38 @@
 import { expect, test } from "@playwright/test";
-import { latestMailLink, signUp, uniqueEmail } from "./helpers";
+import { signUp } from "./helpers";
 
-test("sign up, verify email, log out, reset password, log in", async ({ page, request }) => {
-  const email = uniqueEmail("auth");
-  await signUp(page, email);
+test("name login: new hero, remembered on the device, same name on another device = same account", async ({ page, browser }) => {
+  const name = await signUp(page, "auth");
 
-  // Email verification
-  const verifyLink = await latestMailLink(request, email, /verify/i);
-  await page.goto(verifyLink);
+  // Settings shows the name, no email/password sections
   await page.goto("/settings");
-  await expect(page.getByText("✓ verified")).toBeVisible();
+  await expect(page.getByText(`Playing as ${name}`)).toBeVisible();
+  await expect(page.getByText("Change Password")).toHaveCount(0);
 
-  // Log out
+  // Log out: the name is remembered on this device
   await page.getByRole("button", { name: "Log out" }).click();
   await expect(page).toHaveURL(/\/$/);
-
-  // Forgot password
-  await page.goto("/forgot-password");
-  await page.getByLabel("Email").fill(email);
-  await page.getByRole("button", { name: "Send reset link" }).click();
-  await expect(page.getByText(/reset link is on its way/)).toBeVisible();
-  const resetLink = await latestMailLink(request, email, /reset/i);
-  await page.goto(resetLink);
-  await expect(page).toHaveURL(/reset-password\?token=/);
-  await page.getByLabel("New password", { exact: true }).fill("N3w-Shiny-Pass!");
-  await page.getByLabel("Confirm new password").fill("N3w-Shiny-Pass!");
-  await page.getByRole("button", { name: "Set new password" }).click();
-  await expect(page.getByText("Password updated")).toBeVisible();
-
-  // Old password fails, new one works
   await page.goto("/login");
-  await page.getByLabel("Email").fill(email);
-  await page.getByLabel("Password").fill("Sw0rdfish-Raid!");
-  await page.getByRole("button", { name: "Log In" }).click();
-  await expect(page.locator("p[role=alert]")).toBeVisible();
-  await page.getByLabel("Password").fill("N3w-Shiny-Pass!");
-  await page.getByRole("button", { name: "Log In" }).click();
+  await page.getByRole("button", { name: `▶ Continue as ${name}` }).click();
   await expect(page).toHaveURL(/\/(create|hub)/);
+
+  // Another device: typing the same name (different case/spacing) opens the same account
+  const other = await browser.newContext();
+  const p2 = await other.newPage();
+  await p2.goto("/login");
+  await p2.getByLabel("Your name").fill(`  ${name.toUpperCase()} `);
+  await p2.getByRole("button", { name: "Play", exact: true }).click();
+  await expect(p2).toHaveURL(/\/(create|hub)/);
+  await p2.goto("/settings");
+  await expect(p2.getByText(`Playing as ${name}`)).toBeVisible();
+  await other.close();
 });
 
-test("rejects common passwords and requires terms", async ({ page }) => {
-  await page.goto("/signup");
-  await page.getByLabel("Email").fill(uniqueEmail("weak"));
-  await page.getByLabel("Password", { exact: true }).fill("password123");
-  await page.getByLabel("Confirm password").fill("password123");
-  await page.getByRole("checkbox").check();
-  await page.getByRole("button", { name: "Create Account" }).click();
-  await expect(page.locator("p[role=alert]")).toContainText(/too common/i);
+test("rejects names that are too short", async ({ page }) => {
+  await page.goto("/login");
+  await page.getByLabel("Your name").fill("!");
+  await page.getByRole("button", { name: "Play", exact: true }).click();
+  await expect(page.locator("p[role=alert]")).toContainText(/2–20/);
 });
 
 test("signed-out users are sent to login", async ({ page }) => {

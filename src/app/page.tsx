@@ -27,8 +27,7 @@ export default async function Landing() {
         </div>
       </Panel>
       <div className="flex w-full flex-col gap-3">
-        <Link href="/signup"><Button size="lg" block>Start Your Legend</Button></Link>
-        <Link href="/login"><Button variant="dark" block>Log In</Button></Link>
+        <Link href="/login"><Button size="lg" block>Play</Button></Link>
       </div>
     </main>
   );

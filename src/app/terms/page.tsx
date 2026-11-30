@@ -15,7 +15,7 @@ export default function TermsPage() {
           <p>All game art, music and text are original or used under permissive licenses (see Credits). Game titles mentioned in questions belong to their owners.</p>
         </div>
       </Panel>
-      <p className="text-center"><Link className="text-gold-300 underline" href="/signup">Back</Link></p>
+      <p className="text-center"><Link className="text-gold-300 underline" href="/login">Back</Link></p>
     </main>
   );
 }

@@ -14,7 +14,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-export function SettingsClient({ email, emailVerified }: { email: string; emailVerified: boolean }) {
+export function SettingsClient({ email, emailVerified, nameLogin }: { email: string; emailVerified: boolean; nameLogin: string | null }) {
   const router = useRouter();
   const [pwMsg, setPwMsg] = useState<{ ok?: string; err?: string }>({});
   const [emailMsg, setEmailMsg] = useState<{ ok?: string; err?: string }>({});
@@ -56,7 +56,7 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     if (String(f.get("confirmText")).trim().toUpperCase() !== "DELETE") return setDeleteErr('Type DELETE to confirm.');
-    const { error } = await authClient.deleteUser({ password: String(f.get("password")) });
+    const { error } = await authClient.deleteUser(nameLogin ? {} : { password: String(f.get("password")) });
     if (error) return setDeleteErr(error.message ?? "Could not delete account.");
     router.push("/?deleted=1");
     router.refresh();
@@ -80,11 +80,15 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
       <h1 className="font-pixel text-2xl text-gold-300">Settings</h1>
 
       <Section title="Account">
+        {nameLogin ? (
+          <p className="text-[15px]">Playing as <b>{nameLogin}</b>. Type this name on any device to play the same hero.</p>
+        ) : (
         <p className="text-[15px]">
           Signed in as <b>{email}</b>{" "}
           {emailVerified ? <span className="text-[#7be38a]">✓ verified</span> : <span className="text-[#ffb3a8]">✗ not verified</span>}
         </p>
-        {!emailVerified && (
+        )}
+        {!emailVerified && !nameLogin && (
           <div className="mt-3 space-y-2">
             <p className="text-[13px] text-[#d8cdb4]">Verify your email so your daily runs count on the leaderboards.</p>
             <Button size="sm" variant="blue" onClick={resendVerification}>Resend verification email</Button>
@@ -94,6 +98,7 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
         <div className="mt-4"><Button size="sm" variant="dark" onClick={signOut}>Log out</Button></div>
       </Section>
 
+      {!nameLogin && (<>
       <Section title="Change Password">
         <form onSubmit={changePassword} className="space-y-3">
           <Field label="Current password"><input className="input-pixel" name="currentPassword" type="password" autoComplete="current-password" required /></Field>
@@ -113,6 +118,7 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
           <Button type="submit">Change email</Button>
         </form>
       </Section>
+      </>)}
 
       <PreferencesPanel />
 
@@ -126,7 +132,7 @@ export function SettingsClient({ email, emailVerified }: { email: string; emailV
       <Modal open={deleteOpen} onClose={() => setDeleteOpen(false)} title="Delete Account?">
         <form onSubmit={deleteAccount} className="space-y-3">
           <p className="text-[14px]">Your hero and everything they own will be gone forever.</p>
-          <Field label="Password"><input className="input-pixel" name="password" type="password" autoComplete="current-password" required /></Field>
+          {!nameLogin && <Field label="Password"><input className="input-pixel" name="password" type="password" autoComplete="current-password" required /></Field>}
           <Field label='Type "DELETE" to confirm'><input className="input-pixel" name="confirmText" required /></Field>
           <FormError message={deleteErr} />
           <Button type="submit" variant="red" block>Delete forever</Button>
