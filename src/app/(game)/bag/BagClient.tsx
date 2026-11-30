@@ -110,8 +110,8 @@ export function BagClient() {
   const overfull = bag.length > inv.bagSize;
 
   return (
-    <div className="px-2 pt-3">
-      <div className="frame-parchment">
+    <div className="px-2 pt-3 lg:grid lg:grid-cols-[460px_minmax(0,1fr)] lg:items-start lg:gap-6 lg:px-0">
+      <div className="frame-parchment lg:sticky lg:top-24">
         {/* currency header like a ledger */}
         <div className="mb-2 grid grid-cols-2 gap-x-4 border-b-2 border-dashed border-[#b8955f] pb-1.5 font-pixel text-[15px]">
           <div className="flex justify-between"><span className="text-[#9b3b2c]">Gold</span><span>{inv.gold}</span></div>
@@ -165,7 +165,7 @@ export function BagClient() {
       </div>
 
       {/* bag */}
-      <div className="frame-parchment mt-3">
+      <div className="frame-parchment mt-3 lg:mt-0">
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-pixel text-[16px]">
             Bag <span className={cn("text-[13px]", overfull ? "text-[#b3261e]" : "text-[#6b4426]")}>{bag.length}/{inv.bagSize}</span>
@@ -188,7 +188,7 @@ export function BagClient() {
             <Button size="sm" variant="dark" onClick={() => markBelow("rare")}>≤ Rare</Button>
           </div>
         )}
-        <ul className="grid grid-cols-5 gap-1.5">
+        <ul className="grid grid-cols-5 gap-1.5 lg:grid-cols-6 xl:grid-cols-8">
           {Array.from({ length: Math.max(inv.bagSize, bag.length) }, (_, i) => {
             const it = bag[i];
             if (!it) return <li key={`empty-${i}`} className="aspect-square rounded-[6px] border-[3px] border-dashed border-[#d2b98a] bg-[#ead8ad]/60" aria-hidden />;

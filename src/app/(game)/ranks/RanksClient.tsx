@@ -35,7 +35,7 @@ export function RanksClient() {
   const raid = kind.startsWith("raid:") ? BOSSES[Number(kind.slice(5)) - 1] : null;
   const unit = kind === "stage" ? "boss" : raid ? "turns" : "pts";
   return (
-    <div className="px-3 pb-6 pt-3">
+    <div className="px-3 pb-6 pt-3 lg:mx-auto lg:max-w-[880px]">
       <div role="tablist" aria-label="Leaderboards" className="flex flex-wrap gap-1.5">
         {TABS.map((t) => (
           <button key={t.kind} role="tab" aria-selected={kind === t.kind} onClick={() => { setBoard(null); setKind(t.kind); }} className={cn("btn-pixel px-2.5 py-1.5 text-[12px]", kind === t.kind ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>{t.label}</button>

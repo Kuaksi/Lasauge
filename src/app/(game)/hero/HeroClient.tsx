@@ -100,9 +100,9 @@ export function HeroClient() {
   const left = talents ? talents.total - talents.spent : 0;
 
   return (
-    <div className="space-y-2 px-3 pb-6 pt-3">
+    <div className="space-y-2 px-3 pb-6 pt-3 lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:space-y-0 lg:px-0">
       {/* Preview stage */}
-      <section aria-label="Hero preview" className="overflow-hidden rounded-[10px] border-4 border-[#24304d] bg-[#24304d] shadow-[0_4px_0_#141a2c]">
+      <section aria-label="Hero preview" className="lg:col-start-1 lg:row-start-1 overflow-hidden rounded-[10px] border-4 border-[#24304d] bg-[#24304d] shadow-[0_4px_0_#141a2c]">
         <div className="flex items-center justify-between bg-[#2f3f66] px-3 py-1.5">
           <div>
             <p className="font-pixel text-[17px] text-white">{hero.name}</p>
@@ -133,7 +133,7 @@ export function HeroClient() {
         </div>
       </section>
 
-      <Panel title="Race" className="mt-10">
+      <Panel title="Race" className="mt-10 lg:col-start-1 lg:row-start-2">
         <div role="radiogroup" aria-label="Race" className="grid grid-cols-4 gap-1.5">
           {RACE_IDS.map((r) => (
             <button
@@ -153,7 +153,7 @@ export function HeroClient() {
       </Panel>
 
       {stats && (
-        <Panel title="Stats" className="mt-10">
+        <Panel title="Stats" className="mt-10 lg:col-start-2 lg:row-start-1">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-[14px]">
             {[
               ["❤ HP", stats.hp],
@@ -193,7 +193,7 @@ export function HeroClient() {
       )}
 
       {pets && (
-        <Panel title="Pets" className="mt-10">
+        <Panel title="Pets" className="mt-10 lg:col-start-2 lg:row-start-2">
           <p className="mb-2 text-[12px] text-[#c9c3b6]">Rare daily answers can hatch pet eggs (7-day streaks too). Your active pet fights beside you every turn and gives a small HP and crit bonus.</p>
           <ul className="grid grid-cols-4 gap-1.5">
             {pets.pets.map((p) => (
@@ -239,7 +239,7 @@ export function HeroClient() {
       </Modal>
 
       {talents && (
-        <Panel title="Ability Tree" className="mt-10">
+        <Panel title="Ability Tree" className="mt-10 lg:col-span-2 lg:row-start-3">
           <div className="mb-3 flex items-center justify-between">
             <p className="font-pixel text-[14px]">
               Points: <span className={left > 0 ? "text-[#8fd3ff]" : ""}>{left}</span> / {talents.total}

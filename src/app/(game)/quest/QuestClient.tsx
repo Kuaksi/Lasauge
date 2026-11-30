@@ -105,7 +105,7 @@ export function QuestClient() {
     );
 
   return (
-    <div className="px-3 pt-3">
+    <div className="px-3 pt-3 lg:mx-auto lg:max-w-[760px] lg:pt-8">
       <Progress state={state} reveal={phase.kind === "reveal" ? phase.result : null} />
       {phase.kind === "intro" && <Intro state={state} onStart={start} busy={busy} />}
       {phase.kind === "question" && state.current && <QuestionCard key={state.current.index} q={state.current} total={state.total} onSubmit={submit} busy={busy} />}

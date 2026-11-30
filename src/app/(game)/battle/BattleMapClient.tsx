@@ -39,8 +39,8 @@ export function BattleMapClient() {
   if (!data) return <p className="p-6 text-center font-pixel text-gold-300">Unfolding the map…</p>;
   const next = data.highestStage + 1;
   return (
-    <div className="space-y-4 px-3 pb-6 pt-3">
-      <div className="flex items-center justify-between font-pixel text-[13px]">
+    <div className="space-y-4 px-3 pb-6 pt-3 lg:grid lg:grid-cols-2 lg:items-start lg:gap-5 lg:space-y-0 lg:px-0">
+      <div className="flex items-center justify-between font-pixel text-[13px] lg:col-span-2">
         <span>⭐ Power <b className="text-gold-300">{data.power}</b></span>
         <span className="text-[#8fc3ff]">⚡ {data.stamina.remaining}/{data.stamina.max} attempts</span>
       </div>
