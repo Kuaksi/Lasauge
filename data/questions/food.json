@@ -22195,5 +22195,2478 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "food-0041",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Name an Italian cheese",
+    "answers": [
+      {
+        "canonical": "Mozzarella",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Parmesan",
+        "aliases": [
+          "Parmigiano-Reggiano",
+          "Parmigiano"
+        ],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gorgonzola",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ricotta",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mascarpone",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pecorino Romano",
+        "aliases": [
+          "Pecorino"
+        ],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Provolone",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Burrata",
+        "aliases": [],
+        "seedPopularity": 0.067,
+        "tier": "common"
+      },
+      {
+        "canonical": "Grana Padano",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Asiago",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fontina",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Taleggio",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scamorza",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bocconcini",
+        "aliases": [],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mozzarella di bufala",
+        "aliases": [
+          "buffalo mozzarella"
+        ],
+        "seedPopularity": 0.0268,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stracciatella",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caciocavallo",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fior di latte",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ricotta salata",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bel Paese",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pecorino Sardo",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pecorino Toscano",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stracchino",
+        "aliases": [
+          "crescenza"
+        ],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Robiola",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Provola",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Montasio",
+        "aliases": [],
+        "seedPopularity": 0.0134,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Castelmagno",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fiore Sardo",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Toma",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fontal",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ragusano",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Piave",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bra",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Squacquerone",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caciotta",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Raschera",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bitto",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Valtellina Casera",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quartirolo",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Casu marzu",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Formaggio di fossa",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Monte Veronese",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puzzone di Moena",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Burrino",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Murazzano",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vezzena",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Montebore",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0042",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Name a red wine grape variety",
+    "answers": [
+      {
+        "canonical": "Merlot",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cabernet Sauvignon",
+        "aliases": [
+          "Cabernet"
+        ],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pinot Noir",
+        "aliases": [
+          "Spätburgunder"
+        ],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shiraz",
+        "aliases": [
+          "Syrah"
+        ],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Malbec",
+        "aliases": [],
+        "seedPopularity": 0.0861,
+        "tier": "common"
+      },
+      {
+        "canonical": "Zinfandel",
+        "aliases": [
+          "Primitivo"
+        ],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sangiovese",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tempranillo",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grenache",
+        "aliases": [
+          "Garnacha"
+        ],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nebbiolo",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cabernet Franc",
+        "aliases": [],
+        "seedPopularity": 0.0344,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gamay",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barbera",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carménère",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mourvèdre",
+        "aliases": [
+          "Monastrell",
+          "Mataro"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pinotage",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Petite Sirah",
+        "aliases": [
+          "Durif"
+        ],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Montepulciano",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lambrusco",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Petit Verdot",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dolcetto",
+        "aliases": [],
+        "seedPopularity": 0.0172,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Touriga Nacional",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Carignan",
+        "aliases": [
+          "Cariñena",
+          "Mazuelo"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cinsault",
+        "aliases": [
+          "Cinsaut"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tannat",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nero d'Avola",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aglianico",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Corvina",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Blaufränkisch",
+        "aliases": [
+          "Lemberger",
+          "Kékfrankos"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zweigelt",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pinot Meunier",
+        "aliases": [
+          "Meunier"
+        ],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saperavi",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xinomavro",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Agiorgitiko",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mencía",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bonarda",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sagrantino",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lagrein",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Teroldego",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Négrette",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tinta Roriz",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Baga",
+        "aliases": [],
+        "seedPopularity": 0.0086,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Plavac Mali",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Norton",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Schiava",
+        "aliases": [
+          "Vernatsch"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0043",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Name a white wine grape variety",
+    "answers": [
+      {
+        "canonical": "Chardonnay",
+        "aliases": [],
+        "seedPopularity": 0.0774,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sauvignon Blanc",
+        "aliases": [],
+        "seedPopularity": 0.0774,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pinot Grigio",
+        "aliases": [
+          "Pinot Gris"
+        ],
+        "seedPopularity": 0.0774,
+        "tier": "common"
+      },
+      {
+        "canonical": "Riesling",
+        "aliases": [],
+        "seedPopularity": 0.0774,
+        "tier": "common"
+      },
+      {
+        "canonical": "Moscato",
+        "aliases": [
+          "Muscat",
+          "Moscatel"
+        ],
+        "seedPopularity": 0.0774,
+        "tier": "common"
+      },
+      {
+        "canonical": "Prosecco",
+        "aliases": [
+          "Glera"
+        ],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gewürztraminer",
+        "aliases": [],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chenin Blanc",
+        "aliases": [],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Viognier",
+        "aliases": [],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sémillon",
+        "aliases": [],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Albariño",
+        "aliases": [
+          "Alvarinho"
+        ],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grüner Veltliner",
+        "aliases": [],
+        "seedPopularity": 0.031,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pinot Blanc",
+        "aliases": [
+          "Pinot Bianco",
+          "Weissburgunder"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trebbiano",
+        "aliases": [
+          "Ugni Blanc"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vermentino",
+        "aliases": [
+          "Rolle"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Muscadet",
+        "aliases": [
+          "Melon de Bourgogne"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Torrontés",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Verdejo",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Marsanne",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Roussanne",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Garganega",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Furmint",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Müller-Thurgau",
+        "aliases": [
+          "Rivaner"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sylvaner",
+        "aliases": [
+          "Silvaner"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grenache Blanc",
+        "aliases": [
+          "Garnacha Blanca"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Palomino",
+        "aliases": [],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pedro Ximénez",
+        "aliases": [
+          "PX"
+        ],
+        "seedPopularity": 0.0155,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Assyrtiko",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fiano",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Greco",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cortese",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arneis",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Verdicchio",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Picpoul",
+        "aliases": [
+          "Piquepoul"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Colombard",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aligoté",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Macabeo",
+        "aliases": [
+          "Viura"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xarel·lo",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Parellada",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Malvasia",
+        "aliases": [
+          "Malmsey"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Godello",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seyval Blanc",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vidal Blanc",
+        "aliases": [
+          "Vidal"
+        ],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Verdelho",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Savagnin",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pecorino",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Falanghina",
+        "aliases": [],
+        "seedPopularity": 0.0077,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Petit Manseng",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kerner",
+        "aliases": [],
+        "seedPopularity": 0.0039,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rkatsiteli",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0044",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Name a cruciferous vegetable (the cabbage family)",
+    "answers": [
+      {
+        "canonical": "Broccoli",
+        "aliases": [],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cauliflower",
+        "aliases": [],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cabbage",
+        "aliases": [],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kale",
+        "aliases": [],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Brussels sprouts",
+        "aliases": [
+          "brussel sprouts"
+        ],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bok choy",
+        "aliases": [
+          "pak choi"
+        ],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Radish",
+        "aliases": [],
+        "seedPopularity": 0.0724,
+        "tier": "common"
+      },
+      {
+        "canonical": "Turnip",
+        "aliases": [],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Arugula",
+        "aliases": [
+          "rocket"
+        ],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Watercress",
+        "aliases": [],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kohlrabi",
+        "aliases": [],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Collard greens",
+        "aliases": [
+          "collards"
+        ],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rutabaga",
+        "aliases": [
+          "swede"
+        ],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Horseradish",
+        "aliases": [],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Napa cabbage",
+        "aliases": [
+          "Chinese cabbage"
+        ],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Red cabbage",
+        "aliases": [],
+        "seedPopularity": 0.029,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wasabi",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mustard greens",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Romanesco",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Broccoli rabe",
+        "aliases": [
+          "rapini"
+        ],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Broccolini",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Savoy cabbage",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Daikon",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gai lan",
+        "aliases": [
+          "Chinese broccoli",
+          "kai-lan"
+        ],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Garden cress",
+        "aliases": [
+          "cress"
+        ],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Choy sum",
+        "aliases": [],
+        "seedPopularity": 0.0145,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mizuna",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tatsoi",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Land cress",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Komatsuna",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maca",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tronchuda cabbage",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black radish",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sea kale",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kalettes",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cavolo nero",
+        "aliases": [
+          "Tuscan kale",
+          "lacinato kale"
+        ],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Turnip greens",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rapeseed",
+        "aliases": [
+          "canola"
+        ],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sea rocket",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Shepherd's purse",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0045",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Name a herb used in cooking",
+    "answers": [
+      {
+        "canonical": "Basil",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Parsley",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Coriander",
+        "aliases": [
+          "cilantro"
+        ],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Thyme",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Rosemary",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mint",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Oregano",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sage",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dill",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chives",
+        "aliases": [],
+        "seedPopularity": 0.0588,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tarragon",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bay leaf",
+        "aliases": [
+          "bay",
+          "bay leaves"
+        ],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Marjoram",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lemongrass",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lemon balm",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fennel",
+        "aliases": [
+          "fennel fronds"
+        ],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thai basil",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spearmint",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Peppermint",
+        "aliases": [],
+        "seedPopularity": 0.0235,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Curry leaves",
+        "aliases": [
+          "curry leaf"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kaffir lime leaves",
+        "aliases": [
+          "makrut lime leaves",
+          "lime leaves"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chervil",
+        "aliases": [],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lovage",
+        "aliases": [],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sorrel",
+        "aliases": [],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Savory",
+        "aliases": [
+          "summer savory",
+          "winter savory"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lemon verbena",
+        "aliases": [],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Garlic chives",
+        "aliases": [],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shiso",
+        "aliases": [
+          "perilla"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Holy basil",
+        "aliases": [
+          "tulsi"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fenugreek leaves",
+        "aliases": [
+          "methi"
+        ],
+        "seedPopularity": 0.0118,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Epazote",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Borage",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hyssop",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Culantro",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vietnamese coriander",
+        "aliases": [
+          "rau ram"
+        ],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Angelica",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Salad burnet",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pandan",
+        "aliases": [
+          "pandan leaves"
+        ],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lemon thyme",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Za'atar",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mexican oregano",
+        "aliases": [],
+        "seedPopularity": 0.0059,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sweet cicely",
+        "aliases": [],
+        "seedPopularity": 0.0029,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hoja santa",
+        "aliases": [],
+        "seedPopularity": 0.0029,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lemon myrtle",
+        "aliases": [],
+        "seedPopularity": 0.001,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Leafy culinary herbs (spices like pepper or cinnamon don't count)"
+  },
+  {
+    "id": "food-0046",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Name a kind of chili pepper",
+    "answers": [
+      {
+        "canonical": "Jalapeño",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Habanero",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cayenne",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ghost pepper",
+        "aliases": [
+          "bhut jolokia"
+        ],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Carolina Reaper",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scotch bonnet",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Chipotle",
+        "aliases": [],
+        "seedPopularity": 0.0657,
+        "tier": "common"
+      },
+      {
+        "canonical": "Serrano",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Poblano",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bird's eye chili",
+        "aliases": [
+          "Thai chili"
+        ],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anaheim",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ancho",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tabasco",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Banana pepper",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pepperoncini",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Piri piri",
+        "aliases": [
+          "peri peri"
+        ],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paprika",
+        "aliases": [],
+        "seedPopularity": 0.0263,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Guajillo",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pasilla",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chile de árbol",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fresno",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hatch chile",
+        "aliases": [
+          "Hatch"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shishito",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Padrón",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trinidad Moruga Scorpion",
+        "aliases": [
+          "Trinidad Scorpion"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pepper X",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cherry pepper",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aleppo pepper",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kashmiri chili",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Espelette",
+        "aliases": [
+          "piment d'Espelette"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cascabel",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rocoto",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ají amarillo",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hungarian wax pepper",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Naga Viper",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mulato",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Datil",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Calabrian chili",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gochugaru",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manzano",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thai dragon",
+        "aliases": [],
+        "seedPopularity": 0.0066,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Peter pepper",
+        "aliases": [],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tepin",
+        "aliases": [
+          "chiltepin"
+        ],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Dorset Naga",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0047",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Name a Spanish dish",
+    "answers": [
+      {
+        "canonical": "Paella",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gazpacho",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tortilla española",
+        "aliases": [
+          "Spanish omelette",
+          "tortilla de patatas",
+          "tortilla"
+        ],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Churros",
+        "aliases": [
+          "churro"
+        ],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Patatas bravas",
+        "aliases": [
+          "bravas"
+        ],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jamón ibérico",
+        "aliases": [
+          "jamón",
+          "Iberian ham"
+        ],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Croquetas",
+        "aliases": [
+          "croquettes"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chorizo",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Albóndigas",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gambas al ajillo",
+        "aliases": [
+          "garlic prawns"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Calamares",
+        "aliases": [
+          "calamari",
+          "fried squid"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pimientos de Padrón",
+        "aliases": [
+          "Padron peppers"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sangria",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crema catalana",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pan con tomate",
+        "aliases": [
+          "pan tumaca",
+          "pa amb tomàquet"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pulpo a la gallega",
+        "aliases": [
+          "Galician octopus"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Salmorejo",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fabada asturiana",
+        "aliases": [
+          "fabada"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cocido madrileño",
+        "aliases": [
+          "cocido"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pisto",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ensaladilla rusa",
+        "aliases": [
+          "Russian salad"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Huevos rotos",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Empanada gallega",
+        "aliases": [
+          "empanada"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Arroz negro",
+        "aliases": [
+          "black rice"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fideuà",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bocadillo de calamares",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flan",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Turrón",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pintxos",
+        "aliases": [
+          "pinchos"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Morcilla",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Torrijas",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tarta de Santiago",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Escalivada",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Migas",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rabo de toro",
+        "aliases": [
+          "oxtail stew"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cochinillo asado",
+        "aliases": [
+          "roast suckling pig",
+          "cochinillo"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leche frita",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ajoblanco",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sobrasada",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Polvorones",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chistorra",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marmitako",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bacalao al pil-pil",
+        "aliases": [
+          "pil-pil"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Callos",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caldo gallego",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pollo al ajillo",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arroz con leche",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Txangurro",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Gachas",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Zarangollo",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "food-0048",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Name a Greek dish",
+    "answers": [
+      {
+        "canonical": "Moussaka",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Souvlaki",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gyros",
+        "aliases": [
+          "gyro"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tzatziki",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Greek salad",
+        "aliases": [
+          "horiatiki"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Baklava",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spanakopita",
+        "aliases": [
+          "spinach pie"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dolmades",
+        "aliases": [
+          "dolmas",
+          "dolmadakia"
+        ],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Feta",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pastitsio",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Saganaki",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Taramasalata",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Keftedes",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tiropita",
+        "aliases": [
+          "cheese pie"
+        ],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kleftiko",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Loukoumades",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Stifado",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Galaktoboureko",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gemista",
+        "aliases": [
+          "yemista"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Avgolemono",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fasolada",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Spanakorizo",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Melitzanosalata",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fava",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Halloumi",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kokoretsi",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bougatsa",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Giouvetsi",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Horta",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skordalia",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dakos",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gigantes plaki",
+        "aliases": [
+          "gigantes"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Briam",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kolokithokeftedes",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Soutzoukakia",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grilled octopus",
+        "aliases": [
+          "htapodi"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kourabiedes",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Melomakarona",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Koulouri",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Revithada",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kakavia",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magiritsa",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hilopites",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trahanas",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ladera",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kataifi",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bouyiourdi",
+        "aliases": [],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kagianas",
+        "aliases": [],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sfakianopita",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
   }
 ]

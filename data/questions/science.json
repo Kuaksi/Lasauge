@@ -23073,5 +23073,1846 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "sci-0041",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a chemical element named after a place or a person",
+    "answers": [
+      {
+        "canonical": "Americium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Californium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Einsteinium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Francium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germanium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Polonium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Curium",
+        "aliases": [],
+        "seedPopularity": 0.0689,
+        "tier": "common"
+      },
+      {
+        "canonical": "Europium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Berkelium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nobelium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mendelevium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fermium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Copernicium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scandium",
+        "aliases": [],
+        "seedPopularity": 0.0276,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tennessine",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moscovium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nihonium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rutherfordium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lawrencium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gallium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bohrium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Seaborgium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Meitnerium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Roentgenium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Darmstadtium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dubnium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Livermorium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hassium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ruthenium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oganesson",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flerovium",
+        "aliases": [],
+        "seedPopularity": 0.0138,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Magnesium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Strontium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yttrium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ytterbium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Erbium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Terbium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Holmium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lutetium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hafnium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thulium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gadolinium",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Manganese",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rhenium",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Samarium",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Copper",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Elements whose names honour a real place (country, city, region, village, river) or a real person; not mythological figures or planets"
+  },
+  {
+    "id": "sci-0042",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name an astronaut who crewed an Apollo mission",
+    "answers": [
+      {
+        "canonical": "Neil Armstrong",
+        "aliases": [
+          "Armstrong"
+        ],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "Buzz Aldrin",
+        "aliases": [
+          "Aldrin",
+          "Edwin Aldrin"
+        ],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "Michael Collins",
+        "aliases": [
+          "Collins"
+        ],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jim Lovell",
+        "aliases": [
+          "Lovell",
+          "James Lovell"
+        ],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "Alan Shepard",
+        "aliases": [
+          "Shepard"
+        ],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gene Cernan",
+        "aliases": [
+          "Cernan",
+          "Eugene Cernan"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Young",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pete Conrad",
+        "aliases": [
+          "Conrad",
+          "Charles Conrad"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Jack Swigert",
+        "aliases": [
+          "Swigert"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Fred Haise",
+        "aliases": [
+          "Haise"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gus Grissom",
+        "aliases": [
+          "Grissom",
+          "Virgil Grissom"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Frank Borman",
+        "aliases": [
+          "Borman"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charlie Duke",
+        "aliases": [
+          "Charles Duke"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bill Anders",
+        "aliases": [
+          "Anders",
+          "William Anders"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ed White",
+        "aliases": [
+          "Edward White"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Roger Chaffee",
+        "aliases": [
+          "Chaffee"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alan Bean",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Edgar Mitchell",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "David Scott",
+        "aliases": [
+          "Dave Scott"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "James Irwin",
+        "aliases": [
+          "Jim Irwin",
+          "Irwin"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ken Mattingly",
+        "aliases": [
+          "Mattingly",
+          "Thomas Mattingly"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Harrison Schmitt",
+        "aliases": [
+          "Schmitt",
+          "Jack Schmitt"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tom Stafford",
+        "aliases": [
+          "Stafford",
+          "Thomas Stafford"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wally Schirra",
+        "aliases": [
+          "Schirra",
+          "Walter Schirra"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Deke Slayton",
+        "aliases": [
+          "Slayton",
+          "Donald Slayton"
+        ],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dick Gordon",
+        "aliases": [
+          "Richard Gordon"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stuart Roosa",
+        "aliases": [
+          "Roosa"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Al Worden",
+        "aliases": [
+          "Worden",
+          "Alfred Worden"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ron Evans",
+        "aliases": [
+          "Ronald Evans"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James McDivitt",
+        "aliases": [
+          "McDivitt",
+          "Jim McDivitt"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rusty Schweickart",
+        "aliases": [
+          "Schweickart",
+          "Russell Schweickart"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Donn Eisele",
+        "aliases": [
+          "Eisele"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Walter Cunningham",
+        "aliases": [
+          "Walt Cunningham"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vance Brand",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Crews of Apollo 7–17 and the Apollo–Soyuz Test Project; the Apollo 1 crew also counts"
+  },
+  {
+    "id": "sci-0043",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a unit used to measure weight or mass",
+    "answers": [
+      {
+        "canonical": "Kilogram",
+        "aliases": [
+          "kilo",
+          "kg"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gram",
+        "aliases": [
+          "g"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pound",
+        "aliases": [
+          "lb",
+          "lbs"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ounce",
+        "aliases": [
+          "oz"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ton",
+        "aliases": [
+          "short ton",
+          "long ton"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tonne",
+        "aliases": [
+          "metric ton"
+        ],
+        "seedPopularity": 0.0819,
+        "tier": "common"
+      },
+      {
+        "canonical": "Stone",
+        "aliases": [],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Milligram",
+        "aliases": [
+          "mg"
+        ],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Microgram",
+        "aliases": [
+          "mcg"
+        ],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Carat",
+        "aliases": [],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grain",
+        "aliases": [],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hundredweight",
+        "aliases": [
+          "cwt"
+        ],
+        "seedPopularity": 0.0327,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Troy ounce",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dram",
+        "aliases": [
+          "drachm"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pennyweight",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slug",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Quintal",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nanogram",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Atomic mass unit",
+        "aliases": [
+          "dalton",
+          "amu"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Megagram",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Decagram",
+        "aliases": [
+          "dekagram"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hectogram",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Picogram",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Scruple",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tola",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tael",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Catty",
+        "aliases": [
+          "jin"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Picul",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pood",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Arroba",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kip",
+        "aliases": [
+          "kilopound"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Solar mass",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Earth mass",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Planck mass",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Talent",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shekel",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mina",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zentner",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maund",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Seer",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Momme",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0044",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a unit used to measure volume or capacity",
+    "answers": [
+      {
+        "canonical": "Liter",
+        "aliases": [
+          "litre",
+          "L"
+        ],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Milliliter",
+        "aliases": [
+          "millilitre",
+          "ml"
+        ],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gallon",
+        "aliases": [],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pint",
+        "aliases": [],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Quart",
+        "aliases": [],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cup",
+        "aliases": [],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Fluid ounce",
+        "aliases": [
+          "fl oz"
+        ],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Teaspoon",
+        "aliases": [
+          "tsp"
+        ],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tablespoon",
+        "aliases": [
+          "tbsp"
+        ],
+        "seedPopularity": 0.0644,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cubic meter",
+        "aliases": [
+          "cubic metre",
+          "m3"
+        ],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cubic centimeter",
+        "aliases": [
+          "cubic centimetre",
+          "cc",
+          "cm3"
+        ],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barrel",
+        "aliases": [],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Centiliter",
+        "aliases": [
+          "centilitre",
+          "cl"
+        ],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cubic foot",
+        "aliases": [
+          "cubic feet"
+        ],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shot",
+        "aliases": [],
+        "seedPopularity": 0.0258,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Deciliter",
+        "aliases": [
+          "decilitre",
+          "dl"
+        ],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hectoliter",
+        "aliases": [
+          "hectolitre"
+        ],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cubic inch",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bushel",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peck",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gill",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cubic yard",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Acre-foot",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cord",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Drop",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jigger",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fluid dram",
+        "aliases": [],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Microliter",
+        "aliases": [
+          "microlitre"
+        ],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cubic kilometer",
+        "aliases": [
+          "cubic kilometre"
+        ],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cubic millimeter",
+        "aliases": [
+          "cubic millimetre"
+        ],
+        "seedPopularity": 0.0129,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Minim",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hogshead",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Butt",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tun",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stere",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Board foot",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cubic decimeter",
+        "aliases": [
+          "cubic decimetre"
+        ],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cubic mile",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Puncheon",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Koku",
+        "aliases": [],
+        "seedPopularity": 0.0064,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Firkin",
+        "aliases": [],
+        "seedPopularity": 0.0032,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kilderkin",
+        "aliases": [],
+        "seedPopularity": 0.0032,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rundlet",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "sci-0045",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Name a geologic eon, era, period or epoch",
+    "answers": [
+      {
+        "canonical": "Jurassic",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cretaceous",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Triassic",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cambrian",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pleistocene",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Holocene",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Permian",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Devonian",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Carboniferous",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mesozoic",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Paleozoic",
+        "aliases": [
+          "Palaeozoic"
+        ],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cenozoic",
+        "aliases": [
+          "Cainozoic"
+        ],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Precambrian",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ordovician",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Silurian",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Quaternary",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tertiary",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Neogene",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paleogene",
+        "aliases": [
+          "Palaeogene"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pliocene",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Miocene",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eocene",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oligocene",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Paleocene",
+        "aliases": [
+          "Palaeocene"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Archean",
+        "aliases": [
+          "Archaean"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Proterozoic",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hadean",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Phanerozoic",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ediacaran",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cryogenian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mississippian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pennsylvanian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Siderian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Stenian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ectasian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Calymmian",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eoarchean",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paleoarchean",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mesoarchean",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Neoarchean",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Paleoproterozoic",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mesoproterozoic",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Neoproterozoic",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Statherian",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Orosirian",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rhyacian",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Formal units of the geologic time scale, plus the traditional Tertiary"
+  },
+  {
+    "id": "sci-0046",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Name a disease caused by bacteria",
+    "answers": [
+      {
+        "canonical": "Tuberculosis",
+        "aliases": [
+          "TB",
+          "consumption"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Plague",
+        "aliases": [
+          "bubonic plague",
+          "Black Death"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cholera",
+        "aliases": [],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Strep throat",
+        "aliases": [
+          "streptococcal pharyngitis"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tetanus",
+        "aliases": [
+          "lockjaw"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Leprosy",
+        "aliases": [
+          "Hansen's disease"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Salmonella",
+        "aliases": [
+          "salmonellosis"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lyme disease",
+        "aliases": [
+          "Lyme"
+        ],
+        "seedPopularity": 0.0571,
+        "tier": "common"
+      },
+      {
+        "canonical": "Syphilis",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gonorrhea",
+        "aliases": [
+          "gonorrhoea",
+          "the clap"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chlamydia",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Typhoid fever",
+        "aliases": [
+          "typhoid"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Whooping cough",
+        "aliases": [
+          "pertussis"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diphtheria",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Anthrax",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Botulism",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scarlet fever",
+        "aliases": [],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "MRSA",
+        "aliases": [
+          "staph infection",
+          "staphylococcus"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "E. coli infection",
+        "aliases": [
+          "E. coli"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bacterial meningitis",
+        "aliases": [
+          "meningitis"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bacterial pneumonia",
+        "aliases": [
+          "pneumonia"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Urinary tract infection",
+        "aliases": [
+          "UTI"
+        ],
+        "seedPopularity": 0.0228,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Listeriosis",
+        "aliases": [
+          "listeria"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Legionnaires' disease",
+        "aliases": [
+          "legionellosis"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Impetigo",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Typhus",
+        "aliases": [
+          "epidemic typhus"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dysentery",
+        "aliases": [
+          "shigellosis",
+          "bacillary dysentery"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rocky Mountain spotted fever",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cellulitis",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "C. diff infection",
+        "aliases": [
+          "C. diff",
+          "C. difficile"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Campylobacteriosis",
+        "aliases": [
+          "campylobacter"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trachoma",
+        "aliases": [],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Peptic ulcer",
+        "aliases": [
+          "stomach ulcer",
+          "H. pylori"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Toxic shock syndrome",
+        "aliases": [
+          "TSS"
+        ],
+        "seedPopularity": 0.0114,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brucellosis",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tularemia",
+        "aliases": [
+          "rabbit fever"
+        ],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leptospirosis",
+        "aliases": [
+          "Weil's disease"
+        ],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cat-scratch disease",
+        "aliases": [
+          "cat scratch fever"
+        ],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Q fever",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Yaws",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bacterial vaginosis",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Buruli ulcer",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chancroid",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gas gangrene",
+        "aliases": [
+          "gangrene"
+        ],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Psittacosis",
+        "aliases": [
+          "parrot fever"
+        ],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rat-bite fever",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Scrub typhus",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Trench fever",
+        "aliases": [],
+        "seedPopularity": 0.0057,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glanders",
+        "aliases": [],
+        "seedPopularity": 0.0029,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Melioidosis",
+        "aliases": [],
+        "seedPopularity": 0.0029,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Whipple's disease",
+        "aliases": [],
+        "seedPopularity": 0.001,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Diseases caused mainly by bacteria (pneumonia and meningitis count in their bacterial forms)"
   }
 ]

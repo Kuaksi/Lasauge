@@ -4043,3 +4043,89 @@ Catalytic Converter | L
 Crankshaft | L
 Carburetor | Carburettor | L
 Differential | M
+
+## life-0041 | easy | Name a sign of the Western or Chinese zodiac
+notes: The 12 Western signs plus Ophiuchus, and the 12 Chinese zodiac animals plus the Vietnamese zodiac's Cat and Buffalo
+Leo | Lion | C
+Aries | C
+Gemini | Twins | C
+Scorpio | Scorpion; Scorpius | C
+Virgo | Virgin | C
+Cancer | Crab | C
+Taurus | Bull | C
+Pisces | Fish | C
+Libra | Scales | U
+Capricorn | Capricornus; Sea-goat | U
+Aquarius | Water bearer | U
+Sagittarius | Archer | U
+Dragon | U
+Rat | Mouse | U
+Tiger | U
+Monkey | R
+Snake | Serpent | R
+Horse | R
+Rabbit | Hare | R
+Ox | Cow | R
+Pig | Boar; Wild boar | E
+Dog | E
+Goat | Sheep; Ram | E
+Rooster | Chicken; Cockerel | E
+Ophiuchus | Serpent bearer | L
+Cat | L
+Buffalo | Water buffalo | M
+
+## life-0042 | easy | Name a property on the classic US Monopoly board
+notes: Streets, railroads and utilities on the standard US board
+Boardwalk | C
+Park Place | C
+Reading Railroad | Reading | C
+Baltic Avenue | Baltic | C
+Marvin Gardens | C
+Water Works | C
+Electric Company | C
+Mediterranean Avenue | Mediterranean | U
+Illinois Avenue | Illinois | U
+Pennsylvania Railroad | U
+B&O Railroad | Baltimore and Ohio Railroad; B&O | U
+Short Line | Short Line Railroad | U
+St. Charles Place | Saint Charles Place; St. Charles | U
+Atlantic Avenue | Atlantic | U
+Pacific Avenue | Pacific | U
+Ventnor Avenue | Ventnor | R
+Oriental Avenue | Oriental | R
+Vermont Avenue | Vermont | R
+Connecticut Avenue | Connecticut | R
+New York Avenue | New York | R
+Kentucky Avenue | Kentucky | R
+Pennsylvania Avenue | R
+Indiana Avenue | Indiana | E
+North Carolina Avenue | North Carolina | E
+Tennessee Avenue | Tennessee | E
+St. James Place | Saint James Place; St. James | L
+Virginia Avenue | Virginia | L
+States Avenue | M
+
+## life-0043 | medium | Name a Major Arcana card in a tarot deck
+notes: The 22 trump cards of a standard (Rider-Waite) tarot deck
+Death | C
+The Fool | C
+The Lovers | C
+The Tower | C
+The Devil | C
+The Magician | C
+The Sun | C
+The Moon | C
+The Star | U
+Wheel of Fortune | Wheel | U
+The World | U
+The Hanged Man | U
+The Emperor | U
+The Empress | U
+Justice | R
+Strength | R
+The Hermit | R
+The High Priestess | Popess; Papess | E
+The Chariot | E
+Temperance | L
+Judgement | Judgment | L
+The Hierophant | The Pope | M

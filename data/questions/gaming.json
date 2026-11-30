@@ -24988,5 +24988,697 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "game-0041",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a game in The Legend of Zelda series",
+    "answers": [
+      {
+        "canonical": "Breath of the Wild",
+        "aliases": [
+          "The Legend of Zelda: Breath of the Wild",
+          "BOTW"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tears of the Kingdom",
+        "aliases": [
+          "The Legend of Zelda: Tears of the Kingdom",
+          "TOTK"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ocarina of Time",
+        "aliases": [
+          "The Legend of Zelda: Ocarina of Time",
+          "OOT"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Legend of Zelda",
+        "aliases": [
+          "Zelda",
+          "Zelda 1"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Majora's Mask",
+        "aliases": [
+          "The Legend of Zelda: Majora's Mask"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Twilight Princess",
+        "aliases": [
+          "The Legend of Zelda: Twilight Princess"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Wind Waker",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Link's Awakening",
+        "aliases": [
+          "The Legend of Zelda: Link's Awakening"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "A Link to the Past",
+        "aliases": [
+          "Link to the Past",
+          "ALTTP"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Skyward Sword",
+        "aliases": [
+          "The Legend of Zelda: Skyward Sword"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Zelda II: The Adventure of Link",
+        "aliases": [
+          "Zelda II",
+          "The Adventure of Link"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Echoes of Wisdom",
+        "aliases": [
+          "The Legend of Zelda: Echoes of Wisdom"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Minish Cap",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Phantom Hourglass",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hyrule Warriors",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "A Link Between Worlds",
+        "aliases": [
+          "Link Between Worlds"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spirit Tracks",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Oracle of Seasons",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oracle of Ages",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hyrule Warriors: Age of Calamity",
+        "aliases": [
+          "Age of Calamity"
+        ],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Four Swords",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Four Swords Adventures",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tri Force Heroes",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cadence of Hyrule",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hyrule Warriors: Age of Imprisonment",
+        "aliases": [
+          "Age of Imprisonment"
+        ],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Link: The Faces of Evil",
+        "aliases": [
+          "The Faces of Evil"
+        ],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zelda: The Wand of Gamelon",
+        "aliases": [
+          "The Wand of Gamelon"
+        ],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zelda's Adventure",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Link's Crossbow Training",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Freshly-Picked Tingle's Rosy Rupeeland",
+        "aliases": [
+          "Tingle's Rosy Rupeeland"
+        ],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "BS Zelda no Densetsu",
+        "aliases": [
+          "BS The Legend of Zelda"
+        ],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ancient Stone Tablets",
+        "aliases": [
+          "BS Zelda: Ancient Stone Tablets"
+        ],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Game & Watch Zelda",
+        "aliases": [
+          "Zelda Game and Watch"
+        ],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Main-series games and official spin-offs (as of 2025); remakes count as the original"
+  },
+  {
+    "id": "game-0042",
+    "category": "gaming",
+    "difficulty": "medium",
+    "prompt": "Name a Minecraft biome, from any dimension",
+    "answers": [
+      {
+        "canonical": "Plains",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Desert",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Forest",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jungle",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ocean",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Swamp",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taiga",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Savanna",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Nether Wastes",
+        "aliases": [
+          "Nether",
+          "Hell"
+        ],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "The End",
+        "aliases": [],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mushroom Fields",
+        "aliases": [
+          "Mushroom Island",
+          "Mooshroom Island"
+        ],
+        "seedPopularity": 0.041,
+        "tier": "common"
+      },
+      {
+        "canonical": "Badlands",
+        "aliases": [
+          "Mesa"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Birch Forest",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dark Forest",
+        "aliases": [
+          "Roofed Forest"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cherry Grove",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Deep Dark",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lush Caves",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Snowy Plains",
+        "aliases": [
+          "Snowy Tundra",
+          "Tundra",
+          "Ice Plains"
+        ],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ice Spikes",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Beach",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "River",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mangrove Swamp",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Flower Forest",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Crimson Forest",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Warped Forest",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Soul Sand Valley",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Basalt Deltas",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Deep Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dripstone Caves",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pale Garden",
+        "aliases": [],
+        "seedPopularity": 0.0164,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bamboo Jungle",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sunflower Plains",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snowy Taiga",
+        "aliases": [
+          "Cold Taiga"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Meadow",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grove",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snowy Slopes",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Frozen Peaks",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Jagged Peaks",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stony Peaks",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Frozen River",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snowy Beach",
+        "aliases": [
+          "Cold Beach"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stony Shore",
+        "aliases": [
+          "Stone Shore"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Warm Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cold Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Frozen Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lukewarm Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Windswept Hills",
+        "aliases": [
+          "Extreme Hills",
+          "Mountains"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eroded Badlands",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wooded Badlands",
+        "aliases": [
+          "Wooded Badlands Plateau"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Savanna Plateau",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Old Growth Spruce Taiga",
+        "aliases": [
+          "Giant Spruce Taiga"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Old Growth Pine Taiga",
+        "aliases": [
+          "Giant Tree Taiga",
+          "Mega Taiga"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Old Growth Birch Forest",
+        "aliases": [
+          "Tall Birch Forest"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sparse Jungle",
+        "aliases": [
+          "Jungle Edge"
+        ],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "End Highlands",
+        "aliases": [],
+        "seedPopularity": 0.0082,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Windswept Forest",
+        "aliases": [
+          "Wooded Mountains"
+        ],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Windswept Gravelly Hills",
+        "aliases": [
+          "Gravelly Mountains"
+        ],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Windswept Savanna",
+        "aliases": [
+          "Shattered Savanna"
+        ],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Deep Cold Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Deep Frozen Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Deep Lukewarm Ocean",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "End Midlands",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Small End Islands",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "End Barrens",
+        "aliases": [],
+        "seedPopularity": 0.002,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "The Void",
+        "aliases": [],
+        "seedPopularity": 0.0007,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Biomes in current Minecraft (as of 2025); old names of renamed biomes count"
   }
 ]

@@ -4185,3 +4185,284 @@ Palmyra | L
 Assur | Ashur | L
 Harappa | M
 Çatalhöyük | M
+
+## hist-0041 | easy | Name a Roman god or goddess
+notes: Gods, goddesses and deified figures of ancient Roman religion
+Jupiter | Jove | C
+Mars | C
+Venus | C
+Neptune | C
+Mercury | C
+Pluto | C
+Cupid | Amor | C
+Juno | U
+Apollo | U
+Minerva | U
+Diana | U
+Bacchus | U
+Saturn | U
+Vulcan | U
+Janus | R
+Ceres | R
+Vesta | R
+Aurora | R
+Fortuna | Lady Luck | R
+Faunus | R
+Proserpina | Proserpine | R
+Sol | Sol Invictus | R
+Luna | R
+Flora | R
+Victoria | R
+Hercules | E
+Bellona | E
+Terra | Tellus | E
+Somnus | E
+Pomona | E
+Quirinus | E
+Dis Pater | Dis; Orcus | E
+Ops | E
+Silvanus | E
+Caelus | E
+Nox | E
+Mors | E
+Liber | E
+Libitina | E
+Portunus | E
+Lares | E
+Penates | E
+Laverna | E
+Terminus | L
+Mithras | L
+Robigus | M
+
+## hist-0042 | easy | Name a Norse god or goddess
+notes: Gods, goddesses and other deities of Norse mythology (Aesir, Vanir and jotun deities)
+Thor | C
+Odin | Woden; Wotan | C
+Loki | C
+Frigg | Frigga | C
+Freya | Freyja | C
+Baldur | Baldr; Balder | C
+Hel | Hela | U
+Heimdall | Heimdallr | U
+Tyr | Tiw | U
+Freyr | Frey | U
+Njord | Njordr | U
+Sif | U
+Idun | Idunn; Iduna | R
+Bragi | R
+Ullr | Uller | R
+Skadi | R
+Hodr | Hod; Hoder | R
+Vidar | Vidarr | R
+Vali | R
+Forseti | R
+Aegir | R
+Ran | E
+Mimir | E
+Sigyn | E
+Hermod | Hermodr | E
+Gefjon | Gefion | E
+Eir | E
+Saga | E
+Nanna | E
+Fulla | E
+Jord | Jorth | E
+Kvasir | E
+Sol | Sunna | E
+Mani | E
+Nott | E
+Magni | E
+Modi | L
+Hoenir | L
+Lofn | M
+
+## hist-0043 | medium | Name an ancient Egyptian god or goddess
+Ra | Re; Amun-Ra | C
+Anubis | C
+Osiris | C
+Isis | C
+Horus | C
+Set | Seth | C
+Bastet | Bast | U
+Thoth | U
+Hathor | U
+Sobek | U
+Amun | Amon; Amen | U
+Sekhmet | U
+Ptah | R
+Aten | R
+Nut | R
+Geb | R
+Shu | R
+Tefnut | R
+Nephthys | R
+Maat | R
+Khnum | E
+Bes | E
+Taweret | E
+Khonsu | E
+Mut | E
+Atum | E
+Apep | Apophis | E
+Wadjet | E
+Nekhbet | E
+Hapi | E
+Neith | E
+Serket | Selket | E
+Montu | E
+Min | E
+Khepri | E
+Heka | E
+Meretseger | L
+Hedetet | L
+Ammit | M
+
+## hist-0044 | easy | Name a play by William Shakespeare
+notes: Plays in the First Folio plus Pericles and The Two Noble Kinsmen
+Romeo and Juliet | C
+Hamlet | C
+Macbeth | C
+Othello | C
+King Lear | C
+A Midsummer Night's Dream | Midsummer Night's Dream | C
+The Tempest | C
+Julius Caesar | C
+Much Ado About Nothing | U
+The Merchant of Venice | U
+Twelfth Night | U
+The Taming of the Shrew | U
+As You Like It | U
+Richard III | Richard the Third | U
+Henry V | Henry the Fifth | U
+Antony and Cleopatra | U
+The Merry Wives of Windsor | R
+The Comedy of Errors | R
+The Winter's Tale | R
+Love's Labour's Lost | R
+Measure for Measure | R
+All's Well That Ends Well | R
+Richard II | Richard the Second | R
+Henry IV, Part 1 | Henry IV; Henry the Fourth | R
+Henry VIII | Henry the Eighth | R
+Coriolanus | R
+Titus Andronicus | R
+Troilus and Cressida | E
+Timon of Athens | E
+Cymbeline | E
+Pericles, Prince of Tyre | Pericles | E
+King John | E
+The Two Gentlemen of Verona | E
+Henry IV, Part 2 | E
+Henry VI, Part 1 | Henry VI; Henry the Sixth | E
+Henry VI, Part 2 | E
+Henry VI, Part 3 | L
+The Two Noble Kinsmen | L
+Edward III | M
+
+## hist-0045 | medium | Name a novel or story by Charles Dickens
+notes: Dickens's novels and his Christmas books and novellas
+Oliver Twist | C
+A Christmas Carol | Christmas Carol | C
+Great Expectations | C
+A Tale of Two Cities | Tale of Two Cities | C
+David Copperfield | C
+Bleak House | U
+Hard Times | U
+Nicholas Nickleby | U
+The Pickwick Papers | Pickwick | U
+Little Dorrit | U
+The Old Curiosity Shop | R
+Our Mutual Friend | R
+Martin Chuzzlewit | R
+Dombey and Son | R
+The Mystery of Edwin Drood | Edwin Drood | R
+Barnaby Rudge | R
+The Chimes | E
+The Cricket on the Hearth | E
+The Battle of Life | E
+The Haunted Man and the Ghost's Bargain | The Haunted Man | E
+Sketches by Boz | E
+The Signal-Man | E
+American Notes | E
+A Child's History of England | L
+The Uncommercial Traveller | L
+Pictures from Italy | M
+
+## hist-0046 | medium | Name a country that was part of the Soviet Union or Yugoslavia
+notes: Present-day countries that were Soviet republics or Yugoslav republics/provinces
+Russia | C
+Ukraine | C
+Serbia | C
+Croatia | C
+Belarus | C
+Kazakhstan | C
+Georgia | U
+Lithuania | U
+Latvia | U
+Estonia | U
+Bosnia and Herzegovina | Bosnia | U
+Slovenia | U
+Armenia | U
+Azerbaijan | R
+Uzbekistan | R
+Moldova | R
+Montenegro | R
+North Macedonia | Macedonia | E
+Kosovo | E
+Turkmenistan | L
+Kyrgyzstan | L
+Tajikistan | M
+
+## hist-0047 | medium | Name a vice president of the United States
+notes: All vice presidents through 2025
+Joe Biden | Biden | C
+Kamala Harris | Harris | C
+Mike Pence | Pence | C
+Dick Cheney | Cheney | C
+Al Gore | Gore | C
+JD Vance | Vance | C
+Richard Nixon | Nixon | C
+George H. W. Bush | Bush; George Bush | U
+Dan Quayle | Quayle | U
+Lyndon B. Johnson | LBJ; Lyndon Johnson | U
+Thomas Jefferson | Jefferson | U
+John Adams | Adams | U
+Gerald Ford | Ford | U
+Spiro Agnew | Agnew | U
+Theodore Roosevelt | Teddy Roosevelt; Roosevelt | U
+Harry S. Truman | Truman | U
+Walter Mondale | Mondale | R
+Hubert Humphrey | Humphrey | R
+Nelson Rockefeller | Rockefeller | R
+Calvin Coolidge | Coolidge | R
+Aaron Burr | Burr | R
+John C. Calhoun | Calhoun | R
+Martin Van Buren | Van Buren | R
+Andrew Johnson | R
+Chester A. Arthur | Chester Arthur; Arthur | R
+Millard Fillmore | Fillmore | R
+John Tyler | Tyler | R
+Henry A. Wallace | Henry Wallace; Wallace | R
+Hannibal Hamlin | Hamlin | E
+John Nance Garner | Garner | E
+Alben W. Barkley | Alben Barkley; Barkley | E
+Elbridge Gerry | Gerry | E
+George Clinton | E
+John C. Breckinridge | Breckinridge | E
+Schuyler Colfax | Colfax | E
+Charles G. Dawes | Charles Dawes; Dawes | E
+Charles Curtis | Curtis | E
+Adlai Stevenson I | Adlai Stevenson | E
+Garret Hobart | Hobart | E
+Charles W. Fairbanks | Charles Fairbanks; Fairbanks | E
+Thomas R. Marshall | Thomas Marshall | E
+James S. Sherman | James Sherman | E
+Levi P. Morton | Levi Morton | E
+Daniel D. Tompkins | Daniel Tompkins; Tompkins | E
+Richard Mentor Johnson | Richard M. Johnson | E
+George M. Dallas | George Dallas | E
+William R. King | William King | E
+Henry Wilson | L
+Thomas A. Hendricks | Thomas Hendricks; Hendricks | L
+William A. Wheeler | William Wheeler | M

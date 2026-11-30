@@ -3067,3 +3067,132 @@ Brands Hatch | L
 Watkins Glen | L
 Pescara | M
 Aintree | M
+
+## sport-0041 | medium | Name a city that has hosted the Winter Olympics
+notes: Official host cities from 1924 through 2026
+Vancouver | C
+Sochi | C
+Salt Lake City | C
+Beijing | C
+Pyeongchang | C
+Turin | Torino | C
+Calgary | U
+Lake Placid | U
+Nagano | U
+Lillehammer | U
+Milan | Milano; Milan-Cortina | U
+Sarajevo | R
+Innsbruck | R
+Albertville | R
+Sapporo | R
+Grenoble | R
+Cortina d'Ampezzo | Cortina | E
+St. Moritz | Saint Moritz; Sankt Moritz | E
+Oslo | E
+Chamonix | L
+Squaw Valley | Palisades Tahoe | L
+Garmisch-Partenkirchen | Garmisch | M
+
+## sport-0042 | medium | Name a country that has hosted or will host the men's FIFA World Cup
+notes: Hosts and co-hosts from 1930 through the awarded 2034 tournament
+Brazil | C
+Qatar | C
+Russia | C
+Germany | West Germany | C
+United States | USA; US; America | C
+France | C
+South Africa | C
+Mexico | U
+Japan | U
+South Korea | Korea | U
+Italy | U
+Spain | U
+England | UK; United Kingdom; Britain | U
+Argentina | U
+Canada | U
+Uruguay | R
+Saudi Arabia | R
+Morocco | R
+Portugal | E
+Sweden | E
+Switzerland | L
+Chile | L
+Paraguay | M
+
+## sport-0043 | medium | Name a Major League Soccer (MLS) team, past or present
+notes: Current clubs as of 2025 plus defunct clubs; former names count
+LA Galaxy | Los Angeles Galaxy; Galaxy | C
+Inter Miami | Inter Miami CF | C
+Seattle Sounders | Seattle Sounders FC; Sounders | C
+Los Angeles FC | LAFC | C
+New York Red Bulls | Red Bulls; MetroStars | C
+Atlanta United | Atlanta United FC | C
+Toronto FC | Toronto | C
+Portland Timbers | Timbers | C
+New York City FC | NYCFC | U
+Orlando City | Orlando City SC; Orlando | U
+Chicago Fire | Chicago Fire FC | U
+D.C. United | U
+Columbus Crew | Crew | U
+Austin FC | U
+FC Cincinnati | Cincinnati | U
+Philadelphia Union | Union | U
+Vancouver Whitecaps | Whitecaps; Vancouver | U
+Real Salt Lake | RSL | R
+Sporting Kansas City | Sporting KC; Kansas City Wizards | R
+FC Dallas | Dallas Burn | R
+New England Revolution | Revolution; Revs | R
+Nashville SC | Nashville | R
+Charlotte FC | Charlotte | R
+San Jose Earthquakes | Earthquakes; San Jose Clash | R
+Houston Dynamo | Dynamo | R
+Colorado Rapids | Rapids | R
+CF Montréal | Montreal Impact; Montreal | R
+Minnesota United | Minnesota United FC; Loons | E
+San Diego FC | E
+St. Louis City SC | St. Louis City | E
+Chivas USA | L
+Tampa Bay Mutiny | L
+Miami Fusion | M
+
+## sport-0044 | medium | Name a world chess champion (open or women's title)
+notes: Classical world champions as of 2025, including the FIDE champions of 1993–2006 and all women's world champions
+Magnus Carlsen | Carlsen | C
+Garry Kasparov | Kasparov | C
+Bobby Fischer | Fischer | C
+Anatoly Karpov | Karpov | C
+Viswanathan Anand | Anand; Vishy Anand | C
+Gukesh Dommaraju | Gukesh; D. Gukesh | U
+Ding Liren | Ding | U
+Vladimir Kramnik | Kramnik | U
+Boris Spassky | Spassky | U
+Mikhail Tal | Tal | U
+José Raúl Capablanca | Capablanca | R
+Alexander Alekhine | Alekhine | R
+Emanuel Lasker | Lasker | R
+Wilhelm Steinitz | Steinitz | R
+Mikhail Botvinnik | Botvinnik | R
+Tigran Petrosian | Petrosian | R
+Vasily Smyslov | Smyslov | R
+Max Euwe | Euwe | R
+Veselin Topalov | Topalov | R
+Susan Polgar | R
+Hou Yifan | R
+Nona Gaprindashvili | Gaprindashvili | R
+Ju Wenjun | E
+Alexandra Kosteniuk | Kosteniuk | E
+Vera Menchik | Menchik | E
+Maia Chiburdanidze | Chiburdanidze | E
+Xie Jun | E
+Zhu Chen | E
+Antoaneta Stefanova | Stefanova | E
+Xu Yuhua | E
+Anna Ushenina | Ushenina | E
+Mariya Muzychuk | E
+Tan Zhongyi | E
+Lyudmila Rudenko | Rudenko | E
+Elisaveta Bykova | Bykova | E
+Olga Rubtsova | Rubtsova | E
+Ruslan Ponomariov | Ponomariov | L
+Alexander Khalifman | Khalifman | L
+Rustam Kasimdzhanov | Kasimdzhanov | M

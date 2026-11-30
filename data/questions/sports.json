@@ -21488,5 +21488,897 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "sport-0041",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Name a city that has hosted the Winter Olympics",
+    "answers": [
+      {
+        "canonical": "Vancouver",
+        "aliases": [],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sochi",
+        "aliases": [],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Salt Lake City",
+        "aliases": [],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Beijing",
+        "aliases": [],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pyeongchang",
+        "aliases": [],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Turin",
+        "aliases": [
+          "Torino"
+        ],
+        "seedPopularity": 0.1062,
+        "tier": "common"
+      },
+      {
+        "canonical": "Calgary",
+        "aliases": [],
+        "seedPopularity": 0.0425,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lake Placid",
+        "aliases": [],
+        "seedPopularity": 0.0425,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nagano",
+        "aliases": [],
+        "seedPopularity": 0.0425,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lillehammer",
+        "aliases": [],
+        "seedPopularity": 0.0425,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Milan",
+        "aliases": [
+          "Milano",
+          "Milan-Cortina"
+        ],
+        "seedPopularity": 0.0425,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sarajevo",
+        "aliases": [],
+        "seedPopularity": 0.0212,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Innsbruck",
+        "aliases": [],
+        "seedPopularity": 0.0212,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Albertville",
+        "aliases": [],
+        "seedPopularity": 0.0212,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sapporo",
+        "aliases": [],
+        "seedPopularity": 0.0212,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Grenoble",
+        "aliases": [],
+        "seedPopularity": 0.0212,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cortina d'Ampezzo",
+        "aliases": [
+          "Cortina"
+        ],
+        "seedPopularity": 0.0106,
+        "tier": "epic"
+      },
+      {
+        "canonical": "St. Moritz",
+        "aliases": [
+          "Saint Moritz",
+          "Sankt Moritz"
+        ],
+        "seedPopularity": 0.0106,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Oslo",
+        "aliases": [],
+        "seedPopularity": 0.0106,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chamonix",
+        "aliases": [],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Squaw Valley",
+        "aliases": [
+          "Palisades Tahoe"
+        ],
+        "seedPopularity": 0.0053,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Garmisch-Partenkirchen",
+        "aliases": [
+          "Garmisch"
+        ],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Official host cities from 1924 through 2026"
+  },
+  {
+    "id": "sport-0042",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Name a country that has hosted or will host the men's FIFA World Cup",
+    "answers": [
+      {
+        "canonical": "Brazil",
+        "aliases": [],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "Qatar",
+        "aliases": [],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "Russia",
+        "aliases": [],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [
+          "West Germany"
+        ],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.09,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mexico",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "South Korea",
+        "aliases": [
+          "Korea"
+        ],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "England",
+        "aliases": [
+          "UK",
+          "United Kingdom",
+          "Britain"
+        ],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Argentina",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.036,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Uruguay",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Saudi Arabia",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Morocco",
+        "aliases": [],
+        "seedPopularity": 0.018,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.009,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Switzerland",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chile",
+        "aliases": [],
+        "seedPopularity": 0.0045,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Paraguay",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Hosts and co-hosts from 1930 through the awarded 2034 tournament"
+  },
+  {
+    "id": "sport-0043",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Name a Major League Soccer (MLS) team, past or present",
+    "answers": [
+      {
+        "canonical": "LA Galaxy",
+        "aliases": [
+          "Los Angeles Galaxy",
+          "Galaxy"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Inter Miami",
+        "aliases": [
+          "Inter Miami CF"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Seattle Sounders",
+        "aliases": [
+          "Seattle Sounders FC",
+          "Sounders"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Los Angeles FC",
+        "aliases": [
+          "LAFC"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "New York Red Bulls",
+        "aliases": [
+          "Red Bulls",
+          "MetroStars"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Atlanta United",
+        "aliases": [
+          "Atlanta United FC"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Toronto FC",
+        "aliases": [
+          "Toronto"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portland Timbers",
+        "aliases": [
+          "Timbers"
+        ],
+        "seedPopularity": 0.0713,
+        "tier": "common"
+      },
+      {
+        "canonical": "New York City FC",
+        "aliases": [
+          "NYCFC"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Orlando City",
+        "aliases": [
+          "Orlando City SC",
+          "Orlando"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Chicago Fire",
+        "aliases": [
+          "Chicago Fire FC"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "D.C. United",
+        "aliases": [],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Columbus Crew",
+        "aliases": [
+          "Crew"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Austin FC",
+        "aliases": [],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "FC Cincinnati",
+        "aliases": [
+          "Cincinnati"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Philadelphia Union",
+        "aliases": [
+          "Union"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vancouver Whitecaps",
+        "aliases": [
+          "Whitecaps",
+          "Vancouver"
+        ],
+        "seedPopularity": 0.0285,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Real Salt Lake",
+        "aliases": [
+          "RSL"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sporting Kansas City",
+        "aliases": [
+          "Sporting KC",
+          "Kansas City Wizards"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "FC Dallas",
+        "aliases": [
+          "Dallas Burn"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "New England Revolution",
+        "aliases": [
+          "Revolution",
+          "Revs"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nashville SC",
+        "aliases": [
+          "Nashville"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Charlotte FC",
+        "aliases": [
+          "Charlotte"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "San Jose Earthquakes",
+        "aliases": [
+          "Earthquakes",
+          "San Jose Clash"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Houston Dynamo",
+        "aliases": [
+          "Dynamo"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Colorado Rapids",
+        "aliases": [
+          "Rapids"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "CF Montréal",
+        "aliases": [
+          "Montreal Impact",
+          "Montreal"
+        ],
+        "seedPopularity": 0.0143,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Minnesota United",
+        "aliases": [
+          "Minnesota United FC",
+          "Loons"
+        ],
+        "seedPopularity": 0.0071,
+        "tier": "epic"
+      },
+      {
+        "canonical": "San Diego FC",
+        "aliases": [],
+        "seedPopularity": 0.0071,
+        "tier": "epic"
+      },
+      {
+        "canonical": "St. Louis City SC",
+        "aliases": [
+          "St. Louis City"
+        ],
+        "seedPopularity": 0.0071,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Chivas USA",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tampa Bay Mutiny",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Miami Fusion",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Current clubs as of 2025 plus defunct clubs; former names count"
+  },
+  {
+    "id": "sport-0044",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Name a world chess champion (open or women's title)",
+    "answers": [
+      {
+        "canonical": "Magnus Carlsen",
+        "aliases": [
+          "Carlsen"
+        ],
+        "seedPopularity": 0.0916,
+        "tier": "common"
+      },
+      {
+        "canonical": "Garry Kasparov",
+        "aliases": [
+          "Kasparov"
+        ],
+        "seedPopularity": 0.0916,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bobby Fischer",
+        "aliases": [
+          "Fischer"
+        ],
+        "seedPopularity": 0.0916,
+        "tier": "common"
+      },
+      {
+        "canonical": "Anatoly Karpov",
+        "aliases": [
+          "Karpov"
+        ],
+        "seedPopularity": 0.0916,
+        "tier": "common"
+      },
+      {
+        "canonical": "Viswanathan Anand",
+        "aliases": [
+          "Anand",
+          "Vishy Anand"
+        ],
+        "seedPopularity": 0.0916,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gukesh Dommaraju",
+        "aliases": [
+          "Gukesh",
+          "D. Gukesh"
+        ],
+        "seedPopularity": 0.0366,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ding Liren",
+        "aliases": [
+          "Ding"
+        ],
+        "seedPopularity": 0.0366,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vladimir Kramnik",
+        "aliases": [
+          "Kramnik"
+        ],
+        "seedPopularity": 0.0366,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Boris Spassky",
+        "aliases": [
+          "Spassky"
+        ],
+        "seedPopularity": 0.0366,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mikhail Tal",
+        "aliases": [
+          "Tal"
+        ],
+        "seedPopularity": 0.0366,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "José Raúl Capablanca",
+        "aliases": [
+          "Capablanca"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Alexander Alekhine",
+        "aliases": [
+          "Alekhine"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Emanuel Lasker",
+        "aliases": [
+          "Lasker"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wilhelm Steinitz",
+        "aliases": [
+          "Steinitz"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mikhail Botvinnik",
+        "aliases": [
+          "Botvinnik"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tigran Petrosian",
+        "aliases": [
+          "Petrosian"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vasily Smyslov",
+        "aliases": [
+          "Smyslov"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Max Euwe",
+        "aliases": [
+          "Euwe"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Veselin Topalov",
+        "aliases": [
+          "Topalov"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Susan Polgar",
+        "aliases": [],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hou Yifan",
+        "aliases": [],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nona Gaprindashvili",
+        "aliases": [
+          "Gaprindashvili"
+        ],
+        "seedPopularity": 0.0183,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ju Wenjun",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alexandra Kosteniuk",
+        "aliases": [
+          "Kosteniuk"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vera Menchik",
+        "aliases": [
+          "Menchik"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maia Chiburdanidze",
+        "aliases": [
+          "Chiburdanidze"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xie Jun",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zhu Chen",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antoaneta Stefanova",
+        "aliases": [
+          "Stefanova"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Xu Yuhua",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anna Ushenina",
+        "aliases": [
+          "Ushenina"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mariya Muzychuk",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tan Zhongyi",
+        "aliases": [],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lyudmila Rudenko",
+        "aliases": [
+          "Rudenko"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Elisaveta Bykova",
+        "aliases": [
+          "Bykova"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Olga Rubtsova",
+        "aliases": [
+          "Rubtsova"
+        ],
+        "seedPopularity": 0.0092,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ruslan Ponomariov",
+        "aliases": [
+          "Ponomariov"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Alexander Khalifman",
+        "aliases": [
+          "Khalifman"
+        ],
+        "seedPopularity": 0.0046,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Rustam Kasimdzhanov",
+        "aliases": [
+          "Kasimdzhanov"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Classical world champions as of 2025, including the FIDE champions of 1993–2006 and all women's world champions"
   }
 ]

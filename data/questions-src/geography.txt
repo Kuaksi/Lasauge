@@ -3242,3 +3242,248 @@ Swansea | L
 Norwich | L
 Exeter | M
 Derry | Londonderry | M
+
+## geo-0041 | medium | Name a country where cars drive on the left
+notes: Sovereign countries where traffic keeps left (as of 2025)
+United Kingdom | UK; Britain; Great Britain; England; Scotland; Wales | C
+Australia | C
+Japan | C
+India | C
+Ireland | Republic of Ireland; Eire | C
+New Zealand | NZ | C
+South Africa | C
+Jamaica | U
+Thailand | U
+Malaysia | U
+Singapore | U
+Indonesia | U
+Pakistan | U
+Kenya | U
+Malta | U
+Cyprus | U
+Bangladesh | R
+Sri Lanka | R
+Nepal | R
+Bahamas | R
+Barbados | R
+Trinidad and Tobago | Trinidad | R
+Fiji | R
+Zimbabwe | R
+Tanzania | R
+Uganda | R
+Mauritius | R
+Bhutan | E
+Maldives | E
+Brunei | E
+East Timor | Timor-Leste | E
+Papua New Guinea | PNG | E
+Solomon Islands | E
+Samoa | E
+Tonga | E
+Tuvalu | E
+Nauru | E
+Namibia | E
+Botswana | E
+Zambia | E
+Mozambique | E
+Malawi | E
+Lesotho | E
+Eswatini | Swaziland | E
+Seychelles | E
+Guyana | E
+Suriname | E
+Antigua and Barbuda | Antigua | E
+Dominica | E
+Grenada | E
+Saint Lucia | St Lucia | E
+Saint Vincent and the Grenadines | St Vincent | L
+Saint Kitts and Nevis | St Kitts | L
+Kiribati | M
+
+## geo-0042 | easy | Name a country with a coastline on the Mediterranean Sea
+notes: Includes the Adriatic, Aegean and other arms of the Mediterranean (as of 2025)
+Italy | C
+Spain | C
+France | C
+Greece | C
+Turkey | Türkiye | C
+Egypt | C
+Croatia | U
+Malta | U
+Cyprus | U
+Israel | U
+Lebanon | U
+Morocco | U
+Tunisia | U
+Libya | U
+Algeria | R
+Syria | R
+Albania | R
+Monaco | E
+Montenegro | E
+Slovenia | L
+Palestine | State of Palestine; Gaza; Gaza Strip | L
+Bosnia and Herzegovina | Bosnia | M
+
+## geo-0043 | hard | Name a country that shares a land border with China or Russia
+notes: Either country counts; each also counts for the other
+China | C
+Russia | C
+Mongolia | C
+North Korea | C
+India | C
+Kazakhstan | C
+Ukraine | C
+Finland | U
+Vietnam | U
+Pakistan | U
+Nepal | U
+Afghanistan | U
+Belarus | U
+Georgia | U
+Poland | U
+Norway | R
+Estonia | R
+Latvia | R
+Lithuania | R
+Myanmar | Burma | R
+Bhutan | E
+Laos | E
+Azerbaijan | L
+Kyrgyzstan | L
+Tajikistan | M
+
+## geo-0044 | medium | Name a Caribbean island country or territory
+notes: Sovereign island countries and dependent island territories in the Caribbean Sea (as of 2025)
+Jamaica | C
+Cuba | C
+Bahamas | C
+Puerto Rico | C
+Barbados | C
+Dominican Republic | C
+Haiti | C
+Trinidad and Tobago | Trinidad; Tobago | U
+Aruba | U
+Cayman Islands | Caymans | U
+Saint Lucia | St Lucia | U
+Antigua and Barbuda | Antigua; Barbuda | U
+Curaçao | U
+Grenada | U
+Dominica | R
+Saint Kitts and Nevis | St Kitts; Nevis | R
+Saint Vincent and the Grenadines | St Vincent; Grenadines | R
+British Virgin Islands | BVI | R
+US Virgin Islands | USVI | R
+Turks and Caicos Islands | Turks and Caicos | R
+Martinique | E
+Guadeloupe | E
+Sint Maarten | Saint Martin; St Martin; St Maarten | E
+Saint Barthélemy | St Barts; St Barths | E
+Anguilla | E
+Bonaire | E
+Montserrat | L
+Saba | L
+Sint Eustatius | Statia | M
+
+## geo-0045 | hard | Name a country whose official currency is called a dollar
+notes: Own dollar or another country's dollar used as official currency (as of 2025)
+United States | USA; US; America | C
+Canada | C
+Australia | C
+New Zealand | NZ | C
+Singapore | C
+Jamaica | U
+Bahamas | U
+Barbados | U
+Taiwan | U
+Ecuador | U
+El Salvador | U
+Zimbabwe | U
+Belize | R
+Brunei | R
+Fiji | R
+Guyana | R
+Liberia | R
+Namibia | R
+Trinidad and Tobago | Trinidad | R
+Panama | R
+Suriname | E
+Solomon Islands | E
+East Timor | Timor-Leste | E
+Antigua and Barbuda | Antigua | E
+Dominica | E
+Grenada | E
+Saint Lucia | St Lucia | E
+Saint Kitts and Nevis | St Kitts | E
+Saint Vincent and the Grenadines | St Vincent | E
+Marshall Islands | E
+Micronesia | Federated States of Micronesia | E
+Palau | E
+Kiribati | L
+Tuvalu | L
+Nauru | M
+
+## geo-0046 | easy | Name a member country of the European Union
+notes: The 27 member states (as of 2025)
+France | C
+Germany | C
+Italy | C
+Spain | C
+Netherlands | Holland | C
+Belgium | C
+Portugal | C
+Ireland | Republic of Ireland; Eire | C
+Greece | C
+Austria | C
+Poland | U
+Sweden | U
+Denmark | U
+Finland | U
+Czech Republic | Czechia | U
+Hungary | U
+Luxembourg | R
+Croatia | R
+Romania | R
+Bulgaria | R
+Slovakia | R
+Slovenia | R
+Malta | E
+Cyprus | E
+Lithuania | L
+Latvia | L
+Estonia | M
+
+## geo-0047 | medium | Name a member country of NATO
+notes: The 32 member states (as of 2025)
+United States | USA; US; America | C
+United Kingdom | UK; Britain; Great Britain | C
+France | C
+Germany | C
+Canada | C
+Italy | C
+Turkey | Türkiye | U
+Spain | U
+Netherlands | Holland | U
+Belgium | U
+Poland | U
+Norway | U
+Denmark | U
+Portugal | R
+Greece | R
+Finland | R
+Sweden | R
+Czech Republic | Czechia | R
+Hungary | R
+Romania | R
+Bulgaria | R
+Croatia | R
+Luxembourg | E
+Iceland | E
+Slovakia | E
+Slovenia | E
+Lithuania | E
+Latvia | E
+Estonia | E
+Albania | L
+North Macedonia | Macedonia | L
+Montenegro | M

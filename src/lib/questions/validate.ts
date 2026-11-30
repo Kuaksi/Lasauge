@@ -123,11 +123,11 @@ export function validatePool(
   if (opts.requireFullCounts) {
     for (const cat of CATEGORIES) {
       const count = [...byId.values()].filter((q) => q.category === cat.slug).length;
-      if (count !== QUESTIONS_PER_CATEGORY) err(`Category ${cat.slug} has ${count} questions (needs ${QUESTIONS_PER_CATEGORY})`);
+      if (count < QUESTIONS_PER_CATEGORY) err(`Category ${cat.slug} has ${count} questions (needs at least ${QUESTIONS_PER_CATEGORY})`);
     }
-    if (byId.size !== TOTAL_QUESTIONS) err(`Pool has ${byId.size} questions (needs ${TOTAL_QUESTIONS})`);
+    if (byId.size < TOTAL_QUESTIONS) err(`Pool has ${byId.size} questions (needs at least ${TOTAL_QUESTIONS})`);
   } else {
-    if (byId.size !== TOTAL_QUESTIONS) warn(`Pool has ${byId.size}/${TOTAL_QUESTIONS} questions (partial mode)`);
+    if (byId.size < TOTAL_QUESTIONS) warn(`Pool has ${byId.size}/${TOTAL_QUESTIONS} questions (partial mode)`);
   }
   return issues;
 }

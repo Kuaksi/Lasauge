@@ -28127,5 +28127,1836 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "hist-0041",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a Roman god or goddess",
+    "answers": [
+      {
+        "canonical": "Jupiter",
+        "aliases": [
+          "Jove"
+        ],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mars",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Venus",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Neptune",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mercury",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pluto",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cupid",
+        "aliases": [
+          "Amor"
+        ],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Juno",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Apollo",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Minerva",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Diana",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bacchus",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Saturn",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vulcan",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Janus",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ceres",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vesta",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aurora",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fortuna",
+        "aliases": [
+          "Lady Luck"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Faunus",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Proserpina",
+        "aliases": [
+          "Proserpine"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sol",
+        "aliases": [
+          "Sol Invictus"
+        ],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Luna",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Flora",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Victoria",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hercules",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bellona",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Terra",
+        "aliases": [
+          "Tellus"
+        ],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Somnus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pomona",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Quirinus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dis Pater",
+        "aliases": [
+          "Dis",
+          "Orcus"
+        ],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ops",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Silvanus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Caelus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nox",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mors",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Liber",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Libitina",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Portunus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lares",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Penates",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Laverna",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Terminus",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Mithras",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Robigus",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Gods, goddesses and deified figures of ancient Roman religion"
+  },
+  {
+    "id": "hist-0042",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a Norse god or goddess",
+    "answers": [
+      {
+        "canonical": "Thor",
+        "aliases": [],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Odin",
+        "aliases": [
+          "Woden",
+          "Wotan"
+        ],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Loki",
+        "aliases": [],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Frigg",
+        "aliases": [
+          "Frigga"
+        ],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Freya",
+        "aliases": [
+          "Freyja"
+        ],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Baldur",
+        "aliases": [
+          "Baldr",
+          "Balder"
+        ],
+        "seedPopularity": 0.0846,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hel",
+        "aliases": [
+          "Hela"
+        ],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Heimdall",
+        "aliases": [
+          "Heimdallr"
+        ],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tyr",
+        "aliases": [
+          "Tiw"
+        ],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Freyr",
+        "aliases": [
+          "Frey"
+        ],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Njord",
+        "aliases": [
+          "Njordr"
+        ],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sif",
+        "aliases": [],
+        "seedPopularity": 0.0339,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Idun",
+        "aliases": [
+          "Idunn",
+          "Iduna"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bragi",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ullr",
+        "aliases": [
+          "Uller"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Skadi",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hodr",
+        "aliases": [
+          "Hod",
+          "Hoder"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vidar",
+        "aliases": [
+          "Vidarr"
+        ],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vali",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Forseti",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aegir",
+        "aliases": [],
+        "seedPopularity": 0.0169,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ran",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mimir",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sigyn",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hermod",
+        "aliases": [
+          "Hermodr"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gefjon",
+        "aliases": [
+          "Gefion"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eir",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saga",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nanna",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fulla",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Jord",
+        "aliases": [
+          "Jorth"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kvasir",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sol",
+        "aliases": [
+          "Sunna"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mani",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nott",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Magni",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Modi",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hoenir",
+        "aliases": [],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Lofn",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Gods, goddesses and other deities of Norse mythology (Aesir, Vanir and jotun deities)"
+  },
+  {
+    "id": "hist-0043",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name an ancient Egyptian god or goddess",
+    "answers": [
+      {
+        "canonical": "Ra",
+        "aliases": [
+          "Re",
+          "Amun-Ra"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Anubis",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Osiris",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Isis",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Horus",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Set",
+        "aliases": [
+          "Seth"
+        ],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bastet",
+        "aliases": [
+          "Bast"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thoth",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hathor",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sobek",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amun",
+        "aliases": [
+          "Amon",
+          "Amen"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sekhmet",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ptah",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aten",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nut",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Geb",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Shu",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tefnut",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nephthys",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Maat",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Khnum",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bes",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Taweret",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khonsu",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mut",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Atum",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Apep",
+        "aliases": [
+          "Apophis"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Wadjet",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nekhbet",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hapi",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Neith",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Serket",
+        "aliases": [
+          "Selket"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montu",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Min",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Khepri",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Heka",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Meretseger",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Hedetet",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Ammit",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "hist-0044",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Name a play by William Shakespeare",
+    "answers": [
+      {
+        "canonical": "Romeo and Juliet",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hamlet",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Macbeth",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Othello",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "King Lear",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "A Midsummer Night's Dream",
+        "aliases": [
+          "Midsummer Night's Dream"
+        ],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Tempest",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Julius Caesar",
+        "aliases": [],
+        "seedPopularity": 0.0694,
+        "tier": "common"
+      },
+      {
+        "canonical": "Much Ado About Nothing",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Merchant of Venice",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Twelfth Night",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Taming of the Shrew",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "As You Like It",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Richard III",
+        "aliases": [
+          "Richard the Third"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Henry V",
+        "aliases": [
+          "Henry the Fifth"
+        ],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antony and Cleopatra",
+        "aliases": [],
+        "seedPopularity": 0.0277,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Merry Wives of Windsor",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Comedy of Errors",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Winter's Tale",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Love's Labour's Lost",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Measure for Measure",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "All's Well That Ends Well",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Richard II",
+        "aliases": [
+          "Richard the Second"
+        ],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henry IV, Part 1",
+        "aliases": [
+          "Henry IV",
+          "Henry the Fourth"
+        ],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henry VIII",
+        "aliases": [
+          "Henry the Eighth"
+        ],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coriolanus",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Titus Andronicus",
+        "aliases": [],
+        "seedPopularity": 0.0139,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Troilus and Cressida",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Timon of Athens",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cymbeline",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pericles, Prince of Tyre",
+        "aliases": [
+          "Pericles"
+        ],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "King John",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Two Gentlemen of Verona",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry IV, Part 2",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry VI, Part 1",
+        "aliases": [
+          "Henry VI",
+          "Henry the Sixth"
+        ],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry VI, Part 2",
+        "aliases": [],
+        "seedPopularity": 0.0069,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry VI, Part 3",
+        "aliases": [],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "The Two Noble Kinsmen",
+        "aliases": [],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Edward III",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Plays in the First Folio plus Pericles and The Two Noble Kinsmen"
+  },
+  {
+    "id": "hist-0045",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a novel or story by Charles Dickens",
+    "answers": [
+      {
+        "canonical": "Oliver Twist",
+        "aliases": [],
+        "seedPopularity": 0.1109,
+        "tier": "common"
+      },
+      {
+        "canonical": "A Christmas Carol",
+        "aliases": [
+          "Christmas Carol"
+        ],
+        "seedPopularity": 0.1109,
+        "tier": "common"
+      },
+      {
+        "canonical": "Great Expectations",
+        "aliases": [],
+        "seedPopularity": 0.1109,
+        "tier": "common"
+      },
+      {
+        "canonical": "A Tale of Two Cities",
+        "aliases": [
+          "Tale of Two Cities"
+        ],
+        "seedPopularity": 0.1109,
+        "tier": "common"
+      },
+      {
+        "canonical": "David Copperfield",
+        "aliases": [],
+        "seedPopularity": 0.1109,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bleak House",
+        "aliases": [],
+        "seedPopularity": 0.0444,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hard Times",
+        "aliases": [],
+        "seedPopularity": 0.0444,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nicholas Nickleby",
+        "aliases": [],
+        "seedPopularity": 0.0444,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Pickwick Papers",
+        "aliases": [
+          "Pickwick"
+        ],
+        "seedPopularity": 0.0444,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Little Dorrit",
+        "aliases": [],
+        "seedPopularity": 0.0444,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Old Curiosity Shop",
+        "aliases": [],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Our Mutual Friend",
+        "aliases": [],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Martin Chuzzlewit",
+        "aliases": [],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dombey and Son",
+        "aliases": [],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Mystery of Edwin Drood",
+        "aliases": [
+          "Edwin Drood"
+        ],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barnaby Rudge",
+        "aliases": [],
+        "seedPopularity": 0.0222,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Chimes",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Cricket on the Hearth",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Battle of Life",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Haunted Man and the Ghost's Bargain",
+        "aliases": [
+          "The Haunted Man"
+        ],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sketches by Boz",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Signal-Man",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "American Notes",
+        "aliases": [],
+        "seedPopularity": 0.0111,
+        "tier": "epic"
+      },
+      {
+        "canonical": "A Child's History of England",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "The Uncommercial Traveller",
+        "aliases": [],
+        "seedPopularity": 0.0055,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pictures from Italy",
+        "aliases": [],
+        "seedPopularity": 0.0018,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Dickens's novels and his Christmas books and novellas"
+  },
+  {
+    "id": "hist-0046",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a country that was part of the Soviet Union or Yugoslavia",
+    "answers": [
+      {
+        "canonical": "Russia",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ukraine",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Serbia",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Belarus",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kazakhstan",
+        "aliases": [],
+        "seedPopularity": 0.1008,
+        "tier": "common"
+      },
+      {
+        "canonical": "Georgia",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bosnia and Herzegovina",
+        "aliases": [
+          "Bosnia"
+        ],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Armenia",
+        "aliases": [],
+        "seedPopularity": 0.0403,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Azerbaijan",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uzbekistan",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Moldova",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Montenegro",
+        "aliases": [],
+        "seedPopularity": 0.0202,
+        "tier": "rare"
+      },
+      {
+        "canonical": "North Macedonia",
+        "aliases": [
+          "Macedonia"
+        ],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kosovo",
+        "aliases": [],
+        "seedPopularity": 0.0101,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Turkmenistan",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kyrgyzstan",
+        "aliases": [],
+        "seedPopularity": 0.005,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tajikistan",
+        "aliases": [],
+        "seedPopularity": 0.0017,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Present-day countries that were Soviet republics or Yugoslav republics/provinces"
+  },
+  {
+    "id": "hist-0047",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Name a vice president of the United States",
+    "answers": [
+      {
+        "canonical": "Joe Biden",
+        "aliases": [
+          "Biden"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kamala Harris",
+        "aliases": [
+          "Harris"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mike Pence",
+        "aliases": [
+          "Pence"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dick Cheney",
+        "aliases": [
+          "Cheney"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "Al Gore",
+        "aliases": [
+          "Gore"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "JD Vance",
+        "aliases": [
+          "Vance"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "Richard Nixon",
+        "aliases": [
+          "Nixon"
+        ],
+        "seedPopularity": 0.0666,
+        "tier": "common"
+      },
+      {
+        "canonical": "George H. W. Bush",
+        "aliases": [
+          "Bush",
+          "George Bush"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dan Quayle",
+        "aliases": [
+          "Quayle"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lyndon B. Johnson",
+        "aliases": [
+          "LBJ",
+          "Lyndon Johnson"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thomas Jefferson",
+        "aliases": [
+          "Jefferson"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "John Adams",
+        "aliases": [
+          "Adams"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Gerald Ford",
+        "aliases": [
+          "Ford"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spiro Agnew",
+        "aliases": [
+          "Agnew"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Theodore Roosevelt",
+        "aliases": [
+          "Teddy Roosevelt",
+          "Roosevelt"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Harry S. Truman",
+        "aliases": [
+          "Truman"
+        ],
+        "seedPopularity": 0.0266,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Walter Mondale",
+        "aliases": [
+          "Mondale"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hubert Humphrey",
+        "aliases": [
+          "Humphrey"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nelson Rockefeller",
+        "aliases": [
+          "Rockefeller"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Calvin Coolidge",
+        "aliases": [
+          "Coolidge"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Aaron Burr",
+        "aliases": [
+          "Burr"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "John C. Calhoun",
+        "aliases": [
+          "Calhoun"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Martin Van Buren",
+        "aliases": [
+          "Van Buren"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Andrew Johnson",
+        "aliases": [],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chester A. Arthur",
+        "aliases": [
+          "Chester Arthur",
+          "Arthur"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Millard Fillmore",
+        "aliases": [
+          "Fillmore"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "John Tyler",
+        "aliases": [
+          "Tyler"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Henry A. Wallace",
+        "aliases": [
+          "Henry Wallace",
+          "Wallace"
+        ],
+        "seedPopularity": 0.0133,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hannibal Hamlin",
+        "aliases": [
+          "Hamlin"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John Nance Garner",
+        "aliases": [
+          "Garner"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Alben W. Barkley",
+        "aliases": [
+          "Alben Barkley",
+          "Barkley"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Elbridge Gerry",
+        "aliases": [
+          "Gerry"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "George Clinton",
+        "aliases": [],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "John C. Breckinridge",
+        "aliases": [
+          "Breckinridge"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Schuyler Colfax",
+        "aliases": [
+          "Colfax"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Charles G. Dawes",
+        "aliases": [
+          "Charles Dawes",
+          "Dawes"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Charles Curtis",
+        "aliases": [
+          "Curtis"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Adlai Stevenson I",
+        "aliases": [
+          "Adlai Stevenson"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Garret Hobart",
+        "aliases": [
+          "Hobart"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Charles W. Fairbanks",
+        "aliases": [
+          "Charles Fairbanks",
+          "Fairbanks"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Thomas R. Marshall",
+        "aliases": [
+          "Thomas Marshall"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "James S. Sherman",
+        "aliases": [
+          "James Sherman"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Levi P. Morton",
+        "aliases": [
+          "Levi Morton"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Daniel D. Tompkins",
+        "aliases": [
+          "Daniel Tompkins",
+          "Tompkins"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Richard Mentor Johnson",
+        "aliases": [
+          "Richard M. Johnson"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "George M. Dallas",
+        "aliases": [
+          "George Dallas"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "William R. King",
+        "aliases": [
+          "William King"
+        ],
+        "seedPopularity": 0.0067,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Henry Wilson",
+        "aliases": [],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Thomas A. Hendricks",
+        "aliases": [
+          "Thomas Hendricks",
+          "Hendricks"
+        ],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "William A. Wheeler",
+        "aliases": [
+          "William Wheeler"
+        ],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "All vice presidents through 2025"
   }
 ]

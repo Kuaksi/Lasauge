@@ -14,5 +14,6 @@ export const CATEGORIES = [
 
 export type CategorySlug = (typeof CATEGORIES)[number]["slug"];
 export const CATEGORY_SLUGS = CATEGORIES.map((c) => c.slug) as CategorySlug[];
+/** minimum questions per category (more are welcome) */
 export const QUESTIONS_PER_CATEGORY = 40;
 export const TOTAL_QUESTIONS = CATEGORIES.length * QUESTIONS_PER_CATEGORY;

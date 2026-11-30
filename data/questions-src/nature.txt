@@ -4104,3 +4104,202 @@ Pudu | L
 Chinese water deer | L
 Sitatunga | M
 Gerenuk | M
+
+## nat-0041 | easy | Name a marsupial
+notes: Any marsupial species or common group name
+Kangaroo | C
+Koala | koala bear | C
+Wombat | C
+Wallaby | C
+Opossum | C
+Tasmanian devil | C
+Possum | C
+Sugar glider | U
+Quokka | U
+Bandicoot | U
+Tree kangaroo | U
+Thylacine | Tasmanian tiger; Tasmanian wolf | U
+Numbat | banded anteater | R
+Bilby | R
+Quoll | native cat | R
+Red kangaroo | R
+Eastern grey kangaroo | grey kangaroo | R
+Wallaroo | euro | R
+Pademelon | R
+Cuscus | R
+Virginia opossum | R
+Brushtail possum | common brushtail possum | R
+Ringtail possum | R
+Pygmy possum | R
+Potoroo | E
+Bettong | E
+Rat-kangaroo | E
+Antechinus | E
+Dunnart | E
+Planigale | E
+Marsupial mole | E
+Greater glider | E
+Feathertail glider | E
+Honey possum | noolbenger | E
+Kowari | E
+Mulgara | E
+Water opossum | yapok | E
+Shrew opossum | E
+Rock-wallaby | E
+Nail-tail wallaby | E
+Hare-wallaby | E
+Leadbeater's possum | E
+Ningaui | L
+Kultarr | L
+Monito del monte | M
+
+## nat-0042 | medium | Name a crustacean
+notes: Any crustacean species or group (horseshoe crabs are not crustaceans)
+Crab | C
+Lobster | C
+Shrimp | C
+Prawn | C
+Crayfish | crawfish; crawdad | C
+Krill | C
+Barnacle | C
+Hermit crab | U
+King crab | U
+Woodlouse | pill bug; sowbug; roly-poly | U
+Langoustine | Norway lobster; scampi | U
+Spiny lobster | rock lobster | U
+Mantis shrimp | U
+Blue crab | U
+Snow crab | U
+Spider crab | R
+Dungeness crab | R
+Fiddler crab | R
+Coconut crab | robber crab | R
+Brine shrimp | sea monkeys | R
+Copepod | R
+Daphnia | water flea | R
+Isopod | R
+Giant isopod | R
+Amphipod | R
+Sand hopper | beach hopper; sandflea | R
+Ghost crab | R
+Slipper lobster | R
+Stone crab | R
+Mud crab | R
+Japanese spider crab | R
+Sea louse | E
+Fairy shrimp | E
+Tadpole shrimp | E
+Pea crab | E
+Ostracod | seed shrimp | E
+Pistol shrimp | snapping shrimp | E
+Cleaner shrimp | E
+Squat lobster | E
+Mysid | opossum shrimp | E
+Fish louse | E
+Tongue-eating louse | E
+Skeleton shrimp | L
+Remipede | L
+Tantulocarid | M
+
+## nat-0043 | medium | Name a breed of cattle
+Angus | Aberdeen Angus; Black Angus | C
+Holstein | Holstein-Friesian; Friesian | C
+Hereford | C
+Jersey | C
+Highland | Highland cattle; Scottish Highland | C
+Wagyu | Kobe | C
+Texas Longhorn | Longhorn | C
+Guernsey | U
+Brahman | U
+Charolais | U
+Limousin | U
+Simmental | U
+Shorthorn | U
+Brown Swiss | U
+Galloway | U
+Belted Galloway | U
+Dexter | R
+Ayrshire | R
+Belgian Blue | R
+Ankole-Watusi | Watusi; Ankole | R
+Zebu | R
+Brangus | R
+Santa Gertrudis | R
+Red Angus | R
+Murray Grey | R
+Piedmontese | R
+Chianina | R
+Gelbvieh | R
+Beefmaster | R
+English Longhorn | R
+Blonde d'Aquitaine | E
+Salers | E
+Aubrac | E
+Normande | E
+Montbéliarde | E
+Red Poll | E
+Devon | E
+Welsh Black | E
+Kerry | E
+Gir | Gyr | E
+Nelore | E
+Senepol | E
+Pinzgauer | E
+Maine-Anjou | E
+Marchigiana | E
+Romagnola | E
+Lincoln Red | E
+Sussex | E
+Tarentaise | E
+Vaynol | L
+Chillingham | L
+Florida Cracker | M
+
+## nat-0044 | easy | Name a kind of parrot
+notes: Any parrot species or common group name (budgies, cockatoos and lorikeets count)
+Macaw | C
+Cockatoo | C
+Budgerigar | budgie; parakeet | C
+Cockatiel | C
+African grey parrot | African grey | C
+Lovebird | C
+Parrotlet | U
+Conure | U
+Amazon parrot | Amazon | U
+Lorikeet | U
+Kea | U
+Kakapo | U
+Scarlet macaw | U
+Hyacinth macaw | U
+Galah | rose-breasted cockatoo | U
+Rainbow lorikeet | U
+Sulphur-crested cockatoo | R
+Eclectus parrot | eclectus | R
+Rosella | R
+Ring-necked parakeet | rose-ringed parakeet; ringneck | R
+Quaker parrot | monk parakeet | R
+Sun conure | R
+Blue-and-yellow macaw | blue-and-gold macaw | R
+Lory | R
+Caique | R
+Kaka | R
+Carolina parakeet | R
+Senegal parrot | R
+Corella | R
+Pionus | R
+Kakariki | E
+Hanging parrot | E
+Spix's macaw | E
+Black cockatoo | E
+Gang-gang cockatoo | E
+Major Mitchell's cockatoo | pink cockatoo | E
+Military macaw | E
+Hawk-headed parrot | E
+Pesquet's parrot | vulturine parrot | E
+Night parrot | E
+Ground parrot | E
+Swift parrot | E
+Glaucous macaw | E
+Fig parrot | L
+Pygmy parrot | L
+Vasa parrot | M

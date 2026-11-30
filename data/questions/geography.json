@@ -20469,5 +20469,1524 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "geo-0041",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a country where cars drive on the left",
+    "answers": [
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England",
+          "Scotland",
+          "Wales"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Japan",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [
+          "Republic of Ireland",
+          "Eire"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [
+          "NZ"
+        ],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "South Africa",
+        "aliases": [],
+        "seedPopularity": 0.0653,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thailand",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malaysia",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Indonesia",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pakistan",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kenya",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0261,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bangladesh",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sri Lanka",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Nepal",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Barbados",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trinidad and Tobago",
+        "aliases": [
+          "Trinidad"
+        ],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fiji",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Tanzania",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Uganda",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mauritius",
+        "aliases": [],
+        "seedPopularity": 0.0131,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bhutan",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maldives",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Brunei",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "East Timor",
+        "aliases": [
+          "Timor-Leste"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Papua New Guinea",
+        "aliases": [
+          "PNG"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Solomon Islands",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Samoa",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tonga",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tuvalu",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nauru",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Namibia",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Botswana",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Zambia",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mozambique",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Malawi",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lesotho",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Eswatini",
+        "aliases": [
+          "Swaziland"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Seychelles",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Guyana",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Suriname",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antigua and Barbuda",
+        "aliases": [
+          "Antigua"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dominica",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grenada",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Lucia",
+        "aliases": [
+          "St Lucia"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Vincent and the Grenadines",
+        "aliases": [
+          "St Vincent"
+        ],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saint Kitts and Nevis",
+        "aliases": [
+          "St Kitts"
+        ],
+        "seedPopularity": 0.0033,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kiribati",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Sovereign countries where traffic keeps left (as of 2025)"
+  },
+  {
+    "id": "geo-0042",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a country with a coastline on the Mediterranean Sea",
+    "answers": [
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "Turkey",
+        "aliases": [
+          "Türkiye"
+        ],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "Egypt",
+        "aliases": [],
+        "seedPopularity": 0.0988,
+        "tier": "common"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Israel",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lebanon",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Morocco",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tunisia",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Libya",
+        "aliases": [],
+        "seedPopularity": 0.0395,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Algeria",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Syria",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Albania",
+        "aliases": [],
+        "seedPopularity": 0.0198,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Monaco",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montenegro",
+        "aliases": [],
+        "seedPopularity": 0.0099,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Palestine",
+        "aliases": [
+          "State of Palestine",
+          "Gaza",
+          "Gaza Strip"
+        ],
+        "seedPopularity": 0.0049,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Bosnia and Herzegovina",
+        "aliases": [
+          "Bosnia"
+        ],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Includes the Adriatic, Aegean and other arms of the Mediterranean (as of 2025)"
+  },
+  {
+    "id": "geo-0043",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Name a country that shares a land border with China or Russia",
+    "answers": [
+      {
+        "canonical": "China",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "Russia",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mongolia",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "North Korea",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "Kazakhstan",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ukraine",
+        "aliases": [],
+        "seedPopularity": 0.0868,
+        "tier": "common"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Vietnam",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pakistan",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Nepal",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Afghanistan",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belarus",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Georgia",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Poland",
+        "aliases": [],
+        "seedPopularity": 0.0347,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Myanmar",
+        "aliases": [
+          "Burma"
+        ],
+        "seedPopularity": 0.0174,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bhutan",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Laos",
+        "aliases": [],
+        "seedPopularity": 0.0087,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Azerbaijan",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kyrgyzstan",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tajikistan",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Either country counts; each also counts for the other"
+  },
+  {
+    "id": "geo-0044",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a Caribbean island country or territory",
+    "answers": [
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cuba",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Puerto Rico",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Barbados",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Dominican Republic",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Haiti",
+        "aliases": [],
+        "seedPopularity": 0.0853,
+        "tier": "common"
+      },
+      {
+        "canonical": "Trinidad and Tobago",
+        "aliases": [
+          "Trinidad",
+          "Tobago"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aruba",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Cayman Islands",
+        "aliases": [
+          "Caymans"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Saint Lucia",
+        "aliases": [
+          "St Lucia"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Antigua and Barbuda",
+        "aliases": [
+          "Antigua",
+          "Barbuda"
+        ],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Curaçao",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Grenada",
+        "aliases": [],
+        "seedPopularity": 0.0341,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dominica",
+        "aliases": [],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Saint Kitts and Nevis",
+        "aliases": [
+          "St Kitts",
+          "Nevis"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Saint Vincent and the Grenadines",
+        "aliases": [
+          "St Vincent",
+          "Grenadines"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "British Virgin Islands",
+        "aliases": [
+          "BVI"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "US Virgin Islands",
+        "aliases": [
+          "USVI"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Turks and Caicos Islands",
+        "aliases": [
+          "Turks and Caicos"
+        ],
+        "seedPopularity": 0.0171,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Martinique",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Guadeloupe",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sint Maarten",
+        "aliases": [
+          "Saint Martin",
+          "St Martin",
+          "St Maarten"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Barthélemy",
+        "aliases": [
+          "St Barts",
+          "St Barths"
+        ],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Anguilla",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bonaire",
+        "aliases": [],
+        "seedPopularity": 0.0085,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montserrat",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Saba",
+        "aliases": [],
+        "seedPopularity": 0.0043,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Sint Eustatius",
+        "aliases": [
+          "Statia"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Sovereign island countries and dependent island territories in the Caribbean Sea (as of 2025)"
+  },
+  {
+    "id": "geo-0045",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Name a country whose official currency is called a dollar",
+    "answers": [
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.0933,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0933,
+        "tier": "common"
+      },
+      {
+        "canonical": "Australia",
+        "aliases": [],
+        "seedPopularity": 0.0933,
+        "tier": "common"
+      },
+      {
+        "canonical": "New Zealand",
+        "aliases": [
+          "NZ"
+        ],
+        "seedPopularity": 0.0933,
+        "tier": "common"
+      },
+      {
+        "canonical": "Singapore",
+        "aliases": [],
+        "seedPopularity": 0.0933,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jamaica",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bahamas",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Barbados",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Taiwan",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ecuador",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "El Salvador",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Zimbabwe",
+        "aliases": [],
+        "seedPopularity": 0.0373,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belize",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brunei",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fiji",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Guyana",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Liberia",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Namibia",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Trinidad and Tobago",
+        "aliases": [
+          "Trinidad"
+        ],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Panama",
+        "aliases": [],
+        "seedPopularity": 0.0187,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Suriname",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Solomon Islands",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "East Timor",
+        "aliases": [
+          "Timor-Leste"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antigua and Barbuda",
+        "aliases": [
+          "Antigua"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dominica",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Grenada",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Lucia",
+        "aliases": [
+          "St Lucia"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Kitts and Nevis",
+        "aliases": [
+          "St Kitts"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Saint Vincent and the Grenadines",
+        "aliases": [
+          "St Vincent"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marshall Islands",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Micronesia",
+        "aliases": [
+          "Federated States of Micronesia"
+        ],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Palau",
+        "aliases": [],
+        "seedPopularity": 0.0093,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kiribati",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tuvalu",
+        "aliases": [],
+        "seedPopularity": 0.0047,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Nauru",
+        "aliases": [],
+        "seedPopularity": 0.0016,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Own dollar or another country's dollar used as official currency (as of 2025)"
+  },
+  {
+    "id": "geo-0046",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Name a member country of the European Union",
+    "answers": [
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [
+          "Republic of Ireland",
+          "Eire"
+        ],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Austria",
+        "aliases": [],
+        "seedPopularity": 0.0719,
+        "tier": "common"
+      },
+      {
+        "canonical": "Poland",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Denmark",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Czech Republic",
+        "aliases": [
+          "Czechia"
+        ],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hungary",
+        "aliases": [],
+        "seedPopularity": 0.0287,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Romania",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bulgaria",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.0144,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "seedPopularity": 0.0072,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "seedPopularity": 0.0036,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "The 27 member states (as of 2025)"
+  },
+  {
+    "id": "geo-0047",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Name a member country of NATO",
+    "answers": [
+      {
+        "canonical": "United States",
+        "aliases": [
+          "USA",
+          "US",
+          "America"
+        ],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "United Kingdom",
+        "aliases": [
+          "UK",
+          "Britain",
+          "Great Britain"
+        ],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Germany",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Canada",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "seedPopularity": 0.0876,
+        "tier": "common"
+      },
+      {
+        "canonical": "Turkey",
+        "aliases": [
+          "Türkiye"
+        ],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [
+          "Holland"
+        ],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Poland",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Norway",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Denmark",
+        "aliases": [],
+        "seedPopularity": 0.035,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sweden",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Czech Republic",
+        "aliases": [
+          "Czechia"
+        ],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Hungary",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Romania",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bulgaria",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "seedPopularity": 0.0175,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Iceland",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Albania",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "North Macedonia",
+        "aliases": [
+          "Macedonia"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Montenegro",
+        "aliases": [],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "The 32 member states (as of 2025)"
   }
 ]

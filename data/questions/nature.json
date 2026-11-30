@@ -25892,5 +25892,1254 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "nat-0041",
+    "category": "nature",
+    "difficulty": "easy",
+    "prompt": "Name a marsupial",
+    "answers": [
+      {
+        "canonical": "Kangaroo",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Koala",
+        "aliases": [
+          "koala bear"
+        ],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wombat",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wallaby",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Opossum",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Tasmanian devil",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Possum",
+        "aliases": [],
+        "seedPopularity": 0.0751,
+        "tier": "common"
+      },
+      {
+        "canonical": "Sugar glider",
+        "aliases": [],
+        "seedPopularity": 0.03,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Quokka",
+        "aliases": [],
+        "seedPopularity": 0.03,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Bandicoot",
+        "aliases": [],
+        "seedPopularity": 0.03,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tree kangaroo",
+        "aliases": [],
+        "seedPopularity": 0.03,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Thylacine",
+        "aliases": [
+          "Tasmanian tiger",
+          "Tasmanian wolf"
+        ],
+        "seedPopularity": 0.03,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Numbat",
+        "aliases": [
+          "banded anteater"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Bilby",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Quoll",
+        "aliases": [
+          "native cat"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Red kangaroo",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eastern grey kangaroo",
+        "aliases": [
+          "grey kangaroo"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Wallaroo",
+        "aliases": [
+          "euro"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pademelon",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Cuscus",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Virginia opossum",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brushtail possum",
+        "aliases": [
+          "common brushtail possum"
+        ],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ringtail possum",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pygmy possum",
+        "aliases": [],
+        "seedPopularity": 0.015,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Potoroo",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Bettong",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rat-kangaroo",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Antechinus",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dunnart",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Planigale",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marsupial mole",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Greater glider",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Feathertail glider",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Honey possum",
+        "aliases": [
+          "noolbenger"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kowari",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mulgara",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Water opossum",
+        "aliases": [
+          "yapok"
+        ],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Shrew opossum",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rock-wallaby",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nail-tail wallaby",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hare-wallaby",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Leadbeater's possum",
+        "aliases": [],
+        "seedPopularity": 0.0075,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ningaui",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Kultarr",
+        "aliases": [],
+        "seedPopularity": 0.0038,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Monito del monte",
+        "aliases": [],
+        "seedPopularity": 0.0013,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Any marsupial species or common group name"
+  },
+  {
+    "id": "nat-0042",
+    "category": "nature",
+    "difficulty": "medium",
+    "prompt": "Name a crustacean",
+    "answers": [
+      {
+        "canonical": "Crab",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lobster",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Prawn",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Crayfish",
+        "aliases": [
+          "crawfish",
+          "crawdad"
+        ],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Krill",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Barnacle",
+        "aliases": [],
+        "seedPopularity": 0.0684,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hermit crab",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "King crab",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Woodlouse",
+        "aliases": [
+          "pill bug",
+          "sowbug",
+          "roly-poly"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Langoustine",
+        "aliases": [
+          "Norway lobster",
+          "scampi"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spiny lobster",
+        "aliases": [
+          "rock lobster"
+        ],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Mantis shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Blue crab",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Snow crab",
+        "aliases": [],
+        "seedPopularity": 0.0274,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Spider crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Dungeness crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Fiddler crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Coconut crab",
+        "aliases": [
+          "robber crab"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brine shrimp",
+        "aliases": [
+          "sea monkeys"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Copepod",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Daphnia",
+        "aliases": [
+          "water flea"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Isopod",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Giant isopod",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Amphipod",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sand hopper",
+        "aliases": [
+          "beach hopper",
+          "sandflea"
+        ],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ghost crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Slipper lobster",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Stone crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Mud crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Japanese spider crab",
+        "aliases": [],
+        "seedPopularity": 0.0137,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sea louse",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fairy shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tadpole shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pea crab",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ostracod",
+        "aliases": [
+          "seed shrimp"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pistol shrimp",
+        "aliases": [
+          "snapping shrimp"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Cleaner shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Squat lobster",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Mysid",
+        "aliases": [
+          "opossum shrimp"
+        ],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fish louse",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tongue-eating louse",
+        "aliases": [],
+        "seedPopularity": 0.0068,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Skeleton shrimp",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Remipede",
+        "aliases": [],
+        "seedPopularity": 0.0034,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Tantulocarid",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Any crustacean species or group (horseshoe crabs are not crustaceans)"
+  },
+  {
+    "id": "nat-0043",
+    "category": "nature",
+    "difficulty": "medium",
+    "prompt": "Name a breed of cattle",
+    "answers": [
+      {
+        "canonical": "Angus",
+        "aliases": [
+          "Aberdeen Angus",
+          "Black Angus"
+        ],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Holstein",
+        "aliases": [
+          "Holstein-Friesian",
+          "Friesian"
+        ],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Hereford",
+        "aliases": [],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Jersey",
+        "aliases": [],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Highland",
+        "aliases": [
+          "Highland cattle",
+          "Scottish Highland"
+        ],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Wagyu",
+        "aliases": [
+          "Kobe"
+        ],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Texas Longhorn",
+        "aliases": [
+          "Longhorn"
+        ],
+        "seedPopularity": 0.0649,
+        "tier": "common"
+      },
+      {
+        "canonical": "Guernsey",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Brahman",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Charolais",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Limousin",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Simmental",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Shorthorn",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Brown Swiss",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Galloway",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Belted Galloway",
+        "aliases": [],
+        "seedPopularity": 0.0259,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dexter",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ayrshire",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Belgian Blue",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ankole-Watusi",
+        "aliases": [
+          "Watusi",
+          "Ankole"
+        ],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Zebu",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Brangus",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Santa Gertrudis",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Red Angus",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Murray Grey",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Piedmontese",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Chianina",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Gelbvieh",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Beefmaster",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "English Longhorn",
+        "aliases": [],
+        "seedPopularity": 0.013,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Blonde d'Aquitaine",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Salers",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Aubrac",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Normande",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Montbéliarde",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Red Poll",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Devon",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Welsh Black",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Kerry",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gir",
+        "aliases": [
+          "Gyr"
+        ],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Nelore",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Senepol",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pinzgauer",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Maine-Anjou",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Marchigiana",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Romagnola",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Lincoln Red",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Sussex",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tarentaise",
+        "aliases": [],
+        "seedPopularity": 0.0065,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Vaynol",
+        "aliases": [],
+        "seedPopularity": 0.0032,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Chillingham",
+        "aliases": [],
+        "seedPopularity": 0.0032,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Florida Cracker",
+        "aliases": [],
+        "seedPopularity": 0.0011,
+        "tier": "mythic"
+      }
+    ]
+  },
+  {
+    "id": "nat-0044",
+    "category": "nature",
+    "difficulty": "easy",
+    "prompt": "Name a kind of parrot",
+    "answers": [
+      {
+        "canonical": "Macaw",
+        "aliases": [],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cockatoo",
+        "aliases": [],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "Budgerigar",
+        "aliases": [
+          "budgie",
+          "parakeet"
+        ],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cockatiel",
+        "aliases": [],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "African grey parrot",
+        "aliases": [
+          "African grey"
+        ],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "Lovebird",
+        "aliases": [],
+        "seedPopularity": 0.0703,
+        "tier": "common"
+      },
+      {
+        "canonical": "Parrotlet",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Conure",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Amazon parrot",
+        "aliases": [
+          "Amazon"
+        ],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Lorikeet",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kea",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Kakapo",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Scarlet macaw",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Hyacinth macaw",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Galah",
+        "aliases": [
+          "rose-breasted cockatoo"
+        ],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rainbow lorikeet",
+        "aliases": [],
+        "seedPopularity": 0.0281,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sulphur-crested cockatoo",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Eclectus parrot",
+        "aliases": [
+          "eclectus"
+        ],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rosella",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ring-necked parakeet",
+        "aliases": [
+          "rose-ringed parakeet",
+          "ringneck"
+        ],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Quaker parrot",
+        "aliases": [
+          "monk parakeet"
+        ],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Sun conure",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Blue-and-yellow macaw",
+        "aliases": [
+          "blue-and-gold macaw"
+        ],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Lory",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Caique",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kaka",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Carolina parakeet",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Senegal parrot",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Corella",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pionus",
+        "aliases": [],
+        "seedPopularity": 0.0141,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kakariki",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hanging parrot",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Spix's macaw",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Black cockatoo",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Gang-gang cockatoo",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Major Mitchell's cockatoo",
+        "aliases": [
+          "pink cockatoo"
+        ],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Military macaw",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Hawk-headed parrot",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Pesquet's parrot",
+        "aliases": [
+          "vulturine parrot"
+        ],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Night parrot",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ground parrot",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Swift parrot",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Glaucous macaw",
+        "aliases": [],
+        "seedPopularity": 0.007,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Fig parrot",
+        "aliases": [],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Pygmy parrot",
+        "aliases": [],
+        "seedPopularity": 0.0035,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Vasa parrot",
+        "aliases": [],
+        "seedPopularity": 0.0012,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Any parrot species or common group name (budgies, cockatoos and lorikeets count)"
   }
 ]

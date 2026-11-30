@@ -26580,5 +26580,591 @@
         "tier": "mythic"
       }
     ]
+  },
+  {
+    "id": "life-0041",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a sign of the Western or Chinese zodiac",
+    "answers": [
+      {
+        "canonical": "Leo",
+        "aliases": [
+          "Lion"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Aries",
+        "aliases": [],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Gemini",
+        "aliases": [
+          "Twins"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Scorpio",
+        "aliases": [
+          "Scorpion",
+          "Scorpius"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Virgo",
+        "aliases": [
+          "Virgin"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Cancer",
+        "aliases": [
+          "Crab"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Taurus",
+        "aliases": [
+          "Bull"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Pisces",
+        "aliases": [
+          "Fish"
+        ],
+        "seedPopularity": 0.0812,
+        "tier": "common"
+      },
+      {
+        "canonical": "Libra",
+        "aliases": [
+          "Scales"
+        ],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Capricorn",
+        "aliases": [
+          "Capricornus",
+          "Sea-goat"
+        ],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Aquarius",
+        "aliases": [
+          "Water bearer"
+        ],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Sagittarius",
+        "aliases": [
+          "Archer"
+        ],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Dragon",
+        "aliases": [],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Rat",
+        "aliases": [
+          "Mouse"
+        ],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Tiger",
+        "aliases": [],
+        "seedPopularity": 0.0325,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Monkey",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Snake",
+        "aliases": [
+          "Serpent"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Horse",
+        "aliases": [],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Rabbit",
+        "aliases": [
+          "Hare"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Ox",
+        "aliases": [
+          "Cow"
+        ],
+        "seedPopularity": 0.0162,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pig",
+        "aliases": [
+          "Boar",
+          "Wild boar"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Dog",
+        "aliases": [],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Goat",
+        "aliases": [
+          "Sheep",
+          "Ram"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Rooster",
+        "aliases": [
+          "Chicken",
+          "Cockerel"
+        ],
+        "seedPopularity": 0.0081,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Ophiuchus",
+        "aliases": [
+          "Serpent bearer"
+        ],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Cat",
+        "aliases": [],
+        "seedPopularity": 0.0041,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Buffalo",
+        "aliases": [
+          "Water buffalo"
+        ],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "The 12 Western signs plus Ophiuchus, and the 12 Chinese zodiac animals plus the Vietnamese zodiac's Cat and Buffalo"
+  },
+  {
+    "id": "life-0042",
+    "category": "everyday",
+    "difficulty": "easy",
+    "prompt": "Name a property on the classic US Monopoly board",
+    "answers": [
+      {
+        "canonical": "Boardwalk",
+        "aliases": [],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Park Place",
+        "aliases": [],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Reading Railroad",
+        "aliases": [
+          "Reading"
+        ],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Baltic Avenue",
+        "aliases": [
+          "Baltic"
+        ],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Marvin Gardens",
+        "aliases": [],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Water Works",
+        "aliases": [],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Electric Company",
+        "aliases": [],
+        "seedPopularity": 0.0832,
+        "tier": "common"
+      },
+      {
+        "canonical": "Mediterranean Avenue",
+        "aliases": [
+          "Mediterranean"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Illinois Avenue",
+        "aliases": [
+          "Illinois"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pennsylvania Railroad",
+        "aliases": [],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "B&O Railroad",
+        "aliases": [
+          "Baltimore and Ohio Railroad",
+          "B&O"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Short Line",
+        "aliases": [
+          "Short Line Railroad"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "St. Charles Place",
+        "aliases": [
+          "Saint Charles Place",
+          "St. Charles"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Atlantic Avenue",
+        "aliases": [
+          "Atlantic"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Pacific Avenue",
+        "aliases": [
+          "Pacific"
+        ],
+        "seedPopularity": 0.0333,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Ventnor Avenue",
+        "aliases": [
+          "Ventnor"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Oriental Avenue",
+        "aliases": [
+          "Oriental"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Vermont Avenue",
+        "aliases": [
+          "Vermont"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Connecticut Avenue",
+        "aliases": [
+          "Connecticut"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "New York Avenue",
+        "aliases": [
+          "New York"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Kentucky Avenue",
+        "aliases": [
+          "Kentucky"
+        ],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Pennsylvania Avenue",
+        "aliases": [],
+        "seedPopularity": 0.0166,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Indiana Avenue",
+        "aliases": [
+          "Indiana"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "North Carolina Avenue",
+        "aliases": [
+          "North Carolina"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Tennessee Avenue",
+        "aliases": [
+          "Tennessee"
+        ],
+        "seedPopularity": 0.0083,
+        "tier": "epic"
+      },
+      {
+        "canonical": "St. James Place",
+        "aliases": [
+          "Saint James Place",
+          "St. James"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Virginia Avenue",
+        "aliases": [
+          "Virginia"
+        ],
+        "seedPopularity": 0.0042,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "States Avenue",
+        "aliases": [],
+        "seedPopularity": 0.0014,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "Streets, railroads and utilities on the standard US board"
+  },
+  {
+    "id": "life-0043",
+    "category": "everyday",
+    "difficulty": "medium",
+    "prompt": "Name a Major Arcana card in a tarot deck",
+    "answers": [
+      {
+        "canonical": "Death",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Fool",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Lovers",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Tower",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Devil",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Magician",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Sun",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Moon",
+        "aliases": [],
+        "seedPopularity": 0.0884,
+        "tier": "common"
+      },
+      {
+        "canonical": "The Star",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Wheel of Fortune",
+        "aliases": [
+          "Wheel"
+        ],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The World",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Hanged Man",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Emperor",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "The Empress",
+        "aliases": [],
+        "seedPopularity": 0.0353,
+        "tier": "uncommon"
+      },
+      {
+        "canonical": "Justice",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "Strength",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The Hermit",
+        "aliases": [],
+        "seedPopularity": 0.0177,
+        "tier": "rare"
+      },
+      {
+        "canonical": "The High Priestess",
+        "aliases": [
+          "Popess",
+          "Papess"
+        ],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "The Chariot",
+        "aliases": [],
+        "seedPopularity": 0.0088,
+        "tier": "epic"
+      },
+      {
+        "canonical": "Temperance",
+        "aliases": [],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "Judgement",
+        "aliases": [
+          "Judgment"
+        ],
+        "seedPopularity": 0.0044,
+        "tier": "legendary"
+      },
+      {
+        "canonical": "The Hierophant",
+        "aliases": [
+          "The Pope"
+        ],
+        "seedPopularity": 0.0015,
+        "tier": "mythic"
+      }
+    ],
+    "notes": "The 22 trump cards of a standard (Rider-Waite) tarot deck"
   }
 ]

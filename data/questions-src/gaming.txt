@@ -3921,3 +3921,107 @@ Ape Escape | L
 MediEvil | L
 The Last Guardian | L
 Concord | M
+
+## game-0041 | medium | Name a game in The Legend of Zelda series
+notes: Main-series games and official spin-offs (as of 2025); remakes count as the original
+Breath of the Wild | The Legend of Zelda: Breath of the Wild; BOTW | C
+Tears of the Kingdom | The Legend of Zelda: Tears of the Kingdom; TOTK | C
+Ocarina of Time | The Legend of Zelda: Ocarina of Time; OOT | C
+The Legend of Zelda | Zelda; Zelda 1 | C
+Majora's Mask | The Legend of Zelda: Majora's Mask | C
+Twilight Princess | The Legend of Zelda: Twilight Princess | C
+The Wind Waker | C
+Link's Awakening | The Legend of Zelda: Link's Awakening | C
+A Link to the Past | Link to the Past; ALTTP | C
+Skyward Sword | The Legend of Zelda: Skyward Sword | U
+Zelda II: The Adventure of Link | Zelda II; The Adventure of Link | U
+Echoes of Wisdom | The Legend of Zelda: Echoes of Wisdom | U
+The Minish Cap | U
+Phantom Hourglass | U
+Hyrule Warriors | U
+A Link Between Worlds | Link Between Worlds | U
+Spirit Tracks | U
+Oracle of Seasons | R
+Oracle of Ages | R
+Hyrule Warriors: Age of Calamity | Age of Calamity | R
+Four Swords | R
+Four Swords Adventures | R
+Tri Force Heroes | R
+Cadence of Hyrule | R
+Hyrule Warriors: Age of Imprisonment | Age of Imprisonment | R
+Link: The Faces of Evil | The Faces of Evil | E
+Zelda: The Wand of Gamelon | The Wand of Gamelon | E
+Zelda's Adventure | E
+Link's Crossbow Training | E
+Freshly-Picked Tingle's Rosy Rupeeland | Tingle's Rosy Rupeeland | E
+BS Zelda no Densetsu | BS The Legend of Zelda | L
+Ancient Stone Tablets | BS Zelda: Ancient Stone Tablets | L
+Game & Watch Zelda | Zelda Game and Watch | M
+
+## game-0042 | medium | Name a Minecraft biome, from any dimension
+notes: Biomes in current Minecraft (as of 2025); old names of renamed biomes count
+Plains | C
+Desert | C
+Forest | C
+Jungle | C
+Ocean | C
+Swamp | C
+Taiga | C
+Savanna | C
+Nether Wastes | Nether; Hell | C
+The End | C
+Mushroom Fields | Mushroom Island; Mooshroom Island | C
+Badlands | Mesa | U
+Birch Forest | U
+Dark Forest | Roofed Forest | U
+Cherry Grove | U
+Deep Dark | U
+Lush Caves | U
+Snowy Plains | Snowy Tundra; Tundra; Ice Plains | U
+Ice Spikes | U
+Beach | U
+River | U
+Mangrove Swamp | U
+Flower Forest | U
+Crimson Forest | U
+Warped Forest | U
+Soul Sand Valley | U
+Basalt Deltas | U
+Deep Ocean | U
+Dripstone Caves | U
+Pale Garden | U
+Bamboo Jungle | R
+Sunflower Plains | R
+Snowy Taiga | Cold Taiga | R
+Meadow | R
+Grove | R
+Snowy Slopes | R
+Frozen Peaks | R
+Jagged Peaks | R
+Stony Peaks | R
+Frozen River | R
+Snowy Beach | Cold Beach | R
+Stony Shore | Stone Shore | R
+Warm Ocean | R
+Cold Ocean | R
+Frozen Ocean | R
+Lukewarm Ocean | R
+Windswept Hills | Extreme Hills; Mountains | R
+Eroded Badlands | R
+Wooded Badlands | Wooded Badlands Plateau | R
+Savanna Plateau | R
+Old Growth Spruce Taiga | Giant Spruce Taiga | R
+Old Growth Pine Taiga | Giant Tree Taiga; Mega Taiga | R
+Old Growth Birch Forest | Tall Birch Forest | R
+Sparse Jungle | Jungle Edge | R
+End Highlands | R
+Windswept Forest | Wooded Mountains | E
+Windswept Gravelly Hills | Gravelly Mountains | E
+Windswept Savanna | Shattered Savanna | E
+Deep Cold Ocean | E
+Deep Frozen Ocean | E
+Deep Lukewarm Ocean | E
+End Midlands | E
+Small End Islands | L
+End Barrens | L
+The Void | M

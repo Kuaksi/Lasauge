@@ -3397,3 +3397,281 @@ Pyrocumulus | flammagenitus | L
 Morning Glory cloud | Morning Glory | L
 Cavum | hole punch cloud; fallstreak hole | M
 Velum | M
+
+## sci-0041 | hard | Name a chemical element named after a place or a person
+notes: Elements whose names honour a real place (country, city, region, village, river) or a real person; not mythological figures or planets
+Americium | C
+Californium | C
+Einsteinium | C
+Francium | C
+Germanium | C
+Polonium | C
+Curium | C
+Europium | U
+Berkelium | U
+Nobelium | U
+Mendelevium | U
+Fermium | U
+Copernicium | U
+Scandium | U
+Tennessine | R
+Moscovium | R
+Nihonium | R
+Rutherfordium | R
+Lawrencium | R
+Gallium | R
+Bohrium | R
+Seaborgium | R
+Meitnerium | R
+Roentgenium | R
+Darmstadtium | R
+Dubnium | R
+Livermorium | R
+Hassium | R
+Ruthenium | R
+Oganesson | R
+Flerovium | R
+Magnesium | E
+Strontium | E
+Yttrium | E
+Ytterbium | E
+Erbium | E
+Terbium | E
+Holmium | E
+Lutetium | E
+Hafnium | E
+Thulium | E
+Gadolinium | E
+Manganese | E
+Rhenium | L
+Samarium | L
+Copper | M
+
+## sci-0042 | medium | Name an astronaut who crewed an Apollo mission
+notes: Crews of Apollo 7–17 and the Apollo–Soyuz Test Project; the Apollo 1 crew also counts
+Neil Armstrong | Armstrong | C
+Buzz Aldrin | Aldrin; Edwin Aldrin | C
+Michael Collins | Collins | C
+Jim Lovell | Lovell; James Lovell | C
+Alan Shepard | Shepard | C
+Gene Cernan | Cernan; Eugene Cernan | U
+John Young | U
+Pete Conrad | Conrad; Charles Conrad | U
+Jack Swigert | Swigert | U
+Fred Haise | Haise | U
+Gus Grissom | Grissom; Virgil Grissom | U
+Frank Borman | Borman | U
+Charlie Duke | Charles Duke | U
+Bill Anders | Anders; William Anders | R
+Ed White | Edward White | R
+Roger Chaffee | Chaffee | R
+Alan Bean | R
+Edgar Mitchell | R
+David Scott | Dave Scott | R
+James Irwin | Jim Irwin; Irwin | R
+Ken Mattingly | Mattingly; Thomas Mattingly | R
+Harrison Schmitt | Schmitt; Jack Schmitt | R
+Tom Stafford | Stafford; Thomas Stafford | R
+Wally Schirra | Schirra; Walter Schirra | R
+Deke Slayton | Slayton; Donald Slayton | R
+Dick Gordon | Richard Gordon | E
+Stuart Roosa | Roosa | E
+Al Worden | Worden; Alfred Worden | E
+Ron Evans | Ronald Evans | E
+James McDivitt | McDivitt; Jim McDivitt | E
+Rusty Schweickart | Schweickart; Russell Schweickart | E
+Donn Eisele | Eisele | L
+Walter Cunningham | Walt Cunningham | L
+Vance Brand | M
+
+## sci-0043 | medium | Name a unit used to measure weight or mass
+Kilogram | kilo; kg | C
+Gram | g | C
+Pound | lb; lbs | C
+Ounce | oz | C
+Ton | short ton; long ton | C
+Tonne | metric ton | C
+Stone | U
+Milligram | mg | U
+Microgram | mcg | U
+Carat | U
+Grain | U
+Hundredweight | cwt | U
+Troy ounce | R
+Dram | drachm | R
+Pennyweight | R
+Slug | R
+Quintal | R
+Nanogram | R
+Atomic mass unit | dalton; amu | R
+Megagram | R
+Decagram | dekagram | R
+Hectogram | R
+Picogram | R
+Scruple | E
+Tola | E
+Tael | E
+Catty | jin | E
+Picul | E
+Pood | E
+Arroba | E
+Kip | kilopound | E
+Solar mass | E
+Earth mass | E
+Planck mass | E
+Talent | E
+Shekel | E
+Mina | E
+Zentner | E
+Maund | L
+Seer | L
+Momme | M
+
+## sci-0044 | medium | Name a unit used to measure volume or capacity
+Liter | litre; L | C
+Milliliter | millilitre; ml | C
+Gallon | C
+Pint | C
+Quart | C
+Cup | C
+Fluid ounce | fl oz | C
+Teaspoon | tsp | C
+Tablespoon | tbsp | C
+Cubic meter | cubic metre; m3 | U
+Cubic centimeter | cubic centimetre; cc; cm3 | U
+Barrel | U
+Centiliter | centilitre; cl | U
+Cubic foot | cubic feet | U
+Shot | U
+Deciliter | decilitre; dl | R
+Hectoliter | hectolitre | R
+Cubic inch | R
+Bushel | R
+Peck | R
+Gill | R
+Cubic yard | R
+Acre-foot | R
+Cord | R
+Drop | R
+Jigger | R
+Fluid dram | R
+Microliter | microlitre | R
+Cubic kilometer | cubic kilometre | R
+Cubic millimeter | cubic millimetre | R
+Minim | E
+Hogshead | E
+Butt | E
+Tun | E
+Stere | E
+Board foot | E
+Cubic decimeter | cubic decimetre | E
+Cubic mile | E
+Puncheon | E
+Koku | E
+Firkin | L
+Kilderkin | L
+Rundlet | M
+
+## sci-0045 | hard | Name a geologic eon, era, period or epoch
+notes: Formal units of the geologic time scale, plus the traditional Tertiary
+Jurassic | C
+Cretaceous | C
+Triassic | C
+Cambrian | C
+Pleistocene | C
+Holocene | C
+Permian | U
+Devonian | U
+Carboniferous | U
+Mesozoic | U
+Paleozoic | Palaeozoic | U
+Cenozoic | Cainozoic | U
+Precambrian | U
+Ordovician | U
+Silurian | U
+Quaternary | R
+Tertiary | R
+Neogene | R
+Paleogene | Palaeogene | R
+Pliocene | R
+Miocene | R
+Eocene | R
+Oligocene | R
+Paleocene | Palaeocene | R
+Archean | Archaean | R
+Proterozoic | R
+Hadean | R
+Phanerozoic | R
+Ediacaran | E
+Cryogenian | E
+Tonian | E
+Mississippian | E
+Pennsylvanian | E
+Siderian | E
+Stenian | E
+Ectasian | E
+Calymmian | E
+Eoarchean | E
+Paleoarchean | E
+Mesoarchean | E
+Neoarchean | E
+Paleoproterozoic | E
+Mesoproterozoic | E
+Neoproterozoic | E
+Statherian | L
+Orosirian | L
+Rhyacian | M
+
+## sci-0046 | medium | Name a disease caused by bacteria
+notes: Diseases caused mainly by bacteria (pneumonia and meningitis count in their bacterial forms)
+Tuberculosis | TB; consumption | C
+Plague | bubonic plague; Black Death | C
+Cholera | C
+Strep throat | streptococcal pharyngitis | C
+Tetanus | lockjaw | C
+Leprosy | Hansen's disease | C
+Salmonella | salmonellosis | C
+Lyme disease | Lyme | C
+Syphilis | U
+Gonorrhea | gonorrhoea; the clap | U
+Chlamydia | U
+Typhoid fever | typhoid | U
+Whooping cough | pertussis | U
+Diphtheria | U
+Anthrax | U
+Botulism | U
+Scarlet fever | U
+MRSA | staph infection; staphylococcus | U
+E. coli infection | E. coli | U
+Bacterial meningitis | meningitis | U
+Bacterial pneumonia | pneumonia | U
+Urinary tract infection | UTI | U
+Listeriosis | listeria | R
+Legionnaires' disease | legionellosis | R
+Impetigo | R
+Typhus | epidemic typhus | R
+Dysentery | shigellosis; bacillary dysentery | R
+Rocky Mountain spotted fever | R
+Cellulitis | R
+C. diff infection | C. diff; C. difficile | R
+Campylobacteriosis | campylobacter | R
+Trachoma | R
+Peptic ulcer | stomach ulcer; H. pylori | R
+Toxic shock syndrome | TSS | R
+Brucellosis | E
+Tularemia | rabbit fever | E
+Leptospirosis | Weil's disease | E
+Cat-scratch disease | cat scratch fever | E
+Q fever | E
+Yaws | E
+Bacterial vaginosis | E
+Buruli ulcer | E
+Chancroid | E
+Gas gangrene | gangrene | E
+Psittacosis | parrot fever | E
+Rat-bite fever | E
+Scrub typhus | E
+Trench fever | E
+Glanders | L
+Melioidosis | L
+Whipple's disease | M

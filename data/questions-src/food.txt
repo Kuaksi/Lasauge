@@ -3445,3 +3445,389 @@ Mutsu | Crispin | L
 Gravenstein | L
 Arkansas Black | M
 Esopus Spitzenburg | M
+
+## food-0041 | easy | Name an Italian cheese
+Mozzarella | C
+Parmesan | Parmigiano-Reggiano; Parmigiano | C
+Gorgonzola | C
+Ricotta | C
+Mascarpone | C
+Pecorino Romano | Pecorino | C
+Provolone | C
+Burrata | C
+Grana Padano | U
+Asiago | U
+Fontina | U
+Taleggio | U
+Scamorza | U
+Bocconcini | U
+Mozzarella di bufala | buffalo mozzarella | U
+Stracciatella | R
+Caciocavallo | R
+Fior di latte | R
+Ricotta salata | R
+Bel Paese | R
+Pecorino Sardo | R
+Pecorino Toscano | R
+Stracchino | crescenza | R
+Robiola | R
+Provola | R
+Montasio | R
+Castelmagno | E
+Fiore Sardo | E
+Toma | E
+Fontal | E
+Ragusano | E
+Piave | E
+Bra | E
+Squacquerone | E
+Caciotta | E
+Raschera | E
+Bitto | E
+Valtellina Casera | E
+Quartirolo | E
+Casu marzu | E
+Formaggio di fossa | E
+Monte Veronese | E
+Puzzone di Moena | E
+Burrino | E
+Murazzano | L
+Vezzena | L
+Montebore | M
+
+## food-0042 | medium | Name a red wine grape variety
+Merlot | C
+Cabernet Sauvignon | Cabernet | C
+Pinot Noir | Spätburgunder | C
+Shiraz | Syrah | C
+Malbec | C
+Zinfandel | Primitivo | U
+Sangiovese | U
+Tempranillo | U
+Grenache | Garnacha | U
+Nebbiolo | U
+Cabernet Franc | U
+Gamay | R
+Barbera | R
+Carménère | R
+Mourvèdre | Monastrell; Mataro | R
+Pinotage | R
+Petite Sirah | Durif | R
+Montepulciano | R
+Lambrusco | R
+Petit Verdot | R
+Dolcetto | R
+Touriga Nacional | E
+Carignan | Cariñena; Mazuelo | E
+Cinsault | Cinsaut | E
+Tannat | E
+Nero d'Avola | E
+Aglianico | E
+Corvina | E
+Blaufränkisch | Lemberger; Kékfrankos | E
+Zweigelt | E
+Pinot Meunier | Meunier | E
+Saperavi | E
+Xinomavro | E
+Agiorgitiko | E
+Mencía | E
+Bonarda | E
+Sagrantino | E
+Lagrein | E
+Teroldego | E
+Négrette | E
+Tinta Roriz | E
+Baga | E
+Plavac Mali | L
+Norton | L
+Schiava | Vernatsch | M
+
+## food-0043 | medium | Name a white wine grape variety
+Chardonnay | C
+Sauvignon Blanc | C
+Pinot Grigio | Pinot Gris | C
+Riesling | C
+Moscato | Muscat; Moscatel | C
+Prosecco | Glera | U
+Gewürztraminer | U
+Chenin Blanc | U
+Viognier | U
+Sémillon | U
+Albariño | Alvarinho | U
+Grüner Veltliner | U
+Pinot Blanc | Pinot Bianco; Weissburgunder | R
+Trebbiano | Ugni Blanc | R
+Vermentino | Rolle | R
+Muscadet | Melon de Bourgogne | R
+Torrontés | R
+Verdejo | R
+Marsanne | R
+Roussanne | R
+Garganega | R
+Furmint | R
+Müller-Thurgau | Rivaner | R
+Sylvaner | Silvaner | R
+Grenache Blanc | Garnacha Blanca | R
+Palomino | R
+Pedro Ximénez | PX | R
+Assyrtiko | E
+Fiano | E
+Greco | E
+Cortese | E
+Arneis | E
+Verdicchio | E
+Picpoul | Piquepoul | E
+Colombard | E
+Aligoté | E
+Macabeo | Viura | E
+Xarel·lo | E
+Parellada | E
+Malvasia | Malmsey | E
+Godello | E
+Seyval Blanc | E
+Vidal Blanc | Vidal | E
+Verdelho | E
+Savagnin | E
+Pecorino | E
+Falanghina | E
+Petit Manseng | L
+Kerner | L
+Rkatsiteli | M
+
+## food-0044 | medium | Name a cruciferous vegetable (the cabbage family)
+Broccoli | C
+Cauliflower | C
+Cabbage | C
+Kale | C
+Brussels sprouts | brussel sprouts | C
+Bok choy | pak choi | C
+Radish | C
+Turnip | U
+Arugula | rocket | U
+Watercress | U
+Kohlrabi | U
+Collard greens | collards | U
+Rutabaga | swede | U
+Horseradish | U
+Napa cabbage | Chinese cabbage | U
+Red cabbage | U
+Wasabi | R
+Mustard greens | R
+Romanesco | R
+Broccoli rabe | rapini | R
+Broccolini | R
+Savoy cabbage | R
+Daikon | R
+Gai lan | Chinese broccoli; kai-lan | R
+Garden cress | cress | R
+Choy sum | R
+Mizuna | E
+Tatsoi | E
+Land cress | E
+Komatsuna | E
+Maca | E
+Tronchuda cabbage | E
+Black radish | E
+Sea kale | E
+Kalettes | E
+Cavolo nero | Tuscan kale; lacinato kale | E
+Turnip greens | E
+Rapeseed | canola | L
+Sea rocket | L
+Shepherd's purse | M
+
+## food-0045 | easy | Name a herb used in cooking
+notes: Leafy culinary herbs (spices like pepper or cinnamon don't count)
+Basil | C
+Parsley | C
+Coriander | cilantro | C
+Thyme | C
+Rosemary | C
+Mint | C
+Oregano | C
+Sage | C
+Dill | C
+Chives | C
+Tarragon | U
+Bay leaf | bay; bay leaves | U
+Marjoram | U
+Lemongrass | U
+Lemon balm | U
+Fennel | fennel fronds | U
+Thai basil | U
+Spearmint | U
+Peppermint | U
+Curry leaves | curry leaf | R
+Kaffir lime leaves | makrut lime leaves; lime leaves | R
+Chervil | R
+Lovage | R
+Sorrel | R
+Savory | summer savory; winter savory | R
+Lemon verbena | R
+Garlic chives | R
+Shiso | perilla | R
+Holy basil | tulsi | R
+Fenugreek leaves | methi | R
+Epazote | E
+Borage | E
+Hyssop | E
+Culantro | E
+Vietnamese coriander | rau ram | E
+Angelica | E
+Salad burnet | E
+Pandan | pandan leaves | E
+Lemon thyme | E
+Za'atar | E
+Mexican oregano | E
+Sweet cicely | L
+Hoja santa | L
+Lemon myrtle | M
+
+## food-0046 | easy | Name a kind of chili pepper
+Jalapeño | C
+Habanero | C
+Cayenne | C
+Ghost pepper | bhut jolokia | C
+Carolina Reaper | C
+Scotch bonnet | C
+Chipotle | C
+Serrano | U
+Poblano | U
+Bird's eye chili | Thai chili | U
+Anaheim | U
+Ancho | U
+Tabasco | U
+Banana pepper | U
+Pepperoncini | U
+Piri piri | peri peri | U
+Paprika | U
+Guajillo | R
+Pasilla | R
+Chile de árbol | R
+Fresno | R
+Hatch chile | Hatch | R
+Shishito | R
+Padrón | R
+Trinidad Moruga Scorpion | Trinidad Scorpion | R
+Pepper X | R
+Cherry pepper | R
+Aleppo pepper | R
+Kashmiri chili | R
+Espelette | piment d'Espelette | R
+Cascabel | R
+Rocoto | R
+Ají amarillo | R
+Hungarian wax pepper | R
+Naga Viper | E
+Mulato | E
+Datil | E
+Calabrian chili | E
+Gochugaru | E
+Manzano | E
+Thai dragon | E
+Peter pepper | L
+Tepin | chiltepin | L
+Dorset Naga | M
+
+## food-0047 | easy | Name a Spanish dish
+Paella | C
+Gazpacho | C
+Tortilla española | Spanish omelette; tortilla de patatas; tortilla | C
+Churros | churro | C
+Patatas bravas | bravas | C
+Jamón ibérico | jamón; Iberian ham | C
+Croquetas | croquettes | U
+Chorizo | U
+Albóndigas | U
+Gambas al ajillo | garlic prawns | U
+Calamares | calamari; fried squid | U
+Pimientos de Padrón | Padron peppers | U
+Sangria | U
+Crema catalana | U
+Pan con tomate | pan tumaca; pa amb tomàquet | U
+Pulpo a la gallega | Galician octopus | R
+Salmorejo | R
+Fabada asturiana | fabada | R
+Cocido madrileño | cocido | R
+Pisto | R
+Ensaladilla rusa | Russian salad | R
+Huevos rotos | R
+Empanada gallega | empanada | R
+Arroz negro | black rice | R
+Fideuà | R
+Bocadillo de calamares | R
+Flan | R
+Turrón | R
+Pintxos | pinchos | R
+Morcilla | R
+Torrijas | R
+Tarta de Santiago | R
+Escalivada | E
+Migas | E
+Rabo de toro | oxtail stew | E
+Cochinillo asado | roast suckling pig; cochinillo | E
+Leche frita | E
+Ajoblanco | E
+Sobrasada | E
+Polvorones | E
+Chistorra | E
+Marmitako | E
+Bacalao al pil-pil | pil-pil | E
+Callos | E
+Caldo gallego | E
+Pollo al ajillo | E
+Arroz con leche | E
+Txangurro | L
+Gachas | L
+Zarangollo | M
+
+## food-0048 | easy | Name a Greek dish
+Moussaka | C
+Souvlaki | C
+Gyros | gyro | C
+Tzatziki | C
+Greek salad | horiatiki | C
+Baklava | C
+Spanakopita | spinach pie | C
+Dolmades | dolmas; dolmadakia | U
+Feta | U
+Pastitsio | U
+Saganaki | U
+Taramasalata | U
+Keftedes | U
+Tiropita | cheese pie | U
+Kleftiko | U
+Loukoumades | U
+Stifado | R
+Galaktoboureko | R
+Gemista | yemista | R
+Avgolemono | R
+Fasolada | R
+Spanakorizo | R
+Melitzanosalata | R
+Fava | R
+Halloumi | R
+Kokoretsi | R
+Bougatsa | R
+Giouvetsi | R
+Horta | R
+Skordalia | R
+Dakos | R
+Gigantes plaki | gigantes | R
+Briam | E
+Kolokithokeftedes | E
+Soutzoukakia | E
+Grilled octopus | htapodi | E
+Kourabiedes | E
+Melomakarona | E
+Koulouri | E
+Revithada | E
+Kakavia | E
+Magiritsa | E
+Hilopites | E
+Trahanas | E
+Ladera | E
+Kataifi | E
+Bouyiourdi | L
+Kagianas | L
+Sfakianopita | M
