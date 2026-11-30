@@ -4,15 +4,12 @@ import { signUp } from "./helpers";
 test.setTimeout(180_000);
 
 test("core loop: sign up → create hero → daily trivia → equip gear → boss stage fight", async ({ page }) => {
-  await signUp(page, "loop");
+  await signUp(page);
 
   // character
   await page.goto("/create");
   await page.getByRole("radio", { name: /Warrior/ }).click();
   await page.getByRole("button", { name: /Next: Look/ }).click();
-  await page.getByRole("button", { name: /Next: Name/ }).click();
-  await page.getByLabel("Hero name").fill(`Loop${Date.now().toString().slice(-8)}`);
-  await expect(page.locator("#name-status")).toContainText("Available");
   await page.getByRole("button", { name: /Next: Begin/ }).click();
   await page.getByRole("button", { name: "Begin Your Legend" }).click();
   await expect(page).toHaveURL(/\/hub/);

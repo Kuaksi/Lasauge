@@ -1,17 +1,14 @@
 import { expect, test, type Browser, type Page } from "@playwright/test";
-import { signUp, uniqueEmail } from "./helpers";
+import { signUp } from "./helpers";
 
 test.setTimeout(240_000);
 
 async function newHero(browser: Browser, cls: RegExp, name: string): Promise<Page> {
   const page = await (await browser.newContext()).newPage();
-  await signUp(page, uniqueEmail(name.toLowerCase()));
+  await signUp(page, name);
   await page.goto("/create");
   await page.getByRole("radio", { name: cls }).click();
   await page.getByRole("button", { name: /Next: Look/ }).click();
-  await page.getByRole("button", { name: /Next: Name/ }).click();
-  await page.getByLabel("Hero name").fill(name);
-  await expect(page.locator("#name-status")).toContainText("Available");
   await page.getByRole("button", { name: /Next: Begin/ }).click();
   await page.getByRole("button", { name: "Begin Your Legend" }).click();
   await expect(page).toHaveURL(/\/hub/);

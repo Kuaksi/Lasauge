@@ -8,9 +8,8 @@ export function uniqueName(prefix = "Hero") {
   return `${prefix.slice(0, 6)}${Date.now() % 1e7}${Math.floor(Math.random() * 1e3)}`;
 }
 
-/** New account via the name-only login (the id is just used to pick a unique name). */
-export async function signUp(page: Page, id?: string) {
-  const name = uniqueName(id ? id.replace(/[^a-z]/gi, "") || "Hero" : "Hero");
+/** New account via the name-only login; the login name is also the hero name. */
+export async function signUp(page: Page, name = uniqueName()) {
   await page.goto("/login");
   await page.getByLabel("Your name").fill(name);
   await page.getByRole("button", { name: "Play", exact: true }).click();

@@ -32,7 +32,7 @@ test("rejects names that are too short", async ({ page }) => {
   await page.goto("/login");
   await page.getByLabel("Your name").fill("!");
   await page.getByRole("button", { name: "Play", exact: true }).click();
-  await expect(page.locator("p[role=alert]")).toContainText(/2–20/);
+  await expect(page.locator("p[role=alert]")).toContainText(/at least 3/i);
 });
 
 test("signed-out users are sent to login", async ({ page }) => {

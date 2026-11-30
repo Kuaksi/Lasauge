@@ -1,15 +1,17 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/lib/auth/auth";
-import { NAME_MAX, nameEmail, nameKey, namePassword } from "@/lib/auth/name-login";
+import { nameEmail, nameKey, namePassword } from "@/lib/auth/name-login";
+import { cleanName, validateName } from "@/lib/character/names";
+import { isNameTaken } from "@/lib/server/character";
 import { db } from "@/lib/server/db";
 import { clientIp, rateLimit } from "@/lib/server/rate-limit";
 
 /** POST { name } — log in with just a name; creates the account the first time that name is used. */
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as { name?: unknown };
-  const name = typeof body.name === "string" ? body.name.trim().replace(/\s+/g, " ") : "";
+  const name = typeof body.name === "string" ? cleanName(body.name) : "";
   const key = nameKey(name);
-  if (!key || name.length > NAME_MAX) return NextResponse.json({ error: `Pick a name with 2–${NAME_MAX} letters or numbers.` }, { status: 400 });
+  if (!key) return NextResponse.json({ error: "Type your name (at least 3 letters)." }, { status: 400 });
 
   if (process.env.DISABLE_AUTH_RATE_LIMIT !== "1") {
     const limit = await rateLimit(`name-login:${clientIp(req.headers)}`, 30, 15 * 60 * 1000);
@@ -19,6 +21,12 @@ export async function POST(req: Request) {
   const email = nameEmail(key);
   const password = namePassword(key);
   const existing = await db.user.findUnique({ where: { email }, select: { id: true } });
+  if (!existing) {
+    // a new name is also the hero's name, so it must follow the hero-name rules and be free
+    const problem = validateName(name);
+    if (problem) return NextResponse.json({ error: problem }, { status: 400 });
+    if (await isNameTaken(name)) return NextResponse.json({ error: "Another hero already has that name. Pick a different one." }, { status: 409 });
+  }
   const res = existing
     ? await auth.api.signInEmail({ body: { email, password, rememberMe: true }, headers: req.headers, asResponse: true })
     : await auth.api.signUpEmail({ body: { email, password, name, acceptTerms: true } as never, headers: req.headers, asResponse: true });

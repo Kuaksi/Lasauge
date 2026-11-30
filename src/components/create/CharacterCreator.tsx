@@ -44,7 +44,8 @@ const STAT_NAMES = { str: "STR", agi: "AGI", int: "INT", spi: "SPI" } as const;
 
 type NameState = { status: "idle" | "checking" | "ok" | "bad"; reason?: string | null };
 
-export function CharacterCreator() {
+/** fixedName: name-login accounts — the hero is named after the login name, so the Name step is skipped. */
+export function CharacterCreator({ fixedName }: { fixedName?: string | null } = {}) {
   const router = useRouter();
   const [step, setStep] = useState(0);
   const [cls, setCls] = useState<ClassId>("wizard");
@@ -52,7 +53,7 @@ export function CharacterCreator() {
   const [facing, setFacing] = useState<"left" | "right">("right");
   const { ref: sceneRef, dollScale } = useSceneFit();
   const [rolling, setRolling] = useState(false);
-  const [name, setName] = useState("");
+  const [name, setName] = useState(fixedName ?? "");
   const [submitting, setSubmitting] = useState(false);
   const [flash, setFlash] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -63,7 +64,7 @@ export function CharacterCreator() {
   const [remote, setRemote] = useState<{ name: string; ok: boolean; reason: string | null } | null>(null);
   const localProblem = name.trim() ? validateName(name) : null;
   useEffect(() => {
-    if (!name.trim() || validateName(name)) return;
+    if (fixedName || !name.trim() || validateName(name)) return;
     const seq = ++checkSeq.current;
     const t = setTimeout(async () => {
       try {
@@ -76,7 +77,7 @@ export function CharacterCreator() {
       }
     }, 400);
     return () => clearTimeout(t);
-  }, [name]);
+  }, [name, fixedName]);
   const nameState: NameState = !name.trim()
     ? { status: "idle" }
     : localProblem
@@ -88,7 +89,8 @@ export function CharacterCreator() {
         : { status: "checking" };
 
   const def = CLASSES[cls];
-  const canNext = step === 0 || step === 1 || (step === 2 && nameState.status === "ok");
+  const canNext = step === 0 || step === 1 || (step === 2 && (!!fixedName || nameState.status === "ok"));
+  const nextStep = fixedName && step === 1 ? 3 : step + 1;
 
   function update<K extends keyof Appearance>(key: K, value: Appearance[K]) {
     setLook((l) => ({ ...l, [key]: value }));
@@ -145,23 +147,23 @@ export function CharacterCreator() {
 
   const stepper = (
     <ol className="flex items-center justify-center gap-1 px-2 pt-3" aria-label="Character creation steps">
-      {STEPS.map((s, i) => (
+      {STEPS.map((s, i) => (fixedName && s === "Name" ? null : (
         <li key={s} className="flex items-center gap-1">
           <button
             type="button"
-            disabled={i > step && !(i === step + 1 && canNext)}
-            onClick={() => i <= step && setStep(i)}
+            disabled={i > step && !(i === nextStep && canNext)}
+            onClick={() => (i <= step || i === nextStep) && setStep(i)}
             aria-current={i === step ? "step" : undefined}
             className={cn(
               "font-pixel border-2 border-[#1d2224] px-2 py-1 text-[12px] focus-pixel",
               i === step ? "bg-gold-400 text-ink" : i < step ? "bg-wood-500 text-gold-300" : "bg-night-700 text-[#8f87a3]",
             )}
           >
-            {i + 1}. {s}
+            {fixedName && i > 2 ? i : i + 1}. {s}
           </button>
           {i < STEPS.length - 1 && <span aria-hidden className="text-[#5a5270]">›</span>}
         </li>
-      ))}
+      )))}
     </ol>
   );
 
@@ -326,7 +328,7 @@ export function CharacterCreator() {
           <Panel title="Ready?" className="mt-8">
             <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[15px]">
               <dt className="font-pixel text-gold-300">Name</dt>
-              <dd>{name}</dd>
+              <dd>{name}{fixedName && <span className="text-[13px] text-[#c9c3b6]"> (your login name)</span>}</dd>
               <dt className="font-pixel text-gold-300">Class</dt>
               <dd>{def.icon} {def.name}</dd>
               <dt className="font-pixel text-gold-300">Starter gear</dt>
@@ -341,9 +343,9 @@ export function CharacterCreator() {
 
         {step < 3 && (
           <div className="mt-4 flex gap-3">
-            {step > 0 && <Button variant="dark" onClick={() => setStep(step - 1)}>Back</Button>}
-            <Button block disabled={!canNext} onClick={() => { setStep(step + 1); play("select"); }}>
-              Next: {STEPS[step + 1]}
+            {step > 0 && <Button variant="dark" onClick={() => setStep(fixedName && step === 3 ? 1 : step - 1)}>Back</Button>}
+            <Button block disabled={!canNext} onClick={() => { setStep(nextStep); play("select"); }}>
+              Next: {STEPS[nextStep]}
             </Button>
           </div>
         )}

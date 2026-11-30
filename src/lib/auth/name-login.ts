@@ -9,19 +9,17 @@
 import { createHmac } from "node:crypto";
 
 export const NAME_DOMAIN = "players.lasauge";
-export const NAME_MIN = 2;
-export const NAME_MAX = 20;
 
 /** "  José  Luis " → "jose-luis"; null when the name has too few usable characters. */
 export function nameKey(name: string): string | null {
   const key = name
     .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
-  return key.length >= NAME_MIN && key.length <= NAME_MAX + 8 ? key : null;
+  return key.length >= 2 ? key : null;
 }
 
 export const nameEmail = (key: string) => `${key}@${NAME_DOMAIN}`;

@@ -88,8 +88,8 @@ export function LoginForm({ next }: { next?: string }) {
           <p className="text-center font-pixel text-[12px] text-[#9aa7ab]">— or play as someone else —</p>
         </>
       )}
-      <Field label="Your name" hint="Use the same name on any device to keep playing the same hero.">
-        <input key={saved} className="input-pixel" name="name" defaultValue={saved ? "" : undefined} autoComplete="nickname" maxLength={20} placeholder="e.g. Alex" required />
+      <Field label="Your name" hint="This is also your hero's name. Use the same name on any device to keep playing the same hero.">
+        <input key={saved} className="input-pixel" name="name" defaultValue={saved ? "" : undefined} autoComplete="nickname" maxLength={16} placeholder="e.g. Alex" required />
       </Field>
       <FormError message={error} />
       <Button type="submit" block size={saved ? "md" : "lg"} variant={saved ? "dark" : undefined} disabled={busy}>
