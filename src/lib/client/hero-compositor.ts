@@ -60,8 +60,9 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
   layers.push(
     { url: heroSheet.body(a.bodyType), row: 0 },
     { url: heroSheet.face(a.face), row: "blink" },
-    { url: heroSheet.hair(a.hairStyle), row: 1 },
   );
+  // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
+  if (!gear.helmet) layers.push({ url: heroSheet.hair(a.hairStyle), row: 1 });
   if (gear.pants) layers.push({ url: heroSheet.armor("pants", fam, gear.pants), row: 0 });
   if (gear.boots) layers.push({ url: heroSheet.armor("boots", fam, gear.boots), row: 0 });
   if (gear.chest) layers.push({ url: heroSheet.armor("chest", fam, gear.chest), row: 0 });
