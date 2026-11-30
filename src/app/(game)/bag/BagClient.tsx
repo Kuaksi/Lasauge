@@ -237,7 +237,7 @@ export function BagClient() {
         )}
       </div>
 
-      <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
+      <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && locked(sel.slot) ? `Unlocks at Lv ${SLOT_META[sel.slot].unlockLevel}` : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
         {sel && (
           <div className="space-y-3">
             <ItemCard item={sel} cls={inv.cls} compareTo={!sel.equipped ? selEquipped : null} />

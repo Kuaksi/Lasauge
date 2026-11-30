@@ -32,9 +32,9 @@ export function Modal({ open, onClose, title, children, className, dismissable =
       onClick={(e) => {
         if (dismissable && e.target === ref.current) onClose();
       }}
-      className="m-auto bg-transparent p-0 backdrop:bg-black/70 backdrop:backdrop-blur-[1px] open:pop-in"
+      className="m-auto max-h-[100dvh] max-w-none overflow-visible bg-transparent px-6 pb-4 pt-8 backdrop:bg-black/70 backdrop:backdrop-blur-[1px] open:pop-in"
     >
-      <div className={cn("frame-wood relative mt-6 w-[min(92vw,380px)] text-[#f4ecd8]", className)}>
+      <div className={cn("frame-wood relative w-[min(calc(100vw-3rem),400px)] text-[#f4ecd8]", className)}>
         <div className="absolute -top-[34px] left-1/2 -translate-x-1/2 whitespace-nowrap">
           <Ribbon>{title}</Ribbon>
         </div>
@@ -43,12 +43,12 @@ export function Modal({ open, onClose, title, children, className, dismissable =
             type="button"
             onClick={onClose}
             aria-label="Close"
-            className="btn-pixel absolute -right-5 -top-5 h-8 w-8 bg-[#c9423a] text-[14px] leading-none text-white"
+            className="btn-pixel absolute -right-3 -top-3 h-9 w-9 bg-k-red text-[15px] leading-none text-white"
           >
             ✕
           </button>
         )}
-        <div className="pt-3">{children}</div>
+        <div className="max-h-[calc(100dvh-7rem)] overflow-y-auto overflow-x-hidden pt-3">{children}</div>
       </div>
     </dialog>
   );
