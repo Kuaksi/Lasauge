@@ -115,7 +115,9 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
   }
 
   // ── Mythic uniques (fixed colors; tier keys use the mythic palette) ──
-  const u = load<{ uniques: Record<string, UniqueArt> }>("uniques.ts")?.uniques ?? {};
+  // uniques.ts and/or uniques-*.ts (split between artists)
+  const u: Record<string, UniqueArt> = {};
+  for (const f of fs.readdirSync(dir).filter((n) => /^uniques(-[a-z0-9]+)?\.ts$/.test(n))) Object.assign(u, load<{ uniques: Record<string, UniqueArt> }>(f)?.uniques ?? {});
   for (const [id, art] of Object.entries(u)) {
     if (art.side) {
       if ("rows" in art.side) {

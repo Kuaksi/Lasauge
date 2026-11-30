@@ -5,7 +5,7 @@
 // Fixed: o outline, b/n/B brown leather (base/light/dark), c cream stitching, k mask dark, x feather white.
 import type { Graded, HeadLayer, PosedLayer } from "./types";
 
-const palette = {"o":"#4a2a26","b":"#8a5a3a","n":"#b7834f","B":"#5e3a26","c":"#f0dcae","k":"#3b2f3a","x":"#fff8e8"};
+const palette = {"o":"#4a2a26","b":"#8a5a3a","n":"#b7834f","B":"#5e3a26","c":"#dcbc8a","k":"#3b2f3a","x":"#fff8e8"};
 
 const chest: Graded<PosedLayer> = [
   // 0
@@ -3562,7 +3562,7 @@ const helmet: Graded<HeadLayer> = [
     "....o3o.o1111134................",
     "....o4o.o11113422222222o........",
     ".....o...o1113411151111o........",
-    "..........oooo4333333o..........",
+    "..........oooo4113111o..........",
     "................................",
     "................................",
     "................................",
