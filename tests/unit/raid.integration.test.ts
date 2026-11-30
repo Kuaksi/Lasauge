@@ -1,0 +1,91 @@
+/**
+ * Weekly raid: shared HP, exactly-once kill, loot, fights and support skills (needs Postgres; TEST_DATABASE_URL).
+ */
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+
+process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasauge:lasauge@localhost:5432/lasauge_test";
+
+const { db } = await import("@/lib/server/db");
+const raidMod = await import("@/lib/server/raid");
+const { autoPlay } = await import("@/lib/combat/engine");
+const { dayKeyFor } = await import("@/lib/time/day");
+
+const tag = `rd${Date.now()}`;
+const week = raidMod.weekKeyFor(dayKeyFor());
+
+async function makeCharacter(n: number, cls: "WIZARD" | "WARRIOR" = "WIZARD") {
+  const user = await db.user.create({ data: { id: `${tag}-u${n}`, name: "t", email: `${tag}-${n}@x.test`, emailVerified: true } });
+  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: cls, appearance: {}, level: 5, lastRunDay: dayKeyFor() } });
+}
+
+async function freshRaid(hp: number, refDamage = 1000) {
+  await db.raid.deleteMany({ where: { weekKey: week } });
+  return db.raid.create({ data: { weekKey: week, bossId: "mimic", maxHp: BigInt(hp), hp: BigInt(hp), refDamage, players: 3, deadline: new Date(Date.now() + 3 * 86_400_000) } });
+}
+
+beforeAll(async () => {
+  await db.raid.deleteMany({ where: { weekKey: week } });
+});
+afterAll(async () => {
+  await db.raid.deleteMany({ where: { weekKey: week } });
+  await db.user.deleteMany({ where: { id: { startsWith: tag } } });
+  await db.$disconnect();
+});
+
+describe("weekly raid", () => {
+  it("creates one raid per week with HP scaled to active players", async () => {
+    await makeCharacter(0);
+    const a = await raidMod.ensureRaid();
+    const b = await raidMod.ensureRaid();
+    expect(a.id).toBe(b.id);
+    expect(a.weekKey).toBe(week);
+    expect(Number(a.maxHp)).toBeGreaterThan(0);
+  });
+
+  it("awards the kill exactly once when two strikes land at the same moment, and loots helpers", async () => {
+    const raid = await freshRaid(1500, 2000);
+    const [x, y] = await Promise.all([makeCharacter(1), makeCharacter(2, "WARRIOR")]);
+    // two mythic trivia strikes at once, each big enough to kill
+    const results = await Promise.all([x, y].map((c) => db.$transaction((tx) => raidMod.triviaStrike(tx, c, "mythic"))));
+    expect(results.filter((r) => r?.killed)).toHaveLength(1);
+    const after = await db.raid.findUniqueOrThrow({ where: { id: raid.id } });
+    expect(after.status).toBe("killed");
+    expect(Number(after.hp)).toBe(0);
+    const killer = await db.character.findUniqueOrThrow({ where: { id: after.killerId! } });
+    expect(killer.titles).toContain("Kill Shot");
+    const loot = await db.item.findMany({ where: { characterId: killer.id, source: "raid" } });
+    expect(loot.length).toBeGreaterThanOrEqual(1);
+    // the shared HP never goes below zero and total damage equals max HP
+    const sum = (await db.raidContribution.findMany({ where: { raidId: raid.id } })).reduce((a, c) => a + Number(c.fightDamage + c.triviaDamage), 0);
+    expect(sum).toBe(1500);
+  });
+
+  it("raid fights are server-replayed, count toward the shared HP, and are limited to 3 per day", async () => {
+    await freshRaid(10_000_000);
+    const c = await makeCharacter(3);
+    let total = 0;
+    for (let i = 0; i < 3; i++) {
+      const start = await raidMod.startRaidFight(c);
+      const run = autoPlay(start.seed, start.stage, start.profile);
+      const fin = await raidMod.finishRaidFight(c, start.fightId, run.inputs);
+      expect(fin.damage).toBeGreaterThan(0);
+      total += fin.dealt;
+      await expect(raidMod.finishRaidFight(c, start.fightId, run.inputs)).rejects.toThrow(/already finished/);
+    }
+    await expect(raidMod.startRaidFight(c)).rejects.toThrow(/3 raid fights/);
+    const raid = await db.raid.findUniqueOrThrow({ where: { weekKey: week } });
+    expect(Number(raid.hp)).toBe(10_000_000 - total);
+  });
+
+  it("support skills last 2 hours for everyone and have a cooldown", async () => {
+    await freshRaid(10_000_000);
+    const w = await makeCharacter(4, "WARRIOR");
+    await raidMod.castSupport(w);
+    await expect(raidMod.castSupport(w)).rejects.toThrow(/recharging/);
+    const other = await makeCharacter(5);
+    const state = await raidMod.raidState(other);
+    expect(state.buffs.map((b) => b.kind)).toContain("banner");
+    const start = await raidMod.startRaidFight(other);
+    expect(start.setup.buffs).toContain("banner");
+  });
+});

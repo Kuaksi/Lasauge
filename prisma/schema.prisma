@@ -124,6 +124,8 @@ model Character {
   /// today's blessings from daily answers: { day, list: [{ kind, pct }] }
   blessings        Json?
   activeTitle      String?
+  /// last killed raid whose victory animation this hero has seen
+  raidCelebrated   String?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
   runs             Run[]
@@ -131,6 +133,7 @@ model Character {
   stageProgress    StageProgress[]
   battleAttempts   BattleAttempt[]
   pets             CharacterPet[]
+  raidContributions RaidContribution[]
 
   @@index([class])
   @@index([highestStage])
@@ -353,4 +356,87 @@ model BonusQuestion {
 
   @@unique([characterId, dayKey, index])
   @@index([characterId, questionId])
+}
+
+// ───────────── weekly party raid ─────────────
+
+/// One raid boss per week (Monday 00:00 → Sunday 24:00 America/New_York) with a shared HP bar.
+model Raid {
+  id         String    @id @default(cuid())
+  /// Monday's day key, e.g. 2026-11-30
+  weekKey    String    @unique
+  bossId     String
+  maxHp      BigInt
+  hp         BigInt
+  /// average damage of one raid fight when the raid was created (scales trivia strikes)
+  refDamage  Int
+  players    Int
+  deadline   DateTime
+  killedAt   DateTime?
+  killerId   String?
+  mvpId      String?
+  /// "active" | "killed" | "escaped"
+  status     String    @default("active")
+  createdAt  DateTime  @default(now())
+  contributions RaidContribution[]
+  fights     RaidFight[]
+  buffs      RaidBuff[]
+  log        RaidLog[]
+}
+
+model RaidContribution {
+  raidId       String
+  raid         Raid      @relation(fields: [raidId], references: [id], onDelete: Cascade)
+  characterId  String
+  character    Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  fightDamage  BigInt    @default(0)
+  triviaDamage BigInt    @default(0)
+  supportCasts Int       @default(0)
+  /// loot already granted for this raid
+  looted       Boolean   @default(false)
+
+  @@id([raidId, characterId])
+}
+
+model RaidFight {
+  id          String   @id @default(cuid())
+  raidId      String
+  raid        Raid     @relation(fields: [raidId], references: [id], onDelete: Cascade)
+  characterId String
+  dayKey      String
+  seed        Int
+  /// phase index (0–3) and buffs active when the fight started — the replay uses the same ones
+  setup       Json
+  inputLog    Json     @default("[]")
+  damage      BigInt   @default(0)
+  /// "pending" | "done"
+  status      String   @default("pending")
+  createdAt   DateTime @default(now())
+
+  @@index([raidId, characterId, dayKey])
+}
+
+/// Raid-only class support skills: help everyone for 2 hours.
+model RaidBuff {
+  id        String   @id @default(cuid())
+  raidId    String
+  raid      Raid     @relation(fields: [raidId], references: [id], onDelete: Cascade)
+  kind      String
+  casterId  String
+  casterName String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([raidId, expiresAt])
+}
+
+model RaidLog {
+  id        String   @id @default(cuid())
+  raidId    String
+  raid      Raid     @relation(fields: [raidId], references: [id], onDelete: Cascade)
+  kind      String
+  text      String
+  createdAt DateTime @default(now())
+
+  @@index([raidId, createdAt])
 }

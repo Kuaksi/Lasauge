@@ -13,6 +13,7 @@ import { db } from "./db";
 import { applyXp, nextStreak, streakMilestone } from "./progression";
 import type { PetDrop } from "./pets";
 import { addBlessing, rollBlessing, type Blessing } from "@/lib/game/blessings";
+import { triviaStrike } from "./raid";
 
 type Tx = Parameters<Parameters<typeof db.$transaction>[0]>[0];
 
@@ -86,6 +87,8 @@ export interface AnswerResult {
   pet: PetDrop | null;
   /** a blessing for the rest of the day, sometimes granted by correct answers */
   blessing?: Blessing | null;
+  /** damage this answer dealt to the weekly raid boss */
+  raidStrike?: { dealt: number; killed: boolean } | null;
 }
 
 export type QuestState = {
@@ -259,6 +262,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
     let essenceGained = 0;
     const petDrop: PetDrop | null = null;
     let blessing: Blessing | null = null;
+    let raidStrike: { dealt: number; killed: boolean } | null = null;
 
     if (answer) {
       const [{ count }] = await tx.$queryRaw<{ count: number }[]>`
@@ -276,6 +280,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });
       // rarer answers have a better chance at a stronger blessing for the rest of the day
       blessing = rollBlessing(tier);
+      raidStrike = await triviaStrike(tx, fresh, tier, now);
       if (blessing) await tx.character.update({ where: { id: fresh.id }, data: { blessings: JSON.parse(JSON.stringify(addBlessing(fresh.blessings, dayKey, blessing))) } });
       if (elapsed < TRIVIA.suspiciousFastMs && rawText.length >= TRIVIA.suspiciousMinLength) {
         await tx.suspiciousEvent.create({ data: { characterId: fresh.id, kind: "fast_correct", detail: { dayKey, questionId: question.id, elapsed, rawText } } });
@@ -336,6 +341,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       runFinished: isLast,
       pet: petDrop,
       blessing,
+      raidStrike,
     } satisfies AnswerResult;
   });
   return result;

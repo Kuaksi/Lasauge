@@ -135,6 +135,8 @@ export interface StageSpec {
   enemies: EnemySpec[];
   rewards: { xp: number; essence: number; gold: number };
   recommendedPower: number;
+  /** fight ends after this many turns (raid fights); default MAX_TURNS */
+  turnLimit?: number;
 }
 
 export function stageSpec(id: number): StageSpec {

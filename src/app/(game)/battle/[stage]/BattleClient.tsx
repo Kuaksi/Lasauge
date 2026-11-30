@@ -12,7 +12,8 @@ import type { Appearance } from "@/lib/character/appearance";
 import type { ClassId } from "@/lib/character/classes";
 import { Battle, POTIONS_PER_FIGHT, loadoutDefs, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
 import { BUFFS, type AbilityDef, type BuffId } from "@/lib/combat/abilities";
-import { stageSpec } from "@/lib/combat/stages";
+import { stageSpec, type StageSpec } from "@/lib/combat/stages";
+import { RAID_BOSSES } from "@/lib/raid/config";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { play, startMusic, stopMusic } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
@@ -54,7 +55,10 @@ function snapshot(b: Battle): Snapshot {
   };
 }
 
-export function BattleClient({ stageId }: { stageId: number }) {
+interface RaidFinish { damage: number; dealt: number; hp: number; killed: boolean; loot: ItemView[] }
+
+/** Campaign stage fight, or (raid) a 15-turn weekly raid fight whose damage hits the shared HP bar. */
+export function BattleClient({ stageId, raid = false }: { stageId: number; raid?: boolean }) {
   const { hero, refresh } = useGame();
   const router = useRouter();
   const mount = useRef<HTMLDivElement>(null);
@@ -67,26 +71,38 @@ export function BattleClient({ stageId }: { stageId: number }) {
   const [error, setError] = useState<string | null>(null);
   const [banner, setBanner] = useState<{ text: string; big: boolean; id: number } | null>(null);
   const [end, setEnd] = useState<FinishResponse | "verifying" | null>(null);
+  const [raidEnd, setRaidEnd] = useState<RaidFinish | null>(null);
   const [skills, setSkills] = useState<AbilityDef[]>([]);
-  const stage = stageSpec(stageId);
+  const [stage, setStage] = useState<StageSpec>(() => stageSpec(raid ? 1 : stageId));
+  const exitTo = raid ? "/raid" : "/battle";
 
   useEffect(() => {
     let destroyed = false;
     (async () => {
-      const res = await fetch("/api/battle/start", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ stageId }) });
-      const data = (await res.json()) as StartResponse & { error?: string };
+      const res = raid
+        ? await fetch("/api/raid/fight/start", { method: "POST" })
+        : await fetch("/api/battle/start", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ stageId }) });
+      const data = (await res.json()) as StartResponse & { fightId?: string; stage?: StageSpec; error?: string };
       if (!res.ok) return setError(data.error ?? "Could not start the battle.");
       void refresh();
       if (destroyed || !mount.current) return;
-      attemptId.current = data.attemptId;
+      attemptId.current = raid ? data.fightId! : data.attemptId;
+      let fightStage = raid && data.stage ? data.stage : stage;
+      if (raid && data.stage) {
+        // raid art may not be deployed yet: fall back to a stand-in monster
+        const sprite = fightStage.enemies[0].def.sprite;
+        const ok = await new Promise<boolean>((done) => { const img = new Image(); img.onload = () => done(true); img.onerror = () => done(false); img.src = `/sprites/monsters/${sprite}.png`; });
+        if (!ok) fightStage = { ...fightStage, enemies: [{ ...fightStage.enemies[0], def: { ...fightStage.enemies[0].def, sprite: RAID_BOSSES.find((b) => b.sprite === sprite)?.fallbackSprite ?? "slime-king" } }] };
+      }
+      setStage(fightStage);
       setSkills(loadoutDefs(data.profile));
-      battle.current = new Battle(data.seed, stage, data.profile);
+      battle.current = new Battle(data.seed, fightStage, data.profile);
       startMusic("battle");
       arena.current = await createArena(mount.current, {
-        stage,
+        stage: fightStage,
         profile: data.profile,
         heroLook: { appearance: hero.appearance, cls: hero.cls, gear: hero.gear },
-        echoes: data.echoes,
+        echoes: data.echoes ?? [],
         reducedMotion: prefersReducedMotion(),
         onBanner: (text, big = false) => {
           setBanner({ text, big, id: Date.now() + Math.random() });
@@ -114,6 +130,20 @@ export function BattleClient({ stageId }: { stageId: number }) {
   const finish = useCallback(async () => {
     stopMusic();
     setEnd("verifying");
+    if (raid) {
+      const r = await fetch("/api/raid/fight/finish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fightId: attemptId.current, inputs: inputs.current }) });
+      const fin = (await r.json()) as RaidFinish & { error?: string };
+      if (!r.ok) {
+        setError(fin.error ?? "Could not verify the raid fight.");
+        setEnd(null);
+        return;
+      }
+      setRaidEnd(fin);
+      setEnd({ result: fin.killed ? "win" : "loss", rewards: null, drops: fin.loot, levelUp: null, firstClear: false, pet: null });
+      if (fin.killed) play("levelUp");
+      void refresh();
+      return;
+    }
     const r = await fetch("/api/battle/finish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ attemptId: attemptId.current, inputs: inputs.current }) });
     const fin = (await r.json()) as FinishResponse & { error?: string };
     if (!r.ok) {
@@ -124,7 +154,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
     if (fin.levelUp) play("levelUp");
     setEnd(fin);
     void refresh();
-  }, [refresh]);
+  }, [refresh, raid]);
 
   const act = useCallback(
     async (a: Action) => {
@@ -179,7 +209,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
 
         {/* exit the fight */}
         <Link
-          href="/battle"
+          href={exitTo}
           onClick={(e) => { if (!end && snap && !window.confirm("Leave this fight? It won't count as a win.")) e.preventDefault(); }}
           className="btn-pixel absolute right-2 top-2 flex h-10 items-center gap-1 bg-k-red px-3 font-pixel text-[14px] text-white"
         >
@@ -192,11 +222,15 @@ export function BattleClient({ stageId }: { stageId: number }) {
             <p className="text-center font-pixel text-[13px] text-white [text-shadow:2px_2px_0_#000,-1px_-1px_0_#000]">
               {snap.boss.name} {snap.boss.enraged && <span className="text-[#ff6b6b]">· ENRAGED</span>}
             </p>
-            <div className="relative h-3.5 border-2 border-black bg-[#2a1018]" role="progressbar" aria-label="Boss health" aria-valuenow={snap.boss.hp} aria-valuemax={snap.boss.maxHp}>
-              <div className="h-full bg-gradient-to-r from-[#ff4d5e] to-[#ff9a2e] transition-[width] duration-300" style={{ width: `${(snap.boss.hp / snap.boss.maxHp) * 100}%` }} />
-              <span className="absolute inset-0 flex items-center justify-center font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{snap.boss.hp}/{snap.boss.maxHp}</span>
-            </div>
-            <p className="mt-0.5 text-center font-pixel text-[11px] text-[#fff3c4] [text-shadow:1px_1px_0_#000]">Turn {snap.turn}</p>
+            {raid ? (
+              <p className="text-center font-pixel text-[16px] text-[#ffe066] [text-shadow:2px_2px_0_#000]">⚔ {(snap.boss.maxHp - snap.boss.hp).toLocaleString("en-US")} damage</p>
+            ) : (
+              <div className="relative h-3.5 border-2 border-black bg-[#2a1018]" role="progressbar" aria-label="Boss health" aria-valuenow={snap.boss.hp} aria-valuemax={snap.boss.maxHp}>
+                <div className="h-full bg-gradient-to-r from-[#ff4d5e] to-[#ff9a2e] transition-[width] duration-300" style={{ width: `${(snap.boss.hp / snap.boss.maxHp) * 100}%` }} />
+                <span className="absolute inset-0 flex items-center justify-center font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{snap.boss.hp}/{snap.boss.maxHp}</span>
+              </div>
+            )}
+            <p className="mt-0.5 text-center font-pixel text-[11px] text-[#fff3c4] [text-shadow:1px_1px_0_#000]">Turn {snap.turn}{stage.turnLimit ? ` / ${stage.turnLimit}` : ""}</p>
           </div>
         )}
 
@@ -264,6 +298,16 @@ export function BattleClient({ stageId }: { stageId: number }) {
               {end === "verifying" ? (
                 <p className="py-6 text-center font-pixel">Verifying battle…</p>
               ) : (
+                raidEnd ? (
+                <div className="space-y-3 text-center">
+                  <p className={cn("font-pixel text-[28px] [text-shadow:3px_3px_0_#1d2224]", raidEnd.killed ? "text-gold-300" : "text-[#ffe066]")}>{raidEnd.killed ? "KILL SHOT!" : "Raid fight over"}</p>
+                  <p className="font-pixel text-[18px]">⚔ {raidEnd.dealt.toLocaleString("en-US")} damage</p>
+                  {raidEnd.dealt < raidEnd.damage && <p className="text-[12px] text-[#c9c3b6]">(only {raidEnd.dealt.toLocaleString("en-US")} HP was left)</p>}
+                  {raidEnd.killed ? <p className="text-[14px] text-[#9fe0a0]">You finished the boss! Everyone who helped gets loot.</p> : <p className="text-[13px] text-[#c9c3b6]">{raidEnd.hp >= 0 ? `${raidEnd.hp.toLocaleString("en-US")} HP left for the group.` : "The raid is over for this week."}</p>}
+                  {raidEnd.loot.map((d) => <ItemCard key={d.id} item={d} cls={hero.cls} className="pop-in text-left" />)}
+                  <Button block onClick={() => router.push("/raid")}>Back to the raid</Button>
+                </div>
+                ) : (
                 <div className="space-y-3 text-center">
                   <p className={cn("font-pixel text-[34px] [text-shadow:3px_3px_0_#1d2224]", end.result === "win" ? "text-gold-300" : "text-[#ff6b6b]")}>{end.result === "win" ? "VICTORY!" : "DEFEAT"}</p>
                   {end.result === "win" && end.rewards ? (
@@ -292,6 +336,7 @@ export function BattleClient({ stageId }: { stageId: number }) {
                     )}
                   </div>
                 </div>
+                )
               )}
             </div>
           </div>

@@ -479,7 +479,7 @@ export class Battle {
     else if (this.hero.hp <= 0) {
       this.result = "loss";
       out.push({ t: "death", target: "hero" });
-    } else if (this.turn > MAX_TURNS) this.result = "loss";
+    } else if (this.turn > (this.stage.turnLimit ?? MAX_TURNS)) this.result = "loss";
     if (this.result) out.push({ t: "end", result: this.result });
     return !!this.result;
   }

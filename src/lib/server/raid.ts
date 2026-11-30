@@ -1,0 +1,287 @@
+import "server-only";
+import { randomInt } from "node:crypto";
+import { fromDbClass } from "@/lib/character/classes";
+import { parseAppearance } from "@/lib/character/appearance";
+import { Battle, autoPlay, type HeroProfile, type InputLog } from "@/lib/combat/engine";
+import type { StageSpec } from "@/lib/combat/stages";
+import { buildProfile } from "@/lib/combat/profile";
+import { TOTAL_STAGES } from "@/lib/combat/stages";
+import { blessingsFor } from "@/lib/game/blessings";
+import { SLOTS, unlockedSlots, type Tier } from "@/lib/game/config";
+import { RAID, RAID_BOSSES, RAID_PHASES, SUPPORT, SUPPORT_BY_KIND, TRIVIA_STRIKE, bossForWeek, lootTier, phaseFor, type SupportKind } from "@/lib/raid/config";
+import { FIGHT_HP, raidProfile, raidStage, type RaidSetup } from "@/lib/raid/fight";
+import { addDays, dayKeyFor, daysBetween, startOfDay } from "@/lib/time/day";
+import type { Character, Raid } from "@/generated/prisma/client";
+import { HttpError } from "./api";
+import { db } from "./db";
+import { createDrop } from "./drops";
+import { itemView } from "./run";
+
+type Tx = Parameters<Parameters<typeof db.$transaction>[0]>[0];
+const MAX_INPUTS = RAID.turnLimit + 5;
+
+/** Monday (day key) of the week containing `dayKey`. */
+export function weekKeyFor(dayKey: string): string {
+  const [y, m, d] = dayKey.split("-").map(Number);
+  const weekday = (new Date(Date.UTC(y, m - 1, d, 12)).getUTCDay() + 6) % 7; // 0 = Monday
+  return addDays(dayKey, -weekday);
+}
+
+async function heroProfile(c: Character) {
+  const equipped = await db.item.findMany({ where: { characterId: c.id, equipped: true } });
+  return buildProfile(c.name, fromDbClass(c.class), c.level, equipped, c.talents, { race: parseAppearance(c.appearance).race, party: c.party, loadout: c.loadout, blessings: blessingsFor(c.blessings, dayKeyFor()) });
+}
+
+const tierStageOf = (c: Pick<Character, "highestStage">) => Math.max(1, Math.min(TOTAL_STAGES, c.highestStage + 1));
+
+/** Expected damage of one raid fight for a hero (average of a few auto-played fights). */
+export async function estimateFightDamage(c: Character, bossId: string): Promise<number> {
+  const profile = await heroProfile(c);
+  const setup: RaidSetup = { bossId, phase: 0, buffs: [], tierStage: tierStageOf(c) };
+  const stage = raidStage(setup);
+  const p = raidProfile(profile, setup);
+  let sum = 0;
+  for (const seed of [11, 22, 33]) sum += Math.max(0, FIGHT_HP - lastBossHp(seed, stage, p, autoPlay(seed, stage, p).inputs));
+  return Math.round(sum / 3);
+}
+
+/** Replay a raid fight and return the boss's fight HP at the end. */
+function lastBossHp(seed: number, stage: StageSpec, profile: HeroProfile, inputs: InputLog): number {
+  const b = new Battle(seed, stage, profile);
+  for (const a of inputs) if (!b.over) b.act(a);
+  return b.boss.hp;
+}
+
+/** Close an expired raid (boss escapes) — idempotent. */
+async function closeExpired(now: Date) {
+  const expired = await db.raid.findMany({ where: { status: "active", deadline: { lte: now } } });
+  for (const r of expired) {
+    const done = await db.raid.updateMany({ where: { id: r.id, status: "active" }, data: { status: "escaped" } });
+    if (done.count) await db.raidLog.create({ data: { raidId: r.id, kind: "escape", text: RAID_BOSSES.find((b) => b.id === r.bossId)?.taunt ?? "The boss escaped." } });
+  }
+}
+
+/** This week's raid, created on first visit after Monday's reset. */
+export async function ensureRaid(now = new Date()): Promise<Raid> {
+  await closeExpired(now);
+  const weekKey = weekKeyFor(dayKeyFor(now));
+  const existing = await db.raid.findUnique({ where: { weekKey } });
+  if (existing) return existing;
+  const boss = bossForWeek(weekKey);
+  const since = addDays(dayKeyFor(now), -RAID.activeDays);
+  const active = await db.character.findMany({ where: { OR: [{ lastRunDay: { gte: since } }, { battleAttempts: { some: { createdAt: { gte: startOfDay(since) } } } }] } });
+  const players = Math.max(1, active.length);
+  const estimates = active.length ? await Promise.all(active.map((c) => estimateFightDamage(c, boss.id))) : [5000];
+  const refDamage = Math.max(1, Math.round(estimates.reduce((a, b) => a + b, 0) / estimates.length));
+  const perDay = estimates.reduce((a, b) => a + b, 0) * (RAID.fightsPerDay + RAID.triviaFightsPerDay);
+  const maxHp = Math.max(RAID.minHp, Math.round(perDay * RAID.killDays * RAID.participation));
+  try {
+    const raid = await db.raid.create({ data: { weekKey, bossId: boss.id, maxHp: BigInt(maxHp), hp: BigInt(maxHp), refDamage, players, deadline: startOfDay(addDays(weekKey, 7)) } });
+    await db.raidLog.create({ data: { raidId: raid.id, kind: "spawn", text: `${boss.name} appears! ${boss.intro}` } });
+    return raid;
+  } catch {
+    // someone else created it at the same moment
+    return db.raid.findUniqueOrThrow({ where: { weekKey } });
+  }
+}
+
+async function activeBuffs(raidId: string, now: Date) {
+  return db.raidBuff.findMany({ where: { raidId, expiresAt: { gt: now } }, orderBy: { expiresAt: "desc" } });
+}
+
+/**
+ * Subtract damage from the shared HP atomically. Returns what was actually dealt and whether this hit killed
+ * the boss. The kill is awarded exactly once (killedAt is set only while it's still null).
+ */
+async function applyDamage(tx: Tx, raidId: string, c: Pick<Character, "id" | "name">, amount: number, source: "fight" | "trivia"): Promise<{ dealt: number; hp: number; killed: boolean }> {
+  if (amount <= 0) return { dealt: 0, hp: -1, killed: false };
+  const rows = await tx.$queryRaw<{ old: bigint; hp: bigint; max: bigint }[]>`
+    UPDATE "Raid" r SET hp = GREATEST(o.hp - ${BigInt(Math.round(amount))}, 0)
+    FROM (SELECT id, hp FROM "Raid" WHERE id = ${raidId} FOR UPDATE) o
+    WHERE r.id = o.id AND r.status = 'active' AND r.deadline > now()
+    RETURNING o.hp AS old, r.hp AS hp, r."maxHp" AS max`;
+  if (!rows.length) return { dealt: 0, hp: -1, killed: false };
+  const old = Number(rows[0].old), hp = Number(rows[0].hp), max = Number(rows[0].max);
+  const dealt = old - hp;
+  await tx.raidContribution.upsert({
+    where: { raidId_characterId: { raidId, characterId: c.id } },
+    create: { raidId, characterId: c.id, fightDamage: source === "fight" ? BigInt(dealt) : 0n, triviaDamage: source === "trivia" ? BigInt(dealt) : 0n },
+    update: source === "fight" ? { fightDamage: { increment: BigInt(dealt) } } : { triviaDamage: { increment: BigInt(dealt) } },
+  });
+  const before = phaseFor(old, max), after = phaseFor(hp, max);
+  if (after > before && hp > 0) await tx.raidLog.create({ data: { raidId, kind: "phase", text: `${RAID_PHASES[after].name}! ${RAID_PHASES[after].modifier}` } });
+  let killed = false;
+  if (hp === 0 && old > 0) {
+    const won = await tx.raid.updateMany({ where: { id: raidId, killedAt: null }, data: { status: "killed", killedAt: new Date(), killerId: c.id } });
+    if (won.count === 1) {
+      killed = true;
+      await awardLoot(tx, raidId, c);
+    }
+  }
+  return { dealt, hp, killed };
+}
+
+/** Loot for everyone who helped (≥2% of the damage or ≥3 support casts); MVP gets an extra item. */
+async function awardLoot(tx: Tx, raidId: string, killer: Pick<Character, "id" | "name">) {
+  const raid = await tx.raid.findUniqueOrThrow({ where: { id: raidId } });
+  const boss = RAID_BOSSES.find((b) => b.id === raid.bossId) ?? RAID_BOSSES[0];
+  const contributions = await tx.raidContribution.findMany({ where: { raidId }, include: { character: true } });
+  const total = contributions.reduce((a, x) => a + Number(x.fightDamage + x.triviaDamage), 0) || 1;
+  const weekday = daysBetween(raid.weekKey, dayKeyFor(new Date()));
+  const mvp = [...contributions].sort((a, b) => Number(b.fightDamage + b.triviaDamage - (a.fightDamage + a.triviaDamage)))[0];
+  await tx.raid.update({ where: { id: raidId }, data: { mvpId: mvp?.characterId ?? null } });
+  await tx.raidLog.create({ data: { raidId, kind: "kill", text: `💀 ${killer.name} landed the KILL SHOT on ${boss.name}!` } });
+  for (const x of contributions) {
+    const share = Number(x.fightDamage + x.triviaDamage) / total;
+    if (share < RAID.minDamageShare && x.supportCasts < RAID.minSupportCasts) continue;
+    const c = x.character;
+    const cls = fromDbClass(c.class);
+    const slots = unlockedSlots(c.level);
+    const pick = () => slots[randomInt(0, slots.length)] ?? SLOTS[0];
+    const tiers: Tier[] = [lootTier(weekday)];
+    if (mvp && x.characterId === mvp.characterId) tiers.push(lootTier(weekday));
+    for (const tier of tiers) await createDrop(tx, { characterId: c.id, cls, slot: pick(), tier, itemLevel: c.level, source: "raid" });
+    const titles = new Set(c.titles);
+    if (Math.random() < RAID.exclusiveChance) titles.add(boss.exclusive);
+    if (c.id === killer.id) titles.add("Kill Shot");
+    if (mvp && c.id === mvp.characterId) titles.add("Raid MVP");
+    await tx.character.update({ where: { id: c.id }, data: { titles: [...titles] } });
+    await tx.raidContribution.update({ where: { raidId_characterId: { raidId, characterId: c.id } }, data: { looted: true } });
+  }
+  if (mvp) await tx.raidLog.create({ data: { raidId, kind: "mvp", text: `👑 ${mvp.character.name} is this week's MVP!` } });
+}
+
+// ───────────── public API ─────────────
+
+export async function raidState(c: Character, now = new Date()) {
+  const raid = await ensureRaid(now);
+  const boss = RAID_BOSSES.find((b) => b.id === raid.bossId) ?? RAID_BOSSES[0];
+  const today = dayKeyFor(now);
+  const [buffs, contributions, log, fightsToday, myLastCast, prev] = await Promise.all([
+    activeBuffs(raid.id, now),
+    db.raidContribution.findMany({ where: { raidId: raid.id }, include: { character: { select: { id: true, name: true, class: true, level: true } } } }),
+    db.raidLog.findMany({ where: { raidId: raid.id }, orderBy: { createdAt: "desc" }, take: 40 }),
+    db.raidFight.count({ where: { raidId: raid.id, characterId: c.id, dayKey: today } }),
+    db.raidBuff.findFirst({ where: { raidId: raid.id, casterId: c.id }, orderBy: { createdAt: "desc" } }),
+    db.raid.findFirst({ where: { weekKey: { lt: raid.weekKey } }, orderBy: { weekKey: "desc" } }),
+  ]);
+  const hp = Number(raid.hp), maxHp = Number(raid.maxHp);
+  const phase = phaseFor(hp, maxHp);
+  const meter = contributions
+    .map((x) => ({ id: x.character.id, name: x.character.name, cls: fromDbClass(x.character.class), level: x.character.level, fight: Number(x.fightDamage), trivia: Number(x.triviaDamage), support: x.supportCasts, total: Number(x.fightDamage + x.triviaDamage) }))
+    .sort((a, b) => b.total - a.total);
+  const support = SUPPORT[fromDbClass(c.class)];
+  const supportReadyAt = myLastCast ? new Date(myLastCast.createdAt.getTime() + RAID.supportCooldownMs) : null;
+  const killer = raid.killerId ? meter.find((m) => m.id === raid.killerId)?.name ?? null : null;
+  return {
+    id: raid.id,
+    weekKey: raid.weekKey,
+    boss: { id: boss.id, name: boss.name, sprite: boss.sprite, fallbackSprite: boss.fallbackSprite, intro: boss.intro, taunt: boss.taunt, exclusive: boss.exclusive },
+    hp,
+    maxHp,
+    status: raid.status as "active" | "killed" | "escaped",
+    deadline: raid.deadline.toISOString(),
+    killedAt: raid.killedAt?.toISOString() ?? null,
+    killer,
+    mvpId: raid.mvpId,
+    lastMvpId: prev?.mvpId ?? null,
+    phase,
+    phases: RAID_PHASES.map((p) => ({ name: p.name, modifier: p.modifier })),
+    buffs: buffs.map((b) => ({ kind: b.kind as SupportKind, name: SUPPORT_BY_KIND[b.kind as SupportKind]?.name ?? b.kind, icon: SUPPORT_BY_KIND[b.kind as SupportKind]?.icon ?? "✨", caster: b.casterName, expiresAt: b.expiresAt.toISOString() })),
+    meter,
+    log: log.map((l) => ({ id: l.id, kind: l.kind, text: l.text, at: l.createdAt.toISOString() })),
+    fightsLeft: Math.max(0, RAID.fightsPerDay - fightsToday),
+    support: { ...support, readyAt: supportReadyAt && supportReadyAt > now ? supportReadyAt.toISOString() : null },
+    celebrate: raid.status === "killed" && c.raidCelebrated !== raid.id,
+  };
+}
+
+export async function startRaidFight(c: Character, now = new Date()) {
+  const raid = await ensureRaid(now);
+  if (raid.status !== "active") throw new HttpError(409, raid.status === "killed" ? "The boss is already dead — loot is in your bag!" : "The boss escaped this week.");
+  const today = dayKeyFor(now);
+  const buffs = [...new Set((await activeBuffs(raid.id, now)).map((b) => b.kind as SupportKind))];
+  const setup: RaidSetup = { bossId: raid.bossId, phase: phaseFor(Number(raid.hp), Number(raid.maxHp)), buffs, tierStage: tierStageOf(c) };
+  const seed = randomInt(1, 2 ** 31 - 1);
+  const fight = await db.$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`raidfight:${c.id}`}))`;
+    const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId: c.id, dayKey: today } });
+    if (used >= RAID.fightsPerDay) throw new HttpError(400, `You've used your ${RAID.fightsPerDay} raid fights today. Come back after the reset!`);
+    return tx.raidFight.create({ data: { raidId: raid.id, characterId: c.id, dayKey: today, seed, setup: { ...setup } } });
+  });
+  const profile = raidProfile(await heroProfile(c), setup);
+  return { fightId: fight.id, seed, stage: raidStage(setup), profile, setup };
+}
+
+export async function finishRaidFight(c: Character, fightId: string, inputs: InputLog) {
+  if (inputs.length > MAX_INPUTS) throw new HttpError(400, "Input log too long.");
+  const fight = await db.raidFight.findFirst({ where: { id: fightId, characterId: c.id } });
+  if (!fight) throw new HttpError(404, "Raid fight not found.");
+  if (fight.status !== "pending") throw new HttpError(409, "That fight is already finished.");
+  const setup = fight.setup as unknown as RaidSetup;
+  const fresh = await db.character.findUniqueOrThrow({ where: { id: c.id } });
+  // server-authoritative replay with the server's view of the hero
+  const profile = raidProfile(await heroProfile(fresh), setup);
+  const damage = Math.max(0, Math.round(FIGHT_HP - lastBossHp(fight.seed, raidStage(setup), profile, inputs)));
+  return db.$transaction(async (tx) => {
+    const claimed = await tx.raidFight.updateMany({ where: { id: fight.id, status: "pending" }, data: { status: "done", inputLog: inputs, damage: BigInt(damage) } });
+    if (claimed.count === 0) throw new HttpError(409, "That fight is already finished.");
+    const res = await applyDamage(tx, fight.raidId, fresh, damage, "fight");
+    if (res.dealt > 0) await tx.raidLog.create({ data: { raidId: fight.raidId, kind: "fight", text: `⚔ ${fresh.name} hit for ${res.dealt.toLocaleString("en-US")} in a raid fight.` } });
+    const loot = res.killed ? await tx.item.findMany({ where: { characterId: fresh.id, source: "raid" }, orderBy: { createdAt: "desc" }, take: 2 }) : [];
+    return { damage, dealt: res.dealt, hp: res.hp, killed: res.killed, loot: loot.map((i) => itemView(i, fromDbClass(fresh.class))) };
+  });
+}
+
+export async function castSupport(c: Character, now = new Date()) {
+  const raid = await ensureRaid(now);
+  if (raid.status !== "active") throw new HttpError(409, "The raid is over for this week.");
+  const skill = SUPPORT[fromDbClass(c.class)];
+  return db.$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`raidbuff:${c.id}`}))`;
+    const last = await tx.raidBuff.findFirst({ where: { raidId: raid.id, casterId: c.id }, orderBy: { createdAt: "desc" } });
+    if (last && last.createdAt.getTime() + RAID.supportCooldownMs > now.getTime()) throw new HttpError(400, `${skill.name} is recharging.`);
+    await tx.raidBuff.create({ data: { raidId: raid.id, kind: skill.kind, casterId: c.id, casterName: c.name, expiresAt: new Date(now.getTime() + RAID.supportMs) } });
+    await tx.raidContribution.upsert({ where: { raidId_characterId: { raidId: raid.id, characterId: c.id } }, create: { raidId: raid.id, characterId: c.id, supportCasts: 1 }, update: { supportCasts: { increment: 1 } } });
+    await tx.raidLog.create({ data: { raidId: raid.id, kind: "support", text: `${skill.icon} ${c.name} cast ${skill.name}: ${skill.desc}` } });
+    return { ok: true };
+  });
+}
+
+/** Trivia strike: a correct daily answer hits this week's raid boss (if there is a live one). */
+export async function triviaStrike(tx: Tx, c: Pick<Character, "id" | "name">, tier: Tier, now = new Date()) {
+  const raid = await tx.raid.findUnique({ where: { weekKey: weekKeyFor(dayKeyFor(now)) } });
+  if (!raid || raid.status !== "active" || raid.deadline <= now) return null;
+  const mark = await tx.raidBuff.count({ where: { raidId: raid.id, kind: "mark", expiresAt: { gt: now } } });
+  const phase = RAID_PHASES[phaseFor(Number(raid.hp), Number(raid.maxHp))];
+  const amount = Math.round(raid.refDamage * TRIVIA_STRIKE[tier] * (mark ? 1.1 : 1) * phase.heroDmg);
+  const res = await applyDamage(tx, raid.id, c, amount, "trivia");
+  if (res.dealt > 0 && ["epic", "legendary", "mythic", "lasauge"].includes(tier)) {
+    const label = tier === "mythic" || tier === "lasauge" ? "MYTHIC Rarity Strike" : `${tier[0].toUpperCase()}${tier.slice(1)} trivia strike`;
+    await tx.raidLog.create({ data: { raidId: raid.id, kind: tier === "mythic" || tier === "lasauge" ? "rarity" : "trivia", text: `✨ ${c.name} landed a ${label} for ${res.dealt.toLocaleString("en-US")}!` } });
+  }
+  return res.dealt > 0 ? { dealt: res.dealt, killed: res.killed } : null;
+}
+
+export async function markCelebrated(c: Character, raidId: string) {
+  await db.character.update({ where: { id: c.id }, data: { raidCelebrated: raidId } });
+}
+
+export async function raidHistory() {
+  const raids = await db.raid.findMany({ orderBy: { weekKey: "desc" }, take: 30, include: { contributions: { include: { character: { select: { id: true, name: true, class: true } } } } } });
+  return raids.map((r) => {
+    const boss = RAID_BOSSES.find((b) => b.id === r.bossId) ?? RAID_BOSSES[0];
+    return {
+      weekKey: r.weekKey,
+      boss: boss.name,
+      sprite: boss.sprite,
+      status: r.status,
+      killDay: r.killedAt ? daysBetween(r.weekKey, dayKeyFor(r.killedAt)) : null,
+      mvp: r.contributions.find((x) => x.characterId === r.mvpId)?.character.name ?? null,
+      killer: r.contributions.find((x) => x.characterId === r.killerId)?.character.name ?? null,
+      players: r.contributions
+        .map((x) => ({ name: x.character.name, cls: fromDbClass(x.character.class), damage: Number(x.fightDamage + x.triviaDamage), support: x.supportCasts }))
+        .sort((a, b) => b.damage - a.damage),
+    };
+  });
+}

@@ -334,6 +334,11 @@ function Reveal({ result, cls, onNext, busy, nextLabel }: { result: AnswerResult
         </div>
       )}
       {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
+      {result.raidStrike && (
+        <p className={cn("pop-in mt-2 text-center font-pixel text-[13px]", result.tier === "mythic" ? "glow-mythic text-[#ff8fa0] text-[16px]" : "text-[#ffb3a8]")}>
+          {result.tier === "mythic" ? "💥 MYTHIC RARITY STRIKE! " : "⚔ Raid strike: "}{result.raidStrike.dealt.toLocaleString("en-US")} damage to the weekly raid boss{result.raidStrike.killed ? " — and it's DEAD!" : "!"}
+        </p>
+      )}
       {result.blessing && (
         <p className="pop-in mt-3 rounded border-2 border-[#1d2224] bg-[#3a2f5a] px-2 py-1.5 text-center font-pixel text-[14px] text-[#ffe066]">
           ✨ {BLESSING_INFO[result.blessing.kind].icon} {BLESSING_INFO[result.blessing.kind].name}: +{Math.round(result.blessing.pct * 100)}% {BLESSING_INFO[result.blessing.kind].what} until the daily reset!
