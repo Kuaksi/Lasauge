@@ -20,7 +20,8 @@ function write(rel: string, buf: PixBuf) {
   fs.writeFileSync(file, PNG.sync.write(png));
 }
 
-const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites, hero: () => ({ ...buildHeroSprites(), ...buildHandHeroSprites() }), scenes: buildSceneSprites, icons: buildIconSprites, monsters: buildMonsterSprites };
+// icons before hero: icons cut from the hand-drawn hero art replace the procedural ones
+const groups: Record<string, () => Record<string, PixBuf>> = { ui: buildUiSprites, icons: buildIconSprites, hero: () => ({ ...buildHeroSprites(), ...buildHandHeroSprites() }), scenes: buildSceneSprites, monsters: buildMonsterSprites };
 
 async function main() {
   let count = 0;

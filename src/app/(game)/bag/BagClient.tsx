@@ -150,7 +150,7 @@ export function BagClient() {
                   className="flex items-center justify-center rounded-[6px] border-[3px] border-[#c7a56e] bg-[#ead8ad] shadow-[inset_0_-3px_0_#c7a56e] focus-pixel"
                 >
                   {it ? (
-                    <ItemIcon slot={cell} tier={it.tier} cls={inv.cls} size={60} label={it.name} badge={it.upgradeLevel ? <span className="font-pixel text-[11px] text-gold-300 [text-shadow:1px_1px_0_#000]">+{it.upgradeLevel}</span> : undefined} />
+                    <ItemIcon slot={cell} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.uniqueId} badge={it.upgradeLevel ? <span className="font-pixel text-[11px] text-gold-300 [text-shadow:1px_1px_0_#000]">+{it.upgradeLevel}</span> : undefined} />
                   ) : (
                     <span className="flex flex-col items-center text-[#b89a6a]">
                       <span className="text-[26px] opacity-60 grayscale" aria-hidden>{SLOT_META[cell].emoji}</span>
@@ -210,7 +210,7 @@ export function BagClient() {
                     } else setSelected(it);
                   }}
                 >
-                  <ItemIcon slot={it.slot} tier={it.tier} cls={inv.cls} size={60} label={it.name} />
+                  <ItemIcon slot={it.slot} tier={it.tier} cls={inv.cls} size={60} label={it.name} uniqueId={it.uniqueId} />
                   {better && <span className="absolute right-0.5 top-0 font-pixel text-[13px] text-[#2f9e4a] [text-shadow:1px_1px_0_#fff]" aria-hidden>⬆</span>}
                   {isMarked && <span className="absolute inset-0 flex items-center justify-center bg-[#b3261e]/40 text-[24px] text-white" aria-hidden>✕</span>}
                 </button>

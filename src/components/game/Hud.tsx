@@ -12,8 +12,8 @@ export function Hud() {
     <header className="sticky top-0 z-40 border-b-4 border-[#140d08] bg-gradient-to-b from-[#3b2616] to-[#2a1a0e] px-2 pb-2 pt-2 shadow-[0_3px_0_#5e3a20]">
       <div className="flex items-center gap-2">
         <Link href="/hero" aria-label="Your hero" className="relative h-[52px] w-[52px] shrink-0 overflow-hidden border-[3px] border-[#140d08] bg-[#2b2433] focus-pixel">
-          <div className="absolute -left-[42px] -top-[24px]">
-            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={2} animate={false} label={hero.name} />
+          <div className="absolute -left-[72px] -top-[113px]">
+            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} animate={false} label={hero.name} />
           </div>
         </Link>
         <div className="min-w-0 flex-1">

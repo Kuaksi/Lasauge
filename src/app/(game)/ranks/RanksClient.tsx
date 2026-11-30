@@ -60,7 +60,7 @@ export function RanksClient() {
               <li key={`${r.name}-${i}`} className={cn("flex items-center gap-2 border-b-2 border-[#3a3448] py-1", i === board.rows.length && "mt-2 border-t-2 border-gold-400")}>
                 <span className={cn("w-8 text-center font-pixel text-[15px]", r.rank === 1 ? "text-gold-300" : r.rank <= 3 ? "text-[#d8dde8]" : "text-[#c9c3b6]")}>{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
                 <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full border-2 border-[#140d08] bg-[#24304d]">
-                  <span className="absolute -left-[42px] -top-[17px]"><PaperDoll appearance={parseAppearance(r.appearance)} cls={r.cls} gear={r.gear} scale={2} animate={false} label={r.name} /></span>
+                  <span className="absolute -left-[75px] -top-[116px]"><PaperDoll appearance={parseAppearance(r.appearance)} cls={r.cls} gear={r.gear} scale={3} animate={false} label={r.name} /></span>
                 </span>
                 <Link href={`/u/${encodeURIComponent(r.name)}`} className="min-w-0 flex-1 truncate text-[15px] underline-offset-2 hover:underline">
                   {r.name} <span className="text-[12px] text-[#c9c3b6]">{CLASSES[r.cls].icon} Lv {r.level}</span>

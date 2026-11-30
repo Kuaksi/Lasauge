@@ -4,11 +4,12 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import type { PixBuf } from "../../../../src/lib/sprites/pixbuf";
+import { PixBuf, hex } from "../../../../src/lib/sprites/pixbuf";
 import { TIERS } from "../../../../src/lib/game/config";
 import { gradeFor, renderFront, renderHead, renderPosed, validateRows } from "./render";
 import type { Anchors, FrontLayer, Graded, HeadLayer, PosedLayer, PoseKey } from "./types";
 import { POSE_KEYS } from "./types";
+import { buildArtIcons, type IconArt } from "./icons";
 
 const dir = __dirname;
 const load = <T,>(f: string): T | null => {
@@ -132,6 +133,17 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
       checkHead(`unique.${id}.front`, art.front, true);
       out[`hero/front/unique-${id}.png`] = renderFront(art.front, "mythic");
     }
+    if (art.icon) {
+      const ic = new PixBuf(24, 24);
+      art.icon.rows.forEach((r, y) => [...r].forEach((ch, x) => {
+        const c = art.icon!.palette[ch];
+        if (ch !== "." && c && x < 24 && y < 24) ic.set(x, y, hex(c));
+      }));
+      out[`icons/unique-${id}.png`] = ic;
+    }
   }
-  return out;
+  // hand-drawn icons: icons-*.ts export `icons: Record<"<slot>-<variant>", Graded<IconArt>>`
+  const drawn: Record<string, Graded<IconArt>> = {};
+  for (const f of fs.readdirSync(dir).filter((n) => /^icons-[a-z0-9]+\.ts$/.test(n))) Object.assign(drawn, load<{ icons: Record<string, Graded<IconArt>> }>(f)?.icons ?? {});
+  return { ...out, ...buildArtIcons(out, drawn) };
 }

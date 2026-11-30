@@ -17,7 +17,7 @@ export function ItemCard({ item, cls, compareTo, className }: { item: ItemView; 
   const other = compareTo ? Object.fromEntries(statLines(compareTo).map((l) => [l.key, l.value])) : null;
   return (
     <div className={cn("flex gap-3", className)}>
-      <ItemIcon slot={item.slot} tier={item.tier} cls={cls} size={64} label={item.name} />
+      <ItemIcon slot={item.slot} tier={item.tier} cls={cls} size={64} label={item.name} uniqueId={item.uniqueId} />
       <div className="min-w-0 flex-1">
         <p className={cn("font-pixel text-[15px] leading-tight", item.tier === "mythic" && "mythic-text")} style={item.tier === "mythic" ? undefined : { color: TIER_BY_ID[item.tier].color }}>
           {item.name}

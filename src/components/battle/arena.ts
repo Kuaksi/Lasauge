@@ -104,7 +104,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       this.bossShadow = this.add.ellipse(BOSS_POS.x, BOSS_POS.y + 2, bossSize * scale * 0.7, bossSize * scale * 0.16, 0x000000, 0.38).setDepth(BOSS_POS.y - 300);
       this.boss = this.add.sprite(BOSS_POS.x, BOSS_POS.y, "boss", 0).setOrigin(0.5, 0.95).setScale(scale).setDepth(BOSS_POS.y);
       this.add.ellipse(HERO_POS.x, HERO_POS.y + 2, 46, 12, 0x000000, 0.35).setDepth(HERO_POS.y - 300);
-      this.hero = this.add.sprite(HERO_POS.x, HERO_POS.y, "hero", 0).setOrigin(0.5, 0.95).setDepth(HERO_POS.y);
+      this.hero = this.add.sprite(HERO_POS.x, HERO_POS.y, "hero", 0).setOrigin(0.5, 0.95).setScale(2).setDepth(HERO_POS.y); // 32-px chibi hero drawn 2×
       if (petSprite) this.pet = this.add.sprite(HERO_POS.x - 42, HERO_POS.y + 14, "pet", 0).setOrigin(0.5, 0.95).setScale(44 / MONSTER_SIZE(petSprite)).setFlipX(true).setDepth(HERO_POS.y + 14);
       this.cameras.main.flash(300, 255, 255, 255);
       ready(this);
