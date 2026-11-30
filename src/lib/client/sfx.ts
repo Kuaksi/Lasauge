@@ -129,20 +129,27 @@ interface Track {
   cutoff: number;
   /** arpeggio every bar (otherwise every other 4 bars) */
   arpAlways?: boolean;
+  /** short brass-like chord stabs, 16 steps (1 = stab) */
+  stabs?: number[];
+  /** deep war-drum toms, 16 steps (1 = hit) */
+  toms?: number[];
 }
 export type MusicTrack = "hub" | "battle" | "live";
 const TRACKS: Record<MusicTrack, Track> = {
   // D minor: Dm – Bb – F – C, slow and tense
+  // C minor, slow and tactical: Cm – Ab – Eb – Bb – Cm – Ab – Fm – G — dark pads, brass stabs, war drums
   hub: {
-    bpm: 100,
-    chords: [[62, 65, 69], [58, 62, 65], [60, 65, 69], [60, 64, 67]],
-    bass: [38, 34, 41, 36],
-    drums: [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
-    hat: 4,
-    bassRhythm: [1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0],
-    arp: [0, -1, 1, -1, 2, -1, 1, -1, 0, -1, 2, -1, 1, -1, -1, -1],
+    bpm: 92,
+    chords: [[60, 63, 67], [56, 60, 63], [55, 58, 63], [58, 62, 65], [60, 63, 67], [56, 60, 63], [53, 56, 60], [55, 59, 62]],
+    bass: [36, 32, 39, 34, 36, 32, 29, 31],
+    drums: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+    hat: 8,
+    bassRhythm: [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0],
+    arp: [2, -1, -1, -1, 1, -1, -1, -1, 0, -1, -1, -1, 1, -1, -1, -1],
     padVol: 0.05,
-    cutoff: 900,
+    cutoff: 800,
+    stabs: [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    toms: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1],
   },
   // A minor: Am – F – G – Em, driving
   battle: {
@@ -195,7 +202,20 @@ function synth(a: AudioContext, out: AudioNode, freq: number, t: number, dur: nu
   }
 }
 
-function drum(a: AudioContext, out: AudioNode, kind: "kick" | "snare" | "hat", t: number) {
+function drum(a: AudioContext, out: AudioNode, kind: "kick" | "snare" | "hat" | "tom", t: number) {
+  if (kind === "tom") {
+    // deep war drum: a low pitched thump with a short noise skin
+    const o = a.createOscillator();
+    const g = a.createGain();
+    o.frequency.setValueAtTime(110, t);
+    o.frequency.exponentialRampToValueAtTime(55, t + 0.35);
+    g.gain.setValueAtTime(0.35, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+    o.connect(g).connect(out);
+    o.start(t);
+    o.stop(t + 0.55);
+    return;
+  }
   if (kind === "kick") {
     const o = a.createOscillator();
     const g = a.createGain();
@@ -284,6 +304,8 @@ export function startMusic(track: MusicTrack) {
       if (t.bassRhythm[s16]) synth(a, bus, NOTE(t.bass[bar]), next, step * 0.9, { wave: "sawtooth", vol: 0.12, cutoff: 420 });
       const ai = t.arp[s16];
       if (ai >= 0 && (t.arpAlways || (n >> 6) % 2 === 1)) synth(a, bus, NOTE(chord[ai] + 12), next, step * 1.6, { wave: "triangle", vol: 0.05, cutoff: 3000 });
+      if (t.stabs?.[s16]) for (const note of chord) synth(a, bus, NOTE(note), next, step * 1.5, { wave: "sawtooth", vol: 0.035, attack: 0.01, detune: 6, cutoff: 1300 });
+      if (t.toms?.[s16] && (n >> 4) % 2 === 1) drum(a, bus, "tom", next);
       const dr = t.drums[s16];
       if (dr & 1) drum(a, bus, "kick", next);
       if (dr & 2) drum(a, bus, "snare", next);
