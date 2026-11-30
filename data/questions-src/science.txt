@@ -177,6 +177,21 @@ Scaphoid | L
 Sphenoid | L
 Pisiform | M
 Lacrimal bone | lacrimal | M
+Cervical vertebra | neck vertebra; cervical vertebrae | E
+Thoracic vertebra | thoracic vertebrae | E
+Lumbar vertebra | lumbar vertebrae | E
+Manubrium | E
+Xiphoid process | xiphoid | E
+Floating rib | E
+Fabella | E
+Wormian bone | sutural bone | E
+Medial cuneiform | E
+Intermediate cuneiform | E
+Lateral cuneiform | E
+Distal phalanx | E
+Proximal phalanx | E
+Middle phalanx | E
+Ossicles | auditory ossicles; ear bones | E
 
 ## sci-0003 | easy | Name an organ in the human body
 Heart | C
@@ -232,6 +247,21 @@ Cervix | E
 Pineal gland | pineal | L
 Parathyroid glands | parathyroid | L
 Mesentery | M
+Teeth | tooth | E
+Diaphragm | E
+Anus | E
+Vas deferens | E
+Clitoris | E
+Scrotum | E
+Epiglottis | E
+Mouth | E
+Bile ducts | bile duct | E
+Sweat glands | E
+Lacrimal glands | tear glands | E
+Bulbourethral glands | Cowper's glands | E
+Interstitium | E
+Muscles | skeletal muscle | E
+Bones | E
 
 ## sci-0004 | easy | Name a famous scientist from any era
 Albert Einstein | Einstein | C
@@ -365,6 +395,256 @@ Emmy Noether | Noether | L
 Lise Meitner | Meitner | L
 Alfred Wegener | Wegener | M
 Barbara McClintock | McClintock | M
+Euclid | E
+Pythagoras | E
+Thales of Miletus | Thales | E
+Anaximander | E
+Empedocles | E
+Aristarchus of Samos | Aristarchus | E
+Hipparchus | E
+Al-Khwarizmi | E
+Al-Biruni | Biruni | E
+Omar Khayyam | E
+Roger Bacon | E
+Paracelsus | E
+Andreas Vesalius | Vesalius | E
+William Gilbert | E
+Evangelista Torricelli | Torricelli | E
+Marcello Malpighi | Malpighi | E
+Robert Brown | E
+Georges Cuvier | Cuvier | E
+Joseph Fourier | Fourier | E
+Sadi Carnot | Carnot | E
+Gustav Kirchhoff | Kirchhoff | E
+Robert Bunsen | Bunsen | E
+Hermann von Helmholtz | Helmholtz | E
+Rudolf Clausius | Clausius | E
+Josiah Willard Gibbs | Willard Gibbs; Gibbs | E
+Ernst Mach | Mach | E
+Christian Doppler | Doppler | E
+Anders Celsius | Celsius | E
+Daniel Gabriel Fahrenheit | Fahrenheit | E
+Daniel Bernoulli | Bernoulli | E
+Leonhard Euler | Euler | E
+Pierre-Simon Laplace | Laplace | E
+Joseph Fraunhofer | Fraunhofer | E
+Augustin-Jean Fresnel | Fresnel | E
+Thomas Young | E
+Jöns Jacob Berzelius | Berzelius | E
+Friedrich Wöhler | Wöhler | E
+Justus von Liebig | Liebig | E
+August Kekulé | Kekulé | E
+Emil Fischer | E
+Rudolf Virchow | Virchow | E
+Claude Bernard | E
+Santiago Ramón y Cajal | Ramón y Cajal; Cajal | E
+Camillo Golgi | Golgi | E
+Paul Ehrlich | Ehrlich | E
+Emil von Behring | Behring | E
+Ronald Ross | E
+Walter Reed | E
+Ignaz Semmelweis | Semmelweis | E
+John Snow | E
+Florence Nightingale | E
+George Boole | E
+Michael Servetus | E
+Ernst Haeckel | Haeckel | E
+Hugo de Vries | E
+Thomas Hunt Morgan | E
+Theodosius Dobzhansky | Dobzhansky | E
+Ronald Fisher | R. A. Fisher | E
+J. B. S. Haldane | Haldane | E
+Frederick Sanger | Sanger | E
+Maurice Wilkins | E
+Oswald Avery | E
+Kary Mullis | Mullis | E
+Craig Venter | E
+Francis Collins | E
+Barry Marshall | E
+Howard Florey | Florey | E
+Ernst Chain | E
+Selman Waksman | Waksman | E
+Frederick Banting | Banting | E
+Charles Best | E
+Hans Krebs | Krebs | E
+Konrad Lorenz | Lorenz | E
+Niko Tinbergen | Tinbergen | E
+B. F. Skinner | Skinner | E
+Carl Jung | Jung | E
+Wilhelm Wundt | Wundt | E
+Paul Ehrenfest | E
+Arthur Compton | Compton | E
+James Chadwick | Chadwick | E
+John Cockcroft | Cockcroft | E
+Ernest Walton | E
+Patrick Blackett | E
+Frédéric Joliot-Curie | E
+Irène Joliot-Curie | E
+Otto Frisch | E
+Leo Szilard | Szilard | E
+Eugene Wigner | Wigner | E
+Hans Bethe | Bethe | E
+Freeman Dyson | Dyson | E
+Julian Schwinger | Schwinger | E
+Sin-Itiro Tomonaga | Tomonaga | E
+Hideki Yukawa | Yukawa | E
+Chen-Ning Yang | C. N. Yang | E
+Tsung-Dao Lee | T. D. Lee | E
+Steven Weinberg | Weinberg | E
+Abdus Salam | Salam | E
+Sheldon Glashow | Glashow | E
+Gerard 't Hooft | 't Hooft | E
+Edward Witten | Witten | E
+Michio Kaku | Kaku | E
+John Bardeen | Bardeen | E
+William Shockley | Shockley | E
+Heike Kamerlingh Onnes | Kamerlingh Onnes | E
+Pyotr Kapitsa | Kapitsa | E
+Igor Kurchatov | Kurchatov | E
+Sergei Korolev | Korolev | E
+Wernher von Braun | von Braun | E
+Robert Goddard | Goddard | E
+Konstantin Tsiolkovsky | Tsiolkovsky | E
+Hermann Oberth | Oberth | E
+Theodore von Kármán | von Karman | E
+Vannevar Bush | E
+Claude Shannon | Shannon | E
+Norbert Wiener | E
+John McCarthy | E
+Marvin Minsky | Minsky | E
+Geoffrey Hinton | Hinton | E
+Grace Hopper | E
+Fred Hoyle | Hoyle | E
+Georges Lemaître | Lemaitre | E
+Arthur Eddington | Eddington | E
+William Herschel | E
+Caroline Herschel | E
+Henrietta Swan Leavitt | Henrietta Leavitt | E
+Annie Jump Cannon | E
+Cecilia Payne-Gaposchkin | E
+Clyde Tombaugh | Tombaugh | E
+Gerard Kuiper | Kuiper | E
+Jan Oort | Oort | E
+Frank Drake | Drake | E
+Fritz Zwicky | Zwicky | E
+Karl Schwarzschild | Schwarzschild | E
+Alan Guth | Guth | E
+Martin Rees | E
+James Hutton | Hutton | E
+William Smith | E
+Louis Agassiz | Agassiz | E
+Mary Leakey | E
+Louis Leakey | E
+Richard Leakey | E
+Dian Fossey | Fossey | E
+Birutė Galdikas | Galdikas | E
+David Attenborough | Attenborough | E
+Gertrude Elion | E
+Rosalyn Yalow | E
+Rita Levi-Montalcini | E
+Tu Youyou | E
+Emmanuelle Charpentier | Charpentier | E
+Françoise Barré-Sinoussi | E
+Luc Montagnier | Montagnier | E
+Robert Gallo | E
+Anthony Fauci | Fauci | E
+Albert Hofmann | Hofmann | E
+Svante Pääbo | Pääbo | E
+Ahmed Zewail | Zewail | E
+Harold Urey | Urey | E
+Stanley Miller | E
+Glenn Seaborg | Seaborg | E
+Ernest Lawrence | E
+Luis Alvarez | Alvarez | E
+Emilio Segrè | Segre | E
+Richard Smalley | E
+Harry Kroto | E
+Ilya Prigogine | Prigogine | E
+Pierre Gassendi | E
+Marcelo Gleiser | E
+Jagadish Chandra Bose | J. C. Bose | E
+Satyendra Nath Bose | S. N. Bose | E
+Homi Bhabha | Bhabha | E
+A. P. J. Abdul Kalam | Abdul Kalam | E
+Vikram Sarabhai | Sarabhai | E
+Srinivasa Ramanujan | Ramanujan | E
+Hermann Staudinger | E
+Wallace Carothers | Carothers | E
+Leo Baekeland | Baekeland | E
+Emil Kraepelin | E
+Ivan Sechenov | E
+Ilya Mechnikov | Metchnikoff; Mechnikov | E
+Kitasato Shibasaburō | Kitasato | E
+Hideyo Noguchi | Noguchi | E
+Shuji Nakamura | E
+Shinya Yamanaka | Yamanaka | E
+Ernst Ruska | Ruska | E
+Dennis Gabor | Gabor | E
+Charles Townes | Townes | E
+Theodore Maiman | Maiman | E
+Arthur Schawlow | E
+Willard Libby | Libby | E
+Frederick Soddy | Soddy | E
+William Ramsay | Ramsay | E
+Lord Rayleigh | Rayleigh | E
+Joseph Black | E
+Daniel Rutherford | E
+Carl Wilhelm Scheele | Scheele | E
+Jean Perrin | E
+Paul Langevin | E
+Marcellin Berthelot | E
+Sophie Germain | E
+Émilie du Châtelet | E
+Mary Somerville | E
+Maria Mitchell | E
+Hermann Minkowski | E
+David Hilbert | E
+Henri Poincaré | Poincaré | E
+Kurt Gödel | Gödel | E
+Bertrand Russell | E
+John Nash | E
+Benoit Mandelbrot | Mandelbrot | E
+Leonardo Fibonacci | Fibonacci | E
+René Descartes | Descartes | E
+Gottfried Wilhelm Leibniz | Leibniz | E
+Pierre de Fermat | Fermat | E
+Al-Razi | Rhazes | E
+Jabir ibn Hayyan | Geber | E
+Al-Jazari | E
+Zhang Heng | E
+Shen Kuo | E
+Aryabhata | E
+Brahmagupta | E
+Sushruta | E
+Charaka | E
+Nicolas Steno | Steno | E
+Carl Bosch | E
+Walther Nernst | Nernst | E
+Max von Laue | von Laue | E
+William Henry Bragg | E
+Lawrence Bragg | E
+Owen Chamberlain | E
+John Bell | E
+David Bohm | Bohm | E
+Hugh Everett | E
+Georges Charpak | E
+Hubert Reeves | E
+Haroun Tazieff | E
+Jacques Cousteau | Cousteau | E
+Jacques Monod | Monod | E
+François Jacob | E
+André Lwoff | E
+Lazzaro Spallanzani | Spallanzani | E
+Luigi Galvani | Galvani | E
+Stanislao Cannizzaro | E
+Camille Flammarion | E
+Urbain Le Verrier | Le Verrier | E
+Léon Foucault | Foucault | E
+Hippolyte Fizeau | Fizeau | E
+Gaspard-Gustave Coriolis | Coriolis | E
+Joseph Louis Gay-Lussac | Gay-Lussac | E
+Jacques Charles | E
+Claude Louis Berthollet | Berthollet | E
 
 ## sci-0005 | easy | Name a moon in our solar system
 The Moon | Luna; Earth's moon | C
@@ -505,6 +785,54 @@ Nereid | L
 Amalthea | L
 Dactyl | M
 Kerberos | M
+Kale | E
+Isonoe | E
+Eurydome | E
+Autonoe | E
+Sponde | E
+Pasithee | E
+Euanthe | E
+Orthosie | E
+Thyone | E
+Hermippe | E
+Aitne | E
+Erinome | E
+Chaldene | E
+Eukelade | E
+Arche | E
+Hegemone | E
+Mneme | E
+Thelxinoe | E
+Helike | E
+Kallichore | E
+Carpo | E
+Cyllene | E
+Kore | E
+Herse | E
+Aoede | E
+Euporie | E
+Dia | E
+Valetudo | E
+Ersa | E
+Pandia | E
+Philophrosyne | E
+Eupheme | E
+Eirene | E
+Farbauti | E
+Gridr | E
+Angrboda | E
+Skrymir | E
+Gerd | E
+Eggther | E
+Beli | E
+Gunnlod | E
+Thiazzi | E
+Alvaldi | E
+Geirrod | E
+Xiangliu | E
+Ilmarë | E
+Menoetius | E
+Queta | E
 
 ## sci-0006 | easy | Name a unit used to measure length or distance
 Meter | metre; m | C
@@ -527,7 +855,7 @@ League | R
 Fathom | R
 Megaparsec | R
 Hand | E
-Chain | E
+Chain | Gunter's chain | E
 Rod | perch; pole | E
 Cubit | E
 Decimeter | decimetre | E
@@ -551,7 +879,7 @@ Smoot | E
 Palm | E
 Digit | E
 Barleycorn | E
-Stadion | stadium; stade | E
+Stadion | stadium; stade; stadia | E
 Bohr radius | E
 Earth radius | E
 Attometer | attometre | E
@@ -563,6 +891,34 @@ Fermi | femtometer; femtometre | L
 Mil | thou | L
 Planck length | M
 Ell | M
+Terameter | terametre | E
+Petameter | petametre | E
+Exameter | exametre | E
+Zettameter | zettametre | E
+Yottameter | yottametre | E
+Zeptometer | zeptometre | E
+Yoctometer | yoctometre | E
+Light-hour | E
+Light-day | E
+Lunar distance | E
+Scandinavian mile | E
+Chi | Chinese foot | E
+Cun | Chinese inch | E
+Zhang | E
+Ken | E
+Sun | E
+Vara | E
+Toise | E
+Arshin | E
+Sazhen | E
+Twip | E
+Em | E
+Finger | E
+Nail | E
+Shackle | E
+Rack unit | E
+Siriometer | E
+Roman foot | pes | E
 
 ## sci-0007 | easy | Name a disease caused by a virus
 Flu | influenza; bird flu; swine flu; avian influenza | C
@@ -570,14 +926,14 @@ Common cold | cold | C
 COVID-19 | covid; coronavirus | C
 Measles | C
 Chickenpox | varicella | C
-HIV | AIDS | C
+HIV | AIDS; HIV/AIDS | C
 Mumps | U
 Polio | poliomyelitis | U
-Smallpox | U
+Smallpox | variola | U
 Rabies | U
 Ebola | U
-Herpes | cold sores; genital herpes | U
-Shingles | R
+Herpes | cold sores; genital herpes; cold sore; herpes simplex | U
+Shingles | herpes zoster | R
 Rubella | German measles | R
 Dengue fever | dengue | R
 Zika | Zika virus | R
@@ -585,12 +941,12 @@ Yellow fever | R
 Hepatitis B | hep B | R
 Hepatitis A | R
 Hepatitis C | R
-Warts | wart; verruca | R
+Warts | wart; verruca; verrucas | R
 HPV infection | HPV; human papillomavirus | R
 West Nile fever | West Nile virus | R
 Hand, foot and mouth disease | hand foot and mouth | R
 Hepatitis | viral hepatitis | R
-Mononucleosis | mono; glandular fever | E
+Mononucleosis | mono; glandular fever; infectious mononucleosis; kissing disease | E
 Norovirus | E
 SARS | E
 MERS | E
@@ -602,8 +958,8 @@ Japanese encephalitis | E
 Tick-borne encephalitis | E
 Croup | E
 RSV infection | RSV; respiratory syncytial virus | E
-Roseola | E
-Fifth disease | slapped cheek syndrome | E
+Roseola | sixth disease | E
+Fifth disease | slapped cheek syndrome; erythema infectiosum | E
 Molluscum contagiosum | E
 Viral meningitis | E
 Crimean-Congo hemorrhagic fever | E
@@ -628,6 +984,44 @@ Lassa fever | L
 Chikungunya | L
 Hantavirus pulmonary syndrome | hantavirus | M
 Rift Valley fever | M
+Viral pneumonia | E
+Viral encephalitis | E
+Bolivian hemorrhagic fever | E
+Argentine hemorrhagic fever | E
+Venezuelan equine encephalitis | E
+Eastern equine encephalitis | E
+Western equine encephalitis | E
+St. Louis encephalitis | E
+La Crosse encephalitis | E
+Powassan virus disease | Powassan | E
+Colorado tick fever | E
+Ross River fever | E
+O'nyong'nyong fever | E
+Mayaro fever | E
+Sandfly fever | pappataci fever | E
+Herpangina | E
+Viral hemorrhagic fever | E
+Severe fever with thrombocytopenia syndrome | SFTS | E
+Kaposi's sarcoma | E
+Progressive multifocal leukoencephalopathy | PML | E
+Subacute sclerosing panencephalitis | SSPE | E
+Parainfluenza | E
+Adenovirus infection | E
+Coxsackievirus infection | E
+Genital warts | E
+Herpetic whitlow | E
+Orf | E
+Hemorrhagic fever with renal syndrome | E
+Lymphocytic choriomeningitis | E
+Feline immunodeficiency virus | FIV | E
+Bluetongue disease | bluetongue | E
+African swine fever | E
+Classical swine fever | hog cholera | E
+Newcastle disease | E
+Rabbit hemorrhagic disease | E
+Equine infectious anemia | E
+Bovine viral diarrhea | E
+Cassava mosaic disease | E
 
 ## sci-0008 | medium | Name a constellation in the night sky
 Orion | Hunter | C
@@ -797,6 +1191,60 @@ Babbitt metal | babbitt | L
 Inconel | L
 Galinstan | M
 Wood's metal | M
+Pinchbeck | E
+Orichalcum | E
+Corinthian bronze | E
+Arsenical bronze | E
+Manganese bronze | E
+Bismuth bronze | E
+Gilding metal | E
+Red brass | E
+Admiralty brass | E
+Dutch metal | E
+Magnalium | E
+Hiduminium | E
+Silumin | E
+Y alloy | E
+Ti-6Al-4V | titanium alloy | E
+Ferrotitanium | E
+Ferrovanadium | E
+Ferromolybdenum | E
+Ferrotungsten | E
+Ferroboron | E
+Ferronickel | E
+Electrical steel | silicon steel | E
+Spring steel | E
+Blister steel | E
+Vanadium steel | E
+Surgical stainless steel | surgical steel | E
+Ductile iron | E
+Pig iron | E
+Platinum-iridium | E
+Fernico | E
+Nimonic | E
+Waspaloy | E
+Incoloy | E
+Sendust | E
+Metglas | E
+Terfenol-D | E
+Galfenol | E
+Samarium-cobalt | SmCo | E
+Queen's metal | E
+White metal | E
+Argentium sterling silver | Argentium | E
+Hepatizon | E
+Panchaloha | E
+Bidri | E
+Paktong | E
+Kanthal | E
+Lipowitz's alloy | E
+EGaIn | eutectic gallium-indium | E
+Purple gold | E
+Blue gold | E
+Potin | E
+Aluminium-lithium alloy | Al-Li | E
+Cerrobend | E
+Silver solder | E
 
 ## sci-0010 | medium | Name a substance that is a gas at room temperature
 Oxygen | O2 | C
@@ -860,6 +1308,48 @@ Phosphine | L
 Silane | L
 Arsine | M
 Diborane | M
+Ethylene oxide | E
+Neopentane | E
+Butene | butylene | E
+Isobutylene | isobutene | E
+1,3-Butadiene | butadiene | E
+Propyne | methylacetylene | E
+Allene | propadiene | E
+Cyclobutane | E
+Dimethylamine | E
+Ethylamine | E
+Chloroethane | ethyl chloride | E
+Chlorodifluoromethane | R-22; Freon 22 | E
+1,1,1,2-Tetrafluoroethane | R-134a; tetrafluoroethane | E
+Trifluoromethane | fluoroform | E
+Hexafluoroethane | E
+Octafluoropropane | E
+Sulfuryl fluoride | E
+Nitrosyl chloride | E
+Cyanogen | E
+Cyanogen chloride | E
+Hydrogen telluride | E
+Oxygen difluoride | E
+Carbonyl fluoride | E
+Phosphorus trifluoride | E
+Phosphorus pentafluoride | E
+Arsenic pentafluoride | E
+Sulfur tetrafluoride | E
+Tungsten hexafluoride | E
+Selenium hexafluoride | E
+Tellurium hexafluoride | E
+Boron trichloride | E
+Chlorine monofluoride | E
+Methanethiol | methyl mercaptan | E
+Ketene | E
+Chlorotrifluoromethane | E
+Bromotrifluoromethane | Halon 1301 | E
+Diazomethane | E
+Liquefied petroleum gas | LPG | E
+Biogas | E
+Syngas | E
+Coal gas | town gas | E
+Hydrogen deuteride | E
 
 ## sci-0011 | easy | Name a muscle in the human body
 Biceps | bicep | C
@@ -878,7 +1368,7 @@ Obliques | external oblique; internal oblique | U
 Sartorius | R
 Masseter | R
 Soleus | R
-Rhomboids | rhomboid | R
+Rhomboids | rhomboid; rhomboid major; rhomboid minor | R
 Serratus anterior | R
 Erector spinae | R
 Rotator cuff | R
@@ -956,6 +1446,92 @@ Buccinator | L
 Platysma | L
 Levator labii superioris alaeque nasi | M
 Popliteus | M
+Extensor carpi radialis longus | E
+Extensor carpi radialis brevis | E
+Extensor carpi ulnaris | E
+Flexor carpi ulnaris | E
+Palmaris longus | E
+Flexor digitorum superficialis | E
+Flexor pollicis longus | E
+Extensor pollicis longus | E
+Extensor pollicis brevis | E
+Abductor pollicis longus | E
+Pronator quadratus | E
+Adductor pollicis | E
+Flexor pollicis brevis | E
+Abductor digiti minimi | E
+Dorsal interossei | interossei | E
+Palmar interossei | E
+Adductor magnus | E
+Adductor brevis | E
+Obturator internus | E
+Obturator externus | E
+Gemellus superior | E
+Gemellus inferior | E
+Quadratus femoris | E
+Fibularis brevis | peroneus brevis | E
+Fibularis tertius | peroneus tertius | E
+Extensor digitorum longus | E
+Flexor digitorum longus | E
+Extensor digitorum brevis | E
+Flexor digitorum brevis | E
+Abductor hallucis | E
+Quadratus plantae | E
+Pyramidalis | E
+Serratus posterior superior | E
+Serratus posterior inferior | E
+Levator palpebrae superioris | E
+Superior rectus | E
+Inferior rectus | E
+Lateral rectus | E
+Medial rectus | E
+Superior oblique | E
+Inferior oblique | E
+Digastric | E
+Mylohyoid | E
+Geniohyoid | E
+Stylohyoid | E
+Sternohyoid | E
+Omohyoid | E
+Sternothyroid | E
+Thyrohyoid | E
+Longus colli | E
+Splenius cervicis | E
+Semispinalis | E
+Spinalis | E
+Longissimus | E
+Iliocostalis | E
+Rotatores | E
+Interspinales | E
+Subclavius | E
+Transversus thoracis | E
+Psoas minor | E
+Occipitalis | E
+Auricularis | E
+Depressor anguli oris | E
+Depressor labii inferioris | E
+Levator anguli oris | E
+Zygomaticus minor | E
+Levator labii superioris | E
+Genioglossus | E
+Hyoglossus | E
+Styloglossus | E
+Palatoglossus | E
+Musculus uvulae | uvula muscle | E
+Levator veli palatini | E
+Tensor veli palatini | E
+Pharyngeal constrictors | superior pharyngeal constrictor | E
+Cricothyroid | E
+Posterior cricoarytenoid | E
+Thyroarytenoid | E
+Vocalis | E
+Coccygeus | E
+Bulbospongiosus | E
+Ischiocavernosus | E
+Urethral sphincter | E
+Pyloric sphincter | E
+Dartos | E
+Tensor tympani | E
 
 ## sci-0012 | easy | Name a branch of science
 Biology | C
@@ -1074,6 +1650,91 @@ Limnology | L
 Speleology | L
 Dendrochronology | M
 Palynology | M
+Astrochemistry | E
+Biomechanics | E
+Cryobiology | E
+Chronobiology | E
+Nutrition science | nutrition; dietetics | E
+Food science | E
+Veterinary science | E
+Quantum chemistry | E
+Polymer chemistry | E
+Medicinal chemistry | E
+Green chemistry | E
+Atmospheric chemistry | E
+Stereochemistry | E
+Photochemistry | E
+Radiochemistry | E
+Thermochemistry | E
+Agricultural science | E
+Plasma physics | E
+Condensed matter physics | E
+Solid-state physics | E
+Atomic physics | E
+Molecular physics | E
+Photonics | E
+Statistical mechanics | E
+Classical mechanics | E
+Rheology | E
+Tribology | E
+Geomorphology | E
+Geodesy | E
+Stratigraphy | E
+Paleoclimatology | E
+Hydrogeology | E
+Structural geology | E
+Tectonics | E
+Aeronomy | E
+Heliophysics | E
+Astrometry | E
+Radio astronomy | E
+Proteomics | E
+Metabolomics | E
+Systems biology | E
+Synthetic biology | E
+Developmental biology | E
+Structural biology | E
+Population genetics | E
+Epigenetics | E
+Behavioral ecology | E
+Sociobiology | E
+Paleoanthropology | E
+Micropaleontology | E
+Ichnology | E
+Dendrology | E
+Pteridology | E
+Carcinology | E
+Myrmecology | E
+Acarology | E
+Melittology | apiology | E
+Cetology | E
+Conchology | E
+Oology | E
+Helminthology | E
+Protozoology | E
+Gerontology | E
+Kinesiology | E
+Audiology | E
+Biostatistics | E
+Cybernetics | E
+Political science | E
+Criminology | E
+Demography | E
+Physical geography | E
+Geochronology | E
+Astrogeology | E
+Metrology | E
+Spectroscopy | E
+Gemology | E
+Paleoecology | E
+Genetic engineering | E
+Serology | E
+Pharmacognosy | E
+Neuroanatomy | E
+Teratology | E
+Zymology | zymurgy | E
+Phylogenetics | E
+Systematics | E
 
 ## sci-0013 | easy | Name a piece of equipment found in a science lab
 Microscope | C
@@ -1093,9 +1754,9 @@ Tongs | U
 Lab coat | U
 Burette | buret | R
 Conical flask | Erlenmeyer flask | R
-Balance | scale; scales | R
+Balance | scale; scales; electronic balance; analytical balance | R
 Magnifying glass | R
-Spatula | R
+Spatula | scoopula | R
 Fume hood | fume cupboard | R
 Crucible | R
 Hot plate | R
@@ -1138,7 +1799,7 @@ Multimeter | E
 Oscilloscope | E
 Spectrophotometer | E
 Glove box | E
-Laminar flow hood | E
+Laminar flow hood | biosafety cabinet | E
 Vortex mixer | E
 Magnetic stirrer | E
 Micropipette | E
@@ -1150,7 +1811,7 @@ Capillary tube | E
 Thistle funnel | E
 Gas jar | E
 Deflagrating spoon | E
-Rubber stopper | bung; stopper | E
+Rubber stopper | bung; stopper; rubber bung | E
 Rubber tubing | E
 Cuvette | E
 Thermal cycler | PCR machine | E
@@ -1164,11 +1825,97 @@ Hydrometer | E
 Barometer | E
 Test tube holder | E
 Dissecting tray | E
-Evaporating dish | L
+Evaporating dish | evaporating basin | L
 Watch glass | L
 Calorimeter | L
 Kipp's apparatus | Kipp generator | M
 Soxhlet extractor | M
+Fractionating column | E
+Reflux condenser | E
+Rotary evaporator | rotavap | E
+Vacuum pump | E
+Aspirator | E
+Heating mantle | E
+Drying oven | lab oven | E
+Muffle furnace | E
+Triple beam balance | E
+Spring scale | newton meter; spring balance | E
+Thermocouple | E
+Data logger | E
+Light gate | E
+Ticker timer | E
+Power supply | power pack | E
+Galvanometer | E
+Rheostat | E
+Van de Graaff generator | E
+Prism | E
+Ray box | E
+Tuning fork | E
+Signal generator | E
+Gas syringe | E
+Delivery tube | E
+Pipette filler | pipette bulb | E
+Pasteur pipette | E
+Pipette tips | E
+Spotting tile | spot plate | E
+Hemocytometer | haemocytometer | E
+Colorimeter | E
+Refractometer | E
+Polarimeter | E
+Viscometer | E
+Manometer | E
+Pycnometer | E
+NMR spectrometer | E
+Gas chromatograph | E
+HPLC | E
+Chromatography column | E
+DNA sequencer | E
+Flow cytometer | E
+Plate reader | E
+Orbital shaker | shaker | E
+Lab notebook | E
+Sharps container | E
+Magnetic stir bar | stir bar | E
+Kjeldahl flask | E
+Schlenk line | E
+Dewar flask | Dewar | E
+Hirsch funnel | E
+Buchner flask | filter flask; side-arm flask | E
+Dean-Stark apparatus | E
+Thiele tube | E
+Melting point apparatus | E
+Retort | E
+Alembic | E
+Agar plate | E
+Microtome | E
+Dissecting microscope | stereo microscope | E
+Electron microscope | E
+Spectroscope | E
+Lab apron | apron | E
+Face shield | E
+Boss head | E
+Test tube brush | E
+Dropping bottle | E
+Reagent bottle | E
+Volumetric pipette | E
+Dissection kit | E
+Freezer | E
+Refrigerator | fridge | E
+Hygrometer | E
+Laser | E
+Lab bench | E
+Emergency shower | safety shower | E
+First aid kit | E
+Lens | E
+Magnet | E
+Battery | E
+PH paper | universal indicator paper | E
+Crucible tongs | E
+Beaker tongs | E
+Ruler | E
+Glass tubing | E
+Cork | E
+Pinch clamp | E
 
 ## sci-0014 | easy | Name a type of rock or mineral
 Granite | C
@@ -1297,6 +2044,170 @@ Gabbro | L
 Rhyolite | L
 Komatiite | M
 Stishovite | M
+Andalusite | E
+Sillimanite | E
+Epidote | E
+Chlorite | E
+Serpentine | E
+Actinolite | E
+Tremolite | E
+Wollastonite | E
+Diopside | E
+Enstatite | E
+Nepheline | E
+Sodalite | E
+Leucite | E
+Albite | E
+Anorthite | E
+Microcline | E
+Sanidine | E
+Analcime | E
+Natrolite | E
+Stilbite | E
+Heulandite | E
+Chabazite | E
+Prehnite | E
+Datolite | E
+Pyrophyllite | E
+Illite | E
+Montmorillonite | E
+Bentonite | E
+Glauconite | E
+Chrysotile | E
+Crocidolite | E
+Brucite | E
+Gibbsite | E
+Boehmite | E
+Cuprite | E
+Tenorite | E
+Chalcocite | E
+Bornite | E
+Covellite | E
+Tetrahedrite | E
+Enargite | E
+Stibnite | E
+Realgar | E
+Orpiment | E
+Arsenopyrite | E
+Marcasite | E
+Pyrrhotite | E
+Pentlandite | E
+Millerite | E
+Cobaltite | E
+Smithsonite | E
+Hemimorphite | E
+Cerussite | E
+Anglesite | E
+Wulfenite | E
+Vanadinite | E
+Pyromorphite | E
+Mimetite | E
+Crocoite | E
+Scheelite | E
+Celestine | celestite | E
+Strontianite | E
+Witherite | E
+Cryolite | E
+Sylvite | E
+Carnallite | E
+Polyhalite | E
+Kernite | E
+Ulexite | E
+Colemanite | E
+Trona | E
+Natron | E
+Monazite | E
+Xenotime | E
+Bastnäsite | E
+Columbite | E
+Tantalite | E
+Coltan | E
+Carnotite | E
+Autunite | E
+Torbernite | E
+Chrysoberyl | E
+Spinel | E
+Rhodonite | E
+Vesuvianite | idocrase | E
+Axinite | E
+Titanite | sphene | E
+Perovskite | E
+Bridgmanite | E
+Ringwoodite | E
+Coesite | E
+Moissanite | E
+Lonsdaleite | E
+Tridymite | E
+Cristobalite | E
+Chalcedony | E
+Carnelian | E
+Phonolite | E
+Basanite | E
+Monzonite | E
+Tonalite | E
+Norite | E
+Anorthosite | E
+Dunite | E
+Pyroxenite | E
+Lamprophyre | E
+Carbonatite | E
+Aplite | E
+Dolerite | diabase | E
+Ignimbrite | E
+Perlite | E
+Pitchstone | E
+Migmatite | E
+Amphibolite | E
+Granulite | E
+Blueschist | E
+Greenschist | E
+Mylonite | E
+Skarn | E
+Laterite | E
+Ironstone | E
+Banded iron formation | E
+Oolite | E
+Diatomite | E
+Evaporite | E
+Claystone | E
+Marl | E
+Loess | E
+Tillite | E
+Argillite | E
+Tufa | E
+Caliche | E
+Phosphorite | E
+Oil shale | E
+Bituminous coal | E
+Novaculite | E
+Tektite | E
+Moldavite | E
+Lepidolite | E
+Phlogopite | E
+Chrysocolla | E
+Dioptase | E
+Variscite | E
+Lazurite | E
+Petalite | E
+Ankerite | E
+Anatase | E
+Brookite | E
+Pyrolusite | E
+Manganite | E
+Franklinite | E
+Zincite | E
+Willemite | E
+Calaverite | E
+Sylvanite | E
+Acanthite | argentite | E
+Proustite | E
+Pyrargyrite | E
+Atacamite | E
+Sunstone | E
+Amphibole | E
+Jet | E
+Platinum | E
+Bismuth | E
 
 ## sci-0015 | easy | Name a precious or semi-precious gemstone
 Diamond | C
@@ -1392,6 +2303,72 @@ Tsavorite | L
 Benitoite | L
 Painite | M
 Taaffeite | M
+Hiddenite | E
+Spodumene | E
+Danburite | E
+Sphalerite | E
+Scapolite | E
+Enstatite | E
+Clinohumite | E
+Euclase | E
+Phenakite | E
+Poudretteite | E
+Hackmanite | E
+Petalite | E
+Tugtupite | E
+Ekanite | E
+Kornerupine | E
+Sapphirine | E
+Hauyne | E
+Fire agate | E
+Blue lace agate | E
+Moss agate | E
+Sardonyx | E
+Sard | E
+Tiger iron | E
+Hawk's eye | E
+Pietersite | E
+Mookaite | E
+Ocean jasper | E
+Picture jasper | E
+Unakite | E
+Seraphinite | E
+Lepidolite | E
+Fuchsite | E
+Dumortierite | E
+Azurite | E
+Shattuckite | E
+Smithsonite | E
+Dioptase | E
+Grossular | E
+Andradite | E
+Uvarovite | E
+Mandarin garnet | E
+Malaya garnet | E
+Color-change garnet | E
+Mali garnet | E
+Melanite | E
+Topazolite | E
+Leucogarnet | E
+Herkimer diamond | E
+Rutilated quartz | E
+Tourmalinated quartz | E
+Prasiolite | green amethyst | E
+Indicolite | E
+Verdelite | E
+Watermelon tourmaline | E
+Achroite | E
+Schorl | E
+Dravite | E
+Mother of pearl | nacre | E
+Petrified wood | E
+Moldavite | E
+Libyan desert glass | E
+Thulite | E
+Maw sit sit | E
+Serpentine | E
+Bowenite | E
+Verdite | E
 
 ## sci-0016 | easy | Name a structure inside or around the eyeball
 Pupil | C
@@ -1404,18 +2381,18 @@ Eyelash | eyelashes | C
 Optic nerve | U
 Sclera | white of the eye | U
 Tear duct | tear ducts; lacrimal duct | U
-Macula | U
+Macula | macula lutea | U
 Rods | rod cells | U
 Cones | cone cells | U
-Fovea | R
-Vitreous humor | vitreous humour; vitreous | R
+Fovea | fovea centralis | R
+Vitreous humor | vitreous humour; vitreous; vitreous body | R
 Aqueous humor | aqueous humour | R
 Conjunctiva | R
-Choroid | R
+Choroid | choroid layer | R
 Blind spot | optic disc | R
 Eyebrow | eyebrows | R
 Orbit | eye socket | R
-Ciliary body | E
+Ciliary body | ciliary processes | E
 Lacrimal gland | tear gland | E
 Suspensory ligament | zonules; zonular fibers | E
 Anterior chamber | E
@@ -1443,8 +2420,8 @@ Caruncle | lacrimal caruncle | E
 Plica semilunaris | E
 Central retinal artery | E
 Ciliary muscle | E
-Iris sphincter | sphincter pupillae | E
-Dilator pupillae | E
+Iris sphincter | sphincter pupillae; pupillary sphincter | E
+Dilator pupillae | iris dilator muscle | E
 Uvea | uveal tract | E
 Ora serrata | E
 Bipolar cells | E
@@ -1458,6 +2435,49 @@ Bruch's membrane | L
 Descemet's membrane | L
 Bowman's layer | M
 Hyaloid canal | Cloquet's canal | M
+Conjunctival fornix | E
+Lacrimal canaliculi | canaliculi | E
+Inner limiting membrane | E
+Outer nuclear layer | E
+Inner nuclear layer | E
+Ganglion cell layer | E
+Nerve fiber layer | E
+Amacrine cells | E
+Horizontal cells | E
+Müller cells | E
+Corneal stroma | E
+Lens fibers | E
+Lens nucleus | E
+Episclera | E
+Lamina cribrosa | E
+Foveola | E
+Levator palpebrae superioris | E
+Orbicularis oculi | E
+Eyelid margin | E
+Glands of Zeis | Zeis glands | E
+Glands of Moll | Moll glands | E
+Krause glands | E
+Ophthalmic artery | E
+Central retinal vein | E
+Vortex veins | E
+Long ciliary nerves | E
+Short ciliary nerves | E
+Ciliary ganglion | E
+Anterior segment | E
+Posterior segment | E
+Pars plana | E
+Pars plicata | E
+Canal of Petit | E
+Iris stroma | E
+Iris pigment epithelium | E
+Collarette | E
+Crypts of Fuchs | E
+Palpebral fissure | E
+Bulbar conjunctiva | E
+Palpebral conjunctiva | E
+Haller's layer | E
+Sattler's layer | E
+Choriocapillaris | E
 
 ## sci-0017 | easy | Name a part of the human brain
 Cerebrum | C
@@ -1541,6 +2561,76 @@ Fornix | L
 Caudate nucleus | L
 Claustrum | M
 Habenula | M
+Frontal pole | E
+Orbitofrontal cortex | E
+Dorsolateral prefrontal cortex | E
+Premotor cortex | E
+Supplementary motor area | E
+Anterior cingulate cortex | E
+Posterior cingulate cortex | E
+Parahippocampal gyrus | E
+Dentate gyrus | E
+Subiculum | E
+Perirhinal cortex | E
+Superior temporal gyrus | E
+Middle temporal gyrus | E
+Inferior temporal gyrus | E
+Heschl's gyrus | transverse temporal gyrus | E
+Precentral gyrus | E
+Postcentral gyrus | E
+Supramarginal gyrus | E
+Lingual gyrus | E
+Cuneus | E
+Calcarine sulcus | E
+Parieto-occipital sulcus | E
+Inferior frontal gyrus | E
+Superior frontal gyrus | E
+Middle frontal gyrus | E
+Paracentral lobule | E
+Uncus | E
+Lentiform nucleus | E
+Nucleus basalis | E
+Septal nuclei | E
+Bed nucleus of the stria terminalis | E
+Suprachiasmatic nucleus | E
+Paraventricular nucleus | E
+Supraoptic nucleus | E
+Arcuate nucleus | E
+Lateral geniculate nucleus | E
+Medial geniculate nucleus | E
+Pulvinar | E
+Zona incerta | E
+Periaqueductal gray | E
+Raphe nuclei | E
+Vestibular nuclei | E
+Cochlear nuclei | E
+Olivary nucleus | inferior olive | E
+Nucleus of the solitary tract | solitary nucleus | E
+Area postrema | E
+Cerebral peduncles | E
+Cerebellar peduncles | E
+Cerebellar hemispheres | E
+Flocculus | E
+Dentate nucleus | E
+Deep cerebellar nuclei | E
+Interventricular foramen | foramen of Monro | E
+Glial cells | glia; neuroglia | E
+Anterior commissure | E
+Posterior commissure | E
+Stria terminalis | E
+Mammillothalamic tract | E
+Corticospinal tract | E
+Pyramids | E
+Pituitary stalk | infundibulum | E
+Neurohypophysis | posterior pituitary | E
+Adenohypophysis | anterior pituitary | E
+Subventricular zone | E
+Rhinencephalon | E
+Telencephalon | E
+Mesencephalon | E
+Metencephalon | E
+Myelencephalon | E
+Rhombencephalon | E
 
 ## sci-0018 | easy | Name a famous astronaut or cosmonaut
 Neil Armstrong | Armstrong | C
@@ -1646,6 +2736,243 @@ Charlie Duke | Charles Duke | L
 Wally Schirra | Walter Schirra; Schirra | L
 Deke Slayton | Donald Slayton | M
 Helen Sharman | Sharman | M
+Warren Hoburg | Woody Hoburg | E
+Andrew Feustel | Drew Feustel | E
+Dick Gordon | E
+Ron Evans | E
+Donn Eisele | E
+Walter Cunningham | E
+Vance Brand | E
+Joe Engle | E
+Fred Gregory | E
+Joseph Kerwin | E
+Paul Weitz | E
+Owen Garriott | E
+Jack Lousma | E
+Gerald Carr | E
+Edward Gibson | E
+William Pogue | E
+Richard Truly | E
+Joe Allen | E
+Dale Gardner | E
+Bruce McCandless II | Bruce McCandless | E
+Jerry Ross | E
+Kathryn Sullivan | E
+Anna Lee Fisher | E
+Rhea Seddon | E
+Bonnie Dunbar | E
+Mary Ellen Weber | E
+Sandra Magnus | E
+Nicole Stott | E
+Tracy Caldwell Dyson | E
+Stephanie Wilson | E
+Joan Higginbotham | E
+Yvonne Cagle | E
+Leland Melvin | E
+Jose Hernandez | E
+Joseph Acaba | E
+Robert Curbeam | E
+Michael Anderson | E
+Laurel Clark | E
+David Brown | E
+William McCool | E
+Dick Scobee | Francis Scobee | E
+Michael J. Smith | E
+Gregory Jarvis | E
+Jeffrey Hoffman | E
+Mike Mullane | E
+Hoot Gibson | Robert Gibson | E
+Ken Bowersox | E
+Terry Virts | E
+Nick Hague | E
+Anne McClain | E
+Jessica Watkins | E
+Raja Chari | E
+Kayla Barron | E
+Tom Marshburn | E
+Matthias Maurer | E
+Shane Kimbrough | E
+Megan McArthur | E
+Akihiko Hoshide | E
+Soichi Noguchi | E
+Satoshi Furukawa | E
+Norishige Kanai | E
+Takuya Onishi | E
+Kimiya Yui | E
+Mamoru Mohri | E
+Naoko Yamazaki | E
+Chris Cassidy | E
+Leroy Chiao | E
+Daniel Tani | E
+Clayton Anderson | E
+Garrett Reisman | E
+Mike Fincke | E
+Ed Lu | E
+Jeff Williams | E
+Bill Shepherd | E
+Yuri Usachev | E
+Yuri Malenchenko | E
+Yuri Gidzenko | E
+Yuri Romanenko | E
+Musa Manarov | E
+Vladimir Titov | E
+Anatoly Solovyev | E
+Sergei Avdeyev | E
+Alexander Kaleri | E
+Mikhail Tyurin | E
+Fyodor Yurchikhin | E
+Anton Shkaplerov | E
+Sergey Ryazansky | E
+Sergey Prokopyev | E
+Oleg Artemyev | E
+Anna Kikina | E
+Yelena Serova | E
+Elena Kondakova | E
+Valery Ryumin | E
+Leonid Popov | E
+Vladimir Dzhanibekov | E
+Vladimir Shatalov | E
+Aleksei Yeliseyev | E
+Georgy Dobrovolsky | E
+Vladislav Volkov | E
+Viktor Patsayev | E
+Konstantin Feoktistov | E
+Boris Yegorov | E
+Pavel Belyayev | E
+Valentin Lebedev | E
+Vladimir Lyakhov | E
+Yuri Artyukhin | E
+Pyotr Klimuk | E
+Yevgeny Khrunov | E
+Valeri Kubasov | Valery Kubasov | E
+Georgi Beregovoi | E
+Sergei Volkov | E
+Nikolai Budarin | E
+Gennadi Strekalov | E
+Talgat Musabayev | E
+Aleksandr Aleksandrov | E
+Toktar Aubakirov | E
+Mirosław Hermaszewski | E
+Georgi Ivanov | E
+Bertalan Farkas | E
+Pham Tuan | E
+Jügderdemidiin Gürragchaa | E
+Dumitru Prunariu | E
+Abdul Ahad Mohmand | E
+Muhammed Faris | E
+Sultan bin Salman Al Saud | E
+Ulf Merbold | E
+Reinhard Furrer | E
+Ernst Messerschmid | E
+Thomas Reiter | E
+Hans Schlegel | E
+Claude Nicollier | E
+Frank De Winne | E
+Dirk Frimout | E
+Paolo Nespoli | E
+Roberto Vittori | E
+Umberto Guidoni | E
+Franco Malerba | E
+Pedro Duque | E
+Christer Fuglesang | E
+Marcus Wandt | E
+André Kuipers | E
+Wubbo Ockels | E
+Michel Tognini | E
+Patrick Baudry | E
+Philippe Perrin | E
+Léopold Eyharts | E
+Jean-François Clervoy | E
+Jean-Jacques Favier | E
+Tim Kopra | E
+Michael Hopkins | E
+Kjell Lindgren | E
+Jasmin Moghbeli | E
+Loral O'Hara | E
+Frank Rubio | E
+Stephen Bowen | E
+Sultan Al Neyadi | E
+Hazza Al Mansouri | E
+Rayyanah Barnawi | E
+Ali AlQarni | E
+Alper Gezeravcı | E
+Sławosz Uznański | E
+Tibor Kapu | E
+Shubhanshu Shukla | E
+Yusaku Maezawa | E
+Anousheh Ansari | E
+Guy Laliberté | E
+Mark Shuttleworth | E
+Richard Garriott | E
+Charles Simonyi | E
+Greg Olsen | E
+Michael López-Alegría | E
+Sarah Gillis | E
+Anna Menon | E
+Hayley Arceneaux | E
+Chris Sembroski | E
+Sian Proctor | E
+Zhai Zhigang | E
+Jing Haipeng | E
+Nie Haisheng | E
+Fei Junlong | E
+Chen Dong | E
+Tang Hongbo | E
+Ye Guangfu | E
+Gui Haichao | E
+Zhu Yangzhu | E
+Liu Boming | E
+Wang Haoze | E
+So-yeon Yi | Yi So-yeon | E
+Yuri Baturin | E
+Valeri Tokarev | E
+Mikhail Kornienko | E
+Yuri Lonchakov | E
+Pavel Vinogradov | E
+Roman Romanenko | E
+Alexander Skvortsov | E
+Maksim Surayev | E
+Oleg Novitsky | E
+Nikolai Chub | E
+Konstantin Borisov | E
+Andrey Fedyaev | E
+Dmitri Petelin | E
+Sergey Kud-Sverchkov | E
+Ivan Vagner | E
+Alexey Ovchinin | E
+Oleg Skripochka | E
+Alexander Misurkin | E
+Anatoli Ivanishin | E
+Robert Thirsk | E
+David Saint-Jacques | E
+Steve MacLean | E
+Dafydd Williams | E
+Bjarni Tryggvason | E
+Kevin Ford | E
+Doug Wheelock | E
+Tom Jones | E
+Rex Walheim | E
+Steven Swanson | E
+Scott Altman | E
+John Grunsfeld | E
+Kathy Thornton | E
+Linda Godwin | E
+Wendy Lawrence | E
+Pam Melroy | E
+Marsha Ivins | E
+Susan Helms | E
+Janet Kavandi | E
+Heidemarie Stefanyshyn-Piper | E
+Karen Nyberg | E
+Cady Coleman | E
+Shannon Walker | E
+Serena Auñón-Chancellor | E
+Nicole Mann | E
+Zena Cardman | E
+Jonny Kim | E
+Scott Parazynski | E
+Steve Robinson | E
+Charles Camarda | E
 
 ## sci-0019 | medium | Name a spacecraft, space probe, rover or space telescope
 Hubble Space Telescope | Hubble | C
@@ -1772,24 +3099,174 @@ Philae | L
 Mariner 4 | L
 Venera 7 | M
 Hayabusa2 | M
+Apollo 7 | E
+Apollo 9 | E
+Apollo 10 | E
+Gemini 3 | E
+Gemini 4 | E
+Gemini 7 | E
+Gemini 6A | E
+Gemini 8 | E
+Gemini 12 | E
+Liberty Bell 7 | E
+Sigma 7 | E
+Faith 7 | E
+Aurora 7 | E
+Vostok 2 | E
+Vostok 6 | E
+Voskhod 1 | E
+Soyuz 1 | E
+Soyuz 11 | E
+Salyut 6 | E
+Tiangong-2 | E
+Tianhe | E
+Luna 1 | E
+Luna 16 | E
+Luna 17 | E
+Luna 24 | E
+Luna 25 | E
+Lunokhod 2 | E
+Ranger 7 | E
+Surveyor 1 | E
+Surveyor 3 | E
+Lunar Orbiter 1 | E
+LCROSS | E
+GRAIL | E
+LADEE | E
+SMART-1 | E
+Kaguya | SELENE | E
+Chandrayaan-1 | E
+Chandrayaan-2 | E
+Vikram lander | Vikram | E
+Pragyan | E
+Beresheet | E
+SLIM | E
+Odysseus | IM-1 | E
+Blue Ghost | E
+Peregrine | E
+Danuri | E
+Hakuto-R | E
+Chang'e 1 | E
+Chang'e 2 | E
+Chang'e 3 | E
+Yutu-2 | E
+Queqiao | E
+Mars 2 | E
+Phobos 2 | E
+Mars Odyssey | 2001 Mars Odyssey | E
+Mars Climate Orbiter | E
+Mars Polar Lander | E
+Beagle 2 | E
+ExoMars Trace Gas Orbiter | Trace Gas Orbiter | E
+Schiaparelli | E
+Hope | Emirates Mars Mission; Al Amal | E
+Nozomi | E
+Venera 4 | E
+Venera 9 | E
+Venera 1 | E
+Pioneer Venus | E
+Vega 2 | E
+Mariner 5 | E
+Mariner 6 | E
+Mariner 7 | E
+Galileo orbiter | Galileo spacecraft | E
+Suisei | E
+Sakigake | E
+NEAR Shoemaker | E
+Helios 1 | E
+Helios 2 | E
+Hinode | E
+Yohkoh | E
+Solar Dynamics Observatory | SDO | E
+STEREO | E
+IRIS | E
+Aditya-L1 | E
+Advanced Composition Explorer | ACE | E
+DSCOVR | E
+Genesis | E
+Hipparcos | E
+IRAS | E
+Infrared Space Observatory | ISO | E
+WISE | NEOWISE | E
+Swift | E
+NuSTAR | E
+XMM-Newton | E
+ROSAT | E
+Uhuru | E
+Einstein Observatory | E
+Suzaku | E
+Hitomi | E
+XRISM | E
+IXPE | E
+CoRoT | E
+CHEOPS | E
+SPHEREx | E
+PUNCH | E
+Einstein Probe | E
+Gravity Probe B | E
+LISA Pathfinder | E
+IUE | International Ultraviolet Explorer | E
+GALEX | E
+FUSE | E
+Landsat 1 | E
+TIROS-1 | E
+Echo 1 | E
+Early Bird | Intelsat I | E
+Syncom 3 | E
+Envisat | E
+GRACE | E
+Terra | E
+Aqua | E
+ICESat | E
+Dong Fang Hong 1 | E
+Aryabhata | E
+Astérix | E
+Prospero | E
+Ohsumi | E
+Sputnik 3 | E
+Explorer 3 | E
+Starlink | E
+Mercury capsule | Project Mercury | E
+Gemini capsule | Project Gemini | E
+Apollo command module | command module; CSM | E
+Shenzhou | E
+Cygnus | E
+Progress | E
+HTV | Kounotori | E
+Automated Transfer Vehicle | ATV | E
+Tianzhou | E
+New Shepard | E
+SpaceShipOne | E
+SpaceShipTwo | VSS Unity | E
+X-15 | E
+X-37B | X-37 | E
+Space Shuttle | Shuttle | E
+Salyut 4 | E
+Almaz | E
+Hera | E
+LICIACube | E
+Tianwen-2 | E
+Mariner 1 | E
+Pioneer 5 | E
+Explorer 6 | E
 
 ## sci-0020 | easy | Name a vitamin or dietary mineral
 Vitamin C | ascorbic acid | C
-Vitamin D | vitamin D3; vitamin D2; cholecalciferol | C
+Vitamin D | vitamin D3; vitamin D2; cholecalciferol; calciferol | C
 Iron | Fe | C
 Calcium | Ca | C
 Vitamin A | retinol | C
-Vitamin B12 | cobalamin; B12 | C
+Vitamin B12 | cobalamin; B12; cyanocobalamin | C
 Zinc | Zn | C
 Vitamin E | tocopherol | U
-Vitamin K | phylloquinone; vitamin K2 | U
+Vitamin K | phylloquinone; vitamin K2; vitamin K1; menaquinone | U
 Magnesium | Mg | U
 Potassium | K | U
 Vitamin B6 | B6; pyridoxine | U
 Folic acid | folate; vitamin B9 | U
 Sodium | Na | R
 Iodine | R
-Biotin | vitamin B7 | R
+Biotin | vitamin B7; vitamin H | R
 Niacin | vitamin B3; nicotinic acid | R
 Selenium | Se | R
 Riboflavin | vitamin B2 | R
@@ -1803,6 +3280,13 @@ Sulfur | sulphur | E
 Chromium | Cr | L
 Chloride | chlorine | L
 Molybdenum | Mo | M
+Choline | E
+Vitamin B complex | B vitamins | E
+Cobalt | E
+Boron | E
+Silicon | E
+Nickel | E
+Vanadium | E
 
 ## sci-0021 | easy | Name a type of natural disaster
 Earthquake | C
@@ -1811,7 +3295,7 @@ Hurricane | C
 Tsunami | C
 Flood | C
 Volcanic eruption | volcano | C
-Wildfire | forest fire; bushfire | C
+Wildfire | forest fire; bushfire; brushfire; grassfire | C
 Drought | U
 Avalanche | U
 Landslide | U
@@ -1857,6 +3341,27 @@ Jökulhlaup | glacial outburst flood | L
 Haboob | L
 Waterspout | M
 Meteorite impact | asteroid impact; meteor strike | M
+Megathrust earthquake | E
+Supervolcano eruption | supervolcanic eruption | E
+Volcanic winter | E
+Ice jam | E
+Coastal flood | E
+River flood | E
+Tornado outbreak | E
+Peat fire | E
+Megadrought | E
+Famine | E
+Desertification | E
+Algal bloom | red tide | E
+Liquefaction | soil liquefaction | E
+Subsidence | land subsidence | E
+Glacier collapse | E
+Extratropical cyclone | E
+Medicane | E
+Snow squall | E
+Mazuku | E
+Megatsunami | E
+Meteotsunami | E
 
 ## sci-0022 | medium | Name a phobia (an intense irrational fear)
 Arachnophobia | fear of spiders | C
@@ -1960,6 +3465,137 @@ Pogonophobia | fear of beards | L
 Omphalophobia | fear of belly buttons | L
 Hexakosioihexekontahexaphobia | fear of the number 666; fear of 666 | M
 Paraskevidekatriaphobia | fear of Friday the 13th; friggatriskaidekaphobia | M
+Aichmophobia | fear of sharp objects; fear of sharp points | E
+Alliumphobia | fear of garlic | E
+Amathophobia | fear of dust | E
+Anthropophobia | fear of people | E
+Apeirophobia | fear of infinity | E
+Asthenophobia | fear of weakness; fear of fainting | E
+Ataxophobia | fear of disorder; fear of untidiness | E
+Aulophobia | fear of flutes | E
+Aurophobia | fear of gold | E
+Automysophobia | fear of being dirty | E
+Barophobia | fear of gravity | E
+Basiphobia | fear of falling; basophobia | E
+Belonephobia | fear of needles and pins | E
+Blennophobia | fear of slime | E
+Botanophobia | fear of plants | E
+Cacophobia | fear of ugliness | E
+Carcinophobia | fear of cancer; cancerophobia | E
+Cardiophobia | fear of heart disease | E
+Chaetophobia | fear of hair; trichophobia | E
+Cherophobia | fear of happiness | E
+Chorophobia | fear of dancing | E
+Chromophobia | fear of colors; chromatophobia | E
+Cleithrophobia | fear of being trapped | E
+Coimetrophobia | fear of cemeteries | E
+Cometophobia | fear of comets | E
+Coprophobia | fear of feces | E
+Cyclophobia | fear of bicycles | E
+Cymophobia | fear of waves; kymophobia | E
+Demonophobia | fear of demons; daemonophobia | E
+Dermatophobia | fear of skin disease | E
+Dikephobia | fear of justice | E
+Dipsophobia | fear of drinking alcohol | E
+Dromophobia | fear of crossing streets; agyrophobia | E
+Dysmorphophobia | fear of deformity | E
+Eleutherophobia | fear of freedom | E
+Enochlophobia | fear of crowds; ochlophobia; demophobia | E
+Eosophobia | fear of dawn | E
+Epistemophobia | fear of knowledge | E
+Erotophobia | fear of sex | E
+Erythrophobia | fear of blushing | E
+Euphobia | fear of good news | E
+Febriphobia | fear of fever | E
+Galeophobia | fear of sharks; selachophobia | E
+Gelotophobia | fear of being laughed at | E
+Genuphobia | fear of knees | E
+Graphophobia | fear of writing | E
+Gymnophobia | fear of nudity | E
+Hadephobia | fear of hell; stygiophobia | E
+Hagiophobia | fear of saints | E
+Hamartophobia | fear of sinning | E
+Hedonophobia | fear of pleasure | E
+Helminthophobia | fear of worms; scoleciphobia; vermiphobia | E
+Homichlophobia | fear of fog; nebulaphobia | E
+Hygrophobia | fear of dampness; fear of moisture | E
+Hylophobia | fear of forests; xylophobia | E
+Ideophobia | fear of ideas | E
+Toxiphobia | fear of poison; toxicophobia; iophobia | E
+Kenophobia | fear of empty spaces; fear of voids | E
+Kinetophobia | fear of movement; kinesophobia | E
+Kleptophobia | fear of stealing | E
+Kosmikophobia | fear of cosmic phenomena | E
+Lalophobia | fear of speaking | E
+Leukophobia | fear of the color white | E
+Logophobia | fear of words; verbophobia | E
+Lyssophobia | fear of rabies; fear of going mad | E
+Mageirocophobia | fear of cooking | E
+Maniaphobia | fear of insanity | E
+Mastigophobia | fear of punishment | E
+Mechanophobia | fear of machines | E
+Melanophobia | fear of the color black | E
+Metathesiophobia | fear of change | E
+Meteorophobia | fear of meteors | E
+Microphobia | fear of small things | E
+Mottephobia | fear of moths | E
+Mycophobia | fear of mushrooms | E
+Nephophobia | fear of clouds | E
+Nosocomephobia | fear of hospitals | E
+Nucleomituphobia | fear of nuclear weapons | E
+Obesophobia | fear of gaining weight; pocrescophobia | E
+Ochophobia | fear of vehicles | E
+Oenophobia | fear of wine | E
+Olfactophobia | fear of smells; osmophobia | E
+Ommetaphobia | fear of eyes; ommatophobia | E
+Oneirophobia | fear of dreams | E
+Ouranophobia | fear of heaven; uranophobia | E
+Panphobia | fear of everything; pantophobia; panophobia | E
+Papyrophobia | fear of paper | E
+Parasitophobia | fear of parasites | E
+Peniaphobia | fear of poverty | E
+Pharmacophobia | fear of medicines; fear of drugs | E
+Philemaphobia | fear of kissing; philematophobia | E
+Phagophobia | fear of swallowing | E
+Photophobia | fear of light | E
+Placophobia | fear of tombstones | E
+Plutophobia | fear of wealth; fear of money | E
+Pnigophobia | fear of choking | E
+Potamophobia | fear of rivers | E
+Pupaphobia | fear of puppets | E
+Radiophobia | fear of radiation | E
+Rhytiphobia | fear of wrinkles | E
+Samhainophobia | fear of Halloween | E
+Satanophobia | fear of Satan | E
+Sciophobia | fear of shadows; sciaphobia | E
+Seismophobia | fear of earthquakes | E
+Spheksophobia | fear of wasps | E
+Stasiphobia | fear of standing | E
+Symmetrophobia | fear of symmetry | E
+Tachophobia | fear of speed | E
+Teratophobia | fear of monsters | E
+Theophobia | fear of God; fear of gods | E
+Thermophobia | fear of heat | E
+Tomophobia | fear of surgery | E
+Topophobia | fear of performing; stage fright | E
+Traumatophobia | fear of injury | E
+Tremophobia | fear of trembling | E
+Urophobia | fear of urine | E
+Vaccinophobia | fear of vaccines | E
+Venustraphobia | fear of beautiful women; caligynephobia | E
+Vestiphobia | fear of clothing | E
+Wiccaphobia | fear of witches | E
+Xanthophobia | fear of the color yellow | E
+Xerophobia | fear of dryness | E
+Zelophobia | fear of jealousy | E
+Pedophobia | fear of children | E
+Ephebiphobia | fear of teenagers; fear of youth | E
+Anuptaphobia | fear of staying single | E
+Clinophobia | fear of going to bed | E
+Pentheraphobia | fear of mothers-in-law | E
+Atomosophobia | fear of atomic explosions | E
+Nyctohylophobia | fear of dark woods | E
+Optophobia | fear of opening eyes | E
 
 ## sci-0023 | medium | Name a part of the heart or circulatory system
 Heart | C
@@ -1972,18 +3608,18 @@ Ventricle | ventricles; left ventricle; right ventricle | C
 Atrium | atria; left atrium; right atrium | U
 Valve | heart valve | U
 Red blood cell | red blood cells; erythrocyte | U
-White blood cell | white blood cells; leukocyte | U
+White blood cell | white blood cells; leukocyte; leucocyte | U
 Platelet | platelets | U
 Plasma | blood plasma | U
-Vena cava | superior vena cava; inferior vena cava | U
+Vena cava | superior vena cava; inferior vena cava; venae cavae | U
 Pulmonary artery | R
 Pulmonary vein | R
 Carotid artery | carotid | R
 Jugular vein | jugular | R
 Coronary artery | coronary arteries | R
 Mitral valve | bicuspid valve | R
-Septum | interventricular septum | R
-Pericardium | R
+Septum | interventricular septum; heart septum | R
+Pericardium | pericardial sac | R
 Blood vessels | blood vessel | R
 Tricuspid valve | E
 Aortic valve | E
@@ -2014,7 +3650,7 @@ Basilic vein | E
 Cephalic vein | E
 Median cubital vein | E
 Popliteal artery | E
-Temporal artery | E
+Temporal artery | superficial temporal artery | E
 Celiac trunk | E
 Circle of Willis | E
 Trabeculae carneae | E
@@ -2030,14 +3666,85 @@ Bundle of His | L
 Purkinje fibers | Purkinje fibres | L
 Chordae tendineae | heart strings | M
 Papillary muscles | papillary muscle | M
+Brachiocephalic artery | brachiocephalic trunk; innominate artery | E
+Brachiocephalic vein | E
+Axillary artery | E
+Axillary vein | E
+Vertebral artery | E
+Basilar artery | E
+Middle cerebral artery | E
+Ascending aorta | E
+Descending aorta | E
+Thoracic aorta | E
+Abdominal aorta | E
+Hepatic artery | E
+Hepatic vein | E
+Splenic artery | E
+Splenic vein | E
+Gastric artery | E
+Testicular artery | E
+Ovarian artery | E
+Iliac vein | E
+Dorsalis pedis artery | E
+Posterior tibial artery | E
+Anterior tibial artery | E
+Fibular artery | peroneal artery | E
+Small saphenous vein | E
+Azygos vein | E
+Facial artery | E
+Lingual artery | E
+Maxillary artery | E
+Ophthalmic artery | E
+Occipital artery | E
+Thyroid artery | E
+Intercostal arteries | E
+Left anterior descending artery | LAD; widowmaker | E
+Circumflex artery | E
+Right coronary artery | E
+Left coronary artery | E
+Great cardiac vein | E
+Coronary veins | E
+Pericardial fluid | E
+Conus arteriosus | E
+Fossa ovalis | E
+Ligamentum arteriosum | E
+Crista terminalis | E
+Pectinate muscles | E
+Ductus venosus | E
+Umbilical artery | E
+Umbilical vein | E
+Interatrial septum | E
+Tunica intima | E
+Tunica media | E
+Tunica adventitia | tunica externa | E
+Sinusoids | E
+Vasa vasorum | E
+Venous valves | E
+Precapillary sphincter | E
+Metarteriole | E
+Neutrophil | neutrophils | E
+Lymphocyte | lymphocytes | E
+Monocyte | monocytes | E
+Eosinophil | eosinophils | E
+Basophil | basophils | E
+Internal jugular vein | E
+External jugular vein | E
+Common carotid artery | E
+Internal carotid artery | E
+External carotid artery | E
+Pulmonary circulation | E
+Systemic circulation | E
+Coronary circulation | E
+Apex of the heart | apex | E
+Valve cusps | cusps; leaflets | E
 
 ## sci-0024 | medium | Name an invention from the 1800s
 Telephone | C
-Light bulb | incandescent light bulb | C
+Light bulb | incandescent light bulb; electric light; incandescent lamp | C
 Car | automobile; motor car | C
 Photography | camera | C
 Steam locomotive | locomotive; steam train | C
-Telegraph | C
+Telegraph | electric telegraph | C
 Phonograph | gramophone | U
 Sewing machine | U
 Dynamite | U
@@ -2125,11 +3832,107 @@ Lawn mower | L
 Escalator | L
 Dishwasher | M
 Zipper | zip | M
+Arithmometer | E
+Roll film | E
+Seismograph | E
+Winchester rifle | E
+Arc lamp | E
+Jacquard loom | E
+Metronome | E
+Harmonica | E
+Daguerreotype | E
+Draisine | dandy horse; running machine | E
+Mechanical pencil | E
+Pencil sharpener | E
+Postcard | E
+Canning | food canning | E
+Ice cream maker | E
+Condensed milk | E
+Margarine | E
+Coca-Cola | E
+Corn flakes | E
+Milk chocolate | E
+Rabies vaccine | E
+Clinical thermometer | E
+Antiseptic surgery | antiseptics | E
+Cathode ray tube | E
+Electric chair | E
+Tesla coil | E
+Electric iron | E
+Electric toaster | toaster | E
+Tabulating machine | E
+Open-hearth furnace | E
+Combine harvester | E
+Steam shovel | E
+Smokeless powder | E
+Minié ball | E
+Ironclad warship | ironclad | E
+Skyscraper | E
+Cable car | E
+Roller coaster | E
+Zoetrope | E
+Praxinoscope | E
+Stereoscope | E
+Kodak camera | box camera | E
+Parkesine | E
+Linoleum | E
+Hall–Héroult process | E
+Solvay process | E
+Electroplating | E
+Transatlantic telegraph cable | E
+Mimeograph | E
+Fire hydrant | E
+Fire sprinkler | E
+Davy lamp | safety lamp | E
+Dental drill | E
+Stock ticker | ticker tape machine | E
+Photophone | E
+Phonautograph | E
+Spark plug | E
+Carburetor | carburettor | E
+Foucault pendulum | E
+Bolometer | E
+Spectroscope | E
+Galvanometer | E
+Induction coil | E
+Bourdon gauge | E
+Cup anemometer | E
+Bunsen burner | E
+Döbereiner's lamp | E
+Calotype | E
+Stirling engine | E
+Pelton wheel | E
+Electric car | E
+Penny-farthing | E
+Safety bicycle | E
+Four-stroke engine | E
+Two-stroke engine | E
+Mauser rifle | E
+Bowie knife | E
+Player piano | pianola | E
+Sousaphone | E
+Tuba | E
+Ophicleide | E
+Concertina | E
+Celesta | E
+Lawn tennis | E
+Ferrocement | E
+Bunsen cell | E
+Daniell cell | E
+Leclanché cell | zinc-carbon battery | E
+Lead-acid battery | E
+Dry cell battery | dry cell | E
+Coffee percolator | E
+Espresso machine | E
+Electric stove | E
+Gas stove | E
+Carpet sweeper | E
+Ice-making machine | E
 
 ## sci-0025 | medium | Name a part of the ear, inside or outside
 Eardrum | tympanic membrane | C
-Earlobe | lobe | C
-Ear canal | auditory canal | C
+Earlobe | lobe; lobule | C
+Ear canal | auditory canal; external auditory canal; external auditory meatus; external acoustic meatus | C
 Cochlea | C
 Inner ear | C
 Middle ear | C
@@ -2138,9 +3941,9 @@ Hammer | malleus | U
 Anvil | incus | U
 Stirrup | stapes | U
 Semicircular canals | semicircular canal | U
-Eustachian tube | auditory tube | U
+Eustachian tube | auditory tube; pharyngotympanic tube | U
 Pinna | auricle | U
-Auditory nerve | cochlear nerve; vestibulocochlear nerve | U
+Auditory nerve | cochlear nerve; vestibulocochlear nerve; acoustic nerve | U
 Ossicles | ossicle | R
 Oval window | R
 Round window | R
@@ -2149,7 +3952,7 @@ Hair cells | hair cell | R
 Tragus | R
 Helix | R
 Earwax | cerumen | R
-Organ of Corti | E
+Organ of Corti | spiral organ | E
 Utricle | E
 Saccule | E
 Basilar membrane | E
@@ -2176,11 +3979,47 @@ Helicotrema | E
 Modiolus | E
 Stapedius muscle | stapedius | E
 Ear hairs | E
-Tympanic cavity | L
+Tympanic cavity | tympanum | L
 Scala tympani | L
 Scala vestibuli | L
 Stria vascularis | M
 Tensor tympani | M
+Crus of helix | helical crus | E
+Cymba conchae | E
+Cavum conchae | E
+Darwin's tubercle | E
+Pars flaccida | E
+Pars tensa | E
+Umbo | E
+Epitympanum | attic | E
+Mastoid air cells | E
+Mastoid antrum | E
+Promontory | E
+Chorda tympani | E
+Internal auditory canal | internal acoustic meatus | E
+Endolymphatic sac | E
+Endolymphatic duct | E
+Cochlear aqueduct | E
+Vestibular aqueduct | E
+Crista ampullaris | E
+Osseous spiral lamina | spiral lamina | E
+Spiral ligament | E
+Inner hair cells | E
+Outer hair cells | E
+Stereocilia | E
+Kinocilium | E
+Bony labyrinth | osseous labyrinth | E
+Membranous labyrinth | E
+Auricular muscles | E
+Superior semicircular canal | E
+Posterior semicircular canal | E
+Lateral semicircular canal | horizontal semicircular canal | E
+Ear cartilage | auricular cartilage | E
+Incudostapedial joint | E
+Malleus handle | manubrium of malleus | E
+Antihelix crura | E
+Hypotympanum | E
+Vestibular system | E
 
 ## sci-0026 | medium | Name a famous mathematician
 Pythagoras | C
@@ -2297,13 +4136,268 @@ Brahmagupta | L
 Augustin-Louis Cauchy | Cauchy | L
 Alexander Grothendieck | Grothendieck | M
 Niels Henrik Abel | M
+Henri Lebesgue | Lebesgue | E
+Émile Borel | E
+Camille Jordan | E
+Charles Hermite | Hermite | E
+Joseph Liouville | Liouville | E
+Siméon Denis Poisson | Poisson | E
+Gaspard Monge | Monge | E
+Jean le Rond d'Alembert | d'Alembert | E
+Jean-Victor Poncelet | Poncelet | E
+Michel Chasles | E
+Henri Cartan | E
+Élie Cartan | E
+André Weil | E
+Jean Dieudonné | E
+Laurent Schwartz | E
+Alain Connes | E
+Pierre Deligne | Deligne | E
+Cédric Villani | Villani | E
+Hugo Duminil-Copin | E
+Laurent Lafforgue | E
+Ngô Bảo Châu | E
+Wendelin Werner | E
+Paul Lévy | E
+René Thom | E
+Jean-Christophe Yoccoz | E
+Girard Desargues | Desargues | E
+Gilles de Roberval | E
+Guillaume de l'Hôpital | l'Hôpital; L'Hospital | E
+Pierre Varignon | E
+Alexis Clairaut | E
+Gabriel Cramer | E
+Johann Heinrich Lambert | E
+Étienne Bézout | Bezout | E
+August Möbius | Möbius | E
+Julius Plücker | E
+Ernst Kummer | Kummer | E
+Gotthold Eisenstein | Eisenstein | E
+Georg Frobenius | Frobenius | E
+Hermann Grassmann | Grassmann | E
+Felix Hausdorff | Hausdorff | E
+Edmund Landau | E
+Carl Ludwig Siegel | E
+Helmut Hasse | E
+Richard Courant | Courant | E
+Max Dehn | E
+Wilhelm Ackermann | E
+Regiomontanus | E
+Gerhard Gentzen | E
+Peter Scholze | Scholze | E
+Gerd Faltings | Faltings | E
+Friedrich Hirzebruch | E
+Hermann Schwarz | E
+Ferdinand von Lindemann | E
+Michael Stifel | E
+Adam Ries | E
+Israel Gelfand | Gelfand | E
+Vladimir Arnold | E
+Sergei Novikov | E
+Lev Pontryagin | Pontryagin | E
+Nikolai Luzin | E
+Aleksandr Lyapunov | Lyapunov | E
+Pavel Alexandrov | E
+Andrey Tikhonov | Tychonoff | E
+Yakov Sinai | E
+Grigory Margulis | E
+Maxim Kontsevich | Kontsevich | E
+Vladimir Voevodsky | E
+Stanislav Smirnov | E
+Andrei Okounkov | E
+Maryna Viazovska | Viazovska | E
+Leonid Kantorovich | E
+Ivan Vinogradov | E
+Sergei Sobolev | E
+Mikhail Gromov | E
+Yuri Matiyasevich | E
+Vladimir Drinfeld | E
+Efim Zelmanov | E
+Thomas Harriot | E
+Henry Briggs | E
+William Oughtred | E
+Robert Recorde | E
+John Dee | E
+James Gregory | E
+Roger Cotes | E
+Thomas Simpson | E
+George Peacock | E
+George Green | E
+George Gabriel Stokes | George Stokes; Stokes | E
+William Kingdon Clifford | E
+Karl Pearson | E
+Ronald Fisher | R. A. Fisher | E
+Max Newman | E
+Mary Cartwright | E
+Alan Baker | E
+Simon Donaldson | E
+Richard Borcherds | E
+Timothy Gowers | Tim Gowers | E
+Christopher Zeeman | E
+Frank Ramsey | E
+Ian Stewart | E
+Marcus du Sautoy | E
+Hannah Fry | E
+Lewis Carroll | Charles Dodgson | E
+Martin Hairer | E
+Benjamin Banneker | E
+Josiah Willard Gibbs | Willard Gibbs | E
+John Milnor | Milnor | E
+Stephen Smale | Smale | E
+Shiing-Shen Chern | Chern | E
+Shing-Tung Yau | E
+George Dantzig | E
+John Tukey | E
+Stanislaw Ulam | Ulam | E
+Oswald Veblen | E
+George David Birkhoff | E
+Marston Morse | E
+Saunders Mac Lane | E
+Samuel Eilenberg | E
+Kenneth Appel | E
+Wolfgang Haken | E
+Donald Knuth | Knuth | E
+Julia Robinson | E
+Martin Gardner | E
+Manjul Bhargava | E
+Akshay Venkatesh | E
+June Huh | E
+Karen Uhlenbeck | E
+Ingrid Daubechies | E
+Cathleen Morawetz | E
+Olga Ladyzhenskaya | E
+Mary Somerville | E
+Grace Chisholm Young | E
+Maria Gaetana Agnesi | Maria Agnesi; Agnesi | E
+Émilie du Châtelet | E
+Luca Pacioli | Pacioli | E
+Scipione del Ferro | E
+Lodovico Ferrari | E
+Rafael Bombelli | Bombelli | E
+Evangelista Torricelli | Torricelli | E
+Paolo Ruffini | E
+Vito Volterra | E
+Tullio Levi-Civita | E
+Gregorio Ricci-Curbastro | E
+Eugenio Beltrami | E
+Ennio De Giorgi | E
+Enrico Bombieri | E
+Alessio Figalli | E
+L. E. J. Brouwer | Brouwer | E
+Christiaan Huygens | Huygens | E
+Ludolph van Ceulen | E
+Jakob Steiner | E
+Ludwig Schläfli | E
+Atle Selberg | E
+Thoralf Skolem | E
+Harald Bohr | E
+Gösta Mittag-Leffler | Mittag-Leffler | E
+Ivar Fredholm | E
+Helge von Koch | E
+Lars Ahlfors | E
+Caspar Wessel | E
+Frigyes Riesz | E
+Alfréd Rényi | E
+George Pólya | Pólya | E
+László Lovász | E
+Endre Szemerédi | E
+Farkas Bolyai | E
+Wacław Sierpiński | Sierpinski | E
+Alfred Tarski | Tarski | E
+Kazimierz Kuratowski | E
+Hugo Steinhaus | E
+Marian Rejewski | E
+Bernard Bolzano | Bolzano | E
+Archytas | E
+Hippocrates of Chios | E
+Menaechmus | E
+Pappus of Alexandria | Pappus | E
+Heron of Alexandria | Hero of Alexandria | E
+Nicomachus | E
+Proclus | E
+Theon of Alexandria | E
+Ptolemy | E
+Thābit ibn Qurra | E
+Abu Kamil | E
+Al-Karaji | E
+Ibn al-Haytham | Alhazen | E
+Al-Biruni | E
+Nasir al-Din al-Tusi | E
+Jamshid al-Kashi | al-Kashi | E
+Bhaskara I | E
+Madhava of Sangamagrama | E
+Mahavira | E
+Pingala | E
+Baudhayana | E
+Varahamihira | E
+Harish-Chandra | E
+P. C. Mahalanobis | Mahalanobis | E
+D. R. Kaprekar | Kaprekar | E
+Shakuntala Devi | E
+S. R. Srinivasa Varadhan | E
+C. R. Rao | E
+Qin Jiushao | E
+Yang Hui | E
+Zhu Shijie | E
+Chen Jingrun | E
+Hua Luogeng | E
+Yitang Zhang | E
+Kiyoshi Itô | E
+Kunihiko Kodaira | E
+Heisuke Hironaka | E
+Shigefumi Mori | E
+Goro Shimura | E
+Yutaka Taniyama | E
+Teiji Takagi | E
+Shinichi Mochizuki | E
+Nicole Oresme | Oresme | E
+Stephen Kleene | Kleene | E
+Emil Post | E
+David Mumford | E
+Isadore Singer | E
+Raoul Bott | E
+Hassler Whitney | E
+James Waddell Alexander | E
+Klaus Roth | E
+Gábor Szegő | E
+Caucher Birkar | E
+Elon Lindenstrauss | E
+Curtis McMullen | E
+Jean Bourgain | E
+Pierre-Louis Lions | E
+Vaughan Jones | E
+Michael Freedman | E
+Charles Fefferman | E
+Daniel Quillen | E
+John G. Thompson | E
+Lars Hörmander | E
+Jesse Douglas | E
+Robert Langlands | Langlands | E
+Yves Meyer | E
+Louis Nirenberg | E
+John Tate | E
+Lennart Carleson | E
+Peter Lax | E
+Avi Wigderson | E
+Hillel Furstenberg | E
+Dennis Sullivan | E
+Luis Caffarelli | E
+Michel Talagrand | E
+Masaki Kashiwara | E
+Hermann Hankel | E
+Rudolf Lipschitz | E
+Felix Bernstein | E
+Paul Halmos | E
+Richard Hamming | E
+Edsger Dijkstra | E
+Kurt Mahler | E
 
 ## sci-0027 | medium | Name a part of the human digestive system
 Stomach | C
 Mouth | C
 Esophagus | oesophagus; gullet; food pipe | C
-Small intestine | C
-Large intestine | bowel | C
+Small intestine | small bowel; gut | C
+Large intestine | bowel; large bowel | C
 Liver | C
 Rectum | U
 Anus | U
@@ -2317,7 +4411,7 @@ Duodenum | R
 Salivary glands | salivary gland | R
 Pharynx | throat | R
 Epiglottis | R
-Bile duct | R
+Bile duct | common bile duct; bile ducts | R
 Ileum | R
 Jejunum | E
 Cecum | caecum | E
@@ -2346,7 +4440,7 @@ Submandibular gland | E
 Sublingual gland | E
 Lacteals | E
 Mesentery | E
-Omentum | E
+Omentum | greater omentum; lesser omentum | E
 Peritoneum | E
 Hard palate | palate | E
 Soft palate | E
@@ -2354,10 +4448,39 @@ Lips | E
 Taste buds | E
 Gums | E
 Sphincter of Oddi | L
-Ampulla of Vater | L
+Ampulla of Vater | hepatopancreatic ampulla | L
 Peyer's patches | L
 Brunner's glands | M
 Crypts of Lieberkühn | M
+Pyloric antrum | antrum | E
+Islets of Langerhans | E
+Gastric pits | E
+Parietal cells | E
+Chief cells | E
+Goblet cells | E
+Enterocytes | E
+Plicae circulares | circular folds | E
+Taeniae coli | E
+Epiploic appendages | E
+Splenic flexure | E
+Hepatic flexure | E
+Mucosa | E
+Submucosa | E
+Muscularis externa | E
+Serosa | E
+Myenteric plexus | Auerbach's plexus | E
+Submucosal plexus | Meissner's plexus | E
+Upper esophageal sphincter | E
+Gastroesophageal junction | E
+Duodenal bulb | E
+Ligament of Treitz | suspensory muscle of duodenum | E
+Transverse rectal folds | valves of Houston | E
+Incisors | E
+Molars | E
+Canines | E
+Premolars | E
+Rectal ampulla | E
+Enteric nervous system | E
 
 ## sci-0028 | medium | Name a part of a living cell
 Nucleus | C
@@ -2367,7 +4490,7 @@ Cytoplasm | C
 Cell wall | C
 Ribosome | ribosomes | C
 Chloroplast | chloroplasts | U
-Vacuole | U
+Vacuole | central vacuole | U
 Golgi apparatus | Golgi body; Golgi; Golgi complex | U
 Endoplasmic reticulum | ER | U
 Lysosome | U
@@ -2407,7 +4530,7 @@ Phagosome | E
 Proteasome | E
 Kinetochore | E
 Centromere | E
-Spindle fibers | spindle | E
+Spindle fibers | spindle; mitotic spindle | E
 Intermediate filaments | E
 Pseudopod | pseudopodium | E
 Microvilli | E
@@ -2435,6 +4558,73 @@ Pilus | pili | L
 Microfilament | actin filament | L
 Glyoxysome | M
 Amyloplast | M
+Chromatid | sister chromatids | E
+Nucleosome | E
+Telomere | telomeres | E
+Spliceosome | E
+rRNA | ribosomal RNA | E
+tRNA | transfer RNA | E
+Membrane proteins | E
+Receptor | receptors | E
+Sodium-potassium pump | E
+Aquaporin | E
+Glycoproteins | E
+Glycolipids | E
+Cell cortex | E
+Lamellipodium | E
+Filopodia | E
+Primary cilium | E
+Axoneme | E
+Nuclear lamina | E
+Cajal body | E
+Heterochromatin | E
+Euchromatin | E
+Sarcoplasmic reticulum | E
+Sarcomere | E
+Myofibril | E
+Inner mitochondrial membrane | E
+Outer mitochondrial membrane | E
+Intermembrane space | E
+Starch granule | E
+Pyrenoid | E
+Carboxysome | E
+Magnetosome | E
+Gas vesicle | E
+Endospore | E
+S-layer | E
+Periplasm | periplasmic space | E
+Outer membrane | E
+Peptidoglycan | E
+Fimbriae | E
+Inclusion bodies | E
+Vault | E
+Stress granule | E
+P-body | E
+Cell plate | E
+Phragmoplast | E
+Primary cell wall | E
+Secondary cell wall | E
+Hydrogenosome | E
+Mitosome | E
+Apicoplast | E
+Kinetoplast | E
+Food vacuole | E
+Trichocyst | E
+Oral groove | E
+Macronucleus | E
+Micronucleus | E
+Cytostome | E
+Exosome | E
+Golgi cisternae | E
+Trans-Golgi network | E
+Clathrin-coated vesicle | E
+Caveolae | E
+Focal adhesion | E
+Hemidesmosome | E
+Adherens junction | E
+Lipid raft | E
+Polysome | polyribosome | E
+Chloroplast DNA | E
 
 ## sci-0029 | medium | Name a hormone in the human body
 Insulin | C
@@ -2501,6 +4691,34 @@ Gastrin | L
 Cholecystokinin | CCK | L
 Relaxin | M
 Inhibin | M
+Estriol | E
+Estrone | E
+Pregnenolone | E
+Androstenedione | E
+Cortisone | E
+Obestatin | E
+Vasoactive intestinal peptide | VIP | E
+Neuropeptide Y | E
+Oxyntomodulin | E
+Pancreatic polypeptide | E
+Guanylin | E
+FGF23 | fibroblast growth factor 23 | E
+FGF21 | E
+Osteocalcin | E
+Irisin | E
+Brain natriuretic peptide | BNP; B-type natriuretic peptide | E
+Endothelin | E
+Lipotropin | E
+Enkephalins | enkephalin | E
+Dynorphin | E
+Glucocorticoids | E
+Mineralocorticoids | E
+Androgens | E
+Activin | E
+Apelin | E
+GLP-2 | glucagon-like peptide-2 | E
+Thymopoietin | E
+Melanin-concentrating hormone | E
 
 ## sci-0030 | easy | Name a type of medical doctor or specialist
 Surgeon | C
@@ -2517,7 +4735,7 @@ Radiologist | U
 Anesthesiologist | anaesthetist; anesthetist | U
 Orthopedic surgeon | orthopedist; orthopaedic surgeon | U
 Obstetrician | OB-GYN; obstetrician-gynecologist | U
-General practitioner | GP; family doctor | U
+General practitioner | GP; family doctor; family physician | U
 Urologist | R
 Endocrinologist | R
 Gastroenterologist | R
@@ -2544,7 +4762,7 @@ Emergency physician | ER doctor; emergency doctor | E
 Infectious disease specialist | E
 Physiatrist | E
 Andrologist | E
-Forensic pathologist | E
+Forensic pathologist | medical examiner | E
 Venereologist | E
 Diabetologist | E
 Hospitalist | E
@@ -2569,6 +4787,53 @@ Proctologist | L
 Intensivist | L
 Otologist | M
 Hepatologist | M
+Medical geneticist | geneticist | E
+Nuclear medicine physician | E
+Occupational medicine physician | occupational physician | E
+Dermatopathologist | E
+Neuropathologist | E
+Gynecologic oncologist | E
+Surgical oncologist | E
+Pediatric surgeon | E
+Interventional radiologist | E
+Thoracic surgeon | E
+Transplant surgeon | E
+Spine surgeon | E
+Retina specialist | E
+Pediatric dentist | pedodontist | E
+Prosthodontist | E
+Child psychiatrist | E
+Neuropsychiatrist | E
+Addiction medicine specialist | addiction specialist | E
+Urogynecologist | E
+Phlebologist | E
+Angiologist | E
+Tropical medicine specialist | E
+Flight surgeon | aviation medicine specialist | E
+Rhinologist | E
+Laryngologist | E
+Neurotologist | E
+Clinical pharmacologist | E
+Medical microbiologist | E
+Nocturnist | E
+Osteopath | osteopathic physician | E
+Pediatric cardiologist | E
+Pediatric oncologist | E
+Geriatric psychiatrist | E
+Ophthalmic surgeon | E
+Head and neck surgeon | E
+Oculoplastic surgeon | E
+Pediatric neurologist | E
+Hepatobiliary surgeon | E
+Endocrine surgeon | E
+Breast surgeon | E
+General surgeon | E
+Cytopathologist | E
+Chemical pathologist | E
+Neurophysiologist | E
+Neurointensivist | E
+Critical care physician | E
+Pediatric endocrinologist | E
 
 ## sci-0031 | hard | Name a subatomic particle
 Proton | C
@@ -2628,6 +4893,15 @@ Omega baryon | omega minus | L
 Eta meson | L
 J/psi meson | J/psi | M
 Xi baryon | cascade particle | M
+Eta prime meson | E
+Hyperon | E
+Gauge boson | E
+Charmonium | E
+Bottomonium | E
+Quarkonium | E
+Parton | E
+Antideuteron | E
+Exotic hadron | E
 
 ## sci-0032 | medium | Name a star other than the Sun
 Polaris | North Star; Pole Star | C
@@ -2730,7 +5004,7 @@ Stephenson 2-18 | E
 R136a1 | E
 Pistol Star | E
 Luyten's Star | E
-Alpha Centauri B | E
+Alpha Centauri B | Toliman | E
 Alpha Centauri A | Rigil Kentaurus | E
 Gamma Cassiopeiae | E
 Zeta Ophiuchi | E
@@ -2746,6 +5020,154 @@ UY Scuti | L
 Tau Ceti | L
 Wolf 359 | M
 Kapteyn's Star | M
+Algenib | E
+Sadalmelik | E
+Sadalsuud | E
+Skat | E
+Rasalgethi | E
+Kornephoros | E
+Sabik | E
+Cebalrai | E
+Unukalhai | E
+Dschubba | E
+Acrab | Graffias | E
+Sargas | E
+Lesath | E
+Kaus Media | E
+Kaus Borealis | E
+Ascella | E
+Rukbat | E
+Alnasl | E
+Dabih | E
+Algedi | E
+Deneb Algedi | E
+Nashira | E
+Acamar | E
+Zaurak | E
+Cursa | E
+Menkalinan | E
+Hassaleh | E
+Almaaz | Epsilon Aurigae | E
+Tejat | E
+Mebsuta | E
+Wasat | E
+Propus | E
+Gomeisa | E
+Asellus Australis | E
+Asellus Borealis | E
+Acubens | E
+Adhafera | E
+Chertan | E
+Zosma | E
+Porrima | E
+Zavijava | E
+Heze | E
+Izar | E
+Muphrid | E
+Seginus | E
+Nekkar | E
+Sheliak | E
+Sulafat | E
+Gienah | E
+Tarazed | E
+Alshain | E
+Sualocin | E
+Rotanev | E
+Rastaban | E
+Edasich | E
+Altais | E
+Talitha | E
+Tania Borealis | E
+Muscida | E
+Pherkad | E
+Alderamin | E
+Alfirk | E
+Errai | E
+Garnet Star | Mu Cephei | E
+Ruchbah | E
+Segin | E
+Achird | E
+Menkib | E
+Sheratan | E
+Mesarthim | E
+Alrescha | E
+Meissa | E
+Arneb | E
+Nihal | E
+Phact | E
+Mirzam | E
+Aludra | E
+Furud | E
+Menkent | E
+Algorab | E
+Kraz | E
+Alchiba | E
+Alkes | E
+Baten Kaitos | E
+Atlas | E
+Regor | Gamma Velorum | E
+Ross 154 | E
+Gliese 1214 | E
+Gliese 436 | E
+Gliese 876 | E
+Kepler-186 | E
+Kepler-22 | E
+Kepler-16 | E
+Kepler-10 | E
+Kepler-90 | E
+Kepler-11 | E
+HD 189733 | E
+WASP-12 | E
+Rho Cassiopeiae | E
+WOH G64 | E
+KY Cygni | E
+VV Cephei | E
+P Cygni | E
+WR 104 | E
+Methuselah star | HD 140283 | E
+S2 | E
+Groombridge 1618 | E
+Teegarden's Star | E
+Lacaille 9352 | E
+Lacaille 8760 | E
+Gliese 1061 | E
+YZ Ceti | E
+UV Ceti | Luyten 726-8 | E
+BY Draconis | E
+RR Lyrae | E
+T Tauri | E
+FU Orionis | E
+Delta Scuti | E
+W Virginis | E
+Chi Cygni | E
+R Leonis | E
+R Coronae Borealis | E
+T Coronae Borealis | Blaze Star | E
+RS Ophiuchi | E
+U Scorpii | E
+Cygnus X-1 | E
+Scorpius X-1 | E
+Vela Pulsar | E
+Crab Pulsar | E
+PSR B1919+21 | E
+Geminga | E
+SGR 1806-20 | E
+Przybylski's Star | E
+Cor Caroli | E
+Sigma Octantis | Polaris Australis | E
+HR 8799 | E
+Beta Pictoris | E
+AU Microscopii | E
+Epsilon Indi | E
+40 Eridani | E
+Van Maanen's Star | E
+Procyon B | E
+55 Cancri | E
+Upsilon Andromedae | E
+47 Ursae Majoris | E
+70 Virginis | E
+Tau Boötis | E
+18 Scorpii | E
 
 ## sci-0033 | hard | Name a famous comet or asteroid
 Halley's Comet | Halley; Comet Halley; 1P/Halley | C
@@ -2827,6 +5249,78 @@ Gaspra | L
 Toutatis | L
 Biela's Comet | Biela; Comet Biela | M
 Mathilde | M
+Comet Bennett | E
+Comet PanSTARRS | E
+Comet Lulin | E
+Comet Leonard | E
+Comet ZTF | green comet | E
+Comet Elenin | E
+Comet Siding Spring | E
+Comet Catalina | E
+Comet Crommelin | E
+Great January Comet of 1910 | Daylight Comet | E
+Great Comet of 1680 | Kirch's Comet; Newton's Comet | E
+Great Comet of 1577 | E
+Great Comet of 1744 | Comet de Chéseaux | E
+Great Comet of 1843 | E
+Comet Tebbutt | Great Comet of 1861 | E
+Comet Coggia | E
+Comet Morehouse | E
+Comet Mrkos | E
+Comet IRAS-Araki-Alcock | E
+Comet Ikeya-Zhang | E
+Comet Garradd | E
+Comet Nishimura | E
+Comet Pons-Winnecke | E
+Comet Grigg-Skjellerup | E
+Comet Faye | E
+Comet d'Arrest | E
+Comet Kopff | E
+Comet Tuttle | E
+Comet Honda-Mrkos-Pajdušáková | E
+Comet Schwassmann-Wachmann 3 | E
+Flora | E
+Metis | E
+Parthenope | E
+Victoria | E
+Egeria | E
+Irene | E
+Eunomia | E
+Thetis | E
+Melpomene | E
+Fortuna | E
+Massalia | E
+Kalliope | E
+Thalia | E
+Themis | E
+Phocaea | E
+Bellona | E
+Amphitrite | E
+Euphrosyne | E
+Daphne | E
+Eugenia | E
+Europa | E
+Antiope | E
+Camilla | E
+Hermione | E
+Elektra | E
+Ganymed | E
+Apollo | E
+Aten | E
+Amor | E
+Annefrank | E
+Nereus | E
+2008 TC3 | E
+Sedna | E
+Quaoar | E
+Orcus | E
+Varuna | E
+Ixion | E
+Gonggong | E
+Salacia | E
+Varda | E
+Echeclus | E
+Pholus | E
 
 ## sci-0034 | easy | Name a part of the human face
 Eyes | eye | C
@@ -2834,7 +5328,7 @@ Nose | C
 Mouth | C
 Lips | lip | C
 Ears | ear | C
-Chin | C
+Chin | mentum | C
 Cheeks | cheek | C
 Forehead | C
 Eyebrows | eyebrow; brows | U
@@ -2845,9 +5339,9 @@ Eyelids | eyelid | U
 Nostrils | nostril | U
 Tongue | U
 Temples | temple | R
-Cheekbones | cheekbone | R
+Cheekbones | cheekbone; zygomatic arch; zygomatic bones | R
 Gums | gum | R
-Bridge of the nose | nose bridge | R
+Bridge of the nose | nose bridge; nasal bridge | R
 Iris | R
 Pupil | R
 Philtrum | E
@@ -2857,8 +5351,8 @@ Earlobe | earlobes | E
 Jowls | jowl | E
 Dimples | dimple | E
 Eye sockets | eye socket | E
-Brow ridge | E
-Sclera | whites of the eyes | E
+Brow ridge | supraorbital ridge | E
+Sclera | whites of the eyes; eye whites | E
 Jawline | E
 Vermilion border | E
 Ala of the nose | nasal ala | E
@@ -2878,6 +5372,17 @@ Columella | L
 Tragus | L
 Nasolabial folds | smile lines; laugh lines | M
 Mentolabial sulcus | M
+Tip of the nose | nasal tip; nose tip | E
+Corners of the mouth | lip commissure; oral commissure | E
+Uvula | E
+Frenulum | E
+Tear trough | E
+Maxilla | upper jaw | E
+Eyelid crease | E
+Epicanthic fold | epicanthal fold | E
+Conjunctiva | E
+Cornea | E
+Lacrimal punctum | E
 
 ## sci-0035 | easy | Name a body part that humans have two of
 Eyes | eye; eyeballs | C
@@ -2911,7 +5416,7 @@ Calves | calf | R
 Shins | shin | R
 Forearms | forearm | R
 Buttocks | butt cheeks; glutes | R
-Breasts | breast | R
+Breasts | breast; mammary glands | R
 Nipples | nipple | R
 Palms | palm | R
 Soles | sole | R
@@ -2958,6 +5463,38 @@ Temples | temple | L
 Parotid glands | parotid gland | L
 Eustachian tubes | eustachian tube | M
 Seminal vesicles | M
+Little toes | pinky toes | E
+Temporal bones | E
+Parietal bones | E
+Nasal bones | E
+Lacrimal bones | E
+Palatine bones | E
+Sublingual glands | E
+Lacrimal glands | E
+Bulbourethral glands | E
+Bartholin's glands | E
+Epididymides | E
+Thalami | E
+Temporal lobes | E
+Frontal lobes | E
+Parietal lobes | E
+Occipital lobes | E
+Lateral ventricles | E
+Cerebellar hemispheres | E
+Olfactory bulbs | E
+Pleurae | E
+Lenses | E
+Pectorals | pecs | E
+Deltoids | E
+Lats | E
+Temporomandibular joints | jaw joints | E
+Upper arms | E
+Femoral arteries | E
+Subclavian arteries | E
+Renal arteries | E
+Brachial arteries | E
+Pulmonary arteries | E
+Maxillae | E
 
 ## sci-0036 | easy | Name a unit of time
 Second | sec; s | C
@@ -2967,7 +5504,7 @@ Day | C
 Week | C
 Month | C
 Year | annum; yr | C
-Decade | U
+Decade | decennium | U
 Century | centuries | U
 Millennium | millennia | U
 Millisecond | U
@@ -3027,6 +5564,36 @@ Shake | L
 Zeptosecond | L
 Yoctosecond | M
 Quinquennium | M
+Nychthemeron | E
+Dog watch | E
+Anomalistic month | E
+Draconic month | E
+Anomalistic year | E
+Julian year | E
+Gregorian year | E
+Lunar year | E
+Calendar year | E
+Leap day | E
+Score | E
+Generation | E
+Jubilee | E
+Baktun | E
+Katun | E
+Tun | E
+Winal | E
+Calendar Round | E
+Sothic cycle | E
+Callippic cycle | E
+Exeligmos | E
+Great Year | Platonic year | E
+Ghatika | E
+Muhurta | E
+Ke | E
+Shichen | E
+Helek | E
+Decan | E
+Gigasecond | E
+Sennight | E
 
 ## sci-0037 | medium | Name an acid (chemistry or biology)
 Hydrochloric acid | hydrochloric; HCl; muriatic acid | C
@@ -3138,11 +5705,149 @@ Picric acid | L
 Oleic acid | L
 Caproic acid | hexanoic acid | M
 Valeric acid | pentanoic acid | M
+Methanesulfonic acid | E
+p-Toluenesulfonic acid | tosic acid | E
+Sulfamic acid | E
+Hypophosphorous acid | E
+Phosphorous acid | phosphonic acid | E
+Periodic acid | E
+Iodic acid | E
+Bromic acid | E
+Chlorous acid | E
+Hypobromous acid | E
+Permanganic acid | E
+Dichromic acid | E
+Thiocyanic acid | E
+Cyanic acid | E
+Hydrazoic acid | E
+Selenous acid | E
+Telluric acid | E
+Hexafluorophosphoric acid | E
+Fluoroboric acid | tetrafluoroboric acid | E
+Chloroplatinic acid | hexachloroplatinic acid | E
+Chloroauric acid | E
+Molybdic acid | E
+Tungstic acid | E
+Perrhenic acid | E
+Pyrophosphoric acid | E
+Polyphosphoric acid | E
+Metaphosphoric acid | E
+Oleum | fuming sulfuric acid; disulfuric acid | E
+Peroxymonosulfuric acid | Caro's acid | E
+Thiosulfuric acid | E
+Chlorosulfonic acid | E
+Isocitric acid | E
+Alpha-ketoglutaric acid | E
+Malonic acid | E
+Glutaric acid | E
+Pimelic acid | E
+Suberic acid | E
+Sebacic acid | E
+Maleic acid | E
+Itaconic acid | E
+Aconitic acid | E
+Mevalonic acid | E
+Phenylacetic acid | E
+Phthalic acid | E
+Isophthalic acid | E
+Anthranilic acid | E
+Para-aminobenzoic acid | PABA | E
+Lipoic acid | alpha-lipoic acid | E
+Orotic acid | E
+Chlorogenic acid | E
+Caffeic acid | E
+Coumaric acid | E
+Rosmarinic acid | E
+Vanillic acid | E
+Quinic acid | E
+Jasmonic acid | E
+Glycyrrhizic acid | E
+Beta-hydroxybutyric acid | E
+Gamma-hydroxybutyric acid | GHB | E
+Acetoacetic acid | E
+Levulinic acid | E
+Glyceric acid | E
+Ricinoleic acid | E
+Elaidic acid | E
+Nervonic acid | E
+Docosahexaenoic acid | DHA | E
+Eicosapentaenoic acid | EPA | E
+Gamma-linolenic acid | E
+Behenic acid | E
+Arachidic acid | E
+Lignoceric acid | E
+Cerotic acid | E
+Margaric acid | E
+Enanthic acid | heptanoic acid | E
+Pelargonic acid | nonanoic acid | E
+Isovaleric acid | E
+Isobutyric acid | E
+Pivalic acid | E
+Crotonic acid | E
+Angelic acid | E
+Tiglic acid | E
+Cyanuric acid | E
+Hippuric acid | E
+Deoxycholic acid | E
+Chenodeoxycholic acid | E
+Ursodeoxycholic acid | ursodiol | E
+Lithocholic acid | E
+Taurocholic acid | E
+Glycocholic acid | E
+Folinic acid | E
+Dehydroascorbic acid | E
+Erythorbic acid | E
+Aminocaproic acid | E
+Mycophenolic acid | E
+Fusidic acid | E
+Clavulanic acid | E
+Nalidixic acid | E
+Ethacrynic acid | E
+Zoledronic acid | E
+Alendronic acid | E
+Etidronic acid | E
+Flufenamic acid | E
+Aristolochic acid | E
+Kainic acid | E
+Okadaic acid | E
+Usnic acid | E
+Methacrylic acid | E
+Alginic acid | E
+Teichoic acid | E
+Muramic acid | E
+Neuraminic acid | E
+Iduronic acid | E
+Galacturonic acid | E
+Glucaric acid | E
+Mucic acid | E
+Squaric acid | E
+Meldrum's acid | E
+Dipicolinic acid | E
+Picolinic acid | E
+Isonicotinic acid | E
+Quinolinic acid | E
+Kynurenic acid | E
+Homovanillic acid | E
+Vanillylmandelic acid | E
+Nitrilotriacetic acid | E
+Aminolevulinic acid | E
+Carbamic acid | E
+Thioglycolic acid | E
+Dichloroacetic acid | E
+Chloroacetic acid | E
+Perfluorooctanoic acid | PFOA | E
+Perfluorooctanesulfonic acid | PFOS | E
+Boronic acid | E
+Carboxylic acid | E
+Sulfonic acid | E
+Abietic acid | E
+Hydroxycitric acid | E
+Bromoacetic acid | E
 
 ## sci-0038 | easy | Name a famous female scientist
 Marie Curie | Curie; Maria Skłodowska-Curie | C
 Rosalind Franklin | Franklin | C
-Ada Lovelace | Lovelace | C
+Ada Lovelace | Lovelace; Ada Byron | C
 Jane Goodall | Goodall | C
 Katherine Johnson | C
 Rachel Carson | Carson | C
@@ -3234,6 +5939,97 @@ Maria Goeppert Mayer | L
 Annie Jump Cannon | L
 Inge Lehmann | Lehmann | M
 Mary Somerville | M
+Agnes Pockels | Pockels | E
+Harriet Brooks | E
+Marguerite Perey | Perey | E
+Ida Noddack | Noddack | E
+Margaret Mead | Mead | E
+Ruth Benedict | E
+Mary Whiton Calkins | E
+Mamie Phipps Clark | Mamie Clark | E
+Mary Ainsworth | Ainsworth | E
+Ellen Swallow Richards | E
+Florence Bascom | E
+Eunice Newton Foote | Eunice Foote | E
+Dorothea Bate | E
+Marie Stopes | E
+Ellen Ochoa | Ochoa | E
+Barbara Liskov | Liskov | E
+Radia Perlman | Perlman | E
+Frances Allen | Fran Allen | E
+Jean Bartik | E
+Kathleen Booth | E
+Karen Spärck Jones | E
+Shafi Goldwasser | Goldwasser | E
+Daphne Koller | E
+Lynn Conway | E
+Sophie Wilson | E
+Marietta Blau | E
+Lene Hau | E
+Deborah Jin | E
+Lisa Randall | Randall | E
+Fabiola Gianotti | Gianotti | E
+Helen Quinn | E
+Sau Lan Wu | E
+Mary K. Gaillard | Mary Gaillard | E
+Nergis Mavalvala | Mavalvala | E
+Katharine Burr Blodgett | Katharine Blodgett; Blodgett | E
+Carolyn Bertozzi | Bertozzi | E
+Edith Flanigen | E
+Mary Engle Pennington | E
+Clara Immerwahr | Immerwahr | E
+Darleane Hoffman | E
+Martha Chase | E
+Ruth Sager | E
+Janaki Ammal | E. K. Janaki Ammal | E
+Libbie Hyman | E
+Anna Atkins | E
+Jane Colden | E
+Ynes Mexia | E
+Joanne Chory | E
+Bonnie Bassler | Bassler | E
+Mary-Claire King | E
+Nancy Hopkins | E
+Joan Steitz | E
+Shirley Tilghman | E
+Susan Lindquist | E
+Elaine Fuchs | E
+Frances Kelsey | Frances Oldham Kelsey | E
+Helen Taussig | Taussig | E
+Florence Sabin | E
+Dorothy Hansine Andersen | E
+Kizzmekia Corbett | E
+Özlem Türeci | E
+Antonia Maury | E
+Wendy Freedman | E
+Sandra Faber | E
+Heidi Hammel | E
+Carolyn Shoemaker | E
+Margaret Geller | E
+Priyamvada Natarajan | E
+Meg Urry | E
+Jo Dunkley | E
+Maggie Aderin-Pocock | Aderin-Pocock | E
+Maria Cunitz | E
+Elisabeth Hevelius | E
+Maria Winkelmann | Maria Margarethe Kirch | E
+Etheldred Benett | E
+Sofia Kovalevskaya | Kovalevskaya; Sofya Kovalevskaya | E
+Julia Robinson | E
+Karen Uhlenbeck | Uhlenbeck | E
+Maryna Viazovska | Viazovska | E
+Ingrid Daubechies | Daubechies | E
+Mary Cartwright | E
+Maria Gaetana Agnesi | Maria Agnesi; Agnesi | E
+Katharine Hayhoe | Hayhoe | E
+Susan Solomon | E
+Edith Clarke | E
+Lillian Gilbreth | Gilbreth | E
+Yvonne Brill | E
+Elizabeth Fulhame | E
+Agnes Arber | E
+Hope Jahren | E
+Peggy Whitson | E
 
 ## sci-0039 | medium | Name a famous astronomer or astrophysicist
 Galileo Galilei | Galileo | C
@@ -3330,6 +6126,111 @@ Percival Lowell | Lowell | L
 Harlow Shapley | Shapley | L
 Annie Jump Cannon | M
 Johann Galle | Galle | M
+Brahmagupta | E
+Bhaskara II | E
+Varahamihira | E
+Al-Biruni | E
+Nasir al-Din al-Tusi | al-Tusi | E
+Ibn al-Shatir | E
+Al-Zarqali | Arzachel | E
+Thabit ibn Qurra | E
+Omar Khayyam | E
+Ibn Yunus | E
+Zhang Heng | E
+Shen Kuo | E
+Guo Shoujing | E
+Gan De | E
+Shi Shen | E
+Meton of Athens | Meton | E
+Callippus | E
+Heraclides Ponticus | E
+Seleucus of Seleucia | E
+Sosigenes of Alexandria | Sosigenes | E
+Thales of Miletus | Thales | E
+Anaximander | E
+Philolaus | E
+Regiomontanus | E
+Georg von Peuerbach | Peuerbach | E
+Rheticus | E
+David Fabricius | E
+Johannes Fabricius | E
+Christoph Scheiner | Scheiner | E
+Thomas Harriot | E
+Jeremiah Horrocks | Horrocks | E
+William Gascoigne | E
+Pierre Gassendi | E
+Giovanni Riccioli | Riccioli | E
+Francesco Maria Grimaldi | Grimaldi | E
+James Bradley | E
+Nicolas-Louis de Lacaille | Lacaille | E
+Jérôme Lalande | Lalande | E
+Pierre Méchain | Méchain | E
+Johann Tobias Mayer | Tobias Mayer | E
+Benjamin Banneker | E
+John Herschel | E
+Friedrich Georg Wilhelm von Struve | Wilhelm Struve | E
+Otto Struve | E
+William Parsons | Lord Rosse | E
+William Lassell | E
+Angelo Secchi | Secchi | E
+Giovanni Schiaparelli | Schiaparelli | E
+Asaph Hall | E
+Simon Newcomb | E
+Edward Emerson Barnard | E. E. Barnard | E
+Henry Draper | E
+Antonia Maury | E
+Rudolph Minkowski | E
+Bart Bok | E
+Lyman Spitzer | Spitzer | E
+Grote Reber | E
+Karl Jansky | Jansky | E
+Martin Schwarzschild | E
+Fred Whipple | E
+Allan Sandage | Sandage | E
+Maarten Schmidt | E
+Gérard de Vaucouleurs | de Vaucouleurs | E
+Kent Ford | E
+William Alfred Fowler | William Fowler | E
+James Jeans | Jeans | E
+Hans Bethe | E
+George Gamow | Gamow | E
+Ralph Alpher | E
+Robert Dicke | E
+Jim Peebles | James Peebles; Peebles | E
+Joseph Hooton Taylor | Joseph Taylor | E
+Russell Hulse | E
+Riccardo Giacconi | E
+Rashid Sunyaev | E
+Yakov Zeldovich | E
+Iosif Shklovsky | E
+Nikolai Kardashev | Kardashev | E
+Viktor Ambartsumian | E
+David Jewitt | E
+Jane Luu | E
+Alan Stern | E
+Heidi Hammel | E
+Carolyn Porco | E
+Geoffrey Marcy | Geoff Marcy | E
+Natalie Batalha | E
+William Borucki | E
+Sara Seager | E
+Wendy Freedman | E
+Sandra Faber | E
+John C. Mather | John Mather | E
+George Smoot | E
+Sheperd Doeleman | E
+Katie Bouman | E
+Avi Loeb | E
+Heather Couper | E
+Phil Plait | E
+Seth Shostak | E
+Robert McNaught | E
+Terry Lovejoy | E
+Thomas Bopp | E
+Alan Hale | E
+Hypatia | E
+Maria Mitchell | E
+Christopher Clavius | E
 
 ## sci-0040 | hard | Name a type or feature of cloud in the sky
 Cumulus | C
@@ -3343,11 +6244,11 @@ Altocumulus | U
 Altostratus | U
 Cirrostratus | U
 Cirrocumulus | mackerel sky | U
-Mammatus | R
-Lenticular cloud | lenticular; lenticularis | R
+Mammatus | mamma | R
+Lenticular cloud | lenticular; lenticularis; UFO cloud | R
 Contrail | vapour trail; vapor trail; homogenitus | R
 Fog | R
-Noctilucent cloud | noctilucent | R
+Noctilucent cloud | noctilucent; night-shining cloud; polar mesospheric cloud | R
 Shelf cloud | R
 Funnel cloud | tuba | R
 Anvil cloud | incus | R
@@ -3356,7 +6257,7 @@ Mist | R
 Nacreous cloud | polar stratospheric cloud; mother of pearl cloud | E
 Pileus | cap cloud | E
 Wall cloud | murus | E
-Kelvin-Helmholtz cloud | fluctus; Kelvin-Helmholtz | E
+Kelvin-Helmholtz cloud | fluctus; Kelvin-Helmholtz; Kelvin-Helmholtz billows | E
 Castellanus | E
 Roll cloud | volutus | E
 Cirrus uncinus | mares' tails | E
@@ -3397,6 +6298,22 @@ Pyrocumulus | flammagenitus | L
 Morning Glory cloud | Morning Glory | L
 Cavum | hole punch cloud; fallstreak hole | M
 Velum | M
+Perlucidus | E
+Homomutatus | E
+Iridescent cloud | E
+Inflow band | E
+Flanking line | E
+Hot tower | E
+Distrail | dissipation trail | E
+Horseshoe cloud | horseshoe vortex | E
+Rotor cloud | E
+Foehn wall | E
+Stratus nebulosus | E
+Stratus fractus | E
+Altocumulus castellanus | E
+Altocumulus lenticularis | E
+Cirrocumulus lacunosus | E
+Stratocumulus lenticularis | E
 
 ## sci-0041 | hard | Name a chemical element named after a place or a person
 notes: Elements whose names honour a real place (country, city, region, village, river) or a real person; not mythological figures or planets
@@ -3493,7 +6410,7 @@ Ton | short ton; long ton | C
 Tonne | metric ton | C
 Stone | U
 Milligram | mg | U
-Microgram | mcg | U
+Microgram | mcg; gamma | U
 Carat | U
 Grain | U
 Hundredweight | cwt | U
@@ -3503,16 +6420,16 @@ Pennyweight | R
 Slug | R
 Quintal | R
 Nanogram | R
-Atomic mass unit | dalton; amu | R
+Atomic mass unit | dalton; amu; Da | R
 Megagram | R
 Decagram | dekagram | R
 Hectogram | R
 Picogram | R
 Scruple | E
 Tola | E
-Tael | E
-Catty | jin | E
-Picul | E
+Tael | liang | E
+Catty | jin; kati | E
+Picul | dan | E
 Pood | E
 Arroba | E
 Kip | kilopound | E
@@ -3526,12 +6443,36 @@ Zentner | E
 Maund | L
 Seer | L
 Momme | M
+Kilotonne | kiloton | E
+Megatonne | megaton | E
+Gigatonne | gigaton | E
+Troy pound | E
+Femtogram | E
+Attogram | E
+Gigagram | E
+Teragram | E
+Petagram | E
+Decigram | E
+Centigram | E
+Livre | E
+Obol | E
+Drachma | E
+Kan | E
+Rati | E
+Funt | E
+Zolotnik | E
+Berkovets | E
+Oka | E
+Centner | E
+Jupiter mass | E
+Lunar mass | E
+Apothecaries' ounce | E
 
 ## sci-0044 | medium | Name a unit used to measure volume or capacity
 Liter | litre; L | C
 Milliliter | millilitre; ml | C
-Gallon | C
-Pint | C
+Gallon | imperial gallon; US gallon | C
+Pint | imperial pint; US pint | C
 Quart | C
 Cup | C
 Fluid ounce | fl oz | C
@@ -3539,7 +6480,7 @@ Teaspoon | tsp | C
 Tablespoon | tbsp | C
 Cubic meter | cubic metre; m3 | U
 Cubic centimeter | cubic centimetre; cc; cm3 | U
-Barrel | U
+Barrel | oil barrel; barrel of oil | U
 Centiliter | centilitre; cl | U
 Cubic foot | cubic feet | U
 Shot | U
@@ -3555,7 +6496,7 @@ Cord | R
 Drop | R
 Jigger | R
 Fluid dram | R
-Microliter | microlitre | R
+Microliter | microlitre; lambda | R
 Cubic kilometer | cubic kilometre | R
 Cubic millimeter | cubic millimetre | R
 Minim | E
@@ -3571,6 +6512,39 @@ Koku | E
 Firkin | L
 Kilderkin | L
 Rundlet | M
+Kiloliter | kilolitre | E
+Megaliter | megalitre | E
+Gigaliter | gigalitre | E
+Nanoliter | nanolitre | E
+Picoliter | picolitre | E
+Femtoliter | femtolitre | E
+Decaliter | decalitre | E
+Pottle | E
+Noggin | E
+Pony | E
+Dash | E
+Pinch | E
+Smidgen | E
+Dessertspoon | E
+Wineglass | E
+Magnum | E
+Jeroboam | E
+Rehoboam | E
+Methuselah | E
+Salmanazar | E
+Balthazar | E
+Nebuchadnezzar | E
+Fifth | E
+Pipe | E
+Tierce | E
+Register ton | E
+Shō | E
+Chaldron | E
+Coomb | E
+Pin | E
+Nip | E
+Split | E
+Acre-inch | E
 
 ## sci-0045 | hard | Name a geologic eon, era, period or epoch
 notes: Formal units of the geologic time scale, plus the traditional Tertiary
@@ -3621,11 +6595,41 @@ Neoproterozoic | E
 Statherian | L
 Orosirian | L
 Rhyacian | M
+Terreneuvian | E
+Miaolingian | E
+Furongian | E
+Llandovery | E
+Wenlock | E
+Ludlow | E
+Pridoli | E
+Cisuralian | E
+Guadalupian | E
+Lopingian | E
+Early Ordovician | Lower Ordovician | E
+Middle Ordovician | E
+Late Ordovician | Upper Ordovician | E
+Early Devonian | Lower Devonian | E
+Middle Devonian | E
+Late Devonian | Upper Devonian | E
+Early Triassic | Lower Triassic | E
+Middle Triassic | E
+Late Triassic | Upper Triassic | E
+Early Jurassic | Lower Jurassic | E
+Middle Jurassic | E
+Late Jurassic | Upper Jurassic | E
+Early Cretaceous | Lower Cretaceous | E
+Late Cretaceous | Upper Cretaceous | E
+Early Mississippian | Lower Mississippian | E
+Middle Mississippian | E
+Late Mississippian | Upper Mississippian | E
+Early Pennsylvanian | Lower Pennsylvanian | E
+Middle Pennsylvanian | E
+Late Pennsylvanian | Upper Pennsylvanian | E
 
 ## sci-0046 | medium | Name a disease caused by bacteria
 notes: Diseases caused mainly by bacteria (pneumonia and meningitis count in their bacterial forms)
 Tuberculosis | TB; consumption | C
-Plague | bubonic plague; Black Death | C
+Plague | bubonic plague; Black Death; pneumonic plague | C
 Cholera | C
 Strep throat | streptococcal pharyngitis | C
 Tetanus | lockjaw | C
@@ -3635,7 +6639,7 @@ Lyme disease | Lyme | C
 Syphilis | U
 Gonorrhea | gonorrhoea; the clap | U
 Chlamydia | U
-Typhoid fever | typhoid | U
+Typhoid fever | typhoid; enteric fever | U
 Whooping cough | pertussis | U
 Diphtheria | U
 Anthrax | U
@@ -3658,7 +6662,7 @@ Campylobacteriosis | campylobacter | R
 Trachoma | R
 Peptic ulcer | stomach ulcer; H. pylori | R
 Toxic shock syndrome | TSS | R
-Brucellosis | E
+Brucellosis | Malta fever; undulant fever | E
 Tularemia | rabbit fever | E
 Leptospirosis | Weil's disease | E
 Cat-scratch disease | cat scratch fever | E
@@ -3675,3 +6679,36 @@ Trench fever | E
 Glanders | L
 Melioidosis | L
 Whipple's disease | M
+Bacterial conjunctivitis | pink eye | E
+Bacterial endocarditis | infective endocarditis | E
+Osteomyelitis | E
+Septic arthritis | E
+Necrotizing fasciitis | flesh-eating disease | E
+Erysipelas | E
+Dental caries | tooth decay; cavities | E
+Periodontitis | gum disease | E
+Gingivitis | E
+Yersiniosis | E
+Carrion's disease | bartonellosis | E
+Rheumatic fever | E
+Ehrlichiosis | E
+Anaplasmosis | E
+Rickettsialpox | E
+Murine typhus | E
+Relapsing fever | E
+Pinta | E
+Bejel | E
+Nocardiosis | E
+Actinomycosis | E
+Mycoplasma pneumonia | walking pneumonia | E
+Lymphogranuloma venereum | E
+Granuloma inguinale | donovanosis | E
+Paratyphoid fever | E
+Staphylococcal infection | E
+Haemophilus influenzae infection | Hib disease | E
+Meningococcal disease | E
+Pontiac fever | E
+Scrofula | E
+Fire blight | E
+Citrus greening | E
+Crown gall | E
