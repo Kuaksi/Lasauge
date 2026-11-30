@@ -49,10 +49,13 @@ function silhouetteRings(sheet: HTMLCanvasElement): Uint8Array[] {
   return out;
 }
 
-/** Aura strength from equipped gear: Legendary = gold glow, Mythic = rainbow flame aura. */
+/**
+ * Aura from equipped gear: Legendary = gold glow, Mythic = rainbow flame aura. LASAUGE! cosmetics give no aura,
+ * except the Wife Aggro ring: the full rainbow aura.
+ */
 export function auraFor(gear: EquippedTiers) {
   const tiers = Object.values(gear).map((k) => gearTier(k!));
-  if (tiers.includes("lasauge")) return { kind: "mythic" as const, radius: 3, runes: true, sparks: 0.8 };
+  if (String(gear.ring ?? "").endsWith("@wife-aggro")) return { kind: "mythic" as const, radius: 3, runes: true, sparks: 0.8, wife: true };
   const mythic = tiers.filter((t) => t === "mythic").length;
   const legendary = tiers.filter((t) => t === "legendary").length;
   if (mythic > 0) return { kind: "mythic" as const, radius: Math.min(3, 1 + Math.floor(mythic / 2)), runes: mythic >= 3, sparks: 0.35 + mythic * 0.08 };

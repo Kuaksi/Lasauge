@@ -118,7 +118,7 @@ export function HeroClient() {
           </div>
           {aura && (
             <span className={cn("border-2 border-[#1d2224] px-2 py-0.5 font-pixel text-[11px] text-white", aura.kind === "mythic" ? "glow-mythic bg-[#b81f3a]" : "glow-legendary bg-[#d9731f]")}>
-              {aura.kind === "mythic" ? "✦ Mythic Aura" : "★ Legendary Aura"}
+              {"wife" in aura && aura.wife ? "💖 Rainbow Aura" : aura.kind === "mythic" ? "✦ Mythic Aura" : "★ Legendary Aura"}
             </span>
           )}
         </div>
