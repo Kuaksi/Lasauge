@@ -27,6 +27,7 @@ async function main() {
   const dir = path.resolve(__dirname, "../data/questions");
   let qCount = 0;
   let aCount = 0;
+  const seededIds: string[] = [];
   for (const cat of CATEGORIES) {
     const file = path.join(dir, `${cat.slug}.json`);
     if (!fs.existsSync(file)) continue;
@@ -38,21 +39,27 @@ async function main() {
           create: { id: q.id, category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
           update: { category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
         });
+        await tx.question.update({ where: { id: q.id }, data: { active: true } });
         const existing = await tx.answer.findMany({ where: { questionId: q.id }, select: { id: true, canonical: true, aliases: true } });
         const byCanonical = new Map(existing.map((a) => [a.canonical, a]));
         const missing = q.answers.filter((a) => !byCanonical.has(a.canonical));
         if (missing.length)
-          await tx.answer.createMany({ data: missing.map((a) => ({ questionId: q.id, canonical: a.canonical, aliases: a.aliases, seedPopularity: a.seedPopularity })) });
+          await tx.answer.createMany({ data: missing.map((a) => ({ questionId: q.id, canonical: a.canonical, aliases: a.aliases, seedPopularity: a.seedPopularity, tier: a.tier ?? null })) });
         for (const a of q.answers) {
           const cur = byCanonical.get(a.canonical);
-          if (cur && (resetPriors || cur.aliases.join("|") !== a.aliases.join("|")))
-            await tx.answer.update({ where: { id: cur.id }, data: { aliases: a.aliases, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) } });
+          if (cur) await tx.answer.update({ where: { id: cur.id }, data: { aliases: a.aliases, tier: a.tier ?? null, ...(resetPriors ? { seedPopularity: a.seedPopularity } : {}) } });
         }
         aCount += q.answers.length;
       });
       qCount++;
+      seededIds.push(q.id);
     }
     console.log(`${cat.slug}: ${questions.length}`);
+  }
+  // Questions no longer in the data files (e.g. the archived gaming pool) stop being served.
+  if (seededIds.length) {
+    const off = await db.question.updateMany({ where: { id: { notIn: seededIds }, active: true }, data: { active: false } });
+    if (off.count) console.log(`deactivated ${off.count} old questions`);
   }
   console.log(`seeded ${qCount} questions, ${aCount} answers`);
 }

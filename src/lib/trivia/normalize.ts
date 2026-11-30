@@ -72,9 +72,10 @@ export function damerauLevenshtein(a: string, b: string, max = Infinity): number
 
 /** Allowed typo distance for a valid answer key of the given length. */
 export function fuzzyThreshold(keyLength: number): number {
-  if (keyLength <= 4) return 0;
-  if (keyLength <= 8) return 1;
-  return 2;
+  if (keyLength <= 3) return 0;
+  if (keyLength <= 5) return 1;
+  if (keyLength <= 9) return 2;
+  return 3;
 }
 
 export interface MatchableAnswer {
@@ -129,7 +130,10 @@ export function matchAnswer(raw: string, answers: MatchableAnswer[] | PreparedAn
     }
   }
   if (best.size === 0) return { kind: "none" };
-  if (best.size > 1) return { kind: "ambiguous", answerIds: [...best.keys()] };
-  const [[answerId, distance]] = [...best.entries()];
+  // Several answers are close: take the single closest one; a tie is ambiguous.
+  const min = Math.min(...best.values());
+  const closest = [...best.entries()].filter(([, d]) => d === min);
+  if (closest.length > 1) return { kind: "ambiguous", answerIds: closest.map(([id]) => id) };
+  const [[answerId, distance]] = closest;
   return { kind: "fuzzy", answerId, distance };
 }

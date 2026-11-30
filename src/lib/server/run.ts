@@ -228,7 +228,7 @@ export async function submitAnswer(character: Character, dayKey: string, index: 
       const [{ total }] = await tx.$queryRaw<{ total: bigint | number }[]>`
         SELECT COALESCE(SUM("count"), 0) AS total FROM "AnswerDailyCount" WHERE "dayKey" = ${dayKey} AND "questionId" = ${question.id}`;
       share = estimatedShare(Number(count), Number(total), answer.seedPopularity);
-      tier = tierForShare(share);
+      tier = (answer.tier as Tier | null) ?? tierForShare(share);
       const gen = generateItem({ cls, slot: sub.slot as Slot, tier: rollDropTier(tier), itemLevel: fresh.level });
       item = await tx.item.create({ data: { characterId: fresh.id, ...gen, stats: gen.stats, source: "trivia" } });
       equipped = await tx.item.findFirst({ where: { characterId: fresh.id, slot: sub.slot, equipped: true } });

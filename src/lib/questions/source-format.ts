@@ -7,11 +7,14 @@
  *   Ifrit | 18
  *   Knights of the Round | KotR; Knights of Round | 1
  *
- * Answer lines: `Canonical | weight` or `Canonical | alias1; alias2 | weight`.
- * Weights are positive relative popularity numbers; they are normalized to sum to 1.0.
+ * Answer lines: `Canonical | T` or `Canonical | alias1; alias2 | T`, where T is the answer's fixed
+ * rarity tier letter (C U R E L M). A positive number instead of a letter is a legacy popularity weight.
  * Lines starting with `#` (but not `##`) are comments. Blank lines are ignored.
  */
-import type { QuestionData } from "./schema";
+import { TIER_LETTERS, type QuestionData } from "./schema";
+
+/** Relative popularity used for a tier letter (only for ordering / legacy stats). */
+const TIER_WEIGHT: Record<string, number> = { C: 30, U: 12, R: 6, E: 3, L: 1.5, M: 0.5 };
 
 export interface ParseError {
   line: number;
@@ -66,13 +69,16 @@ export function parseQuestionSource(text: string, category: string): { questions
       errors.push({ line: lineNo, message: `Answer must be "Canonical | weight" or "Canonical | aliases | weight": ${line}` });
       return;
     }
-    const weight = Number(parts[parts.length - 1]);
+    const last = parts[parts.length - 1];
+    const letter = last.toUpperCase();
+    const tier = TIER_LETTERS[letter];
+    const weight = tier ? TIER_WEIGHT[letter] : Number(last);
     if (!Number.isFinite(weight) || weight <= 0) {
       errors.push({ line: lineNo, message: `Bad weight in: ${line}` });
       return;
     }
     const aliases = parts.length === 3 ? parts[1].split(";").map((a) => a.trim()).filter(Boolean) : [];
-    current.answers.push({ canonical: parts[0], aliases, seedPopularity: 0 });
+    current.answers.push({ canonical: parts[0], aliases, seedPopularity: 0, ...(tier ? { tier } : {}) });
     current.weights.push(weight);
   });
   flush();

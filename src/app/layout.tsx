@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Atkinson_Hyperlegible, Pixelify_Sans } from "next/font/google";
+import { Atkinson_Hyperlegible, Rubik } from "next/font/google";
 import { ToastProvider } from "@/components/ui";
 import "./globals.css";
 
-const pixel = Pixelify_Sans({ subsets: ["latin"], variable: "--font-pixelify", weight: ["400", "600", "700"] });
+const pixel = Rubik({ subsets: ["latin"], variable: "--font-pixelify", weight: ["500", "600", "700"] });
 const body = Atkinson_Hyperlegible({ subsets: ["latin"], variable: "--font-atkinson", weight: ["400", "700"] });
 
 export const metadata: Metadata = {
-  title: { default: "Lasauge — Daily Gamer Trivia RPG", template: "%s · Lasauge" },
+  title: { default: "Lasauge — Daily Trivia RPG", template: "%s · Lasauge" },
   description: "Five daily gamer trivia quests. The rarer your correct answer, the better your loot. Gear up and beat the bosses.",
   applicationName: "Lasauge",
 };

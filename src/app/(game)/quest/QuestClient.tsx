@@ -132,7 +132,7 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   return (
     <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
       <div className="space-y-3 text-[15px] leading-snug">
-        <p>Five open-ended questions. <b>Any correct answer scores</b> — but the <b>rarer</b> your answer among all players, the more points and the better the loot.</p>
+        <p>Five questions with many right answers. The <b>rarer</b> your answer, the more points and the better the loot. Small typos are fixed for you.</p>
         <ul className="space-y-1 text-[14px]">
           <li>⏳ {TRIVIA.timerSeconds} seconds per question, one answer each.</li>
           <li>🎁 Each question drops gear for its slot: {state.slotOrder.map((s) => SLOT_META[s].emoji).join(" ")}</li>
@@ -263,7 +263,7 @@ function Reveal({ result, cls, onNext, busy }: { result: AnswerResult; cls: Para
           <p className="mt-1 text-[12px] text-[#c9c3b6]">Answer rarity</p>
           <div className="pop-in flex justify-center"><TierBadge tier={result.tier!} size="lg" /></div>
           <p className="mt-2 font-pixel text-[15px]">
-            {formatShare(result.share ?? 0)} of players · <span className="text-gold-300">+{result.points} pts</span>
+            <span className="text-gold-300">+{result.points} pts</span>
           </p>
           <div className="relative mx-auto mt-4 h-28 w-28">
             {!opened ? (
@@ -373,10 +373,10 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
               <p className="text-[15px]">
                 {a.correct ? (
                   <>
-                    <b>{a.matched}</b> · <TierBadge tier={a.tier!} size="sm" /> · {formatShare(a.share ?? 0)} · +{a.points}
+                    <b>{a.matched}</b> · <TierBadge tier={a.tier!} size="sm" /> · +{a.points}
                   </>
                 ) : (
-                  <span className="text-[#ff8f8f]">✗ {a.rawText ?? "no answer"}</span>
+                  <span className="text-[#ff8f8f]">✗ {a.rawText ?? "no answer"} · 0</span>
                 )}
               </p>
               {a.item && <ItemCard item={a.item} cls={cls} className="mt-2" />}

@@ -27,7 +27,7 @@
   --color-tier-legendary: #ff9a2e;
   --color-tier-mythic: #ff4d5e;
 
-  --font-pixel: var(--font-pixelify), ui-monospace, monospace;
+  --font-pixel: var(--font-pixelify), system-ui, sans-serif;
   --font-body: var(--font-atkinson), system-ui, sans-serif;
 }
 

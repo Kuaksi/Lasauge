@@ -17,7 +17,7 @@ export function BottomNav() {
   const { hero } = useGame();
   const questAvailable = !hero.quest.finished;
   return (
-    <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[430px] border-t-4 border-[#140d08] bg-gradient-to-b from-[#3b2616] to-[#24160b] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#5e3a20] sm:absolute">
+    <nav aria-label="Main" className="sticky bottom-0 z-40 border-t-4 border-[#140d08] bg-gradient-to-b from-[#3b2616] to-[#24160b] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#5e3a20]">
       <ul className="grid grid-cols-5">
         {TABS.map((t) => {
           const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/"));

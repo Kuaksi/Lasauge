@@ -158,6 +158,8 @@ model Answer {
   canonical      String
   aliases        String[]  @default([])
   seedPopularity Float
+  /// fixed rarity tier set by the question author (null = estimated from player answers)
+  tier           String?
   /// set when an admin approved this answer from an appeal
   approvedAt     DateTime?
   source         String    @default("seed")

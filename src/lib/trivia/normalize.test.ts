@@ -77,12 +77,24 @@ describe("damerauLevenshtein", () => {
 });
 
 describe("fuzzyThreshold", () => {
-  it("follows the 4 / 5–8 / 9+ rule", () => {
+  it("follows the 3 / 4–5 / 6–9 / 10+ rule", () => {
     expect(fuzzyThreshold(3)).toBe(0);
-    expect(fuzzyThreshold(4)).toBe(0);
+    expect(fuzzyThreshold(4)).toBe(1);
     expect(fuzzyThreshold(5)).toBe(1);
-    expect(fuzzyThreshold(8)).toBe(1);
     expect(fuzzyThreshold(9)).toBe(2);
+    expect(fuzzyThreshold(10)).toBe(3);
+  });
+  it("fixes typos to the closest answer and rejects far-off text", () => {
+    const geo = [
+      { id: "fr", canonical: "France", aliases: [] },
+      { id: "li", canonical: "Liechtenstein", aliases: [] },
+      { id: "au", canonical: "Austria", aliases: [] },
+      { id: "aus", canonical: "Australia", aliases: [] },
+    ];
+    expect(matchAnswer("frnace", geo)).toMatchObject({ kind: "fuzzy", answerId: "fr" });
+    expect(matchAnswer("lichtenstien", geo)).toMatchObject({ kind: "fuzzy", answerId: "li" });
+    expect(matchAnswer("austira", geo)).toMatchObject({ kind: "fuzzy", answerId: "au" });
+    expect(matchAnswer("germany", geo)).toEqual({ kind: "none" });
   });
 });
 

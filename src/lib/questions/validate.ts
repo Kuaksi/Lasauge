@@ -2,7 +2,16 @@ import { CATEGORIES, QUESTIONS_PER_CATEGORY, TOTAL_QUESTIONS } from "./categorie
 import { questionSchema, type QuestionData } from "./schema";
 import { damerauLevenshtein, matchKey, normalize } from "../trivia/normalize";
 
-export const MIN_ANSWERS = 15;
+export const MIN_ANSWERS = 20;
+/** Allowed number of answers per tier in each question. */
+export const TIER_COUNTS = {
+  common: [5, 12],
+  uncommon: [4, 10],
+  rare: [3, 8],
+  epic: [2, 6],
+  legendary: [2, 3],
+  mythic: [1, 2],
+} as const;
 export const MAX_PROMPT_LENGTH = 100;
 
 export interface ValidationIssue {
@@ -50,6 +59,16 @@ export function validatePool(
 
     if (q.prompt.length > MAX_PROMPT_LENGTH) err(`Prompt is ${q.prompt.length} chars (max ${MAX_PROMPT_LENGTH})`, q.id);
     if (q.answers.length < MIN_ANSWERS) err(`Only ${q.answers.length} answers (min ${MIN_ANSWERS})`, q.id);
+
+    const counts: Record<string, number> = {};
+    for (const a of q.answers) {
+      if (!a.tier) err(`Answer "${a.canonical}" has no tier letter`, q.id);
+      else counts[a.tier] = (counts[a.tier] ?? 0) + 1;
+    }
+    for (const [tier, [min, max]] of Object.entries(TIER_COUNTS)) {
+      const n = counts[tier] ?? 0;
+      if (n < min || n > max) err(`${n} ${tier} answers (needs ${min}–${max})`, q.id);
+    }
 
     const sum = q.answers.reduce((s, a) => s + a.seedPopularity, 0);
     if (sum < 0.9 || sum > 1.1) err(`seedPopularity sums to ${sum.toFixed(3)} (must be 0.9–1.1)`, q.id);

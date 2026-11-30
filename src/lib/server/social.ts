@@ -143,9 +143,13 @@ export async function finalizeDay(dayKey: string) {
   for (const c of counts) totals.set(c.questionId, (totals.get(c.questionId) ?? 0) + c.count);
   const countOf = new Map(counts.map((c) => [`${c.questionId}:${c.answerId}`, c.count]));
   const subs = await db.submission.findMany({ where: { run: { dayKey }, answerId: { not: null } }, select: { id: true, questionId: true, answerId: true } });
+  const fixedTiers = new Map(
+    (await db.answer.findMany({ where: { id: { in: [...new Set(subs.map((s) => s.answerId!))] }, tier: { not: null } }, select: { id: true, tier: true } })).map((a) => [a.id, a.tier as Tier]),
+  );
   await db.$transaction(
     subs.map((s) => {
-      const f = finalTier(countOf.get(`${s.questionId}:${s.answerId}`) ?? 1, totals.get(s.questionId) ?? 1);
+      const fixed = fixedTiers.get(s.answerId!);
+      const f = fixed ? { tier: fixed } : finalTier(countOf.get(`${s.questionId}:${s.answerId}`) ?? 1, totals.get(s.questionId) ?? 1);
       return db.submission.update({ where: { id: s.id }, data: { finalTier: f.tier, finalPoints: pointsFor(f.tier) } });
     }),
   );
