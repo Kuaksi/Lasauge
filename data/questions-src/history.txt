@@ -10,7 +10,7 @@ Thomas Jefferson | Jefferson | C
 Ronald Reagan | Reagan | U
 Bill Clinton | Clinton | U
 Franklin D. Roosevelt | FDR; Franklin Roosevelt | U
-Theodore Roosevelt | Teddy Roosevelt | U
+Theodore Roosevelt | Teddy Roosevelt; TR | U
 George W. Bush | George Bush Jr; Dubya | U
 Richard Nixon | Nixon | U
 Jimmy Carter | Carter | R
@@ -19,9 +19,9 @@ Dwight D. Eisenhower | Eisenhower; Ike | R
 Harry S. Truman | Truman | R
 John Adams | R
 Andrew Jackson | Jackson | R
-Ulysses S. Grant | Grant | E
+Ulysses S. Grant | Grant; Ulysses Grant | E
 Gerald Ford | Ford | E
-Lyndon B. Johnson | LBJ; Lyndon Johnson | E
+Lyndon B. Johnson | LBJ; Lyndon Johnson; Lyndon Baines Johnson | E
 James Madison | Madison | E
 Woodrow Wilson | Wilson | E
 James Monroe | Monroe | E
@@ -32,17 +32,14 @@ Zachary Taylor | Taylor | E
 Franklin Pierce | Pierce | E
 James Buchanan | Buchanan | E
 Andrew Johnson | E
-Rutherford B. Hayes | Hayes | Rutherford Hayes | E
-James A. Garfield | Garfield | James Garfield | E
+Rutherford B. Hayes | Hayes; Rutherford Hayes | E
+James A. Garfield | Garfield; James Garfield | E
 Grover Cleveland | Cleveland | E
 Benjamin Harrison | E
 William McKinley | McKinley | E
-Warren G. Harding | Harding | Warren Harding | E
+Warren G. Harding | Harding; Warren Harding | E
 Calvin Coolidge | Coolidge | E
 Herbert Hoover | Hoover | E
-Ulysses S. Grant | Ulysses Grant | E
-Lyndon B. Johnson | Lyndon Baines Johnson | E
-Theodore Roosevelt | Teddy Roosevelt | TR | E
 John Quincy Adams | L
 William Howard Taft | Taft | L
 James K. Polk | Polk | L
@@ -71,14 +68,14 @@ Olmecs | Olmec | E
 Etruscans | Etruscan | E
 Minoans | Minoan | E
 Hittites | Hittite | E
-Ancient Israel | Israelites | Hebrews | E
+Ancient Israel | Israelites; Hebrews | E
 Nabataeans | Nabataean Kingdom | E
 Scythians | Scythia | E
-Parthians | Parthia | Parthian Empire | E
-Sasanian Empire | Sassanids | Sasanians | E
-Kingdom of Aksum | Aksum | Axum; Aksumite Empire | E
+Parthians | Parthia; Parthian Empire | E
+Sasanian Empire | Sassanids; Sasanians | E
+Kingdom of Aksum | Aksum; Axum; Aksumite Empire | E
 Moche | E
-Nazca | Nazca culture | Nasca | E
+Nazca | Nazca culture; Nasca | E
 Chavín | Chavín culture | E
 Tiwanaku | Tiahuanaco | E
 Wari | Huari | E
@@ -86,7 +83,7 @@ Zapotec | Zapotecs | E
 Mixtec | Mixtecs | E
 Toltec | Toltecs | E
 Teotihuacan | E
-Ancestral Puebloans | Anasazi | Puebloans | E
+Ancestral Puebloans | Anasazi; Puebloans | E
 Mississippian culture | Mississippians | E
 Hopewell | Hopewell culture | E
 Adena | Adena culture | E
@@ -114,7 +111,7 @@ Picts | E
 Huns | E
 Goths | E
 Xiongnu | E
-Sabaeans | Saba | Sheba | E
+Sabaeans | Saba; Sheba | E
 Dilmun | E
 Bactria | Bactrians | E
 Cycladic civilization | Cycladic | E
@@ -123,34 +120,33 @@ Rapa Nui | Easter Island | E
 Ancient India | E
 Ancient Japan | Jōmon | E
 Gojoseon | E
-Kingdom of Kush | Kushites | E
 Punt | Land of Punt | E
 Ebla | E
 Mari | E
 Hyksos | E
 Seleucid Empire | Seleucids | E
 Ptolemaic Egypt | Ptolemies | E
-Macedonia | Macedonians | Ancient Macedonia | E
+Macedonia | Macedonians; Ancient Macedonia | E
 Sparta | Spartans | E
 Athens | Athenians | E
-Byzantine Empire | Byzantines | Byzantium | E
+Byzantine Empire | Byzantines; Byzantium | E
 Polynesians | E
 Aboriginal Australians | E
 Ancient Korea | E
 Hellenistic civilization | E
 Mycenaeans | Mycenaean | L
-Kingdom of Kush | Kush; Nubians | L
+Kingdom of Kush | Kush; Nubians; Kushites | L
 Akkadian Empire | Akkadians; Akkad | L
 Norte Chico | Caral | M
 Elam | Elamites | M
 
 ## hist-0003 | easy | Name a country that fought in World War II
-Germany | Nazi Germany | C
+Germany | Nazi Germany; Third Reich | C
 United States | USA; US; America | C
 United Kingdom | UK; Britain; Great Britain; England | C
 Japan | C
-Soviet Union | USSR; Russia | C
-France | C
+Soviet Union | USSR; Russia; Soviets | C
+France | Free France; Vichy France | C
 Italy | C
 Poland | U
 China | U
@@ -168,9 +164,6 @@ Yugoslavia | E
 Bulgaria | E
 South Africa | E
 India | E
-Germany | Third Reich | E
-Soviet Union | Soviets | E
-France | Free France | Vichy France | E
 Albania | E
 Argentina | E
 Bolivia | E
@@ -292,7 +285,7 @@ Evangelista Torricelli | Torricelli | E
 Daniel Gabriel Fahrenheit | Fahrenheit | E
 Louis Daguerre | Daguerre | E
 Nicéphore Niépce | Niépce | E
-Lumière brothers | Lumière | Auguste Lumière; Louis Lumière | E
+Lumière brothers | Lumière; Auguste Lumière; Louis Lumière | E
 William Henry Fox Talbot | Fox Talbot | E
 Werner von Siemens | Siemens | E
 Robert Noyce | E
@@ -361,14 +354,14 @@ Neil Armstrong | Armstrong | C
 James Cook | Captain Cook | U
 Amerigo Vespucci | Vespucci | U
 Leif Erikson | Leif Ericson | U
-Hernán Cortés | Cortes | U
+Hernán Cortés | Cortes; Cortez | U
 Roald Amundsen | Amundsen | U
 Ernest Shackleton | Shackleton | R
 Francis Drake | Sir Francis Drake; Drake | R
 Edmund Hillary | Hillary | R
 Ponce de León | Juan Ponce de León | R
 Walter Raleigh | Sir Walter Raleigh; Raleigh | R
-Robert Falcon Scott | Captain Scott | E
+Robert Falcon Scott | Captain Scott; Scott | E
 Francisco Pizarro | Pizarro | E
 Henry Hudson | Hudson | E
 David Livingstone | Livingstone | E
@@ -400,7 +393,7 @@ John C. Frémont | Frémont | E
 Daniel Boone | Boone | E
 Jedediah Smith | E
 Matthew Flinders | Flinders | E
-Burke and Wills | Robert O'Hara Burke | William John Wills | E
+Burke and Wills | Robert O'Hara Burke; William John Wills | E
 Ludwig Leichhardt | E
 Charles Sturt | E
 William Dampier | Dampier | E
@@ -444,12 +437,7 @@ John Glenn | E
 Valentina Tereshkova | Tereshkova | E
 Ahmad ibn Fadlan | Ibn Fadlan | E
 Jacques Piccard | E
-Robert Falcon Scott | Scott | E
-Ernest Shackleton | Ernest Shackleton | E
 Pedro de Alvarado | E
-Hernán Cortés | Hernan Cortes | Cortez | E
-Abel Tasman | Tasman | E
-Juan Ponce de León | Ponce de Leon | E
 Jacques Cartier | Cartier | L
 Zheng He | L
 Bartolomeu Dias | Dias | L
@@ -477,7 +465,7 @@ Austro-Hungarian Empire | Austria-Hungary | E
 Babylonian Empire | Babylon | E
 Carolingian Empire | E
 Macedonian Empire | Empire of Alexander the Great | E
-Sasanian Empire | Sassanid Empire | Sasanids | E
+Sasanian Empire | Sassanid Empire; Sasanids | E
 Parthian Empire | Parthia | E
 Seleucid Empire | E
 Qin Dynasty | Qin Empire | E
@@ -506,14 +494,14 @@ Kushan Empire | E
 Ghana Empire | E
 Kanem-Bornu Empire | E
 Ethiopian Empire | Abyssinia | E
-Aksumite Empire | Aksum | Kingdom of Aksum | E
+Aksumite Empire | Aksum; Kingdom of Aksum | E
 Benin Empire | E
 Oyo Empire | E
 Ashanti Empire | Asante Empire | E
 Zulu Kingdom | Zulu Empire | E
 Portuguese Empire | E
 Dutch Empire | E
-German Empire | Second Reich | Kaiserreich | E
+German Empire | Second Reich; Kaiserreich | E
 Third Reich | Nazi Germany | E
 Austrian Empire | E
 Swedish Empire | E
@@ -582,7 +570,7 @@ Queen Anne | Anne | E
 Catherine de' Medici | E
 Maria Theresa | E
 Liliuokalani | Queen Liliʻuokalani | E
-Queen Elizabeth The Queen Mother | Queen Mother | Elizabeth Bowes-Lyon | E
+Queen Elizabeth The Queen Mother | Queen Mother; Elizabeth Bowes-Lyon | E
 Mary II | E
 Jane Seymour | E
 Catherine Howard | E
@@ -606,8 +594,8 @@ Queen Rania | Rania | E
 Queen Noor | Noor | E
 Queen Máxima | Máxima | E
 Empress Joséphine | Josephine | E
-Empress Elisabeth of Austria | Sisi | Sissi | E
-Alexandra Feodorovna | Empress Alexandra | Tsarina Alexandra | E
+Empress Elisabeth of Austria | Sisi; Sissi | E
+Alexandra Feodorovna | Empress Alexandra; Tsarina Alexandra | E
 Empress Theodora | Theodora | E
 Empress Dowager Cixi | Cixi | E
 Queen of Sheba | Makeda | E
@@ -636,7 +624,7 @@ Margaret of Valois | Queen Margot | E
 Joanna of Castile | Joanna the Mad | E
 Mumtaz Mahal | E
 Nur Jahan | E
-Rani Lakshmibai | Rani of Jhansi | Lakshmibai | E
+Rani Lakshmibai | Rani of Jhansi; Lakshmibai | E
 Razia Sultana | E
 Ranavalona I | E
 Amina of Zazzau | Queen Amina | E
@@ -656,7 +644,6 @@ Anne of Brittany | E
 Elizabeth Woodville | E
 Isabella II of Spain | Isabella II | E
 Maria I of Portugal | E
-Christina of Sweden | Christina | E
 Ranavalona III | E
 Queen Silvia | E
 Queen Letizia | Letizia | E
@@ -665,15 +652,14 @@ Amanirenas | E
 Amanishakheto | E
 Anne Neville | E
 Margaret of Scotland | Saint Margaret | E
-Æthelflæd | Aethelflaed | Lady of the Mercians | E
+Æthelflæd | Aethelflaed; Lady of the Mercians | E
 Emma of Normandy | E
 Isabeau of Bavaria | E
 Mary of Burgundy | E
 Ankhesenamun | E
 Sophia of Hanover | E
 Queen Ulrika Eleonora | Ulrika Eleonora | E
-Wu Zetian | Empress Wu | E
-Christina of Sweden | Queen Christina | L
+Christina of Sweden | Queen Christina; Christina | L
 Empress Wu | Wu Zetian | L
 Zenobia | M
 Njinga | Queen Nzinga; Nzinga | M
@@ -697,6 +683,30 @@ King John | R
 Henry V | R
 Frederick the Great | R
 Peter the Great | Peter I | R
+Minos | King Minos | R
+Gilgamesh | R
+Ramesses III | R
+Thutmose III | R
+Darius III | R
+Antiochus III | R
+Mithridates VI | R
+Juba II | R
+Massinissa | R
+Gyges | R
+Attalus I | R
+Pyrrhus of Epirus | Pyrrhus | R
+Tigranes the Great | R
+Gustav Vasa | Gustav I | R
+Christian X | R
+Constantine II of Greece | R
+Zog I | King Zog | R
+Peter II of Yugoslavia | R
+Michael I of Romania | R
+Carol I | R
+Boris III | R
+Simeon II | R
+Victor Emmanuel III | R
+Umberto I | R
 Robert the Bruce | Robert I of Scotland | E
 George III | King George III | E
 Philip II of Spain | Philip II | E
@@ -706,7 +716,7 @@ Louis XIII | E
 Louis IX | Saint Louis | E
 Philip IV of France | Philip the Fair | E
 Francis I of France | Francis I | E
-Henry IV of France | Henri IV | Good King Henry | E
+Henry IV of France | Henri IV; Good King Henry | E
 Hugh Capet | E
 Clovis I | Clovis | E
 Pepin the Short | E
@@ -734,7 +744,7 @@ Edward VIII | E
 William III | William of Orange | E
 Macbeth | E
 Brian Boru | E
-Herod the Great | King Herod | Herod | E
+Herod the Great | King Herod; Herod | E
 King Saul | Saul | E
 Nebuchadnezzar II | Nebuchadnezzar | E
 Darius I | Darius the Great | E
@@ -752,7 +762,7 @@ Ashoka | Ashoka the Great | E
 Akbar | Akbar the Great | E
 Shah Jahan | E
 Chandragupta Maurya | E
-Montezuma II | Moctezuma | Montezuma | E
+Montezuma II | Moctezuma; Montezuma | E
 Atahualpa | E
 Pachacuti | E
 Sundiata Keita | Sundiata | E
@@ -1018,7 +1028,6 @@ Tantamani | E
 Psamtik II | E
 Hakor | E
 Nepherites I | E
-Cleopatra VII | Cleopatra | E
 Berenice IV | E
 Ptolemy IV Philopator | Ptolemy IV | E
 Ptolemy VI Philometor | Ptolemy VI | E
@@ -1036,7 +1045,6 @@ Peribsen | E
 Ninetjer | E
 Hotepsekhemwy | E
 Nebra | E
-Sneferu | Snefru | E
 Neferefre | E
 Menkauhor | E
 Merneptah | L
@@ -1060,18 +1068,38 @@ Battle of Agincourt | Agincourt | U
 Battle of Trafalgar | Trafalgar | R
 Battle of the Alamo | Alamo | R
 Battle of Iwo Jima | Iwo Jima | R
-Battle of Little Bighorn | Little Bighorn; Custer's Last Stand | R
+Battle of Little Bighorn | Little Bighorn; Custer's Last Stand; Battle of the Little Bighorn | R
 Battle of Verdun | Verdun | R
+Battle of Leuctra | Leuctra | R
+Battle of Chaeronea | Chaeronea | R
+Battle of Hydaspes | Hydaspes | R
+Battle of the Granicus | Granicus | R
+Battle of Lake Trasimene | Trasimene | R
+Battle of Cajamarca | Cajamarca | R
+Battle of Saipan | Saipan | R
+Battle of Peleliu | Peleliu | R
+Battle of the Philippine Sea | R
+Battle of Narva | R
+Battle of Ayacucho | Ayacucho | R
+Battle of Boyacá | Boyacá | R
+Battle of Carabobo | Carabobo | R
+Battle of Chapultepec | Chapultepec | R
+Battle of Navarino | Navarino | R
+Battle of Copenhagen | R
+Battle of Quatre Bras | Quatre Bras | R
+Battle of Ulm | Ulm | R
+Battle of Marengo | Marengo | R
+Battle of Arcole | R
 Battle of the Somme | Somme | E
 Battle of Marathon | Marathon | E
 Battle of Bunker Hill | Bunker Hill | E
 Battle of Yorktown | Yorktown | E
 Battle of Antietam | Antietam | E
 Battle of Saratoga | Saratoga | E
-Battles of Lexington and Concord | Lexington and Concord | Battle of Lexington | E
-First Battle of Bull Run | Bull Run | First Manassas; Battle of Bull Run | E
+Battles of Lexington and Concord | Lexington and Concord; Battle of Lexington | E
+First Battle of Bull Run | Bull Run; First Manassas; Battle of Bull Run | E
 Battle of Shiloh | Shiloh | E
-Siege of Vicksburg | Vicksburg | Battle of Vicksburg | E
+Siege of Vicksburg | Vicksburg; Battle of Vicksburg | E
 Battle of Fort Sumter | Fort Sumter | E
 Battle of Chancellorsville | Chancellorsville | E
 Battle of Fredericksburg | Fredericksburg | E
@@ -1087,8 +1115,8 @@ Battle of Berlin | E
 Battle of Moscow | E
 Siege of Leningrad | Leningrad | E
 Battle of El Alamein | El Alamein | E
-Battle of Dunkirk | Dunkirk | Dunkirk evacuation | E
-Operation Market Garden | Market Garden | Battle of Arnhem | E
+Battle of Dunkirk | Dunkirk; Dunkirk evacuation | E
+Operation Market Garden | Market Garden; Battle of Arnhem | E
 Battle of Monte Cassino | Monte Cassino | E
 Battle of Anzio | Anzio | E
 Battle of the Atlantic | E
@@ -1102,9 +1130,9 @@ Battle of Khe Sanh | Khe Sanh | E
 Battle of Ia Drang | Ia Drang | E
 Battle of Mogadishu | Black Hawk Down | E
 Battle of Fallujah | Fallujah | E
-Gallipoli Campaign | Gallipoli | Battle of Gallipoli | E
-First Battle of the Marne | Battle of the Marne | Marne | E
-Battle of Passchendaele | Passchendaele | Third Battle of Ypres | E
+Gallipoli Campaign | Gallipoli; Battle of Gallipoli | E
+First Battle of the Marne | Battle of the Marne; Marne | E
+Battle of Passchendaele | Passchendaele; Third Battle of Ypres | E
 Battle of Ypres | Ypres | E
 Battle of Jutland | Jutland | E
 Battle of Tannenberg | Tannenberg | E
@@ -1116,7 +1144,7 @@ Battle of Issus | Issus | E
 Battle of Salamis | Salamis | E
 Battle of Plataea | Plataea | E
 Battle of Actium | Actium | E
-Siege of Alesia | Alesia | Battle of Alesia | E
+Siege of Alesia | Alesia; Battle of Alesia | E
 Battle of Pharsalus | Pharsalus | E
 Battle of Zama | Zama | E
 Battle of the Teutoburg Forest | Teutoburg Forest | E
@@ -1131,14 +1159,14 @@ Battle of Flodden | Flodden | E
 Battle of Naseby | Naseby | E
 Battle of the Boyne | Boyne | E
 Battle of Blenheim | Blenheim | E
-Battle of the Plains of Abraham | Plains of Abraham | Battle of Quebec | E
+Battle of the Plains of Abraham | Plains of Abraham; Battle of Quebec | E
 Battle of Plassey | Plassey | E
 Battle of Leipzig | Battle of the Nations | E
 Battle of Borodino | Borodino | E
 Battle of Jena | Jena | E
 Battle of Wagram | Wagram | E
 Battle of the Nile | Aboukir Bay | E
-Battle of Balaclava | Balaclava | Charge of the Light Brigade | E
+Battle of Balaclava | Balaclava; Charge of the Light Brigade | E
 Siege of Sevastopol | Sevastopol | E
 Battle of Sedan | Sedan | E
 Battle of Königgrätz | Sadowa | E
@@ -1209,7 +1237,7 @@ Afghanistan War | War in Afghanistan | R
 Punic Wars | E
 Spanish Civil War | E
 Crimean War | E
-Boer War | E
+Boer War | Second Boer War; Anglo-Boer War | E
 Mexican-American War | E
 French and Indian War | E
 King Philip's War | E
@@ -1241,7 +1269,7 @@ Winter War | E
 Continuation War | E
 Six-Day War | E
 Yom Kippur War | E
-1948 Arab-Israeli War | Arab-Israeli War | Israeli War of Independence | E
+1948 Arab-Israeli War | Arab-Israeli War; Israeli War of Independence | E
 Suez Crisis | E
 Iran-Iraq War | E
 Soviet-Afghan War | E
@@ -1253,7 +1281,7 @@ Yugoslav Wars | E
 First Chechen War | Chechen War | E
 Second Chechen War | E
 Russo-Georgian War | E
-Russo-Ukrainian War | War in Ukraine | Ukraine War | E
+Russo-Ukrainian War | War in Ukraine; Ukraine War | E
 Syrian Civil War | E
 Libyan Civil War | E
 Yemeni Civil War | E
@@ -1306,7 +1334,6 @@ War of the Grand Alliance | E
 Second Punic War | E
 First Punic War | E
 Third Punic War | E
-Boer War | Second Boer War | Anglo-Boer War | E
 Kalinga War | E
 Wars of Scottish Independence | E
 Barbary Wars | E
@@ -1325,7 +1352,7 @@ Opium Wars | M
 Michelle Obama | C
 Jacqueline Kennedy | Jackie Kennedy; Jackie O; Jackie Onassis | C
 Eleanor Roosevelt | C
-Hillary Clinton | C
+Hillary Clinton | Hillary Rodham Clinton | C
 Melania Trump | C
 Martha Washington | U
 Laura Bush | U
@@ -1334,17 +1361,12 @@ Jill Biden | U
 Barbara Bush | U
 Abigail Adams | R
 Mary Todd Lincoln | R
-Dolley Madison | R
+Dolley Madison | Dolly Madison | R
 Rosalynn Carter | R
 Betty Ford | E
-Lady Bird Johnson | E
-Pat Nixon | E
-Mamie Eisenhower | E
-Hillary Clinton | Hillary Rodham Clinton | E
-Dolley Madison | Dolly Madison | E
 Lady Bird Johnson | Lady Bird | E
+Pat Nixon | E
 Mamie Eisenhower | Mamie | E
-Lou Hoover | Lou Henry Hoover | E
 Martha Jefferson Randolph | E
 Elizabeth Monroe | E
 Louisa Adams | Louisa Catherine Adams | E
@@ -1364,7 +1386,7 @@ Harriet Lane | E
 Eliza Johnson | E
 Martha Johnson Patterson | E
 Julia Grant | E
-Lucy Hayes | Lemonade Lucy | Lucy Webb Hayes | E
+Lucy Hayes | Lemonade Lucy; Lucy Webb Hayes | E
 Lucretia Garfield | E
 Mary Arthur McElroy | E
 Rose Cleveland | E
@@ -1372,84 +1394,75 @@ Caroline Harrison | E
 Mary Harrison McKee | E
 Ida McKinley | E
 Edith Roosevelt | Edith Kermit Roosevelt | E
-Helen Taft | Nellie Taft | Helen Herron Taft | E
+Helen Taft | Nellie Taft; Helen Herron Taft | E
 Ellen Wilson | Ellen Axson Wilson | E
-Edith Wilson | Edith Bolling Wilson | E
 Florence Harding | Florence Kling Harding | E
 Margaret Wilson | E
 Jane Irwin Harrison | E
-Edith Wilson | L
+Edith Wilson | Edith Bolling Wilson | L
 Bess Truman | L
-Lou Hoover | L
+Lou Hoover | Lou Henry Hoover | L
 Grace Coolidge | M
 Frances Cleveland | M
 
 ## hist-0014 | medium | Name a British prime minister
 notes: Prime ministers through 2025
-Winston Churchill | Churchill | C
+Winston Churchill | Churchill; Sir Winston Churchill | C
 Margaret Thatcher | Thatcher | C
 Tony Blair | Blair | C
 Boris Johnson | Boris | C
-Theresa May | C
+Theresa May | May | C
 David Cameron | Cameron | C
 Rishi Sunak | Sunak | U
 Keir Starmer | Starmer | U
-Gordon Brown | U
+Gordon Brown | Brown | U
 Liz Truss | Truss | U
-John Major | U
+John Major | Major | U
 Neville Chamberlain | Chamberlain | R
 Clement Attlee | Attlee | R
-Harold Wilson | R
-Robert Walpole | Walpole | R
+Harold Wilson | Wilson | R
+Robert Walpole | Walpole; Sir Robert Walpole | R
 Benjamin Disraeli | Disraeli | E
 William Gladstone | Gladstone | E
 William Pitt the Younger | Pitt the Younger | E
 Anthony Eden | Eden | E
 Harold Macmillan | Macmillan | E
 Edward Heath | Ted Heath | E
-Harold Wilson | Wilson | E
-Gordon Brown | Brown | E
-John Major | Major | E
-Theresa May | May | E
-Earl of Wilmington | Spencer Compton | Lord Wilmington | E
+Earl of Wilmington | Spencer Compton; Lord Wilmington | E
 Henry Pelham | Pelham | E
 Duke of Newcastle | Thomas Pelham-Holles | E
 Duke of Devonshire | William Cavendish | E
-Earl of Bute | Lord Bute | John Stuart | E
+Earl of Bute | Lord Bute; John Stuart | E
 George Grenville | E
-Marquess of Rockingham | Lord Rockingham | Rockingham | E
-William Pitt the Elder | Pitt the Elder | Earl of Chatham; Chatham | E
-Duke of Grafton | Augustus FitzRoy | Grafton | E
-Lord North | Frederick North | North | E
-Earl of Shelburne | Lord Shelburne | William Petty; Shelburne | E
-Duke of Portland | Lord Portland | William Cavendish-Bentinck | E
-Henry Addington | Addington | Lord Sidmouth | E
-Lord Grenville | William Grenville | William Wyndham Grenville | E
-Lord Liverpool | Earl of Liverpool | Robert Jenkinson; Liverpool | E
+Marquess of Rockingham | Lord Rockingham; Rockingham | E
+William Pitt the Elder | Pitt the Elder; Earl of Chatham; Chatham | E
+Duke of Grafton | Augustus FitzRoy; Grafton | E
+Lord North | Frederick North; North | E
+Earl of Shelburne | Lord Shelburne; William Petty; Shelburne | E
+Duke of Portland | Lord Portland; William Cavendish-Bentinck | E
+Henry Addington | Addington; Lord Sidmouth | E
+Lord Grenville | William Grenville; William Wyndham Grenville | E
+Lord Liverpool | Earl of Liverpool; Robert Jenkinson; Liverpool | E
 George Canning | Canning | E
-Viscount Goderich | Lord Goderich | Frederick John Robinson; Goderich | E
-Duke of Wellington | Wellington | Arthur Wellesley | E
-Earl Grey | Lord Grey | Charles Grey; Grey | E
-Lord Melbourne | Viscount Melbourne | William Lamb; Melbourne | E
-Robert Peel | Peel | Sir Robert Peel | E
-Lord John Russell | John Russell | Earl Russell; Russell | E
-Earl of Derby | Lord Derby | Edward Smith-Stanley; Derby | E
-Earl of Aberdeen | Lord Aberdeen | George Hamilton-Gordon; Aberdeen | E
-Lord Palmerston | Palmerston | Henry John Temple; Viscount Palmerston | E
-Marquess of Salisbury | Lord Salisbury | Robert Gascoyne-Cecil; Salisbury | E
-Earl of Rosebery | Lord Rosebery | Archibald Primrose; Rosebery | E
+Viscount Goderich | Lord Goderich; Frederick John Robinson; Goderich | E
+Duke of Wellington | Wellington; Arthur Wellesley | E
+Earl Grey | Lord Grey; Charles Grey; Grey | E
+Lord Melbourne | Viscount Melbourne; William Lamb; Melbourne | E
+Robert Peel | Peel; Sir Robert Peel | E
+Lord John Russell | John Russell; Earl Russell; Russell | E
+Earl of Derby | Lord Derby; Edward Smith-Stanley; Derby | E
+Earl of Aberdeen | Lord Aberdeen; George Hamilton-Gordon; Aberdeen | E
+Lord Palmerston | Palmerston; Henry John Temple; Viscount Palmerston | E
+Marquess of Salisbury | Lord Salisbury; Robert Gascoyne-Cecil; Salisbury | E
+Earl of Rosebery | Lord Rosebery; Archibald Primrose; Rosebery | E
 Arthur Balfour | Balfour | E
 Henry Campbell-Bannerman | Campbell-Bannerman | E
-H. H. Asquith | Herbert Asquith | Asquith | E
+H. H. Asquith | Herbert Asquith; Asquith | E
 Bonar Law | Andrew Bonar Law | E
 Stanley Baldwin | Baldwin | E
-Ramsay MacDonald | MacDonald | E
-William Pitt the Younger | Pitt the Younger | E
-Robert Walpole | Sir Robert Walpole | E
-Winston Churchill | Sir Winston Churchill | E
 James Callaghan | Callaghan | L
 David Lloyd George | Lloyd George | L
-Ramsay MacDonald | L
+Ramsay MacDonald | MacDonald | L
 Alec Douglas-Home | Douglas-Home | M
 Spencer Perceval | Perceval | M
 
@@ -1550,7 +1563,7 @@ George Patton | Patton | C
 Douglas MacArthur | MacArthur | U
 Dwight D. Eisenhower | Eisenhower | U
 Robert E. Lee | U
-Ulysses S. Grant | Grant | U
+Ulysses S. Grant | Grant; Ulysses Grant | U
 Erwin Rommel | Rommel | U
 Bernard Montgomery | Monty; Montgomery | R
 Duke of Wellington | Wellington; Arthur Wellesley | R
@@ -1558,6 +1571,8 @@ Sun Tzu | Sunzi | R
 Horatio Nelson | Lord Nelson; Admiral Nelson | R
 Joan of Arc | R
 George Washington | R
+Garnet Wolseley | R
+Charles Gordon | Gordon of Khartoum | R
 Saladin | E
 Attila the Hun | Attila | E
 William Tecumseh Sherman | Sherman | E
@@ -1590,14 +1605,14 @@ Guan Yu | E
 Yue Fei | E
 Gustavus Adolphus | E
 Oliver Cromwell | Cromwell | E
-Duke of Marlborough | John Churchill | Marlborough | E
+Duke of Marlborough | John Churchill; Marlborough | E
 Prince Eugene of Savoy | Prince Eugene | E
 Frederick the Great | E
 Turenne | E
 Alexander Suvorov | Suvorov | E
 Mikhail Kutuzov | Kutuzov | E
 Gebhard von Blücher | Blücher | E
-Michel Ney | Marshal Ney | Ney | E
+Michel Ney | Marshal Ney; Ney | E
 Joachim Murat | Murat | E
 Simón Bolívar | Bolívar | E
 José de San Martín | San Martín | E
@@ -1606,8 +1621,8 @@ Shaka Zulu | Shaka | E
 Andrew Jackson | E
 Winfield Scott | E
 Zachary Taylor | E
-J. E. B. Stuart | Jeb Stuart | E
-George Armstrong Custer | Custer | George Custer | E
+J. E. B. Stuart | E
+George Armstrong Custer | Custer; George Custer | E
 Philip Sheridan | Sheridan | E
 Benedict Arnold | E
 Marquis de Lafayette | Lafayette | E
@@ -1615,14 +1630,14 @@ Ferdinand Foch | Foch | E
 Douglas Haig | Haig | E
 Paul von Hindenburg | Hindenburg | E
 Erich Ludendorff | Ludendorff | E
-John J. Pershing | Pershing | Black Jack Pershing | E
+John J. Pershing | Pershing; Black Jack Pershing | E
 Philippe Pétain | Pétain | E
-Lord Kitchener | Kitchener | Herbert Kitchener | E
-Mustafa Kemal Atatürk | Atatürk | Mustafa Kemal | E
+Lord Kitchener | Kitchener; Herbert Kitchener | E
+Mustafa Kemal Atatürk | Atatürk; Mustafa Kemal | E
 T. E. Lawrence | Lawrence of Arabia | E
 Omar Bradley | Bradley | E
 Chester Nimitz | Nimitz | E
-William Halsey | Halsey | Bull Halsey | E
+William Halsey | Halsey; Bull Halsey | E
 Mark Clark | E
 George Marshall | E
 Heinz Guderian | Guderian | E
@@ -1633,9 +1648,9 @@ Ivan Konev | Konev | E
 William Slim | E
 Orde Wingate | E
 Tomoyuki Yamashita | E
-Võ Nguyên Giáp | Giap | Vo Nguyen Giap | E
+Võ Nguyên Giáp | Giap | E
 William Westmoreland | Westmoreland | E
-Norman Schwarzkopf | Schwarzkopf | Stormin' Norman | E
+Norman Schwarzkopf | Schwarzkopf; Stormin' Norman | E
 Colin Powell | E
 David Petraeus | Petraeus | E
 Stanley McChrystal | E
@@ -1658,7 +1673,7 @@ Vercingetorix | E
 Arminius | E
 Crazy Horse | E
 Tecumseh | E
-Tōgō Heihachirō | Admiral Togo | Togo | E
+Tōgō Heihachirō | Admiral Togo; Togo | E
 John Paul Jones | E
 David Farragut | E
 Jan Žižka | E
@@ -1808,10 +1823,10 @@ Ares | C
 Hermes | U
 Hera | U
 Artemis | U
-Dionysus | U
-Hephaestus | U
+Dionysus | Dionysos | U
+Hephaestus | Hephaistos | U
 Demeter | R
-Persephone | R
+Persephone | Kore | R
 Eros | R
 Nike | R
 Hestia | R
@@ -1906,9 +1921,6 @@ Glaucus | E
 Palaemon | E
 Leucothea | E
 Thetis | E
-Persephone | Kore | E
-Dionysus | Dionysos | E
-Hephaestus | Hephaistos | E
 Hecate | Hekate | L
 Selene | L
 Morpheus | L
@@ -2021,13 +2033,13 @@ Dorothy Height | M
 ## hist-0020 | easy | Name a national leader during World War II
 notes: Heads of state or government during the war
 Winston Churchill | Churchill | C
-Adolf Hitler | Hitler | C
-Franklin D. Roosevelt | FDR; Roosevelt | C
+Adolf Hitler | Hitler; Führer | C
+Franklin D. Roosevelt | FDR; Roosevelt; Franklin Roosevelt | C
 Joseph Stalin | Stalin | C
-Benito Mussolini | Mussolini | C
+Benito Mussolini | Mussolini; Il Duce | C
 Harry S. Truman | Truman | U
 Charles de Gaulle | de Gaulle | U
-Hirohito | Emperor Hirohito | U
+Hirohito | Emperor Hirohito; Showa | U
 Hideki Tojo | Tojo | U
 Neville Chamberlain | Chamberlain | U
 Chiang Kai-shek | R
@@ -2094,14 +2106,10 @@ António de Oliveira Salazar | Salazar | E
 Vyacheslav Molotov | Molotov | E
 Mikhail Kalinin | E
 Khorloogiin Choibalsan | Choibalsan | E
-Emperor Hirohito | Showa | E
-Benito Mussolini | Il Duce | E
-Adolf Hitler | Führer | E
 Kyösti Kallio | E
 Juho Kusti Paasikivi | Paasikivi | E
 Ramón Castillo | E
 Edelmiro Farrell | E
-Franklin D. Roosevelt | Franklin Roosevelt | E
 Rafael Trujillo | E
 Anastasio Somoza García | Somoza | E
 Jorge Ubico | E
@@ -2118,7 +2126,7 @@ Neuschwanstein Castle | Neuschwanstein | C
 Edinburgh Castle | C
 Tower of London | C
 Balmoral Castle | Balmoral | C
-Bran Castle | Dracula's Castle | U
+Bran Castle | Dracula's Castle; Bran | U
 Himeji Castle | Himeji | U
 Warwick Castle | U
 Prague Castle | U
@@ -2134,7 +2142,7 @@ Malbork Castle | E
 Château de Chambord | Chambord | E
 Eilean Donan | E
 Osaka Castle | E
-Alcázar of Segovia | Alcazar of Segovia | E
+Alcázar of Segovia | E
 Château de Chenonceau | Chenonceau | E
 Château d'Amboise | Amboise Castle | E
 Cité de Carcassonne | Carcassonne | E
@@ -2173,7 +2181,7 @@ Trim Castle | E
 Ashford Castle | E
 Dunluce Castle | E
 Carrickfergus Castle | E
-Peleș Castle | Peles Castle | E
+Peleș Castle | E
 Corvin Castle | Hunyadi Castle | E
 Spiš Castle | E
 Bojnice Castle | E
@@ -2200,7 +2208,7 @@ Chapultepec Castle | E
 Matsumoto Castle | E
 Nagoya Castle | E
 Kumamoto Castle | E
-Nijō Castle | Nijo Castle | E
+Nijō Castle | E
 Hikone Castle | E
 Matsue Castle | E
 Château de Chantilly | E
@@ -2245,7 +2253,6 @@ Dunrobin Castle | E
 Craigievar Castle | E
 Glenveagh Castle | E
 Château de Montsoreau | E
-Bran Castle | Bran | E
 Castel Sant'Angelo | L
 Bamburgh Castle | L
 Kronborg | L
@@ -2283,10 +2290,10 @@ Eadred | E
 Eadwig | E
 Edgar the Peaceful | E
 Edward the Martyr | E
-Æthelred the Unready | Ethelred the Unready | Æthelred II | E
+Æthelred the Unready | Ethelred the Unready; Æthelred II | E
 Sweyn Forkbeard | E
 Edmund Ironside | E
-Cnut | Canute | Cnut the Great | E
+Cnut | Canute; Cnut the Great | E
 Harold Harefoot | Harold I | E
 Harthacnut | E
 William II | William Rufus | E
@@ -2322,7 +2329,7 @@ Anne Bonny | C
 Calico Jack | John Rackham; Jack Rackham | C
 Mary Read | U
 Francis Drake | Sir Francis Drake; Drake | U
-Bartholomew Roberts | Black Bart | U
+Bartholomew Roberts | Black Bart; Black Bart Roberts | U
 Jean Lafitte | Lafitte | U
 Black Sam Bellamy | Samuel Bellamy; Sam Bellamy | U
 Barbarossa | Hayreddin Barbarossa | R
@@ -2376,14 +2383,12 @@ Pierre Lafitte | E
 Dominique You | E
 Roberto Cofresí | Cofresí | E
 Edward Mansvelt | E
-Bartholomew Roberts | Black Bart Roberts | E
 Jean Fleury | E
 Murat Reis | E
 Zheng Yi | E
 Shap Ng-tsai | E
 Mary Wolverston | E
 Charlotte Badger | E
-Edward Teach | Blackbeard | E
 François l'Olonnais | L'Olonnais | L
 William Dampier | Dampier | L
 Black Caesar | L
@@ -2402,13 +2407,13 @@ Niña | U
 Pinta | U
 HMS Beagle | Beagle | U
 Mary Rose | U
-Endeavour | HMS Endeavour | R
+Endeavour | HMS Endeavour; HM Bark Endeavour | R
 USS Constitution | Old Ironsides | R
 Cutty Sark | R
 HMS Bounty | Bounty | R
 Yamato | R
 Endurance | E
-Golden Hind | E
+Golden Hind | Golden Hinde | E
 Queen Mary | RMS Queen Mary | E
 Vasa | E
 Edmund Fitzgerald | SS Edmund Fitzgerald | E
@@ -2460,7 +2465,7 @@ Susan Constant | E
 Speedwell | E
 Clotilda | E
 H. L. Hunley | Hunley | E
-CSS Virginia | Merrimack | Merrimac | E
+CSS Virginia | Merrimack; Merrimac | E
 CSS Alabama | E
 Battleship Potemkin | Potemkin | E
 Cruiser Aurora | Aurora | E
@@ -2468,7 +2473,7 @@ Mikasa | E
 Musashi | E
 Akagi | E
 Kursk | Kursk submarine | E
-ARA General Belgrano | General Belgrano | Belgrano | E
+ARA General Belgrano | General Belgrano; Belgrano | E
 HMS Sheffield | E
 USS Cole | E
 USS Pueblo | E
@@ -2494,9 +2499,6 @@ Bluenose | E
 Sea Witch | E
 Thermopylae | E
 Flying Cloud | E
-Golden Hind | Golden Hinde | E
-Endeavour | HMS Endeavour | HM Bark Endeavour | E
-Niña | Nina | E
 USS Monitor | Monitor | L
 Andrea Doria | SS Andrea Doria | L
 Amistad | La Amistad | L
@@ -2504,7 +2506,7 @@ Essex | Whaleship Essex | M
 Batavia | M
 
 ## hist-0025 | medium | Name a world leader who was assassinated
-Abraham Lincoln | Lincoln | C
+Abraham Lincoln | Lincoln; Abe Lincoln | C
 John F. Kennedy | JFK; Kennedy; John Kennedy | C
 Julius Caesar | Caesar | C
 Mahatma Gandhi | Gandhi | C
@@ -2539,7 +2541,7 @@ Alexander I of Yugoslavia | E
 Engelbert Dollfuss | Dollfuss | E
 Inukai Tsuyoshi | E
 Hara Takashi | E
-Itō Hirobumi | Ito Hirobumi | E
+Itō Hirobumi | E
 King Faisal of Saudi Arabia | King Faisal | E
 Abdullah I of Jordan | E
 Faisal II of Iraq | E
@@ -2599,8 +2601,6 @@ Alexander Obrenović | E
 Gabriel García Moreno | E
 José Antonio Remón Cantera | E
 Naser al-Din Shah Qajar | Naser al-Din Shah | E
-Mahatma Gandhi | Gandhi | E
-Abraham Lincoln | Abe Lincoln | E
 Pompey | E
 Galba | E
 Pupienus | E
@@ -2622,7 +2622,7 @@ Kim Jong-un | C
 Mao Zedong | Mao; Chairman Mao; Mao Tse-tung | C
 Fidel Castro | Castro | U
 Pol Pot | U
-Idi Amin | U
+Idi Amin | Idi Amin Dada | U
 Muammar Gaddafi | Gaddafi; Qaddafi | U
 Francisco Franco | Franco | U
 Augusto Pinochet | Pinochet | R
@@ -2664,7 +2664,7 @@ Chun Doo-hwan | E
 Ne Win | E
 Than Shwe | E
 Min Aung Hlaing | E
-Saparmurat Niyazov | Turkmenbashi | Niyazov | E
+Saparmurat Niyazov | Turkmenbashi; Niyazov | E
 Islam Karimov | E
 Nursultan Nazarbayev | E
 Gurbanguly Berdimuhamedow | E
@@ -2708,7 +2708,6 @@ Raúl Castro | E
 Plaek Phibunsongkhram | E
 Anastasio Somoza Debayle | E
 Juvénal Habyarimana | E
-Idi Amin | Idi Amin Dada | E
 Hideki Tojo | E
 Fulgencio Batista | Batista | L
 Rafael Trujillo | Trujillo | L
@@ -2718,7 +2717,7 @@ Suharto | M
 
 ## hist-0027 | hard | Name an ancient Greek city-state
 Athens | C
-Sparta | C
+Sparta | Lacedaemon | C
 Corinth | C
 Thebes | C
 Delphi | C
@@ -2735,7 +2734,6 @@ Aegina | E
 Samos | E
 Eretria | E
 Elis | E
-Sparta | Lacedaemon | E
 Messene | E
 Mantinea | E
 Phlius | E
@@ -2839,7 +2837,7 @@ American Revolution | C
 Russian Revolution | October Revolution; Bolshevik Revolution | C
 Industrial Revolution | C
 Cuban Revolution | C
-Chinese Communist Revolution | Chinese Revolution | U
+Chinese Communist Revolution | Chinese Revolution; Chinese Revolution of 1949 | U
 Haitian Revolution | U
 Mexican Revolution | U
 Iranian Revolution | Islamic Revolution | U
@@ -2866,7 +2864,7 @@ Egyptian Revolution of 1952 | E
 Tunisian Revolution | Jasmine Revolution | E
 Libyan Revolution | E
 Arab Spring | E
-Revolution of Dignity | Euromaidan | Maidan Revolution | E
+Revolution of Dignity | Euromaidan; Maidan Revolution | E
 Tulip Revolution | E
 Cedar Revolution | E
 Singing Revolution | E
@@ -2880,7 +2878,7 @@ Belgian Revolution | E
 May Revolution | E
 Algerian Revolution | Algerian War of Independence | E
 Hungarian Revolution of 1848 | E
-German Revolution of 1918–1919 | German Revolution | November Revolution | E
+German Revolution of 1918–1919 | German Revolution; November Revolution | E
 Spanish Revolution of 1936 | E
 5 October 1910 Revolution | Portuguese Revolution of 1910 | E
 Green Revolution | E
@@ -2900,33 +2898,31 @@ Greek War of Independence | Greek Revolution | E
 Irish Revolution | E
 Saffron Revolution | E
 Sudanese Revolution | E
-Russian Revolution of 1905 | Revolution of 1905 | E
 Brazilian Revolution of 1930 | Revolution of 1930 | E
-Chinese Communist Revolution | Chinese Revolution of 1949 | E
 Nepalese Revolution | E
 Xinhai Revolution | 1911 Revolution | L
-Russian Revolution of 1905 | 1905 Revolution | L
+Russian Revolution of 1905 | 1905 Revolution; Revolution of 1905 | L
 Rose Revolution | L
 Revolutions of 1848 | Spring of Nations | M
 Sandinista Revolution | Nicaraguan Revolution | M
 
 ## hist-0029 | easy | Name a Renaissance artist
 Leonardo da Vinci | Leonardo; da Vinci | C
-Michelangelo | Michelangelo Buonarroti | C
-Raphael | Raffaello Sanzio | C
+Michelangelo | Michelangelo Buonarroti; Buonarroti | C
+Raphael | Raffaello Sanzio; Raffaello | C
 Donatello | C
 Sandro Botticelli | Botticelli | C
-Titian | Tiziano | U
+Titian | Tiziano; Tiziano Vecellio | U
 Albrecht Dürer | Dürer | U
 Jan van Eyck | van Eyck | U
 Hieronymus Bosch | Bosch | U
 Filippo Brunelleschi | Brunelleschi | R
 Giotto | Giotto di Bondone | R
 Pieter Bruegel the Elder | Bruegel; Brueghel | R
-Hans Holbein the Younger | Holbein | R
+Hans Holbein the Younger | Holbein; Hans Holbein | R
 Tintoretto | R
 Masaccio | E
-Fra Angelico | E
+Fra Angelico | Guido di Pietro | E
 Paolo Veronese | Veronese | E
 Andrea Mantegna | Mantegna | E
 Piero della Francesca | E
@@ -2997,11 +2993,6 @@ Pisanello | E
 Bernardino Luini | E
 Francesco Primaticcio | E
 Pieter Bruegel the Younger | E
-Fra Angelico | Guido di Pietro | E
-Leonardo da Vinci | Leonardo da Vinci | E
-Titian | Tiziano Vecellio | E
-Hans Holbein the Younger | Hans Holbein | E
-Raphael | Raffaello | E
 Caterina van Hemessen | E
 Levina Teerlinc | E
 Nicholas Hilliard | E
@@ -3046,18 +3037,18 @@ Jamaica | U
 Egypt | U
 Pakistan | U
 Singapore | R
-Malaysia | R
-Ghana | R
+Malaysia | Malaya | R
+Ghana | Gold Coast | R
 Sri Lanka | Ceylon | R
 Bangladesh | R
-Zimbabwe | Rhodesia | R
+Zimbabwe | Rhodesia; Southern Rhodesia | R
 Cyprus | E
 Malta | E
 Uganda | E
 Myanmar | Burma | E
 Iraq | E
 Antigua and Barbuda | E
-Bahamas | The Bahamas | E
+Bahamas | E
 Bahrain | E
 Barbados | E
 Brunei | E
@@ -3077,9 +3068,9 @@ Nauru | E
 Palestine | E
 Papua New Guinea | PNG | E
 Qatar | E
-Saint Kitts and Nevis | St Kitts and Nevis | Saint Kitts; St Kitts | E
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | E
 Saint Lucia | St Lucia | E
-Saint Vincent and the Grenadines | St Vincent and the Grenadines | Saint Vincent; St Vincent | E
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | E
 Samoa | E
 Seychelles | E
 Sierra Leone | E
@@ -3087,23 +3078,17 @@ Solomon Islands | E
 Somalia | E
 South Sudan | E
 Sudan | E
-Tanzania | Tanganyika | Zanzibar | E
+Tanzania | Tanganyika; Zanzibar | E
 Tonga | E
 Trinidad and Tobago | Trinidad | E
 Tuvalu | E
-United Arab Emirates | UAE | Trucial States | E
+United Arab Emirates | UAE; Trucial States | E
 Vanuatu | New Hebrides | E
 Yemen | Aden | E
 Zambia | Northern Rhodesia | E
-Zimbabwe | Southern Rhodesia | E
-Ghana | Gold Coast | E
-Belize | British Honduras | E
-Botswana | Bechuanaland | E
-Guyana | British Guiana | E
-Malaysia | Malaya | E
-Belize | L
-Guyana | L
-Botswana | L
+Belize | British Honduras | L
+Guyana | British Guiana | L
+Botswana | Bechuanaland | L
 Gambia | M
 Fiji | M
 
@@ -3112,7 +3097,7 @@ Abraham Lincoln | Lincoln | C
 Ulysses S. Grant | Grant | C
 Robert E. Lee | Lee | C
 Stonewall Jackson | Thomas Jackson | C
-Jefferson Davis | C
+Jefferson Davis | Jeff Davis | C
 William Tecumseh Sherman | Sherman | U
 Frederick Douglass | Douglass | U
 Harriet Tubman | Tubman | U
@@ -3199,7 +3184,6 @@ Clement Vallandigham | E
 Susie King Taylor | E
 Louisa May Alcott | E
 Hiram Berdan | E
-Jefferson Davis | Jeff Davis | E
 Kate Warne | E
 Pauline Cushman | E
 Martin Delany | E
@@ -3361,7 +3345,7 @@ Formosus | M
 
 ## hist-0033 | easy | Name a famous historical document
 Declaration of Independence | C
-Magna Carta | C
+Magna Carta | Great Charter | C
 US Constitution | Constitution; United States Constitution | C
 Bill of Rights | C
 Emancipation Proclamation | C
@@ -3371,9 +3355,9 @@ Treaty of Versailles | U
 Dead Sea Scrolls | U
 Universal Declaration of Human Rights | UDHR | U
 Code of Hammurabi | R
-Domesday Book | R
+Domesday Book | Domesday | R
 Ninety-five Theses | 95 Theses | R
-Federalist Papers | R
+Federalist Papers | The Federalist | R
 Mayflower Compact | R
 Articles of Confederation | E
 Declaration of the Rights of Man and of the Citizen | Rights of Man | E
@@ -3399,7 +3383,7 @@ Petition of Right | E
 Acts of Union | Act of Union | E
 Act of Settlement | E
 Habeas Corpus Act | E
-United Nations Charter | UN Charter | Charter of the United Nations | E
+United Nations Charter | UN Charter; Charter of the United Nations | E
 Atlantic Charter | E
 Geneva Conventions | E
 Kellogg-Briand Pact | E
@@ -3420,7 +3404,7 @@ North Atlantic Treaty | NATO Treaty | E
 Warsaw Pact | E
 Schengen Agreement | E
 Constitution of Medina | E
-Corpus Juris Civilis | Code of Justinian | Justinian Code | E
+Corpus Juris Civilis | Code of Justinian; Justinian Code | E
 Napoleonic Code | Code Napoléon | E
 Edicts of Ashoka | E
 Cyrus Cylinder | E
@@ -3461,9 +3445,6 @@ Treaty of Greenville | E
 Treaty of Nerchinsk | E
 Treaty of Amiens | E
 Emancipation Edict | E
-Magna Carta | Great Charter | E
-Ninety-five Theses | Ninety-Five Theses | E
-Domesday Book | Domesday | E
 Wannsee Protocol | E
 Long Telegram | E
 Fourteen Points | E
@@ -3486,7 +3467,6 @@ Draconian Laws | Draco's Laws | E
 Codex Sinaiticus | E
 Book of the Dead | E
 Popol Vuh | E
-Federalist Papers | The Federalist | E
 Balfour Declaration | L
 Edict of Nantes | L
 Peace of Westphalia | Treaty of Westphalia | L
@@ -3494,11 +3474,11 @@ Twelve Tables | M
 Edict of Milan | M
 
 ## hist-0034 | medium | Name a famous Native American from history
-Sitting Bull | C
-Crazy Horse | C
-Geronimo | C
-Pocahontas | C
-Sacagawea | C
+Sitting Bull | Tatanka Iyotake | C
+Crazy Horse | Tasunka Witko | C
+Geronimo | Goyathlay | C
+Pocahontas | Matoaka | C
+Sacagawea | Sacajawea | C
 Tecumseh | U
 Squanto | Tisquantum | U
 Chief Joseph | U
@@ -3514,7 +3494,7 @@ Quanah Parker | E
 Black Elk | E
 Wilma Mankiller | E
 Powhatan | Wahunsenacawh | E
-Chief Seattle | Seattle | Si'ahl | E
+Chief Seattle | Seattle; Si'ahl | E
 Spotted Tail | E
 Rain-in-the-Face | E
 Gall | E
@@ -3568,27 +3548,20 @@ Kicking Bear | E
 Billy Bowlegs | E
 Alexander McGillivray | E
 Susan La Flesche Picotte | E
-Zitkala-Ša | Zitkala-Sa | E
+Zitkala-Ša | E
 Russell Means | E
 Dennis Banks | E
 Chester Nez | E
 Lone Wolf | E
 Satank | E
 Ten Bears | E
-Pocahontas | Matoaka | E
-Sacagawea | Sacajawea | E
-Squanto | Tisquantum | E
-Sitting Bull | Tatanka Iyotake | E
-Crazy Horse | Tasunka Witko | E
-Geronimo | Goyathlay | E
 Big Tree | E
 Hole in the Day | E
 Shabbona | E
 Wabasha | E
-Metacom | King Philip | Metacomet | E
 Standing Bear | L
 Manuelito | L
-Metacom | King Philip | L
+Metacom | King Philip; Metacomet | L
 Hiawatha | M
 Ohiyesa | Charles Eastman | M
 
@@ -3601,7 +3574,7 @@ Howard Hughes | C
 Chuck Yeager | Yeager | U
 Louis Blériot | Blériot | U
 Bessie Coleman | U
-Montgolfier brothers | Montgolfier | U
+Montgolfier brothers | Montgolfier; Joseph Montgolfier; Étienne Montgolfier | U
 Igor Sikorsky | Sikorsky | R
 Alberto Santos-Dumont | Santos-Dumont | R
 Glenn Curtiss | Curtiss | R
@@ -3628,7 +3601,7 @@ Alliott Verdon Roe | A. V. Roe | E
 Geoffrey de Havilland | de Havilland | E
 Thomas Sopwith | Sopwith | E
 Charles Rolls | E
-Alcock and Brown | John Alcock | Arthur Whitten Brown | E
+Alcock and Brown | John Alcock; Arthur Whitten Brown | E
 Raymonde de Laroche | E
 Hélène Dutrieu | E
 Katharine Wright | E
@@ -3645,7 +3618,7 @@ Ross Smith | E
 Hugo Junkers | Junkers | E
 Anthony Fokker | Fokker | E
 Claude Dornier | Dornier | E
-Ferdinand von Zeppelin | Count Zeppelin | Zeppelin | E
+Ferdinand von Zeppelin | Count Zeppelin; Zeppelin | E
 Juan de la Cierva | E
 Henri Coandă | Coanda | E
 Frank Whittle | Whittle | E
@@ -3660,7 +3633,7 @@ Robert Esnault-Pelterie | E
 Louis Breguet | E
 Billy Mitchell | E
 Floyd Bennett | E
-Richard E. Byrd | Byrd | Richard Byrd | E
+Richard E. Byrd | Byrd; Richard Byrd | E
 Cal Rodgers | Calbraith Perry Rodgers | E
 Lincoln Beachey | E
 Eugene Ely | E
@@ -3676,7 +3649,6 @@ Jacques Charles | E
 Sophie Blanchard | E
 Jean-Pierre Blanchard | E
 Henri Giffard | E
-Montgolfier brothers | Joseph Montgolfier | Étienne Montgolfier | E
 Nancy Harkness Love | E
 Anne Morrow Lindbergh | E
 Louise Thaden | E
@@ -3696,9 +3668,6 @@ Ruth Nichols | E
 Willa Brown | E
 Hubert Wilkins | E
 Frederick Handley Page | Handley Page | E
-Louis Blériot | Bleriot | E
-Alberto Santos-Dumont | Santos Dumont | E
-Antoine de Saint-Exupéry | Saint-Exupery | E
 Antoine de Saint-Exupéry | Saint-Exupéry | L
 Beryl Markham | L
 Harriet Quimby | L
@@ -3823,29 +3792,29 @@ Annie Kenney | M
 Matilda Joslyn Gage | M
 
 ## hist-0037 | hard | Name a historical ruler known as "the Great"
-Alexander the Great | Alexander | C
-Peter the Great | C
-Catherine the Great | C
-Alfred the Great | C
-Frederick the Great | C
-Charlemagne | Charles the Great | U
-Cyrus the Great | U
-Constantine the Great | U
-Herod the Great | U
-Ramesses the Great | Ramesses II; Ramses II | R
+Alexander the Great | Alexander; Alexander III of Macedon | C
+Peter the Great | Peter I | C
+Catherine the Great | Catherine II | C
+Alfred the Great | Alfred | C
+Frederick the Great | Frederick II of Prussia | C
+Charlemagne | Charles the Great; Karl der Große | U
+Cyrus the Great | Cyrus II | U
+Constantine the Great | Constantine | U
+Herod the Great | Herod | U
+Ramesses the Great | Ramesses II; Ramses II; Ramesses | R
 Akbar the Great | Akbar | R
 Darius the Great | Darius I | R
 Ashoka the Great | Ashoka | R
-Kamehameha the Great | Kamehameha I | E
+Kamehameha the Great | Kamehameha I; Kamehameha | E
 Casimir the Great | Casimir III | E
-Cnut the Great | Canute the Great | E
+Cnut the Great | Canute the Great; Canute | E
 Otto the Great | Otto I | E
-Pope Gregory the Great | Gregory the Great | Gregory I | E
-Pope Leo the Great | Leo the Great | Leo I | E
+Pope Gregory the Great | Gregory the Great; Gregory I | E
+Pope Leo the Great | Leo the Great; Leo I | E
 Sargon the Great | Sargon of Akkad | E
 Tigranes the Great | Tigranes II | E
 Mithridates the Great | Mithridates VI | E
-Abbas the Great | Abbas I | Shah Abbas | E
+Abbas the Great | Abbas I; Shah Abbas | E
 Rajaraja the Great | Rajaraja Chola I | E
 Kanishka the Great | Kanishka | E
 Sejong the Great | Sejong | E
@@ -3853,9 +3822,9 @@ Gwanggaeto the Great | Gwanggaeto | E
 Ram Khamhaeng the Great | Ramkhamhaeng | E
 Taksin the Great | King Taksin | E
 Naresuan the Great | Naresuan | E
-Chulalongkorn the Great | Chulalongkorn | Rama V | E
-Bhumibol the Great | Bhumibol Adulyadej | Rama IX | E
-Vladimir the Great | Vladimir I | Saint Vladimir | E
+Chulalongkorn the Great | Chulalongkorn; Rama V | E
+Bhumibol the Great | Bhumibol Adulyadej; Rama IX | E
+Vladimir the Great | Vladimir I; Saint Vladimir | E
 Louis the Great | Louis I of Hungary | E
 Stephen the Great | Stephen III of Moldavia | E
 Tamar the Great | Queen Tamar | E
@@ -3863,45 +3832,23 @@ Simeon the Great | Simeon I | E
 Rhodri the Great | Rhodri Mawr | E
 Alfonso the Great | Alfonso III of Asturias | E
 Sancho the Great | Sancho III of Navarre | E
-Peter the Great | Peter I | E
-Catherine the Great | Catherine II | E
-Frederick the Great | Frederick II of Prussia | E
 Great Elector | Frederick William the Great Elector | E
 Theodosius the Great | Theodosius I | E
 Justinian the Great | Justinian I | E
 Ferdinand the Great | Ferdinand I of León | E
 Peter III of Aragon | Peter the Great of Aragon | E
 Valdemar the Great | Valdemar I | E
-Herod the Great | Herod | E
-Cyrus the Great | Cyrus II | E
-Constantine the Great | Constantine | E
-Alfred the Great | Alfred | E
-Cnut the Great | Canute | E
 Hugh the Great | E
-Antiochus the Great | Antiochus III | E
-Ashoka the Great | Ashoka | E
-Akbar the Great | Akbar | E
-Darius the Great | Darius I | E
-Kamehameha the Great | Kamehameha | E
-Casimir the Great | Casimir III | E
-Otto the Great | Otto I | E
-Ivan the Great | Ivan III | E
-Theodoric the Great | Theodoric | E
-Shapur the Great | Shapur II | E
-Llywelyn the Great | Llywelyn ab Iorwerth | E
-Ramesses the Great | Ramesses | E
-Charlemagne | Charles the Great | Karl der Große | E
-Alexander the Great | Alexander III of Macedon | E
 Ivan the Great | Ivan III | L
 Antiochus the Great | Antiochus III | L
-Theodoric the Great | L
+Theodoric the Great | Theodoric | L
 Shapur the Great | Shapur II | M
-Llywelyn the Great | M
+Llywelyn the Great | Llywelyn ab Iorwerth | M
 
 ## hist-0038 | medium | Name a US Supreme Court justice
 notes: Justices through 2025
 Ruth Bader Ginsburg | RBG; Ginsburg | C
-Clarence Thomas | C
+Clarence Thomas | Thomas | C
 Sonia Sotomayor | Sotomayor | C
 Brett Kavanaugh | Kavanaugh | C
 Amy Coney Barrett | Barrett | C
@@ -3909,18 +3856,18 @@ John Roberts | Roberts | C
 Thurgood Marshall | U
 Antonin Scalia | Scalia | U
 Sandra Day O'Connor | O'Connor | U
-Ketanji Brown Jackson | U
+Ketanji Brown Jackson | KBJ | U
 Neil Gorsuch | Gorsuch | U
 Samuel Alito | Alito | U
 Elena Kagan | Kagan | U
 Stephen Breyer | Breyer | R
-Anthony Kennedy | R
+Anthony Kennedy | Kennedy | R
 John Marshall | R
-Earl Warren | R
+Earl Warren | Warren | R
 William Rehnquist | Rehnquist | E
 Oliver Wendell Holmes Jr. | Oliver Wendell Holmes | E
 David Souter | Souter | E
-John Paul Stevens | E
+John Paul Stevens | Stevens | E
 John Rutledge | E
 William Cushing | E
 James Wilson | E
@@ -3989,7 +3936,7 @@ Pierce Butler | E
 Edward Terry Sanford | E
 Harlan F. Stone | Harlan Fiske Stone | E
 Owen Roberts | E
-Benjamin N. Cardozo | Cardozo | Benjamin Cardozo | E
+Benjamin N. Cardozo | Cardozo; Benjamin Cardozo | E
 Hugo Black | E
 Stanley Forman Reed | Stanley Reed | E
 Felix Frankfurter | Frankfurter | E
@@ -3999,23 +3946,18 @@ James F. Byrnes | E
 Robert H. Jackson | Robert Jackson | E
 Wiley Rutledge | E
 Harold Hitz Burton | Harold Burton | E
-Fred M. Vinson | Vinson | Fred Vinson | E
+Fred M. Vinson | Vinson; Fred Vinson | E
 Tom C. Clark | Tom Clark | E
 Sherman Minton | E
 John Marshall Harlan II | E
-William J. Brennan Jr. | William Brennan | Brennan | E
+William J. Brennan Jr. | William Brennan; Brennan | E
 Charles Evans Whittaker | E
 Potter Stewart | Stewart | E
 Byron White | Whizzer White | E
 Arthur Goldberg | Goldberg | E
 Abe Fortas | Fortas | E
-Warren E. Burger | Warren Burger | Burger | E
-Lewis F. Powell Jr. | Lewis Powell | Powell | E
-Earl Warren | Warren | E
-Clarence Thomas | Thomas | E
-Anthony Kennedy | Kennedy | E
-John Paul Stevens | Stevens | E
-Ketanji Brown Jackson | KBJ | E
+Warren E. Burger | Warren Burger; Burger | E
+Lewis F. Powell Jr. | Lewis Powell; Powell | E
 Louis Brandeis | Brandeis | L
 William Howard Taft | Taft | L
 John Jay | L
@@ -4023,40 +3965,32 @@ Roger Taney | Taney | M
 Harry Blackmun | Blackmun | M
 
 ## hist-0039 | easy | Name a famous figure from the Wild West
-Billy the Kid | C
-Jesse James | C
-Wyatt Earp | C
-Buffalo Bill | Buffalo Bill Cody; William Cody | C
-Annie Oakley | C
-Wild Bill Hickok | C
-Doc Holliday | U
-Calamity Jane | U
-Butch Cassidy | U
-Sundance Kid | U
+Billy the Kid | William H. Bonney; Henry McCarty | C
+Jesse James | Jesse Woodson James | C
+Wyatt Earp | Wyatt Berry Stapp Earp | C
+Buffalo Bill | Buffalo Bill Cody; William Cody; William F. Cody | C
+Annie Oakley | Phoebe Ann Mosey | C
+Wild Bill Hickok | James Butler Hickok | C
+Doc Holliday | John Henry Holliday | U
+Calamity Jane | Martha Jane Cannary | U
+Butch Cassidy | Robert LeRoy Parker | U
+Sundance Kid | Harry Longabaugh | U
 Davy Crockett | U
-Kit Carson | R
-Bat Masterson | R
-Pat Garrett | R
-Belle Starr | R
+Kit Carson | Christopher Carson | R
+Bat Masterson | William Barclay Masterson | R
+Pat Garrett | Patrick Garrett | R
+Belle Starr | Myra Belle Shirley | R
 Judge Roy Bean | Roy Bean | E
 Bass Reeves | E
 John Wesley Hardin | E
 Black Bart | Charles Boles | E
-Billy the Kid | William H. Bonney | Henry McCarty | E
-Sundance Kid | Harry Longabaugh | E
-Butch Cassidy | Robert LeRoy Parker | E
-Doc Holliday | John Henry Holliday | E
-Wild Bill Hickok | James Butler Hickok | E
-Calamity Jane | Martha Jane Cannary | E
-Annie Oakley | Phoebe Ann Mosey | E
-Bat Masterson | William Barclay Masterson | E
 Virgil Earp | E
 Morgan Earp | E
 Frank James | E
 Cole Younger | E
 Bob Ford | Robert Ford | E
 Sam Bass | E
-Dalton Gang | Daltons | Emmett Dalton | E
+Dalton Gang | Daltons; Emmett Dalton | E
 Clay Allison | E
 Ben Thompson | E
 King Fisher | E
@@ -4089,7 +4023,7 @@ Tiburcio Vásquez | E
 Gregorio Cortez | E
 Geronimo | E
 Crazy Horse | E
-George Armstrong Custer | Custer | George Custer | E
+George Armstrong Custer | Custer; George Custer | E
 Charles Goodnight | E
 Oliver Loving | E
 John Chisum | E
@@ -4099,19 +4033,12 @@ Jim Beckwourth | E
 Hugh Glass | E
 Liver-Eating Johnson | E
 Texas Jack Omohundro | E
-Isaac Parker | Judge Isaac Parker | Hanging Judge | E
+Isaac Parker | Judge Isaac Parker; Hanging Judge | E
 Henry Starr | E
 Cherokee Bill | E
 Bill Longley | E
 Jedediah Smith | E
 Cochise | E
-Wyatt Earp | Wyatt Berry Stapp Earp | E
-Jesse James | Jesse Woodson James | E
-Buffalo Bill | Buffalo Bill Cody | William F. Cody | E
-Pat Garrett | Patrick Garrett | E
-Kit Carson | Christopher Carson | E
-Belle Starr | Myra Belle Shirley | E
-Judge Roy Bean | Roy Bean | E
 Rose Dunn | Rose of Cimarron | E
 Cattle Annie | E
 Little Britches | E
@@ -4119,13 +4046,12 @@ Elfego Baca | E
 Commodore Perry Owens | E
 Rufus Buck | E
 Jim Miller | Killin' Jim Miller | E
-Ike Clanton | Joseph Isaac Clanton | E
 Mattie Earp | E
 Daniel Boone | E
 Jim Bowie | E
 Sam Houston | E
 Johnny Ringo | L
-Ike Clanton | L
+Ike Clanton | Joseph Isaac Clanton | L
 Pearl Hart | L
 Black Jack Ketchum | M
 Tom Horn | M
@@ -4236,7 +4162,6 @@ Cahokia | E
 Lothal | E
 Dholavira | E
 Ravenna | E
-Mohenjo-daro | Mohenjo-Daro | E
 Thessalonica | E
 Nicaea | E
 Nicomedia | E
