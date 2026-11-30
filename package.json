@@ -20,7 +20,8 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "prisma db seed",
-    "sim": "tsx scripts/sim.ts"
+    "sim": "tsx scripts/sim.ts",
+    "dev:reset-day": "tsx scripts/dev-reset-day.ts"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
