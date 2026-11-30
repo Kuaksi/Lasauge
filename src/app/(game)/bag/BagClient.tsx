@@ -178,7 +178,8 @@ export function BagClient() {
         </div>
       </div>
 
-      {/* tabs: gear bag / cosmetics collection */}
+      {/* right column on PC: tabs + gear bag / cosmetics collection, next to the equipment */}
+      <div className="min-w-0">
       <div role="tablist" aria-label="Bag sections" className="mt-3 flex gap-1.5 lg:mt-0">
         {(["gear", "cosmetics"] as const).map((t) => (
           <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={cn("btn-pixel px-3 py-1.5 font-pixel text-[13px]", tab === t ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>
@@ -280,6 +281,7 @@ export function BagClient() {
           </Button>
         )}
       </div>}
+      </div>
 
       <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && locked(sel.slot) ? `Unlocks at Lv ${SLOT_META[sel.slot].unlockLevel}` : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
         {sel && (
