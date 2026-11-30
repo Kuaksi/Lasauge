@@ -7,6 +7,7 @@ import { useGame } from "@/components/game/GameContext";
 import { Button, Panel, cn, useToast } from "@/components/ui";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { play } from "@/lib/client/sfx";
+import { BackToBattle } from "@/components/game/BackToBattle";
 
 interface RaidState {
   id: string;
@@ -95,6 +96,7 @@ export function RaidClient() {
 
   return (
     <div className="space-y-4 px-3 pb-8 pt-3 lg:px-0">
+      <BackToBattle />
       {/* boss stage */}
       <section aria-label="Raid boss" className="relative overflow-hidden rounded-[10px] border-4 border-[#3a1f2a] bg-[radial-gradient(ellipse_at_50%_80%,#5a2a3a_0%,#2a1622_55%,#140a12_100%)] p-3 shadow-[0_4px_0_#1a0c12]">
         <div className="flex items-start justify-between gap-2">

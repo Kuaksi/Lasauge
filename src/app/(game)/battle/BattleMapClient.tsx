@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Panel, cn } from "@/components/ui";
+import { BackToBattle } from "@/components/game/BackToBattle";
 
 interface MapData {
   highestStage: number;
@@ -40,6 +41,7 @@ export function BattleMapClient() {
   const next = data.highestStage + 1;
   return (
     <div className="space-y-4 px-3 pb-6 pt-3 lg:grid lg:grid-cols-2 lg:items-start lg:gap-5 lg:space-y-0 lg:px-0">
+      <BackToBattle className="lg:col-span-2" />
       <div className="flex items-center justify-between font-pixel text-[13px] lg:col-span-2">
         <span>⭐ Power <b className="text-gold-300">{data.power}</b></span>
         <span className="text-[#8fc3ff]">⚡ {data.stamina.remaining}/{data.stamina.max} attempts</span>

@@ -9,6 +9,7 @@ import type { Appearance } from "@/lib/character/appearance";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { ARENA, RANKS } from "@/lib/arena/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
+import { BackToBattle } from "@/components/game/BackToBattle";
 
 type Mode = "hero" | "trivia";
 interface Rating { rating: number; wins: number; losses: number; rank?: string }
@@ -77,6 +78,7 @@ export function ArenaClient() {
 
   return (
     <div className="space-y-4 px-3 pb-8 pt-3 lg:px-0">
+      <BackToBattle />
       <section className="grid grid-cols-2 gap-2">
         {(["hero", "trivia"] as Mode[]).map((m) => (
           <div key={m} className="rounded-[10px] border-4 border-[#24304d] bg-[#2f3f66] p-2 text-center">

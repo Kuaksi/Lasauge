@@ -162,8 +162,8 @@ export function HubScene() {
           </Button>
         </Link>
         <div className="grid grid-cols-2 gap-3">
-          <Link href="/battle"><Button block variant="red" icon="⚔">Battle</Button></Link>
-          <Link href="/bag"><Button block variant="wood" icon="🎒">Bag</Button></Link>
+          <Link href="/fight"><Button block variant="red" icon="⚔">Battle</Button></Link>
+          <Link href="/ranks"><Button block variant="wood" icon="🏆">Leaderboard</Button></Link>
         </div>
       </div>
       <style>{`
