@@ -5,10 +5,10 @@ import { HubScene } from "./HubScene";
 export const metadata = { title: "Town Square" };
 
 export default async function HubPage() {
-  const user = await requireUser();
+  await requireUser();
   return (
     <Suspense>
-      <HubScene emailVerified={user.emailVerified} />
+      <HubScene />
     </Suspense>
   );
 }

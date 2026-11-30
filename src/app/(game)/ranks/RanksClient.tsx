@@ -6,6 +6,9 @@ import { Panel, cn } from "@/components/ui";
 import { parseAppearance } from "@/lib/character/appearance";
 import { CLASSES, CLASS_IDS, type ClassId } from "@/lib/character/classes";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
+import { TOTAL_STAGES, stageSpec } from "@/lib/combat/stages";
+
+const BOSSES = Array.from({ length: TOTAL_STAGES }, (_, i) => stageSpec(i + 1));
 
 interface Row { rank: number; name: string; cls: ClassId; level: number; score: number; appearance: unknown; gear: EquippedTiers }
 interface Board { rows: Row[]; me: Row | null; myRank: number | null; total: number }
@@ -14,7 +17,7 @@ const TABS = [
   { kind: "today", label: "Today" },
   { kind: "week", label: "Week" },
   { kind: "alltime", label: "All-Time" },
-  { kind: "stage", label: "Deepest" },
+  { kind: "stage", label: "Raids" },
 ] as const;
 
 export function RanksClient() {
@@ -29,7 +32,8 @@ export function RanksClient() {
       alive = false;
     };
   }, [kind]);
-  const unit = kind === "stage" ? "stage" : "pts";
+  const raid = kind.startsWith("raid:") ? BOSSES[Number(kind.slice(5)) - 1] : null;
+  const unit = kind === "stage" ? "boss" : raid ? "turns" : "pts";
   return (
     <div className="px-3 pb-6 pt-3">
       <div role="tablist" aria-label="Leaderboards" className="flex flex-wrap gap-1.5">
@@ -40,12 +44,16 @@ export function RanksClient() {
           <option value="">By class…</option>
           {CLASS_IDS.map((c) => <option key={c} value={`class:${c}`}>{CLASSES[c].icon} {CLASSES[c].name}</option>)}
         </select>
+        <select aria-label="Fastest boss win" value={raid ? kind : ""} onChange={(e) => { if (e.target.value) { setBoard(null); setKind(e.target.value); } }} className="border-[3px] border-[#140d08] bg-night-700 px-1 font-pixel text-[12px] text-[#f4ecd8]">
+          <option value="">Fastest win vs…</option>
+          {BOSSES.map((b) => <option key={b.id} value={`raid:${b.id}`}>{b.id}. {b.name}</option>)}
+        </select>
       </div>
-      <Panel title={kind === "today" ? "Today's Champions" : kind === "week" ? "This Week" : kind === "stage" ? "Deepest Stage Cleared" : kind.startsWith("class:") ? `${CLASSES[kind.slice(6) as ClassId].name} Legends` : "All-Time"} className="mt-10">
+      <Panel title={kind === "today" ? "Today's Champions" : kind === "week" ? "This Week" : kind === "stage" ? "Furthest Boss Beaten" : raid ? `Fastest vs ${raid.name}` : kind.startsWith("class:") ? `${CLASSES[kind.slice(6) as ClassId].name} Legends` : "All-Time"} className="mt-10">
         {!board ? (
           <p className="text-center font-pixel text-gold-300">Loading…</p>
         ) : board.rows.length === 0 ? (
-          <p className="text-center text-[14px]">No verified heroes here yet. Be the first!</p>
+          <p className="text-center text-[14px]">Nobody here yet. Be the first!</p>
         ) : (
           <ol className="space-y-1">
             {[...board.rows, ...(board.me ? [board.me] : [])].map((r, i) => (
@@ -57,7 +65,9 @@ export function RanksClient() {
                 <Link href={`/u/${encodeURIComponent(r.name)}`} className="min-w-0 flex-1 truncate text-[15px] underline-offset-2 hover:underline">
                   {r.name} <span className="text-[12px] text-[#c9c3b6]">{CLASSES[r.cls].icon} Lv {r.level}</span>
                 </Link>
-                <span className="font-pixel text-[15px] text-gold-300">{r.score} <span className="text-[10px] text-[#c9c3b6]">{unit}</span></span>
+                <span className="font-pixel text-[15px] text-gold-300">
+                  {kind === "stage" ? <span className="text-[12px]">{BOSSES[r.score - 1]?.name ?? r.score} <span className="text-[10px] text-[#c9c3b6]">#{r.score}</span></span> : <>{r.score} <span className="text-[10px] text-[#c9c3b6]">{unit}</span></>}
+                </span>
               </li>
             ))}
           </ol>

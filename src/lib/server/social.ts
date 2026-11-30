@@ -1,4 +1,5 @@
 import "server-only";
+import { TOTAL_STAGES } from "@/lib/combat/stages";
 import { createDrop } from "./drops";
 import { parseAppearance } from "@/lib/character/appearance";
 import { CLASS_IDS, fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
@@ -14,7 +15,7 @@ import { db } from "./db";
 import { applyXp } from "./progression";
 import { itemView } from "./run";
 
-export type BoardKind = "today" | "week" | "alltime" | "stage" | `class:${ClassId}`;
+export type BoardKind = "today" | "week" | "alltime" | "stage" | `class:${ClassId}` | `raid:${number}`;
 
 interface BoardRow { characterId: string; name: string; cls: ClassId; level: number; score: number; appearance: unknown; gear: Record<string, string> }
 
@@ -38,7 +39,7 @@ export async function leaderboard(kind: BoardKind, meId: string | null, limit = 
     rows = await db.$queryRaw`
       SELECT r."characterId", r."totalScore"::int AS score FROM "Run" r
       JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
-      WHERE r."dayKey" = ${today} AND r."finishedAt" IS NOT NULL AND u."emailVerified" = true
+      WHERE r."dayKey" = ${today} AND r."finishedAt" IS NOT NULL
       ORDER BY r."totalScore" DESC, r."finishedAt" ASC LIMIT 500`;
   } else if (kind === "week" || kind === "alltime" || kind.startsWith("class:")) {
     const since = kind === "week" ? addDays(today, -6) : "0000-00-00";
@@ -47,17 +48,23 @@ export async function leaderboard(kind: BoardKind, meId: string | null, limit = 
       ? await db.$queryRaw`
         SELECT r."characterId", SUM(r."finalScore")::int AS score FROM "Run" r
         JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
-        WHERE r."dayKey" >= ${since} AND r."finishedAt" IS NOT NULL AND u."emailVerified" = true AND c."class"::text = ${cls}
+        WHERE r."dayKey" >= ${since} AND r."finishedAt" IS NOT NULL AND c."class"::text = ${cls}
         GROUP BY r."characterId" ORDER BY score DESC LIMIT 500`
       : await db.$queryRaw`
         SELECT r."characterId", SUM(r."finalScore")::int AS score FROM "Run" r
         JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
-        WHERE r."dayKey" >= ${since} AND r."finishedAt" IS NOT NULL AND u."emailVerified" = true
+        WHERE r."dayKey" >= ${since} AND r."finishedAt" IS NOT NULL
         GROUP BY r."characterId" ORDER BY score DESC LIMIT 500`;
+  } else if (kind.startsWith("raid:")) {
+    // Fastest win (fewest turns) against one boss.
+    const stageId = Number(kind.slice(5));
+    rows = await db.$queryRaw`
+      SELECT p."characterId", p."bestTicks"::int AS score FROM "StageProgress" p
+      WHERE p."stageId" = ${stageId} ORDER BY p."bestTicks" ASC, p."clearedAt" ASC LIMIT 500`;
   } else if (kind === "stage") {
     rows = await db.$queryRaw`
       SELECT c.id AS "characterId", c."highestStage"::int AS score FROM "Character" c JOIN "user" u ON u.id = c."userId"
-      WHERE u."emailVerified" = true AND c."highestStage" > 0 ORDER BY c."highestStage" DESC, c.level DESC, c."updatedAt" ASC LIMIT 500`;
+      WHERE c."highestStage" > 0 ORDER BY c."highestStage" DESC, c.level DESC, c."updatedAt" ASC LIMIT 500`;
   }
   const myIndex = meId ? rows.findIndex((r) => r.characterId === meId) : -1;
   const top = await decorate(rows.slice(0, limit));
@@ -65,7 +72,14 @@ export async function leaderboard(kind: BoardKind, meId: string | null, limit = 
   return { kind, rows: top.map((r, i) => ({ ...r, rank: i + 1 })), me: me ? { ...me, rank: myIndex + 1 } : null, myRank: myIndex >= 0 ? myIndex + 1 : null, total: rows.length };
 }
 
-export const BOARD_KINDS: BoardKind[] = ["today", "week", "alltime", "stage", ...CLASS_IDS.map((c) => `class:${c}` as BoardKind)];
+export const BOARD_KINDS: BoardKind[] = [
+  "today",
+  "week",
+  "alltime",
+  "stage",
+  ...CLASS_IDS.map((c) => `class:${c}` as BoardKind),
+  ...Array.from({ length: TOTAL_STAGES }, (_, i) => `raid:${i + 1}` as BoardKind),
+];
 
 export async function publicProfile(name: string) {
   const c = await db.character.findUnique({ where: { nameKey: name.trim().toLowerCase() }, include: { items: { where: { equipped: true } } } });

@@ -1,7 +1,6 @@
 import "server-only";
 import { createDrop } from "./drops";
 import { randomInt } from "node:crypto";
-import { parseAppearance } from "@/lib/character/appearance";
 import { fromDbClass } from "@/lib/character/classes";
 import { replay, type InputLog } from "@/lib/combat/engine";
 import { buildProfile } from "@/lib/combat/profile";
@@ -10,7 +9,7 @@ import { TIERS, rollDropTier, unlockedSlots, type Tier } from "@/lib/game/config
 import { dayKeyFor } from "@/lib/time/day";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
-import { equippedTiers, staminaFor } from "./character";
+import { staminaFor } from "./character";
 import { db } from "./db";
 import { applyXp } from "./progression";
 import { itemView } from "./run";
@@ -54,15 +53,6 @@ export async function battleMap(character: Character) {
   };
 }
 
-/** Other real players' heroes to fill the arena as cosmetic "echoes". */
-async function echoesFor(character: Character, stageId: number) {
-  const rows = await db.$queryRaw<{ id: string }[]>`
-    SELECT c.id FROM "Character" c WHERE c.id <> ${character.id}
-    ORDER BY abs(c."highestStage" - ${stageId}) + random() * 10 LIMIT 24`;
-  if (!rows.length) return [];
-  const chars = await db.character.findMany({ where: { id: { in: rows.map((r) => r.id) } }, include: { items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true } } } });
-  return chars.map((c) => ({ name: c.name, cls: fromDbClass(c.class), appearance: parseAppearance(c.appearance), gear: equippedTiers(c.items), level: c.level }));
-}
 
 export async function startBattle(character: Character, stageId: number) {
   if (stageId < 1 || stageId > TOTAL_STAGES) throw new HttpError(400, "No such stage.");
@@ -79,8 +69,9 @@ export async function startBattle(character: Character, stageId: number) {
     });
     return tx.battleAttempt.create({ data: { characterId: c.id, stageId, seed, inputLog: [], result: "pending" } });
   });
-  const [profile, echoes] = await Promise.all([serverProfile(character), echoesFor(character, stageId)]);
-  return { attemptId: attempt.id, seed, stageId, profile, echoes };
+  // Boss raids are solo, so friends can compare how far each of them gets on their own.
+  const profile = await serverProfile(character);
+  return { attemptId: attempt.id, seed, stageId, profile, echoes: [] };
 }
 
 const MAX_INPUTS = 200;
@@ -114,8 +105,9 @@ export async function finishBattle(character: Character, attemptId: string, inpu
     await tx.stageProgress.upsert({
       where: { characterId_stageId: { characterId: c.id, stageId: stage.id } },
       create: { characterId: c.id, stageId: stage.id, bestTicks: sim.turns },
-      update: { bestTicks: { set: sim.turns } },
+      update: {},
     });
+    if (!firstClear) await tx.stageProgress.updateMany({ where: { characterId: c.id, stageId: stage.id, bestTicks: { gt: sim.turns } }, data: { bestTicks: sim.turns, clearedAt: new Date() } });
     const mult = firstClear ? 1 : 0.5;
     const rewards = { xp: Math.round(stage.rewards.xp * mult), essence: Math.round(stage.rewards.essence * mult), gold: Math.round(stage.rewards.gold * mult) };
     const xp = applyXp(c.level, c.xp, rewards.xp);

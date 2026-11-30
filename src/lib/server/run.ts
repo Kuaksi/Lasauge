@@ -354,10 +354,10 @@ export async function runResults(character: Character, dayKey: string, opts: { e
   const score = run.totalScore;
   const [{ ahead }] = await db.$queryRaw<{ ahead: bigint }[]>`
     SELECT COUNT(*) AS ahead FROM "Run" r JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
-    WHERE r."dayKey" = ${dayKey} AND r."finishedAt" IS NOT NULL AND u."emailVerified" = true AND r."totalScore" > ${score}`;
+    WHERE r."dayKey" = ${dayKey} AND r."finishedAt" IS NOT NULL AND r."totalScore" > ${score}`;
   const [{ players }] = await db.$queryRaw<{ players: bigint }[]>`
     SELECT COUNT(*) AS players FROM "Run" r JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
-    WHERE r."dayKey" = ${dayKey} AND r."finishedAt" IS NOT NULL AND u."emailVerified" = true`;
+    WHERE r."dayKey" = ${dayKey} AND r."finishedAt" IS NOT NULL`;
 
   const answers = run.submissions.map((s) => {
     const q = questions.find((x) => x.id === s.questionId)!;
@@ -404,9 +404,9 @@ export async function runResults(character: Character, dayKey: string, opts: { e
     dayLabel: formatDayShort(dayKey),
     totalScore: score,
     streak: fresh.streak,
-    rank: opts.emailVerified ? Number(ahead) + 1 : null,
+    rank: Number(ahead) + 1,
     players: Number(players),
-    verified: opts.emailVerified,
+    verified: true,
     answers,
     shareText,
     milestone: streakMilestone(fresh.streak),

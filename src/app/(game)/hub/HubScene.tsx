@@ -6,14 +6,14 @@ import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { TorchFlame } from "@/components/game/TorchFlame";
 import { useGame } from "@/components/game/GameContext";
-import { Button, Panel } from "@/components/ui";
+import { Button } from "@/components/ui";
 import { startMusic, stopMusic } from "@/lib/client/sfx";
 
 const S = 4; // scene scale
 const SCENE_H = 380;
 const OFFSET_Y = -(160 * S - SCENE_H); // show the bottom of the 640px scene
 
-export function HubScene({ emailVerified }: { emailVerified: boolean }) {
+export function HubScene() {
   const { hero } = useGame();
   const params = useSearchParams();
   const [dismissed, setDismissed] = useState(false);
@@ -86,13 +86,6 @@ export function HubScene({ emailVerified }: { emailVerified: boolean }) {
             {questLabel}
           </Button>
         </Link>
-        {!emailVerified && (
-          <Panel variant="stone">
-            <p className="text-[14px]">
-              ✉ Verify your email so your daily runs count on the leaderboards. <Link href="/settings" className="text-gold-300 underline">Settings</Link>
-            </p>
-          </Panel>
-        )}
         <div className="grid grid-cols-2 gap-3">
           <Link href="/battle"><Button block variant="red" icon="⚔">Battle</Button></Link>
           <Link href="/bag"><Button block variant="wood" icon="🎒">Bag</Button></Link>
