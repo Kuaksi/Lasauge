@@ -357,6 +357,14 @@ async function finishRun(tx: Tx, runId: string, characterId: string, now: Date) 
   if (milestone) await grantPet(tx, characterId, hatch(streak >= 28 ? "legendary" : streak >= 14 ? "epic" : "rare"), "streak");
 }
 
+/** Another player's answer to the same question (shown once you've finished your own quest). */
+export interface OtherAnswer {
+  name: string;
+  answer: string | null;
+  tier: Tier | null;
+  points: number;
+}
+
 export interface RunResults {
   dayKey: string;
   dayLabel: string;
@@ -365,7 +373,7 @@ export interface RunResults {
   rank: number | null;
   players: number;
   verified: boolean;
-  answers: (AnswerResult & { rarest: { canonical: string; share: number; count: number }[] })[];
+  answers: (AnswerResult & { rarest: { canonical: string; share: number; count: number }[]; others: OtherAnswer[] })[];
   shareText: string;
   milestone: { essence: number; title: string | null } | null;
 }
@@ -389,8 +397,23 @@ export async function runResults(character: Character, dayKey: string, opts: { e
     SELECT COUNT(*) AS players FROM "Run" r JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
     WHERE r."dayKey" = ${dayKey} AND r."finishedAt" IS NOT NULL`;
 
+  // Everyone else's answers today (only revealed to players who have finished their own quest).
+  const otherSubs = await db.submission.findMany({
+    where: { run: { dayKey, characterId: { not: character.id } }, questionId: { in: qIds }, submittedAt: { not: null } },
+    select: { questionId: true, rawText: true, answerId: true, estimatedTier: true, points: true, run: { select: { character: { select: { name: true } } } } },
+    orderBy: { points: "desc" },
+  });
+
   const answers = run.submissions.map((s) => {
     const q = questions.find((x) => x.id === s.questionId)!;
+    const others: OtherAnswer[] = otherSubs
+      .filter((o) => o.questionId === s.questionId)
+      .map((o) => ({
+        name: o.run.character.name,
+        answer: o.answerId ? (q.answers.find((a) => a.id === o.answerId)?.canonical ?? o.rawText) : o.rawText,
+        tier: (o.estimatedTier as Tier | null) ?? null,
+        points: o.points,
+      }));
     const qCounts = counts.filter((c) => c.questionId === s.questionId);
     const total = qCounts.reduce((a, c) => a + c.count, 0);
     const rarest = qCounts
@@ -418,6 +441,7 @@ export async function runResults(character: Character, dayKey: string, opts: { e
       runFinished: true,
       pet: null,
       rarest,
+      others,
     };
   });
 

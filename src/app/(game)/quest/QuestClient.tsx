@@ -7,7 +7,6 @@ import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
 import { SLOT_META, TIER_BY_ID, TRIVIA, type Tier } from "@/lib/game/config";
 import { play, playLoot } from "@/lib/client/sfx";
 import { prefersReducedMotion } from "@/lib/client/prefs";
-import { formatShare } from "@/lib/trivia/scoring";
 import type { RetryResult } from "@/lib/server/run";
 import type { AnswerResult, QuestState, RunResults } from "@/lib/server/run";
 
@@ -411,10 +410,20 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
                 )}
               </p>
               {a.item && <ItemCard item={a.item} cls={cls} className="mt-2" />}
-              {a.rarest.length > 0 && (
-                <p className="mt-1.5 text-[12px] text-[#d8cdb4]">
-                  💎 Rarest today: {a.rarest.map((r) => `${r.canonical} (${formatShare(r.share)})`).join(", ")}
-                </p>
+              {a.others.length > 0 && (
+                <details className="mt-1.5 rounded-[10px] bg-black/15 px-2 py-1.5 text-[13px]">
+                  <summary className="cursor-pointer font-pixel text-[13px] text-k-blue">👥 Everyone&apos;s answers ({a.others.length})</summary>
+                  <ul className="mt-1.5 space-y-1">
+                    {a.others.map((o, i) => (
+                      <li key={i} className="flex items-center gap-2">
+                        <span className="w-28 shrink-0 truncate text-[#c9c3b6]">{o.name}</span>
+                        <b className={cn("min-w-0 flex-1 truncate", !o.tier && "font-normal text-[#ff8f8f]")}>{o.answer ?? "no answer"}</b>
+                        {o.tier ? <TierBadge tier={o.tier} size="sm" /> : <span className="text-[12px] text-[#ff8f8f]">✗</span>}
+                        <span className="w-8 text-right font-pixel text-gold-300">{o.points}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               )}
             </li>
           ))}

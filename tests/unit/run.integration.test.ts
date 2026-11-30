@@ -7,7 +7,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasauge:lasauge@localhost:5432/lasauge_test";
 
 const { db } = await import("@/lib/server/db");
-const { startRun, submitAnswer, getQuestState, serveNext } = await import("@/lib/server/run");
+const { startRun, submitAnswer, getQuestState, serveNext, runResults } = await import("@/lib/server/run");
 const { ensureDailySet } = await import("@/lib/server/daily");
 const { dayKeyFor } = await import("@/lib/time/day");
 type AnswerResult = import("@/lib/server/run").AnswerResult;
@@ -113,5 +113,24 @@ describe("daily run", () => {
     const set = await ensureDailySet(day);
     const counts = await db.answerDailyCount.findMany({ where: { dayKey: day, questionId: set.questionIds[0] } });
     expect(counts.reduce((a, c) => a + c.count, 0)).toBe(6);
+  });
+
+  it("shows other players' answers once you've finished", async () => {
+    const [a, b] = await Promise.all([9, 10].map(makeCharacter));
+    const day = "2026-11-01";
+    let t = new Date("2026-11-01T20:00:00Z");
+    for (const c of [a, b]) await startRun(c, day, t);
+    await submitAnswer(a, day, 0, "Ifrit", new Date(t.getTime() + 2000));
+    await submitAnswer(b, day, 0, "kotr", new Date(t.getTime() + 2000));
+    expect(await runResults(a, day, { emailVerified: true, appUrl: "x" })).toBeNull(); // not finished yet
+    for (let i = 1; i < 7; i++) {
+      t = new Date(t.getTime() + 40_000);
+      await serveNext(a, day, t);
+    }
+    t = new Date(t.getTime() + 40_000);
+    await getQuestState(a, day, t);
+    const res = await runResults(a, day, { emailVerified: true, appUrl: "x" });
+    expect(res).not.toBeNull();
+    expect(res!.answers[0].others).toContainEqual(expect.objectContaining({ name: b.name, answer: "Knights of the Round" }));
   });
 });
