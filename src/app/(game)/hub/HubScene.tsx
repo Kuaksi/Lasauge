@@ -1,18 +1,16 @@
 "use client";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { anchors as LEON } from "@/lib/sprites/leon-anchors";
 import { useGame } from "@/components/game/GameContext";
-import { Button } from "@/components/ui";
+import { Button, cn } from "@/components/ui";
 import { startMusic, stopMusic } from "@/lib/client/sfx";
 
 /** scene size in pixels and the x the view centres on (just right of the cathedral, so phones see the shop + quest board) */
 const SCENE = { w: 400, h: 96, focusX: 212 };
-/** PC (3×): centre the whole scene */
-const focusFor = (S: number) => (S === 3 ? 200 : SCENE.focusX);
 
 /** scene scale: 4× on phones; 3× on PC so the whole plaza (incl. the Cobblestone archway) fits */
 function useSceneScale() {
@@ -27,9 +25,73 @@ function useSceneScale() {
   );
 }
 
+/** walkable plaza (scene px) and walking speed */
+const WALK = { min: 18, max: 384, speed: 46 };
+
+/**
+ * Hero walking: hold ←/→ (or A/D) on PC, or tap the plaza to walk there. Side view while moving,
+ * back to the front view when standing still. On phones the camera follows the hero.
+ */
+function useWalk() {
+  const [x, setX] = useState<number>(LEON.heroFeet.x);
+  const [facing, setFacing] = useState<"left" | "right">("right");
+  const [moving, setMoving] = useState(false);
+  const target = useRef<number | null>(null);
+  const keys = useRef({ left: false, right: false });
+  const pos = useRef<number>(LEON.heroFeet.x);
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.current.left = true;
+      else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.current.right = true;
+      else return;
+      target.current = null;
+      e.preventDefault();
+    };
+    const up = (e: KeyboardEvent) => {
+      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.current.left = false;
+      if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.current.right = false;
+    };
+    window.addEventListener("keydown", down);
+    window.addEventListener("keyup", up);
+    let raf = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      let dir = (keys.current.right ? 1 : 0) - (keys.current.left ? 1 : 0);
+      if (!dir && target.current !== null) {
+        const d = target.current - pos.current;
+        if (Math.abs(d) < 1) target.current = null;
+        else dir = Math.sign(d);
+      }
+      if (dir) {
+        pos.current = Math.max(WALK.min, Math.min(WALK.max, pos.current + dir * WALK.speed * dt));
+        setX(Math.round(pos.current * 4) / 4);
+        setFacing(dir < 0 ? "left" : "right");
+      }
+      setMoving(!!dir);
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("keydown", down);
+      window.removeEventListener("keyup", up);
+    };
+  }, []);
+  const walkTo = (sceneX: number) => {
+    target.current = Math.max(WALK.min, Math.min(WALK.max, sceneX));
+  };
+  return { x, facing, moving, walkTo };
+}
+
 export function HubScene() {
   const { hero } = useGame();
   const S = useSceneScale();
+  const walk = useWalk();
+  // phones see ~100 scene px: the camera follows the hero (PC shows the whole plaza)
+  const camX = S === 3 ? 200 : Math.max(48, Math.min(352, walk.x + 12));
   const params = useSearchParams();
   const [dismissed, setDismissed] = useState(false);
   const banner = dismissed
@@ -62,7 +124,12 @@ export function HubScene() {
       <div className="pixelated relative w-full overflow-hidden bg-[#7ec3e6]" style={{ height: SCENE.h * S }}>
         <div
           className="absolute top-0"
-          style={{ left: `calc(50% - ${focusFor(S) * S}px)`, width: SCENE.w * S, height: SCENE.h * S, backgroundImage: "url(/sprites/scenes/leon.png)", backgroundSize: "100% 100%", imageRendering: "pixelated" }}
+          onClick={(e) => {
+            const rect = e.currentTarget.getBoundingClientRect();
+            const sy = (e.clientY - rect.top) / S;
+            if (sy > 66 && !(e.target as HTMLElement).closest("a")) walk.walkTo((e.clientX - rect.left) / S);
+          }}
+          style={{ left: `calc(50% - ${camX * S}px)`, transition: S === 3 ? undefined : "left 120ms linear", width: SCENE.w * S, height: SCENE.h * S, backgroundImage: "url(/sprites/scenes/leon.png)", backgroundSize: "100% 100%", imageRendering: "pixelated" }}
         >
           {LEON.lamps.map((l, i) => (
             <div key={i} aria-hidden className="pointer-events-none absolute rounded-full" style={{ left: l.x * S - 28, top: l.y * S - 28, width: 56, height: 56, background: "radial-gradient(circle, rgba(255,214,120,0.45), transparent 65%)", animation: "torch 1.2s steps(3) infinite" }} />
@@ -79,17 +146,20 @@ export function HubScene() {
             )}
           </Link>
           {/* hero (front view), feet on the plaza */}
-          <div className="absolute" style={{ left: LEON.heroFeet.x * S - 32 * 3, top: LEON.heroFeet.y * S - 61 * 3 }}>
-            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} label={`${hero.name} in the town square`} />
+          <div className={cn("absolute", walk.moving && "walk-bob")} style={{ left: walk.x * S - 32 * 3, top: LEON.heroFeet.y * S - 61 * 3 }}>
+            <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} view={walk.moving ? "side" : "front"} facing={walk.facing} label={`${hero.name} in the town square`} />
           </div>
           {hero.pet && (
-            <div className="bob absolute" style={{ left: LEON.heroFeet.x * S - 120, top: LEON.heroFeet.y * S - 44 }}>
-              <span className="inline-block -scale-x-100"><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
+            <div className="bob absolute" style={{ left: walk.x * S + (walk.facing === "right" ? -120 : 76), top: LEON.heroFeet.y * S - 44, transition: "left 300ms ease-out" }}>
+              <span className={cn("inline-block", walk.facing === "right" && "-scale-x-100")}><PetSprite sprite={hero.pet.sprite} size={44} label={`Your pet ${hero.pet.name}`} /></span>
             </div>
           )}
           {/* wandering cat */}
           <div aria-hidden className="cat-walk absolute" style={{ top: 93 * S - 48, ["--cat-from" as string]: `${130 * S}px`, ["--cat-to" as string]: `${260 * S}px` }} />
         </div>
+        <span aria-hidden className="pointer-events-none absolute bottom-1.5 right-2 rounded bg-black/35 px-1.5 py-0.5 font-pixel text-[11px] text-white/85">
+          {S === 3 ? "← → / A D to walk · or click the plaza" : "tap the plaza to walk"}
+        </span>
         {banner && (
           <div role="status" className="pop-in absolute inset-x-3 top-3 rounded-[10px] bg-k-green px-3 py-2 text-center text-[14px] font-bold text-white shadow-[0_4px_0_#4a9e2a]">
             {banner}
@@ -111,6 +181,8 @@ export function HubScene() {
       <style>{`
         .cat-walk { width: 48px; height: 48px; background: url(/sprites/scenes/cat.png) 0 0 / 288px 48px; image-rendering: pixelated;
           animation: cat-frames 0.5s steps(4) infinite, cat-path 22s linear infinite; }
+        .walk-bob { animation: walk-bob 0.32s steps(2) infinite; }
+        @keyframes walk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
         @keyframes cat-frames { from { background-position-x: 0; } to { background-position-x: -192px; } }
         @keyframes cat-path {
           0% { left: var(--cat-from); transform: scaleX(1); } 45% { left: var(--cat-to); transform: scaleX(1); }
