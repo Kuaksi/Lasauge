@@ -1,3 +1,4 @@
+import { Logo } from "@/components/ui/Logo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Button, Panel } from "@/components/ui";
@@ -8,7 +9,7 @@ export default async function Landing() {
   if (await getSession()) redirect("/hub");
   return (
     <main className="flex min-h-[100dvh] flex-col items-center justify-center gap-6 px-5 py-10 text-center sm:min-h-full">
-      <h1 className="font-pixel text-5xl text-gold-300 [text-shadow:4px_4px_0_#1d2224]">LASAUGE</h1>
+      <h1 className="flex justify-center"><Logo scale={2} /></h1>
       <p className="font-pixel text-[15px] text-[#dde5e8]">Daily gamer trivia · Rare answers · Epic loot</p>
       <Panel className="w-full text-left">
         <ol className="space-y-2 text-[15px] leading-snug">

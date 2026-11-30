@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/components/ui";
+import { Logo } from "@/components/ui/Logo";
 import { useGame } from "./GameContext";
 
 const TABS = [
@@ -18,7 +19,7 @@ export function BottomNav() {
   const questAvailable = !hero.quest.finished;
   return (
     <nav aria-label="Main" className="sticky bottom-0 z-40 border-t-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#1d2224] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#1d2224]">
-      <p className="hidden px-4 pb-2 pt-5 font-pixel text-[26px] text-gold-300 [text-shadow:2px_2px_0_#1d2224] lg:block">Lasauge</p>
+      <p className="hidden px-3 pb-3 pt-5 lg:block"><Logo scale={1} /></p>
       <ul className="grid grid-cols-5 lg:grid-cols-1 lg:gap-1 lg:px-2">
         {TABS.map((t) => {
           const active = path === t.href || (t.href !== "/hub" && path.startsWith(t.href + "/"));

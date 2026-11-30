@@ -10,12 +10,13 @@ export const metadata: Metadata = {
   title: { default: "Lasauge — Daily Trivia RPG", template: "%s · Lasauge" },
   description: "Seven daily trivia questions. The rarer your answer, the better your loot. Gear up and beat the bosses.",
   applicationName: "Lasauge",
+  icons: { icon: "/sprites/icons/app-32.png", apple: "/sprites/icons/app-180.png" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#12101f",
+  themeColor: "#262c2e",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
