@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { anchors as LEON } from "@/lib/sprites/leon-anchors";
+import { OPEN_DOORS } from "@/lib/sprites/locations";
 import { useGame } from "@/components/game/GameContext";
 import { Button, cn } from "@/components/ui";
 import { playClip } from "@/lib/client/sfx";
@@ -174,6 +175,18 @@ export function HubScene() {
               <span className="bob absolute -top-9 left-1/2 -translate-x-1/2 rounded-md bg-k-yellow px-2 py-0.5 font-pixel text-[14px] text-ink shadow-[0_3px_0_#d9a400]">!</span>
             )}
           </Link>
+          {/* doors into the cathedral, PH Burgers and Cobblestone */}
+          {OPEN_DOORS.map((d) => (
+            <Link
+              key={d.id}
+              href={`/town/${d.id}`}
+              aria-label={`Enter ${d.label}`}
+              className="group absolute block focus-pixel"
+              style={{ left: d.rect.x * S, top: d.rect.y * S, width: d.rect.w * S, height: d.rect.h * S }}
+            >
+              <span className="bob pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-black/55 px-1.5 py-0.5 font-pixel text-[11px] text-white opacity-80 group-hover:opacity-100">🚪 {d.label}</span>
+            </Link>
+          ))}
           {/* 🍔 shh */}
           <button
             type="button"
