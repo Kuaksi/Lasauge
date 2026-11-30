@@ -175,17 +175,15 @@ export function HubScene() {
               <span className="bob absolute -top-9 left-1/2 -translate-x-1/2 rounded-md bg-k-yellow px-2 py-0.5 font-pixel text-[14px] text-ink shadow-[0_3px_0_#d9a400]">!</span>
             )}
           </Link>
-          {/* doors into the cathedral, PH Burgers and Cobblestone */}
+          {/* secret doors into the cathedral, PH Burgers and Cobblestone — no hints, just click a door */}
           {OPEN_DOORS.map((d) => (
             <Link
               key={d.id}
               href={`/town/${d.id}`}
-              aria-label={`Enter ${d.label}`}
-              className="group absolute block focus-pixel"
+              aria-label="Door"
+              className="absolute block cursor-default"
               style={{ left: d.rect.x * S, top: d.rect.y * S, width: d.rect.w * S, height: d.rect.h * S }}
-            >
-              <span className="bob pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-black/55 px-1.5 py-0.5 font-pixel text-[11px] text-white opacity-80 group-hover:opacity-100">🚪 {d.label}</span>
-            </Link>
+            />
           ))}
           {/* 🍔 shh */}
           <button
