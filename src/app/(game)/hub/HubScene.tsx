@@ -177,8 +177,9 @@ export function HubScene() {
           document.body,
         )}
         {banner && (
-          <div role="status" className="pop-in absolute inset-x-3 top-3 rounded-[10px] bg-k-green px-3 py-2 text-center text-[14px] font-bold text-white shadow-[0_4px_0_#4a9e2a]">
-            {banner}
+          <div role="status" className="pop-in absolute inset-x-3 top-3 flex items-center gap-2 rounded-[10px] bg-k-green py-2 pl-3 pr-1.5 text-[14px] font-bold text-white shadow-[0_4px_0_#4a9e2a]">
+            <span className="flex-1 text-center">{banner}</span>
+            <button type="button" aria-label="Dismiss" onClick={() => setDismissed(true)} className="flex h-7 w-7 shrink-0 items-center justify-center rounded bg-black/25 text-[14px] leading-none">✕</button>
           </div>
         )}
       </div>

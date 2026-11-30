@@ -17,7 +17,7 @@ export default async function GameLayout({ children }: { children: ReactNode }) 
       <LivePresence />
       <MusicDirector />
       {/* Phone: HUD on top, tab bar at the bottom. PC (lg): menu sidebar on the left, wide content. */}
-      <div className="flex min-h-[100dvh] flex-col sm:min-h-full lg:flex-row">
+      <div className="game-shell flex min-h-[100dvh] flex-col sm:min-h-full lg:flex-row">
         <div className="flex min-w-0 flex-1 flex-col">
           <Hud />
           <div className="flex-1 pb-24 sm:pb-4 lg:mx-auto lg:w-full lg:max-w-[1180px] lg:px-6 lg:pb-10 lg:pt-4">{children}</div>

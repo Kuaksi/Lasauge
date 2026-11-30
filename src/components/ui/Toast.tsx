@@ -12,7 +12,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   const push = useCallback((message: ReactNode, kind: ToastKind = "info") => {
     const id = Date.now() + Math.random();
     setItems((xs) => [...xs.slice(-3), { id, message, kind }]);
-    setTimeout(() => setItems((xs) => xs.filter((x) => x.id !== id)), 3500);
+    setTimeout(() => setItems((xs) => xs.filter((x) => x.id !== id)), 4500);
   }, []);
   const colors: Record<ToastKind, string> = {
     info: "bg-night-700",
@@ -28,9 +28,10 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div
             key={t.id}
             role="status"
-            className={cn("pop-in pointer-events-auto max-w-[400px] border-[3px] border-[#1d2224] px-3 py-2 text-[14px] text-white shadow-[0_4px_0_#1d2224]", colors[t.kind])}
+            className={cn("pop-in pointer-events-auto flex max-w-[400px] items-start gap-2 border-[3px] border-[#1d2224] py-2 pl-3 pr-1.5 text-[14px] text-white shadow-[0_4px_0_#1d2224]", colors[t.kind])}
           >
-            {t.message}
+            <span className="flex-1">{t.message}</span>
+            <button type="button" aria-label="Dismiss" onClick={() => setItems((xs) => xs.filter((x) => x.id !== t.id))} className="-my-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded bg-black/25 text-[13px] leading-none">✕</button>
           </div>
         ))}
       </div>

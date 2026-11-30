@@ -185,7 +185,7 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
   const charging = snap?.boss.charging;
 
   return (
-    <div className="fixed inset-0 z-[60] bg-black">
+    <div data-fullscreen-fight className="fixed inset-0 z-[60] select-none bg-black [-webkit-touch-callout:none]">
       <div className="relative h-full w-full overflow-hidden select-none">
         <div ref={mount} className="absolute inset-0 [&_canvas]:!h-full [&_canvas]:!w-full" aria-label={`Boss battle: ${stage.name}`} role="img" />
 

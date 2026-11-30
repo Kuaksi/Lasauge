@@ -39,12 +39,18 @@ export function LivePresence() {
   if (!show.length) return null;
   const inv = show[0];
   return (
-    <div role="alertdialog" aria-label="Live duel invite" className="pop-in fixed inset-x-3 top-24 z-[300] mx-auto max-w-[420px] rounded-[12px] border-4 border-[#1d2224] bg-[#2f3f66] p-3 text-center shadow-[0_6px_0_#141a2c]">
-      <p className="font-pixel text-[15px] text-white">⚡ {inv.from} wants a LIVE trivia duel!</p>
-      <div className="mt-2 grid grid-cols-2 gap-2">
-        <Link href={`/arena/live/${inv.id}`} onClick={() => setDismissed((d) => [...d, inv.id])} className="btn-pixel bg-k-green py-2 font-pixel text-[14px] text-white">Join</Link>
-        <button type="button" onClick={() => setDismissed((d) => [...d, inv.id])} className="btn-pixel bg-night-700 py-2 font-pixel text-[14px] text-[#f4ecd8]">Later</button>
+    <div role="alertdialog" aria-labelledby="live-invite-title" className="pop-in fixed inset-x-3 top-24 z-[300] mx-auto max-w-[420px] rounded-[12px] border-4 border-[#1d2224] bg-[#2f3f66] p-3 pt-2 text-center shadow-[0_6px_0_#141a2c]">
+      <div className="flex items-center justify-between">
+        <span className="font-pixel text-[12px] uppercase tracking-wide text-[#9fc3ff]">📨 Duel invite</span>
+        <button type="button" aria-label="Close invite" onClick={() => setDismissed((d) => [...d, inv.id])} className="btn-pixel flex h-8 w-8 items-center justify-center bg-night-700 font-pixel text-[16px] text-white">✕</button>
       </div>
+      <p id="live-invite-title" className="mt-1 font-pixel text-[16px] text-white">⚡ {inv.from} challenges you to a live trivia duel!</p>
+      <p className="mt-1 text-[13px] leading-snug text-[#d6def0]">You both answer the same 5 questions at the same time. Rarest answer wins each round.</p>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <button type="button" onClick={() => setDismissed((d) => [...d, inv.id])} className="btn-pixel bg-night-700 py-2.5 font-pixel text-[14px] text-[#f4ecd8]">Not now</button>
+        <Link href={`/arena/live/${inv.id}`} onClick={() => setDismissed((d) => [...d, inv.id])} className="btn-pixel bg-k-green py-2.5 font-pixel text-[14px] text-white">▶ Join duel</Link>
+      </div>
+      <p className="mt-2 text-[11px] text-[#9aa7c0]">“Join duel” opens the duel screen. “Not now” just closes this.</p>
     </div>
   );
 }

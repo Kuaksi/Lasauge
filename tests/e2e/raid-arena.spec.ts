@@ -105,8 +105,8 @@ test("live trivia duel: invite pop-up, same question on both screens, rounds res
   await a.goto("/arena");
   await a.locator("li", { hasText: `LiveB${stamp}` }).getByRole("button", { name: /Live duel/ }).click();
   await expect(a).toHaveURL(/\/arena\/live\//);
-  await expect(b.getByRole("alertdialog", { name: /Live duel invite/ })).toBeVisible({ timeout: 20_000 });
-  await b.getByRole("link", { name: "Join" }).click();
+  await expect(b.getByRole("alertdialog", { name: /challenges you to a live trivia duel/ })).toBeVisible({ timeout: 20_000 });
+  await b.getByRole("link", { name: /Join duel/ }).click();
   await b.getByRole("button", { name: "Join" }).click();
   await expect(a.getByLabel("Your answer")).toBeVisible({ timeout: 15_000 });
   await expect(b.getByLabel("Your answer")).toBeVisible({ timeout: 15_000 });

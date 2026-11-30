@@ -320,7 +320,7 @@ function PvpFight({ duelId, replay, attackerLook, ghostLook, onDone }: { duelId:
   );
 
   return (
-    <div className="fixed inset-0 z-[60] bg-black">
+    <div data-fullscreen-fight className="fixed inset-0 z-[60] select-none bg-black [-webkit-touch-callout:none]">
       <div className="relative h-full w-full select-none overflow-hidden">
         <div ref={mount} className="absolute inset-0 [&_canvas]:!h-full [&_canvas]:!w-full" role="img" aria-label="Arena duel" />
         <button type="button" onClick={() => onDone(null)} className="btn-pixel absolute right-2 top-2 z-10 h-10 bg-k-red px-3 font-pixel text-[14px] text-white">✕ {replay ? "Close" : "Exit"}</button>
