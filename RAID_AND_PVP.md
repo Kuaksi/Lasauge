@@ -56,6 +56,8 @@ So if most of us play daily, the boss dies Friday–Saturday.
 - Whoever lands the final blow gets the "Kill Shot" title; everyone sees the "RAID CLEARED!" screen the next
   time they open the raid.
 - 10% chance per eligible player for the boss's exclusive title (e.g. "Chest Opener").
+- **Special drop**: every eligible player rolls for a **Mythic item** or **the raid boss as a pet** (the strongest
+  pets in the game). Chance = 5% + 35% × (your damage ÷ the top damage) — 40% for the top damage dealer.
 
 ### Server rules
 - Damage is subtracted in one atomic SQL `UPDATE … GREATEST(hp − dmg, 0)` with a row lock; the kill is

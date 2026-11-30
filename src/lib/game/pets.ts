@@ -1,5 +1,6 @@
 import type { Tier } from "./config";
 import { ZONES } from "@/lib/combat/stages";
+import { RAID_BOSSES } from "@/lib/raid/config";
 
 /**
  * Pets are the monsters you defeat. Beat a monster in the campaign and it joins your collection for good;
@@ -24,6 +25,10 @@ export const PETS: PetDef[] = ZONES.flatMap((z) => [
   ...z.monsters.map((m) => ({ id: m.id, name: m.name, sprite: m.sprite, zone: z.id, boss: false, rarity: ZONE_RARITY[z.id - 1], blurb: `Found in ${z.name}.` })),
   { id: z.boss.id, name: z.boss.name, sprite: z.boss.sprite, zone: z.id, boss: true, rarity: ZONE_RARITY[z.id], blurb: `Boss of ${z.name}.` },
 ]);
+
+/** The weekly raid bosses can also become pets — a rare reward for raid damage (strongest pets). */
+export const RAID_PET_ZONE = 6;
+PETS.push(...RAID_BOSSES.map((b) => ({ id: `raid-${b.id}`, name: b.name, sprite: b.sprite, zone: RAID_PET_ZONE, boss: true, rarity: "mythic" as Tier, blurb: "A raid boss that chose you. Rare reward for raid damage." })));
 
 export const PET_BY_ID: Record<string, PetDef> = Object.fromEntries(PETS.map((p) => [p.id, p]));
 

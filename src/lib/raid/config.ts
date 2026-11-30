@@ -34,6 +34,12 @@ export const RAID = {
   minSupportCasts: 3,
   /** chance at the boss's exclusive cosmetic title, per eligible player */
   exclusiveChance: 0.1,
+  /**
+   * Special drop (a Mythic item or the raid boss as a pet) for every eligible player when the boss dies:
+   * chance = base + top × (your damage ÷ the top damage) — 40% for the top damage dealer, 5% minimum.
+   */
+  specialBase: 0.05,
+  specialTop: 0.35,
 } as const;
 
 /** Trivia strike damage per correct daily answer, as a fraction of one average raid fight. */
@@ -116,4 +122,9 @@ export function bossForWeek(weekKey: string): RaidBossDef {
   const days = Math.round((Date.parse(`${weekKey}T12:00:00Z`) - Date.parse("2026-11-30T12:00:00Z")) / 86_400_000);
   const week = Math.floor(days / 7);
   return RAID_BOSSES[((week % RAID_BOSSES.length) + RAID_BOSSES.length) % RAID_BOSSES.length];
+}
+
+/** Chance at the special raid drop for a player who dealt `damage` when the top dealer did `top`. */
+export function specialDropChance(damage: number, top: number) {
+  return RAID.specialBase + RAID.specialTop * (top > 0 ? Math.min(1, damage / top) : 0);
 }

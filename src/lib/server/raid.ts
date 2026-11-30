@@ -8,7 +8,7 @@ import { buildProfile } from "@/lib/combat/profile";
 import { TOTAL_STAGES } from "@/lib/combat/stages";
 import { blessingsFor } from "@/lib/game/blessings";
 import { SLOTS, unlockedSlots, type Tier } from "@/lib/game/config";
-import { RAID, RAID_BOSSES, RAID_PHASES, SUPPORT, SUPPORT_BY_KIND, TRIVIA_STRIKE, bossForWeek, lootTier, phaseFor, type SupportKind } from "@/lib/raid/config";
+import { RAID, RAID_BOSSES, RAID_PHASES, SUPPORT, SUPPORT_BY_KIND, TRIVIA_STRIKE, bossForWeek, lootTier, phaseFor, specialDropChance, type SupportKind } from "@/lib/raid/config";
 import { FIGHT_HP, raidProfile, raidStage, type RaidSetup } from "@/lib/raid/fight";
 import { addDays, dayKeyFor, daysBetween, startOfDay } from "@/lib/time/day";
 import type { Character, Raid } from "@/generated/prisma/client";
@@ -128,6 +128,7 @@ async function awardLoot(tx: Tx, raidId: string, killer: Pick<Character, "id" | 
   const contributions = await tx.raidContribution.findMany({ where: { raidId }, include: { character: true } });
   const total = contributions.reduce((a, x) => a + Number(x.fightDamage + x.triviaDamage), 0) || 1;
   const weekday = daysBetween(raid.weekKey, dayKeyFor(new Date()));
+  const topDamage = Math.max(0, ...contributions.map((x) => Number(x.fightDamage + x.triviaDamage)));
   const mvp = [...contributions].sort((a, b) => Number(b.fightDamage + b.triviaDamage - (a.fightDamage + a.triviaDamage)))[0];
   await tx.raid.update({ where: { id: raidId }, data: { mvpId: mvp?.characterId ?? null } });
   await tx.raidLog.create({ data: { raidId, kind: "kill", text: `💀 ${killer.name} landed the KILL SHOT on ${boss.name}!` } });
@@ -141,6 +142,19 @@ async function awardLoot(tx: Tx, raidId: string, killer: Pick<Character, "id" | 
     const tiers: Tier[] = [lootTier(weekday)];
     if (mvp && x.characterId === mvp.characterId) tiers.push(lootTier(weekday));
     for (const tier of tiers) await createDrop(tx, { characterId: c.id, cls, slot: pick(), tier, itemLevel: c.level, source: "raid" });
+    // special drop: a Mythic item or the raid boss as a pet — likelier the more damage you did
+    const dmg = Number(x.fightDamage + x.triviaDamage);
+    if (Math.random() < specialDropChance(dmg, topDamage)) {
+      const petId = `raid-${boss.id}`;
+      const hasPet = await tx.characterPet.findUnique({ where: { characterId_petId: { characterId: c.id, petId } } });
+      if (!hasPet && Math.random() < 0.5) {
+        await tx.characterPet.create({ data: { characterId: c.id, petId, source: "raid" } });
+        await tx.raidLog.create({ data: { raidId, kind: "rarity", text: `🐾 ${c.name} tamed ${boss.name} as a PET!` } });
+      } else {
+        const it = await createDrop(tx, { characterId: c.id, cls, slot: pick(), tier: "mythic", itemLevel: c.level, source: "raid" });
+        await tx.raidLog.create({ data: { raidId, kind: "rarity", text: `🌟 ${c.name} looted a MYTHIC from ${boss.name}: ${it.name}!` } });
+      }
+    }
     const titles = new Set(c.titles);
     if (Math.random() < RAID.exclusiveChance) titles.add(boss.exclusive);
     if (c.id === killer.id) titles.add("Kill Shot");
