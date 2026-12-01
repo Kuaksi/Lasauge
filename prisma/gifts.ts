@@ -27,13 +27,21 @@ const MYTHIC_GIFTS: { key: string; names: string[]; subject: string; body: strin
 ];
 
 /** Whole cosmetic sets, by letter. */
-const COSMETIC_GIFTS: { key: string; names: string[]; set: string; subject: string; body: string }[] = [
+const COSMETIC_GIFTS: { key: string; names: string[]; set: string; ids?: string[]; subject: string; body: string }[] = [
   {
     key: "gift-kuaksi-ac-set",
     names: ["Kuaksi"],
     set: "Assassin's Creed",
     subject: "The Brotherhood welcomes you",
     body: "Kuaksi,\n\nA full Assassin's Creed set: hood, robes, trousers, hidden blade bracers, boots, sash and half-cape.\n\nWear it from the ✨ Cosmetics tab in your Bag — it's worn over your gear, so your stats stay the same.\n\nNothing is true; everything is permitted.\n\n— Lasauge",
+  },
+  {
+    key: "gift-kuaksi-angel-wings",
+    names: ["Kuaksi"],
+    set: "Angel Wings",
+    ids: ["angel-wings"],
+    subject: "😇 A pair of Angel Wings",
+    body: "Kuaksi,\n\nEvery creator deserves wings. These Angel Wings were made just for you: nobody else has them.\n\nWear them from the ✨ Cosmetics tab in your Bag (they go in the cape slot and don't change your stats).\n\n— Lasauge",
   },
 ];
 
@@ -210,7 +218,7 @@ async function cosmeticGifts() {
       console.log(`gift ${gift.key}: letter already sent`);
       continue;
     }
-    const ids = GIFT_COSMETICS.filter((g) => g.set === gift.set).map((g) => g.id);
+    const ids = gift.ids ?? GIFT_COSMETICS.filter((g) => g.set === gift.set).map((g) => g.id);
     await db.mail.create({ data: { characterId: hero.id, key: gift.key, from: "The Lasauge crew", subject: gift.subject, body: gift.body, attachment: { kind: "cosmetics", set: gift.set, ids } } });
     console.log(`gift ${gift.key}: letter sent to ${hero.name} with ${ids.length} ${gift.set} cosmetics`);
   }

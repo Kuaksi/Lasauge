@@ -42,7 +42,7 @@ export async function inbox(character: Character) {
       const choices = a.sets.map((set) => ({ set, pieces: GIFT_COSMETICS.filter((g) => g.set === set).map((g) => ({ id: g.id, name: g.name, slot: g.slot })) }));
       attachment = { tier: "lasauge", name: `Choose 1 of ${a.sets.length} cosmetic sets`, slot: null, count: a.sets.length, choices, chosen: m.chosen ?? null };
     } else if (a?.kind === "cosmetics") {
-      attachment = { tier: "lasauge", name: `${a.set ?? "Cosmetic"} set (${a.ids.length} pieces)`, slot: null, count: a.ids.length };
+      attachment = a.ids.length === 1 ? { tier: "lasauge", name: LASAUGE_BY_ID[a.ids[0]].name, slot: LASAUGE_BY_ID[a.ids[0]].slot, count: 1 } : { tier: "lasauge", name: `${a.set ?? "Cosmetic"} set (${a.ids.length} pieces)`, slot: null, count: a.ids.length };
     }
     return { id: m.id, from: m.from, subject: m.subject, body: m.body, createdAt: m.createdAt.toISOString(), read: !!m.readAt, claimed: !!m.claimedAt, attachment };
   });

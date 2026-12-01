@@ -163,6 +163,12 @@ export const GIFT_COSMETICS: (UniqueDef & { set: string })[] = [
 ];
 for (const u of GIFT_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
+/** One-off cosmetics made for a single hero (mail-only, never in the set choice). */
+export const PERSONAL_COSMETICS: UniqueDef[] = [
+  { id: "angel-wings", name: "Angel Wings", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Kuaksi, the Creator. Heaven sent.", look: "big white feathered angel wings" },
+];
+for (const u of PERSONAL_COSMETICS) LASAUGE_BY_ID[u.id] = u;
+
 export const UNIQUE_BY_ID: Record<string, UniqueDef> = Object.fromEntries(UNIQUES.map((u) => [u.id, u]));
 
 /** Uniques a class can roll for a slot. */
