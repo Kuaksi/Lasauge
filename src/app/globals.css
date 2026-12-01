@@ -496,3 +496,18 @@ button,
 body:has([data-fullscreen-fight]) nav[aria-label="Main"] {
   display: none;
 }
+
+/* Pet rarity auras (PetSprite): a white silhouette behind the pet with a glow in the rarity's colour.
+   Mythic cycles through the rainbow (hue-rotate on the aura layer only, so the pet keeps its colours). */
+.pet-aura { filter: brightness(0) invert(1) drop-shadow(0 0 var(--aura-r) var(--aura)) drop-shadow(0 0 calc(var(--aura-r) * 2) var(--aura)); opacity: 0.9; }
+.pet-aura-uncommon { --aura: #73cd4b; opacity: 0.55; }
+.pet-aura-rare { --aura: #1ea7e1; opacity: 0.7; }
+.pet-aura-epic { --aura: #a766e8; animation: pet-aura-pulse 2.2s ease-in-out infinite; }
+.pet-aura-legendary { --aura: #ff9a2e; animation: pet-aura-pulse 1.6s ease-in-out infinite; }
+.pet-aura-mythic { --aura: #ff3b3b; animation: pet-aura-rainbow 2.4s linear infinite; }
+@keyframes pet-aura-pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+@keyframes pet-aura-rainbow {
+  from { filter: brightness(0) invert(1) drop-shadow(0 0 var(--aura-r) var(--aura)) drop-shadow(0 0 calc(var(--aura-r) * 2) var(--aura)) hue-rotate(0deg); }
+  to { filter: brightness(0) invert(1) drop-shadow(0 0 var(--aura-r) var(--aura)) drop-shadow(0 0 calc(var(--aura-r) * 2) var(--aura)) hue-rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) { .pet-aura-epic, .pet-aura-legendary, .pet-aura-mythic { animation: none; } }

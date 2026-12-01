@@ -93,7 +93,7 @@ export async function heroSummary(character: Character) {
     activeTitle: character.activeTitle,
     pet: (() => {
       const first = partyPets(fromDbClass(character.class), character.party)[0];
-      return first ? { id: first.id, name: first.name, sprite: first.sprite } : null;
+      return first ? { id: first.id, name: first.name, sprite: first.sprite, grade: first.grade } : null;
     })(),
     abilityPoints: pointsTotal(character.level) - pointsSpent(parseTalents(character.talents)),
     blessings: blessingsFor(character.blessings, today),

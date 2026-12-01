@@ -28,6 +28,16 @@ function fitView(el: HTMLElement) {
   BOSS_POS = { x: Math.round(cx + Math.max(68, VIEW.w * 0.14)), y: 360 };
 }
 
+/** Fully saturated colour for a hue 0–1 (as 0xRRGGBB), for the Mythic rainbow aura. */
+function hueColor(h: number): number {
+  const f = (n: number) => {
+    const k = (n + h * 6) % 6;
+    return Math.round(255 * (1 - 0.85 * Math.max(0, Math.min(k, 4 - k, 1))));
+  };
+  return (f(5) << 16) | (f(3) << 8) | f(1);
+}
+/** Pet rarity aura colours (Common has none; Mythic starts red and cycles the rainbow). */
+const PET_AURA: Record<string, number> = { uncommon: 0x73cd4b, rare: 0x1ea7e1, epic: 0xa766e8, legendary: 0xff9a2e, mythic: 0xff3b3b };
 const MONSTER_SIZE = (sprite: string) => (monsterSizes as Record<string, number>)[sprite] ?? 48;
 /** On-screen height: elite bosses ~150 px, arch-bosses ~200 px, whatever the source grid. */
 const displayScale = (sprite: string, archBoss: boolean) => (archBoss ? 200 : 150) / MONSTER_SIZE(sprite);
@@ -62,6 +72,7 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
   const R = opts.reducedMotion;
   // hunters' wolf first, then captured pets (max 3 in total)
   const petSprites = [...(opts.profile.cls === "hunter" ? ["beast-wolf"] : []), ...opts.profile.pets.map((p) => p.sprite)].slice(0, 3);
+  const petGrades = [...(opts.profile.cls === "hunter" ? [undefined] : []), ...opts.profile.pets.map((p) => p.grade)].slice(0, 3);
   const PET_SPOTS = [{ dx: -46, dy: 14 }, { dx: -30, dy: -26 }, { dx: -78, dy: -8 }];
 
   let ready!: (s: ArenaScene) => void;
@@ -72,6 +83,8 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
     boss!: Phaser.GameObjects.Sprite;
     bossShadow!: Phaser.GameObjects.Ellipse;
     pets: Phaser.GameObjects.Sprite[] = [];
+    /** Mythic pets' glows cycle through the rainbow */
+    petGlows: Phaser.FX.Glow[] = [];
     lastEffect: string | null = null;
     nextPet = 0;
     shieldBubble?: Phaser.GameObjects.Ellipse;
@@ -135,7 +148,14 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
         const spot = PET_SPOTS[i];
         const y = HERO_POS.y + spot.dy;
         this.add.ellipse(HERO_POS.x + spot.dx, y + 2, 30, 8, 0x000000, 0.3).setDepth(y - 300);
-        return this.add.sprite(HERO_POS.x + spot.dx, y, `pet-${i}`, 0).setOrigin(0.5, 0.95).setScale(40 / MONSTER_SIZE(sp)).setFlipX(true).setDepth(y);
+        const pet = this.add.sprite(HERO_POS.x + spot.dx, y, `pet-${i}`, 0).setOrigin(0.5, 0.95).setScale(40 / MONSTER_SIZE(sp)).setFlipX(true).setDepth(y);
+        // rarity aura (WebGL only; canvas renderers just skip it)
+        const color = PET_AURA[petGrades[i] ?? ""];
+        if (color !== undefined && pet.preFX) {
+          const glow = pet.preFX.addGlow(color, 3, 0, false, 0.1, 12);
+          if (petGrades[i] === "mythic") this.petGlows.push(glow);
+        }
+        return pet;
       });
       this.cameras.main.flash(300, 255, 255, 255);
       ready(this);
@@ -147,6 +167,10 @@ export async function createArena(parent: HTMLElement, opts: ArenaOptions): Prom
       const bf = this.boss.frame.name;
       if (bf === "0" || bf === "1") this.boss.setFrame(Math.floor(this.time.now / 420) % 2);
       this.pets.forEach((p, i) => p.setFrame(Math.floor((this.time.now + i * 140) / 320) % 2));
+      if (this.petGlows.length) {
+        const c = hueColor((this.time.now / 2400) % 1);
+        for (const g of this.petGlows) g.color = c;
+      }
     }
 
     // ───────── effects ─────────

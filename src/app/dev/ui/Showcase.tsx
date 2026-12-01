@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
+import { PetSprite } from "@/components/game/PetSprite";
 import { Button, ItemFrame, Modal, Panel, Parchment, StatBar, TierBadge, Tooltip, useToast } from "@/components/ui";
 import { TIERS } from "@/lib/game/config";
 
@@ -43,6 +44,14 @@ export function Showcase() {
             </ItemFrame>
           ))}
           <ItemFrame tier="empty" />
+        </div>
+        <div className="mt-4 flex flex-wrap items-end gap-3 rounded bg-[#2a3f2a] p-3" data-testid="pet-auras">
+          {(["common", "uncommon", "rare", "epic", "legendary", "mythic"] as const).map((g) => (
+            <div key={g} className="text-center font-pixel text-[10px] text-white">
+              <PetSprite sprite="beast-fox" size={64} grade={g} label={g} />
+              <div>{g}</div>
+            </div>
+          ))}
         </div>
         <div className="mt-4 space-y-3" data-testid="item-cards">
           {SAMPLE_ITEMS.map((it) => <ItemCard key={it.id} item={it} cls="warrior" />)}

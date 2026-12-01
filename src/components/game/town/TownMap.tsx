@@ -400,7 +400,7 @@ export function TownMap() {
         {hero.pet && (
           <div ref={petEl} className="pointer-events-none absolute left-0 top-0">
             <span className={cn("bob inline-block", facing === "right" && "-scale-x-100")}>
-              <PetSprite sprite={hero.pet.sprite} size={16 * S} label={`Your pet ${hero.pet.name}`} />
+              <PetSprite sprite={hero.pet.sprite} size={16 * S} grade={hero.pet.grade} label={`Your pet ${hero.pet.name}`} />
             </span>
           </div>
         )}

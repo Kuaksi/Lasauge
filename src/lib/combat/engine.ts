@@ -37,7 +37,7 @@ export interface HeroProfile {
   specDmg: Record<string, number>;
   uniqueEffects: string[];
   /** companion pets brought to the fight (max 3) */
-  pets: { id: string; name: string; sprite: string; strike: number }[];
+  pets: { id: string; name: string; sprite: string; strike: number; grade?: string }[];
   /** campaign fights: the Trivia Strike action is available */
   triviaStrike?: boolean;
   /** hit multipliers the server granted for each Trivia Strike, in order (from the answers' rarity) */

@@ -198,7 +198,7 @@ export function HeroClient() {
               const p = pets.pets.find((x) => x.id === pets.party[i]);
               return (
                 <button key={i} type="button" onClick={() => p && setPetInfo(p)} className={cn("flex h-12 w-12 items-center justify-center rounded border-[3px]", p ? "border-gold-400 bg-[#2a3f2a]" : "border-dashed border-[#3a3448] bg-[#1a1626]")} aria-label={p ? `${p.name} in party` : "Empty pet slot"}>
-                  {p ? <PetSprite sprite={p.sprite} size={36} /> : <span className="text-[11px] text-[#6f6a78]">—</span>}
+                  {p ? <PetSprite sprite={p.sprite} size={36} grade={p.grade} /> : <span className="text-[11px] text-[#6f6a78]">—</span>}
                 </button>
               );
             })}
@@ -212,7 +212,7 @@ export function HeroClient() {
                   aria-label={p.owned ? `${p.name}${pets.party.includes(p.id) ? ", in party" : ""}` : `Unknown pet from zone ${p.zone}`}
                   className={cn("relative flex w-full flex-col items-center rounded border-[3px] bg-[#1a1626] p-1 focus-pixel", pets.party.includes(p.id) ? "border-gold-400" : "border-[#3a3448]")}
                 >
-                  <PetSprite sprite={p.sprite} size={44} locked={!p.owned} />
+                  <PetSprite sprite={p.sprite} size={44} locked={!p.owned} grade={p.owned ? p.grade : undefined} />
                   <span className="mt-0.5 w-full truncate text-center font-pixel text-[9px]">{p.owned ? p.name : "???"}</span>
                   <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: p.owned ? PET_GRADE_BY_ID[p.grade].color : "#6f6a78" }} title={p.owned ? `${PET_GRADE_BY_ID[p.grade].label} pet` : undefined} aria-hidden />
                   {pets.party.includes(p.id) && <span className="absolute left-0.5 top-0.5 text-[10px]" aria-hidden>⭐</span>}
@@ -228,7 +228,7 @@ export function HeroClient() {
       <Modal open={!!petInfo} onClose={() => setPetInfo(null)} title={petInfo?.owned ? petInfo.name : "Unknown pet"}>
         {petInfo && pets && (
           <div className="space-y-3 text-center">
-            <PetSprite sprite={petInfo.sprite} size={96} locked={!petInfo.owned} />
+            <PetSprite sprite={petInfo.sprite} size={96} locked={!petInfo.owned} grade={petInfo.owned ? petInfo.grade : undefined} />
             <div><TierBadge tier={petInfo.owned ? petInfo.grade : petInfo.rarity} /></div>
             {petInfo.owned ? (
               <>

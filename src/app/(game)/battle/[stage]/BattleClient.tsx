@@ -435,7 +435,7 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
                       {end.levelUp && <p className="font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {end.levelUp.to}</p>}
                       {end.pet && (
                         <div className="pop-in flex items-center justify-center gap-2 rounded border-2 border-[#1d2224] bg-[#2a3f2a] p-2">
-                          <PetSprite sprite={end.pet.sprite} size={48} />
+                          <PetSprite sprite={end.pet.sprite} size={48} grade={end.pet.grade} />
                           <p className="text-left font-pixel text-[13px] text-[#9fe0a0]">
                             {(() => {
                               const g = PET_GRADE_BY_ID[end.pet.grade ?? "common"];
