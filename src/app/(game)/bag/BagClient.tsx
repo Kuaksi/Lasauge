@@ -1,5 +1,5 @@
 "use client";
-import { LASAUGE_ITEMS } from "@/lib/gear/uniques";
+import { GIFT_COSMETICS, LASAUGE_ITEMS } from "@/lib/gear/uniques";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
 import { ItemIcon } from "@/components/game/ItemIcon";
@@ -183,7 +183,7 @@ export function BagClient() {
       <div role="tablist" aria-label="Bag sections" className="mt-3 flex gap-1.5 lg:mt-0">
         {(["gear", "cosmetics"] as const).map((t) => (
           <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={cn("btn-pixel px-3 py-1.5 font-pixel text-[13px]", tab === t ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>
-            {t === "gear" ? `🎒 Gear ${bag.length}/${inv.bagSize}` : `✨ Cosmetics ${ownedCosmetics.length}/${LASAUGE_ITEMS.length}`}
+            {t === "gear" ? `🎒 Gear ${bag.length}/${inv.bagSize}` : `✨ Cosmetics ${ownedCosmetics.length}`}
           </button>
         ))}
       </div>
@@ -193,7 +193,7 @@ export function BagClient() {
           <h2 className="font-pixel text-[16px]">LASAUGE! collection</h2>
           <p className="mb-2 text-[12px] text-[#6b4426]">Cosmetics don&apos;t change your stats or use bag space. Some are hidden around town…</p>
           <ul className="grid grid-cols-5 gap-1.5">
-            {LASAUGE_ITEMS.map((u) => {
+            {[...LASAUGE_ITEMS, ...GIFT_COSMETICS.filter((g) => ownedCosmetics.some((i) => i.cosmeticId === g.id))].map((u) => {
               const it = ownedCosmetics.find((i) => i.cosmeticId === u.id);
               return (
                 <li key={u.id}>

@@ -94,6 +94,21 @@ export const LASAUGE_ITEMS: UniqueDef[] = [
 
 for (const u of LASAUGE_ITEMS) LASAUGE_BY_ID[u.id] = u;
 
+/**
+ * Gift cosmetic sets: worn over your gear like LASAUGE! cosmetics (no stats), but never dropped — they only
+ * arrive by mail. Art in scripts/sprites/pixelart/hero/uniques-ac.ts.
+ */
+export const GIFT_COSMETICS: (UniqueDef & { set: string })[] = [
+  { id: "ac-hood", set: "Assassin's Creed", name: "Assassin's Hood", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Nothing is true; everything is permitted. (Assassin's Creed)", look: "white hood with a beak-shaped peak and red trim" },
+  { id: "ac-robe", set: "Assassin's Creed", name: "Assassin's Robes", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Work in the dark to serve the light. (Assassin's Creed)", look: "white robes with a red sash band" },
+  { id: "ac-trousers", set: "Assassin's Creed", name: "Assassin's Trousers", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for rooftops. (Assassin's Creed)", look: "charcoal fitted trousers" },
+  { id: "ac-bracers", set: "Assassin's Creed", name: "Hidden Blade Bracers", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Stay your blade from the flesh of an innocent. (Assassin's Creed)", look: "leather bracers with a hidden blade" },
+  { id: "ac-boots", set: "Assassin's Creed", name: "Assassin's Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Silent steps, long falls, soft haystacks. (Assassin's Creed)", look: "tall strapped leather boots" },
+  { id: "ac-sash", set: "Assassin's Creed", name: "Brotherhood Sash", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Hide in plain sight. (Assassin's Creed)", look: "red sash with the insignia buckle" },
+  { id: "ac-cape", set: "Assassin's Creed", name: "Assassin's Half-Cape", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Requiescat in pace. (Assassin's Creed)", look: "short red-lined white half-cape" },
+];
+for (const u of GIFT_COSMETICS) LASAUGE_BY_ID[u.id] = u;
+
 export const UNIQUE_BY_ID: Record<string, UniqueDef> = Object.fromEntries(UNIQUES.map((u) => [u.id, u]));
 
 /** Uniques a class can roll for a slot. */

@@ -8,7 +8,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { fromDbClass } from "../src/lib/character/classes";
 import { SLOTS, unlockedSlots, type Slot } from "../src/lib/game/config";
-import { uniquesFor } from "../src/lib/gear/uniques";
+import { GIFT_COSMETICS, uniquesFor } from "../src/lib/gear/uniques";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
 
@@ -21,6 +21,25 @@ const MYTHIC_GIFTS: { key: string; names: string[]; subject: string; body: strin
     body: "Tolmen,\n\nThe Lasauge crew sends you a one-of-a-kind MYTHIC item. Nobody else in the game can own this one.\n\nWear it with pride (and don't let it go to your head).\n\n— Lasauge",
   },
 ];
+
+/** Whole cosmetic sets, by letter. */
+const COSMETIC_GIFTS: { key: string; names: string[]; set: string; subject: string; body: string }[] = [
+  {
+    key: "gift-kuaksi-ac-set",
+    names: ["Kuaksi"],
+    set: "Assassin's Creed",
+    subject: "The Brotherhood welcomes you",
+    body: "Kuaksi,\n\nA full Assassin's Creed set: hood, robes, trousers, hidden blade bracers, boots, sash and half-cape.\n\nWear it from the ✨ Cosmetics tab in your Bag — it's worn over your gear, so your stats stay the same.\n\nNothing is true; everything is permitted.\n\n— Lasauge",
+  },
+];
+
+async function findHero(names: string[]) {
+  for (const name of names) {
+    const hero = await db.character.findUnique({ where: { nameKey: name.replace(/\s+/g, " ").trim().toLowerCase() } });
+    if (hero) return hero;
+  }
+  return null;
+}
 
 const shuffle = <T,>(xs: T[]) => xs.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
 
@@ -68,7 +87,25 @@ async function main() {
   }
 }
 
+async function cosmeticGifts() {
+  for (const gift of COSMETIC_GIFTS) {
+    const hero = await findHero(gift.names);
+    if (!hero) {
+      console.log(`gift ${gift.key}: no hero named ${gift.names.join(" / ")} yet`);
+      continue;
+    }
+    if (await db.mail.findUnique({ where: { characterId_key: { characterId: hero.id, key: gift.key } } })) {
+      console.log(`gift ${gift.key}: letter already sent`);
+      continue;
+    }
+    const ids = GIFT_COSMETICS.filter((g) => g.set === gift.set).map((g) => g.id);
+    await db.mail.create({ data: { characterId: hero.id, key: gift.key, from: "The Lasauge crew", subject: gift.subject, body: gift.body, attachment: { kind: "cosmetics", set: gift.set, ids } } });
+    console.log(`gift ${gift.key}: letter sent to ${hero.name} with ${ids.length} ${gift.set} cosmetics`);
+  }
+}
+
 main()
+  .then(cosmeticGifts)
   .catch((e) => {
     console.error(e);
     process.exit(1);

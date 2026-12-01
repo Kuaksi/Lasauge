@@ -2,18 +2,22 @@ import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
 import { SLOTS, TIERS, type Slot, type Tier } from "@/lib/game/config";
 import { generateItem } from "@/lib/gear/items";
-import { UNIQUE_BY_ID } from "@/lib/gear/uniques";
+import { LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { db } from "./db";
 import { createDrop } from "./drops";
 import { itemView } from "./run";
 
-/** An item waiting in a letter: created in the bag when the letter is claimed. */
-export interface ItemAttachment { kind: "item"; tier: Tier; slot?: Slot; uniqueId?: string }
+/** What a letter can hold: one item, or a set of cosmetics (created in the bag when claimed). */
+export type ItemAttachment = { kind: "item"; tier: Tier; slot?: Slot; uniqueId?: string } | { kind: "cosmetics"; ids: string[]; set?: string };
 
-const isAttachment = (a: unknown): a is ItemAttachment =>
-  !!a && typeof a === "object" && (a as ItemAttachment).kind === "item" && TIERS.includes((a as ItemAttachment).tier);
+const isAttachment = (a: unknown): a is ItemAttachment => {
+  if (!a || typeof a !== "object") return false;
+  const x = a as ItemAttachment;
+  if (x.kind === "item") return TIERS.includes(x.tier);
+  return x.kind === "cosmetics" && Array.isArray(x.ids) && x.ids.every((id) => !!LASAUGE_BY_ID[id]);
+};
 
 /** Letters that are unread, or still hold something to claim. */
 export async function unreadMail(characterId: string) {
@@ -25,11 +29,14 @@ export async function inbox(character: Character) {
   const rows = await db.mail.findMany({ where: { characterId: character.id }, orderBy: { createdAt: "desc" }, take: 50 });
   return rows.map((m) => {
     const a = isAttachment(m.attachment) ? m.attachment : null;
-    const u = a?.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
-    return {
-      id: m.id, from: m.from, subject: m.subject, body: m.body, createdAt: m.createdAt.toISOString(), read: !!m.readAt, claimed: !!m.claimedAt,
-      attachment: a ? { tier: a.tier, name: u?.name ?? `${a.tier} item`, slot: u?.slot ?? a.slot ?? null } : null,
-    };
+    let attachment: { tier: Tier; name: string; slot: string | null; count: number } | null = null;
+    if (a?.kind === "item") {
+      const u = a.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
+      attachment = { tier: a.tier, name: u?.name ?? `${a.tier} item`, slot: u?.slot ?? a.slot ?? null, count: 1 };
+    } else if (a?.kind === "cosmetics") {
+      attachment = { tier: "lasauge", name: `${a.set ?? "Cosmetic"} set (${a.ids.length} pieces)`, slot: null, count: a.ids.length };
+    }
+    return { id: m.id, from: m.from, subject: m.subject, body: m.body, createdAt: m.createdAt.toISOString(), read: !!m.readAt, claimed: !!m.claimedAt, attachment };
   });
 }
 
@@ -49,6 +56,16 @@ export async function claimMail(character: Character, id: string) {
     const c = await tx.character.findUniqueOrThrow({ where: { id: character.id } });
     const cls = fromDbClass(c.class);
     const a = m.attachment;
+    if (a.kind === "cosmetics") {
+      // every piece of the set (one of each per hero)
+      const items = [];
+      for (const cid of a.ids) {
+        const u = LASAUGE_BY_ID[cid];
+        if (await tx.item.findFirst({ where: { characterId: c.id, tier: "lasauge", baseType: cid }, select: { id: true } })) continue;
+        items.push(await createDrop(tx, { characterId: c.id, cls, slot: u.slot, tier: "lasauge", itemLevel: c.level, source: `mail-${m.key}`, lasaugeId: cid }));
+      }
+      return { items: items.map((it) => itemView(it, cls)) };
+    }
     const u = a.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
     let item;
     if (u && !(await tx.item.findFirst({ where: { uniqueId: u.id }, select: { id: true } }))) {
@@ -58,6 +75,6 @@ export async function claimMail(character: Character, id: string) {
       const slot = a.slot ?? u?.slot ?? SLOTS[Math.floor(Math.random() * SLOTS.length)];
       item = await createDrop(tx, { characterId: c.id, cls, slot, tier: a.tier, itemLevel: Math.max(c.level, 5), source: `mail-${m.key}` });
     }
-    return { item: itemView(item, cls) };
+    return { items: [itemView(item, cls)] };
   });
 }

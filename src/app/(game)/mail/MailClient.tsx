@@ -9,7 +9,7 @@ import type { ItemView } from "@/lib/server/run";
 
 interface Letter {
   id: string; from: string; subject: string; body: string; createdAt: string; read: boolean; claimed: boolean;
-  attachment: { tier: Tier; name: string; slot: string | null } | null;
+  attachment: { tier: Tier; name: string; slot: string | null; count: number } | null;
 }
 
 /** Your mailbox: letters from the game (gifts and rewards to claim). */
@@ -17,7 +17,7 @@ export function MailClient() {
   const { hero, refresh } = useGame();
   const [mail, setMail] = useState<Letter[] | null>(null);
   const [open, setOpen] = useState<string | null>(null);
-  const [claimed, setClaimed] = useState<Record<string, ItemView>>({});
+  const [claimed, setClaimed] = useState<Record<string, ItemView[]>>({});
   const [err, setErr] = useState<string | null>(null);
 
   useEffect(() => {
@@ -41,10 +41,10 @@ export function MailClient() {
   async function claim(l: Letter) {
     setErr(null);
     const r = await fetch(`/api/mail/${l.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim" }) });
-    const d = (await r.json().catch(() => ({}))) as { item?: ItemView; error?: string };
-    if (!r.ok || !d.item) return setErr(d.error ?? "Could not claim.");
+    const d = (await r.json().catch(() => ({}))) as { items?: ItemView[]; error?: string };
+    if (!r.ok || !d.items) return setErr(d.error ?? "Could not claim.");
     play("levelUp");
-    setClaimed((c) => ({ ...c, [l.id]: d.item! }));
+    setClaimed((c) => ({ ...c, [l.id]: d.items! }));
     setMail((m) => m?.map((x) => (x.id === l.id ? { ...x, claimed: true } : x)) ?? m);
     void refresh();
   }
@@ -73,7 +73,10 @@ export function MailClient() {
                   <p className="whitespace-pre-line text-[15px] leading-snug text-[#f4ecd8]">{l.body}</p>
                   {l.attachment && (
                     claimed[l.id] ? (
-                      <ItemCard item={claimed[l.id]} cls={hero.cls} className="pop-in" />
+                      <div className="space-y-2">
+                        {claimed[l.id].map((it) => <ItemCard key={it.id} item={it} cls={hero.cls} className="pop-in" />)}
+                        {claimed[l.id].some((it) => it.tier === "lasauge") && <p className="font-pixel text-[12px] text-[#9fe0a0]">Wear them from the ✨ Cosmetics tab in your Bag — they don&apos;t change your stats.</p>}
+                      </div>
                     ) : l.claimed ? (
                       <p className="font-pixel text-[13px] text-[#9fe0a0]">✔ Claimed — it&apos;s in your bag.</p>
                     ) : (
