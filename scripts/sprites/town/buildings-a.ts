@@ -23,7 +23,6 @@ const ORANGE: Ramp = ["#ffc8a0", "#f5a478", "#d9805a", "#a85a50"];
 const BLUE: Ramp = ["#c4e8f6", "#8ccbe8", "#5f9ec8", "#4a6c9e"];
 const YELLOW: Ramp = ["#fff1b0", "#f6d878", "#e0aa58", "#b07a4e"];
 const LILAC: Ramp = ["#ece2f2", "#cdbbe4", "#a690c8", "#7a6aa0"];
-const PINK: Ramp = ["#ffd2c4", "#f6a894", "#d87a78", "#a85468"];
 const PLASTER: Ramp = ["#fff4dc", "#f6e2bc", "#e2c090", "#b48a70"];
 const GLASS = ["#2e2a48", "#4a4e80", "#8aa0c8"];
 const LIT = ["#fff4c0", "#ffd468", "#f0a040", "#c06a34"];
@@ -235,7 +234,7 @@ function doorway(g: G, cx: number, bottom: number, w: number, h: number,
   // trim
   if (o.trim) {
     const t = o.trim;
-    g.shape(x0 - 3, y0 - 3, x1 + 3, bottom, (x, y) => inArch(x, y, 2) && y <= bottom, (x, y) => (x < cx ? t[0] : t[1]), OL);
+    g.shape(x0 - 3, y0 - 3, x1 + 3, bottom, (x, y) => inArch(x, y, 2) && y <= bottom, (x) => (x < cx ? t[0] : t[1]), OL);
   }
   // opening
   g.shape(x0 - 1, y0 - 1, x1 + 1, bottom, (x, y) => inArch(x, y, 0), (x, y) => {

@@ -18,9 +18,12 @@ test("town: run around, tap a building to walk there and go in, come back out at
   await expect.poll(() => world.evaluate((el) => el.style.transform)).not.toBe(before);
 
   // tap the Hall of Fame: the hero walks to its door and goes in
-  const box = (await world.boundingBox())!;
-  const T = box.width / 64;
-  await page.mouse.click(box.x + 25.5 * T, box.y + 22 * T);
+  // (the building may be off-screen, so send the tap straight to the map)
+  await world.evaluate((el) => {
+    const r = el.getBoundingClientRect();
+    const T = r.width / 64;
+    el.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true, clientX: r.left + 25.5 * T, clientY: r.top + 22 * T }));
+  });
   await expect(page).toHaveURL(/\/ranks/, { timeout: 15_000 });
 
   // back in town, standing at the door: the Enter button is offered
