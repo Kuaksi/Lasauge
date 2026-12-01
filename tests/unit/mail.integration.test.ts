@@ -6,6 +6,7 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 const { db } = await import("@/lib/server/db");
 const { inbox, claimMail, readMail, unreadMail } = await import("@/lib/server/mail");
 const { GIFT_COSMETICS } = await import("@/lib/gear/uniques");
+const { equipItem } = await import("@/lib/server/items");
 
 const tag = `ml${Date.now()}`;
 
@@ -37,6 +38,9 @@ describe("mail", () => {
     await expect(claimMail(c, m.id)).rejects.toThrow(/Already claimed/);
     expect(await unreadMail(c.id)).toBe(0);
     expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(7);
+    // cosmetics can be worn at any level: this level-12 hero wears the cape (real capes unlock at 15)
+    const cape = got.items.find((i) => i.slot === "cape")!;
+    expect((await equipItem(c, cape.id)).equipped).toBe(true);
   });
 
   it("an item letter gives that Mythic one-of-a-kind", async () => {

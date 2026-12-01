@@ -118,6 +118,8 @@ export function BagClient() {
   const sel = selected ? inv.items.find((i) => i.id === selected.id) ?? null : null;
   const selEquipped = sel ? equipped.get(sel.slot) : undefined;
   const locked = (slot: Slot) => inv.level < SLOT_META[slot].unlockLevel;
+  /** cosmetics have no stats, so any of them can be worn at any level */
+  const lockedFor = (it: { slot: Slot; tier: string }) => it.tier !== "lasauge" && locked(it.slot);
   const overfull = bag.length > inv.bagSize;
 
   return (
@@ -283,7 +285,7 @@ export function BagClient() {
       </div>}
       </div>
 
-      <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && locked(sel.slot) ? `Unlocks at Lv ${SLOT_META[sel.slot].unlockLevel}` : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
+      <Modal open={!!sel} onClose={() => setSelected(null)} title={sel?.equipped ? "Equipped" : sel && lockedFor(sel) ? `Unlocks at Lv ${SLOT_META[sel.slot].unlockLevel}` : sel && selEquipped && sel.power > selEquipped.power ? "UPGRADE! ⬆" : "Item"}>
         {sel && (
           <div className="space-y-3">
             <ItemCard item={sel} cls={inv.cls} compareTo={!sel.equipped ? selEquipped : null} />
@@ -294,7 +296,7 @@ export function BagClient() {
                 {sel.equipped ? (
                   <Button block variant="dark" disabled={busy} onClick={() => act(() => post("/api/items/unequip", { itemId: sel.id }), "equip")}>Take off</Button>
                 ) : (
-                  <Button block disabled={busy || locked(sel.slot)} onClick={() => act(() => post("/api/items/equip", { itemId: sel.id }), "equip", "Looking good!")}>Wear it</Button>
+                  <Button block disabled={busy} onClick={() => act(() => post("/api/items/equip", { itemId: sel.id }), "equip", "Looking good!")}>Wear it</Button>
                 )}
               </div>
             ) : sel.equipped ? (
