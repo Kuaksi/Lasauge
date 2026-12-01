@@ -8,7 +8,7 @@ import { buildProfile } from "@/lib/combat/profile";
 import { TOTAL_STAGES } from "@/lib/combat/stages";
 import { blessingsFor } from "@/lib/game/blessings";
 import { SLOTS, unlockedSlots, type Tier } from "@/lib/game/config";
-import { RAID, RAID_BOSSES, RAID_PHASES, SUPPORT, SUPPORT_BY_KIND, TRIVIA_STRIKE, bossForWeek, lootTier, phaseFor, specialDropChance, type SupportKind } from "@/lib/raid/config";
+import { RAID, RAID_BOSSES, RAID_PHASES, SUPPORT, SUPPORT_BY_KIND, TRIVIA_STRIKE, bossForWeek, lootTier, phaseFor, raiderTitle, specialDropChance, type SupportKind } from "@/lib/raid/config";
 import { FIGHT_HP, raidProfile, raidStage, type RaidSetup } from "@/lib/raid/fight";
 import { addDays, dayKeyFor, daysBetween, startOfDay } from "@/lib/time/day";
 import type { Character, Raid } from "@/generated/prisma/client";
@@ -93,6 +93,18 @@ export async function activeBuffs(raidId: string, now: Date) {
  * Subtract damage from the shared HP atomically. Returns what was actually dealt and whether this hit killed
  * the boss. The kill is awarded exactly once (killedAt is set only while it's still null).
  */
+/** Give a title once (no-op if the hero already has it). */
+export async function grantTitle(tx: Tx, characterId: string, title: string) {
+  await tx.$executeRaw`UPDATE "Character" SET titles = array_append(titles, ${title}) WHERE id = ${characterId} AND NOT (${title} = ANY(titles))`;
+}
+
+/** Taking part in a raid (any damage or a support cast) earns its boss's raider title. */
+async function grantRaiderTitle(tx: Tx, raidId: string, characterId: string) {
+  const raid = await tx.raid.findUnique({ where: { id: raidId }, select: { bossId: true } });
+  const boss = RAID_BOSSES.find((b) => b.id === raid?.bossId);
+  if (boss) await grantTitle(tx, characterId, raiderTitle(boss));
+}
+
 export async function applyDamage(tx: Tx, raidId: string, c: Pick<Character, "id" | "name">, amount: number, source: "fight" | "trivia"): Promise<{ dealt: number; hp: number; killed: boolean }> {
   if (amount <= 0) return { dealt: 0, hp: -1, killed: false };
   const rows = await tx.$queryRaw<{ old: bigint; hp: bigint; max: bigint }[]>`
@@ -108,6 +120,7 @@ export async function applyDamage(tx: Tx, raidId: string, c: Pick<Character, "id
     create: { raidId, characterId: c.id, fightDamage: source === "fight" ? BigInt(dealt) : 0n, triviaDamage: source === "trivia" ? BigInt(dealt) : 0n },
     update: source === "fight" ? { fightDamage: { increment: BigInt(dealt) } } : { triviaDamage: { increment: BigInt(dealt) } },
   });
+  if (dealt > 0) await grantRaiderTitle(tx, raidId, c.id);
   const before = phaseFor(old, max), after = phaseFor(hp, max);
   if (after > before && hp > 0) await tx.raidLog.create({ data: { raidId, kind: "phase", text: `${RAID_PHASES[after].name}! ${RAID_PHASES[after].modifier}` } });
   let killed = false;
@@ -261,6 +274,7 @@ export async function castSupport(c: Character, now = new Date()) {
     if (last && last.createdAt.getTime() + RAID.supportCooldownMs > now.getTime()) throw new HttpError(400, `${skill.name} is recharging.`);
     await tx.raidBuff.create({ data: { raidId: raid.id, kind: skill.kind, casterId: c.id, casterName: c.name, expiresAt: new Date(now.getTime() + RAID.supportMs) } });
     await tx.raidContribution.upsert({ where: { raidId_characterId: { raidId: raid.id, characterId: c.id } }, create: { raidId: raid.id, characterId: c.id, supportCasts: 1 }, update: { supportCasts: { increment: 1 } } });
+    await grantRaiderTitle(tx, raid.id, c.id);
     await tx.raidLog.create({ data: { raidId: raid.id, kind: "support", text: `${skill.icon} ${c.name} cast ${skill.name}: ${skill.desc}` } });
     return { ok: true };
   });

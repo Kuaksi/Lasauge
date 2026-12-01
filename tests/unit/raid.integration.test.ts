@@ -88,4 +88,22 @@ describe("weekly raid", () => {
     const start = await raidMod.startRaidFight(other);
     expect(start.setup.buffs).toContain("banner");
   });
+
+  it("everyone who takes part earns the boss's raider title", async () => {
+    const raid = await freshRaid(10_000_000);
+    const { RAID_BOSSES, raiderTitle } = await import("@/lib/raid/config");
+    const title = raiderTitle(RAID_BOSSES.find((b) => b.id === raid.bossId)!);
+    const helper = await makeCharacter(6, "WARRIOR");
+    await raidMod.castSupport(helper);
+    const striker = await makeCharacter(7);
+    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, striker, 1000, "fight"));
+    const bystander = await makeCharacter(8);
+    for (const [c, has] of [[helper, true], [striker, true], [bystander, false]] as const) {
+      const fresh = await db.character.findUniqueOrThrow({ where: { id: c.id } });
+      expect(fresh.titles.includes(title), fresh.name).toBe(has);
+    }
+    // only once, however much they play
+    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, striker, 1000, "fight"));
+    expect((await db.character.findUniqueOrThrow({ where: { id: striker.id } })).titles.filter((t) => t === title)).toHaveLength(1);
+  });
 });

@@ -9,6 +9,7 @@ import { PrismaClient } from "../src/generated/prisma/client";
 import { fromDbClass } from "../src/lib/character/classes";
 import { SLOTS, unlockedSlots, type Slot } from "../src/lib/game/config";
 import { GIFT_COSMETICS, uniquesFor } from "../src/lib/gear/uniques";
+import { RAID_BOSSES, raiderTitle } from "../src/lib/raid/config";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
 
@@ -32,6 +33,50 @@ const COSMETIC_GIFTS: { key: string; names: string[]; set: string; subject: stri
     body: "Kuaksi,\n\nA full Assassin's Creed set: hood, robes, trousers, hidden blade bracers, boots, sash and half-cape.\n\nWear it from the ✨ Cosmetics tab in your Bag — it's worn over your gear, so your stats stay the same.\n\nNothing is true; everything is permitted.\n\n— Lasauge",
   },
 ];
+
+/** Special titles, by letter; the title becomes the one shown next to the hero's name. */
+const TITLE_GIFTS: { key: string; names: string[]; title: string; subject: string; body: string }[] = [
+  {
+    key: "gift-kuaksi-creator",
+    names: ["Kuaksi"],
+    title: "The Creator",
+    subject: "A title only one hero will ever have",
+    body: "Kuaksi,\n\nYou made this world, so from now on you are known as THE CREATOR.\n\nThe title is already shown next to your name. You can switch titles anytime on the Hero page.\n\n— Lasauge",
+  },
+];
+
+async function titleGifts() {
+  for (const gift of TITLE_GIFTS) {
+    const hero = await findHero(gift.names);
+    if (!hero) {
+      console.log(`gift ${gift.key}: no hero named ${gift.names.join(" / ")} yet`);
+      continue;
+    }
+    if (await db.mail.findUnique({ where: { characterId_key: { characterId: hero.id, key: gift.key } } })) {
+      console.log(`gift ${gift.key}: already given`);
+      continue;
+    }
+    await db.character.update({ where: { id: hero.id }, data: { titles: hero.titles.includes(gift.title) ? hero.titles : [...hero.titles, gift.title], activeTitle: gift.title } });
+    await db.mail.create({ data: { characterId: hero.id, key: gift.key, from: "The Lasauge crew", subject: gift.subject, body: gift.body } });
+    console.log(`gift ${gift.key}: ${hero.name} is now "${gift.title}"`);
+  }
+}
+
+/** Everyone who already took part in a raid gets its raider title (new raiders get it as they play). */
+async function raiderTitles() {
+  let n = 0;
+  for (const raid of await db.raid.findMany({ select: { id: true, bossId: true } })) {
+    const boss = RAID_BOSSES.find((b) => b.id === raid.bossId);
+    if (!boss) continue;
+    const title = raiderTitle(boss);
+    n += await db.$executeRaw`UPDATE "Character" c SET titles = array_append(c.titles, ${title})
+      FROM "RaidContribution" rc
+      WHERE rc."raidId" = ${raid.id} AND rc."characterId" = c.id
+        AND (rc."fightDamage" > 0 OR rc."triviaDamage" > 0 OR rc."supportCasts" > 0)
+        AND NOT (${title} = ANY(c.titles))`;
+  }
+  console.log(`raider titles: ${n} given`);
+}
 
 async function findHero(names: string[]) {
   for (const name of names) {
@@ -106,6 +151,8 @@ async function cosmeticGifts() {
 
 main()
   .then(cosmeticGifts)
+  .then(titleGifts)
+  .then(raiderTitles)
   .catch((e) => {
     console.error(e);
     process.exit(1);

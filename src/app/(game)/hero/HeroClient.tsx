@@ -123,6 +123,23 @@ export function HeroClient() {
             </span>
           )}
         </div>
+        {hero.titles.length > 0 && (
+          <label className="flex items-center gap-2 bg-[#28365a] px-3 py-1.5 text-[12px] text-[#c8d4ff]">
+            <span className="font-pixel">🏷 Title</span>
+            <select
+              aria-label="Your title"
+              value={hero.activeTitle ?? ""}
+              onChange={async (e) => {
+                await fetch("/api/character/title", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ title: e.target.value || null }) });
+                void refresh();
+              }}
+              className="min-w-0 flex-1 rounded border-2 border-[#1d2224] bg-[#1d2640] px-1 py-0.5 font-pixel text-[12px] text-white"
+            >
+              <option value="">— none —</option>
+              {hero.titles.map((t) => <option key={t} value={t}>{t}</option>)}
+            </select>
+          </label>
+        )}
         <div className="relative flex h-[300px] items-end justify-center bg-[radial-gradient(ellipse_at_50%_85%,#ffffff_0%,#e8eefc_35%,#b9c8ef_70%,#8fa3d6_100%)]">
           <div aria-hidden className="absolute bottom-[17px] left-1/2 h-3.5 w-32 -translate-x-1/2 rounded-[50%] bg-[#6a7fb8]/50" />
           <div className="relative mb-3">

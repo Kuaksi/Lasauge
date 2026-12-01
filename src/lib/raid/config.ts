@@ -128,3 +128,6 @@ export function bossForWeek(weekKey: string): RaidBossDef {
 export function specialDropChance(damage: number, top: number) {
   return RAID.specialBase + RAID.specialTop * (top > 0 ? Math.min(1, damage / top) : 0);
 }
+
+/** Everyone who takes part in a week's raid (any damage or support cast) earns this title. */
+export const raiderTitle = (boss: Pick<RaidBossDef, "name">) => `${boss.name.replace(/^The /, "")} Raider`;
