@@ -51,8 +51,9 @@ export function heroLookKey(look: HeroLook): string {
   return [look.view ?? "side", a.race, a.bodyType, a.skinTone, a.face, a.hairStyle, a.hairColor, a.eyeColor, look.cls, ...Object.entries(g).sort().map(([k, v]) => `${k}:${v}`)].join("|");
 }
 
-/** row: a fixed sheet row, or "blink" (row 0 open / row 1 closed, following the output row). */
-export type Layer = { url: string; row: number | "blink" };
+/** row: a fixed sheet row, or "blink" (row 0 open / row 1 closed, following the output row).
+ *  headToHair: back view — the head's skin becomes hair (the back of the head). */
+export type Layer = { url: string; row: number | "blink"; headToHair?: boolean };
 
 export function heroLayerUrls(look: HeroLook): Layer[] {
   const { appearance: a, cls, gear } = look;
@@ -67,6 +68,25 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
     const k = gear[slot];
     return k ? { url: piece(k, (t) => heroSheet.armor(slot, fam, t, view)), row: 0 as const } : null;
   };
+  if (view === "back") {
+    // Seen from behind: no face, fringe or amulet; the cape hangs over the body; hair covers the head.
+    const back: (Layer | null)[] = [
+      // race features under the body: elf ears still stick out, faces (tusks…) are hidden behind the head
+      a.race && a.race !== "human" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
+      { url: heroSheet.body(a.bodyType, view), row: 0, headToHair: true },
+      armor("pants"),
+      armor("boots"),
+      armor("chest"),
+      armor("belt"),
+      armor("gloves"),
+      armor("cape"),
+      gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 0 },
+      armor("helmet"),
+      gear.offhand ? { url: piece(gear.offhand, (t) => heroSheet.offhand(cls, t, view)), row: 0 } : null,
+      gear.weapon ? { url: piece(gear.weapon, (t) => heroSheet.weapon(cls, t, view)), row: 0 } : null,
+    ];
+    return back.filter((l): l is Layer => !!l);
+  }
   const layers: (Layer | null)[] = [
     { url: heroSheet.hair(a.hairStyle, view), row: 0 },
     armor("cape"),
@@ -90,7 +110,54 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
 }
 
 /** Frames per row in a composed sheet. */
-export const framesFor = (view: HeroView = "side") => (view === "front" ? FRONT_FRAMES : POSES.length);
+export const framesFor = (view: HeroView = "side") => (view === "side" ? POSES.length : FRONT_FRAMES);
+
+/** Front-view head rows in a 64-px frame (the 32-grid art sits 30 px down): the head's skin ends above row 52
+ *  (53 in breathing frames 2–3); hands and legs are lower. */
+const HEAD_BOTTOM = [52, 52, 53, 53];
+
+/** Back view: paint the head's skin with the matching hair shades (bald heroes keep their skin). */
+function headToHair(img: HTMLImageElement, frames: number, bald: boolean): HTMLCanvasElement {
+  const c = document.createElement("canvas");
+  c.width = img.width;
+  c.height = img.height;
+  const ctx = c.getContext("2d", { willReadFrequently: true })!;
+  ctx.drawImage(img, 0, 0);
+  if (bald) return c;
+  const data = ctx.getImageData(0, 0, c.width, c.height);
+  const d = data.data;
+  const skin = KEY_COLORS.skin.map(hexToRgb);
+  const hair = KEY_COLORS.hair.map(hexToRgb);
+  for (let f = 0; f < frames; f++)
+    for (let y = 0; y < (HEAD_BOTTOM[f] ?? 52); y++)
+      for (let x = f * FRAME; x < (f + 1) * FRAME && x < c.width; x++) {
+        const i = (y * c.width + x) * 4;
+        if (!d[i + 3]) continue;
+        const k = skin.findIndex((s) => s[0] === d[i] && s[1] === d[i + 1] && s[2] === d[i + 2]);
+        if (k < 0) continue;
+        // skin ramp (light → dark) onto the hair ramp, darker toward the bottom of the head
+        const h = hair[Math.min(hair.length - 1, Math.round((k / Math.max(1, skin.length - 1)) * (hair.length - 1)))];
+        d[i] = h[0];
+        d[i + 1] = h[1];
+        d[i + 2] = h[2];
+      }
+  ctx.putImageData(data, 0, 0);
+  return c;
+}
+
+/** A hair sheet with almost no pixels in the first frame = a bald style. */
+function isBald(img: HTMLImageElement | null): boolean {
+  if (!img) return true;
+  const c = document.createElement("canvas");
+  c.width = FRAME;
+  c.height = Math.min(img.height, FRAME * 2);
+  const ctx = c.getContext("2d", { willReadFrequently: true })!;
+  ctx.drawImage(img, 0, 0);
+  const d = ctx.getImageData(0, 0, c.width, c.height).data;
+  let n = 0;
+  for (let i = 3; i < d.length; i += 4) if (d[i]) n++;
+  return n < 40;
+}
 
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
@@ -102,6 +169,8 @@ export function composeHero(look: HeroLook): Promise<HTMLCanvasElement> {
       const layers = heroLayerUrls(look);
       // A missing layer (art not drawn yet) is skipped instead of breaking the whole hero.
       const images = await Promise.all(layers.map((l) => loadImage(l.url).catch(() => null)));
+      const back = look.view === "back";
+      const bald = back ? isBald(await loadImage(heroSheet.hair(look.appearance.hairStyle, "front")).catch(() => null)) : false;
       const canvas = document.createElement("canvas");
       canvas.width = FRAME * framesFor(look.view);
       canvas.height = FRAME * 2;
@@ -109,13 +178,30 @@ export function composeHero(look: HeroLook): Promise<HTMLCanvasElement> {
       ctx.imageSmoothingEnabled = false;
       for (let row = 0; row < 2; row++) {
         layers.forEach((l, i) => {
-          const img = images[i];
-          if (!img) return;
+          const raw = images[i];
+          if (!raw) return;
+          const img = l.headToHair ? headToHair(raw, FRONT_FRAMES, bald) : raw;
           const srcRow = l.row === "blink" ? row : l.row;
           if (img.height < (srcRow + 1) * FRAME) return;
           const w = Math.min(canvas.width, img.width);
           ctx.drawImage(img, 0, srcRow * FRAME, w, FRAME, 0, row * FRAME, w, FRAME);
         });
+      }
+      if (back) {
+        // seen from behind, left and right swap: mirror every frame
+        const flipped = document.createElement("canvas");
+        flipped.width = canvas.width;
+        flipped.height = canvas.height;
+        const fctx = flipped.getContext("2d")!;
+        for (let f = 0; f < framesFor("back"); f++) {
+          fctx.save();
+          fctx.translate((f + 1) * FRAME, 0);
+          fctx.scale(-1, 1);
+          fctx.drawImage(canvas, f * FRAME, 0, FRAME, canvas.height, 0, 0, FRAME, canvas.height);
+          fctx.restore();
+        }
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(flipped, 0, 0);
       }
       const data = ctx.getImageData(0, 0, canvas.width, canvas.height);
       const map = swapMap(look.appearance);

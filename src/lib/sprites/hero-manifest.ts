@@ -28,9 +28,10 @@ export const ARMOR_FAMILY_BY_CLASS: Record<ClassId, ArmorFamily> = {
 };
 
 /** "side" = facing right with all poses (battle); "front" = facing the viewer, 4 idle frames (hub, Hero, Bag). */
-export type HeroView = "side" | "front";
+/** "back" is built from the front art at compose time (head shows hair, no face, mirrored). */
+export type HeroView = "side" | "front" | "back";
 export const FRONT_FRAMES = 4;
-const base = (view: HeroView) => (view === "front" ? "/sprites/hero/front/" : "/sprites/hero/");
+const base = (view: HeroView) => (view === "side" ? "/sprites/hero/" : "/sprites/hero/front/");
 
 export const heroSheet = {
   body: (bodyType: number, view: HeroView = "side") => `${base(view)}body-${bodyType}.png`,

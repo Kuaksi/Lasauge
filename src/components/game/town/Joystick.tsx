@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const R = 46;
 
@@ -29,6 +29,24 @@ export function Joystick({ onMove }: { onMove: (v: { x: number; y: number }) => 
     setKnob({ x: 0, y: 0 });
     onMove({ x: 0, y: 0 });
   }
+  // let go when the page loses focus or changes mid-drag (the finger lifts on another screen)
+  const releaseRef = useRef(release);
+  useEffect(() => {
+    releaseRef.current = release;
+  });
+  useEffect(() => {
+    const off = () => releaseRef.current();
+    const vis = () => document.visibilityState !== "visible" && off();
+    window.addEventListener("blur", off);
+    window.addEventListener("pagehide", off);
+    document.addEventListener("visibilitychange", vis);
+    return () => {
+      window.removeEventListener("blur", off);
+      window.removeEventListener("pagehide", off);
+      document.removeEventListener("visibilitychange", vis);
+      off();
+    };
+  }, []);
 
   return (
     <div
@@ -44,6 +62,7 @@ export function Joystick({ onMove }: { onMove: (v: { x: number; y: number }) => 
       onPointerMove={(e) => id.current === e.pointerId && update(e)}
       onPointerUp={release}
       onPointerCancel={release}
+      onLostPointerCapture={release}
       className="absolute bottom-4 left-4 z-[1000] h-[128px] w-[128px] touch-none select-none rounded-full border-4 border-white/40 bg-black/30 backdrop-blur-[2px]"
     >
       <div

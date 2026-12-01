@@ -6,6 +6,7 @@ import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
+import { composeHero } from "@/lib/client/hero-compositor";
 import { cn } from "@/components/ui";
 import { play, playClip } from "@/lib/client/sfx";
 import { TITLE_SECRETS } from "@/lib/game/secrets";
@@ -81,6 +82,8 @@ export function TownMap() {
   const heroEl = useRef<HTMLDivElement>(null);
   const petEl = useRef<HTMLDivElement>(null);
   const [facing, setFacing] = useState<"left" | "right">("right");
+  /** which way the hero shows: walking up = back, down = front, sideways = side */
+  const [look, setLook] = useState<"front" | "back" | "side">("front");
   const [moving, setMoving] = useState(false);
   const [near, setNear] = useState<Building | null>(null);
   const leaving = useRef(false);
@@ -105,6 +108,11 @@ export function TownMap() {
   useEffect(() => {
     enterRef.current = enter;
   }, [enter]);
+
+  // warm up the side and back views so turning around never flickers
+  useEffect(() => {
+    for (const view of ["side", "back"] as const) void composeHero({ appearance: hero.appearance, cls: hero.cls, gear: hero.gear, view }).catch(() => {});
+  }, [hero.appearance, hero.cls, hero.gear]);
 
   // ── keyboard ──────────────────────────────────────────────────────────────
   useEffect(() => {
@@ -137,6 +145,12 @@ export function TownMap() {
 
   // ── the game loop ─────────────────────────────────────────────────────────
   useEffect(() => {
+    // a fresh start every time the town shows: no held joystick/keys, no half-walked path, not "leaving"
+    leaving.current = false;
+    stick.current = { x: 0, y: 0 };
+    keys.current = { l: false, r: false, u: false, d: false };
+    path.current = null;
+    goal.current = null;
     // come back out of the door you went into
     try {
       const saved = JSON.parse(sessionStorage.getItem(POS_KEY) ?? "null") as Pt | null;
@@ -145,10 +159,25 @@ export function TownMap() {
         pet.current = { x: saved.x, y: saved.y + 0.6 };
       }
     } catch {}
+    // never start inside something solid
+    if (!canStand(pos.current)) {
+      const n = nearestWalkable(Math.floor(pos.current.x), Math.floor(pos.current.y));
+      pos.current = n ? { x: n.x + 0.5, y: n.y + 0.75 } : { ...SPAWN };
+    }
+    // secret doors only pull you in after you've stepped away from the one you came out of
+    const tileOf = (p: Pt) => doorAt(Math.floor(p.x), Math.floor(p.y - 0.01));
+    let armed = !tileOf(pos.current)?.secret;
     let raf = 0;
     let last = performance.now();
     let face: "left" | "right" = "right";
     let wasMoving = false;
+    let lookNow: "front" | "back" | "side" = "front";
+    const setLookIf = (l: "front" | "back" | "side") => {
+      if (l !== lookNow) {
+        lookNow = l;
+        setLook(l);
+      }
+    };
     let lastNear: Building | null = null;
     const place = () => {
       const { S: s, w, h } = scale.current;
@@ -204,6 +233,10 @@ export function TownMap() {
         vy /= mag;
       }
       const isMoving = mag > 0.05;
+      if (!canStand(pos.current)) {
+        const n = nearestWalkable(Math.floor(pos.current.x), Math.floor(pos.current.y));
+        if (n) pos.current = { x: n.x + 0.5, y: n.y + 0.75 };
+      }
       if (isMoving) {
         const before = pos.current;
         pos.current = moveWithCollision(before, vx * SPEED * dt, vy * SPEED * dt);
@@ -219,16 +252,21 @@ export function TownMap() {
             setFacing(f);
           }
         }
+        // mostly vertical → back/front, otherwise side
+        setLookIf(Math.abs(vy) > Math.abs(vx) * 1.1 ? (vy < 0 ? "back" : "front") : "side");
         trail.current.push({ ...pos.current });
         if (trail.current.length > 120) trail.current.shift();
         // secret doors: walking up into them goes in
         const tx = Math.floor(pos.current.x), ty = Math.floor(pos.current.y - 0.01);
         const db = doorAt(tx, ty);
-        if (db?.secret && vy < -0.3 && ty === db.y + db.h) enterRef.current(db);
+        if (!db?.secret) armed = true;
+        else if (armed && vy < -0.3 && ty === db.y + db.h) enterRef.current(db);
       }
       if (isMoving !== wasMoving) {
         wasMoving = isMoving;
         setMoving(isMoving);
+        // standing still: keep showing your back if you were walking up, otherwise face the viewer
+        if (!isMoving) setLookIf(lookNow === "back" ? "back" : "front");
       }
       // pet follows ~1.4 tiles behind along the trail
       const tr = trail.current;
@@ -367,7 +405,7 @@ export function TownMap() {
           </div>
         )}
         <div ref={heroEl} className={cn("pointer-events-none absolute left-0 top-0", moving && "walk-bob")}>
-          <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={moving ? "side" : "front"} facing={facing} label={`${hero.name} in town`} />
+          <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={look} facing={look === "side" ? facing : "right"} label={`${hero.name} in town`} />
         </div>
       </div>
 

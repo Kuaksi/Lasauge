@@ -65,7 +65,7 @@ export function AuraPreview() {
   const q = new URLSearchParams(search);
   if (q.get("u")) return <UniquesShowcase />;
   if (q.get("auras")) return <AurasShowcase />;
-  const view: HeroView = q.get("view") === "side" ? "side" : "front";
+  const view: HeroView = q.get("view") === "side" ? "side" : q.get("view") === "back" ? "back" : "front";
   return (
     <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-3" data-testid="aura-grid">
       {RACE_IDS.map((race, ri) => (
