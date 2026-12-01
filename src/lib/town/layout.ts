@@ -109,7 +109,7 @@ export const DECOR: Decor[] = [
   { kind: "tree", x: 1, y: 36 }, { kind: "tree", x: 1, y: 42 }, { kind: "pine", x: 6, y: 43 }, { kind: "tree", x: 13, y: 43 },
   { kind: "flowers", x: 5, y: 41 }, { kind: "flowers", x: 13, y: 41 }, { kind: "bench", x: 23, y: 37 },
   { kind: "tree", x: 16, y: 44 }, { kind: "palm", x: 27, y: 33 }, { kind: "bush", x: 28, y: 45 }, { kind: "tree", x: 24, y: 32 },
-  { kind: "crates", x: 35, y: 41 }, { kind: "tree", x: 47, y: 44 }, { kind: "pine", x: 60, y: 45 }, { kind: "bush", x: 44, y: 45 },
+  { kind: "crates", x: 35, y: 41 }, { kind: "tree", x: 47, y: 44 }, { kind: "bush", x: 60, y: 45 }, { kind: "bush", x: 44, y: 45 },
   { kind: "flowers", x: 33, y: 34 }, { kind: "flowers", x: 46, y: 34 },
 ];
 

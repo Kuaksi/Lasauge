@@ -12,7 +12,7 @@ const ROAD = { mortar: "#9a8274", shadow: "#bb9f86", tones: ["#d4ba98", "#dbc4a1
 const PLAZA_C = { grout: "#c2ab92", shade: "#d9c6a8", tones: ["#ecdfc4", "#e6d6b8", "#efe5cd"], light: "#faf3e1" };
 const RING = { grout: "#a8756a", tones: ["#d98e62", "#cf8058", "#e09c6c"], light: "#f0b884", edge: "#9e8a86", edgeLight: "#d8ccbe" };
 const KERB = { dark: "#8e7a78", base: "#cbbca6", light: "#e8ddca" };
-const WATER_C = { deep: "#3468b4", base: "#4389d2", mid: "#5aa2e0", light: "#86c4f0", hi: "#d4f0ff" };
+const WATER_C = { deep: "#3468b4", base: "#4389d2", mid: "#5299dc", light: "#86c4f0", hi: "#d4f0ff" };
 const RIM = { out: "#6c5c6c", dark: "#9a8a8e", base: "#c6b8a8", light: "#e4d8c6", face: "#8e7e86", faceDark: "#6e6070" };
 const WALL = { out: "#5a4c5c", dark: "#7e7080", face: "#a09088", faceLight: "#b8a898", cap: "#cdbfac", capLight: "#e2d6c2", mortar: "#6e6070" };
 const SHADOW: RGBA = [46, 34, 88, 70];
@@ -134,7 +134,7 @@ function pondSd(px: number, py: number) {
   const qx = Math.abs(px + 0.5 - cx) - hx, qy = Math.abs(py + 0.5 - cy) - hy;
   return Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) - P.r;
 }
-const RIM_W = 4;
+const RIM_W = 5;
 function pondPx(px: number, py: number): string | null {
   const sd = pondSd(px, py);
   if (sd > 0) return null; // rounded corner: grass
@@ -145,7 +145,7 @@ function pondPx(px: number, py: number): string | null {
     const along = horiz ? px - P.x0 : py - P.y0;
     if (along % 9 === 0) return RIM.dark;
     if (sd > -2) return RIM.light;
-    if (sd > -3) return RIM.base;
+    if (sd > -4) return RIM.base;
     return RIM.dark;
   }
   // inner face of the far (north) rim, visible in 3/4 view
@@ -158,8 +158,9 @@ function pondPx(px: number, py: number): string | null {
   // water: darker in the rim's shadow at the top, gentle tone patches below
   if (pondSd(px, py - 7) > -RIM_W) return WATER_C.deep;
   if (pondSd(px - 3, py) > -RIM_W || pondSd(px, py - 10) > -RIM_W) return WATER_C.base;
-  const n = noise(px, py * 2, 26, 21);
-  if (n > 0.66) return WATER_C.mid;
+  // soft horizontal swells
+  const n = noise(px * 0.5, py * 1.6, 14, 21) + noise(px, py, 30, 22) * 0.4;
+  if (n > 1.02) return WATER_C.mid;
   return WATER_C.base;
 }
 function paintPondDetails(b: PixBuf) {
@@ -179,9 +180,9 @@ function paintPondDetails(b: PixBuf) {
   // lily pads
   const pads = [
     { x: P.x0 + 30, y: P.y0 + 66, r: 5, flower: true },
-    { x: P.x0 + 40, y: P.y0 + 74, r: 3, flower: false },
+    { x: P.x0 + 41, y: P.y0 + 75, r: 4, flower: false },
     { x: P.x1 - 40, y: P.y0 + 36, r: 5, flower: false },
-    { x: P.x1 - 30, y: P.y0 + 30, r: 3, flower: true },
+    { x: P.x1 - 29, y: P.y0 + 28, r: 4, flower: true },
     { x: P.x0 + 92, y: P.y1 - 22, r: 4, flower: false },
   ];
   for (const p of pads) {

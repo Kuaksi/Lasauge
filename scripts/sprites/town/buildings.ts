@@ -1,6 +1,7 @@
 /** Town buildings. (x, y, w, h) = the building's pixel rect; the door is centred on its layout door tiles. PLACEHOLDER art. */
 import type { PixBuf } from "../../../src/lib/sprites/pixbuf";
 import { BUILDING_BY_ID, TILE, type BuildingId } from "../../../src/lib/town/layout";
+import { BUILDINGS_A } from "./buildings-a";
 
 export type BuildingArt = (b: PixBuf, x: number, y: number, w: number, h: number) => void;
 
@@ -27,4 +28,5 @@ export const BUILDING_ART: Record<BuildingId, BuildingArt> = {
   houseB: flat("houseB", "#88c0e8", "#b04a3a"),
   houseC: flat("houseC", "#f0d878", "#b04a3a"),
   houseD: flat("houseD", "#c8a8e8", "#b04a3a"),
+  ...BUILDINGS_A,
 };
