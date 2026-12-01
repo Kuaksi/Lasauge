@@ -145,5 +145,6 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
   // hand-drawn icons: icons-*.ts export `icons: Record<"<slot>-<variant>", Graded<IconArt>>`
   const drawn: Record<string, Graded<IconArt>> = {};
   for (const f of fs.readdirSync(dir).filter((n) => /^icons-[a-z0-9]+\.ts$/.test(n))) Object.assign(drawn, load<{ icons: Record<string, Graded<IconArt>> }>(f)?.icons ?? {});
-  return { ...out, ...buildArtIcons(out, drawn) };
+  // hand-drawn unique icons (art.icon) win over icons cropped from the sprites
+  return { ...buildArtIcons(out, drawn), ...out };
 }

@@ -59,12 +59,29 @@ function AurasShowcase() {
   );
 }
 
+/** The Assassin's Creed gift set on every class: ?set=ac */
+const AC_GEAR: EquippedTiers = { helmet: "lasauge@ac-hood", chest: "lasauge@ac-robe", pants: "lasauge@ac-trousers", gloves: "lasauge@ac-bracers", boots: "lasauge@ac-boots", belt: "lasauge@ac-sash", cape: "lasauge@ac-cape", weapon: "rare" };
+function AcShowcase() {
+  return (
+    <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-4" data-testid="ac-set">
+      {(["front", "side", "back"] as HeroView[]).map((v) => (
+        <div key={v} className="flex items-end gap-2">
+          {CLASSES.map((cls, i) => (
+            <PaperDoll key={cls} view={v} appearance={{ ...DEFAULT_APPEARANCE, bodyType: i % 2 }} cls={cls} gear={AC_GEAR} scale={4} animate={false} />
+          ))}
+        </div>
+      ))}
+    </main>
+  );
+}
+
 export function AuraPreview() {
   const search = useSyncExternalStore(() => () => {}, () => location.search, () => null);
   if (search === null) return null;
   const q = new URLSearchParams(search);
   if (q.get("u")) return <UniquesShowcase />;
   if (q.get("auras")) return <AurasShowcase />;
+  if (q.get("set") === "ac") return <AcShowcase />;
   const view: HeroView = q.get("view") === "side" ? "side" : q.get("view") === "back" ? "back" : "front";
   return (
     <main className="fixed inset-0 z-50 overflow-auto bg-[#323b3e] p-3" data-testid="aura-grid">
