@@ -32,7 +32,39 @@ PETS.push(...RAID_BOSSES.map((b) => ({ id: `raid-${b.id}`, name: b.name, sprite:
 
 export const PET_BY_ID: Record<string, PetDef> = Object.fromEntries(PETS.map((p) => [p.id, p]));
 
-/** Pet strike (× hero attack, every turn) and passive max HP, by zone; bosses hit harder. */
-export function petPower(p: Pick<PetDef, "zone" | "boss">): { strike: number; hpPct: number } {
-  return { strike: 0.1 + 0.035 * (p.zone - 1) + (p.boss ? 0.06 : 0), hpPct: 0.01 * p.zone + (p.boss ? 0.02 : 0) };
+/**
+ * Pet grades: every capture rolls one. Beating a monster you already own can upgrade it to a better grade.
+ * A higher grade multiplies the pet's strike and HP bonus.
+ */
+export type PetGrade = "normal" | "shiny" | "alpha" | "prismatic";
+export const PET_GRADES: { id: PetGrade; label: string; icon: string; mult: number; chance: number; color: string }[] = [
+  { id: "normal", label: "Normal", icon: "", mult: 1, chance: 0.78, color: "#c9c3b6" },
+  { id: "shiny", label: "Shiny", icon: "✨", mult: 1.35, chance: 0.15, color: "#7fe9ff" },
+  { id: "alpha", label: "Alpha", icon: "⚡", mult: 1.75, chance: 0.06, color: "#ffb02e" },
+  { id: "prismatic", label: "Prismatic", icon: "🌈", mult: 2.5, chance: 0.01, color: "#ff6fd8" },
+];
+export const PET_GRADE_BY_ID = Object.fromEntries(PET_GRADES.map((g) => [g.id, g])) as Record<PetGrade, (typeof PET_GRADES)[number]>;
+export const gradeRank = (g: PetGrade) => PET_GRADES.findIndex((x) => x.id === g);
+export const isPetGrade = (g: unknown): g is PetGrade => typeof g === "string" && g in PET_GRADE_BY_ID;
+
+export function rollPetGrade(rand: () => number = Math.random): PetGrade {
+  let r = rand();
+  for (let i = PET_GRADES.length - 1; i > 0; i--) {
+    if (r < PET_GRADES[i].chance) return PET_GRADES[i].id;
+    r -= PET_GRADES[i].chance;
+  }
+  return "normal";
 }
+
+/** Pet strike (× hero attack, every turn) and passive max HP, by zone and grade; bosses hit harder. */
+export function petPower(p: Pick<PetDef, "zone" | "boss">, grade: PetGrade = "normal"): { strike: number; hpPct: number } {
+  const m = PET_GRADE_BY_ID[grade]?.mult ?? 1;
+  return { strike: (0.1 + 0.035 * (p.zone - 1) + (p.boss ? 0.06 : 0)) * m, hpPct: (0.01 * p.zone + (p.boss ? 0.02 : 0)) * m };
+}
+
+/** A party entry is "<petId>" or "<petId>@<grade>". */
+export function parsePartyEntry(entry: string): { id: string; grade: PetGrade } {
+  const [id, g] = entry.split("@");
+  return { id, grade: isPetGrade(g) ? g : "normal" };
+}
+export const partyEntry = (id: string, grade: PetGrade) => (grade === "normal" ? id : `${id}@${grade}`);

@@ -27,3 +27,34 @@ describe("raid special drop", () => {
     expect(Math.max(...PETS.filter((p) => !p.id.startsWith("raid-")).map((p) => petPower(p).strike))).toBeLessThan(petPower(raidPet).strike);
   });
 });
+
+import { PET_GRADES, parsePartyEntry, partyEntry, rollPetGrade } from "./pets";
+import { partyPets } from "@/lib/combat/profile";
+
+describe("pet grades", () => {
+  it("rolls Normal most of the time and Prismatic about 1%", () => {
+    let s = 3;
+    const rand = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+    const n = 50_000;
+    const count: Record<string, number> = {};
+    for (let i = 0; i < n; i++) {
+      const g = rollPetGrade(rand);
+      count[g] = (count[g] ?? 0) + 1;
+    }
+    for (const g of PET_GRADES) expect(count[g.id] / n).toBeCloseTo(g.chance, 1);
+    expect(count.prismatic / n).toBeGreaterThan(0.005);
+    expect(count.prismatic / n).toBeLessThan(0.02);
+  });
+  it("a better grade means a stronger pet", () => {
+    const p = { zone: 3, boss: false };
+    const strikes = PET_GRADES.map((g) => petPower(p, g.id).strike);
+    for (let i = 1; i < strikes.length; i++) expect(strikes[i]).toBeGreaterThan(strikes[i - 1]);
+  });
+  it("party entries keep their grade (old plain ids still work)", () => {
+    expect(parsePartyEntry("wolf")).toEqual({ id: "wolf", grade: "normal" });
+    expect(parsePartyEntry(partyEntry("wolf", "alpha"))).toEqual({ id: "wolf", grade: "alpha" });
+    expect(parsePartyEntry("wolf@bogus").grade).toBe("normal");
+    const party = partyPets("warrior", ["slime", "wolf@shiny", "wolf", "nope"]);
+    expect(party.map((p) => [p.id, p.grade])).toEqual([["slime", "normal"], ["wolf", "shiny"]]);
+  });
+});

@@ -311,6 +311,8 @@ model BattleAttempt {
   result      String
   verified    Boolean   @default(false)
   ticks       Int       @default(0)
+  /// Trivia Strikes: questions served mid-fight and the hit multiplier each answer earned
+  strikes     Json      @default("[]")
   createdAt   DateTime  @default(now())
 
   @@index([characterId, createdAt])
@@ -333,6 +335,8 @@ model CharacterPet {
   petId       String
   obtainedAt  DateTime  @default(now())
   source      String    @default("daily")
+  /// normal | shiny | alpha | prismatic — a better grade makes the pet stronger
+  grade       String    @default("normal")
 
   @@id([characterId, petId])
 }

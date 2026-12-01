@@ -126,9 +126,13 @@ export const DROP_TABLE: Record<Tier, Record<Tier, number>> = {
   rare: { common: 45, uncommon: 30, rare: 20, epic: 4, legendary: 1, mythic: 0, lasauge: 0 },
   epic: { common: 30, uncommon: 30, rare: 25, epic: 12, legendary: 2.5, mythic: 0.5, lasauge: 0 },
   legendary: { common: 15, uncommon: 20, rare: 30, epic: 22, legendary: 10, mythic: 3, lasauge: 0 },
-  mythic: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22, lasauge: 0 },
-  lasauge: { common: 7, uncommon: 12, rare: 17, epic: 21, legendary: 21, mythic: 22, lasauge: 0 },
+  // a Mythic answer never gives Common, Uncommon or Rare gear
+  mythic: { common: 0, uncommon: 0, rare: 0, epic: 45, legendary: 33, mythic: 22, lasauge: 0 },
+  lasauge: { common: 0, uncommon: 0, rare: 0, epic: 45, legendary: 33, mythic: 22, lasauge: 0 },
 };
+
+/** The worst gear an answer of this rarity can give (also on bonus questions). */
+export const DROP_FLOOR: Partial<Record<Tier, Tier>> = { mythic: "epic", lasauge: "epic" };
 
 /**
  * LASAUGE! is rolled first, separately from the table (as a fraction, not %):
@@ -156,7 +160,8 @@ export const BONUS = {
 /** Bonus-question drop: same roll, but any non-Common result only sticks 1 time in 30. */
 export function rollBonusDropTier(answerTier: Tier, rand: () => number = Math.random): Tier {
   const t = rollDropTier(answerTier, rand);
-  return t === "common" || rand() < 1 / BONUS.lootDivisor ? t : "common";
+  const floor = DROP_FLOOR[answerTier] ?? "common";
+  return t === floor || rand() < 1 / BONUS.lootDivisor ? t : floor;
 }
 
 /** Roll the gear tier that drops for an answer of the given rarity tier. */

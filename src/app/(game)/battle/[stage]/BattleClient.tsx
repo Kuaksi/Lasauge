@@ -7,10 +7,11 @@ import { ItemCard } from "@/components/game/ItemCard";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
-import { Button, cn } from "@/components/ui";
+import { Button, TierBadge, cn } from "@/components/ui";
+import type { Tier } from "@/lib/game/config";
 import type { Appearance } from "@/lib/character/appearance";
 import type { ClassId } from "@/lib/character/classes";
-import { Battle, POTIONS_PER_FIGHT, loadoutDefs, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
+import { Battle, POTIONS_PER_FIGHT, TRIVIA_STRIKE, loadoutDefs, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
 import { BUFFS, type AbilityDef, type BuffId } from "@/lib/combat/abilities";
 import { stageSpec, type StageSpec } from "@/lib/combat/stages";
 import { RAID_BOSSES } from "@/lib/raid/config";
@@ -19,6 +20,7 @@ import { play } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
+import { PET_GRADE_BY_ID, type PetGrade } from "@/lib/game/pets";
 
 interface StartResponse {
   attemptId: string;
@@ -33,23 +35,25 @@ interface FinishResponse {
   drops: ItemView[];
   levelUp: { from: number; to: number } | null;
   firstClear: boolean;
-  pet: { id: string; name: string; sprite: string } | null;
+  pet: { id: string; name: string; sprite: string; grade?: PetGrade; upgraded?: boolean } | null;
 }
 interface Snapshot {
   turn: number;
   hp: number; maxHp: number; mp: number; maxMp: number;
   cooldowns: number[]; potions: number; canUse: Record<Action, boolean>; buffs: string[];
+  trivia: { enabled: boolean; cd: number; left: number };
   boss: { name: string; hp: number; maxHp: number; charging: string | null; enraged: boolean };
 }
 
-const KEYS: Record<string, Action> = { KeyA: "attack", Digit1: "s0", Digit2: "s1", Digit3: "s2", Digit4: "s3", KeyD: "defend", KeyQ: "potion" };
+const KEYS: Record<string, Action> = { KeyA: "attack", Digit1: "s0", Digit2: "s1", Digit3: "s2", Digit4: "s3", KeyD: "defend", KeyQ: "potion", KeyT: "trivia" };
 
 function snapshot(b: Battle): Snapshot {
   return {
     turn: b.turn,
     hp: Math.max(0, Math.round(b.hero.hp)), maxHp: b.hero.maxHp, mp: Math.round(b.hero.mp), maxMp: b.hero.maxMp,
     cooldowns: [...b.hero.cooldowns], potions: b.hero.potions,
-    canUse: Object.fromEntries((["attack", "s0", "s1", "s2", "s3", "defend", "potion"] as Action[]).map((a) => [a, b.canUse(a)])) as Record<Action, boolean>,
+    canUse: Object.fromEntries((["attack", "s0", "s1", "s2", "s3", "defend", "potion", "trivia"] as Action[]).map((a) => [a, b.canUse(a)])) as Record<Action, boolean>,
+    trivia: { enabled: !!b.profile.triviaStrike, cd: b.triviaCooldown(), left: TRIVIA_STRIKE.max - b.triviaUsed },
     buffs: Object.entries(b.hero.buffs).filter(([, v]) => v > 0).map(([k]) => k),
     boss: { name: b.boss.spec.def.name, hp: Math.max(0, b.boss.hp), maxHp: b.boss.maxHp, charging: b.boss.charging, enraged: b.boss.enraged },
   };
@@ -153,12 +157,10 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
     void refresh();
   }, [refresh, raid]);
 
-  const act = useCallback(
+  const perform = useCallback(
     async (a: Action) => {
       const b = battle.current;
-      if (!b || !arena.current || busy || b.over) return;
-      if (!b.canUse(a)) return;
-      setBusy(true);
+      if (!b || !arena.current || b.over || !b.canUse(a)) return setBusy(false);
       play("click");
       inputs.current.push(a);
       const events = b.act(a);
@@ -167,7 +169,74 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
       if (b.over) await finish();
       else setBusy(false);
     },
-    [busy, finish],
+    [finish],
+  );
+
+  // ── Trivia Strike: answer a question, the rarer the answer the harder the hit ──
+  const [quiz, setQuiz] = useState<
+    | { phase: "ask"; prompt: string; deadline: number; timerMs: number }
+    | { phase: "result"; correct: boolean; tier: string | null; answer: string | null; mult: number; examples: string[] }
+    | null
+  >(null);
+  const [now, setNow] = useState(0);
+  const [guess, setGuess] = useState("");
+  const startTrivia = useCallback(async () => {
+    const b = battle.current;
+    if (!b || busy || !b.canUse("trivia")) return;
+    setBusy(true);
+    play("click");
+    const r = await fetch("/api/battle/trivia", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ attemptId: attemptId.current }) });
+    const data = (await r.json().catch(() => ({}))) as { prompt?: string; msLeft?: number; timerMs?: number; error?: string };
+    if (!r.ok || !data.prompt) {
+      setBanner({ text: data.error ?? "No question right now", big: false, id: Date.now() });
+      return setBusy(false);
+    }
+    setGuess("");
+    setNow(Date.now());
+    setQuiz({ phase: "ask", prompt: data.prompt, deadline: Date.now() + (data.msLeft ?? 15000), timerMs: data.timerMs ?? 15000 });
+  }, [busy]);
+  const submitTrivia = useCallback(
+    async (text: string) => {
+      const b = battle.current;
+      if (!b || quiz?.phase !== "ask") return;
+      const r = await fetch("/api/battle/trivia", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ attemptId: attemptId.current, answer: text }) });
+      const data = (await r.json().catch(() => ({}))) as { correct?: boolean; tier?: string | null; answer?: string | null; mult?: number; examples?: string[]; mults?: number[]; error?: string };
+      if (!r.ok || !data.mults) {
+        setQuiz(null);
+        setBanner({ text: data.error ?? "Couldn't check that answer", big: false, id: Date.now() });
+        return setBusy(false);
+      }
+      // the server's multipliers drive the strike (the same list the server replays with)
+      b.profile.triviaMults = data.mults;
+      play(data.correct ? "levelUp" : "hit");
+      setQuiz({ phase: "result", correct: !!data.correct, tier: data.tier ?? null, answer: data.answer ?? null, mult: data.mult ?? 0.6, examples: data.examples ?? [] });
+      setTimeout(() => {
+        setQuiz(null);
+        void perform("trivia");
+      }, data.correct ? 1300 : 2200);
+    },
+    [quiz, perform],
+  );
+  // countdown; time out = a weak swing
+  useEffect(() => {
+    if (quiz?.phase !== "ask") return;
+    const iv = setInterval(() => {
+      setNow(Date.now());
+      if (Date.now() >= quiz.deadline) void submitTrivia("");
+    }, 200);
+    return () => clearInterval(iv);
+  }, [quiz, submitTrivia]);
+
+  const act = useCallback(
+    async (a: Action) => {
+      if (busy || quiz) return;
+      if (a === "trivia") return void startTrivia();
+      const b = battle.current;
+      if (!b || !arena.current || b.over || !b.canUse(a)) return;
+      setBusy(true);
+      await perform(a);
+    },
+    [busy, quiz, perform, startTrivia],
   );
 
   useEffect(() => {
@@ -274,13 +343,65 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
               );
             })}
           </div>
-          <div className="mt-1.5 grid grid-cols-[2fr_1fr_1fr] gap-1.5">
+          <div className={cn("mt-1.5 grid gap-1.5", snap?.trivia.enabled ? "grid-cols-[2fr_1fr_1fr_1.2fr]" : "grid-cols-[2fr_1fr_1fr]")}>
             <Button size="md" disabled={busy || !snap} onClick={() => act("attack")} icon="⚔">Attack</Button>
             <Button size="sm" variant={charging ? "red" : "dark"} disabled={busy || !snap} onClick={() => act("defend")} icon="🛡">Defend</Button>
             <Button size="sm" variant="dark" disabled={busy || !snap?.canUse.potion} onClick={() => act("potion")} icon="🧪">×{snap?.potions ?? POTIONS_PER_FIGHT}</Button>
+            {snap?.trivia.enabled && (
+              <button
+                type="button"
+                disabled={busy || !snap.canUse.trivia}
+                onClick={() => act("trivia")}
+                title="Trivia Strike: answer a question — the rarer your answer, the harder you hit (key T)"
+                aria-label={`Trivia Strike, ${snap.trivia.left} left${snap.trivia.cd > 0 ? `, ready in ${snap.trivia.cd} turns` : ""}`}
+                className={cn("btn-pixel relative flex flex-col items-center justify-center px-1 py-1 font-pixel text-[11px] leading-tight", snap.canUse.trivia && !busy ? "bg-gradient-to-b from-[#b45cff] to-[#6a2fa0] text-white" : "bg-[#3a3448] text-[#aaa]")}
+              >
+                <span aria-hidden className="text-[18px] leading-none">🧠</span>
+                Trivia ×{snap.trivia.left}
+                {snap.trivia.cd > 0 && snap.trivia.left > 0 && <span className="absolute inset-0 flex items-center justify-center rounded bg-black/60 text-[15px] text-white">{snap.trivia.cd}T</span>}
+              </button>
+            )}
           </div>
-          <p className="mt-1 text-center text-[10px] text-[#b9c5c9]">Keys: A attack · 1–4 skills · D defend · Q potion</p>
+          <p className="mt-1 text-center text-[10px] text-[#b9c5c9]">Keys: A attack · 1–4 skills · D defend · Q potion{snap?.trivia.enabled ? " · T trivia strike" : ""}</p>
         </div>
+
+        {quiz && (
+          <div className="absolute inset-x-3 top-[18%] z-20 mx-auto max-w-[480px] rounded-[10px] border-4 border-[#1d2224] bg-gradient-to-b from-[#3a2a5e] to-[#241a3a] p-3 text-center text-white shadow-[0_6px_0_#141020]" role="dialog" aria-label="Trivia Strike">
+            {quiz.phase === "ask" ? (
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void submitTrivia(guess);
+                }}
+              >
+                <p className="font-pixel text-[12px] uppercase tracking-wide text-[#d7b8ff]">🧠 Trivia Strike — rarer answer, harder hit!</p>
+                <p className="mt-1 font-pixel text-[17px] leading-snug">{quiz.prompt}</p>
+                <div className="mt-2 h-2 overflow-hidden rounded-full bg-black/40">
+                  <div className="h-full bg-[#b45cff] transition-[width] duration-200" style={{ width: `${Math.max(0, Math.min(100, ((quiz.deadline - now) / quiz.timerMs) * 100))}%` }} />
+                </div>
+                <div className="mt-2 flex gap-2">
+                  <input autoFocus aria-label="Your answer" value={guess} onChange={(e) => setGuess(e.target.value)} maxLength={120} autoComplete="off" className="input-pixel flex-1" placeholder="Type an answer…" />
+                  <Button type="submit" variant="gold">Strike!</Button>
+                </div>
+                <p className="mt-1 font-pixel text-[11px] text-[#c9c3b6]">{Math.max(0, Math.ceil((quiz.deadline - now) / 1000))}s · one try · Common ×1.6 … Mythic ×6</p>
+              </form>
+            ) : (
+              <div className="pop-in">
+                {quiz.correct ? (
+                  <>
+                    <p className="font-pixel text-[20px] text-gold-300">{quiz.answer}!</p>
+                    <div className="mt-1 flex items-center justify-center gap-2"><TierBadge tier={(quiz.tier ?? "common") as Tier} /> <span className="font-pixel text-[18px]">×{quiz.mult} hit</span></div>
+                  </>
+                ) : (
+                  <>
+                    <p className="font-pixel text-[18px] text-[#ff8f8f]">Missed — weak swing (×{quiz.mult})</p>
+                    {quiz.examples.length > 0 && <p className="mt-1 text-[12px] text-[#c9c3b6]">e.g. {quiz.examples.join(", ")}</p>}
+                  </>
+                )}
+              </div>
+            )}
+          </div>
+        )}
 
         {error && (
           <div className="absolute inset-x-6 top-1/3 border-4 border-black bg-[#323b3e] p-4 text-center text-white">
@@ -315,7 +436,12 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
                       {end.pet && (
                         <div className="pop-in flex items-center justify-center gap-2 rounded border-2 border-[#1d2224] bg-[#2a3f2a] p-2">
                           <PetSprite sprite={end.pet.sprite} size={48} />
-                          <p className="text-left font-pixel text-[13px] text-[#9fe0a0]">🐾 {end.pet.name} joined you as a pet!<br /><span className="text-[11px] text-[#c9c3b6]">Choose your pets on the Hero page.</span></p>
+                          <p className="text-left font-pixel text-[13px] text-[#9fe0a0]">
+                            {end.pet.upgraded
+                              ? <>🐾 Your {end.pet.name} became <span style={{ color: PET_GRADE_BY_ID[end.pet.grade ?? "normal"].color }}>{PET_GRADE_BY_ID[end.pet.grade ?? "normal"].icon} {PET_GRADE_BY_ID[end.pet.grade ?? "normal"].label}</span>! (×{PET_GRADE_BY_ID[end.pet.grade ?? "normal"].mult} power)</>
+                              : <>🐾 {end.pet.grade && end.pet.grade !== "normal" ? <span style={{ color: PET_GRADE_BY_ID[end.pet.grade].color }}>{PET_GRADE_BY_ID[end.pet.grade].icon} {PET_GRADE_BY_ID[end.pet.grade].label} </span> : null}{end.pet.name} joined you as a pet!</>}
+                            <br /><span className="text-[11px] text-[#c9c3b6]">Choose your pets on the Hero page.</span>
+                          </p>
                         </div>
                       )}
                       {end.drops.map((d) => <ItemCard key={d.id} item={d} cls={hero.cls} className="pop-in text-left" />)}

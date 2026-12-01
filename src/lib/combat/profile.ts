@@ -4,7 +4,7 @@ import type { HeroProfile } from "./engine";
 import { deriveStats } from "./stats";
 import { resolveLoadout, specBonuses, talentBonuses } from "./talents";
 import { CLASS_TRAITS } from "./traits";
-import { MAX_PETS, PET_BY_ID, petPower } from "@/lib/game/pets";
+import { MAX_PETS, PET_BY_ID, parsePartyEntry, petPower } from "@/lib/game/pets";
 import { blessingPct, type Blessing } from "@/lib/game/blessings";
 import { activeSetBonuses } from "@/lib/gear/sets";
 import { DEFAULT_RACE, RACES, type RaceId } from "@/lib/character/races";
@@ -25,7 +25,7 @@ export function buildProfile(name: string, cls: ClassId, level: number, equipped
   const party = partyPets(cls, extras.party);
   const bonus = talentBonuses(cls, talents);
   if (CLASS_TRAITS[cls].hpPct) bonus.hpPct = (bonus.hpPct ?? 0) + CLASS_TRAITS[cls].hpPct;
-  for (const p of party) bonus.hpPct = (bonus.hpPct ?? 0) + petPower(p).hpPct;
+  for (const p of party) bonus.hpPct = (bonus.hpPct ?? 0) + petPower(p, p.grade).hpPct;
   const blessings = extras.blessings ?? [];
   bonus.attackPct = (bonus.attackPct ?? 0) + blessingPct(blessings, "might");
   bonus.hpPct = (bonus.hpPct ?? 0) + blessingPct(blessings, "vigor");
@@ -60,12 +60,16 @@ export function buildProfile(name: string, cls: ClassId, level: number, equipped
     abilities: resolveLoadout(cls, talents, extras.loadout),
     specDmg: specBonuses(cls, talents),
     uniqueEffects: [...equipped.map((i) => i.uniqueEffect).filter((x): x is string => !!x), ...setEffects],
-    pets: party.map((p) => ({ id: p.id, name: p.name, sprite: p.sprite, strike: petPower(p).strike })),
+    pets: party.map((p) => ({ id: p.id, name: p.name, sprite: p.sprite, strike: petPower(p, p.grade).strike })),
   };
 }
 
 /** Valid pets from a saved party (unknown ids dropped; hunters bring one fewer, their wolf takes a spot). */
 export function partyPets(cls: ClassId, raw: unknown) {
-  const ids = Array.isArray(raw) ? [...new Set(raw.filter((x): x is string => typeof x === "string"))] : [];
-  return ids.map((id) => PET_BY_ID[id]).filter(Boolean).slice(0, MAX_PETS - (cls === "hunter" ? 1 : 0));
+  const entries = Array.isArray(raw) ? raw.filter((x): x is string => typeof x === "string").map(parsePartyEntry) : [];
+  const seen = new Set<string>();
+  return entries
+    .filter((e) => PET_BY_ID[e.id] && !seen.has(e.id) && seen.add(e.id))
+    .map((e) => ({ ...PET_BY_ID[e.id], grade: e.grade }))
+    .slice(0, MAX_PETS - (cls === "hunter" ? 1 : 0));
 }

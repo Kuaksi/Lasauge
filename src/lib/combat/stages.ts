@@ -1,6 +1,6 @@
 /**
- * The campaign: 5 zones × 10 stages, every one a boss fight. Stages 1–9 are elite bosses (the zone's
- * creatures, returning stronger), stage 10 is the zone's arch-boss.
+ * The campaign: 5 zones × 10 stages, every one a boss fight against a different creature. Stages 1–9 are
+ * the zone's 9 creatures (getting tougher), stage 10 is the zone's arch-boss.
  * Enemy strength follows a curve tuned with `pnpm sim` (see BALANCE.md).
  */
 
@@ -38,6 +38,12 @@ export const ZONES: ZoneDef[] = [
       { id: "slime", name: "Green Slime", sprite: "slime-green", hpMult: 1, atkMult: 0.9, armorMult: 0.6, interval: 16 },
       { id: "rat", name: "Pixel Rat", sprite: "beast-rat", hpMult: 0.8, atkMult: 1.1, armorMult: 0.5, interval: 12 },
       { id: "bee", name: "Bit Bee", sprite: "flyer-bee", hpMult: 0.7, atkMult: 1.2, armorMult: 0.4, interval: 11 },
+      { id: "shroom", name: "Shroom Bopper", sprite: "beast-shroom", hpMult: 1.1, atkMult: 0.95, armorMult: 0.7, interval: 15 },
+      { id: "frog", name: "Respawn Frog", sprite: "beast-frog", hpMult: 0.9, atkMult: 1.1, armorMult: 0.6, interval: 12 },
+      { id: "snail", name: "Ping Snail", sprite: "beast-snail", hpMult: 1.4, atkMult: 0.85, armorMult: 1.6, interval: 18 },
+      { id: "chicken", name: "Combo Chicken", sprite: "flyer-chicken", hpMult: 0.75, atkMult: 1.25, armorMult: 0.4, interval: 10 },
+      { id: "boar", name: "Tusk Boar", sprite: "beast-boar", hpMult: 1.3, atkMult: 1.15, armorMult: 0.9, interval: 14 },
+      { id: "scarecrow", name: "Save-Point Scarecrow", sprite: "humanoid-scarecrow", hpMult: 1.2, atkMult: 1.1, armorMult: 0.8, interval: 14, magic: true },
     ],
     boss: { id: "king-gloop", name: "King Gloop", sprite: "slime-king", hpMult: 5, atkMult: 1.3, armorMult: 0.8, interval: 18, mechanic: "enrage", intro: "The crown wobbles. King Gloop ENRAGES at half health!" },
   },
@@ -50,6 +56,12 @@ export const ZONES: ZoneDef[] = [
       { id: "sprite", name: "Glitch Sprite", sprite: "flyer-sprite", hpMult: 0.8, atkMult: 1.2, armorMult: 0.5, interval: 12, magic: true },
       { id: "wolf", name: "Static Wolf", sprite: "beast-wolf", hpMult: 1, atkMult: 1.1, armorMult: 0.8, interval: 13 },
       { id: "treant", name: "Bark Golem", sprite: "golem-bark", hpMult: 1.5, atkMult: 0.9, armorMult: 1.4, interval: 18 },
+      { id: "spider", name: "Byte Spider", sprite: "beast-spider", hpMult: 0.9, atkMult: 1.25, armorMult: 0.6, interval: 11 },
+      { id: "owl", name: "Moss Owl", sprite: "flyer-owl", hpMult: 0.85, atkMult: 1.2, armorMult: 0.6, interval: 12, magic: true },
+      { id: "fox", name: "Thorn Fox", sprite: "beast-fox", hpMult: 1, atkMult: 1.2, armorMult: 0.7, interval: 12 },
+      { id: "shroomshaman", name: "Shroom Shaman", sprite: "humanoid-shroomshaman", hpMult: 1, atkMult: 1.3, armorMult: 0.7, interval: 14, magic: true },
+      { id: "stag", name: "Glitch Stag", sprite: "beast-stag", hpMult: 1.4, atkMult: 1.15, armorMult: 1, interval: 15 },
+      { id: "serpent", name: "Vine Serpent", sprite: "beast-serpent", hpMult: 1.2, atkMult: 1.25, armorMult: 0.9, interval: 13 },
     ],
     boss: { id: "elder", name: "The Corrupted Elder", sprite: "golem-elder", hpMult: 6, atkMult: 1.2, armorMult: 1.3, interval: 18, mechanic: "root", intro: "Roots erupt! The Elder ROOTS you every few seconds — use your skills while you can." },
   },
@@ -62,6 +74,12 @@ export const ZONES: ZoneDef[] = [
       { id: "bat", name: "Lag Bat", sprite: "flyer-bat", hpMult: 0.7, atkMult: 1.3, armorMult: 0.5, interval: 10 },
       { id: "crab", name: "Crystal Crab", sprite: "golem-crab", hpMult: 1.3, atkMult: 1, armorMult: 1.8, interval: 16 },
       { id: "mole", name: "Stutter Mole", sprite: "beast-mole", hpMult: 1.1, atkMult: 1.1, armorMult: 1, interval: 14 },
+      { id: "lavaslug", name: "Lava Slug", sprite: "beast-lavaslug", hpMult: 1.3, atkMult: 1.1, armorMult: 1.2, interval: 16, magic: true },
+      { id: "beetle", name: "Glow Beetle", sprite: "beast-beetle", hpMult: 1.1, atkMult: 1.1, armorMult: 1.5, interval: 15 },
+      { id: "imp", name: "Fire Imp", sprite: "flyer-imp", hpMult: 0.8, atkMult: 1.35, armorMult: 0.5, interval: 11, magic: true },
+      { id: "scorpion", name: "Crystal Scorpion", sprite: "beast-scorpion", hpMult: 1.2, atkMult: 1.25, armorMult: 1.4, interval: 14 },
+      { id: "troll", name: "Cave Troll", sprite: "humanoid-troll", hpMult: 1.6, atkMult: 1.2, armorMult: 1.1, interval: 17 },
+      { id: "geode", name: "Geode Golem", sprite: "golem-geode", hpMult: 1.7, atkMult: 1.05, armorMult: 2, interval: 18 },
     ],
     boss: { id: "lag-wyrm", name: "The Lag Wyrm", sprite: "wyrm-lag", hpMult: 7, atkMult: 1.2, armorMult: 1.2, interval: 17, mechanic: "breath", intro: "It inhales... LAG BREATH incoming! Defend, dodge or interrupt when it charges!" },
   },
@@ -74,6 +92,12 @@ export const ZONES: ZoneDef[] = [
       { id: "skeleton", name: "Respawn Skeleton", sprite: "humanoid-skeleton", hpMult: 1, atkMult: 1.15, armorMult: 1, interval: 13 },
       { id: "wraith", name: "Lag Wraith", sprite: "flyer-wraith", hpMult: 0.9, atkMult: 1.3, armorMult: 0.6, interval: 12, magic: true },
       { id: "knight", name: "Ruin Knight", sprite: "humanoid-knight", hpMult: 1.4, atkMult: 1, armorMult: 1.8, interval: 16 },
+      { id: "zombie", name: "Respawn Zombie", sprite: "humanoid-zombie", hpMult: 1.3, atkMult: 1.1, armorMult: 0.9, interval: 15 },
+      { id: "bonehound", name: "Bone Hound", sprite: "beast-bonehound", hpMult: 1, atkMult: 1.3, armorMult: 0.8, interval: 11 },
+      { id: "mummy", name: "Lag Mummy", sprite: "humanoid-mummy", hpMult: 1.4, atkMult: 1.15, armorMult: 1.1, interval: 15, magic: true },
+      { id: "gargoyle", name: "Gargoyle", sprite: "flyer-gargoyle", hpMult: 1.3, atkMult: 1.2, armorMult: 1.7, interval: 15 },
+      { id: "banshee", name: "Banshee", sprite: "flyer-banshee", hpMult: 0.9, atkMult: 1.4, armorMult: 0.6, interval: 12, magic: true },
+      { id: "armor", name: "Cursed Armor", sprite: "golem-armor", hpMult: 1.5, atkMult: 1.2, armorMult: 2, interval: 16 },
     ],
     boss: { id: "champion", name: "The Undying Champion", sprite: "humanoid-champion", hpMult: 7.5, atkMult: 1.3, armorMult: 1.5, interval: 16, mechanic: "revive", intro: "The Champion REVIVES once. Save your burst for round two!" },
   },
@@ -86,13 +110,18 @@ export const ZONES: ZoneDef[] = [
       { id: "hexmage", name: "Hex Mage", sprite: "humanoid-mage", hpMult: 0.9, atkMult: 1.4, armorMult: 0.7, interval: 14, magic: true },
       { id: "golem", name: "Glitch Golem", sprite: "golem-glitch", hpMult: 1.6, atkMult: 1, armorMult: 1.9, interval: 18 },
       { id: "dread", name: "Dread Knight", sprite: "humanoid-dread", hpMult: 1.3, atkMult: 1.25, armorMult: 1.5, interval: 14 },
+      { id: "assassin", name: "Shadow Assassin", sprite: "humanoid-assassin", hpMult: 1, atkMult: 1.45, armorMult: 0.8, interval: 11 },
+      { id: "hellhound", name: "Hellhound", sprite: "beast-hellhound", hpMult: 1.2, atkMult: 1.35, armorMult: 1, interval: 12, magic: true },
+      { id: "voideye", name: "Void Eye", sprite: "flyer-voideye", hpMult: 1, atkMult: 1.4, armorMult: 0.8, interval: 13, magic: true },
+      { id: "clockwork", name: "Clockwork Sentinel", sprite: "golem-clockwork", hpMult: 1.6, atkMult: 1.2, armorMult: 2.1, interval: 17 },
+      { id: "fallen", name: "Fallen Angel", sprite: "flyer-fallen", hpMult: 1.2, atkMult: 1.45, armorMult: 1.1, interval: 13, magic: true },
+      { id: "minotaur", name: "Minotaur", sprite: "humanoid-minotaur", hpMult: 1.7, atkMult: 1.35, armorMult: 1.4, interval: 16 },
     ],
     boss: { id: "lich", name: "Patch Note Lich", sprite: "lich-patch", hpMult: 8.5, atkMult: 1.35, armorMult: 1.4, interval: 15, mechanic: "weakness", intro: "Patch notes! The Lich's WEAKNESS changes every 15 seconds — match it!" },
   },
 ];
 
 export const STAGES_PER_ZONE = 10;
-export const ELITE_RANKS = ["", "Elder ", "Ancient "] as const;
 export const TOTAL_STAGES = ZONES.length * STAGES_PER_ZONE;
 
 import curveData from "./curve.json";
@@ -153,8 +182,9 @@ export function stageSpec(id: number): StageSpec {
   // Every fight is a single boss. Stages 1–9: the zone's creatures as elite bosses that return stronger
   // (rank 0/1/2 → "", "Elder ", "Ancient "); stage 10: the zone's arch-boss with its signature mechanic.
   const rank = isBoss ? 0 : Math.floor((index - 1) / 3);
+  // every stage is a different creature (9 per zone); later ones in a zone are tougher (rank 0/1/2)
   const def = isBoss ? zone.boss : zone.monsters[(index - 1) % zone.monsters.length];
-  const title = isBoss ? def.name : `${ELITE_RANKS[rank]}${def.name}`;
+  const title = def.name;
   const enemies: EnemySpec[] = [
     {
       key: `${def.id}-0`,

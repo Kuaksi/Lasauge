@@ -19,7 +19,7 @@ const POTION_HEAL = 0.35;
 const DEFEND_REDUCTION = 0.5;
 const DEFEND_VS_CHARGED = 0.25;
 
-export type Action = "attack" | "s0" | "s1" | "s2" | "s3" | "defend" | "potion";
+export type Action = "attack" | "s0" | "s1" | "s2" | "s3" | "defend" | "potion" | "trivia";
 export const ACTIONS: Action[] = ["attack", "s0", "s1", "s2", "s3", "defend", "potion"];
 /** The hero's actions in order — that's the whole input log. */
 export type InputLog = Action[];
@@ -38,7 +38,23 @@ export interface HeroProfile {
   uniqueEffects: string[];
   /** companion pets brought to the fight (max 3) */
   pets: { id: string; name: string; sprite: string; strike: number }[];
+  /** campaign fights: the Trivia Strike action is available */
+  triviaStrike?: boolean;
+  /** hit multipliers the server granted for each Trivia Strike, in order (from the answers' rarity) */
+  triviaMults?: number[];
 }
+
+/**
+ * Trivia Strike: answer a question mid-fight; the rarer your answer, the harder the hit (× attack).
+ * A wrong or late answer is a weak swing. Usable every `cooldown` turns, `max` times per fight.
+ */
+export const TRIVIA_STRIKE = {
+  cooldown: 4,
+  max: 3,
+  miss: 0.6,
+  mult: { common: 1.6, uncommon: 2, rare: 2.6, epic: 3.4, legendary: 4.5, mythic: 6, lasauge: 6 } as Record<string, number>,
+  timerMs: 15_000,
+} as const;
 
 /** Ability definitions for a profile's loadout (UI + engine). */
 export function loadoutDefs(profile: Pick<HeroProfile, "abilities">): AbilityDef[] {
@@ -168,9 +184,18 @@ export class Battle {
     return Math.max(1, Math.round(this.skills[i].cd / (1 + this.profile.stats.hastePct * 0.5)));
   }
 
+  /** Trivia Strikes used so far and the turn of the last one */
+  triviaUsed = 0;
+  private lastTriviaTurn = -99;
+  /** turns until Trivia Strike is ready again (0 = ready) */
+  triviaCooldown(): number {
+    return Math.max(0, TRIVIA_STRIKE.cooldown - (this.turn - this.lastTriviaTurn));
+  }
+
   canUse(a: Action): boolean {
     if (this.over) return false;
     if (a === "attack" || a === "defend") return true;
+    if (a === "trivia") return !!this.profile.triviaStrike && this.triviaUsed < TRIVIA_STRIKE.max && this.triviaCooldown() === 0;
     if (a === "potion") return this.hero.potions > 0 && this.hero.hp < this.hero.maxHp;
     const i = Number(a[1]);
     if (!this.skills[i]) return false;
@@ -409,6 +434,15 @@ export class Battle {
       h.mp = Math.min(h.maxMp, h.mp + h.maxMp * 0.1);
       out.push({ t: "action", action: "defend", name: "Defend" });
       out.push({ t: "defend" });
+    } else if (a === "trivia") {
+      // the multiplier comes from the server's grading of the answer (same list on client and replay)
+      const mult = this.profile.triviaMults?.[this.triviaUsed] ?? TRIVIA_STRIKE.miss;
+      this.triviaUsed++;
+      this.lastTriviaTurn = this.turn;
+      out.push({ t: "action", action: "trivia", name: "Trivia Strike" });
+      out.push({ t: "attack", source: "hero" });
+      if (mult >= 3.4) out.push({ t: "banner", text: mult >= 6 ? "MYTHIC KNOWLEDGE STRIKE!" : "Brilliant answer! Massive hit!" });
+      this.hit(mult, this.profile.cls === "wizard" || this.profile.cls === "shaman" ? "magic" : "physical", "Trivia Strike", out, mult >= 4.5 ? { critBonus: 0.25 } : {});
     } else if (a === "potion") {
       h.potions--;
       out.push({ t: "action", action: "potion", name: "Potion" });

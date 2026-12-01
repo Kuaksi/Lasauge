@@ -5,7 +5,8 @@ import { RACES } from "@/lib/character/races";
 import { createDrop } from "./drops";
 import { randomInt } from "node:crypto";
 import { fromDbClass } from "@/lib/character/classes";
-import { replay, type InputLog } from "@/lib/combat/engine";
+import { TRIVIA_STRIKE, replay, type HeroProfile, type InputLog } from "@/lib/combat/engine";
+import { matchAnswer } from "@/lib/trivia/normalize";
 import { buildProfile } from "@/lib/combat/profile";
 import { BOSS_FIRST_CLEAR_TIER, TOTAL_STAGES, ZONES, stageSpec } from "@/lib/combat/stages";
 import { TIERS, rollDropTier, unlockedSlots, type Tier } from "@/lib/game/config";
@@ -77,8 +78,73 @@ export async function startBattle(character: Character, stageId: number) {
     return tx.battleAttempt.create({ data: { characterId: c.id, stageId, seed, inputLog: [], result: "pending" } });
   });
   // Boss raids are solo, so friends can compare how far each of them gets on their own.
-  const profile = await serverProfile(character);
+  const profile = withTrivia(await serverProfile(character), attempt.strikes);
   return { attemptId: attempt.id, seed: attempt.seed, stageId, profile, echoes: [] };
+}
+
+// ───────────── Trivia Strike: answer a question mid-fight to hit harder ─────────────
+
+interface Strike { q: string; at: string; tier?: string | null; mult?: number; answer?: string | null }
+const strikesOf = (raw: unknown): Strike[] => (Array.isArray(raw) ? (raw as Strike[]) : []);
+/** multipliers of the strikes that were answered, in order — the engine consumes one per Trivia Strike */
+const triviaMults = (raw: unknown) => strikesOf(raw).filter((s) => typeof s.mult === "number").map((s) => s.mult!);
+function withTrivia(p: HeroProfile, strikes: unknown): HeroProfile {
+  return { ...p, triviaStrike: true, triviaMults: triviaMults(strikes) };
+}
+
+async function pendingAttempt(character: Character, attemptId: string) {
+  const a = await db.battleAttempt.findFirst({ where: { id: attemptId, characterId: character.id } });
+  if (!a || a.result !== "pending") throw new HttpError(404, "Battle not found.");
+  return a;
+}
+
+/** Serve a question for a Trivia Strike (the same one again if it's still open). */
+export async function triviaQuestion(character: Character, attemptId: string, now = new Date()) {
+  return db.$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`strike:${attemptId}`}))`;
+    const a = await pendingAttempt(character, attemptId);
+    let strikes = strikesOf(a.strikes);
+    const open = strikes.at(-1);
+    let cur = open && open.mult === undefined && now.getTime() - Date.parse(open.at) < TRIVIA_STRIKE.timerMs ? open : null;
+    // an unanswered question that ran out is simply dropped (it never counts as a strike)
+    strikes = strikes.filter((s) => s.mult !== undefined || s === cur);
+    if (!cur) {
+      if (triviaMults(strikes).length >= TRIVIA_STRIKE.max) throw new HttpError(409, "No Trivia Strikes left this fight.");
+      if (strikes.length >= TRIVIA_STRIKE.max + 3) throw new HttpError(409, "No more questions this fight.");
+      const today = await tx.dailySet.findMany({ where: { dayKey: dayKeyFor() }, select: { questionIds: true } });
+      const skip = new Set([...today.flatMap((d) => d.questionIds), ...strikes.map((s) => s.q)]);
+      const ids = (await tx.question.findMany({ where: { active: true, difficulty: { in: ["easy", "medium"] } }, select: { id: true } })).map((q) => q.id).filter((id) => !skip.has(id));
+      if (!ids.length) throw new HttpError(409, "No questions available right now.");
+      cur = { q: ids[randomInt(0, ids.length)], at: now.toISOString() };
+      strikes.push(cur);
+    }
+    await tx.battleAttempt.update({ where: { id: a.id }, data: { strikes: strikes as never } });
+    const q = await tx.question.findUniqueOrThrow({ where: { id: cur.q }, select: { prompt: true } });
+    return { prompt: q.prompt, msLeft: Math.max(0, Date.parse(cur.at) + TRIVIA_STRIKE.timerMs - now.getTime()), timerMs: TRIVIA_STRIKE.timerMs };
+  });
+}
+
+/** Grade the open Trivia Strike answer: the answer's rarity sets the hit multiplier. One try. */
+export async function triviaAnswer(character: Character, attemptId: string, raw: string, now = new Date()) {
+  return db.$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`strike:${attemptId}`}))`;
+    const a = await pendingAttempt(character, attemptId);
+    const strikes = strikesOf(a.strikes);
+    const cur = strikes.at(-1);
+    if (!cur || cur.mult !== undefined) throw new HttpError(409, "No question is open.");
+    const late = now.getTime() - Date.parse(cur.at) > TRIVIA_STRIKE.timerMs + 1500;
+    const text = raw.trim().slice(0, 120);
+    const q = await tx.question.findUniqueOrThrow({ where: { id: cur.q }, include: { answers: true } });
+    const m = !late && text ? matchAnswer(text, q.answers.map((x) => ({ id: x.id, canonical: x.canonical, aliases: x.aliases }))) : { kind: "none" as const };
+    const hit = m.kind === "exact" || m.kind === "fuzzy" ? q.answers.find((x) => x.id === m.answerId) ?? null : null;
+    cur.tier = (hit?.tier as string | null) ?? null;
+    cur.answer = hit?.canonical ?? null;
+    cur.mult = hit ? (TRIVIA_STRIKE.mult[hit.tier ?? "common"] ?? TRIVIA_STRIKE.mult.common) : TRIVIA_STRIKE.miss;
+    await tx.battleAttempt.update({ where: { id: a.id }, data: { strikes: strikes as never } });
+    // a few example answers so a miss still teaches something
+    const examples = hit ? [] : q.answers.filter((x) => x.tier === "common" || x.tier === "uncommon").slice(0, 3).map((x) => x.canonical);
+    return { correct: !!hit, tier: cur.tier, answer: cur.answer, mult: cur.mult, late, examples, mults: triviaMults(strikes) };
+  });
 }
 
 const MAX_INPUTS = 200;
@@ -91,7 +157,7 @@ export async function finishBattle(character: Character, attemptId: string, inpu
   if (Date.now() - attempt.createdAt.getTime() > 30 * 60_000) throw new HttpError(410, "That battle expired.");
 
   const fresh = await db.character.findUniqueOrThrow({ where: { id: character.id } });
-  const profile = await serverProfile(fresh);
+  const profile = withTrivia(await serverProfile(fresh), attempt.strikes);
   const stage = stageSpec(attempt.stageId);
   // Server-authoritative replay with the server's view of the hero's stats.
   const sim = replay(attempt.seed, stage, profile, inputs);

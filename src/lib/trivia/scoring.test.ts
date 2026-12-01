@@ -75,7 +75,7 @@ describe("formatShare", () => {
   });
 });
 
-import { ANSWER_TIERS as TIERS, DROP_TABLE, LASAUGE_CHANCE, rollDropTier } from "@/lib/game/config";
+import { ANSWER_TIERS as TIERS, DROP_TABLE, LASAUGE_CHANCE, rollBonusDropTier, rollDropTier } from "@/lib/game/config";
 
 describe("gear drop table", () => {
   it("each row sums to 100", () => {
@@ -93,6 +93,15 @@ describe("gear drop table", () => {
     expect(LASAUGE_CHANCE.mythic).toBeCloseTo(1e-4, 8);
     for (let i = 1; i < TIERS.length; i++) expect(LASAUGE_CHANCE[TIERS[i]]).toBeGreaterThan(LASAUGE_CHANCE[TIERS[i - 1]]);
     expect(rollDropTier("mythic", () => 0)).toBe("lasauge");
+  });
+  it("a Mythic answer never gives Common, Uncommon or Rare gear (bonus questions too)", () => {
+    expect(DROP_TABLE.mythic.common + DROP_TABLE.mythic.uncommon + DROP_TABLE.mythic.rare).toBe(0);
+    let s = 7;
+    const rand = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+    for (let i = 0; i < 5000; i++) {
+      expect(["common", "uncommon", "rare"]).not.toContain(rollDropTier("mythic", rand));
+      expect(["common", "uncommon", "rare"]).not.toContain(rollBonusDropTier("mythic", rand));
+    }
   });
   it("rolls follow the table", () => {
     let s = 42;
