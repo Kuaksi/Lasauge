@@ -28,10 +28,10 @@ function bbox(src: PixBuf, fx: number) {
 }
 
 /** Crop frame 0 of a sheet into a centred 24×24 icon. */
-export function iconFrom(src: PixBuf): PixBuf | null {
+export function iconFrom(src: PixBuf, minArea = 90): PixBuf | null {
   const b = bbox(src, 0);
   // too small to read as an icon (e.g. pants seen from the front) → keep the drawn/procedural icon
-  if (!b || b.w * b.h < 90 || Math.min(b.w, b.h) < 6) return null;
+  if (!b || b.w * b.h < minArea || Math.min(b.w, b.h) < Math.min(6, Math.sqrt(minArea))) return null;
   const step = b.w > ICON || b.h > ICON ? Math.ceil(Math.max(b.w, b.h) / ICON) : 1;
   const w = Math.ceil(b.w / step), h = Math.ceil(b.h / step);
   const out = new PixBuf(ICON, ICON);
@@ -78,7 +78,11 @@ export function buildArtIcons(sheets: Record<string, PixBuf>, drawn: Record<stri
   }
   for (const key of Object.keys(sheets)) {
     const m = /^hero\/(front\/)?unique-([a-z0-9-]+)\.png$/.exec(key);
-    if (m && !out[`icons/unique-${m[2]}.png`]) put(`unique-${m[2]}`, sheets[`hero/front/unique-${m[2]}.png`] ?? sheets[`hero/unique-${m[2]}.png`]);
+    if (!m || out[`icons/unique-${m[2]}.png`]) continue;
+    // one-of-a-kinds always get an icon: front view, else side view, else whatever small crop there is
+    const front = sheets[`hero/front/unique-${m[2]}.png`], side = sheets[`hero/unique-${m[2]}.png`];
+    const ic = (front && iconFrom(front)) || (side && iconFrom(side)) || (side && iconFrom(side, 12)) || (front && iconFrom(front, 12));
+    if (ic) out[`icons/unique-${m[2]}.png`] = ic;
   }
   return out;
 }

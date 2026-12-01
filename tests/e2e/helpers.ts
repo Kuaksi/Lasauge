@@ -11,9 +11,11 @@ export function uniqueName(prefix = "Hero") {
 /** New account via the name-only login; the login name is also the hero name. */
 export async function signUp(page: Page, name = uniqueName()) {
   await page.goto("/login");
+  // a cold dev server can still be hydrating: wait until the page is idle so the form is wired up
+  await page.waitForLoadState("networkidle");
   await page.getByLabel("Your name").fill(name);
   await page.getByRole("button", { name: "Play", exact: true }).click();
-  await expect(page).toHaveURL(/\/create/);
+  await expect(page).toHaveURL(/\/create/, { timeout: 15_000 });
   return name;
 }
 

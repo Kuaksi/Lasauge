@@ -133,7 +133,7 @@ import curveData from "./curve.json";
  *   enemy attack ≈ atkK × reference HP       (what fraction of the hero's HP one hit takes)
  */
 export const CURVE = {
-  hpK: 16,
+  hpK: 17.5,
   atkK: 0.26,
   armorPerLevel: 6,
   levelPerStage: 0.8,
@@ -141,7 +141,7 @@ export const CURVE = {
 /** New-player easing: the first bosses are softer so day 1 always ends with a win (stage 1, 2, 3). */
 export const EARLY_EASE = [0.7, 0.82, 0.92];
 /** Difficulty ramp on top of the fitted curve: every stage is a bit tougher than the last (×1.6 by stage 50). */
-export const RAMP_PER_STAGE = 0.012;
+export const RAMP_PER_STAGE = 0.02;
 export const REF: { atk: number; hp: number; level: number }[] = (curveData as { ref: { atk: number; hp: number; level: number }[] }).ref;
 
 export interface EnemySpec {

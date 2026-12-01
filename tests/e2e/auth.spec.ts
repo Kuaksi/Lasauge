@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import { signUp, uniqueName as uniqueNameFor } from "./helpers";
 
 test("name login: new hero, remembered on the device, same name on another device = same account", async ({ page, browser }) => {
-  const name = await signUp(page, "auth");
+  const name = await signUp(page);
 
   // Settings shows the name, no email/password sections
   await page.goto("/settings");

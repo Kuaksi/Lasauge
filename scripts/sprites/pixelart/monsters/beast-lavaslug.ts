@@ -30,7 +30,6 @@ export const sprite: MatrixSprite = {
       "................................",
       "................................",
       "................................",
-      "................................",
       "...oo...oo......................",
       "..oWyo.oWyo.....................",
       "..oyho.oyho........kkkkk........",
@@ -52,9 +51,9 @@ export const sprite: MatrixSprite = {
       "..y.opRRRRRRRRRRppppppppppppRho.",
       ".yWyoRhpppRhppppRhpppppRhpppppo.",
       "..y..oooooooooooooooooooooooooo.",
+      "................................",
     ],
     attack: [
-      "................................",
       "................................",
       "................................",
       "................................",
@@ -86,6 +85,7 @@ export const sprite: MatrixSprite = {
       "..y.opRRRRRRRRRRppppppppppppRho.",
       ".yWyoRhpppRhppppRhpppppRhpppppo.",
       "..y..oooooooooooooooooooooooooo.",
+      "................................",
     ],
   },
 };

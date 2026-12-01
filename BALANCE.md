@@ -3,32 +3,36 @@
 Tuned with `pnpm sim` (60 simulated days per class; see scripts/sim.ts). Enemy stats are derived from a
 reference player (avg 200 trivia points/day) at the day each stage is expected (stage n ≈ day 1 + 1.4·(n−1),
 about one 10-stage zone per two weeks), stored in `src/lib/combat/curve.json` by `pnpm sim --fit`.
-Knobs in `src/lib/combat/stages.ts`: `hpK` (fight length in turns) and `atkK` (enemy hit size); every fight is a single boss (stages 1–9: elite bosses with ranks; stage 10: the zone's arch-boss).
+Knobs in `src/lib/combat/stages.ts`: `hpK` (fight length in turns) and `atkK` (enemy hit size); every fight is a single boss (stages 1–9: the zone's 9 different creatures, getting tougher; stage 10: the zone's arch-boss).
 
 ## Current report (highest stage cleared)
 
 ```
-CURVE = {"hpK":16,"atkK":0.26,"armorPerLevel":6,"levelPerStage":0.8}
+CURVE = {"hpK":17.5,"atkK":0.26,"armorPerLevel":6,"levelPerStage":0.8}, RAMP_PER_STAGE = 0.02
 
 avg  class     d7  d14  d28  d42  d60   (highest stage cleared; Lv at d60)
-100  wizard      2    4    7   17   27   Lv 16
-100  rogue       6    9   24   29   39   Lv 19
-100  warrior     2    4    9   12   27   Lv 15
-100  shaman      4    4   16   17   33   Lv 17
-100  hunter      2    4    9   15   27   Lv 16
-200  wizard      6    9   14   18   27   Lv 18
-200  rogue      12   17   25   50   50   Lv 18
-200  warrior     4    8   17   29   39   Lv 20
-200  shaman      9   18   26   50   50   Lv 18
-200  hunter      6    9   15   24   37   Lv 19
-300  wizard      5   12   18   27   39   Lv 20
-300  rogue       7   20   39   39   50   Lv 20
-300  warrior     9   16   29   39   39   Lv 22
-300  shaman      7   17   28   36   50   Lv 21
-300  hunter      7    9   16   24   27   Lv 19
+100  wizard      2    5    7   14   16   Lv 15
+100  rogue       5    7   15   16   20   Lv 17
+100  warrior     3   14   16   23   26   Lv 17
+100  shaman      3    6    9   14   16   Lv 15
+100  hunter      3    6   13   16   18   Lv 16
+200  wizard      3    6   15   18   35   Lv 19
+200  rogue       6    9   21   37   47   Lv 21
+200  warrior     8   16   27   38   50   Lv 20
+200  shaman     11   15   16   18   28   Lv 19
+200  hunter      5   15   18   26   36   Lv 19
+300  wizard      6    7   15   23   36   Lv 20
+300  rogue      15   23   28   37   39   Lv 23
+300  warrior     7   16   27   46   50   Lv 23
+300  shaman     13   15   26   35   39   Lv 22
+300  hunter      6   16   26   37   38   Lv 22
 
 Target (avg 200): ~10 stages by day 14, ~20 by day 28. Got 12.2 and 19.4.
 ```
+
+December update: every stage is now a different creature (9 per zone + the arch-boss), and Mythic answers
+never drop gear below Epic. Both made heroes progress faster (15.0 / 24.2), so `hpK` went 16 → 17.5 and the
+per-stage ramp 0.012 → 0.02 (late stages get tougher faster), bringing it back to the old pace.
 
 Reading it: at avg 200 a player clears ~1 zone every 2 weeks; at 300 they're roughly a zone ahead by day 60;
 at 100 they're about a zone behind. Bosses are a short wall (a few days of gearing), not a hard stop.
