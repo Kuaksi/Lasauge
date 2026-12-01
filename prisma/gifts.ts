@@ -12,6 +12,7 @@ import { GIFT_COSMETICS, UNIQUE_BY_ID, uniquesFor } from "../src/lib/gear/unique
 import { generateItem } from "../src/lib/gear/items";
 import type { Slot as GearSlot, Tier } from "../src/lib/game/config";
 import { RAID_BOSSES, raiderTitle } from "../src/lib/raid/config";
+import { SET_CHOICE_GIFT } from "../src/lib/game/gifts";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
 
@@ -133,6 +134,17 @@ async function makeovers() {
   }
 }
 
+/** The "pick a cosmetic set" letter for every hero who doesn't have it yet (new heroes get it at creation). */
+async function setChoiceForEveryone() {
+  const heroes = await db.character.findMany({ where: { mail: { none: { key: SET_CHOICE_GIFT.key } } }, select: { id: true } });
+  if (heroes.length)
+    await db.mail.createMany({
+      data: heroes.map((h) => ({ characterId: h.id, key: SET_CHOICE_GIFT.key, from: SET_CHOICE_GIFT.from, subject: SET_CHOICE_GIFT.subject, body: SET_CHOICE_GIFT.body, attachment: SET_CHOICE_GIFT.attachment })),
+      skipDuplicates: true,
+    });
+  console.log(`set choice letter: sent to ${heroes.length} heroes`);
+}
+
 async function findHero(names: string[]) {
   for (const name of names) {
     const hero = await db.character.findUnique({ where: { nameKey: name.replace(/\s+/g, " ").trim().toLowerCase() } });
@@ -209,6 +221,7 @@ main()
   .then(cosmeticGifts)
   .then(titleGifts)
   .then(raiderTitles)
+  .then(setChoiceForEveryone)
   .catch((e) => {
     console.error(e);
     process.exit(1);

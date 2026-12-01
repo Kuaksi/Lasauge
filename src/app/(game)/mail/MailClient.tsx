@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useGame } from "@/components/game/GameContext";
 import { ItemCard } from "@/components/game/ItemCard";
+import { PaperDoll } from "@/components/game/PaperDoll";
 import { Button, Panel, TierBadge, cn } from "@/components/ui";
 import type { Tier } from "@/lib/game/config";
 import { play } from "@/lib/client/sfx";
@@ -9,7 +10,63 @@ import type { ItemView } from "@/lib/server/run";
 
 interface Letter {
   id: string; from: string; subject: string; body: string; createdAt: string; read: boolean; claimed: boolean;
-  attachment: { tier: Tier; name: string; slot: string | null; count: number } | null;
+  attachment: {
+    tier: Tier; name: string; slot: string | null; count: number;
+    choices?: { set: string; pieces: { id: string; name: string; slot: string }[] }[];
+    chosen?: string | null;
+  } | null;
+}
+
+/** Pick exactly one cosmetic set: each shown on your own hero. */
+function SetChooser({ letter, onClaim }: { letter: Letter; onClaim: (set: string) => Promise<void> }) {
+  const { hero } = useGame();
+  const [pick, setPick] = useState<string | null>(null);
+  const [sure, setSure] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const choices = letter.attachment?.choices ?? [];
+  return (
+    <div className="space-y-3">
+      <p className="font-pixel text-[13px] text-gold-300">Tap a set to preview it. You can only take ONE.</p>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {choices.map((c) => {
+          const gear = Object.fromEntries(c.pieces.map((p) => [p.slot, `lasauge@${p.id}`]));
+          const on = pick === c.set;
+          return (
+            <button
+              key={c.set}
+              type="button"
+              aria-pressed={on}
+              onClick={() => { setPick(c.set); setSure(false); play("select"); }}
+              className={cn("flex flex-col items-center rounded border-4 bg-black/25 p-1.5 text-center", on ? "border-gold-400 bg-gold-400/15" : "border-[#1d2224]")}
+            >
+              <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={gear} scale={2} animate={on} label={`${hero.name} wearing the ${c.set} set`} />
+              <span className="mt-1 font-pixel text-[13px] leading-tight text-gold-300">{c.set}</span>
+              <span className="text-[11px] text-[#c9c3b6]">{c.pieces.length} pieces</span>
+            </button>
+          );
+        })}
+      </div>
+      {pick && (
+        <div className="space-y-2 rounded border-2 border-[#1d2224] bg-black/20 p-2">
+          <p className="font-pixel text-[14px]">{pick}</p>
+          <ul className="text-[13px] text-[#e8e1d0]">
+            {choices.find((c) => c.set === pick)!.pieces.map((p) => <li key={p.id}>• {p.name} <span className="text-[#9a9486]">({p.slot})</span></li>)}
+          </ul>
+          {!sure ? (
+            <Button className="w-full" onClick={() => setSure(true)}>Choose {pick}</Button>
+          ) : (
+            <div className="space-y-2">
+              <p className="text-[13px] text-[#ffd98a]">Sure? The other sets will be gone for good.</p>
+              <div className="flex gap-2">
+                <Button variant="dark" className="flex-1" onClick={() => setSure(false)}>Back</Button>
+                <Button className="flex-1" disabled={busy} onClick={async () => { setBusy(true); await onClaim(pick); setBusy(false); }}>Yes, take it!</Button>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
 }
 
 /** Your mailbox: letters from the game (gifts and rewards to claim). */
@@ -38,14 +95,14 @@ export function MailClient() {
       void refresh();
     }
   }
-  async function claim(l: Letter) {
+  async function claim(l: Letter, set?: string) {
     setErr(null);
-    const r = await fetch(`/api/mail/${l.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim" }) });
+    const r = await fetch(`/api/mail/${l.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim", set }) });
     const d = (await r.json().catch(() => ({}))) as { items?: ItemView[]; error?: string };
     if (!r.ok || !d.items) return setErr(d.error ?? "Could not claim.");
     play("levelUp");
     setClaimed((c) => ({ ...c, [l.id]: d.items! }));
-    setMail((m) => m?.map((x) => (x.id === l.id ? { ...x, claimed: true } : x)) ?? m);
+    setMail((m) => m?.map((x) => (x.id === l.id ? { ...x, claimed: true, attachment: x.attachment && { ...x.attachment, chosen: set ?? null } } : x)) ?? m);
     void refresh();
   }
 
@@ -78,7 +135,9 @@ export function MailClient() {
                         {claimed[l.id].some((it) => it.tier === "lasauge") && <p className="font-pixel text-[12px] text-[#9fe0a0]">Wear them from the ✨ Cosmetics tab in your Bag — they don&apos;t change your stats.</p>}
                       </div>
                     ) : l.claimed ? (
-                      <p className="font-pixel text-[13px] text-[#9fe0a0]">✔ Claimed — it&apos;s in your bag.</p>
+                      <p className="font-pixel text-[13px] text-[#9fe0a0]">✔ Claimed{l.attachment.chosen ? ` the ${l.attachment.chosen} set` : ""} — it&apos;s in your bag.</p>
+                    ) : l.attachment.choices ? (
+                      <SetChooser letter={l} onClaim={(set) => claim(l, set)} />
                     ) : (
                       <div className="flex items-center gap-3 rounded border-2 border-[#1d2224] bg-black/20 p-2">
                         <span aria-hidden className="text-[28px]">🎁</span>

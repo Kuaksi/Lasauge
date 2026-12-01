@@ -5,7 +5,8 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 
 const { db } = await import("@/lib/server/db");
 const { inbox, claimMail, readMail, unreadMail } = await import("@/lib/server/mail");
-const { GIFT_COSMETICS } = await import("@/lib/gear/uniques");
+const { GIFT_COSMETICS, GIFT_SETS } = await import("@/lib/gear/uniques");
+const { SET_CHOICE_GIFT } = await import("@/lib/game/gifts");
 const { equipItem } = await import("@/lib/server/items");
 
 const tag = `ml${Date.now()}`;
@@ -50,5 +51,24 @@ describe("mail", () => {
     const got = await claimMail(c, m.id);
     expect(got.items).toHaveLength(1);
     expect(got.items[0]).toMatchObject({ tier: "mythic", uniqueId: "creed-hood" });
+  });
+
+  it("the set-choice gift offers all 10 sets and gives only the one you pick", async () => {
+    const c = await db.character.findUniqueOrThrow({ where: { nameKey: tag } });
+    expect(GIFT_SETS).toHaveLength(10);
+    const g = SET_CHOICE_GIFT;
+    const m = await db.mail.create({ data: { characterId: c.id, key: g.key, from: g.from, subject: g.subject, body: g.body, attachment: g.attachment } });
+    const letter = (await inbox(c)).find((l) => l.id === m.id)!;
+    expect(letter.attachment?.choices?.map((x) => x.set)).toEqual(GIFT_SETS);
+    expect(letter.attachment?.choices?.every((x) => x.pieces.length >= 5)).toBe(true);
+    await expect(claimMail(c, m.id)).rejects.toThrow(/Pick one/);
+    await expect(claimMail(c, m.id, "Nope")).rejects.toThrow(/Pick one/);
+    const before = await db.item.count({ where: { characterId: c.id, tier: "lasauge" } });
+    const got = await claimMail(c, m.id, "El Bolo");
+    const bolo = GIFT_COSMETICS.filter((x) => x.set === "El Bolo").map((x) => x.id);
+    expect(got.items.map((i) => i.cosmeticId).sort()).toEqual([...bolo].sort());
+    await expect(claimMail(c, m.id, "Zelda")).rejects.toThrow(/Already claimed/);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(before + bolo.length);
+    expect((await inbox(c)).find((l) => l.id === m.id)!.attachment?.chosen).toBe("El Bolo");
   });
 });

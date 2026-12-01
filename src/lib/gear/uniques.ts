@@ -96,7 +96,8 @@ for (const u of LASAUGE_ITEMS) LASAUGE_BY_ID[u.id] = u;
 
 /**
  * Gift cosmetic sets: worn over your gear like LASAUGE! cosmetics (no stats), but never dropped — they only
- * arrive by mail. Art in scripts/sprites/pixelart/hero/uniques-ac.ts.
+ * arrive by mail. Art in scripts/sprites/pixelart/hero/uniques-<set>.ts (ac, lol, wow, rambo, cs, zelda, rs,
+ * iron, gueg, bolo).
  */
 export const GIFT_COSMETICS: (UniqueDef & { set: string })[] = [
   { id: "ac-hood", set: "Assassin's Creed", name: "Assassin's Hood", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Nothing is true; everything is permitted. (Assassin's Creed)", look: "white hood with a beak-shaped peak and red trim" },
@@ -106,6 +107,59 @@ export const GIFT_COSMETICS: (UniqueDef & { set: string })[] = [
   { id: "ac-boots", set: "Assassin's Creed", name: "Assassin's Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Silent steps, long falls, soft haystacks. (Assassin's Creed)", look: "tall strapped leather boots" },
   { id: "ac-sash", set: "Assassin's Creed", name: "Brotherhood Sash", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Hide in plain sight. (Assassin's Creed)", look: "red sash with the insignia buckle" },
   { id: "ac-cape", set: "Assassin's Creed", name: "Assassin's Half-Cape", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Requiescat in pace. (Assassin's Creed)", look: "short red-lined white half-cape" },
+  { id: "lol-helm", set: "League of Legends", name: "Demacian Winged Helm", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "DEMACIA! (League of Legends)", look: "silver-blue winged helm with gold trim" },
+  { id: "lol-plate", set: "League of Legends", name: "Demacian Battleplate", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "For the might of Demacia. (League of Legends)", look: "polished silver-blue plate with gold trim and a winged emblem" },
+  { id: "lol-greaves", set: "League of Legends", name: "Demacian Greaves", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Hold the line! (League of Legends)", look: "silver plate greaves with blue cloth" },
+  { id: "lol-gauntlets", set: "League of Legends", name: "Demacian Gauntlets", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Justice is swift. (League of Legends)", look: "gold-trimmed silver gauntlets" },
+  { id: "lol-boots", set: "League of Legends", name: "Demacian Sabatons", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Victory. (League of Legends)", look: "silver plated boots with gold caps" },
+  { id: "lol-cape", set: "League of Legends", name: "Demacia Cape", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "The Might of Demacia. (League of Legends)", look: "royal blue cape with gold trim" },
+  { id: "wow-helm", set: "World of Warcraft", name: "Helm of the Frozen King", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "All that I am: anger, cruelty, vengeance. (World of Warcraft)", look: "spiked frost-blue crown helm with glowing blue eyes" },
+  { id: "wow-plate", set: "World of Warcraft", name: "Frozen King's Battleplate", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Frostmourne hungers. (World of Warcraft)", look: "dark steel plate with frost runes and skull shoulders" },
+  { id: "wow-legs", set: "World of Warcraft", name: "Frozen King's Legplates", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "No king rules forever. (World of Warcraft)", look: "dark steel legplates with frost runes" },
+  { id: "wow-gauntlets", set: "World of Warcraft", name: "Frozen King's Gauntlets", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Kneel before the Lich King. (World of Warcraft)", look: "spiked dark gauntlets with frost glow" },
+  { id: "wow-boots", set: "World of Warcraft", name: "Frozen King's Sabatons", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Icecrown awaits. (World of Warcraft)", look: "dark spiked sabatons" },
+  { id: "wow-blade", set: "World of Warcraft", name: "Frostbound Runeblade", slot: "weapon", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "It hungers for souls. (World of Warcraft)", look: "huge runeblade with a skull hilt and glowing blue runes" },
+  { id: "rambo-headband", set: "Rambo", name: "Red Headband", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Nothing is over! (Rambo)", look: "red cloth headband with trailing ends over messy hair" },
+  { id: "rambo-vest", set: "Rambo", name: "Commando Tank & Bandolier", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "They drew first blood, not me. (Rambo)", look: "olive tank top with a crossed ammo bandolier" },
+  { id: "rambo-pants", set: "Rambo", name: "Jungle Camo Pants", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Live for nothing, or die for something. (Rambo)", look: "green-brown jungle camo pants" },
+  { id: "rambo-belt", set: "Rambo", name: "Ammo Belt", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "To survive a war, you gotta become war. (Rambo)", look: "leather belt lined with brass bullets" },
+  { id: "rambo-boots", set: "Rambo", name: "Combat Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Mission accomplished. (Rambo)", look: "black laced combat boots" },
+  { id: "rambo-knife", set: "Rambo", name: "Survival Knife", slot: "weapon", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "A real survival tool. (Rambo)", look: "big serrated survival knife with a dark handle" },
+  { id: "cs-helmet", set: "CS:GO", name: "Counter-Terrorist Helmet", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Counter-Terrorists win. (CS:GO)", look: "dark tactical helmet with goggles" },
+  { id: "cs-vest", set: "CS:GO", name: "Kevlar Vest", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Kevlar + helmet, please. (CS:GO)", look: "navy kevlar vest with pouches" },
+  { id: "cs-pants", set: "CS:GO", name: "Tactical Pants", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Rush B, don't stop. (CS:GO)", look: "dark grey tactical pants with knee pads" },
+  { id: "cs-gloves", set: "CS:GO", name: "Specialist Gloves", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Inspect element. (CS:GO)", look: "black tactical gloves" },
+  { id: "cs-boots", set: "CS:GO", name: "Tactical Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Footsteps give you away. (CS:GO)", look: "black tactical boots" },
+  { id: "cs-rifle", set: "CS:GO", name: "Redline Rifle", slot: "weapon", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "One tap. (CS:GO)", look: "black assault rifle with red line accents and a curved magazine" },
+  { id: "zelda-cap", set: "Zelda", name: "Hero's Green Cap", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "It's dangerous to go alone! (Zelda)", look: "long pointed green cap" },
+  { id: "zelda-tunic", set: "Zelda", name: "Hero's Green Tunic", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Courage need not be remembered. (Zelda)", look: "green tunic with a brown belt strap and white undershirt" },
+  { id: "zelda-tights", set: "Zelda", name: "Hero's Tights", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Hyaaah! (Zelda)", look: "white tights" },
+  { id: "zelda-gauntlets", set: "Zelda", name: "Hero's Gauntlets", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Hey! Listen! (Zelda)", look: "brown leather gauntlets" },
+  { id: "zelda-boots", set: "Zelda", name: "Hero's Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "A long way to Hyrule. (Zelda)", look: "brown leather boots" },
+  { id: "zelda-shield", set: "Zelda", name: "Hylian-Style Shield", slot: "offhand", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Courage, wisdom and power. (Zelda)", look: "blue kite shield with a red bird crest and three gold triangles" },
+  { id: "rs-partyhat", set: "RuneScape", name: "Blue Partyhat", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Selling blue partyhat, 1b. (RuneScape)", look: "blue paper party crown with points" },
+  { id: "rs-platebody", set: "RuneScape", name: "Rune Platebody", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Rune armour, the dream at level 40. (RuneScape)", look: "cyan-blue rune platebody" },
+  { id: "rs-platelegs", set: "RuneScape", name: "Rune Platelegs", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Buying gf. (RuneScape)", look: "cyan-blue rune platelegs" },
+  { id: "rs-boots", set: "RuneScape", name: "Rune Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Doubling money at the GE. (RuneScape)", look: "cyan-blue rune boots" },
+  { id: "rs-cape", set: "RuneScape", name: "Skill Cape of Mastery", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "99! (RuneScape)", look: "gold-trimmed skill cape with a small emblem" },
+  { id: "rs-scimitar", set: "RuneScape", name: "Rune Scimitar", slot: "weapon", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "The classic. (RuneScape)", look: "curved cyan-blue rune scimitar" },
+  { id: "iron-helmet", set: "Iron Man", name: "Iron Helmet", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "I am Iron Man. (Iron Man)", look: "red and gold armored helmet with glowing eye slits" },
+  { id: "iron-chest", set: "Iron Man", name: "Arc Reactor Armor", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Proof that Tony Stark has a heart. (Iron Man)", look: "red armor chest with gold trim and a glowing round arc reactor" },
+  { id: "iron-legs", set: "Iron Man", name: "Iron Leg Armor", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Sometimes you gotta run before you can walk. (Iron Man)", look: "red and gold leg armor" },
+  { id: "iron-gauntlets", set: "Iron Man", name: "Repulsor Gauntlets", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Repulsors online. (Iron Man)", look: "red gauntlets with glowing palm repulsors" },
+  { id: "iron-boots", set: "Iron Man", name: "Thruster Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Flight systems ready. (Iron Man)", look: "red-gold armored boots with glowing thrusters" },
+  { id: "iron-belt", set: "Iron Man", name: "Stark Utility Belt", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Built in a cave. (Iron Man)", look: "gold armored belt with a small glow" },
+  { id: "gueg-mask", set: "El Güegüense", name: "Güegüense Mask & Hat", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "¡Macho ratón! (El Güegüense, Nicaragua)", look: "pink mask with black mustache under a wide feathered hat with mirrors and ribbons" },
+  { id: "gueg-jacket", set: "El Güegüense", name: "Güegüense Jacket", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Patrimonio de Nicaragua. (El Güegüense)", look: "embroidered red and gold jacket with lace cuffs" },
+  { id: "gueg-pants", set: "El Güegüense", name: "Güegüense Lace Pants", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Baile de Diriamba. (El Güegüense, Nicaragua)", look: "dark pants with white lace trim" },
+  { id: "gueg-boots", set: "El Güegüense", name: "Güegüense Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Fiesta de San Sebastián. (El Güegüense, Nicaragua)", look: "shiny black boots" },
+  { id: "gueg-sash", set: "El Güegüense", name: "Nicaraguan Sash", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "¡Viva Nicaragua! (El Güegüense)", look: "blue-white-blue sash" },
+  { id: "gueg-sonaja", set: "El Güegüense", name: "Sonaja Rattle", slot: "offhand", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Al ritmo del son. (El Güegüense, Nicaragua)", look: "decorated gourd rattle with colorful ribbons" },
+  { id: "bolo-cap", set: "El Bolo", name: "Bolo's Backwards Cap", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "¿Y vos qué me ves? (El Bolo, Nicaragua)", look: "backwards red cap, slightly crooked" },
+  { id: "bolo-shirt", set: "El Bolo", name: "Stained Guayabera", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Una más y nos vamos. (El Bolo, Nicaragua)", look: "half-unbuttoned white guayabera with a stain" },
+  { id: "bolo-shorts", set: "El Bolo", name: "Fiesta Shorts", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "La última, de verdad. (El Bolo, Nicaragua)", look: "khaki shorts" },
+  { id: "bolo-chinelas", set: "El Bolo", name: "Chinelas", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "¿Dónde dejé el carro? (El Bolo, Nicaragua)", look: "blue flip-flops on bare feet" },
+  { id: "bolo-tona", set: "El Bolo", name: "Toña Bien Helada", slot: "offhand", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Una Toña bien helada. (El Bolo, Nicaragua)", look: "green beer bottle with a red and yellow label, frosty" },
 ];
 for (const u of GIFT_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
@@ -115,3 +169,6 @@ export const UNIQUE_BY_ID: Record<string, UniqueDef> = Object.fromEntries(UNIQUE
 export function uniquesFor(cls: ClassId, slot: Slot): UniqueDef[] {
   return UNIQUES.filter((u) => u.slot === slot && (u.cls === null || u.cls === cls));
 }
+
+/** The gift sets in the order they're offered. */
+export const GIFT_SETS: string[] = [...new Set(GIFT_COSMETICS.map((g) => g.set))];

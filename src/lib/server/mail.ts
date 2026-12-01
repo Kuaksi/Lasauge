@@ -2,7 +2,7 @@ import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
 import { SLOTS, TIERS, type Slot, type Tier } from "@/lib/game/config";
 import { generateItem } from "@/lib/gear/items";
-import { LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
+import { GIFT_COSMETICS, LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { db } from "./db";
@@ -10,12 +10,17 @@ import { createDrop } from "./drops";
 import { itemView } from "./run";
 
 /** What a letter can hold: one item, or a set of cosmetics (created in the bag when claimed). */
-export type ItemAttachment = { kind: "item"; tier: Tier; slot?: Slot; uniqueId?: string } | { kind: "cosmetics"; ids: string[]; set?: string };
+export type ItemAttachment =
+  | { kind: "item"; tier: Tier; slot?: Slot; uniqueId?: string }
+  | { kind: "cosmetics"; ids: string[]; set?: string }
+  /** pick ONE of these gift sets */
+  | { kind: "choice"; sets: string[] };
 
 const isAttachment = (a: unknown): a is ItemAttachment => {
   if (!a || typeof a !== "object") return false;
   const x = a as ItemAttachment;
   if (x.kind === "item") return TIERS.includes(x.tier);
+  if (x.kind === "choice") return Array.isArray(x.sets) && x.sets.length > 0;
   return x.kind === "cosmetics" && Array.isArray(x.ids) && x.ids.every((id) => !!LASAUGE_BY_ID[id]);
 };
 
@@ -29,10 +34,13 @@ export async function inbox(character: Character) {
   const rows = await db.mail.findMany({ where: { characterId: character.id }, orderBy: { createdAt: "desc" }, take: 50 });
   return rows.map((m) => {
     const a = isAttachment(m.attachment) ? m.attachment : null;
-    let attachment: { tier: Tier; name: string; slot: string | null; count: number } | null = null;
+    let attachment: { tier: Tier; name: string; slot: string | null; count: number; choices?: { set: string; pieces: { id: string; name: string; slot: string }[] }[]; chosen?: string | null } | null = null;
     if (a?.kind === "item") {
       const u = a.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
       attachment = { tier: a.tier, name: u?.name ?? `${a.tier} item`, slot: u?.slot ?? a.slot ?? null, count: 1 };
+    } else if (a?.kind === "choice") {
+      const choices = a.sets.map((set) => ({ set, pieces: GIFT_COSMETICS.filter((g) => g.set === set).map((g) => ({ id: g.id, name: g.name, slot: g.slot })) }));
+      attachment = { tier: "lasauge", name: `Choose 1 of ${a.sets.length} cosmetic sets`, slot: null, count: a.sets.length, choices, chosen: m.chosen ?? null };
     } else if (a?.kind === "cosmetics") {
       attachment = { tier: "lasauge", name: `${a.set ?? "Cosmetic"} set (${a.ids.length} pieces)`, slot: null, count: a.ids.length };
     }
@@ -45,17 +53,19 @@ export async function readMail(character: Character, id: string) {
 }
 
 /** Claim a letter's item into the bag (exactly once). A one-of-a-kind that someone else got meanwhile becomes another Mythic. */
-export async function claimMail(character: Character, id: string) {
+export async function claimMail(character: Character, id: string, choice?: string) {
   return db.$transaction(async (tx) => {
     const m = await tx.mail.findFirst({ where: { id, characterId: character.id } });
     if (!m) throw new HttpError(404, "No such letter.");
     if (m.claimedAt) throw new HttpError(409, "Already claimed.");
     if (!isAttachment(m.attachment)) throw new HttpError(400, "Nothing to claim in this letter.");
+    if (m.attachment.kind === "choice" && (!choice || !m.attachment.sets.includes(choice))) throw new HttpError(400, "Pick one of the sets first.");
     const won = await tx.mail.updateMany({ where: { id: m.id, claimedAt: null }, data: { claimedAt: new Date(), readAt: m.readAt ?? new Date() } });
     if (!won.count) throw new HttpError(409, "Already claimed.");
     const c = await tx.character.findUniqueOrThrow({ where: { id: character.id } });
     const cls = fromDbClass(c.class);
-    const a = m.attachment;
+    const a = m.attachment.kind === "choice" ? { kind: "cosmetics" as const, set: choice!, ids: GIFT_COSMETICS.filter((g) => g.set === choice).map((g) => g.id) } : m.attachment;
+    if (m.attachment.kind === "choice") await tx.mail.update({ where: { id: m.id }, data: { chosen: choice } });
     if (a.kind === "cosmetics") {
       // every piece of the set (one of each per hero)
       const items = [];

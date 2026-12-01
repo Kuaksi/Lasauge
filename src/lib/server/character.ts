@@ -16,6 +16,7 @@ import { blessingsFor } from "@/lib/game/blessings";
 import { pendingDuels } from "./arena";
 import { HttpError } from "./api";
 import { unreadMail } from "./mail";
+import { SET_CHOICE_GIFT } from "@/lib/game/gifts";
 
 export async function isNameTaken(name: string): Promise<boolean> {
   const found = await db.character.findUnique({ where: { nameKey: nameKey(name) }, select: { id: true } });
@@ -41,6 +42,8 @@ export async function createCharacter(userId: string, input: { name: string; cls
           data: { characterId: character.id, ...item, stats: item.stats, equipped: true, source: "starter" },
         });
       }
+      // every new hero gets the "pick a cosmetic set" gift letter
+      await tx.mail.create({ data: { characterId: character.id, key: SET_CHOICE_GIFT.key, from: SET_CHOICE_GIFT.from, subject: SET_CHOICE_GIFT.subject, body: SET_CHOICE_GIFT.body, attachment: SET_CHOICE_GIFT.attachment } });
       return character;
     });
   } catch (e) {

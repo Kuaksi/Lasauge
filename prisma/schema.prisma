@@ -529,6 +529,8 @@ model Mail {
   attachment  Json?
   readAt      DateTime?
   claimedAt   DateTime?
+  /// for a "choose one" letter: what was picked
+  chosen      String?
   createdAt   DateTime  @default(now())
 
   @@unique([characterId, key])
