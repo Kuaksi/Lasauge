@@ -137,6 +137,7 @@ model Character {
   stageProgress    StageProgress[]
   battleAttempts   BattleAttempt[]
   pets             CharacterPet[]
+  mail             Mail[]
   raidContributions RaidContribution[]
 
   @@index([class])
@@ -512,4 +513,24 @@ model RaidSession {
   finishedAt DateTime?
 
   @@index([raidId, status])
+}
+
+/// In-game mail: letters to a hero, optionally with an item to claim (gifts, rewards).
+model Mail {
+  id          String    @id @default(cuid())
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  /// unique per hero, so a scripted gift is only ever sent once
+  key         String
+  from        String
+  subject     String
+  body        String
+  /// { kind: "item", tier, slot?, uniqueId? } — created in the bag when claimed
+  attachment  Json?
+  readAt      DateTime?
+  claimedAt   DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@unique([characterId, key])
+  @@index([characterId, createdAt])
 }

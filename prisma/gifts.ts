@@ -1,19 +1,26 @@
 /**
- * One-time gifts, run on every deploy right after the seed (see `vercel-build`). Each gift is applied at most
- * once: the item is tagged with the gift's `source`, and a hero who already has it is skipped.
+ * One-time gifts, run on every deploy right after the seed (see `vercel-build`). Each gift arrives as an
+ * in-game letter with the item attached (claimed from the 📬 Mail page). A letter is only ever sent once per
+ * hero: mail is unique by (hero, key).
  */
 import "dotenv/config";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { fromDbClass } from "../src/lib/character/classes";
 import { SLOTS, unlockedSlots, type Slot } from "../src/lib/game/config";
-import { generateItem } from "../src/lib/gear/items";
 import { uniquesFor } from "../src/lib/gear/uniques";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
 
-/** A random Mythic one-of-a-kind for the first hero found by these names (case-insensitive). */
-const MYTHIC_GIFTS: { source: string; names: string[] }[] = [{ source: "gift-tolmen-mythic", names: ["Tolmen Culo", "Tolmen"] }];
+/** A random Mythic one-of-a-kind, by letter, for the first hero found by these names (case-insensitive). */
+const MYTHIC_GIFTS: { key: string; names: string[]; subject: string; body: string }[] = [
+  {
+    key: "gift-tolmen-mythic",
+    names: ["Tolmen Culo", "Tolmen"],
+    subject: "A special delivery for you!",
+    body: "Tolmen,\n\nThe Lasauge crew sends you a one-of-a-kind MYTHIC item. Nobody else in the game can own this one.\n\nWear it with pride (and don't let it go to your head).\n\n— Lasauge",
+  },
+];
 
 const shuffle = <T,>(xs: T[]) => xs.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
 
@@ -25,31 +32,39 @@ async function main() {
       if (hero) break;
     }
     if (!hero) {
-      console.log(`gift ${gift.source}: no hero named ${gift.names.join(" / ")} yet`);
+      console.log(`gift ${gift.key}: no hero named ${gift.names.join(" / ")} yet`);
       continue;
     }
-    const had = await db.item.findFirst({ where: { characterId: hero.id, source: gift.source } });
-    if (had) {
-      console.log(`gift ${gift.source}: already given (${had.name})`);
+    if (await db.mail.findUnique({ where: { characterId_key: { characterId: hero.id, key: gift.key } } })) {
+      console.log(`gift ${gift.key}: letter already sent`);
       continue;
     }
     const cls = fromDbClass(hero.class);
-    // prefer slots the hero can already wear, then any slot; pick a Mythic nobody owns yet
+    // prefer slots the hero can already wear; pick a Mythic nobody owns (or has waiting in a letter)
     const unlocked = unlockedSlots(hero.level);
     const order: Slot[] = [...shuffle(unlocked), ...shuffle(SLOTS.filter((s) => !unlocked.includes(s)))];
-    const taken = new Set((await db.item.findMany({ where: { uniqueId: { not: null } }, select: { uniqueId: true } })).map((i) => i.uniqueId));
-    let made = false;
+    const owned = (await db.item.findMany({ where: { uniqueId: { not: null } }, select: { uniqueId: true } })).map((i) => i.uniqueId);
+    const mailed = (await db.mail.findMany({ where: { claimedAt: null }, select: { attachment: true } })).map((m) => (m.attachment as { uniqueId?: string } | null)?.uniqueId);
+    const taken = new Set([...owned, ...mailed]);
+    let unique = null;
     for (const slot of order) {
       const free = uniquesFor(cls, slot).filter((u) => !taken.has(u.id));
-      if (!free.length) continue;
-      const unique = free[Math.floor(Math.random() * free.length)];
-      const gen = generateItem({ cls, slot, tier: "mythic", itemLevel: Math.max(hero.level, 5), unique });
-      const item = await db.item.create({ data: { characterId: hero.id, ...gen, stats: gen.stats, source: gift.source } });
-      console.log(`gift ${gift.source}: gave ${hero.name} "${item.name}" (${slot})`);
-      made = true;
-      break;
+      if (free.length) {
+        unique = free[Math.floor(Math.random() * free.length)];
+        break;
+      }
     }
-    if (!made) console.log(`gift ${gift.source}: every Mythic is already owned`);
+    await db.mail.create({
+      data: {
+        characterId: hero.id,
+        key: gift.key,
+        from: "The Lasauge crew",
+        subject: gift.subject,
+        body: gift.body,
+        attachment: unique ? { kind: "item", tier: "mythic", slot: unique.slot, uniqueId: unique.id } : { kind: "item", tier: "legendary" },
+      },
+    });
+    console.log(`gift ${gift.key}: letter sent to ${hero.name} with ${unique ? `"${unique.name}"` : "a Legendary (every Mythic is taken)"}`);
   }
 }
 

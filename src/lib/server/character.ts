@@ -15,6 +15,7 @@ import { partyPets } from "@/lib/combat/profile";
 import { blessingsFor } from "@/lib/game/blessings";
 import { pendingDuels } from "./arena";
 import { HttpError } from "./api";
+import { unreadMail } from "./mail";
 
 export async function isNameTaken(name: string): Promise<boolean> {
   const found = await db.character.findUnique({ where: { nameKey: nameKey(name) }, select: { id: true } });
@@ -97,6 +98,7 @@ export async function heroSummary(character: Character) {
     abilityPoints: pointsTotal(character.level) - pointsSpent(parseTalents(character.talents)),
     blessings: blessingsFor(character.blessings, today),
     arenaPending: await pendingDuels(character.id),
+    mailUnread: await unreadMail(character.id),
     dayKey: today,
     msUntilReset: msUntilReset(),
     quest: { started: !!run, finished: !!run?.finishedAt, score: run?.totalScore ?? 0 },

@@ -26,6 +26,10 @@ export function Hud() {
           </div>
           <StatBar kind="xp" value={hero.xp} max={hero.xpToNext || 1} label="Experience" className="mt-1" />
         </div>
+        <Link href="/mail" aria-label={hero.mailUnread ? `Mail, ${hero.mailUnread} new` : "Mail"} className="btn-pixel relative flex h-9 w-9 items-center justify-center bg-night-700 text-[16px]">
+          {hero.mailUnread ? "📬" : "📪"}
+          {hero.mailUnread > 0 && <span className="absolute -right-1.5 -top-1.5 min-w-4 animate-pulse border-2 border-[#1d2224] bg-[#d6453c] px-0.5 text-center font-pixel text-[10px] leading-3 text-white">{hero.mailUnread}</span>}
+        </Link>
         <Link href="/settings" aria-label="Settings" className="btn-pixel flex h-9 w-9 items-center justify-center bg-night-700 text-[16px]">⚙</Link>
       </div>
       <div className="mt-1.5 flex items-center justify-between gap-1 font-pixel text-[12px] text-[#f4ecd8]">
