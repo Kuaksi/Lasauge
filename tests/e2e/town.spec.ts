@@ -30,3 +30,19 @@ test("town: run around, tap a building to walk there and go in, come back out at
   await page.goBack();
   await expect(page.getByRole("button", { name: /Enter Hall of Fame/ })).toBeVisible({ timeout: 10_000 });
 });
+
+test("town: the leaderboard's top 10 walk around and can be tapped", async ({ page }) => {
+  await signUp(page);
+  await page.getByRole("button", { name: /Next: Look/ }).click();
+  await page.getByRole("button", { name: /Next: Begin/ }).click();
+  await page.getByRole("button", { name: "Begin Your Legend" }).click();
+  await expect(page).toHaveURL(/\/hub/);
+  const { folk } = (await (await page.request.get("/api/town/folk")).json()) as { folk: { name: string; rank: number }[] };
+  expect(folk.length).toBeLessThanOrEqual(10);
+  const walkers = page.locator('button[aria-label^="#"]');
+  await expect(walkers).toHaveCount(folk.length);
+  if (!folk.length) return;
+  await walkers.first().evaluate((el) => (el as HTMLElement).click());
+  await expect(page.getByRole("link", { name: "View profile" })).toBeVisible();
+  await expect(page.getByText(`#${folk[0].rank} on the all-time board`)).toBeVisible();
+});

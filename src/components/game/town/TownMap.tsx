@@ -13,6 +13,7 @@ import { TITLE_SECRETS } from "@/lib/game/secrets";
 import { BUILDINGS, BUILDING_BY_ID, BURGER_SIGN, CAT_PATH, MAP_H, MAP_W, SPAWN, TILE, doorAt, type Building } from "@/lib/town/layout";
 import { canStand, findPath, moveWithCollision, nearestWalkable, type Pt } from "@/lib/town/walk";
 import { Joystick } from "./Joystick";
+import { Townsfolk } from "./Townsfolk";
 
 /** walking speed, tiles per second */
 const SPEED = 5.2;
@@ -396,6 +397,8 @@ export function TownMap() {
           className="town-cat absolute cursor-default"
           style={{ top: CAT_PATH.y * T - 40 * (S / 2), ["--cat-from" as string]: `${CAT_PATH.x0 * T}px`, ["--cat-to" as string]: `${CAT_PATH.x1 * T}px`, ["--cat-s" as string]: S / 2, zIndex: Math.round(CAT_PATH.y * 10) }}
         />
+        {/* the leaderboard's top 10 strolling around */}
+        <Townsfolk S={S} />
         {/* pet + hero */}
         {hero.pet && (
           <div ref={petEl} className="pointer-events-none absolute left-0 top-0">

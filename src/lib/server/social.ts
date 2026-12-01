@@ -4,7 +4,7 @@ import { TOTAL_STAGES } from "@/lib/combat/stages";
 import { createDrop } from "./drops";
 import { parseAppearance } from "@/lib/character/appearance";
 import { CLASS_IDS, fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
-import { buildProfile } from "@/lib/combat/profile";
+import { buildProfile, partyPets } from "@/lib/combat/profile";
 import { TRIVIA, rollDropTier, tierForShare, unlockedSlots, type Tier } from "@/lib/game/config";
 import { addDays, dayKeyFor } from "@/lib/time/day";
 import { matchKey } from "@/lib/trivia/normalize";
@@ -282,4 +282,23 @@ export async function adminUpdateAnswer(answerId: string, data: { canonical?: st
 
 export async function adminAddAnswer(questionId: string, canonical: string, aliases: string[]) {
   return db.answer.create({ data: { questionId, canonical, aliases, seedPopularity: 0.01, approvedAt: new Date(), source: "admin" } });
+}
+
+/** The town's townsfolk: the all-time top 10 (by score; falls back to furthest stage), with their looks, gear and first pet. */
+export async function townFolk(meId: string | null) {
+  let board = await leaderboard("alltime", null, 10);
+  if (board.rows.length < 10) {
+    const stage = await leaderboard("stage", null, 10);
+    const seen = new Set(board.rows.map((r) => r.characterId));
+    board = { ...board, rows: [...board.rows, ...stage.rows.filter((r) => !seen.has(r.characterId))].slice(0, 10).map((r, i) => ({ ...r, rank: i + 1 })) };
+  }
+  const chars = await db.character.findMany({ where: { id: { in: board.rows.map((r) => r.characterId) } }, select: { id: true, class: true, party: true, activeTitle: true } });
+  const byId = new Map(chars.map((c) => [c.id, c]));
+  return board.rows
+    .filter((r) => r.characterId !== meId)
+    .map((r) => {
+      const c = byId.get(r.characterId);
+      const pet = c ? partyPets(fromDbClass(c.class), c.party)[0] : null;
+      return { id: r.characterId, rank: r.rank, name: r.name, cls: r.cls, level: r.level, appearance: r.appearance, gear: r.gear, title: c?.activeTitle ?? null, pet: pet ? { sprite: pet.sprite, grade: pet.grade, name: pet.name } : null };
+    });
 }
