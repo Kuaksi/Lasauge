@@ -214,11 +214,9 @@ export function HeroClient() {
                 >
                   <PetSprite sprite={p.sprite} size={44} locked={!p.owned} />
                   <span className="mt-0.5 w-full truncate text-center font-pixel text-[9px]">{p.owned ? p.name : "???"}</span>
-                  <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: { common: "#c9c3b6", uncommon: "#3fd35c", rare: "#3f9bff", epic: "#b45cff", legendary: "#ff9a2e", mythic: "#ff4d5e", lasauge: "#ffd700" }[p.rarity] }} aria-hidden />
+                  <span className="absolute right-0.5 top-0.5 h-2.5 w-2.5 border border-black" style={{ background: p.owned ? PET_GRADE_BY_ID[p.grade].color : "#6f6a78" }} title={p.owned ? `${PET_GRADE_BY_ID[p.grade].label} pet` : undefined} aria-hidden />
                   {pets.party.includes(p.id) && <span className="absolute left-0.5 top-0.5 text-[10px]" aria-hidden>⭐</span>}
-                  {p.owned && p.grade !== "normal" && (
-                    <span className="absolute bottom-3.5 right-0.5 text-[11px] drop-shadow-[0_0_3px_rgba(0,0,0,0.9)]" title={PET_GRADE_BY_ID[p.grade].label} aria-label={PET_GRADE_BY_ID[p.grade].label}>{PET_GRADE_BY_ID[p.grade].icon}</span>
-                  )}
+
                 </button>
               </li>
             ))}
@@ -231,14 +229,14 @@ export function HeroClient() {
         {petInfo && pets && (
           <div className="space-y-3 text-center">
             <PetSprite sprite={petInfo.sprite} size={96} locked={!petInfo.owned} />
-            <div><TierBadge tier={petInfo.rarity} /></div>
+            <div><TierBadge tier={petInfo.owned ? petInfo.grade : petInfo.rarity} /></div>
             {petInfo.owned ? (
               <>
                 <p className="font-pixel text-[13px]" style={{ color: PET_GRADE_BY_ID[petInfo.grade].color }}>
-                  {PET_GRADE_BY_ID[petInfo.grade].icon} {PET_GRADE_BY_ID[petInfo.grade].label} grade{petInfo.grade !== "normal" ? ` · ×${PET_GRADE_BY_ID[petInfo.grade].mult} power` : ""}
+                  {PET_GRADE_BY_ID[petInfo.grade].label} pet{petInfo.grade !== "common" ? ` · ×${PET_GRADE_BY_ID[petInfo.grade].mult} power` : ""}
                 </p>
                 <p className="text-[14px]">{petInfo.blurb}</p>
-                {petInfo.grade !== "prismatic" && <p className="text-[12px] text-[#c9c3b6]">Beat this monster again for a chance to upgrade it (✨ Shiny 15% · ⚡ Alpha 6% · 🌈 Prismatic 1%).</p>}
+                {petInfo.grade !== "mythic" && <p className="text-[12px] text-[#c9c3b6]">Beat this monster again for a chance at a rarer one (Uncommon 28.5% · Rare 13% · Epic 5% · Legendary 2.5% · Mythic 1%).</p>}
                 <p className="font-pixel text-[12px] text-[#8fd3ff]">Strikes for {Math.round(petInfo.power.strike * 100)}% attack each turn · +{Math.round(petInfo.power.hpPct * 100)}% HP</p>
                 {pets.party.includes(petInfo.id) ? (
                   <Button block variant="dark" onClick={() => saveParty(pets.party.filter((x) => x !== petInfo.id))}>Leave behind</Button>

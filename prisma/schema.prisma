@@ -338,8 +338,8 @@ model CharacterPet {
   petId       String
   obtainedAt  DateTime  @default(now())
   source      String    @default("daily")
-  /// normal | shiny | alpha | prismatic — a better grade makes the pet stronger
-  grade       String    @default("normal")
+  /// the pet's rarity roll: common … mythic — rarer pets are stronger
+  grade       String    @default("common")
 
   @@id([characterId, petId])
 }

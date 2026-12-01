@@ -32,7 +32,7 @@ import { PET_GRADES, parsePartyEntry, partyEntry, rollPetGrade } from "./pets";
 import { partyPets } from "@/lib/combat/profile";
 
 describe("pet grades", () => {
-  it("rolls Normal most of the time and Prismatic about 1%", () => {
+  it("rolls Common 50%, Uncommon 28.5%, Rare 13%, Epic 5%, Legendary 2.5%, Mythic 1%", () => {
     let s = 3;
     const rand = () => ((s = (s * 16807) % 2147483647) / 2147483647);
     const n = 50_000;
@@ -42,8 +42,9 @@ describe("pet grades", () => {
       count[g] = (count[g] ?? 0) + 1;
     }
     for (const g of PET_GRADES) expect(count[g.id] / n).toBeCloseTo(g.chance, 1);
-    expect(count.prismatic / n).toBeGreaterThan(0.005);
-    expect(count.prismatic / n).toBeLessThan(0.02);
+    expect(PET_GRADES.reduce((a, g) => a + g.chance, 0)).toBeCloseTo(1);
+    expect(count.mythic / n).toBeGreaterThan(0.005);
+    expect(count.mythic / n).toBeLessThan(0.02);
   });
   it("a better grade means a stronger pet", () => {
     const p = { zone: 3, boss: false };
@@ -51,10 +52,13 @@ describe("pet grades", () => {
     for (let i = 1; i < strikes.length; i++) expect(strikes[i]).toBeGreaterThan(strikes[i - 1]);
   });
   it("party entries keep their grade (old plain ids still work)", () => {
-    expect(parsePartyEntry("wolf")).toEqual({ id: "wolf", grade: "normal" });
-    expect(parsePartyEntry(partyEntry("wolf", "alpha"))).toEqual({ id: "wolf", grade: "alpha" });
-    expect(parsePartyEntry("wolf@bogus").grade).toBe("normal");
-    const party = partyPets("warrior", ["slime", "wolf@shiny", "wolf", "nope"]);
-    expect(party.map((p) => [p.id, p.grade])).toEqual([["slime", "normal"], ["wolf", "shiny"]]);
+    expect(parsePartyEntry("wolf")).toEqual({ id: "wolf", grade: "common" });
+    expect(parsePartyEntry(partyEntry("wolf", "epic"))).toEqual({ id: "wolf", grade: "epic" });
+    expect(parsePartyEntry("wolf@bogus").grade).toBe("common");
+    // pets caught with the older grade names keep their strength on the new scale
+    expect(parsePartyEntry("wolf@alpha").grade).toBe("epic");
+    expect(parsePartyEntry("wolf@prismatic").grade).toBe("legendary");
+    const party = partyPets("warrior", ["slime", "wolf@rare", "wolf", "nope"]);
+    expect(party.map((p) => [p.id, p.grade])).toEqual([["slime", "common"], ["wolf", "rare"]]);
   });
 });

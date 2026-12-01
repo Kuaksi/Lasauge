@@ -437,9 +437,11 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
                         <div className="pop-in flex items-center justify-center gap-2 rounded border-2 border-[#1d2224] bg-[#2a3f2a] p-2">
                           <PetSprite sprite={end.pet.sprite} size={48} />
                           <p className="text-left font-pixel text-[13px] text-[#9fe0a0]">
-                            {end.pet.upgraded
-                              ? <>🐾 Your {end.pet.name} became <span style={{ color: PET_GRADE_BY_ID[end.pet.grade ?? "normal"].color }}>{PET_GRADE_BY_ID[end.pet.grade ?? "normal"].icon} {PET_GRADE_BY_ID[end.pet.grade ?? "normal"].label}</span>! (×{PET_GRADE_BY_ID[end.pet.grade ?? "normal"].mult} power)</>
-                              : <>🐾 {end.pet.grade && end.pet.grade !== "normal" ? <span style={{ color: PET_GRADE_BY_ID[end.pet.grade].color }}>{PET_GRADE_BY_ID[end.pet.grade].icon} {PET_GRADE_BY_ID[end.pet.grade].label} </span> : null}{end.pet.name} joined you as a pet!</>}
+                            {(() => {
+                              const g = PET_GRADE_BY_ID[end.pet.grade ?? "common"];
+                              const tag = <span style={{ color: g.color }}>{g.icon} {g.label}</span>;
+                              return end.pet.upgraded ? <>🐾 Your {end.pet.name} is now {tag}! (×{g.mult} power)</> : <>🐾 A {tag} {end.pet.name} joined you as a pet!</>;
+                            })()}
                             <br /><span className="text-[11px] text-[#c9c3b6]">Choose your pets on the Hero page.</span>
                           </p>
                         </div>

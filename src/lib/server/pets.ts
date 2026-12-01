@@ -1,7 +1,7 @@
 import "server-only";
 import { fromDbClass } from "@/lib/character/classes";
 import { partyPets } from "@/lib/combat/profile";
-import { MAX_PETS, PETS, PET_BY_ID, gradeRank, isPetGrade, partyEntry, petPower, rollPetGrade, type PetDef, type PetGrade } from "@/lib/game/pets";
+import { MAX_PETS, PETS, PET_BY_ID, gradeRank, partyEntry, petPower, rollPetGrade, toPetGrade, type PetDef, type PetGrade } from "@/lib/game/pets";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { db } from "./db";
@@ -22,7 +22,7 @@ export async function capturePet(tx: Tx, character: Pick<Character, "id" | "clas
   const party = partyPets(cls, character.party);
   const owned = await tx.characterPet.findUnique({ where: { characterId_petId: { characterId: character.id, petId } } });
   if (owned) {
-    const had = isPetGrade(owned.grade) ? owned.grade : "normal";
+    const had = toPetGrade(owned.grade);
     if (gradeRank(grade) <= gradeRank(had)) return null;
     await tx.characterPet.update({ where: { characterId_petId: { characterId: character.id, petId } }, data: { grade } });
     if (party.some((p) => p.id === petId))
@@ -44,7 +44,7 @@ export async function petCollection(character: Character) {
     max: MAX_PETS - (cls === "hunter" ? 1 : 0),
     pets: PETS.map((p) => {
       const o = have.get(p.id);
-      const grade: PetGrade = o && isPetGrade(o.grade) ? o.grade : "normal";
+      const grade: PetGrade = toPetGrade(o?.grade);
       return { ...p, owned: !!o, obtainedAt: o?.obtainedAt ?? null, grade, power: petPower(p, grade) };
     }),
   };
@@ -58,8 +58,8 @@ export async function setParty(character: Character, ids: string[]) {
   for (const id of unique) if (!PET_BY_ID[id]) throw new HttpError(404, "No such pet.");
   const owned = await db.characterPet.findMany({ where: { characterId: character.id, petId: { in: unique } } });
   if (owned.length !== unique.length) throw new HttpError(403, "You haven't captured that pet yet.");
-  const grades = new Map(owned.map((o) => [o.petId, isPetGrade(o.grade) ? o.grade : ("normal" as PetGrade)]));
-  const party = unique.map((id) => partyEntry(id, grades.get(id) ?? "normal"));
+  const grades = new Map(owned.map((o) => [o.petId, toPetGrade(o.grade)]));
+  const party = unique.map((id) => partyEntry(id, grades.get(id) ?? "common"));
   await db.character.update({ where: { id: character.id }, data: { party } });
   return petCollection({ ...character, party });
 }

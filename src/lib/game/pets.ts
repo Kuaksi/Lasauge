@@ -1,4 +1,4 @@
-import type { Tier } from "./config";
+import { TIER_BY_ID, type Tier } from "./config";
 import { ZONES } from "@/lib/combat/stages";
 import { RAID_BOSSES } from "@/lib/raid/config";
 
@@ -33,19 +33,24 @@ PETS.push(...RAID_BOSSES.map((b) => ({ id: `raid-${b.id}`, name: b.name, sprite:
 export const PET_BY_ID: Record<string, PetDef> = Object.fromEntries(PETS.map((p) => [p.id, p]));
 
 /**
- * Pet grades: every capture rolls one. Beating a monster you already own can upgrade it to a better grade.
- * A higher grade multiplies the pet's strike and HP bonus.
+ * Pet rarity: every capture rolls one (Common 50% … Mythic 1%). Beating a monster you already own can upgrade
+ * it to a rarer roll. A rarer pet hits harder and adds more HP.
  */
-export type PetGrade = "normal" | "shiny" | "alpha" | "prismatic";
+export type PetGrade = "common" | "uncommon" | "rare" | "epic" | "legendary" | "mythic";
 export const PET_GRADES: { id: PetGrade; label: string; icon: string; mult: number; chance: number; color: string }[] = [
-  { id: "normal", label: "Normal", icon: "", mult: 1, chance: 0.78, color: "#c9c3b6" },
-  { id: "shiny", label: "Shiny", icon: "✨", mult: 1.35, chance: 0.15, color: "#7fe9ff" },
-  { id: "alpha", label: "Alpha", icon: "⚡", mult: 1.75, chance: 0.06, color: "#ffb02e" },
-  { id: "prismatic", label: "Prismatic", icon: "🌈", mult: 2.5, chance: 0.01, color: "#ff6fd8" },
+  { id: "common", label: "Common", icon: TIER_BY_ID.common.glyph, mult: 1, chance: 0.5, color: TIER_BY_ID.common.color },
+  { id: "uncommon", label: "Uncommon", icon: TIER_BY_ID.uncommon.glyph, mult: 1.15, chance: 0.285, color: TIER_BY_ID.uncommon.color },
+  { id: "rare", label: "Rare", icon: TIER_BY_ID.rare.glyph, mult: 1.3, chance: 0.13, color: TIER_BY_ID.rare.color },
+  { id: "epic", label: "Epic", icon: TIER_BY_ID.epic.glyph, mult: 1.5, chance: 0.05, color: TIER_BY_ID.epic.color },
+  { id: "legendary", label: "Legendary", icon: TIER_BY_ID.legendary.glyph, mult: 1.8, chance: 0.025, color: TIER_BY_ID.legendary.color },
+  { id: "mythic", label: "Mythic", icon: TIER_BY_ID.mythic.glyph, mult: 2.3, chance: 0.01, color: TIER_BY_ID.mythic.color },
 ];
 export const PET_GRADE_BY_ID = Object.fromEntries(PET_GRADES.map((g) => [g.id, g])) as Record<PetGrade, (typeof PET_GRADES)[number]>;
 export const gradeRank = (g: PetGrade) => PET_GRADES.findIndex((x) => x.id === g);
 export const isPetGrade = (g: unknown): g is PetGrade => typeof g === "string" && g in PET_GRADE_BY_ID;
+/** Older grade names (before rarities) map onto the new scale. */
+const LEGACY_GRADES: Record<string, PetGrade> = { normal: "common", shiny: "rare", alpha: "epic", prismatic: "legendary" };
+export const toPetGrade = (g: unknown): PetGrade => (isPetGrade(g) ? g : (typeof g === "string" && LEGACY_GRADES[g]) || "common");
 
 export function rollPetGrade(rand: () => number = Math.random): PetGrade {
   let r = rand();
@@ -53,11 +58,11 @@ export function rollPetGrade(rand: () => number = Math.random): PetGrade {
     if (r < PET_GRADES[i].chance) return PET_GRADES[i].id;
     r -= PET_GRADES[i].chance;
   }
-  return "normal";
+  return "common";
 }
 
 /** Pet strike (× hero attack, every turn) and passive max HP, by zone and grade; bosses hit harder. */
-export function petPower(p: Pick<PetDef, "zone" | "boss">, grade: PetGrade = "normal"): { strike: number; hpPct: number } {
+export function petPower(p: Pick<PetDef, "zone" | "boss">, grade: PetGrade = "common"): { strike: number; hpPct: number } {
   const m = PET_GRADE_BY_ID[grade]?.mult ?? 1;
   return { strike: (0.1 + 0.035 * (p.zone - 1) + (p.boss ? 0.06 : 0)) * m, hpPct: (0.01 * p.zone + (p.boss ? 0.02 : 0)) * m };
 }
@@ -65,6 +70,6 @@ export function petPower(p: Pick<PetDef, "zone" | "boss">, grade: PetGrade = "no
 /** A party entry is "<petId>" or "<petId>@<grade>". */
 export function parsePartyEntry(entry: string): { id: string; grade: PetGrade } {
   const [id, g] = entry.split("@");
-  return { id, grade: isPetGrade(g) ? g : "normal" };
+  return { id, grade: toPetGrade(g) };
 }
-export const partyEntry = (id: string, grade: PetGrade) => (grade === "normal" ? id : `${id}@${grade}`);
+export const partyEntry = (id: string, grade: PetGrade) => (grade === "common" ? id : `${id}@${grade}`);
