@@ -8,7 +8,9 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { fromDbClass } from "../src/lib/character/classes";
 import { SLOTS, unlockedSlots, type Slot } from "../src/lib/game/config";
-import { GIFT_COSMETICS, uniquesFor } from "../src/lib/gear/uniques";
+import { GIFT_COSMETICS, UNIQUE_BY_ID, uniquesFor } from "../src/lib/gear/uniques";
+import { generateItem } from "../src/lib/gear/items";
+import type { Slot as GearSlot, Tier } from "../src/lib/game/config";
 import { RAID_BOSSES, raiderTitle } from "../src/lib/raid/config";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
@@ -76,6 +78,59 @@ async function raiderTitles() {
         AND NOT (${title} = ANY(c.titles))`;
   }
   console.log(`raider titles: ${n} given`);
+}
+
+/**
+ * One-time hero makeovers. Kuaksi (the game's creator) becomes a Warrior of the hidden Creator race with bright
+ * blue skin. Every item keeps its rarity but is re-rolled for a Warrior (class-only Mythics are swapped for a free
+ * Warrior/any-class Mythic in the same slot); cosmetics stay; talents are reset so the points can be re-spent.
+ */
+const MAKEOVERS: { key: string; names: string[]; cls: "WARRIOR"; race: "creator"; skinTone: number; subject: string; body: string }[] = [
+  {
+    key: "makeover-kuaksi-creator-warrior",
+    names: ["Kuaksi"],
+    cls: "WARRIOR",
+    race: "creator",
+    skinTone: 14,
+    subject: "Reforged as a Creator Warrior",
+    body: "Kuaksi,\n\nYou are now a WARRIOR of the Creator race — the only one in the game, bright blue from head to toe.\n\nAll your gear kept its rarity and was reforged with Warrior stats. Your talent points were refunded: spend them on the Warrior tree on the Hero page.\n\n— Lasauge",
+  },
+];
+
+async function makeovers() {
+  for (const m of MAKEOVERS) {
+    const hero = await findHero(m.names);
+    if (!hero) {
+      console.log(`makeover ${m.key}: no hero named ${m.names.join(" / ")} yet`);
+      continue;
+    }
+    if (await db.mail.findUnique({ where: { characterId_key: { characterId: hero.id, key: m.key } } })) {
+      console.log(`makeover ${m.key}: already done`);
+      continue;
+    }
+    const cls = fromDbClass(m.cls);
+    await db.$transaction(async (tx) => {
+      const appearance = { ...((hero.appearance ?? {}) as Record<string, unknown>), race: m.race, skinTone: m.skinTone };
+      await tx.character.update({ where: { id: hero.id }, data: { class: m.cls, appearance, talents: {}, loadout: [] } });
+      const items = await tx.item.findMany({ where: { characterId: hero.id, tier: { not: "lasauge" } } });
+      const taken = new Set((await tx.item.findMany({ where: { uniqueId: { not: null } }, select: { uniqueId: true } })).map((i) => i.uniqueId));
+      for (const it of items) {
+        const slot = it.slot as GearSlot, tier = it.tier as Tier;
+        let unique = it.uniqueId ? UNIQUE_BY_ID[it.uniqueId] : undefined;
+        if (unique && unique.cls !== null && unique.cls !== cls) {
+          // a class-only Mythic: trade it for a free one this class can use in the same slot
+          taken.delete(unique.id);
+          const free = uniquesFor(cls, slot).filter((u) => !taken.has(u.id));
+          unique = free.length ? free[Math.floor(Math.random() * free.length)] : undefined;
+          if (unique) taken.add(unique.id);
+        }
+        const gen = generateItem({ cls, slot, tier, itemLevel: it.itemLevel, unique, noSet: !it.setId });
+        await tx.item.update({ where: { id: it.id }, data: { name: gen.name, baseType: gen.baseType, stats: gen.stats, uniqueEffect: gen.uniqueEffect, setId: gen.setId, uniqueId: gen.uniqueId } });
+      }
+      await tx.mail.create({ data: { characterId: hero.id, key: m.key, from: "The Lasauge crew", subject: m.subject, body: m.body } });
+      console.log(`makeover ${m.key}: ${hero.name} is now a ${m.race} ${m.cls.toLowerCase()} (${items.length} items reforged)`);
+    });
+  }
 }
 
 async function findHero(names: string[]) {
@@ -150,6 +205,7 @@ async function cosmeticGifts() {
 }
 
 main()
+  .then(makeovers)
   .then(cosmeticGifts)
   .then(titleGifts)
   .then(raiderTitles)

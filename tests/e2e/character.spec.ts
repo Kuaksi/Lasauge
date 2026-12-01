@@ -33,3 +33,11 @@ test("a new login name can't take an existing hero's name", async ({ page, playw
   await page.getByRole("button", { name: "Play", exact: true }).click();
   await expect(page.locator("p[role=alert]")).toContainText(/already has that name/);
 });
+
+test("the Creator race is hidden and can't be picked by anyone", async ({ page }) => {
+  await signUp(page);
+  await page.getByRole("button", { name: /Next: Look/ }).click();
+  await expect(page.getByText("Creator", { exact: true })).toHaveCount(0);
+  const res = await page.request.post("/api/character", { data: { name: "x", cls: "warrior", appearance: { race: "creator", bodyType: 0, skinTone: 14, face: 0, hairStyle: 0, hairColor: 1, eyeColor: 0 } } });
+  expect(res.status()).toBe(400);
+});

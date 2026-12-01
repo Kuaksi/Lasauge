@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { DEFAULT_RACE, RACE_IDS, RACES, type RaceId } from "./races";
+import { ALL_RACE_IDS, DEFAULT_RACE, RACE_IDS, RACES, type RaceId } from "./races";
 
 /**
  * Appearance options. Sprite sheets are drawn with "key colors" that the paper doll swaps at runtime
@@ -28,6 +28,8 @@ export const SKIN_TONES: { name: string; colors: [string, string, string] }[] = 
   { name: "Goblin Sage", colors: ["#a6c79a", "#7ba070", "#53744a"] },
   { name: "Undead Pale", colors: ["#d8dde6", "#aab3c2", "#7a8496"] },
   { name: "Undead Ashen", colors: ["#b8c2b0", "#8e9a88", "#646f60"] },
+  // Creator race only (index 14)
+  { name: "Creator Blue", colors: ["#8fe3ff", "#3fb0ff", "#1f6fe0"] },
 ];
 
 export const HAIR_COLORS: { name: string; colors: [string, string, string] }[] = [
@@ -67,7 +69,7 @@ export const appearanceSchema = z.object({
   hairStyle: z.number().int().min(0).max(HAIR_STYLES.length - 1),
   hairColor: z.number().int().min(0).max(HAIR_COLORS.length - 1),
   eyeColor: z.number().int().min(0).max(EYE_COLORS.length - 1),
-  race: z.enum(RACE_IDS).default(DEFAULT_RACE),
+  race: z.enum(ALL_RACE_IDS).default(DEFAULT_RACE),
 });
 export type Appearance = z.infer<typeof appearanceSchema>;
 
