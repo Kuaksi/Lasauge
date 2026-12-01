@@ -14,7 +14,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-export function SettingsClient({ email, emailVerified, nameLogin }: { email: string; emailVerified: boolean; nameLogin: string | null }) {
+export function SettingsClient({ email, emailVerified, nameLogin, hero }: { email: string; emailVerified: boolean; nameLogin: string | null; hero: { name: string; renameAt: string | null } | null }) {
   const router = useRouter();
   const [pwMsg, setPwMsg] = useState<{ ok?: string; err?: string }>({});
   const [emailMsg, setEmailMsg] = useState<{ ok?: string; err?: string }>({});
@@ -79,6 +79,8 @@ export function SettingsClient({ email, emailVerified, nameLogin }: { email: str
       </button>
       <h1 className="font-pixel text-2xl text-gold-300">Settings</h1>
 
+      {hero && <RenameSection hero={hero} nameLogin={!!nameLogin} />}
+
       <Section title="Account">
         {nameLogin ? (
           <p className="text-[15px]">Playing as <b>{nameLogin}</b>. Type this name on any device to play the same hero.</p>
@@ -139,5 +141,49 @@ export function SettingsClient({ email, emailVerified, nameLogin }: { email: str
         </form>
       </Modal>
     </div>
+  );
+}
+
+/** Rename your hero once a week; for name logins the login name changes with it. */
+function RenameSection({ hero, nameLogin }: { hero: { name: string; renameAt: string | null }; nameLogin: boolean }) {
+  const router = useRouter();
+  const [name, setName] = useState("");
+  const [msg, setMsg] = useState<{ ok?: string; err?: string }>({});
+  const [busy, setBusy] = useState(false);
+  const locked = hero.renameAt ? new Date(hero.renameAt) : null;
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setBusy(true);
+    setMsg({});
+    const res = await fetch("/api/character/rename", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name }) });
+    const data = (await res.json().catch(() => ({}))) as { name?: string; loginChanged?: boolean; error?: string };
+    setBusy(false);
+    if (!res.ok) return setMsg({ err: data.error ?? "Could not rename." });
+    try {
+      // the device remembers your login name: keep it in step
+      if (data.loginChanged && data.name) localStorage.setItem("lasauge:name", data.name);
+    } catch {}
+    setMsg({ ok: data.loginChanged ? `You're now ${data.name}! Log in with “${data.name}” from now on.` : `You're now ${data.name}!` });
+    setName("");
+    router.refresh();
+  }
+  return (
+    <Section title="Change Name">
+      <p className="mb-2 text-[14px]">
+        Your hero is <b>{hero.name}</b>.{nameLogin ? " This is also the name you log in with — it changes too." : ""}
+      </p>
+      {locked ? (
+        <p className="text-[13px] text-[#c9c3b6]">You can change your name once a week — next change on {locked.toLocaleDateString()}.</p>
+      ) : (
+        <form onSubmit={submit} className="space-y-3">
+          <Field label="New name" hint="3–16 letters, numbers, spaces, - or _. Once a week.">
+            <input className="input-pixel" value={name} onChange={(e) => setName(e.target.value)} maxLength={16} autoComplete="off" required />
+          </Field>
+          <Button type="submit" disabled={busy || !name.trim()}>{busy ? "Renaming…" : "Change name"}</Button>
+        </form>
+      )}
+      <FormError message={msg.err ?? null} />
+      <FormNotice message={msg.ok ?? null} />
+    </Section>
   );
 }

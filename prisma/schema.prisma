@@ -98,6 +98,8 @@ model Character {
   name             String
   /// lowercase name, enforces case-insensitive uniqueness
   nameKey          String    @unique
+  /// last time the hero was renamed (renames are limited to one per week)
+  nameChangedAt    DateTime?
   class            HeroClass
   appearance       Json
   level            Int       @default(1)
