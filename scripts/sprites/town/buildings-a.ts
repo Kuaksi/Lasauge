@@ -115,7 +115,7 @@ function hipRoof(g: G, x: number, y: number, w: number, h: number, p: Ramp, hip:
     return j < ridge ? "B" : "F";
   };
   const base = { L: 1, B: 1, F: 2, R: 3 } as const;
-  const [tw, th, stagger] = style === "barrel" ? [4, 5, 0] : style === "shingle" ? [6, 4, 3] : [5, 4, 2];
+  const [tw, th, stagger] = style === "barrel" ? [4, 5, 0] : style === "shingle" ? [6, 4, 3] : [6, 4, 3];
   const inside = (i: number, j: number) => {
     if (i < 0 || j < 0 || i >= w || j >= h) return false;
     if ((i === 0 || i === w - 1) && (j === 0 || j === h - 1)) return false;
@@ -140,8 +140,8 @@ function hipRoof(g: G, x: number, y: number, w: number, h: number, p: Ramp, hip:
     } else {
       if (band === th - 1) t += 1;
       else if (ci === 0) t += 1;
-      else if (band === 0 && ci <= 2) t -= 1;
-      if (style === "slate" && band === th - 2 && (ci === 1 || ci === tw - 1)) t += 1;
+      else if (style === "shingle" && band === 0 && ci <= 2) t -= 1;
+      else if (style === "slate" && band === 0 && ci === 1) t -= 1;
     }
     if (i === 1) t -= 1;
     if (i >= w - 3) t += 1;
@@ -283,7 +283,7 @@ function bricks(g: G, x: number, y: number, w: number, h: number, r: Ramp, bw = 
       const v = hash(col + seed * 31, row + seed * 17);
       let c = v < 0.2 ? r[0] : v > 0.85 ? r[2] : r[1];
       if (bj === bh - 1 || bi === bw - 1) c = r[3];
-      else if (bj === 0 && v < 0.85) c = r[0];
+      else if (bj === 0 && v < 0.4) c = r[0];
       g.px(x + i, y + j, c);
     }
 }
@@ -309,28 +309,37 @@ const cathedral: BuildingArt = (b, X, Y, W, H) => {
 
   // nave roof (the famous white walkable roof), seen from above
   const rx0 = 40, rx1 = W - 41, ry0 = 4, ry1 = 128;
+  const RW = ["#f8f2ea", "#e2dad2", "#cdc3c6", "#afa5c0"];
   g.shape(rx0, ry0, rx1, ry1, (x, y) => x >= rx0 && x <= rx1 && y >= ry0 && y <= ry1, (x, y) => {
-    if (y === ry0 + 1 || x === rx0 + 1) return W5[0];
-    if (x === rx1 - 1 || y === ry1 - 1) return W5[3];
-    if (y === ry0 + 2 || x === rx0 + 2 || x === rx1 - 2) return W5[2];
+    // parapet rim
+    if (y <= ry0 + 2 || x <= rx0 + 2) return y === ry0 + 2 && x > rx0 + 2 ? RW[2] : x === rx0 + 2 && y > ry0 + 2 ? RW[2] : W5[0];
+    if (x >= rx1 - 2) return x === rx1 - 2 ? RW[2] : RW[3];
     // bays
-    if ((y - ry0) % 28 === 0) return W5[2];
-    if ((y - ry0) % 28 === 1) return W5[0];
-    return W5[1];
+    const by = (y - ry0) % 28;
+    if (by === 0) return RW[2];
+    if (by === 1) return RW[0];
+    if (by === 2) return RW[2];
+    return by > 25 ? RW[2] : RW[1];
   });
   // buttress ribs down the roof sides
-  for (let y = ry0 + 28; y < ry1 - 4; y += 28) { g.rect(rx0 + 3, y - 1, 6, 3, W5[2]); g.rect(rx1 - 8, y - 1, 6, 3, W5[3]); }
+  for (let y = ry0 + 28; y < ry1 - 4; y += 28) { g.rect(rx0 + 3, y - 1, 6, 3, W5[0]); g.hl(rx0 + 3, rx0 + 8, y + 2, RW[3]); g.rect(rx1 - 8, y - 1, 6, 3, RW[2]); }
+  // balustrade along the front of the roof
+  for (let x = rx0 + 3; x <= rx1 - 3; x++) {
+    g.px(x, ry1 - 12, W5[0]); g.px(x, ry1 - 11, RW[3]);
+    for (let y = ry1 - 10; y <= ry1 - 6; y++) g.px(x, y, (x - rx0) % 3 === 0 ? RW[3] : x % 3 === 1 ? W5[0] : W5[1]);
+    g.px(x, ry1 - 5, RW[2]);
+  }
   // little domes (with soft shadows on the roof)
-  const smallDomes: [number, number][] = [[72, 22], [W - 73, 22], [72, 50], [W - 73, 50], [72, 78], [W - 73, 78], [96, 98], [W - 97, 98]];
+  const smallDomes: [number, number][] = [[72, 22], [W - 73, 22], [72, 50], [W - 73, 50], [72, 78], [W - 73, 78], [100, 92], [W - 101, 92]];
   for (const [dx, dy] of smallDomes) {
-    g.shape(dx - 6, dy, dx + 10, dy + 9, (x, y) => ((x - dx - 2) / 8) ** 2 + ((y - dy - 3) / 5) ** 2 <= 1, () => W5[3], null);
+    g.shape(dx - 6, dy, dx + 10, dy + 9, (x, y) => ((x - dx - 2) / 8) ** 2 + ((y - dy - 3) / 5) ** 2 <= 1, () => RW[3], null);
     sphere(g, dx, dy, 7, 6, W5, dy + 3);
     g.rect(dx - 7, dy + 4, 15, 3, W5[2]); g.frame(dx - 8, dy + 3, 17, 5, OL); g.hl(dx - 7, dx + 7, dy + 4, W5[0]);
     g.px(dx, dy - 7, GOLD[1]); g.px(dx, dy - 8, GOLD[2]);
   }
   // main dome with drum and lantern
   const mdx = Math.round(cx), mdy = 50;
-  g.shape(mdx - 22, mdy - 4, mdx + 34, mdy + 32, (x, y) => ((x - mdx - 6) / 28) ** 2 + ((y - mdy - 12) / 18) ** 2 <= 1, () => W5[3], null);
+  g.shape(mdx - 22, mdy - 4, mdx + 34, mdy + 32, (x, y) => ((x - mdx - 6) / 28) ** 2 + ((y - mdy - 12) / 18) ** 2 <= 1, () => RW[3], null);
   g.rect(mdx - 25, mdy + 2, 51, 14, W5[1]);
   for (let i = -24; i <= 24; i += 6) { g.vl(mdx + i, mdy + 4, mdy + 14, W5[2]); g.rect(mdx + i + 2, mdy + 6, 2, 5, GLASS[0]); }
   g.vl(mdx - 24, mdy + 3, mdy + 14, W5[0]);
@@ -361,8 +370,8 @@ const cathedral: BuildingArt = (b, X, Y, W, H) => {
   };
   g.shape(Math.round(pcx - 54), ptop, Math.round(pcx + 54), pbot, (x, y) => y >= ptop && y <= pbot && Math.abs(x - pcx + 0.5) <= hw(y), (x, y) => {
     const e = hw(y) - Math.abs(x - pcx + 0.5);
-    if (e < 2) return x < pcx ? W5[0] : W5[2];
-    return W5[1];
+    if (e < 2) return x < pcx ? W5[1] : W5[2];
+    return e < 4 && x > pcx ? W5[1] : W5[0];
   });
   // scroll volutes
   for (const s of [-1, 1]) { sphere(g, pcx + s * 22, ptop + 14, 3, 3, W5); }
@@ -522,12 +531,12 @@ const phburgers: BuildingArt = (b, X, Y, W, H) => {
   // rooftop billboard on posts: PH + burger (burger lives exactly in BURGER_SIGN)
   const bs = BURGER_SIGN;
   const bx0 = 56, bx1 = bs.x + bs.w + 4, by0 = 6, by1 = bs.y + bs.h + 3;
-  for (const px of [bx0 + 10, bx1 - 12]) { g.rect(px, by1, 4, 12, WOOD[2]); g.vl(px, by1, by1 + 11, WOOD[1]); g.frame(px - 1, by1, 6, 13, OL); g.hl(px - 2, px + 5, by1 + 13, TERRA[4]); }
+  for (const px of [bx0 + 10, bx1 - 12]) { g.rect(px, by1, 4, 12, WOOD[2]); g.vl(px, by1, by1 + 11, WOOD[1]); g.frame(px - 1, by1, 6, 13, OL); g.hl(px - 2, px + 5, by1 + 13, TERRA[5]); }
   g.rect(bx0, by0, bx1 - bx0 + 1, by1 - by0 + 1, "#6e3e2c");
   g.rect(bx0 + 2, by0 + 2, bx1 - bx0 - 3, by1 - by0 - 3, "#5a3230");
   g.hl(bx0 + 1, bx1 - 1, by0 + 1, WOOD[1]);
   g.frame(bx0, by0, bx1 - bx0 + 1, by1 - by0 + 1, OL);
-  g.hl(bx0 + 1, bx1 - 1, by1 + 1, TERRA[4]);
+  g.hl(bx0 + 1, bx1 - 1, by1 + 1, TERRA[5]);
   // bulbs along the frame
   for (let x = bx0 + 3; x < bx1 - 1; x += 6) { g.px(x, by0 + 1, GOLD[0]); g.px(x, by1 - 1, GOLD[1]); }
   const P = ["####.", "##.##", "##.##", "####.", "##...", "##...", "##..."];
@@ -558,7 +567,7 @@ const phburgers: BuildingArt = (b, X, Y, W, H) => {
 const cobblestone: BuildingArt = (b, X, Y, W, H) => {
   const g = new G(b, X, Y, W, H);
   const cx = doorCx("cobblestone", W / 2);
-  const SAND = ["#f2e2bc", "#e2cc9c", "#c8ae80", "#a08868"];
+  const SAND = ["#e8c890", "#d4ac74", "#b88a5c", "#8e664e"];
   const wallTop = (x: number, y: number, w: number, h: number) => {
     g.rect(x, y, w, h, STONE[0]);
     for (let i = 0; i < w; i += 6) g.vl(x + i, y, y + h - 1, STONE[1]);
@@ -573,14 +582,8 @@ const cobblestone: BuildingArt = (b, X, Y, W, H) => {
   const bwTop = 8, bwBot = 34;
   bricks(g, 10, bwTop, W - 20, bwBot - bwTop, STONE, 10, 5, 3);
   for (let x = 10; x < W - 10; x++) {
-    const notch = hash(x >> 3, 9) < 0.3 ? 3 : 0;
-    for (let y = bwTop - 6; y < bwTop + notch; y++) g.px(x, y, y < bwTop - 1 + notch - 4 ? null : SAND[1]);
-  }
-  for (let x = 10; x < W - 10; x++) {
-    const notch = hash(x >> 3, 9) < 0.3 ? 3 : 0;
-    g.rect(x, bwTop - 5 + notch, 1, 5, STONE[0]);
-    g.px(x, bwTop - 5 + notch, OL);
-    g.px(x, bwTop + notch, STONE[2]);
+    const notch = x > 14 && x < W - 15 && hash(x >> 3, 9) < 0.3 ? 2 : 0;
+    for (let y = 2 + notch; y < bwTop; y++) g.px(x, y, y === 2 + notch ? OL : y === bwTop - 1 ? STONE[2] : (x >> 2) % 3 === 0 ? STONE[1] : STONE[0]);
   }
   g.hl(10, W - 11, bwBot, OL);
   g.rect(10, bwBot + 1, W - 20, 4, SAND[3]); g.rect(10, bwBot + 5, W - 20, 2, SAND[2]);
@@ -672,7 +675,7 @@ const academy: BuildingArt = (b, X, Y, W, H) => {
   g.frame(ccx - 9, 14, 18, 16, OL);
   g.shape(ccx - 4, 17, ccx + 4, 29, (x, y) => Math.abs(x - ccx) <= 4 && y <= 29 && y >= 17 && (y > 21 || (x - ccx) ** 2 + (y - 21) ** 2 <= 17), () => OLD);
   g.shape(ccx - 2, 22, ccx + 2, 27, (x, y) => Math.abs(x - ccx) <= 1 + (y - 22) * 0.3 && y >= 22 && y <= 27, (x) => (x < ccx ? GOLD[0] : GOLD[2]), null);
-  g.shape(ccx - 11, 2, ccx + 11, 14, (x, y) => y <= 14 && Math.abs(x - ccx) <= 11 - (14 - y) * 0.85, (x, y) => (x < ccx - 2 ? SLATE[0] : x < ccx + 4 ? SLATE[1] : SLATE[3]));
+  g.shape(ccx - 11, 2, ccx + 11, 14, (x, y) => y <= 14 && Math.abs(x - ccx) <= 11 - (14 - y) * 0.85, (x) => (x < ccx - 2 ? SLATE[1] : x < ccx + 4 ? SLATE[2] : SLATE[4]));
   g.vl(ccx, 0, 3, OL); g.px(ccx + 1, 0, RED[1]); g.px(ccx + 2, 0, RED[1]); g.px(ccx + 1, 1, RED[2]);
   // corner pennants
   for (const fx of [6, W - 7]) { g.vl(fx, 12, 22, OL); g.rect(fx + 1, 12, 5, 3, RED[1]); g.px(fx + 1, 12, RED[0]); g.px(fx + 6, 13, RED[1]); }
@@ -686,16 +689,17 @@ const academy: BuildingArt = (b, X, Y, W, H) => {
   const gtop = 50, gbot = fy + 8;
   g.shape(ccx - 38, gtop, ccx + 38, gbot, (x, y) => y >= gtop && y <= gbot && Math.abs(x - ccx + 0.5) <= 6 + (y - gtop) * 1.15, (x, y) => {
     const e = 6 + (y - gtop) * 1.15 - Math.abs(x - ccx + 0.5);
-    if (e < 3) return x < ccx ? SLATE[0] : SLATE[3];
+    if (e < 3) return x < ccx ? SLATE[1] : SLATE[4];
     if (y > gbot - 4) return GREY[2];
     return x < ccx ? GREY[0] : GREY[1];
   });
   g.hl(ccx - 37, ccx + 37, gbot - 3, OL);
   // crossed swords emblem in the gable
   const ey = gtop + 16;
-  sphere(g, ccx, ey, 7, 7, [GOLD[0], GOLD[1], GOLD[2], GOLD[3]]);
-  g.line(ccx - 5, ey + 5, ccx + 5, ey - 5, GREY[0]); g.line(ccx + 5, ey + 5, ccx - 5, ey - 5, GREY[0]);
-  g.hl(ccx - 6, ccx - 3, ey + 3, WOOD[3]); g.hl(ccx + 3, ccx + 6, ey + 3, WOOD[3]);
+  sphere(g, ccx, ey, 8, 7, [SLATE[1], SLATE[2], SLATE[3], SLATE[4]]);
+  g.line(ccx - 5, ey + 4, ccx + 5, ey - 5, "#ffffff"); g.line(ccx + 5, ey + 4, ccx - 5, ey - 5, "#ffffff");
+  g.line(ccx - 4, ey + 4, ccx + 5, ey - 4, GREY[2]); g.line(ccx + 4, ey + 4, ccx - 5, ey - 4, GREY[2]);
+  g.hl(ccx - 6, ccx - 3, ey + 2, GOLD[1]); g.hl(ccx + 3, ccx + 6, ey + 2, GOLD[1]);
   // columns
   for (const px of [ccx - 32, ccx + 27]) {
     g.rect(px, fy + 6, 6, H - fy - 11, WHITE[1]); g.vl(px + 1, fy + 6, H - 6, WHITE[0]); g.vl(px + 4, fy + 6, H - 6, WHITE[3]);
@@ -704,7 +708,7 @@ const academy: BuildingArt = (b, X, Y, W, H) => {
     g.rect(px - 1, H - 7, 8, 2, WHITE[2]); g.frame(px - 2, H - 8, 10, 4, OL);
   }
   // tall arched windows
-  for (const wx of [14, 40, W - 54, W - 28]) grilleWindow(g, wx, fy + 14, 12, 22, GREY, false, true);
+  for (const wx of [16, W - 30]) grilleWindow(g, wx, fy + 14, 12, 22, GREY, false, true);
   // banners: crossed swords (left) and a staff (right)
   const banner = (x: number, col: Ramp, kind: "swords" | "staff") => {
     const y0 = fy + 4, y1 = H - 16, w = 14;
@@ -736,10 +740,10 @@ const inn: BuildingArt = (b, X, Y, W, H) => {
   hipRoof(g, 0, 8, W, roofH - 8, SHINGLE, 16, 12, "shingle");
   // dormer
   const dx = 40;
-  g.shape(dx - 14, 18, dx + 14, 44, (x, y) => y >= 18 && y <= 44 && Math.abs(x - dx) <= 4 + (y - 18) * 0.62, (x, y) => (x < dx ? SHINGLE[0] : SHINGLE[2]));
+  g.shape(dx - 14, 18, dx + 14, 44, (x, y) => y >= 18 && y <= 44 && Math.abs(x - dx) <= 4 + (y - 18) * 0.62, (x) => (x < dx ? SHINGLE[1] : SHINGLE[3]));
   g.rect(dx - 9, 30, 19, 14, PLASTER[1]); g.frame(dx - 9, 30, 19, 15, OL); g.hl(dx - 8, dx + 8, 31, PLASTER[3]);
   litWindow(g, dx - 4, 34, 9, 7);
-  g.hl(dx - 10, dx + 10, 45, SHINGLE[4]);
+  g.hl(dx - 10, dx + 10, 45, SHINGLE[5]);
   // chimney with smoke
   const chx = W - 42;
   g.rect(chx, 10, 14, 24, "#c46a4e");
@@ -748,7 +752,7 @@ const inn: BuildingArt = (b, X, Y, W, H) => {
   g.vl(chx + 1, 10, 33, "#e08a68"); g.rect(chx + 11, 10, 2, 24, "#8a3e40");
   g.frame(chx, 10, 14, 24, OL);
   g.rect(chx - 2, 8, 18, 4, GREY[1]); g.frame(chx - 2, 8, 18, 4, OL); g.hl(chx - 1, chx + 14, 9, GREY[0]);
-  g.hl(chx + 1, chx + 12, 34, SHINGLE[4]);
+  g.hl(chx + 1, chx + 12, 34, SHINGLE[5]);
   sphere(g, chx + 3, 4, 4, 3, ["#ffffff", "#ece6ee", "#c8c0d8", "#a89ec0"], Infinity, "#a89ec0");
   sphere(g, chx - 5, 2, 3, 2, ["#ffffff", "#ece6ee", "#c8c0d8", "#a89ec0"], Infinity, "#a89ec0");
   // facade: plaster with timber framing
@@ -758,16 +762,16 @@ const inn: BuildingArt = (b, X, Y, W, H) => {
   const beam = (x0: number, y0: number, x1: number, y1: number) => g.line(x0, y0, x1, y1, WOOD[2]);
   g.rect(3, fy + 3, W - 6, 3, WOOD[1]); g.hl(3, W - 4, fy + 3, WOOD[0]); g.hl(3, W - 4, fy + 5, WOOD[3]);
   g.rect(3, fy + 30, W - 6, 3, WOOD[1]); g.hl(3, W - 4, fy + 30, WOOD[0]); g.hl(3, W - 4, fy + 32, WOOD[3]);
-  const posts = [3, 44, Math.round(cx) - 20, Math.round(cx) + 17, W - 47, W - 6];
+  const posts = [3, 44, Math.round(cx) - 18, Math.round(cx) + 15, W - 47, W - 6];
   for (const p of posts) { g.rect(p, fy + 3, 3, H - fy - 9, WOOD[1]); g.vl(p, fy + 3, H - 7, WOOD[0]); g.vl(p + 2, fy + 3, H - 7, WOOD[3]); }
   // X braces in the lower panels near the corners
   for (const [a, c] of [[6, 43], [W - 44, W - 7]]) { beam(a, fy + 34, c, H - 8); beam(a, H - 8, c, fy + 34); beam(a + 1, fy + 34, c + 1, H - 8); beam(a + 1, H - 8, c + 1, fy + 34); }
   // windows
   for (const wx of [14, W - 34]) { litWindow(g, wx, fy + 11, 14, 12); flowerBox(g, wx - 2, fy + 24, 18); }
-  for (const wx of [56, W - 78]) { litWindow(g, wx, fy + 38, 12, 11); flowerBox(g, wx - 2, fy + 50, 16); }
+  for (const wx of [56]) { litWindow(g, wx, fy + 38, 12, 11); flowerBox(g, wx - 2, fy + 50, 16); }
   litWindow(g, Math.round(cx) - 6, fy + 11, 12, 10);
   // hanging sign with a heart
-  const sx = Math.round(cx) + 22;
+  const sx = Math.round(cx) + 18;
   g.hl(sx, sx + 10, fy + 36, OL); g.vl(sx, fy + 34, fy + 37, OL);
   g.rect(sx + 2, fy + 39, 10, 8, WOOD[0]); g.frame(sx + 2, fy + 39, 10, 8, OL); g.vl(sx + 4, fy + 37, fy + 38, OL); g.vl(sx + 9, fy + 37, fy + 38, OL);
   const hx = sx + 5, hy = fy + 41;
@@ -802,10 +806,16 @@ const potPlant = (g: G, x: number, y: number) => {
   sphere(g, x + 2, y - 3, 3, 3, GREEN);
 };
 const bougainvillea = (g: G, x: number, y: number, w: number) => {
-  for (let i = 0; i < w; i++) {
-    const d = Math.round(2 + 3 * Math.sin(i * 0.7) + (i % 3));
-    for (let j = 0; j < d; j++) g.px(x + i, y + j, j === d - 1 ? PINK[3] : (i + j) % 3 === 0 ? FLOWERS[0] : (i + j) % 3 === 1 ? PINK[1] : GREEN[2]);
-  }
+  // one draped cluster: union of blobs, dithered blossom colours, darker underside
+  const blobs: [number, number, number][] = [];
+  for (let i = 0; i < w; i += 4) blobs.push([x + i + 2, y + 1 + Math.round(2 * Math.sin(i * 0.9)) + (i > w - 8 ? 3 : 0), 3 + (i % 8 === 4 ? 1 : 0)]);
+  const inside = (px: number, py: number) => blobs.some(([bx, by, r]) => (px - bx) ** 2 + (py - by) ** 2 <= r * r + 1);
+  g.shape(x - 2, y - 4, x + w + 3, y + 12, inside, (px, py) => {
+    const below = !inside(px, py + 2);
+    const v = hash(px, py);
+    if (below) return v < 0.5 ? "#c84a88" : GREEN[2];
+    return v < 0.45 ? "#f06aa0" : v < 0.65 ? "#ffc0d8" : v < 0.85 ? "#e0508e" : GREEN[1];
+  }, "#6a2a50");
 };
 
 const houseA = house({

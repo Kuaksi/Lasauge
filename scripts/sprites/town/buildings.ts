@@ -2,6 +2,7 @@
 import type { PixBuf } from "../../../src/lib/sprites/pixbuf";
 import { BUILDING_BY_ID, TILE, type BuildingId } from "../../../src/lib/town/layout";
 import { BUILDINGS_A } from "./buildings-a";
+import { BUILDINGS_B } from "./buildings-b";
 
 export type BuildingArt = (b: PixBuf, x: number, y: number, w: number, h: number) => void;
 
@@ -29,4 +30,5 @@ export const BUILDING_ART: Record<BuildingId, BuildingArt> = {
   houseC: flat("houseC", "#f0d878", "#b04a3a"),
   houseD: flat("houseD", "#c8a8e8", "#b04a3a"),
   ...BUILDINGS_A,
+  ...BUILDINGS_B,
 };
