@@ -47,7 +47,7 @@ const COSMETIC_GIFTS: { key: string; names: string[]; set: string; ids?: string[
     set: "The Big Black Eggplant",
     ids: ["big-eggplant"],
     subject: "🍆 Special delivery (handle with care)",
-    body: "Nerrry,\n\nThe crew had this one made just for you: THE BIG BLACK EGGPLANT. Huge, shiny, one of a kind.\n\nWear it as pants from the ✨ Cosmetics tab in your Bag (it doesn't change your stats, only your reputation). Everyone in town will see it.\n\n— Lasauge",
+    body: "Nerrry,\n\nThe crew had this one made just for you: NERRRY'S THIRD LEG. A big black eggplant. Huge, shiny, one of a kind. We all know what it means.\n\nWear it as pants from the ✨ Cosmetics tab in your Bag (it doesn't change your stats, only your reputation). Everyone in town will see it.\n\n— Lasauge",
   },
   {
     key: "gift-kuaksi-angel-wings",
@@ -265,7 +265,14 @@ async function cosmeticGifts() {
   }
 }
 
+/** Cosmetics renamed after they were handed out: bring the copies already in bags up to date. */
+async function renameCosmetics() {
+  const r = await db.item.updateMany({ where: { tier: "lasauge", baseType: "big-eggplant", NOT: { name: "Nerrry's Third Leg" } }, data: { name: "Nerrry's Third Leg" } });
+  if (r.count) console.log(`renamed ${r.count} eggplant(s)`);
+}
+
 main()
+  .then(renameCosmetics)
   .then(makeovers)
   .then(cosmeticGifts)
   .then(vehicleGifts)

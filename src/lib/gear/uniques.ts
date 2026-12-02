@@ -165,7 +165,7 @@ for (const u of GIFT_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
 /** One-off cosmetics made for a single hero (mail-only, never in the set choice). */
 export const PERSONAL_COSMETICS: UniqueDef[] = [
-  { id: "big-eggplant", name: "The Big Black Eggplant", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Nerrry. It's exactly what it looks like: a vegetable. 🍆", look: "a giant shiny black eggplant costume worn around the legs" },
+  { id: "big-eggplant", name: "Nerrry's Third Leg", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Nerrry. Size matters, and Nerrry never had to worry. 🍆", look: "a giant shiny black eggplant costume worn around the legs" },
   { id: "angel-wings", name: "Angel Wings", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Kuaksi, the Creator. Heaven sent.", look: "big white feathered angel wings" },
 ];
 for (const u of PERSONAL_COSMETICS) LASAUGE_BY_ID[u.id] = u;
