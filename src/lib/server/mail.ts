@@ -8,19 +8,23 @@ import { HttpError } from "./api";
 import { db } from "./db";
 import { createDrop } from "./drops";
 import { itemView } from "./run";
+import { VEHICLES, isVehicle } from "@/lib/town/vehicles";
 
 /** What a letter can hold: one item, or a set of cosmetics (created in the bag when claimed). */
 export type ItemAttachment =
   | { kind: "item"; tier: Tier; slot?: Slot; uniqueId?: string }
   | { kind: "cosmetics"; ids: string[]; set?: string }
   /** pick ONE of these gift sets */
-  | { kind: "choice"; sets: string[] };
+  | { kind: "choice"; sets: string[] }
+  /** a town vehicle */
+  | { kind: "vehicle"; id: string };
 
 const isAttachment = (a: unknown): a is ItemAttachment => {
   if (!a || typeof a !== "object") return false;
   const x = a as ItemAttachment;
   if (x.kind === "item") return TIERS.includes(x.tier);
   if (x.kind === "choice") return Array.isArray(x.sets) && x.sets.length > 0;
+  if (x.kind === "vehicle") return isVehicle(x.id);
   return x.kind === "cosmetics" && Array.isArray(x.ids) && x.ids.every((id) => !!LASAUGE_BY_ID[id]);
 };
 
@@ -34,10 +38,12 @@ export async function inbox(character: Character) {
   const rows = await db.mail.findMany({ where: { characterId: character.id }, orderBy: { createdAt: "desc" }, take: 50 });
   return rows.map((m) => {
     const a = isAttachment(m.attachment) ? m.attachment : null;
-    let attachment: { tier: Tier; name: string; slot: string | null; count: number; choices?: { set: string; pieces: { id: string; name: string; slot: string }[] }[]; chosen?: string | null } | null = null;
+    let attachment: { tier: Tier; name: string; slot: string | null; count: number; choices?: { set: string; pieces: { id: string; name: string; slot: string }[] }[]; chosen?: string | null; vehicle?: string } | null = null;
     if (a?.kind === "item") {
       const u = a.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
       attachment = { tier: a.tier, name: u?.name ?? `${a.tier} item`, slot: u?.slot ?? a.slot ?? null, count: 1 };
+    } else if (a?.kind === "vehicle") {
+      attachment = { tier: "lasauge", name: VEHICLES[a.id].name, slot: null, count: 1, vehicle: a.id };
     } else if (a?.kind === "choice") {
       const choices = a.sets.map((set) => ({ set, pieces: GIFT_COSMETICS.filter((g) => g.set === set).map((g) => ({ id: g.id, name: g.name, slot: g.slot })) }));
       attachment = { tier: "lasauge", name: `Choose 1 of ${a.sets.length} cosmetic sets`, slot: null, count: a.sets.length, choices, chosen: m.chosen ?? null };
@@ -64,6 +70,11 @@ export async function claimMail(character: Character, id: string, choice?: strin
     if (!won.count) throw new HttpError(409, "Already claimed.");
     const c = await tx.character.findUniqueOrThrow({ where: { id: character.id } });
     const cls = fromDbClass(c.class);
+    if (m.attachment.kind === "vehicle") {
+      const v = m.attachment.id;
+      if (!c.vehicles.includes(v)) await tx.character.update({ where: { id: c.id }, data: { vehicles: { push: v }, riding: c.riding ?? v } });
+      return { items: [] as ReturnType<typeof itemView>[], vehicle: { id: v, name: VEHICLES[v].name } };
+    }
     const a = m.attachment.kind === "choice" ? { kind: "cosmetics" as const, set: choice!, ids: GIFT_COSMETICS.filter((g) => g.set === choice).map((g) => g.id) } : m.attachment;
     if (m.attachment.kind === "choice") await tx.mail.update({ where: { id: m.id }, data: { chosen: choice } });
     if (a.kind === "cosmetics") {

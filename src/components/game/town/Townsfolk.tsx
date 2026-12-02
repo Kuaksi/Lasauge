@@ -37,7 +37,7 @@ interface Walker { pos: Pt; pet: Pt; path: Pt[] | null; waitUntil: number }
 type View = { look: "front" | "back" | "side"; facing: "left" | "right"; moving: boolean };
 
 /** The leaderboard's top 10 stroll around town. Tap one to see who it is. */
-export function Townsfolk({ S }: { S: number }) {
+export function Townsfolk({ S, hide }: { S: number; hide?: Set<string> }) {
   const [folk, setFolk] = useState<Folk[]>([]);
   const [views, setViews] = useState<Record<string, View>>({});
   const [picked, setPicked] = useState<string | null>(null);
@@ -142,7 +142,7 @@ export function Townsfolk({ S }: { S: number }) {
   const sel = folk.find((f) => f.id === picked) ?? null;
   return (
     <>
-      {folk.map((f) => {
+      {folk.filter((f) => !hide?.has(f.id)).map((f) => {
         const v = views[f.id] ?? { look: "front", facing: "right", moving: false };
         return (
           <div key={f.id}>
@@ -179,15 +179,16 @@ export function Townsfolk({ S }: { S: number }) {
   );
 }
 
-function FolkCard({ f, onClose }: { f: Folk; onClose: () => void }) {
+export function FolkCard({ f, onClose }: { f: Pick<Folk, "name" | "title" | "level" | "cls"> & { rank?: number; live?: boolean; riding?: string | null }; onClose: () => void }) {
   return (
     <div data-no-walk className="pop-in fixed inset-x-3 top-28 z-[1200] mx-auto max-w-[340px] rounded-[10px] border-4 border-[#1d2224] bg-[#2a2f31] p-3 text-white shadow-[0_5px_0_#1d2224]" onPointerDown={(e) => e.stopPropagation()}>
       <div className="flex items-start gap-2">
-        <span className="text-[28px] leading-none">{MEDAL[f.rank - 1] ?? "🏅"}</span>
+        <span className="text-[28px] leading-none">{f.rank ? (MEDAL[f.rank - 1] ?? "🏅") : f.riding ? "🛺" : "🧭"}</span>
         <div className="min-w-0 flex-1">
           <p className="truncate font-pixel text-[17px] text-gold-300">{f.name}</p>
           {f.title && <p className="truncate font-pixel text-[12px] text-[#b9e6ff]">“{f.title}”</p>}
-          <p className="text-[13px] text-[#c9c3b6]">#{f.rank} on the all-time board · Lv {f.level} <span className="capitalize">{f.cls}</span></p>
+          <p className="text-[13px] text-[#c9c3b6]">{f.rank ? `#${f.rank} on the all-time board · ` : ""}Lv {f.level} <span className="capitalize">{f.cls}</span></p>
+          {f.live && <p className="text-[12px] text-[#9fe0a0]">● In town right now{f.riding ? " · cruising in their Caponera" : ""}</p>}
         </div>
         <button type="button" aria-label="Close" onClick={onClose} className="flex h-7 w-7 items-center justify-center rounded bg-black/30">✕</button>
       </div>

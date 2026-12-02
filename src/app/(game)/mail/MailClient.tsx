@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useGame } from "@/components/game/GameContext";
 import { ItemCard } from "@/components/game/ItemCard";
@@ -14,6 +15,7 @@ interface Letter {
     tier: Tier; name: string; slot: string | null; count: number;
     choices?: { set: string; pieces: { id: string; name: string; slot: string }[] }[];
     chosen?: string | null;
+    vehicle?: string;
   } | null;
 }
 
@@ -75,6 +77,7 @@ export function MailClient() {
   const [mail, setMail] = useState<Letter[] | null>(null);
   const [open, setOpen] = useState<string | null>(null);
   const [claimed, setClaimed] = useState<Record<string, ItemView[]>>({});
+  const [rides, setRides] = useState<Record<string, string>>({});
   const [err, setErr] = useState<string | null>(null);
 
   useEffect(() => {
@@ -98,10 +101,11 @@ export function MailClient() {
   async function claim(l: Letter, set?: string) {
     setErr(null);
     const r = await fetch(`/api/mail/${l.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim", set }) });
-    const d = (await r.json().catch(() => ({}))) as { items?: ItemView[]; error?: string };
+    const d = (await r.json().catch(() => ({}))) as { items?: ItemView[]; vehicle?: { id: string; name: string }; error?: string };
     if (!r.ok || !d.items) return setErr(d.error ?? "Could not claim.");
     play("levelUp");
     setClaimed((c) => ({ ...c, [l.id]: d.items! }));
+    if (d.vehicle) setRides((v) => ({ ...v, [l.id]: d.vehicle!.name }));
     setMail((m) => m?.map((x) => (x.id === l.id ? { ...x, claimed: true, attachment: x.attachment && { ...x.attachment, chosen: set ?? null } } : x)) ?? m);
     void refresh();
   }
@@ -129,7 +133,15 @@ export function MailClient() {
                 <div className="mt-3 space-y-3 border-t-2 border-[#1d2224]/40 pt-3">
                   <p className="whitespace-pre-line text-[15px] leading-snug text-[#f4ecd8]">{l.body}</p>
                   {l.attachment && (
-                    claimed[l.id] ? (
+                    rides[l.id] ? (
+                      <div className="pop-in space-y-2 rounded border-2 border-[#1d2224] bg-black/20 p-3 text-center">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src="/sprites/icons/caponera.png" alt="" className="pixelated mx-auto h-24 w-24" />
+                        <p className="font-pixel text-[15px] text-gold-300">{rides[l.id]} is yours!</p>
+                        <p className="text-[13px]">It&apos;s parked in town. Hop in with the 🛺 button on the town map — everyone in town will see you ride.</p>
+                        <Link href="/hub" className="btn-pixel inline-block bg-k-yellow px-4 py-2 font-pixel text-[14px] text-ink">Go to town</Link>
+                      </div>
+                    ) : claimed[l.id] ? (
                       <div className="space-y-2">
                         {claimed[l.id].map((it) => <ItemCard key={it.id} item={it} cls={hero.cls} className="pop-in" />)}
                         {claimed[l.id].some((it) => it.tier === "lasauge") && <p className="font-pixel text-[12px] text-[#9fe0a0]">Wear them from the ✨ Cosmetics tab in your Bag — they don&apos;t change your stats.</p>}
@@ -140,7 +152,7 @@ export function MailClient() {
                       <SetChooser letter={l} onClaim={(set) => claim(l, set)} />
                     ) : (
                       <div className="flex items-center gap-3 rounded border-2 border-[#1d2224] bg-black/20 p-2">
-                        <span aria-hidden className="text-[28px]">🎁</span>
+                        <span aria-hidden className="text-[28px]">{l.attachment.vehicle ? "🛺" : "🎁"}</span>
                         <span className="flex-1">
                           <span className="block font-pixel text-[14px]">{l.attachment.name}</span>
                           <TierBadge tier={l.attachment.tier} size="sm" />

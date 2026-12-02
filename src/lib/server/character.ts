@@ -1,3 +1,4 @@
+import { isVehicle } from "@/lib/town/vehicles";
 import "server-only";
 import type { Appearance } from "@/lib/character/appearance";
 import { parseAppearance } from "@/lib/character/appearance";
@@ -94,6 +95,8 @@ export async function heroSummary(character: Character) {
     highestStage: character.highestStage,
     gear: equippedTiers(items),
     activeTitle: character.activeTitle,
+    vehicles: character.vehicles.filter(isVehicle),
+    riding: character.riding && character.vehicles.includes(character.riding) && isVehicle(character.riding) ? character.riding : null,
     titles: character.titles,
     pet: (() => {
       const first = partyPets(fromDbClass(character.class), character.party)[0];

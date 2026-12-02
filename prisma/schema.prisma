@@ -130,6 +130,9 @@ model Character {
   raidCelebrated   String?
   /// presence heartbeat (online = seen in the last 2 minutes)
   lastSeenAt       DateTime?
+  /// vehicles this hero owns (ids from lib/town/vehicles) and the one being ridden in town
+  vehicles         String[]  @default([])
+  riding           String?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
   runs             Run[]
@@ -138,6 +141,8 @@ model Character {
   battleAttempts   BattleAttempt[]
   pets             CharacterPet[]
   mail             Mail[]
+  townPresence     TownPresence?
+  townChat         TownChat[]
   raidContributions RaidContribution[]
 
   @@index([class])
@@ -535,4 +540,31 @@ model Mail {
 
   @@unique([characterId, key])
   @@index([characterId, createdAt])
+}
+
+// ───────────────────────────────── Town (live) ─────────────────────────────────
+
+/** Where a hero is standing in town right now (refreshed every couple of seconds while the town is open). */
+model TownPresence {
+  characterId String    @id
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  x           Float
+  y           Float
+  /// "front" | "back" | "side-left" | "side-right"
+  look        String    @default("front")
+  moving      Boolean   @default(false)
+  at          DateTime  @default(now())
+
+  @@index([at])
+}
+
+/** The town chat box. */
+model TownChat {
+  id          String    @id @default(cuid())
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  text        String
+  createdAt   DateTime  @default(now())
+
+  @@index([createdAt])
 }

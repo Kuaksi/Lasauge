@@ -24,6 +24,12 @@ const MYTHIC_GIFTS: { key: string; names: string[]; subject: string; body: strin
     subject: "A special delivery for you!",
     body: "Tolmen,\n\nThe Lasauge crew sends you a one-of-a-kind MYTHIC item. Nobody else in the game can own this one.\n\nWear it with pride (and don't let it go to your head).\n\n— Lasauge",
   },
+  {
+    key: "gift-bryan-mythic",
+    names: ["Bryan"],
+    subject: "A special delivery for you!",
+    body: "Bryan,\n\nThe Lasauge crew sends you a one-of-a-kind MYTHIC item. Nobody else in the game can own this one.\n\nWear it well — and keep those feet out of the pictures. 🦶\n\n— Lasauge",
+  },
 ];
 
 /** Whole cosmetic sets, by letter. */
@@ -44,6 +50,33 @@ const COSMETIC_GIFTS: { key: string; names: string[]; set: string; ids?: string[
     body: "Kuaksi,\n\nEvery creator deserves wings. These Angel Wings were made just for you: nobody else has them.\n\nWear them from the ✨ Cosmetics tab in your Bag (they go in the cape slot and don't change your stats).\n\n— Lasauge",
   },
 ];
+
+/** Town vehicles, by letter. */
+const VEHICLE_GIFTS: { key: string; names: string[]; vehicle: string; subject: string; body: string }[] = [
+  {
+    key: "gift-aerd-caponera",
+    names: ["Aerd"],
+    vehicle: "caponera",
+    subject: "🛺 Your Caponera Nicaragüense",
+    body: "Aerd,\n\nA genuine Caponera Nicaragüense, red as a Toña label, with flecos on the roof and AERD on the plate. Nobody else has one.\n\nClaim it, then tap 🛺 Ride on the town map to cruise around. It's faster than walking, and everyone in town will see you drive by.\n\n— Lasauge",
+  },
+];
+
+async function vehicleGifts() {
+  for (const gift of VEHICLE_GIFTS) {
+    const hero = await findHero(gift.names);
+    if (!hero) {
+      console.log(`gift ${gift.key}: no hero named ${gift.names.join(" / ")} yet`);
+      continue;
+    }
+    if (await db.mail.findUnique({ where: { characterId_key: { characterId: hero.id, key: gift.key } } })) {
+      console.log(`gift ${gift.key}: letter already sent`);
+      continue;
+    }
+    await db.mail.create({ data: { characterId: hero.id, key: gift.key, from: "The Lasauge crew", subject: gift.subject, body: gift.body, attachment: { kind: "vehicle", id: gift.vehicle } } });
+    console.log(`gift ${gift.key}: letter sent to ${hero.name}`);
+  }
+}
 
 /** Special titles, by letter; the title becomes the one shown next to the hero's name. */
 const TITLE_GIFTS: { key: string; names: string[]; title: string; subject: string; body: string }[] = [
@@ -227,6 +260,7 @@ async function cosmeticGifts() {
 main()
   .then(makeovers)
   .then(cosmeticGifts)
+  .then(vehicleGifts)
   .then(titleGifts)
   .then(raiderTitles)
   .then(setChoiceForEveryone)

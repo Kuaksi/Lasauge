@@ -2,7 +2,6 @@
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
-import { PaperDoll } from "@/components/game/PaperDoll";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
 import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
@@ -12,7 +11,11 @@ import { play, playClip } from "@/lib/client/sfx";
 import { TITLE_SECRETS } from "@/lib/game/secrets";
 import { BUILDINGS, BUILDING_BY_ID, BURGER_SIGN, CAT_PATH, MAP_H, MAP_W, SPAWN, TILE, doorAt, type Building } from "@/lib/town/layout";
 import { canStand, findPath, moveWithCollision, nearestWalkable, type Pt } from "@/lib/town/walk";
+import { TOWN_CHAT, TOWN_LIVE, VEHICLES } from "@/lib/town/vehicles";
 import { Joystick } from "./Joystick";
+import { Rider } from "./Rider";
+import { TownChat, type ChatMessage } from "./TownChat";
+import { Bubble, TownPlayers, type TownLook, type TownPlayer } from "./TownPlayers";
 import { Townsfolk } from "./Townsfolk";
 
 /** walking speed, tiles per second */
@@ -88,6 +91,16 @@ export function TownMap() {
   const [moving, setMoving] = useState(false);
   const [near, setNear] = useState<Building | null>(null);
   const leaving = useRef(false);
+  // what the town tells the server about me (read by the pulse loop)
+  const live = useRef({ look: "front" as "front" | "back" | "side", facing: "right" as "left" | "right", moving: false });
+  useEffect(() => {
+    live.current = { look, facing, moving };
+  }, [look, facing, moving]);
+  const riding = hero.riding ?? null;
+  const ridingRef = useRef(riding);
+  useEffect(() => {
+    ridingRef.current = riding;
+  }, [riding]);
   const scale = useRef({ S, w: size.w, h: size.h });
   useEffect(() => {
     scale.current = { S, w: size.w, h: size.h };
@@ -240,7 +253,8 @@ export function TownMap() {
       }
       if (isMoving) {
         const before = pos.current;
-        pos.current = moveWithCollision(before, vx * SPEED * dt, vy * SPEED * dt);
+        const sp = SPEED * (ridingRef.current ? (VEHICLES[ridingRef.current]?.speed ?? 1) : 1);
+        pos.current = moveWithCollision(before, vx * sp * dt, vy * sp * dt);
         // stuck on a path step (blocked)? drop the path
         if (path.current && pos.current.x === before.x && pos.current.y === before.y) {
           path.current = null;
@@ -339,6 +353,74 @@ export function TownMap() {
     if (data.isNew) void refresh();
   }
 
+  // ── live town: who else is here, and the chat ─────────────────────────────
+  const [players, setPlayers] = useState<TownPlayer[]>([]);
+  const [chat, setChat] = useState<ChatMessage[]>([]);
+  const [skew, setSkew] = useState(0);
+  const [clock, setClock] = useState(0);
+  const lastAt = useRef<string | null>(null);
+  const addChat = useCallback((msgs: ChatMessage[]) => {
+    if (!msgs.length) return;
+    lastAt.current = msgs.reduce((a, m) => (!a || m.at > a ? m.at : a), lastAt.current);
+    setChat((c) => {
+      const ids = new Set(c.map((m) => m.id));
+      return [...c, ...msgs.filter((m) => !ids.has(m.id))].sort((a, b) => a.at.localeCompare(b.at)).slice(-50);
+    });
+  }, []);
+  useEffect(() => {
+    let alive = true;
+    let busy = false;
+    const pulse = async () => {
+      if (busy || leaving.current || document.visibilityState !== "visible") return;
+      busy = true;
+      try {
+        const l = live.current;
+        const tlook: TownLook = l.look === "side" ? (l.facing === "left" ? "side-left" : "side-right") : l.look;
+        const r = await fetch("/api/town/pulse", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ x: pos.current.x, y: pos.current.y, look: tlook, moving: l.moving, since: lastAt.current }),
+        });
+        if (!r.ok || !alive) return;
+        const d = (await r.json()) as { players: TownPlayer[]; chat: ChatMessage[]; now: string };
+        setPlayers(d.players);
+        setSkew(Date.parse(d.now) - Date.now());
+        addChat(d.chat);
+      } catch {
+      } finally {
+        busy = false;
+      }
+    };
+    void pulse();
+    const iv = setInterval(() => void pulse(), TOWN_LIVE.pulseMs);
+    const tick = setInterval(() => setClock(Date.now()), 1000);
+    const bye = () => navigator.sendBeacon?.("/api/town/leave");
+    window.addEventListener("pagehide", bye);
+    return () => {
+      alive = false;
+      clearInterval(iv);
+      clearInterval(tick);
+      window.removeEventListener("pagehide", bye);
+      bye();
+    };
+  }, [addChat]);
+  /** recent lines float over the speaker's head */
+  const bubbles: Record<string, string> = {};
+  for (const m of chat) if (clock && clock + skew - Date.parse(m.at) < TOWN_CHAT.bubbleMs) bubbles[m.fromId] = m.text;
+  const liveIds = new Set(players.map((p) => p.id));
+
+  // ── ride ──────────────────────────────────────────────────────────────────
+  const [rideBusy, setRideBusy] = useState(false);
+  async function toggleRide() {
+    const v = hero.vehicles?.[0];
+    if (!v || rideBusy) return;
+    setRideBusy(true);
+    play(riding ? "click" : "upgrade");
+    await fetch("/api/town/ride", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ vehicle: riding ? null : v }) }).catch(() => null);
+    await refresh();
+    setRideBusy(false);
+  }
+
   // ── welcome banner ────────────────────────────────────────────────────────
   const [dismissed, setDismissed] = useState(false);
   const banner = dismissed ? null : params.get("welcome") ? `Welcome to town, ${hero.name}! Run around and explore.` : null;
@@ -398,17 +480,20 @@ export function TownMap() {
           style={{ top: CAT_PATH.y * T - 40 * (S / 2), ["--cat-from" as string]: `${CAT_PATH.x0 * T}px`, ["--cat-to" as string]: `${CAT_PATH.x1 * T}px`, ["--cat-s" as string]: S / 2, zIndex: Math.round(CAT_PATH.y * 10) }}
         />
         {/* the leaderboard's top 10 strolling around */}
-        <Townsfolk S={S} />
+        <Townsfolk S={S} hide={liveIds} />
+        {/* real players who are in town right now */}
+        <TownPlayers S={S} players={players} bubbles={bubbles} />
         {/* pet + hero */}
-        {hero.pet && (
+        {hero.pet && !riding && (
           <div ref={petEl} className="pointer-events-none absolute left-0 top-0">
             <span className={cn("bob inline-block", facing === "right" && "-scale-x-100")}>
               <PetSprite sprite={hero.pet.sprite} size={16 * S} grade={hero.pet.grade} label={`Your pet ${hero.pet.name}`} />
             </span>
           </div>
         )}
-        <div ref={heroEl} className={cn("pointer-events-none absolute left-0 top-0", moving && "walk-bob")}>
-          <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={look} facing={look === "side" ? facing : "right"} label={`${hero.name} in town`} />
+        <div ref={heroEl} className={cn("pointer-events-none absolute left-0 top-0", moving && (riding ? "ride-rumble" : "walk-bob"))}>
+          {bubbles[hero.id] && <Bubble text={bubbles[hero.id]} S={S} high={!!riding} />}
+          <Rider appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={HS} view={look} facing={facing} riding={riding} label={`${hero.name} in town`} />
         </div>
       </div>
 
@@ -422,6 +507,18 @@ export function TownMap() {
       {!banner && !hero.quest.finished && (
         <button type="button" onClick={() => router.push("/quest")} className="btn-pixel absolute left-2 top-2 z-[1000] flex items-center gap-1.5 bg-k-yellow px-3 py-1.5 font-pixel text-[13px] text-ink">
           📜 {hero.quest.started ? "Continue Daily Quest" : "Start Daily Quest"}
+        </button>
+      )}
+      <TownChat messages={chat} meId={hero.id} onSent={(m) => { addChat([m]); setClock(Date.now()); }} />
+      {hero.vehicles && hero.vehicles.length > 0 && (
+        <button
+          type="button"
+          onClick={() => void toggleRide()}
+          disabled={rideBusy}
+          aria-pressed={!!riding}
+          className={cn("btn-pixel absolute right-2 top-14 z-[1000] flex items-center gap-1.5 px-3 py-1.5 font-pixel text-[13px]", riding ? "bg-[#d6453c] text-white" : "bg-k-yellow text-ink")}
+        >
+          🛺 {riding ? "Get off" : `Ride ${VEHICLES[hero.vehicles[0]]?.name.split(" ")[0] ?? ""}`}
         </button>
       )}
       {near && (
@@ -457,6 +554,8 @@ export function TownMap() {
         .town-cat { width: 48px; height: 48px; background: url(/sprites/scenes/cat.png) 0 0 / 288px 48px; image-rendering: pixelated; transform-origin: 0 0;
           animation: cat-frames 0.5s steps(4) infinite, town-cat-path 24s linear infinite; }
         .walk-bob > * { animation: walk-bob 0.32s steps(2) infinite; }
+        .ride-rumble > * { animation: ride-rumble 0.18s steps(2) infinite; }
+        @keyframes ride-rumble { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1px); } }
         @keyframes walk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
         @keyframes cat-frames { from { background-position-x: 0; } to { background-position-x: -192px; } }
         @keyframes town-cat-path {
