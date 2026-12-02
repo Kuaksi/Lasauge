@@ -42,6 +42,14 @@ const COSMETIC_GIFTS: { key: string; names: string[]; set: string; ids?: string[
     body: "Kuaksi,\n\nA full Assassin's Creed set: hood, robes, trousers, hidden blade bracers, boots, sash and half-cape.\n\nWear it from the ✨ Cosmetics tab in your Bag — it's worn over your gear, so your stats stay the same.\n\nNothing is true; everything is permitted.\n\n— Lasauge",
   },
   {
+    key: "gift-nerrry-eggplant",
+    names: ["Nerrry"],
+    set: "The Big Black Eggplant",
+    ids: ["big-eggplant"],
+    subject: "🍆 Special delivery (handle with care)",
+    body: "Nerrry,\n\nThe crew had this one made just for you: THE BIG BLACK EGGPLANT. Huge, shiny, one of a kind.\n\nWear it as pants from the ✨ Cosmetics tab in your Bag (it doesn't change your stats, only your reputation). Everyone in town will see it.\n\n— Lasauge",
+  },
+  {
     key: "gift-kuaksi-angel-wings",
     names: ["Kuaksi"],
     set: "Angel Wings",

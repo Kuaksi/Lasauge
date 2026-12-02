@@ -55,8 +55,12 @@ export function heroLookKey(look: HeroLook): string {
  *  headToHair: back view — the head's skin becomes hair (the back of the head). */
 export type Layer = { url: string; row: number | "blink"; headToHair?: boolean };
 
+/** Costume "pants" that are worn over the boots and shirt instead of under them. */
+const PANTS_ON_TOP = new Set(["lasauge@big-eggplant"]);
+
 export function heroLayerUrls(look: HeroLook): Layer[] {
   const { appearance: a, cls, gear } = look;
+  const pantsOnTop = !!gear.pants && PANTS_ON_TOP.has(gear.pants);
   const view = look.view ?? "side";
   const fam = ARMOR_FAMILY_BY_CLASS[cls];
   /** A Mythic unique has its own art; everything else is drawn per tier. */
@@ -74,10 +78,11 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
       // race features under the body: elf ears still stick out, faces (tusks…) are hidden behind the head
       a.race && a.race !== "human" && a.race !== "creator" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
       { url: heroSheet.body(a.bodyType, view), row: 0, headToHair: true },
-      armor("pants"),
+      pantsOnTop ? null : armor("pants"),
       armor("boots"),
       armor("chest"),
       armor("belt"),
+      pantsOnTop ? armor("pants") : null,
       armor("gloves"),
       armor("cape"),
       gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 0 },
@@ -94,10 +99,11 @@ export function heroLayerUrls(look: HeroLook): Layer[] {
     { url: heroSheet.face(a.face, view), row: "blink" },
     // Front hair (the skull cap / bangs) is hidden under a helmet so it never pokes through.
     gear.helmet ? null : { url: heroSheet.hair(a.hairStyle, view), row: 1 },
-    armor("pants"),
+    pantsOnTop ? null : armor("pants"),
     armor("boots"),
     armor("chest"),
     armor("belt"),
+    pantsOnTop ? armor("pants") : null,
     armor("gloves"),
     // race features (ears, tusks, beard…) sit over body armor but under the helmet — humans have none
     a.race && a.race !== "human" && a.race !== "creator" ? { url: heroSheet.race(a.race, view), row: 0 } : null,
