@@ -163,6 +163,17 @@ export const GIFT_COSMETICS: (UniqueDef & { set: string })[] = [
 ];
 for (const u of GIFT_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
+/** Silly prizes for whoever finishes #1 on the daily leaderboard (a random one they don't have yet). */
+export const FUNNY_COSMETICS: UniqueDef[] = [
+  { id: "funny-cone", name: "Traffic Cone Hat", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. Caution: genius at work.", look: "an orange and white traffic cone worn as a hat" },
+  { id: "funny-propeller", name: "Propeller Beanie", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. Thinks so fast the hat spins.", look: "a rainbow propeller beanie" },
+  { id: "funny-chicken", name: "Rubber Chicken", slot: "weapon", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. SQUEAK.", look: "a yellow rubber chicken held like a sword" },
+  { id: "funny-clown-shoes", name: "Clown Shoes", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. Honk honk, make way.", look: "huge red clown shoes" },
+  { id: "funny-tutu", name: "Champion's Tutu", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. Pirouette on the competition.", look: "a puffy pink ballet tutu" },
+  { id: "funny-flamingo", name: "Flamingo Floatie", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily Champion prize. Stays afloat at the top.", look: "an inflatable pink flamingo pool ring around the waist" },
+];
+for (const u of FUNNY_COSMETICS) LASAUGE_BY_ID[u.id] = u;
+
 /** One-off cosmetics made for a single hero (mail-only, never in the set choice). */
 export const PERSONAL_COSMETICS: UniqueDef[] = [
   { id: "big-eggplant", name: "Nerrry's Third Leg", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Nerrry. Size matters, and Nerrry never had to worry. 🍆", look: "a giant shiny black eggplant costume worn around the legs" },

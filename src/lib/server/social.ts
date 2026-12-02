@@ -13,6 +13,7 @@ import { HttpError } from "./api";
 import { equippedTiers } from "./character";
 import { ensureDailySet } from "./daily";
 import { db } from "./db";
+import { awardDailyChampions } from "./champions";
 import { applyXp } from "./progression";
 import { itemView } from "./run";
 
@@ -191,7 +192,9 @@ export async function rollover(now = new Date()) {
   const today = dayKeyFor(now);
   const finalized = await finalizeDay(addDays(today, -1));
   const set = await ensureDailySet(today);
-  return { today, finalized, todaySet: set.questionIds };
+  // yesterday's #1 (and any day that was missed) gets a silly prize by mail
+  const champions = await awardDailyChampions(now);
+  return { today, finalized, todaySet: set.questionIds, champions };
 }
 
 // ───────────────────────────── Admin: appeals ─────────────────────────────
