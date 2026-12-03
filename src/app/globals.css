@@ -275,6 +275,9 @@ canvas.pixelated {
 }
 .shop-stage-pk::after { background: radial-gradient(ellipse, rgba(255, 245, 170, 0.6), transparent 70%); }
 
+/* upcoming collection: you in the new set, as a glowing mystery silhouette */
+.shop-silhouette { filter: brightness(0) drop-shadow(0 0 3px #fff) drop-shadow(0 0 10px #a8f4ff); animation: pet-aura-pulse 2.4s ease-in-out infinite; }
+
 /* Creator aura badge: a slowly drifting galaxy gradient */
 .glow-creator { background: linear-gradient(90deg, #3b1f8f, #a83cff, #ff5cc8, #2fb8ff, #3b1f8f); background-size: 300% 100%; animation: creator-drift 5s linear infinite, glow-pulse 1.6s steps(6) infinite; --glow: #c07bff; }
 @keyframes creator-drift { from { background-position: 0% 0; } to { background-position: 300% 0; } }

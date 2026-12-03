@@ -62,14 +62,23 @@ test("shop: try on the Final Fantasy set, buy a piece with gold and one with Ess
   await expect(page.getByText("Looking sharp!")).toBeVisible();
   await expect(page.getByRole("button", { name: /^Materia Belt,.*owned/ })).toBeVisible();
 
-  // the other collections are a tab away, each with its own set to preview
-  await page.getByRole("tab", { name: /Transformers/ }).click();
-  await expect(page.getByRole("heading", { name: "Transformers Collection" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Try on Energon Axe" })).toHaveAttribute("aria-pressed", "true");
-  await page.getByRole("tab", { name: /Pokémon/ }).click();
-  await expect(page.getByRole("heading", { name: "Pokémon Collection" })).toBeVisible();
-  await page.getByRole("button", { name: "👁 Preview the full set on me" }).click();
-  await expect(page.getByRole("img", { name: "You wearing Pokémon Set" })).toBeVisible();
+  // the next collections are teasers until their drop day: a mystery silhouette and a countdown, nothing to buy
+  // (only the ones still locked today, so this keeps passing after the drops)
+  const { collections } = (await (await page.request.get("/api/shop")).json()) as { collections: { set: string; live: boolean; dropsAt: string }[] };
+  const upcoming = collections.filter((c) => !c.live).map((c) => [c.set, new Date(c.dropsAt).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/New_York" })]);
+  for (const [tab, day] of upcoming) {
+    await page.getByRole("tab", { name: new RegExp(tab) }).click();
+    await expect(page.getByRole("tab", { name: new RegExp(tab) })).toContainText(`🔒 ${day}`);
+    await expect(page.getByRole("heading", { name: `${tab} Collection` })).toBeVisible();
+    await expect(page.getByRole("timer", { name: `${tab} drops in` })).toHaveText(/\d+d \d\dh \d\dm \d\ds/);
+    await expect(page.getByRole("img", { name: `A mystery silhouette of the ${tab} set` })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Preview the full set/ })).toHaveCount(0);
+  }
+  if (upcoming.some(([set]) => set === "Transformers")) {
+    const locked = await page.request.post("/api/shop/buy", { data: { id: "tf-matrix-belt", currency: "gold" } });
+    expect(locked.status()).toBe(403);
+  }
+  await page.getByRole("tab", { name: /Final Fantasy/ }).click();
 
   const inv = (await (await page.request.get("/api/items")).json()) as { gold: number; essence: number; items: { cosmeticId?: string; equipped: boolean }[] };
   expect([inv.gold, inv.essence]).toEqual([250, 500]);

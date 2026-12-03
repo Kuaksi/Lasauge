@@ -74,4 +74,22 @@ describe("shop", () => {
     expect((await db.character.findUniqueOrThrow({ where: { id: h.id } })).gold).toBe(2000 - SHOP_BY_ID["ff-buster-blade"].price.gold);
     expect(await db.item.count({ where: { characterId: h.id } })).toBe(1);
   });
+
+  it("collections drop on schedule: hidden and unbuyable before their day, on sale from 00:00 Eastern", async () => {
+    const h = await hero("d", "WIZARD", 5000, 50_000);
+    const before = new Date("2026-12-17T04:59:00Z"), after = new Date("2026-12-17T05:00:00Z"); // midnight ET = 05:00Z in December
+    const early = await shopCatalog(h, before);
+    expect(early.collections.map((c) => [c.set, c.live])).toEqual([["Final Fantasy", true], ["Transformers", false], ["Pokémon", false]]);
+    expect(early.items.some((i) => i.set !== "Final Fantasy")).toBe(false);
+    expect(early.collections[1].dropsAt).toBe(after.toISOString());
+    // the teaser silhouette wears your own class's weapon
+    expect(early.collections[1].teaser.map((t) => t.id)).toContain("tf-allspark-staff");
+    expect(early.collections[1].teaser.map((t) => t.id)).not.toContain("tf-energon-axe");
+    await expect(buyCosmetic(h, "tf-matrix-belt", "gold", before)).rejects.toThrow(/drops on Dec 17/);
+    const open = await shopCatalog(h, after);
+    expect(open.collections.map((c) => c.live)).toEqual([true, true, false]);
+    await buyCosmetic(h, "tf-matrix-belt", "gold", after);
+    await expect(buyCosmetic(h, "pk-sneakers", "gold", after)).rejects.toThrow(/drops on Dec 31/);
+    expect((await shopCatalog(h, new Date("2026-12-31T05:00:00Z"))).collections.every((c) => c.live)).toBe(true);
+  });
 });

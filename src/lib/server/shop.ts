@@ -2,6 +2,8 @@ import "server-only";
 import type { Character } from "@/generated/prisma/client";
 import { fromDbClass } from "@/lib/character/classes";
 import { SHOP_BY_ID, SHOP_COSMETICS } from "@/lib/gear/uniques";
+import { SHOP_DROPS, dropsAt, isDropped } from "@/lib/game/shop";
+import { formatDayShort } from "@/lib/time/day";
 import { HttpError } from "./api";
 import { db } from "./db";
 import { createDrop } from "./drops";
@@ -10,18 +12,28 @@ import { itemView } from "./run";
 export type Currency = "gold" | "essence";
 
 /** Everything on sale, what the hero already owns, and their purse. */
-export async function shopCatalog(character: Character) {
+export async function shopCatalog(character: Character, now: Date = new Date()) {
   const cls = fromDbClass(character.class);
   const owned = await db.item.findMany({
     where: { characterId: character.id, tier: "lasauge", baseType: { in: SHOP_COSMETICS.map((u) => u.id) } },
     select: { baseType: true },
   });
   const have = new Set(owned.map((o) => o.baseType));
+  const sets = [...new Set(SHOP_COSMETICS.map((u) => u.set))];
   return {
     cls,
     gold: character.gold,
     essence: character.essence,
-    items: SHOP_COSMETICS.map((u) => ({
+    now: now.toISOString(),
+    /** every collection, in order; upcoming ones are a teaser (a silhouette + countdown) until they drop */
+    collections: sets.map((set) => ({
+      set,
+      live: isDropped(set, now),
+      dropsAt: dropsAt(set)?.toISOString() ?? null,
+      /** what the silhouette wears before the drop (pieces for your class) */
+      teaser: isDropped(set, now) ? [] : SHOP_COSMETICS.filter((u) => u.set === set && (!u.cls || u.cls === cls)).map((u) => ({ id: u.id, slot: u.slot })),
+    })),
+    items: SHOP_COSMETICS.filter((u) => isDropped(u.set, now)).map((u) => ({
       id: u.id, set: u.set, name: u.name, slot: u.slot, cls: u.cls, lore: u.lore, price: u.price,
       owned: have.has(u.id),
       /** class weapons can only be bought by that class */
@@ -31,9 +43,10 @@ export async function shopCatalog(character: Character) {
 }
 
 /** Buy one piece with gold or Essence. Each hero can own each piece once. */
-export async function buyCosmetic(character: Character, id: string, currency: Currency) {
+export async function buyCosmetic(character: Character, id: string, currency: Currency, now: Date = new Date()) {
   const u = SHOP_BY_ID[id];
   if (!u) throw new HttpError(404, "That isn't sold here.");
+  if (!isDropped(u.set, now)) throw new HttpError(403, `The ${u.set} collection drops on ${formatDayShort(SHOP_DROPS[u.set])}.`);
   const cost = u.price[currency];
   return db.$transaction(async (tx) => {
     // one purchase at a time per hero (no double buys from double taps)
