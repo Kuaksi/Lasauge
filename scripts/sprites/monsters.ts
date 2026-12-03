@@ -261,6 +261,14 @@ const SPRITES: Record<string, { draw: Drawer; pal: Pal; size: number }> = {
   "raid-mimic": { draw: golem, size: 128, pal: { main: "#8c4a27", light: "#c47d3e", dark: "#57291b", accent: "#e2a92e", eye: "#ffe14a" } },
   "raid-respawn": { draw: humanoid, size: 128, pal: { main: "#bcc3b8", light: "#f6f7ea", dark: "#727d90", accent: "#2f86ff", eye: "#8ee4ff" } },
   "raid-carnage": { draw: humanoid, size: 128, pal: { main: "#d01f2c", light: "#ff5b3f", dark: "#4c0822", accent: "#170812", eye: "#ffffff" } },
+  // mono-eye mecha event raid bosses (hand-authored in pixelart/monsters/raid-*.ts; procedural fallback only)
+  "raid-zaku": { draw: golem, size: 128, pal: { main: "#6f9a4a", light: "#94c068", dark: "#3f6136", accent: "#e0b23a", eye: "#ff4f8a" } },
+  "raid-char-zaku": { draw: golem, size: 128, pal: { main: "#e0706a", light: "#f39a8e", dark: "#9a2a34", accent: "#f0c64a", eye: "#ff4f8a" } },
+  "raid-gouf": { draw: golem, size: 128, pal: { main: "#4f78c8", light: "#7aa0e6", dark: "#253c7a", accent: "#ffc23a", eye: "#ff4f8a" } },
+  "raid-dom": { draw: golem, size: 128, pal: { main: "#6a4a9a", light: "#8e72bc", dark: "#2c2638", accent: "#7ae0ff", eye: "#ff4f8a" } },
+  "raid-gelgoog": { draw: golem, size: 128, pal: { main: "#d23a3e", light: "#ee6a62", dark: "#6e1a2a", accent: "#ff8ad8", eye: "#ff4f8a" } },
+  "raid-acguy": { draw: golem, size: 128, pal: { main: "#b8875a", light: "#d8ab7a", dark: "#6e4a32", accent: "#e0b84a", eye: "#ff4f8a" } },
+  "raid-zeong": { draw: golem, size: 128, pal: { main: "#c8323a", light: "#e66a62", dark: "#5a1626", accent: "#f0c64a", eye: "#ff4f8a" } },
   // pets (hand-authored in pixelart/monsters/pet-*.ts; procedural fallback only)
   "pet-venom": { draw: humanoid, size: 48, pal: { main: "#2a3152", light: "#4f6194", dark: "#0d0f1f", accent: "#e8487a", eye: "#ffffff" } },
 };

@@ -54,5 +54,12 @@
  "raid-mimic": 96,
  "raid-respawn": 96,
  "raid-carnage": 96,
+ "raid-zaku": 96,
+ "raid-char-zaku": 96,
+ "raid-gouf": 96,
+ "raid-dom": 96,
+ "raid-gelgoog": 96,
+ "raid-acguy": 96,
+ "raid-zeong": 96,
  "pet-venom": 48
 }
