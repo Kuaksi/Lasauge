@@ -10,7 +10,7 @@ import { cn } from "@/components/ui";
 import { play, playClip } from "@/lib/client/sfx";
 import { TITLE_SECRETS } from "@/lib/game/secrets";
 import { BUILDINGS, BUILDING_BY_ID, BURGER_SIGN, CAT_PATH, MAP_H, MAP_W, SPAWN, TILE, doorAt, type Building } from "@/lib/town/layout";
-import { canStand, findPath, moveWithCollision, nearestWalkable, type Pt } from "@/lib/town/walk";
+import { canStand, findPath, moveWithCollision, nearestWalkable, slideMove, type Pt } from "@/lib/town/walk";
 import { TOWN_CHAT, TOWN_LIVE, VEHICLES } from "@/lib/town/vehicles";
 import { Joystick } from "./Joystick";
 import { Rider } from "./Rider";
@@ -216,7 +216,9 @@ export function TownMap() {
       }
     };
     const tick = (now: number) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
+      // a slow frame (busy phone) still covers the full distance, in small collision steps; only very long
+      // pauses (tab in the background) are cut short
+      const dt = Math.min(0.12, (now - last) / 1000);
       last = now;
       let vx = (keys.current.r ? 1 : 0) - (keys.current.l ? 1 : 0) + stick.current.x;
       let vy = (keys.current.d ? 1 : 0) - (keys.current.u ? 1 : 0) + stick.current.y;
@@ -258,7 +260,12 @@ export function TownMap() {
       if (isMoving) {
         const before = pos.current;
         const sp = SPEED * (ridingRef.current ? (VEHICLES[ridingRef.current]?.speed ?? 1) : 1);
-        pos.current = moveWithCollision(before, vx * sp * dt, vy * sp * dt);
+        const steps = Math.max(1, Math.ceil(dt / 0.025));
+        const steer = !path.current; // stick/keys slide along walls at full speed; paths already go around them
+        for (let i = 0; i < steps; i++) {
+          const h = (dt / steps) * sp;
+          pos.current = steer ? slideMove(pos.current, vx * h, vy * h) : moveWithCollision(pos.current, vx * h, vy * h);
+        }
         // stuck on a path step (blocked)? drop the path
         if (path.current && pos.current.x === before.x && pos.current.y === before.y) {
           path.current = null;

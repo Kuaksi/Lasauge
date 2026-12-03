@@ -24,6 +24,22 @@ export function moveWithCollision(p: Pt, dx: number, dy: number): Pt {
   return { x, y };
 }
 
+/**
+ * Steer the player by (dx, dy) tiles without losing speed on walls: if one axis is blocked, the full step goes
+ * along the other one (pushing the stick diagonally into a wall slides along it at walking speed instead of
+ * creeping at the leftover component). Pushing (almost) straight into a wall still stops you.
+ */
+export function slideMove(p: Pt, dx: number, dy: number): Pt {
+  const step = Math.hypot(dx, dy);
+  const q = moveWithCollision(p, dx, dy);
+  const movedX = q.x !== p.x, movedY = q.y !== p.y;
+  if (movedX === movedY || !step) return q;
+  // only one axis moved: give it the whole step (if the input really points that way)
+  if (movedX && Math.abs(dx) > step * 0.25) return moveWithCollision(p, Math.sign(dx) * step, 0);
+  if (movedY && Math.abs(dy) > step * 0.25) return moveWithCollision(p, 0, Math.sign(dy) * step);
+  return q;
+}
+
 export const canStand = (p: Pt) => boxFree(p.x, p.y);
 
 /** Nearest walkable tile to (tx, ty) (itself when walkable), searching outward. */

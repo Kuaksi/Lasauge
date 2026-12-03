@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { BUILDING_BY_ID, SPAWN, doorAt, solidAt } from "@/lib/town/layout";
-import { canStand, findPath, moveWithCollision, nearestWalkable } from "@/lib/town/walk";
+import { canStand, findPath, moveWithCollision, nearestWalkable, slideMove } from "@/lib/town/walk";
 
 describe("town walking", () => {
   it("the spawn point is free and you can't walk into a building", () => {
@@ -16,6 +16,16 @@ describe("town walking", () => {
     const m = moveWithCollision(p, 0.5, 0.5);
     expect(m.x).toBe(32);
     expect(m.y).toBe(22.9);
+  });
+
+  it("the joystick slides along walls at full speed, but pushing straight into a wall stops", () => {
+    const p = { x: 31.5, y: 22.9 }; // fountain right below
+    const step = 0.2;
+    const d = step / Math.SQRT2;
+    const m = slideMove(p, d, d); // diagonal down-right into the fountain
+    expect(m.y).toBe(22.9);
+    expect(m.x - p.x).toBeCloseTo(step, 5); // the whole step, not just the x part
+    expect(slideMove(p, 0.01, 0.2).x - p.x).toBeCloseTo(0.01, 5); // (almost) straight into it: no sideways dash
   });
 
   it("finds a path from the plaza to every door, never through a solid tile", () => {
