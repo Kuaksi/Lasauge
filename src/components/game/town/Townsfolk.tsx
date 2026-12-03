@@ -85,25 +85,25 @@ export function Townsfolk({ S, hide }: { S: number; hide?: Set<string> }) {
           w.path = p && p.length ? p.slice(0, 40) : null;
           if (!w.path) w.waitUntil = now + 1500;
         }
+        // drop reached waypoints, then walk to the next one this same frame (a still frame flashes the front sprite)
+        while (w.path?.length && Math.hypot(w.path[0].x - w.pos.x, w.path[0].y - w.pos.y) < 0.12) {
+          w.path.shift();
+          if (!w.path.length) {
+            w.path = null;
+            w.waitUntil = now + 2000 + Math.random() * 6000;
+          }
+        }
         if (w.path?.length) {
           const wp = w.path[0];
           const dx = wp.x - w.pos.x, dy = wp.y - w.pos.y;
           const d = Math.hypot(dx, dy);
-          if (d < 0.12) {
-            w.path.shift();
-            if (!w.path.length) {
-              w.path = null;
-              w.waitUntil = now + 2000 + Math.random() * 6000;
-            }
-          } else {
-            vx = dx / d;
-            vy = dy / d;
-            const before = w.pos;
-            w.pos = moveWithCollision(before, vx * STROLL * dt, vy * STROLL * dt);
-            if (w.pos.x === before.x && w.pos.y === before.y) {
-              w.path = null;
-              w.waitUntil = now + 800;
-            }
+          vx = dx / d;
+          vy = dy / d;
+          const before = w.pos;
+          w.pos = moveWithCollision(before, vx * STROLL * dt, vy * STROLL * dt);
+          if (w.pos.x === before.x && w.pos.y === before.y) {
+            w.path = null;
+            w.waitUntil = now + 800;
           }
         }
         if (!canStand(w.pos)) {

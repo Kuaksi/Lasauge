@@ -225,10 +225,17 @@ export function TownMap() {
         goal.current = null;
       }
       if (!vx && !vy && path.current?.length) {
-        const wp = path.current[0];
-        const dx = wp.x - pos.current.x, dy = wp.y - pos.current.y;
-        const d = Math.hypot(dx, dy);
-        if (d < 0.12) {
+        // skip waypoints we've reached and head for the next one in the same frame: a frame with no speed
+        // would count as stopping and flash the front-facing sprite mid-walk
+        while (path.current?.length) {
+          const wp = path.current[0];
+          const dx = wp.x - pos.current.x, dy = wp.y - pos.current.y;
+          const d = Math.hypot(dx, dy);
+          if (d >= 0.12) {
+            vx = dx / d;
+            vy = dy / d;
+            break;
+          }
           path.current.shift();
           if (!path.current.length) {
             path.current = null;
@@ -236,9 +243,6 @@ export function TownMap() {
             goal.current = null;
             if (g) enterRef.current(g);
           }
-        } else {
-          vx = dx / d;
-          vy = dy / d;
         }
       }
       const mag = Math.hypot(vx, vy);
