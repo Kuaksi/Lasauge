@@ -110,7 +110,7 @@ describe("weekly raid", () => {
     expect((await db.character.findUniqueOrThrow({ where: { id: striker.id } })).titles.filter((t) => t === title)).toHaveLength(1);
   });
 
-  it("Carnage event: appears once the week's boss is dead, 2,000,000 HP, 5 fights a day, Venom for every raider", async () => {
+  it("Carnage event: appears once the week's boss is dead, 1,000,000 HP, 5 fights a day, Venom for every raider", async () => {
     const ev = EVENT_BOSSES.find((b) => b.id === "carnage")!;
     const at = new Date(`${ev.weekKey}T17:00:00Z`); // a day inside the event week
     at.setUTCDate(at.getUTCDate() + 2);
@@ -119,8 +119,15 @@ describe("weekly raid", () => {
     const raid = await raidMod.ensureRaid(at);
     expect(raid.kind).toBe("event");
     expect(raid.bossId).toBe("carnage");
-    expect(Number(raid.maxHp)).toBe(2_000_000);
+    expect(Number(raid.maxHp)).toBe(1_000_000);
     expect((await raidMod.ensureRaid(at)).id).toBe(raid.id);
+
+    // a Carnage that spawned at the old 2M HP is retuned to 1M, keeping the damage already dealt
+    await db.raid.update({ where: { id: raid.id }, data: { maxHp: 2_000_000n, hp: 1_700_000n } });
+    const retuned = await raidMod.ensureRaid(at);
+    expect(Number(retuned.maxHp)).toBe(1_000_000);
+    expect(Number(retuned.hp)).toBe(700_000);
+    expect(Number((await raidMod.ensureRaid(at)).hp)).toBe(700_000);
 
     // as weak as the stage-1 Green Slime, whatever the hero's level
     const stage = raidStage({ bossId: "carnage", phase: 0, buffs: [], tierStage: 40 });

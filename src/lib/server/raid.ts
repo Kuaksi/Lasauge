@@ -75,9 +75,9 @@ export async function ensureRaid(now = new Date()): Promise<Raid> {
 /** Create (once) the event raid that follows a dead weekly boss: fixed HP, same deadline. */
 async function ensureEventRaid(weekly: Raid, bossId: string, now: Date): Promise<Raid> {
   const key = { weekKey_kind: { weekKey: weekly.weekKey, kind: "event" } };
-  const existing = await db.raid.findUnique({ where: key });
-  if (existing) return existing;
   const boss = eventBossById(bossId)!;
+  const existing = await db.raid.findUnique({ where: key });
+  if (existing) return syncEventHp(existing, boss.hp);
   try {
     const raid = await db.raid.create({
       data: { weekKey: weekly.weekKey, kind: "event", bossId: boss.id, maxHp: BigInt(boss.hp), hp: BigInt(boss.hp), refDamage: weekly.refDamage, players: weekly.players, deadline: weekly.deadline > now ? weekly.deadline : startOfDay(addDays(weekly.weekKey, 7)) },
@@ -87,6 +87,19 @@ async function ensureEventRaid(weekly: Raid, bossId: string, now: Date): Promise
   } catch {
     return db.raid.findUniqueOrThrow({ where: key });
   }
+}
+
+/**
+ * If the event boss's HP was retuned after it spawned, move the live raid to the new max HP
+ * and keep the damage already dealt (it never dies from a retune: at least 1 HP is left).
+ */
+async function syncEventHp(raid: Raid, maxHp: number): Promise<Raid> {
+  if (raid.status !== "active" || raid.maxHp === BigInt(maxHp)) return raid;
+  const dealt = raid.maxHp - raid.hp;
+  const hp = BigInt(maxHp) - dealt > 0n ? BigInt(maxHp) - dealt : 1n;
+  // conditional on the old max HP, so concurrent page loads retune it only once
+  await db.raid.updateMany({ where: { id: raid.id, status: "active", maxHp: raid.maxHp }, data: { maxHp: BigInt(maxHp), hp: { decrement: raid.hp - hp } } });
+  return db.raid.findUniqueOrThrow({ where: { id: raid.id } });
 }
 
 /** This week's raid boss, created on first visit after Monday's reset. */
