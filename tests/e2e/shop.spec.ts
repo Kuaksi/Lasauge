@@ -23,6 +23,18 @@ test("shop: try on the Final Fantasy set, buy a piece with gold and one with Ess
   // a Warrior is offered the Buster Blade; other classes' weapons are locked
   await expect(page.getByRole("button", { name: "Try on Buster Blade" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByRole("button", { name: "Try on Artemis Bow" })).toHaveCount(0);
+  // the big preview: the full set on your own hero, from every angle and in battle poses, with a before/after compare
+  await page.getByRole("button", { name: "👁 Preview the full set on me" }).click();
+  const pv = page.getByRole("dialog", { name: "👁 Final Fantasy Set" });
+  await expect(pv.getByRole("img", { name: "You wearing Final Fantasy Set" })).toBeVisible();
+  for (const tab of ["Side", "Back", "⚔ Attack", "✨ Cast", "Front"]) {
+    await pv.getByRole("tab", { name: tab }).click();
+    await expect(pv.getByRole("tab", { name: tab })).toHaveAttribute("aria-selected", "true");
+  }
+  await pv.getByRole("button", { name: /Compare/ }).click();
+  await expect(pv.getByRole("img", { name: "You as you are now" })).toBeVisible();
+  await pv.getByRole("button", { name: "Done" }).click();
+  await expect(pv).toBeHidden();
   await page.getByRole("button", { name: "Take all off" }).click();
   await expect(page.getByRole("button", { name: "Try on Buster Blade" })).toHaveAttribute("aria-pressed", "false");
 
@@ -33,6 +45,9 @@ test("shop: try on the Final Fantasy set, buy a piece with gold and one with Ess
 
   // buy the Chocobo Boots with gold
   await page.getByRole("button", { name: /^Chocobo Boots,/ }).click();
+  await page.getByRole("button", { name: "👁 Preview on me" }).click();
+  await expect(page.getByRole("img", { name: "You wearing Chocobo Boots" })).toBeVisible();
+  await page.getByRole("dialog", { name: "👁 Chocobo Boots" }).getByRole("button", { name: "Done" }).click();
   await page.getByRole("button", { name: /🪙 150/ }).click();
   await page.getByRole("button", { name: "Buy it!" }).click();
   await expect(page.getByRole("dialog", { name: "It's yours!" })).toBeVisible();

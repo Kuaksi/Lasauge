@@ -8,7 +8,8 @@ import { Modal, cn, useToast } from "@/components/ui";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { SLOT_META, type Slot } from "@/lib/game/config";
 import { play } from "@/lib/client/sfx";
-import type { EquippedTiers, HeroView } from "@/lib/sprites/hero-manifest";
+import type { EquippedTiers, HeroView, PoseName } from "@/lib/sprites/hero-manifest";
+import type { Appearance } from "@/lib/character/appearance";
 
 type Currency = "gold" | "essence";
 interface ShopItem {
@@ -32,6 +33,8 @@ export function ShopClient() {
   const [confirm, setConfirm] = useState<Currency | null>(null);
   const [busy, setBusy] = useState(false);
   const [bought, setBought] = useState<{ id: string; itemId: string; name: string } | null>(null);
+  /** the big preview: the whole set, or one piece */
+  const [preview, setPreview] = useState<{ title: string; ids: string[] } | null>(null);
 
   const load = useCallback(async () => {
     const r = await fetch("/api/shop", { cache: "no-store" }).catch(() => null);
@@ -56,6 +59,12 @@ export function ShopClient() {
     for (const it of cat?.items ?? []) if (worn.has(it.id) && it.forYou) g[it.slot] = `lasauge@${it.id}`;
     return g;
   }, [hero.gear, cat, worn]);
+
+  const gearWith = (ids: string[]) => {
+    const g: EquippedTiers = { ...hero.gear };
+    for (const it of cat?.items ?? []) if (ids.includes(it.id) && it.forYou) g[it.slot] = `lasauge@${it.id}`;
+    return g;
+  };
 
   const toggle = (id: string) => {
     const next = new Set(worn);
@@ -116,6 +125,15 @@ export function ShopClient() {
         <div className="relative z-[1] flex justify-center pb-1 pt-1">
           <PaperDoll appearance={hero.appearance} cls={hero.cls} gear={previewGear} scale={5} view={view} label={`${hero.name} trying on the collection`} />
         </div>
+        <div className="relative z-[1] px-3 pb-2">
+          <button
+            type="button"
+            onClick={() => { setPreview({ title: "Final Fantasy Set", ids: cat.items.filter((i) => i.forYou).map((i) => i.id) }); play("click"); }}
+            className="btn-pixel block w-full bg-[#7fe3ff] py-2 font-pixel text-[15px] text-ink"
+          >
+            👁 Preview the full set on me
+          </button>
+        </div>
         <div className="relative z-[1] flex flex-wrap items-center justify-center gap-1.5 px-3 pb-3">
           <button type="button" className="btn-pixel bg-night-700 px-2.5 py-1 font-pixel text-[12px] text-white" onClick={() => setView(view === "front" ? "side" : "front")}>
             ↻ Turn
@@ -149,6 +167,11 @@ export function ShopClient() {
                 <p className="mt-1 text-[12px] text-[#c9c3b6]">Cosmetic: no stat change.</p>
               </div>
             </div>
+            {sel.forYou && (
+              <button type="button" onClick={() => setPreview({ title: sel.name, ids: [sel.id] })} className="btn-pixel block w-full bg-night-700 py-1.5 font-pixel text-[13px] text-white">
+                👁 Preview on me
+              </button>
+            )}
             {sel.owned ? (
               <p className="rounded bg-[#2f7a3a] px-3 py-2 text-center font-pixel text-[14px] text-white">✔ You own this</p>
             ) : !sel.forYou ? (
@@ -185,6 +208,17 @@ export function ShopClient() {
           </div>
         )}
       </Modal>
+
+      {preview && (
+        <SetPreview
+          title={preview.title}
+          appearance={hero.appearance}
+          cls={hero.cls}
+          withSet={gearWith(preview.ids)}
+          without={hero.gear}
+          onClose={() => setPreview(null)}
+        />
+      )}
 
       {/* purchase celebration */}
       <Modal open={!!bought} onClose={() => setBought(null)} title="It's yours!">
@@ -241,5 +275,55 @@ function ShopGrid({ title, items, worn, cat, onPick, onToggle }: { title: string
         ))}
       </ul>
     </section>
+  );
+}
+
+const ANGLES: { id: string; label: string; view: HeroView; poses?: PoseName[] }[] = [
+  { id: "front", label: "Front", view: "front" },
+  { id: "side", label: "Side", view: "side" },
+  { id: "back", label: "Back", view: "back" },
+  { id: "attack", label: "⚔ Attack", view: "side", poses: ["attack0", "attack1", "attack2", "idle0"] },
+  { id: "cast", label: "✨ Cast", view: "side", poses: ["cast0", "cast1", "cast1", "idle0"] },
+];
+
+/** Big "how would I look?" window: your own hero in the set, from every angle and in battle poses. */
+function SetPreview({ title, appearance, cls, withSet, without, onClose }: { title: string; appearance: Appearance; cls: ClassId; withSet: EquippedTiers; without: EquippedTiers; onClose: () => void }) {
+  const [angle, setAngle] = useState(ANGLES[0]);
+  const [on, setOn] = useState(true);
+  const [step, setStep] = useState(0);
+  useEffect(() => {
+    if (!angle.poses) return;
+    const t = setInterval(() => setStep((n) => n + 1), 260);
+    return () => clearInterval(t);
+  }, [angle]);
+  const pose = angle.poses ? angle.poses[step % angle.poses.length] : undefined;
+  return (
+    <Modal open onClose={onClose} title={`👁 ${title}`}>
+      <div className="space-y-2 p-3">
+        <div className="shop-stage relative flex justify-center overflow-hidden rounded-[8px] border-2 border-[#1d2224] py-2">
+          <div className="relative z-[1]">
+            <PaperDoll appearance={appearance} cls={cls} gear={on ? withSet : without} scale={4} view={angle.view} pose={pose} label={on ? `You wearing ${title}` : "You as you are now"} />
+          </div>
+        </div>
+        <div role="tablist" aria-label="Angle" className="grid grid-cols-5 gap-1">
+          {ANGLES.map((a) => (
+            <button
+              key={a.id}
+              type="button"
+              role="tab"
+              aria-selected={a.id === angle.id}
+              onClick={() => { setAngle(a); setStep(0); play("click"); }}
+              className={cn("btn-pixel px-0.5 py-1.5 font-pixel text-[11px]", a.id === angle.id ? "bg-k-yellow text-ink" : "bg-night-700 text-white")}
+            >
+              {a.label}
+            </button>
+          ))}
+        </div>
+        <button type="button" aria-pressed={!on} onClick={() => { setOn(!on); play("click"); }} className="btn-pixel block w-full bg-night-700 py-1.5 font-pixel text-[13px] text-white">
+          {on ? "Compare: show me without it" : "Put it back on"}
+        </button>
+        <button type="button" onClick={onClose} className="btn-pixel block w-full bg-k-yellow py-2 font-pixel text-[14px] text-ink">Done</button>
+      </div>
+    </Modal>
   );
 }
