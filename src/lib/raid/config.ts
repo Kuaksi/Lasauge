@@ -120,10 +120,10 @@ export const DAILY_RAID = {
   /** a daily raid fight lasts this many turns (or until the hero falls) */
   turnLimit: 25,
   /**
-   * shared HP = Σ active players' expected damage per fight × fightsPerDay × this: everyone together can kill it
-   * with their daily fights; bonus fights (below) let a smaller group get there too
+   * shared HP = Σ active players' expected damage per fight × fightsPerDay × this: a bit more than everyone's
+   * daily fights together, so it lasts long enough for everyone to join; bonus fights (below) finish it off
    */
-  hpShare: 1,
+  hpShare: 1.5,
   /** after your daily fights, one bonus fight every this long (they don't stack: 1h after your last fight). Event bosses too. */
   bonusFightMs: 60 * 60 * 1000,
   minHp: 20_000,
@@ -132,7 +132,14 @@ export const DAILY_RAID = {
 };
 
 /** A themed daily raid: on `dayKey` this boss is the daily raid and every raider gets `cosmetic` when it dies. */
-export interface DailyThemeDef { dayKey: string; set: string; cosmetic: string; boss: RaidBossDef }
+export interface DailyThemeDef {
+  dayKey: string;
+  set: string;
+  cosmetic: string;
+  boss: RaidBossDef;
+  /** make-good: everyone who finishes that day's quest also gets the piece by mail (with this note) */
+  questGift?: string;
+}
 const zeon = (dayKey: string, cosmetic: string, boss: Omit<RaidBossDef, "fallbackSprite" | "zone" | "exclusive"> & { zone?: number }): DailyThemeDef => ({
   dayKey,
   set: "Gundam",
@@ -141,7 +148,10 @@ const zeon = (dayKey: string, cosmetic: string, boss: Omit<RaidBossDef, "fallbac
 });
 /** Gundam week: 7 days, 7 Zeon mobile suits, 7 pieces of the Gundam cosmetic set (lib/gear/uniques.ts). */
 export const DAILY_THEMES: DailyThemeDef[] = [
-  zeon("2026-12-03", "gundam-helmet", { id: "zaku", name: "Zaku II", sprite: "raid-zaku", mechanic: "enrage", intro: "A Zaku II drops from orbit, mono-eye sweeping the square. Shoot it down for the Gundam Helmet!", taunt: "The Zaku fires its thrusters and retreats to its Musai." , monster: { hpMult: 1, atkMult: 1, armorMult: 1, interval: 15 } }),
+  {
+    ...zeon("2026-12-03", "gundam-helmet", { id: "zaku", name: "Zaku II", sprite: "raid-zaku", mechanic: "enrage", intro: "A Zaku II drops from orbit, mono-eye sweeping the square. Shoot it down for the Gundam Helmet!", taunt: "The Zaku fires its thrusters and retreats to its Musai." , monster: { hpMult: 1, atkMult: 1, armorMult: 1, interval: 15 } }),
+    questGift: "Zaku II went down before everyone got a turn, so everyone who played today's quest gets the V-Fin Gundam Helmet too. Wear it from the ✨ Cosmetics tab in your Bag!",
+  },
   zeon("2026-12-04", "gundam-chest", { id: "char-zaku", name: "Char's Zaku", sprite: "raid-char-zaku", mechanic: "enrage", intro: "A red Zaku moves three times faster than the others. The Red Comet is here! Down it for the Gundam Chestplate.", taunt: "Char escapes. 'I can't let you win... not yet.'", monster: { hpMult: 1, atkMult: 1.1, armorMult: 1, interval: 13 } }),
   zeon("2026-12-05", "gundam-gloves", { id: "gouf", name: "Gouf", sprite: "raid-gouf", mechanic: "root", intro: "A blue Gouf cracks its heat rod — it ROOTS you in place. Beat it for the Gundam Gauntlets!", taunt: "The Gouf sheathes its heat sword and walks off into the dust." , monster: { hpMult: 1, atkMult: 1.1, armorMult: 1.05, interval: 15 } }),
   zeon("2026-12-06", "gundam-belt", { id: "dom", name: "Dom", sprite: "raid-dom", mechanic: "breath", intro: "Three Doms hover in a Jet Stream Attack! Watch for the bazooka BLAST. Beat it for the Gundam V-Waist.", taunt: "The Doms skate away on their hover jets.", monster: { hpMult: 1, atkMult: 1.1, armorMult: 1.15, interval: 16 } }),

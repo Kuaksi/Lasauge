@@ -11,6 +11,8 @@ const { autoPlay } = await import("@/lib/combat/engine");
 const { dayKeyFor } = await import("@/lib/time/day");
 const { DAILY_RAID, DAILY_THEMES, EVENT_BOSSES, fightsPerDayFor, raidFightXp } = await import("@/lib/raid/config");
 const { createDrop } = await import("@/lib/server/drops");
+const { sendQuestGift } = await import("@/lib/server/raid-gifts");
+const { claimMail } = await import("@/lib/server/mail");
 const { raidStage } = await import("@/lib/raid/fight");
 const { stageSpec } = await import("@/lib/combat/stages");
 
@@ -217,5 +219,19 @@ describe("weekly raid", () => {
     expect(res.gained).toBe(raidFightXp(10));
     expect(res.gained).toBeGreaterThan(0);
     expect((await db.character.findUniqueOrThrow({ where: { id: c.id } })).xp).toBe(res.gained);
+  });
+
+  it("make-good: everyone who played the Dec 3 quest gets the Gundam Helmet by mail, once", async () => {
+    const c = await makeCharacter(50), owner = await makeCharacter(51), lazy = await makeCharacter(52);
+    await sendQuestGift(c.id, "2026-12-03", true);
+    await sendQuestGift(c.id, "2026-12-03", true);
+    await sendQuestGift(lazy.id, "2026-12-03", false); // didn't finish the quest
+    await sendQuestGift(c.id, "2026-12-04", true); // no gift that day
+    await db.$transaction((tx) => createDrop(tx, { characterId: owner.id, cls: "wizard", slot: "helmet", tier: "lasauge", itemLevel: 5, source: "raid", lasaugeId: "gundam-helmet" }));
+    await sendQuestGift(owner.id, "2026-12-03", true); // already has it
+    const mails = await db.mail.findMany({ where: { characterId: { in: [c.id, owner.id, lazy.id] }, key: { startsWith: "raid-quest-gift-" } } });
+    expect(mails.map((m) => m.characterId)).toEqual([c.id]);
+    await claimMail(c, mails[0].id);
+    expect(await db.item.count({ where: { characterId: c.id, baseType: "gundam-helmet" } })).toBe(1);
   });
 });

@@ -8,6 +8,7 @@ import { generateItem } from "@/lib/gear/items";
 import { PROGRESSION, STAMINA, TRIVIA_SLOTS, type Slot, type Tier } from "@/lib/game/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { dayKeyFor, msUntilReset } from "@/lib/time/day";
+import { sendQuestGift } from "./raid-gifts";
 import type { Character, Item } from "@/generated/prisma/client";
 import { Prisma } from "@/generated/prisma/client";
 import { db } from "./db";
@@ -78,6 +79,8 @@ export async function heroSummary(character: Character) {
     db.item.findMany({ where: { characterId: character.id, equipped: true } }),
     db.run.findUnique({ where: { characterId_dayKey: { characterId: character.id, dayKey: today } }, select: { finishedAt: true, totalScore: true } }),
   ]);
+  // daily-raid make-good gift for today's quest players (a letter, before the unread count below)
+  await sendQuestGift(character.id, today, !!run?.finishedAt);
   const stamina = staminaFor(character, today);
   const streakAlive = character.lastRunDay === today || character.lastRunDay === prevDay(today);
   return {
