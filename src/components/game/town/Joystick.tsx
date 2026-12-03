@@ -20,8 +20,8 @@ export function Joystick({ onMove }: { onMove: (v: { x: number; y: number }) => 
     }
     setKnob({ x: dx, y: dy });
     const m = Math.min(1, d / R);
-    // small dead zone, then full speed quickly
-    const k = m < 0.15 ? 0 : Math.min(1, (m - 0.15) / 0.55);
+    // small dead zone, then full speed almost at once (as fast as tap-to-walk): a short ramp keeps tiny nudges gentle
+    const k = m < 0.12 ? 0 : Math.min(1, (m - 0.12) / 0.18);
     onMove(d ? { x: (dx / Math.max(d, 1e-6)) * k, y: (dy / Math.max(d, 1e-6)) * k } : { x: 0, y: 0 });
   }
   function release() {
