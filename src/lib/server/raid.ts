@@ -391,6 +391,29 @@ export async function raidState(c: Character, now = new Date(), which: RaidWhich
   };
 }
 
+/** The "go raid!" pop-up: both raids at a glance (null when there's nothing to do in it right now). */
+export async function raidReminder(c: Character, now = new Date()) {
+  const card = async (which: RaidWhich) => {
+    const r = await raidState(c, now, which);
+    if (r.status !== "active") return null;
+    return {
+      which,
+      kind: r.kind,
+      boss: { name: r.boss.name, sprite: r.boss.sprite, fallbackSprite: r.boss.fallbackSprite },
+      hp: r.hp,
+      maxHp: r.maxHp,
+      fightsLeft: r.fightsLeft,
+      fightsPerDay: r.fightsPerDay,
+      bonusFights: r.bonusFights,
+      deadline: r.deadline,
+      prize: r.theme ? r.theme.prize : null,
+      rewardPet: r.event?.rewardPet ?? null,
+    };
+  };
+  const [daily, weekly] = await Promise.all([card("daily"), card("weekly")]);
+  return { dayKey: dayKeyFor(now), daily, weekly };
+}
+
 export async function startRaidFight(c: Character, now = new Date(), which: RaidWhich = "weekly") {
   const raid = await currentRaid(which, now);
   if (raid.status !== "active") throw new HttpError(409, raid.status === "killed" ? "The boss is already dead — loot is in your bag!" : which === "daily" ? "The boss escaped today." : "The boss escaped this week.");
