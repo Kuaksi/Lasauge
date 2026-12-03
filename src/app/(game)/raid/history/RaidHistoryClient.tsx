@@ -16,7 +16,7 @@ export function RaidHistoryClient() {
     <div className="space-y-4 px-3 pb-8 pt-3 lg:px-0">
       <p><Link href="/raid" className="font-pixel text-[13px] text-[#8fd3ff] underline">← This week&apos;s raid</Link></p>
       {!rows ? <p className="text-center font-pixel">Loading…</p> : rows.map((r) => (
-        <Panel key={`${r.weekKey}-${r.kind}`} title={r.kind === "event" ? `Event · ${r.boss}` : `Week of ${r.weekKey}`} className="mt-8">
+        <Panel key={`${r.weekKey}-${r.kind}`} title={r.kind === "event" ? `Event · ${r.boss}` : r.kind === "daily" ? `Daily · ${r.weekKey}` : `Week of ${r.weekKey}`} className="mt-8">
           <p className="font-pixel text-[15px]">{r.boss} — {r.status === "killed" ? `💀 killed on ${DAYS[r.killDay ?? 0]}` : r.status === "escaped" ? "🏃 escaped" : "⚔ in progress"}</p>
           {r.killer && <p className="text-[13px]">Kill Shot: <b>{r.killer}</b>{r.mvp && <> · MVP: <b>{r.mvp}</b> 👑</>}</p>}
           <ul className="mt-2 space-y-0.5 text-[13px]">

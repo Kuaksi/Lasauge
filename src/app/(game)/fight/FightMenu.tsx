@@ -29,8 +29,8 @@ export function FightMenu() {
       href: "/raid",
       icon: "🐉",
       title: "Raid",
-      desc: "Team up against this week's raid boss. One HP bar for everyone.",
-      note: "Raid fights every day",
+      desc: "Team up against the weekly and daily raid bosses. One HP bar for everyone.",
+      note: "Weekly boss + a new daily boss every day",
       color: "from-[#6a2fa0] to-[#43206a]",
     },
   ];

@@ -9,7 +9,8 @@ const { db } = await import("@/lib/server/db");
 const raidMod = await import("@/lib/server/raid");
 const { autoPlay } = await import("@/lib/combat/engine");
 const { dayKeyFor } = await import("@/lib/time/day");
-const { EVENT_BOSSES, fightsPerDayFor } = await import("@/lib/raid/config");
+const { DAILY_RAID, DAILY_THEMES, EVENT_BOSSES, fightsPerDayFor, raidFightXp } = await import("@/lib/raid/config");
+const { createDrop } = await import("@/lib/server/drops");
 const { raidStage } = await import("@/lib/raid/fight");
 const { stageSpec } = await import("@/lib/combat/stages");
 
@@ -143,5 +144,43 @@ describe("weekly raid", () => {
     expect(pets.map((p) => p.characterId).sort()).toEqual([a.id, b.id].sort());
     expect(pets.every((p) => p.grade === "mythic")).toBe(true);
     await db.raid.deleteMany({ where: { weekKey: ev.weekKey } });
+  });
+
+  it("daily raid: its own boss and HP each day; on Gundam days every raider gets that day's piece once", async () => {
+    const day = DAILY_THEMES[0];
+    expect(day.cosmetic).toBe("gundam-helmet");
+    const at = new Date(`${day.dayKey}T17:00:00Z`);
+    await db.raid.deleteMany({ where: { weekKey: day.dayKey, kind: "daily" } });
+    const raid = await raidMod.ensureDailyRaid(at);
+    expect(raid.kind).toBe("daily");
+    expect(raid.bossId).toBe(day.boss.id);
+    expect(raid.deadline.getTime() - at.getTime()).toBeLessThanOrEqual(86_400_000);
+    expect((await raidMod.ensureDailyRaid(at)).id).toBe(raid.id);
+    expect(fightsPerDayFor(raid.bossId, "daily")).toBe(DAILY_RAID.fightsPerDay);
+
+    const a = await makeCharacter(30), b = await makeCharacter(31), idle = await makeCharacter(32);
+    const state = await raidMod.raidState(a, at, "daily");
+    expect(state.kind).toBe("daily");
+    expect(state.theme?.prize.id).toBe("gundam-helmet");
+    expect(state.theme?.pieces).toHaveLength(7);
+
+    // b already has the helmet: no duplicate
+    await db.$transaction((tx) => createDrop(tx, { characterId: b.id, cls: "wizard", slot: "helmet", tier: "lasauge", itemLevel: 5, source: "raid", lasaugeId: "gundam-helmet" }));
+    await db.raid.update({ where: { id: raid.id }, data: { hp: 1500n, deadline: new Date(Date.now() + 86_400_000) } });
+    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, a, 600, "fight"));
+    const kill = await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, b, 5000, "fight"));
+    expect(kill.killed).toBe(true);
+    const helmets = await db.item.findMany({ where: { baseType: "gundam-helmet", characterId: { in: [a.id, b.id, idle.id] } } });
+    expect(helmets.map((i) => i.characterId).sort()).toEqual([a.id, b.id].sort());
+    expect((await raidMod.raidState(a, at, "daily")).theme?.pieces.find((p) => p.id === "gundam-helmet")?.owned).toBe(true);
+    await db.raid.deleteMany({ where: { weekKey: day.dayKey, kind: "daily" } });
+  });
+
+  it("raid fights give XP", async () => {
+    const c = await makeCharacter(40);
+    const res = await db.$transaction((tx) => raidMod.giveRaidXp(tx, c.id, 10));
+    expect(res.gained).toBe(raidFightXp(10));
+    expect(res.gained).toBeGreaterThan(0);
+    expect((await db.character.findUniqueOrThrow({ where: { id: c.id } })).xp).toBe(res.gained);
   });
 });

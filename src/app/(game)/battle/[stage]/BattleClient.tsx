@@ -59,10 +59,11 @@ function snapshot(b: Battle): Snapshot {
   };
 }
 
-interface RaidFinish { damage: number; dealt: number; hp: number; killed: boolean; loot: ItemView[] }
+interface RaidFinish { damage: number; dealt: number; hp: number; killed: boolean; xpGained: number; levelUp: { from: number; to: number } | null; loot: ItemView[] }
 
 /** Campaign stage fight, or (raid) a 15-turn weekly raid fight whose damage hits the shared HP bar. */
-export function BattleClient({ stageId, raid = false }: { stageId: number; raid?: boolean }) {
+export function BattleClient({ stageId, raid = false }: { stageId: number; raid?: false | "weekly" | "daily" }) {
+  const raidQ = raid === "daily" ? "?raid=daily" : "";
   const { hero, refresh } = useGame();
   const router = useRouter();
   const mount = useRef<HTMLDivElement>(null);
@@ -78,13 +79,13 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
   const [raidEnd, setRaidEnd] = useState<RaidFinish | null>(null);
   const [skills, setSkills] = useState<AbilityDef[]>([]);
   const [stage, setStage] = useState<StageSpec>(() => stageSpec(raid ? 1 : stageId));
-  const exitTo = raid ? "/raid" : "/battle";
+  const exitTo = raid ? `/raid${raidQ}` : "/battle";
 
   useEffect(() => {
     let destroyed = false;
     (async () => {
       const res = raid
-        ? await fetch("/api/raid/fight/start", { method: "POST" })
+        ? await fetch(`/api/raid/fight/start${raidQ}`, { method: "POST" })
         : await fetch("/api/battle/start", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ stageId }) });
       const data = (await res.json()) as StartResponse & { fightId?: string; stage?: StageSpec; error?: string };
       if (!res.ok) return setError(data.error ?? "Could not start the battle.");
@@ -140,7 +141,7 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
         return;
       }
       setRaidEnd(fin);
-      setEnd({ result: fin.killed ? "win" : "loss", rewards: null, drops: fin.loot, levelUp: null, firstClear: false, pet: null });
+      setEnd({ result: fin.killed ? "win" : "loss", rewards: null, drops: fin.loot, levelUp: fin.levelUp, firstClear: false, pet: null });
       if (fin.killed) play("levelUp");
       void refresh();
       return;
@@ -421,9 +422,10 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
                   <p className={cn("font-pixel text-[28px] [text-shadow:3px_3px_0_#1d2224]", raidEnd.killed ? "text-gold-300" : "text-[#ffe066]")}>{raidEnd.killed ? "KILL SHOT!" : "Raid fight over"}</p>
                   <p className="font-pixel text-[18px]">⚔ {raidEnd.dealt.toLocaleString("en-US")} damage</p>
                   {raidEnd.dealt < raidEnd.damage && <p className="text-[12px] text-[#c9c3b6]">(only {raidEnd.dealt.toLocaleString("en-US")} HP was left)</p>}
-                  {raidEnd.killed ? <p className="text-[14px] text-[#9fe0a0]">You finished the boss! Everyone who helped gets loot.</p> : <p className="text-[13px] text-[#c9c3b6]">{raidEnd.hp >= 0 ? `${raidEnd.hp.toLocaleString("en-US")} HP left for the group.` : "The raid is over for this week."}</p>}
+                  {raidEnd.killed ? <p className="text-[14px] text-[#9fe0a0]">You finished the boss! Everyone who helped gets loot.</p> : <p className="text-[13px] text-[#c9c3b6]">{raidEnd.hp >= 0 ? `${raidEnd.hp.toLocaleString("en-US")} HP left for the group.` : raid === "daily" ? "Today's raid is over." : "The raid is over for this week."}</p>}
+                  {raidEnd.xpGained > 0 && <p className="font-pixel text-[14px] text-[#8fd3ff]">✨ +{raidEnd.xpGained.toLocaleString("en-US")} XP{raidEnd.levelUp ? ` · LEVEL UP! Lv ${raidEnd.levelUp.to}` : ""}</p>}
                   {raidEnd.loot.map((d) => <ItemCard key={d.id} item={d} cls={hero.cls} className="pop-in text-left" />)}
-                  <Button block onClick={() => router.push("/raid")}>Back to the raid</Button>
+                  <Button block onClick={() => router.push(exitTo)}>Back to the raid</Button>
                 </div>
                 ) : (
                 <div className="space-y-3 text-center">

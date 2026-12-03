@@ -16,7 +16,7 @@ import { HttpError } from "./api";
 import { challenge as createChallenge, resolveDuel } from "./arena";
 import { equippedTiers } from "./character";
 import { db } from "./db";
-import { activeBuffs, applyDamage, ensureRaid, heroProfile, tierStageOf } from "./raid";
+import { activeBuffs, applyDamage, ensureRaid, giveRaidXp, heroProfile, tierStageOf } from "./raid";
 
 type Tx = Prisma.TransactionClient;
 const json = (v: unknown) => JSON.parse(JSON.stringify(v)) as Prisma.InputJsonValue;
@@ -341,6 +341,7 @@ async function advance(sessionId: string, now: Date) {
         const dmg = Math.round(Math.max(0, FIGHT_HP - f.battle.boss.hp) * LIVE.raidBonus);
         await tx.raidFight.update({ where: { id: fightsMap[f.id] }, data: { status: "done", inputLog: inputs[f.id] ?? [], damage: BigInt(dmg) } });
         const res = await applyDamage(tx, s.raidId, f.c, dmg, "fight");
+        if (res.dealt > 0) await giveRaidXp(tx, f.id, tierStageOf(f.c));
         total += res.dealt;
       }
       await tx.raidLog.create({ data: { raidId: s.raidId, kind: "fight", text: `🔥 Raid Night over: the group dealt ${total.toLocaleString("en-US")} together!` } });

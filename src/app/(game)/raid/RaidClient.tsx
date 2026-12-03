@@ -8,9 +8,14 @@ import { Button, Panel, cn, useToast } from "@/components/ui";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { play } from "@/lib/client/sfx";
 import { BackToBattle } from "@/components/game/BackToBattle";
+import { ItemIcon } from "@/components/game/ItemIcon";
+import type { Slot } from "@/lib/game/config";
+
+export type RaidWhich = "weekly" | "daily";
 
 interface RaidState {
   id: string;
+  kind: "weekly" | "event" | "daily";
   weekKey: string;
   boss: { id: string; name: string; sprite: string; fallbackSprite: string; intro: string; taunt: string; exclusive: string };
   hp: number;
@@ -30,9 +35,27 @@ interface RaidState {
   fightsPerDay: number;
   /** a bonus event boss (after the weekly boss died): everyone who helps gets its pet if it dies in time */
   event: { rewardPet: { name: string; sprite: string } } | null;
+  /** a themed daily raid: today's cosmetic prize and the whole set */
+  theme: { set: string; prize: { id: string; name: string; slot: Slot }; pieces: { id: string; name: string; slot: Slot; dayKey: string; boss: string; owned: boolean }[] } | null;
+  xpPerFight: number;
   support: { name: string; icon: string; desc: string; readyAt: string | null };
   celebrate: boolean;
 }
+
+/** Weekly raid / Daily raid switch. */
+function RaidTabs({ which }: { which: RaidWhich }) {
+  return (
+    <nav aria-label="Raids" className="grid grid-cols-2 gap-1.5">
+      {(["weekly", "daily"] as const).map((w) => (
+        <Link key={w} href={w === "daily" ? "/raid?raid=daily" : "/raid"} scroll={false} aria-current={which === w ? "page" : undefined} className={cn("btn-pixel py-2 text-center font-pixel text-[13px]", which === w ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>
+          {w === "daily" ? "☀ Daily raid" : "🐉 Weekly raid"}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+
+const weekday = (dayKey: string) => new Date(`${dayKey}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" });
 
 const fmt = (n: number) => n.toLocaleString("en-US");
 function left(iso: string, now: number) {
@@ -41,7 +64,8 @@ function left(iso: string, now: number) {
   return d > 0 ? `${d}d ${h}h` : h > 0 ? `${h}h ${m}m` : `${m}m`;
 }
 
-export function RaidClient() {
+export function RaidClient({ which }: { which: RaidWhich }) {
+  const q = which === "daily" ? "?raid=daily" : "";
   const { hero, refresh } = useGame();
   const router = useRouter();
   const toast = useToast();
@@ -50,12 +74,12 @@ export function RaidClient() {
   const [sprite, setSprite] = useState<string | null>(null);
 
   const load = useCallback(async () => {
-    const r = await fetch("/api/raid");
+    const r = await fetch(`/api/raid${q}`);
     if (r.ok) setRaid((await r.json()) as RaidState);
-  }, []);
+  }, [q]);
   useEffect(() => {
     let alive = true;
-    void fetch("/api/raid").then(async (r) => r.ok && alive && setRaid((await r.json()) as RaidState));
+    void fetch(`/api/raid${q}`).then(async (r) => r.ok && alive && setRaid((await r.json()) as RaidState));
     const iv = setInterval(() => {
       setNow(Date.now());
     }, 30_000);
@@ -65,7 +89,7 @@ export function RaidClient() {
       clearInterval(iv);
       clearInterval(poll);
     };
-  }, [load]);
+  }, [load, q]);
   // use the raid art when it exists, else a stand-in monster
   useEffect(() => {
     if (!raid) return;
@@ -76,7 +100,7 @@ export function RaidClient() {
   }, [raid?.boss.sprite, raid?.boss.fallbackSprite, raid]);
 
   async function support() {
-    const r = await fetch("/api/raid/support", { method: "POST" });
+    const r = await fetch(`/api/raid/support${q}`, { method: "POST" });
     const d = await r.json();
     if (!r.ok) return toast(d.error ?? "Could not cast.", "error");
     play("upgrade");
@@ -91,7 +115,8 @@ export function RaidClient() {
     void refresh();
   }
 
-  if (!raid) return <p className="p-6 text-center font-pixel">Summoning the raid boss…</p>;
+  if (!raid) return <div className="space-y-4 px-3 pt-3 lg:px-0"><BackToBattle /><RaidTabs which={which} /><p className="p-6 text-center font-pixel">Summoning the raid boss…</p></div>;
+  const daily = raid.kind === "daily";
   const pct = raid.maxHp ? (raid.hp / raid.maxHp) * 100 : 0;
   const damaged = 1 - raid.hp / Math.max(1, raid.maxHp);
   const total = raid.meter.reduce((a, m) => a + m.total, 0) || 1;
@@ -100,11 +125,12 @@ export function RaidClient() {
   return (
     <div className="space-y-4 px-3 pb-8 pt-3 lg:px-0">
       <BackToBattle />
+      <RaidTabs which={which} />
       {/* boss stage */}
       <section aria-label="Raid boss" className="relative overflow-hidden rounded-[10px] border-4 border-[#3a1f2a] bg-[radial-gradient(ellipse_at_50%_80%,#5a2a3a_0%,#2a1622_55%,#140a12_100%)] p-3 shadow-[0_4px_0_#1a0c12]">
         <div className="flex items-start justify-between gap-2">
           <div>
-            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">{raid.event ? "🩸 EVENT RAID" : "WEEKLY RAID"} · {raid.phases[raid.phase]?.name}</p>
+            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">{daily ? (raid.theme ? `☀ DAILY RAID · ${raid.theme.set.toUpperCase()} WEEK` : "☀ DAILY RAID") : raid.event ? "🩸 EVENT RAID" : "WEEKLY RAID"} · {raid.phases[raid.phase]?.name}</p>
             <h1 className="font-pixel text-[22px] text-white [text-shadow:2px_2px_0_#000]">{raid.boss.name}</h1>
           </div>
           <div className="text-right font-pixel text-[12px] text-[#ffe066]">
@@ -154,27 +180,50 @@ export function RaidClient() {
         </Panel>
       )}
 
+      {raid.theme && (
+        <Panel>
+          <div className="flex items-center gap-3">
+            <ItemIcon slot={raid.theme.prize.slot} tier="lasauge" cls={hero.cls} uniqueId={raid.theme.prize.id} size={64} label={raid.theme.prize.name} />
+            <p className="text-[13px]">
+              {raid.status === "killed" ? (
+                <>🎉 Done! Everyone who fought got the <b className="text-gold-300">{raid.theme.prize.name}</b>. Wear it from the ✨ Cosmetics tab in your Bag.</>
+              ) : (
+                <>Today&apos;s prize: <b className="text-gold-300">{raid.theme.prize.name}</b>. Kill {raid.boss.name} before midnight and <b>everyone who fought</b> gets it. A new piece of the {raid.theme.set} set every day!</>
+              )}
+            </p>
+          </div>
+          <ul className="mt-2 grid grid-cols-7 gap-1" aria-label={`${raid.theme.set} set`}>
+            {raid.theme.pieces.map((p) => (
+              <li key={p.id} className={cn("flex flex-col items-center rounded border-2 p-0.5", p.id === raid.theme!.prize.id ? "border-gold-400 bg-black/30" : "border-[#1d2224] bg-black/10", !p.owned && p.id !== raid.theme!.prize.id && "opacity-60")} title={`${p.name}: ${p.boss}, ${weekday(p.dayKey)}${p.owned ? " (owned)" : ""}`}>
+                <ItemIcon slot={p.slot} tier="lasauge" cls={hero.cls} uniqueId={p.id} size={36} label={p.name} badge={p.owned ? <span aria-label="owned">✅</span> : undefined} />
+                <span className="font-pixel text-[9px] text-[#c9c3b6]">{weekday(p.dayKey)}</span>
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      )}
+
       {raid.status === "active" ? (
         <div className="grid grid-cols-2 gap-2">
-          <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push("/raid/fight")} icon="⚔">Fight ({raid.fightsLeft}/{raid.fightsPerDay})</Button>
+          <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push(`/raid/fight${q}`)} icon="⚔">Fight ({raid.fightsLeft}/{raid.fightsPerDay})</Button>
           <Button size="lg" variant="green" disabled={!supportReady} onClick={support} icon={raid.support.icon}>
             {supportReady ? raid.support.name : `Ready in ${left(raid.support.readyAt!, now)}`}
           </Button>
           <p className="col-span-2 text-center text-[12px] text-[#c9c3b6]">
-            {raid.support.icon} <b>{raid.support.name}</b>: {raid.support.desc} Lasts 2 hours for everyone. · Correct daily answers also strike the boss — rarer answers hit harder!
+            ✨ Each raid fight that hits gives <b>{fmt(raid.xpPerFight)} XP</b>. · {raid.support.icon} <b>{raid.support.name}</b>: {raid.support.desc} Lasts 2 hours for everyone.{daily ? "" : " · Correct daily answers also strike the boss — rarer answers hit harder!"}
           </p>
         </div>
       ) : (
         <Panel className="text-center">
           {raid.status === "killed" ? (
-            <p className="text-[14px]">💀 Killed by <b>{raid.killer}</b>! Loot went to everyone who helped. A new boss arrives Monday.</p>
+            <p className="text-[14px]">💀 Killed by <b>{raid.killer}</b>! Loot went to everyone who helped. {daily ? "A new boss arrives at midnight." : "A new boss arrives Monday."}</p>
           ) : (
-            <p className="text-[14px]">{raid.boss.taunt} No loot this week — a new boss arrives Monday.</p>
+            <p className="text-[14px]">{raid.boss.taunt} {daily ? "No loot today — a new boss arrives at midnight." : "No loot this week — a new boss arrives Monday."}</p>
           )}
         </Panel>
       )}
 
-      {raid.status === "active" && <RaidNightPanel fightsLeft={raid.fightsLeft} />}
+      {raid.status === "active" && !daily && <RaidNightPanel fightsLeft={raid.fightsLeft} />}
 
       <div className="lg:grid lg:grid-cols-2 lg:gap-4">
         <Panel title="Damage Meter" className="mt-8">

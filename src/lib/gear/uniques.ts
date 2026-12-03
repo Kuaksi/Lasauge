@@ -182,6 +182,21 @@ export const PERSONAL_COSMETICS: UniqueDef[] = [
 ];
 for (const u of PERSONAL_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
+/**
+ * Daily-raid cosmetic sets: each themed daily raid drops one piece to everyone who fought it (see
+ * DAILY_THEMES in lib/raid/config.ts). Art in scripts/sprites/pixelart/hero/uniques-gundam.ts.
+ */
+export const RAID_COSMETICS: (UniqueDef & { set: string })[] = [
+  { id: "gundam-helmet", set: "Gundam", name: "V-Fin Gundam Helmet", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Amuro, launching! (Gundam)", look: "white helmet with a yellow V-fin, green eyes and a red chin" },
+  { id: "gundam-chest", set: "Gundam", name: "Core Block Chestplate", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Luna Titanium, of course. (Gundam)", look: "blue chest with yellow vents and white shoulders" },
+  { id: "gundam-gloves", set: "Gundam", name: "Manipulator Gauntlets", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Steady hands on the beam saber. (Gundam)", look: "white forearms with grey mechanical hands" },
+  { id: "gundam-belt", set: "Gundam", name: "V-Waist Armor", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. The V stands for Victory. (Gundam)", look: "red waist with a yellow V and white skirt plates" },
+  { id: "gundam-pants", set: "Gundam", name: "Mobile Suit Leg Armor", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. 18 meters tall, give or take. (Gundam)", look: "white leg armor with panel lines" },
+  { id: "gundam-boots", set: "Gundam", name: "Thruster Feet", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Built for atmospheric re-entry. (Gundam)", look: "chunky red and white mech feet with thrusters" },
+  { id: "gundam-shield", set: "Gundam", name: "Federation Shield", slot: "offhand", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Blocks a Zaku bazooka. Once. (Gundam)", look: "red and white shield with a yellow star" },
+];
+for (const u of RAID_COSMETICS) LASAUGE_BY_ID[u.id] = u;
+
 /** The Shop: cosmetics sold one piece at a time, for 🪙 gold OR 💠 Essence. Weapons are for one class each. */
 export interface ShopPrice { gold: number; essence: number }
 /** every class weapon costs the same */

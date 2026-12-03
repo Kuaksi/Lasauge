@@ -110,12 +110,56 @@ export const EVENT_BOSSES: EventBossDef[] = [
     rewardPet: { id: "pet-venom", name: "Venom", sprite: "pet-venom", blurb: "We are Venom! Reward for everyone who fought Carnage. Hits bosses extra hard." },
   },
 ];
-export const ALL_RAID_BOSSES: RaidBossDef[] = [...RAID_BOSSES, ...EVENT_BOSSES];
+/**
+ * Daily raid: a second, smaller raid next to the weekly one. A new boss every day at the reset (00:00 Eastern),
+ * its own shared HP sized so the group can kill it the same day, and its own fights per day. Kill it and
+ * everyone who took part gets loot — or, on a themed day, that day's cosmetic piece.
+ */
+export const DAILY_RAID = {
+  fightsPerDay: 3,
+  /** shared HP = Σ active players' expected damage per fight × fightsPerDay × this (about half of us showing up) */
+  hpShare: 0.5,
+  minHp: 20_000,
+  /** loot tier on non-themed days, for everyone who dealt damage or cast a support skill */
+  lootTier: "epic" as Tier,
+};
+
+/** A themed daily raid: on `dayKey` this boss is the daily raid and every raider gets `cosmetic` when it dies. */
+export interface DailyThemeDef { dayKey: string; set: string; cosmetic: string; boss: RaidBossDef }
+const zeon = (dayKey: string, cosmetic: string, boss: Omit<RaidBossDef, "fallbackSprite" | "zone" | "exclusive"> & { zone?: number }): DailyThemeDef => ({
+  dayKey,
+  set: "Gundam",
+  cosmetic,
+  boss: { fallbackSprite: "raid-respawn", zone: 4, exclusive: "Newtype", ...boss },
+});
+/** Gundam week: 7 days, 7 Zeon mobile suits, 7 pieces of the Gundam cosmetic set (lib/gear/uniques.ts). */
+export const DAILY_THEMES: DailyThemeDef[] = [
+  zeon("2026-12-03", "gundam-helmet", { id: "zaku", name: "Zaku II", sprite: "raid-zaku", mechanic: "enrage", intro: "A Zaku II drops from orbit, mono-eye sweeping the square. Shoot it down for the Gundam Helmet!", taunt: "The Zaku fires its thrusters and retreats to its Musai." , monster: { hpMult: 1, atkMult: 1, armorMult: 1, interval: 15 } }),
+  zeon("2026-12-04", "gundam-chest", { id: "char-zaku", name: "Char's Zaku", sprite: "raid-char-zaku", mechanic: "enrage", intro: "A red Zaku moves three times faster than the others. The Red Comet is here! Down it for the Gundam Chestplate.", taunt: "Char escapes. 'I can't let you win... not yet.'", monster: { hpMult: 1, atkMult: 1.1, armorMult: 1, interval: 13 } }),
+  zeon("2026-12-05", "gundam-gloves", { id: "gouf", name: "Gouf", sprite: "raid-gouf", mechanic: "root", intro: "A blue Gouf cracks its heat rod — it ROOTS you in place. Beat it for the Gundam Gauntlets!", taunt: "The Gouf sheathes its heat sword and walks off into the dust." , monster: { hpMult: 1, atkMult: 1.1, armorMult: 1.05, interval: 15 } }),
+  zeon("2026-12-06", "gundam-belt", { id: "dom", name: "Dom", sprite: "raid-dom", mechanic: "breath", intro: "Three Doms hover in a Jet Stream Attack! Watch for the bazooka BLAST. Beat it for the Gundam V-Waist.", taunt: "The Doms skate away on their hover jets.", monster: { hpMult: 1, atkMult: 1.1, armorMult: 1.15, interval: 16 } }),
+  zeon("2026-12-07", "gundam-pants", { id: "acguy", name: "Acguy", sprite: "raid-acguy", mechanic: "enrage", intro: "An Acguy waddles out of the river. It looks friendly. It is not. Beat it for the Gundam Leg Armor!", taunt: "The Acguy waddles back into the river. Bloop.", zone: 1, monster: { hpMult: 1, atkMult: 1, armorMult: 1.1, interval: 15 } }),
+  zeon("2026-12-08", "gundam-boots", { id: "gelgoog", name: "Gelgoog", sprite: "raid-gelgoog", mechanic: "weakness", intro: "A crimson Gelgoog spins its beam naginata — match its weakness! Beat it for the Gundam Thruster Feet.", taunt: "The Gelgoog boosts away into the debris field.", monster: { hpMult: 1, atkMult: 1.15, armorMult: 1.05, interval: 15, magic: true } }),
+  zeon("2026-12-09", "gundam-shield", { id: "zeong", name: "Zeong", sprite: "raid-zeong", mechanic: "breath", intro: "The legless Zeong rises over A Baoa Qu. 'Legs are just decorations!' Watch for its finger BEAMS. Beat it for the Gundam Shield!", taunt: "The Zeong's head detaches and flies off into the dark.", monster: { hpMult: 1, atkMult: 1.2, armorMult: 1.1, interval: 15, magic: true } }),
+];
+export const dailyThemeFor = (dayKey: string): DailyThemeDef | undefined => DAILY_THEMES.find((t) => t.dayKey === dayKey);
+/** The daily raid's boss for a day: the themed boss, else one of the raid bosses (never the same as yesterday). */
+export function dailyBossFor(dayKey: string): RaidBossDef {
+  const theme = dailyThemeFor(dayKey);
+  if (theme) return theme.boss;
+  const days = Math.round((Date.parse(`${dayKey}T12:00:00Z`) - Date.parse("2026-11-30T12:00:00Z")) / 86_400_000);
+  return RAID_BOSSES[((days % RAID_BOSSES.length) + RAID_BOSSES.length) % RAID_BOSSES.length];
+}
+
+/** XP for one raid fight that hits the boss: a boss clear of the hero's campaign tier (see combat/stages.ts). */
+export const raidFightXp = (tierStage: number) => Math.round((30 + tierStage * 7) * 3);
+
+export const ALL_RAID_BOSSES: RaidBossDef[] = [...RAID_BOSSES, ...EVENT_BOSSES, ...DAILY_THEMES.map((t) => t.boss)];
 export const raidBossById = (id: string): RaidBossDef => ALL_RAID_BOSSES.find((b) => b.id === id) ?? RAID_BOSSES[0];
 export const eventBossById = (id: string): EventBossDef | undefined => EVENT_BOSSES.find((b) => b.id === id);
 export const eventBossForWeek = (weekKey: string): EventBossDef | undefined => EVENT_BOSSES.find((b) => b.weekKey === weekKey);
 /** Raid fights per day against this boss. */
-export const fightsPerDayFor = (bossId: string) => eventBossById(bossId)?.fightsPerDay ?? RAID.fightsPerDay;
+export const fightsPerDayFor = (bossId: string, kind = "weekly") => (kind === "daily" ? DAILY_RAID.fightsPerDay : eventBossById(bossId)?.fightsPerDay ?? RAID.fightsPerDay);
 
 /** Phases by remaining shared HP: ≥75%, 50–75%, 25–50%, <25%. */
 export interface RaidPhase {
