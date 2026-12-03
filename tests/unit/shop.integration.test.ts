@@ -26,7 +26,8 @@ describe("shop", () => {
       expect(u.price.essence).toBeGreaterThanOrEqual(1000);
     }
     expect(new Set(SHOP_COSMETICS.map((u) => u.price.gold)).size).toBeGreaterThan(4);
-    // one weapon per class
+    // one weapon per class, all the same price
+    expect(new Set(SHOP_COSMETICS.filter((u) => u.slot === "weapon").map((u) => `${u.price.gold}/${u.price.essence}`)).size).toBe(1);
     expect(SHOP_COSMETICS.filter((u) => u.slot === "weapon").map((u) => u.cls).sort()).toEqual(["hunter", "rogue", "shaman", "warrior", "wizard"]);
   });
 
