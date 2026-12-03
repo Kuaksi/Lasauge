@@ -118,7 +118,7 @@ export function HeroClient() {
             </p>
           </div>
           {aura && (
-            <span className={cn("border-2 border-[#1d2224] px-2 py-0.5 font-pixel text-[11px] text-white", aura.id === "legendary" ? "glow-legendary bg-[#d9731f]" : aura.id === "saiyan" ? "glow-legendary bg-[#e0a800]" : "glow-mythic bg-[#b81f3a]")}>
+            <span className={cn("border-2 border-[#1d2224] px-2 py-0.5 font-pixel text-[11px] text-white", aura.id === "legendary" ? "glow-legendary bg-[#d9731f]" : aura.id === "saiyan" ? "glow-legendary bg-[#e0a800]" : aura.id === "creator" ? "glow-creator" : "glow-mythic bg-[#b81f3a]")}>
               {aura.name}
             </span>
           )}

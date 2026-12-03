@@ -57,6 +57,14 @@ const COSMETIC_GIFTS: { key: string; names: string[]; set: string; ids?: string[
     subject: "😇 A pair of Angel Wings",
     body: "Kuaksi,\n\nEvery creator deserves wings. These Angel Wings were made just for you: nobody else has them.\n\nWear them from the ✨ Cosmetics tab in your Bag (they go in the cape slot and don't change your stats).\n\n— Lasauge",
   },
+  {
+    key: "gift-kuaksi-creator-aura",
+    names: ["Kuaksi"],
+    set: "Creator's Spark",
+    ids: ["creator-spark"],
+    subject: "✦ The Creator Aura",
+    body: "Kuaksi,\n\nBefore there was a town, a dungeon or a single slime, there was a spark. This is it.\n\nThe CREATOR'S SPARK is a ring that wakes the Creator Aura · Genesis: a living galaxy around you, stars twinkling in it, a golden halo over your head, three little worlds orbiting you and a constellation ring under your feet. Nobody else in the game will ever have it.\n\nWear it from the ✨ Cosmetics tab in your Bag (ring slot, no stat change). Everyone in town will see it.\n\n— Lasauge",
+  },
 ];
 
 /** Town vehicles, by letter. */

@@ -4,6 +4,8 @@
  *   • Mythic — an exotic aura themed on the game the Mythic item references (holy light, dark frost,
  *     energy shield, star power, radiant neon, dragon fire…). The first Mythic in slot order picks it.
  *   • Wife Aggro (LASAUGE!) — a Super Saiyan aura: tall golden flames and crackling blue lightning.
+ *   • Creator's Spark (Kuaksi only) — GENESIS: a living galaxy with twinkling stars, a golden halo,
+ *     three little worlds orbiting the hero and a constellation ring at the feet.
  * Other LASAUGE! cosmetics give no aura.
  */
 import { UNIQUE_BY_ID } from "@/lib/gear/uniques";
@@ -32,6 +34,12 @@ export interface AuraStyle {
   runes: RGB | "rainbow" | null;
   /** blue lightning arcs (Super Saiyan 2!) */
   lightning: boolean;
+  /** white stars twinkling inside the glow */
+  twinkle?: boolean;
+  /** a glowing halo over the head */
+  halo?: RGB;
+  /** little worlds orbiting the hero (passing behind and in front) */
+  orbits?: RGB[];
 }
 
 export function hsl(h: number, l = 60): RGB {
@@ -94,6 +102,17 @@ export const AURAS: Record<string, AuraStyle> = {
     id: "saiyan", name: "⚡ Super Saiyan Aura", radius: 5, spikes: 11, alpha: 1, speed: 2.2,
     color: (_t, _x, y, f) => mix([255, 160, 0], [255, 240, 110], Math.min(1, f * 0.7 + (64 - y) / 160)), sparks: 0.8, sparkColor: () => pick(["#ffe14a", "#fff7b0", "#ffffff", "#7fd3ff"]), runes: [255, 220, 60], lightning: true,
   },
+  // Kuaksi, the Creator — GENESIS: a living galaxy (violet → magenta → cyan), stars, halo, orbiting worlds
+  creator: {
+    id: "creator", name: "✦ Creator Aura · Genesis", radius: 4, spikes: 6, alpha: 1, speed: 1.1,
+    color: (t, x, y, f) => {
+      const k = 0.5 + 0.5 * Math.sin(t / 900 + y / 7 - x / 11);
+      const base = k < 0.5 ? mix([70, 30, 210], [190, 50, 255], k * 2) : mix([190, 50, 255], [255, 80, 200], (k - 0.5) * 2);
+      return f > 0.85 ? mix(base, [110, 235, 255], 0.65) : base;
+    },
+    sparks: 0.75, sparkColor: () => pick(["#ffffff", "#fff3b0", "#a8f4ff", "#ff9af0", "#c9a8ff"]), runes: "rainbow", lightning: false,
+    twinkle: true, halo: [255, 214, 90], orbits: [[255, 210, 80], [90, 220, 255], [255, 110, 220]],
+  },
 };
 
 const FRANCHISE_AURA: Record<string, keyof typeof AURAS> = {
@@ -118,6 +137,7 @@ export function franchiseOf(uniqueId: string): string | null {
 const SLOT_ORDER = ["weapon", "chest", "helmet", "offhand", "cape", "amulet", "ring", "gloves", "pants", "boots", "belt"] as const;
 
 export function auraFor(gear: EquippedTiers): AuraStyle | null {
+  if (String(gear.ring ?? "").endsWith("@creator-spark")) return AURAS.creator;
   if (String(gear.ring ?? "").endsWith("@wife-aggro")) return AURAS.saiyan;
   for (const slot of SLOT_ORDER) {
     const k = gear[slot];

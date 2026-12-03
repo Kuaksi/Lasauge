@@ -178,6 +178,7 @@ for (const u of FUNNY_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 export const PERSONAL_COSMETICS: UniqueDef[] = [
   { id: "big-eggplant", name: "Nerrry's Third Leg", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Nerrry. Size matters, and Nerrry never had to worry. 🍆", look: "a giant shiny black eggplant costume worn around the legs" },
   { id: "angel-wings", name: "Angel Wings", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Made for Kuaksi, the Creator. Heaven sent.", look: "big white feathered angel wings" },
+  { id: "creator-spark", name: "Creator's Spark", slot: "ring", cls: null, tier: "lasauge", effect: "Cosmetic · Creator Aura", lore: "Made for Kuaksi, the Creator. The first light of the Lasauge world, still burning.", look: "a gold ring holding a tiny swirling galaxy" },
 ];
 for (const u of PERSONAL_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 

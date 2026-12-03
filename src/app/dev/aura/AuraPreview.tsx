@@ -45,6 +45,7 @@ const AURA_GEAR: [string, EquippedTiers][] = [
   ["Minecraft", { gloves: "mythic@pickaxe-gauntlets" }],
   ["AC/FF", { helmet: "mythic@creed-hood" }],
   ["Wife Aggro", { ring: "lasauge@wife-aggro" }],
+  ["Creator", { ring: "lasauge@creator-spark", cape: "lasauge@angel-wings" }],
 ];
 function AurasShowcase() {
   return (

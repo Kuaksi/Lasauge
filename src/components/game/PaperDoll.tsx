@@ -25,6 +25,12 @@ export interface PaperDollProps {
 
 const IDLE: PoseName[] = ["idle0", "idle1", "idle2", "idle3"];
 
+/** cheap deterministic 0–1 noise for twinkling stars */
+const starHash = (x: number, y: number, k: number) => {
+  const n = Math.sin(x * 127.1 + y * 311.7 + k * 74.7) * 43758.5453;
+  return n - Math.floor(n);
+};
+
 interface Spark { x: number; y: number; vx: number; vy: number; life: number; color: string; size: number }
 
 /** Distance-to-silhouette rings (1..maxR px) for each pose frame of a composited sheet. */
@@ -133,7 +139,9 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
           // flames flicker upward: phase depends on y and time
           const flick = 0.55 + 0.45 * Math.sin((t * sp) / 110 + y * 0.9 + x * 0.35);
           const alpha = (1 - (r - 1) / (aura.radius + 0.5)) * flick * aura.alpha;
-          const [cr, cg, cb] = aura.color(t, x, y, flick);
+          let [cr, cg, cb] = aura.color(t, x, y, flick);
+          // twinkling stars: a few glow pixels flash white for a moment
+          if (aura.twinkle && starHash(x, y, Math.floor(t / 160)) < 0.05) [cr, cg, cb] = [255, 255, 255];
           d[o] = cr;
           d[o + 1] = cg;
           d[o + 2] = cb;
@@ -193,6 +201,67 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
       }
     };
 
+    /** head top (y) and centre (x) of the silhouette, per pose (for the halo) */
+    const heads = new Map<number, { x: number; y: number }>();
+    const headFor = (poseIdx: number) => {
+      let h = heads.get(poseIdx);
+      if (h || !rings) return h;
+      const dist = rings[poseIdx];
+      let top = -1;
+      for (let y = 0; y < FRAME && top < 0; y++) for (let x = 0; x < FRAME; x++) if (dist[y * FRAME + x] === 0) { top = y; break; }
+      let sx = 0, n = 0;
+      for (let y = top; y < top + 6; y++) for (let x = 0; x < FRAME; x++) if (dist[y * FRAME + x] === 0) { sx += x; n++; }
+      h = { x: n ? sx / n : 32, y: top };
+      heads.set(poseIdx, h);
+      return h;
+    };
+
+    const px = (x: number, y: number, c: number[], a: number) => {
+      ctx.fillStyle = `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a})`;
+      ctx.fillRect(Math.round(x) * scale, Math.round(y) * scale, scale, scale);
+    };
+
+    /** a golden halo floating over the head, a bright glint running around it */
+    const drawHalo = (poseIdx: number, now: number) => {
+      if (!aura?.halo) return;
+      const h = headFor(poseIdx);
+      if (!h || h.y < 0) return;
+      const t = reduced ? 0 : now;
+      const cx = h.x, cy = h.y - 4 + (reduced ? 0 : Math.round(Math.sin(t / 500))), rx = 6.5, ry = 1.8;
+      const glint = (t / 220) % 28;
+      const [r, g, b] = aura.halo;
+      for (let k = 0; k < 28; k++) {
+        const a = (k / 28) * Math.PI * 2;
+        const near = Math.min(Math.abs(k - glint), 28 - Math.abs(k - glint));
+        // solid gold ring (darker on the far side), with a white glint running around it
+        const c = near < 1.5 ? [255, 255, 240] : Math.sin(a) < 0 ? [r * 0.8, g * 0.75, b * 0.6] : aura.halo;
+        px(cx + Math.cos(a) * rx, cy + Math.sin(a) * ry, c, 1);
+      }
+    };
+
+    /** little worlds circling the hero; `front` picks the half of the orbit nearer the viewer */
+    const drawOrbits = (now: number, front: boolean) => {
+      if (!aura?.orbits) return;
+      const t = reduced ? 0 : now;
+      const n = aura.orbits.length;
+      aura.orbits.forEach((c, i) => {
+        const a = t / 650 + (i * Math.PI * 2) / n;
+        if (Math.sin(a) > 0 !== front) return;
+        // below the face: around the chest, waist and knees
+        const cx = 32, cy = [50, 54, 57][i % 3], rx = [21, 19, 17][i % 3], ry = 5;
+        // fading trail, then the world itself (2×2 with a bright core)
+        for (let k = 6; k >= 1; k--) {
+          const b = a - k * 0.09;
+          px(cx + Math.cos(b) * rx, cy + Math.sin(b) * ry, c, 0.55 * (1 - k / 7));
+        }
+        const x = Math.round(cx + Math.cos(a) * rx), y = Math.round(cy + Math.sin(a) * ry);
+        ctx.globalCompositeOperation = "lighter";
+        px(x - 1, y, c, 0.5); px(x + 2, y + 1, c, 0.5); px(x, y - 1, c, 0.5); px(x + 1, y + 2, c, 0.5);
+        ctx.globalCompositeOperation = "source-over";
+        px(x, y, c, 1); px(x + 1, y, c, 1); px(x, y + 1, c, 1); px(x + 1, y + 1, [255, 255, 255], 1);
+      });
+    };
+
     const draw = (now: number) => {
       const p = pose ?? (animate && !reduced ? IDLE[frame % IDLE.length] : "idle0");
       const blinking = now < blinkUntil;
@@ -204,8 +273,11 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
         ctx.scale(-1, 1);
       }
       drawRunes(now);
+      drawOrbits(now, false);
       drawAura(poseIdx, now);
       ctx.drawImage(sheet, poseIdx * FRAME, blinking ? FRAME : 0, FRAME, FRAME, 0, 0, FRAME * scale, FRAME * scale);
+      drawHalo(poseIdx, now);
+      drawOrbits(now, true);
       for (const sp of sparks) {
         ctx.globalAlpha = Math.max(0, sp.life);
         ctx.fillStyle = sp.color;

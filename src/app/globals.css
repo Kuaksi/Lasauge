@@ -243,6 +243,10 @@ canvas.pixelated {
 @media (prefers-reduced-motion: reduce) {
   .glow-epic, .shine-legendary::after, .shine-legendary::before { animation: none; }
 }
+/* Creator aura badge: a slowly drifting galaxy gradient */
+.glow-creator { background: linear-gradient(90deg, #3b1f8f, #a83cff, #ff5cc8, #2fb8ff, #3b1f8f); background-size: 300% 100%; animation: creator-drift 5s linear infinite, glow-pulse 1.6s steps(6) infinite; --glow: #c07bff; }
+@keyframes creator-drift { from { background-position: 0% 0; } to { background-position: 300% 0; } }
+@media (prefers-reduced-motion: reduce) { .glow-creator { animation: none; } }
 .glow-mythic { animation: glow-pulse 1.2s steps(6) infinite, hue-cycle 4s linear infinite; --glow: #ff4d5e; }
 @keyframes glow-pulse {
   0%, 100% { filter: drop-shadow(0 0 2px var(--glow)); }
