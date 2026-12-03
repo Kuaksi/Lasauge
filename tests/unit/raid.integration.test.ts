@@ -136,6 +136,19 @@ describe("weekly raid", () => {
 
     const a = await makeCharacter(20), b = await makeCharacter(21), idle = await makeCharacter(22);
     expect(fightsPerDayFor("carnage")).toBe(5);
+    // after the 5 fights: a bonus fight every hour, like the daily raid
+    await db.raid.update({ where: { id: raid.id }, data: { deadline: new Date(Date.now() + 3 * 86_400_000) } });
+    for (let i = 0; i < 5; i++) {
+      const f = await raidMod.startRaidFight(a, at);
+      await raidMod.finishRaidFight(a, f.fightId, autoPlay(f.seed, f.stage, f.profile).inputs);
+    }
+    const tired = await raidMod.raidState(a, at);
+    expect(tired.bonusFights).toBe(true);
+    expect(tired.fightsLeft).toBe(0);
+    await expect(raidMod.startRaidFight(a, at)).rejects.toThrow(/bonus fight is ready in/);
+    expect((await raidMod.raidState(a, new Date(Date.parse(tired.nextFightAt!) + 1000))).fightsLeft).toBe(1);
+    await db.raid.update({ where: { id: raid.id }, data: { hp: raid.maxHp } });
+    await db.raidContribution.deleteMany({ where: { raidId: raid.id } });
     await db.raid.update({ where: { id: raid.id }, data: { hp: 1500n } });
     await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, a, 600, "fight"));
     const kill = await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, b, 5000, "trivia"));

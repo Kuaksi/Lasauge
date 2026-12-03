@@ -124,7 +124,7 @@ export const DAILY_RAID = {
    * with their daily fights; bonus fights (below) let a smaller group get there too
    */
   hpShare: 1,
-  /** after your daily fights, one bonus fight every this long (they don't stack: 1h after your last fight) */
+  /** after your daily fights, one bonus fight every this long (they don't stack: 1h after your last fight). Event bosses too. */
   bonusFightMs: 60 * 60 * 1000,
   minHp: 20_000,
   /** loot tier on non-themed days, for everyone who dealt damage or cast a support skill */

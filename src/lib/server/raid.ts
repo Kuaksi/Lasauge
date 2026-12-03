@@ -324,14 +324,14 @@ async function themeView(c: Character, dayKey: string) {
 // ───────────── public API ─────────────
 
 /**
- * How many fights a hero has right now. Weekly/event: the daily allowance. Daily raid: the 3 daily fights, then a
- * bonus fight every hour (ready 1 hour after your last fight; they don't stack).
+ * How many fights a hero has right now. Weekly raid: the daily allowance. Daily raid and event bosses: the daily
+ * fights, then a bonus fight every hour (ready 1 hour after your last fight; they don't stack).
  */
 async function fightsLeftFor(tx: Pick<typeof db, "raidFight">, raid: Pick<Raid, "id" | "bossId" | "kind">, characterId: string, now: Date) {
   const perDay = fightsPerDayFor(raid.bossId, raid.kind);
   const today = dayKeyFor(now);
   const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId, dayKey: today } });
-  if (used < perDay || raid.kind !== "daily") return { left: Math.max(0, perDay - used), perDay, nextAt: null as Date | null, bonus: false };
+  if (used < perDay || raid.kind === "weekly") return { left: Math.max(0, perDay - used), perDay, nextAt: null as Date | null, bonus: false };
   const last = await tx.raidFight.findFirst({ where: { raidId: raid.id, characterId, dayKey: today }, orderBy: { createdAt: "desc" }, select: { createdAt: true } });
   const nextAt = new Date((last?.createdAt.getTime() ?? 0) + DAILY_RAID.bonusFightMs);
   return { left: nextAt <= now ? 1 : 0, perDay, nextAt, bonus: true };

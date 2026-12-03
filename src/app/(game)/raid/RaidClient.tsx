@@ -35,7 +35,7 @@ interface RaidState {
   fightsPerDay: number;
   /** daily raid, all fights used: when the next hourly bonus fight is ready */
   nextFightAt: string | null;
-  /** daily raid: the 3 daily fights are used, now it's one bonus fight an hour */
+  /** daily raid / event boss: the daily fights are used, now it's one bonus fight an hour */
   bonusFights: boolean;
   /** a bonus event boss (after the weekly boss died): everyone who helps gets its pet if it dies in time */
   event: { rewardPet: { name: string; sprite: string } } | null;
@@ -178,7 +178,7 @@ export function RaidClient({ which }: { which: RaidWhich }) {
             {raid.status === "killed" ? (
               <>🎉 Done! Everyone who fought got <b className="text-[#ff4d5e]">{raid.event.rewardPet.name}</b> as a <b>Mythic pet</b>. Bring it to boss fights: it hits bosses extra hard.</>
             ) : (
-              <>Kill {raid.boss.name} before the weekly reset and <b>everyone who fought</b> gets <b className="text-[#ff4d5e]">{raid.event.rewardPet.name}</b>, a <b>Mythic pet</b> that hits bosses extra hard. {raid.fightsPerDay} fights a day for everyone!</>
+              <>Kill {raid.boss.name} before the weekly reset and <b>everyone who fought</b> gets <b className="text-[#ff4d5e]">{raid.event.rewardPet.name}</b>, a <b>Mythic pet</b> that hits bosses extra hard. {raid.fightsPerDay} fights a day for everyone, then a bonus fight every hour!</>
             )}
           </p>
         </Panel>
