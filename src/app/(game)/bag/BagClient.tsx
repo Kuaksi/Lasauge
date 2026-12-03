@@ -1,5 +1,5 @@
 "use client";
-import { FUNNY_COSMETICS, GIFT_COSMETICS, LASAUGE_ITEMS, PERSONAL_COSMETICS } from "@/lib/gear/uniques";
+import { FUNNY_COSMETICS, GIFT_COSMETICS, LASAUGE_ITEMS, PERSONAL_COSMETICS, SHOP_COSMETICS } from "@/lib/gear/uniques";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ItemCard } from "@/components/game/ItemCard";
 import { ItemIcon } from "@/components/game/ItemIcon";
@@ -195,7 +195,7 @@ export function BagClient() {
           <h2 className="font-pixel text-[16px]">LASAUGE! collection</h2>
           <p className="mb-2 text-[12px] text-[#6b4426]">Cosmetics don&apos;t change your stats or use bag space. Some are hidden around town…</p>
           <ul className="grid grid-cols-5 gap-1.5">
-            {[...LASAUGE_ITEMS, ...[...GIFT_COSMETICS, ...PERSONAL_COSMETICS, ...FUNNY_COSMETICS].filter((g) => ownedCosmetics.some((i) => i.cosmeticId === g.id))].map((u) => {
+            {[...LASAUGE_ITEMS, ...[...GIFT_COSMETICS, ...PERSONAL_COSMETICS, ...FUNNY_COSMETICS, ...SHOP_COSMETICS].filter((g) => ownedCosmetics.some((i) => i.cosmeticId === g.id))].map((u) => {
               const it = ownedCosmetics.find((i) => i.cosmeticId === u.id);
               return (
                 <li key={u.id}>

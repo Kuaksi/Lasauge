@@ -182,6 +182,25 @@ export const PERSONAL_COSMETICS: UniqueDef[] = [
 ];
 for (const u of PERSONAL_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
+/** The Shop: cosmetics sold one piece at a time, for 🪙 gold OR 💠 Essence. Weapons are for one class each. */
+export interface ShopPrice { gold: number; essence: number }
+export const SHOP_COSMETICS: (UniqueDef & { set: string; price: ShopPrice })[] = [
+  { id: "ff-dragoon-helm", set: "Final Fantasy", name: "Dragoon Helm", slot: "helmet", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 350, essence: 3500 }, lore: "Jump! And come down like a falling star. (Final Fantasy)", look: "sleek cobalt-blue dragon-head helm with a tall swept-back crest and a gold brow" },
+  { id: "ff-soldier-uniform", set: "Final Fantasy", name: "SOLDIER 1st Class Uniform", slot: "chest", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 500, essence: 5000 }, lore: "Embrace your dreams, and protect your honor. (Final Fantasy)", look: "dark navy sleeveless turtleneck with a big silver pauldron on one shoulder and crossed brown harness straps" },
+  { id: "ff-soldier-trousers", set: "Final Fantasy", name: "SOLDIER Trousers", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 250, essence: 2500 }, lore: "Standard issue, legendary wearer. (Final Fantasy)", look: "baggy dark navy combat trousers" },
+  { id: "ff-materia-bracers", set: "Final Fantasy", name: "Materia Bracers", slot: "gloves", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 200, essence: 2000 }, lore: "A glowing green orb hums in the slot. (Final Fantasy)", look: "black gloves with steel bracers, each holding a glowing green materia orb" },
+  { id: "ff-chocobo-boots", set: "Final Fantasy", name: "Chocobo Boots", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 150, essence: 1500 }, lore: "Kweh! (Final Fantasy)", look: "fluffy bright-yellow feathered boots with orange chocobo-toe tips" },
+  { id: "ff-materia-belt", set: "Final Fantasy", name: "Materia Belt", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 100, essence: 1000 }, lore: "Green, red, blue, yellow: collect them all. (Final Fantasy)", look: "brown leather belt with a silver buckle and four glowing materia orbs (green, red, blue, yellow)" },
+  { id: "ff-crystal-mantle", set: "Final Fantasy", name: "Crystal Mantle", slot: "cape", cls: null, tier: "lasauge", effect: "Cosmetic", price: { gold: 400, essence: 4000 }, lore: "The crystals chose you. (Final Fantasy)", look: "long crimson cape with a gold hem and a glowing blue crystal clasp" },
+  { id: "ff-buster-blade", set: "Final Fantasy", name: "Buster Blade", slot: "weapon", cls: "warrior", tier: "lasauge", effect: "Cosmetic", price: { gold: 700, essence: 7000 }, lore: "Bigger than its owner. Exactly as intended. (Final Fantasy)", look: "a huge broad steel cleaver-sword with two round holes near the hilt and a wrapped grip" },
+  { id: "ff-mage-masher", set: "Final Fantasy", name: "Mage Mashers", slot: "weapon", cls: "rogue", tier: "lasauge", effect: "Cosmetic", price: { gold: 600, essence: 6000 }, lore: "Steal first, ask later. (Final Fantasy)", look: "a pair of curved silver daggers with gold guards and violet grips" },
+  { id: "ff-crystal-rod", set: "Final Fantasy", name: "Firaga Rod", slot: "weapon", cls: "wizard", tier: "lasauge", effect: "Cosmetic", price: { gold: 650, essence: 6500 }, lore: "Fire, Fira, Firaga. (Final Fantasy)", look: "a long golden rod topped by a caged crimson crystal with a small flame" },
+  { id: "ff-moogle-totem", set: "Final Fantasy", name: "Moogle Totem", slot: "weapon", cls: "shaman", tier: "lasauge", effect: "Cosmetic", price: { gold: 600, essence: 6000 }, lore: "Kupo! (Final Fantasy)", look: "a wooden totem mace topped with a little white moogle with tiny bat wings and a red pom-pom" },
+  { id: "ff-artemis-bow", set: "Final Fantasy", name: "Artemis Bow", slot: "weapon", cls: "hunter", tier: "lasauge", effect: "Cosmetic", price: { gold: 650, essence: 6500 }, lore: "Fired by moonlight. (Final Fantasy)", look: "an elegant silver-white bow with glowing blue crystal tips and a pale moonlight string" },
+];
+for (const u of SHOP_COSMETICS) LASAUGE_BY_ID[u.id] = u;
+export const SHOP_BY_ID: Record<string, (typeof SHOP_COSMETICS)[number]> = Object.fromEntries(SHOP_COSMETICS.map((u) => [u.id, u]));
+
 export const UNIQUE_BY_ID: Record<string, UniqueDef> = Object.fromEntries(UNIQUES.map((u) => [u.id, u]));
 
 /** Uniques a class can roll for a slot. */
