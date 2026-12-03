@@ -30,7 +30,7 @@ export function FightMenu() {
       icon: "🐉",
       title: "Raid",
       desc: "Team up against this week's raid boss. One HP bar for everyone.",
-      note: "3 raid fights a day",
+      note: "Raid fights every day",
       color: "from-[#6a2fa0] to-[#43206a]",
     },
   ];

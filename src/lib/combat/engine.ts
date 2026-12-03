@@ -37,7 +37,7 @@ export interface HeroProfile {
   specDmg: Record<string, number>;
   uniqueEffects: string[];
   /** companion pets brought to the fight (max 3) */
-  pets: { id: string; name: string; sprite: string; strike: number; grade?: string }[];
+  pets: { id: string; name: string; sprite: string; strike: number; grade?: string; /** × strike in boss fights */ bossStrike?: number }[];
   /** campaign fights: the Trivia Strike action is available */
   triviaStrike?: boolean;
   /** hit multipliers the server granted for each Trivia Strike, in order (from the answers' rarity) */
@@ -455,7 +455,7 @@ export class Battle {
     const frenzy = this.hero.buffs.petFrenzy > 0;
     const hits = (frenzy ? 2 : 1) * (this.has("Pet attacks twice") ? 2 : 1);
     // Hunters always fight beside their class companion; captured monster pets join every class.
-    const strikes = this.profile.pets.map((p) => p.strike);
+    const strikes = this.profile.pets.map((p) => p.strike * (this.stage.isBoss && p.bossStrike ? p.bossStrike : 1));
     if (this.profile.cls === "hunter") strikes.unshift(0.45 * (1 + this.profile.level * 0.02));
     for (const strike of strikes) {
       if (this.boss.hp <= 0) return;

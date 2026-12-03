@@ -9,6 +9,9 @@ const { db } = await import("@/lib/server/db");
 const raidMod = await import("@/lib/server/raid");
 const { autoPlay } = await import("@/lib/combat/engine");
 const { dayKeyFor } = await import("@/lib/time/day");
+const { EVENT_BOSSES, fightsPerDayFor } = await import("@/lib/raid/config");
+const { raidStage } = await import("@/lib/raid/fight");
+const { stageSpec } = await import("@/lib/combat/stages");
 
 const tag = `rd${Date.now()}`;
 const week = raidMod.weekKeyFor(dayKeyFor());
@@ -73,7 +76,7 @@ describe("weekly raid", () => {
       await expect(raidMod.finishRaidFight(c, start.fightId, run.inputs)).rejects.toThrow(/already finished/);
     }
     await expect(raidMod.startRaidFight(c)).rejects.toThrow(/3 raid fights/);
-    const raid = await db.raid.findUniqueOrThrow({ where: { weekKey: week } });
+    const raid = await db.raid.findUniqueOrThrow({ where: { weekKey_kind: { weekKey: week, kind: "weekly" } } });
     expect(Number(raid.hp)).toBe(10_000_000 - total);
   });
 
@@ -105,5 +108,33 @@ describe("weekly raid", () => {
     // only once, however much they play
     await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, striker, 1000, "fight"));
     expect((await db.character.findUniqueOrThrow({ where: { id: striker.id } })).titles.filter((t) => t === title)).toHaveLength(1);
+  });
+
+  it("Carnage event: appears once the week's boss is dead, 2,000,000 HP, 5 fights a day, Venom for every raider", async () => {
+    const ev = EVENT_BOSSES.find((b) => b.id === "carnage")!;
+    const at = new Date(`${ev.weekKey}T17:00:00Z`); // a day inside the event week
+    at.setUTCDate(at.getUTCDate() + 2);
+    await db.raid.deleteMany({ where: { weekKey: ev.weekKey } });
+    await db.raid.create({ data: { weekKey: ev.weekKey, bossId: "lagspike", maxHp: 1000n, hp: 0n, refDamage: 500, players: 3, status: "killed", killedAt: at, deadline: new Date(Date.now() + 3 * 86_400_000) } });
+    const raid = await raidMod.ensureRaid(at);
+    expect(raid.kind).toBe("event");
+    expect(raid.bossId).toBe("carnage");
+    expect(Number(raid.maxHp)).toBe(2_000_000);
+    expect((await raidMod.ensureRaid(at)).id).toBe(raid.id);
+
+    // as weak as the stage-1 Green Slime, whatever the hero's level
+    const stage = raidStage({ bossId: "carnage", phase: 0, buffs: [], tierStage: 40 });
+    expect(stage.enemies[0].attack).toBeLessThanOrEqual(Math.round(stageSpec(1).enemies[0].attack * 1.1) + 1);
+
+    const a = await makeCharacter(20), b = await makeCharacter(21), idle = await makeCharacter(22);
+    expect(fightsPerDayFor("carnage")).toBe(5);
+    await db.raid.update({ where: { id: raid.id }, data: { hp: 1500n } });
+    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, a, 600, "fight"));
+    const kill = await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, b, 5000, "trivia"));
+    expect(kill.killed).toBe(true);
+    const pets = await db.characterPet.findMany({ where: { petId: ev.rewardPet.id, characterId: { in: [a.id, b.id, idle.id] } } });
+    expect(pets.map((p) => p.characterId).sort()).toEqual([a.id, b.id].sort());
+    expect(pets.every((p) => p.grade === "mythic")).toBe(true);
+    await db.raid.deleteMany({ where: { weekKey: ev.weekKey } });
   });
 });

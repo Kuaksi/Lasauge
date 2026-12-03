@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Panel } from "@/components/ui";
 import { CLASSES, type ClassId } from "@/lib/character/classes";
 
-interface Row { weekKey: string; boss: string; status: string; killDay: number | null; mvp: string | null; killer: string | null; players: { name: string; cls: ClassId; damage: number; support: number }[] }
+interface Row { weekKey: string; kind: string; boss: string; status: string; killDay: number | null; mvp: string | null; killer: string | null; players: { name: string; cls: ClassId; damage: number; support: number }[] }
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
 export function RaidHistoryClient() {
@@ -16,7 +16,7 @@ export function RaidHistoryClient() {
     <div className="space-y-4 px-3 pb-8 pt-3 lg:px-0">
       <p><Link href="/raid" className="font-pixel text-[13px] text-[#8fd3ff] underline">← This week&apos;s raid</Link></p>
       {!rows ? <p className="text-center font-pixel">Loading…</p> : rows.map((r) => (
-        <Panel key={r.weekKey} title={`Week of ${r.weekKey}`} className="mt-8">
+        <Panel key={`${r.weekKey}-${r.kind}`} title={r.kind === "event" ? `Event · ${r.boss}` : `Week of ${r.weekKey}`} className="mt-8">
           <p className="font-pixel text-[15px]">{r.boss} — {r.status === "killed" ? `💀 killed on ${DAYS[r.killDay ?? 0]}` : r.status === "escaped" ? "🏃 escaped" : "⚔ in progress"}</p>
           {r.killer && <p className="text-[13px]">Kill Shot: <b>{r.killer}</b>{r.mvp && <> · MVP: <b>{r.mvp}</b> 👑</>}</p>}
           <ul className="mt-2 space-y-0.5 text-[13px]">

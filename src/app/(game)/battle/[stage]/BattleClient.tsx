@@ -14,7 +14,7 @@ import type { ClassId } from "@/lib/character/classes";
 import { Battle, POTIONS_PER_FIGHT, TRIVIA_STRIKE, loadoutDefs, type Action, type HeroProfile, type InputLog } from "@/lib/combat/engine";
 import { BUFFS, type AbilityDef, type BuffId } from "@/lib/combat/abilities";
 import { stageSpec, type StageSpec } from "@/lib/combat/stages";
-import { RAID_BOSSES } from "@/lib/raid/config";
+import { ALL_RAID_BOSSES } from "@/lib/raid/config";
 import { prefersReducedMotion } from "@/lib/client/prefs";
 import { play } from "@/lib/client/sfx";
 import type { ItemView } from "@/lib/server/run";
@@ -96,7 +96,7 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
         // raid art may not be deployed yet: fall back to a stand-in monster
         const sprite = fightStage.enemies[0].def.sprite;
         const ok = await new Promise<boolean>((done) => { const img = new Image(); img.onload = () => done(true); img.onerror = () => done(false); img.src = `/sprites/monsters/${sprite}.png`; });
-        if (!ok) fightStage = { ...fightStage, enemies: [{ ...fightStage.enemies[0], def: { ...fightStage.enemies[0].def, sprite: RAID_BOSSES.find((b) => b.sprite === sprite)?.fallbackSprite ?? "slime-king" } }] };
+        if (!ok) fightStage = { ...fightStage, enemies: [{ ...fightStage.enemies[0], def: { ...fightStage.enemies[0].def, sprite: ALL_RAID_BOSSES.find((b) => b.sprite === sprite)?.fallbackSprite ?? "slime-king" } }] };
       }
       setStage(fightStage);
       setSkills(loadoutDefs(data.profile));

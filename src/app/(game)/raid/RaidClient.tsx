@@ -27,6 +27,9 @@ interface RaidState {
   meter: { id: string; name: string; cls: ClassId; level: number; fight: number; trivia: number; support: number; total: number }[];
   log: { id: string; kind: string; text: string; at: string }[];
   fightsLeft: number;
+  fightsPerDay: number;
+  /** a bonus event boss (after the weekly boss died): everyone who helps gets its pet if it dies in time */
+  event: { rewardPet: { name: string; sprite: string } } | null;
   support: { name: string; icon: string; desc: string; readyAt: string | null };
   celebrate: boolean;
 }
@@ -101,7 +104,7 @@ export function RaidClient() {
       <section aria-label="Raid boss" className="relative overflow-hidden rounded-[10px] border-4 border-[#3a1f2a] bg-[radial-gradient(ellipse_at_50%_80%,#5a2a3a_0%,#2a1622_55%,#140a12_100%)] p-3 shadow-[0_4px_0_#1a0c12]">
         <div className="flex items-start justify-between gap-2">
           <div>
-            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">WEEKLY RAID · {raid.phases[raid.phase]?.name}</p>
+            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">{raid.event ? "🩸 EVENT RAID" : "WEEKLY RAID"} · {raid.phases[raid.phase]?.name}</p>
             <h1 className="font-pixel text-[22px] text-white [text-shadow:2px_2px_0_#000]">{raid.boss.name}</h1>
           </div>
           <div className="text-right font-pixel text-[12px] text-[#ffe066]">
@@ -138,9 +141,22 @@ export function RaidClient() {
         )}
       </section>
 
+      {raid.event && (
+        <Panel className="flex items-center gap-3">
+          <PetSprite sprite={raid.event.rewardPet.sprite} size={64} grade="mythic" label={`${raid.event.rewardPet.name}, the reward pet`} />
+          <p className="text-[13px]">
+            {raid.status === "killed" ? (
+              <>🎉 Done! Everyone who fought got <b className="text-[#ff4d5e]">{raid.event.rewardPet.name}</b> as a <b>Mythic pet</b>. Bring it to boss fights: it hits bosses extra hard.</>
+            ) : (
+              <>Kill {raid.boss.name} before the weekly reset and <b>everyone who fought</b> gets <b className="text-[#ff4d5e]">{raid.event.rewardPet.name}</b>, a <b>Mythic pet</b> that hits bosses extra hard. {raid.fightsPerDay} fights a day for everyone!</>
+            )}
+          </p>
+        </Panel>
+      )}
+
       {raid.status === "active" ? (
         <div className="grid grid-cols-2 gap-2">
-          <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push("/raid/fight")} icon="⚔">Fight ({raid.fightsLeft}/3)</Button>
+          <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push("/raid/fight")} icon="⚔">Fight ({raid.fightsLeft}/{raid.fightsPerDay})</Button>
           <Button size="lg" variant="green" disabled={!supportReady} onClick={support} icon={raid.support.icon}>
             {supportReady ? raid.support.name : `Ready in ${left(raid.support.readyAt!, now)}`}
           </Button>

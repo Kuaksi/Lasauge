@@ -52,5 +52,7 @@
  "raid-lagspike": 96,
  "raid-patchlich": 96,
  "raid-mimic": 96,
- "raid-respawn": 96
+ "raid-respawn": 96,
+ "raid-carnage": 96,
+ "pet-venom": 48
 }

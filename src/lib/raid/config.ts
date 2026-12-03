@@ -76,6 +76,47 @@ export const RAID_BOSSES: RaidBossDef[] = [
   { id: "respawn", name: "The Final Respawn", sprite: "raid-respawn", fallbackSprite: "humanoid-champion", mechanic: "root", intro: "The Final Respawn never stays down for long. It ROOTS you in place!", taunt: "The Final Respawn respawns somewhere far away. See you next week.", exclusive: "Respawn Denier", zone: 4, monster: { hpMult: 1, atkMult: 1.25, armorMult: 1.2, interval: 16 } },
 ];
 
+/**
+ * Event raids: a bonus boss that appears once a week's raid boss is dead, for the rest of that week (same
+ * weekly deadline). Fixed HP, its own fights per day, and a pet for everyone who took part if the group
+ * kills it before the reset.
+ */
+export interface EventBossDef extends RaidBossDef {
+  /** the week (Monday's day key) it appears in, after that week's raid boss dies */
+  weekKey: string;
+  hp: number;
+  fightsPerDay: number;
+  /** fight it like this campaign stage (1 = as weak as the Green Slime), whatever the hero's level */
+  tierStage: number;
+  /** every raider gets this pet (Mythic grade) when it dies */
+  rewardPet: { id: string; name: string; sprite: string; blurb: string };
+}
+export const EVENT_BOSSES: EventBossDef[] = [
+  {
+    id: "carnage",
+    weekKey: "2026-11-30",
+    name: "Carnage",
+    sprite: "raid-carnage",
+    fallbackSprite: "slime-king",
+    mechanic: "enrage",
+    intro: "A red symbiote crawls out of the raid boss's corpse. CARNAGE has 2,000,000 HP — everyone has 5 fights a day to bring it down before the weekly reset!",
+    taunt: "Carnage slithers into the sewers, laughing. The symbiote got away this time.",
+    exclusive: "Carnage Wrangler",
+    zone: 5,
+    monster: { hpMult: 1, atkMult: 1, armorMult: 1, interval: 14 },
+    hp: 2_000_000,
+    fightsPerDay: 5,
+    tierStage: 1,
+    rewardPet: { id: "pet-venom", name: "Venom", sprite: "pet-venom", blurb: "We are Venom! Reward for everyone who fought Carnage. Hits bosses extra hard." },
+  },
+];
+export const ALL_RAID_BOSSES: RaidBossDef[] = [...RAID_BOSSES, ...EVENT_BOSSES];
+export const raidBossById = (id: string): RaidBossDef => ALL_RAID_BOSSES.find((b) => b.id === id) ?? RAID_BOSSES[0];
+export const eventBossById = (id: string): EventBossDef | undefined => EVENT_BOSSES.find((b) => b.id === id);
+export const eventBossForWeek = (weekKey: string): EventBossDef | undefined => EVENT_BOSSES.find((b) => b.weekKey === weekKey);
+/** Raid fights per day against this boss. */
+export const fightsPerDayFor = (bossId: string) => eventBossById(bossId)?.fightsPerDay ?? RAID.fightsPerDay;
+
 /** Phases by remaining shared HP: ≥75%, 50–75%, 25–50%, <25%. */
 export interface RaidPhase {
   name: string;

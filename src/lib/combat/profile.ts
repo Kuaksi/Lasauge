@@ -60,7 +60,7 @@ export function buildProfile(name: string, cls: ClassId, level: number, equipped
     abilities: resolveLoadout(cls, talents, extras.loadout),
     specDmg: specBonuses(cls, talents),
     uniqueEffects: [...equipped.map((i) => i.uniqueEffect).filter((x): x is string => !!x), ...setEffects],
-    pets: party.map((p) => ({ id: p.id, name: p.name, sprite: p.sprite, strike: petPower(p, p.grade).strike, grade: p.grade })),
+    pets: party.map((p) => ({ id: p.id, name: p.name, sprite: p.sprite, strike: petPower(p, p.grade).strike, grade: p.grade, ...(p.bossStrike ? { bossStrike: p.bossStrike } : {}) })),
   };
 }
 

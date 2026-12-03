@@ -5,7 +5,7 @@ import { fromDbClass } from "@/lib/character/classes";
 import { ARENA } from "@/lib/arena/config";
 import { triviaWinner, type DuelAnswer } from "@/lib/arena/trivia";
 import { Battle, choose, type Action, type BattleEvent } from "@/lib/combat/engine";
-import { RAID, RAID_BOSSES, phaseFor, type SupportKind } from "@/lib/raid/config";
+import { RAID, fightsPerDayFor, phaseFor, raidBossById, type SupportKind } from "@/lib/raid/config";
 import { FIGHT_HP, raidProfile, raidStage, type RaidSetup } from "@/lib/raid/fight";
 import { LIVE } from "@/lib/live/config";
 import { TRIVIA, type Tier } from "@/lib/game/config";
@@ -225,7 +225,9 @@ export async function createLobby(me: Character) {
 
 async function requireFightLeft(characterId: string, raidId: string) {
   const used = await db.raidFight.count({ where: { raidId, characterId, dayKey: dayKeyFor() } });
-  if (used >= RAID.fightsPerDay) throw new HttpError(400, `You've used your ${RAID.fightsPerDay} raid fights today.`);
+  const raid = await db.raid.findUniqueOrThrow({ where: { id: raidId }, select: { bossId: true } });
+  const perDay = fightsPerDayFor(raid.bossId);
+  if (used >= perDay) throw new HttpError(400, `You've used your ${perDay} raid fights today.`);
 }
 
 export async function joinLobby(me: Character, id: string) {
@@ -273,7 +275,7 @@ export async function startNight(me: Character, id: string, now = new Date()) {
     for (const pid of s.players) {
       const c = await tx.character.findUniqueOrThrow({ where: { id: pid } });
       const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId: pid, dayKey: dayKeyFor(now) } });
-      if (used >= RAID.fightsPerDay) continue;
+      if (used >= fightsPerDayFor(raid.bossId)) continue;
       const setup: RaidSetup = { bossId: raid.bossId, phase, buffs, tierStage: tierStageOf(c) };
       const f = await tx.raidFight.create({ data: { raidId: raid.id, characterId: pid, dayKey: dayKeyFor(now), seed: randomInt(1, 2 ** 31 - 1), setup: { ...setup, live: true } } });
       fights[pid] = f.id;
@@ -353,7 +355,7 @@ export async function nightState(me: Character, sessionId: string, now = new Dat
   await db.character.update({ where: { id: me.id }, data: { lastSeenAt: now } });
   const { s, fighters } = await rebuild(sessionId);
   const raid = await db.raid.findUniqueOrThrow({ where: { id: s.raidId } });
-  const boss = RAID_BOSSES.find((b) => b.id === raid.bossId) ?? RAID_BOSSES[0];
+  const boss = raidBossById(raid.bossId);
   const pending = s.pending as Record<string, Action>;
   const lobbyPlayers = s.status === "lobby" ? await db.character.findMany({ where: { id: { in: s.players } }, include: { items: { where: { equipped: true } } } }) : [];
   const mine = fighters.find((f) => f.id === me.id);

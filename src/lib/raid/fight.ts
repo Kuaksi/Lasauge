@@ -5,7 +5,7 @@
  */
 import type { HeroProfile } from "@/lib/combat/engine";
 import { TOTAL_STAGES, stageSpec, type StageSpec } from "@/lib/combat/stages";
-import { RAID, RAID_BOSSES, RAID_PHASES, type SupportKind } from "./config";
+import { RAID, RAID_PHASES, eventBossById, raidBossById, type SupportKind } from "./config";
 
 export const FIGHT_HP = 1e12;
 
@@ -18,8 +18,10 @@ export interface RaidSetup {
 }
 
 export function raidStage(setup: RaidSetup): StageSpec {
-  const boss = RAID_BOSSES.find((b) => b.id === setup.bossId) ?? RAID_BOSSES[0];
-  const base = stageSpec(Math.max(1, Math.min(TOTAL_STAGES, setup.tierStage)));
+  const boss = raidBossById(setup.bossId);
+  // event bosses can be fixed to a weak campaign stage (Carnage fights like the stage-1 Green Slime)
+  const tier = eventBossById(boss.id)?.tierStage ?? setup.tierStage;
+  const base = stageSpec(Math.max(1, Math.min(TOTAL_STAGES, tier)));
   const phase = RAID_PHASES[setup.phase] ?? RAID_PHASES[0];
   const banner = setup.buffs.includes("banner") ? 0.75 : 1;
   const e = base.enemies[0];

@@ -260,6 +260,9 @@ const SPRITES: Record<string, { draw: Drawer; pal: Pal; size: number }> = {
   "raid-patchlich": { draw: lich, size: 128, pal: { main: "#dfc596", light: "#fcf1d0", dark: "#6b4a34", accent: "#22a65a", eye: "#7dff8c" } },
   "raid-mimic": { draw: golem, size: 128, pal: { main: "#8c4a27", light: "#c47d3e", dark: "#57291b", accent: "#e2a92e", eye: "#ffe14a" } },
   "raid-respawn": { draw: humanoid, size: 128, pal: { main: "#bcc3b8", light: "#f6f7ea", dark: "#727d90", accent: "#2f86ff", eye: "#8ee4ff" } },
+  "raid-carnage": { draw: humanoid, size: 128, pal: { main: "#d01f2c", light: "#ff5b3f", dark: "#4c0822", accent: "#170812", eye: "#ffffff" } },
+  // pets (hand-authored in pixelart/monsters/pet-*.ts; procedural fallback only)
+  "pet-venom": { draw: humanoid, size: 48, pal: { main: "#2a3152", light: "#4f6194", dark: "#0d0f1f", accent: "#e8487a", eye: "#ffffff" } },
 };
 
 

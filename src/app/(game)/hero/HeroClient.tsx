@@ -271,7 +271,7 @@ export function HeroClient() {
                 )}
               </>
             ) : (
-              <p className="text-[14px]">{petInfo.id.startsWith("raid-") ? "A weekly raid boss. When the group kills it, everyone who helped has a chance to tame it — the more damage you do, the better your odds." : `Defeat this monster${petInfo.boss ? " — the boss" : ""} in zone ${petInfo.zone} to capture it.`}</p>
+              <p className="text-[14px]">{petInfo.id === "pet-venom" ? "Reward for everyone who fought Carnage in the event raid: if the group kills Carnage before the weekly reset, every raider gets Venom at Mythic rarity." : petInfo.id.startsWith("raid-") ? "A weekly raid boss. When the group kills it, everyone who helped has a chance to tame it — the more damage you do, the better your odds." : `Defeat this monster${petInfo.boss ? " — the boss" : ""} in zone ${petInfo.zone} to capture it.`}</p>
             )}
           </div>
         )}
