@@ -33,6 +33,10 @@ interface RaidState {
   log: { id: string; kind: string; text: string; at: string }[];
   fightsLeft: number;
   fightsPerDay: number;
+  /** daily raid, all fights used: when the next hourly bonus fight is ready */
+  nextFightAt: string | null;
+  /** daily raid: the 3 daily fights are used, now it's one bonus fight an hour */
+  bonusFights: boolean;
   /** a bonus event boss (after the weekly boss died): everyone who helps gets its pet if it dies in time */
   event: { rewardPet: { name: string; sprite: string } } | null;
   /** a themed daily raid: today's cosmetic prize and the whole set */
@@ -206,7 +210,13 @@ export function RaidClient({ which }: { which: RaidWhich }) {
 
       {raid.status === "active" ? (
         <div className="grid grid-cols-2 gap-2">
-          <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push(`/raid/fight${q}`)} icon="⚔">Fight ({raid.fightsLeft}/{raid.fightsPerDay})</Button>
+          {raid.bonusFights && raid.nextFightAt && Date.parse(raid.nextFightAt) > now ? (
+            <Button size="lg" disabled icon="⏳">Bonus fight in {left(raid.nextFightAt, now)}</Button>
+          ) : raid.bonusFights ? (
+            <Button size="lg" onClick={() => router.push(`/raid/fight${q}`)} icon="⚔">Bonus fight!</Button>
+          ) : (
+            <Button size="lg" disabled={raid.fightsLeft === 0} onClick={() => router.push(`/raid/fight${q}`)} icon="⚔">Fight ({raid.fightsLeft}/{raid.fightsPerDay})</Button>
+          )}
           <Button size="lg" variant="green" disabled={!supportReady} onClick={support} icon={raid.support.icon}>
             {supportReady ? raid.support.name : `Ready in ${left(raid.support.readyAt!, now)}`}
           </Button>

@@ -323,18 +323,31 @@ async function themeView(c: Character, dayKey: string) {
 
 // ───────────── public API ─────────────
 
+/**
+ * How many fights a hero has right now. Weekly/event: the daily allowance. Daily raid: the 3 daily fights, then a
+ * bonus fight every hour (ready 1 hour after your last fight; they don't stack).
+ */
+async function fightsLeftFor(tx: Pick<typeof db, "raidFight">, raid: Pick<Raid, "id" | "bossId" | "kind">, characterId: string, now: Date) {
+  const perDay = fightsPerDayFor(raid.bossId, raid.kind);
+  const today = dayKeyFor(now);
+  const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId, dayKey: today } });
+  if (used < perDay || raid.kind !== "daily") return { left: Math.max(0, perDay - used), perDay, nextAt: null as Date | null, bonus: false };
+  const last = await tx.raidFight.findFirst({ where: { raidId: raid.id, characterId, dayKey: today }, orderBy: { createdAt: "desc" }, select: { createdAt: true } });
+  const nextAt = new Date((last?.createdAt.getTime() ?? 0) + DAILY_RAID.bonusFightMs);
+  return { left: nextAt <= now ? 1 : 0, perDay, nextAt, bonus: true };
+}
+
 export async function raidState(c: Character, now = new Date(), which: RaidWhich = "weekly") {
   const raid = await currentRaid(which, now);
   const boss = raidBossById(raid.bossId);
   const daily = raid.kind === "daily";
   const event = daily ? undefined : eventBossById(raid.bossId);
   const perDay = fightsPerDayFor(raid.bossId, raid.kind);
-  const today = dayKeyFor(now);
   const [buffs, contributions, log, fightsToday, myLastCast, prev, theme] = await Promise.all([
     activeBuffs(raid.id, now),
     db.raidContribution.findMany({ where: { raidId: raid.id }, include: { character: { select: { id: true, name: true, class: true, level: true } } } }),
     db.raidLog.findMany({ where: { raidId: raid.id }, orderBy: { createdAt: "desc" }, take: 40 }),
-    db.raidFight.count({ where: { raidId: raid.id, characterId: c.id, dayKey: today } }),
+    fightsLeftFor(db, raid, c.id, now),
     db.raidBuff.findFirst({ where: { raidId: raid.id, casterId: c.id }, orderBy: { createdAt: "desc" } }),
     daily ? null : db.raid.findFirst({ where: { weekKey: { lt: raid.weekKey }, kind: "weekly" }, orderBy: { weekKey: "desc" } }),
     daily ? themeView(c, raid.weekKey) : null,
@@ -365,8 +378,11 @@ export async function raidState(c: Character, now = new Date(), which: RaidWhich
     buffs: buffs.map((b) => ({ kind: b.kind as SupportKind, name: SUPPORT_BY_KIND[b.kind as SupportKind]?.name ?? b.kind, icon: SUPPORT_BY_KIND[b.kind as SupportKind]?.icon ?? "✨", caster: b.casterName, expiresAt: b.expiresAt.toISOString() })),
     meter,
     log: log.map((l) => ({ id: l.id, kind: l.kind, text: l.text, at: l.createdAt.toISOString() })),
-    fightsLeft: Math.max(0, perDay - fightsToday),
+    fightsLeft: fightsToday.left,
     fightsPerDay: perDay,
+    /** daily raid, all fights used: when the next bonus fight is ready */
+    nextFightAt: fightsToday.nextAt?.toISOString() ?? null,
+    bonusFights: fightsToday.bonus,
     event: event ? { rewardPet: { name: event.rewardPet.name, sprite: event.rewardPet.sprite } } : null,
     theme,
     xpPerFight: raidFightXp(tierStageOf(c)),
@@ -387,10 +403,12 @@ export async function startRaidFight(c: Character, now = new Date(), which: Raid
     // resume an unfinished fight (page reloads / double mounts don't burn attempts or re-roll the seed)
     const pending = await tx.raidFight.findFirst({ where: { raidId: raid.id, characterId: c.id, dayKey: today, status: "pending" }, orderBy: { createdAt: "desc" } });
     if (pending) return pending;
-    const used = await tx.raidFight.count({ where: { raidId: raid.id, characterId: c.id, dayKey: today } });
-    const perDay = fightsPerDayFor(raid.bossId, raid.kind);
-    if (used >= perDay) throw new HttpError(400, `You've used your ${perDay} raid fights today. Come back after the reset!`);
-    return tx.raidFight.create({ data: { raidId: raid.id, characterId: c.id, dayKey: today, seed, setup: { ...setup } } });
+    const { left, perDay, nextAt } = await fightsLeftFor(tx, raid, c.id, now);
+    if (left <= 0) {
+      if (nextAt) throw new HttpError(400, `Your next bonus fight is ready in ${Math.ceil((nextAt.getTime() - now.getTime()) / 60_000)} min.`);
+      throw new HttpError(400, `You've used your ${perDay} raid fights today. Come back after the reset!`);
+    }
+    return tx.raidFight.create({ data: { raidId: raid.id, characterId: c.id, dayKey: today, seed, setup: { ...setup }, createdAt: now } });
   });
   const used = fight.setup as unknown as RaidSetup;
   const profile = raidProfile(await heroProfile(c), used);

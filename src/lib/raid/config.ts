@@ -119,8 +119,13 @@ export const DAILY_RAID = {
   fightsPerDay: 3,
   /** a daily raid fight lasts this many turns (or until the hero falls) */
   turnLimit: 25,
-  /** shared HP = Σ active players' expected damage per fight × fightsPerDay × this (about half of us showing up) */
-  hpShare: 0.5,
+  /**
+   * shared HP = Σ active players' expected damage per fight × fightsPerDay × this: everyone together can kill it
+   * with their daily fights; bonus fights (below) let a smaller group get there too
+   */
+  hpShare: 1,
+  /** after your daily fights, one bonus fight every this long (they don't stack: 1h after your last fight) */
+  bonusFightMs: 60 * 60 * 1000,
   minHp: 20_000,
   /** loot tier on non-themed days, for everyone who dealt damage or cast a support skill */
   lootTier: "epic" as Tier,

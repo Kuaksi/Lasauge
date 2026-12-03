@@ -165,6 +165,20 @@ describe("weekly raid", () => {
     expect(start.stage.turnLimit).toBe(25);
     const fin = await raidMod.finishRaidFight(a, start.fightId, autoPlay(start.seed, start.stage, start.profile).inputs);
     expect(fin.damage).toBeGreaterThan(0);
+    // after the 3 daily fights: one bonus fight an hour (they don't stack)
+    for (let i = 0; i < 2; i++) {
+      const f = await raidMod.startRaidFight(a, at, "daily");
+      await raidMod.finishRaidFight(a, f.fightId, autoPlay(f.seed, f.stage, f.profile).inputs);
+    }
+    const out = await raidMod.raidState(a, at, "daily");
+    expect(out.fightsLeft).toBe(0);
+    expect(out.bonusFights).toBe(true);
+    await expect(raidMod.startRaidFight(a, at, "daily")).rejects.toThrow(/bonus fight is ready in/);
+    const later = new Date(Date.parse(out.nextFightAt!) + 1000);
+    expect((await raidMod.raidState(a, later, "daily")).fightsLeft).toBe(1);
+    const bonus = await raidMod.startRaidFight(a, later, "daily");
+    await raidMod.finishRaidFight(a, bonus.fightId, autoPlay(bonus.seed, bonus.stage, bonus.profile).inputs);
+    expect((await raidMod.raidState(a, new Date(later.getTime() + 3 * 3_600_000), "daily")).fightsLeft).toBe(1); // hours away ≠ a pile of fights
     await db.raid.update({ where: { id: raid.id }, data: { hp: raid.maxHp } });
     await db.raidContribution.deleteMany({ where: { raidId: raid.id } });
     const state = await raidMod.raidState(a, at, "daily");

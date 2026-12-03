@@ -38,7 +38,7 @@ export function FightMenu() {
       icon: "🌅",
       title: "Daily Raid",
       desc: "A new boss every day. Kill it before midnight for a prize.",
-      note: "Resets at midnight · 3 fights a day",
+      note: "3 fights a day + a bonus fight every hour",
       color: "from-[#b8741f] to-[#7a4a12]",
     },
   ];
