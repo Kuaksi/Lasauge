@@ -117,6 +117,8 @@ export const EVENT_BOSSES: EventBossDef[] = [
  */
 export const DAILY_RAID = {
   fightsPerDay: 3,
+  /** a daily raid fight lasts this many turns (or until the hero falls) */
+  turnLimit: 25,
   /** shared HP = Σ active players' expected damage per fight × fightsPerDay × this (about half of us showing up) */
   hpShare: 0.5,
   minHp: 20_000,

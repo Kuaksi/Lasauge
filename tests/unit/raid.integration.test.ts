@@ -159,6 +159,14 @@ describe("weekly raid", () => {
     expect(fightsPerDayFor(raid.bossId, "daily")).toBe(DAILY_RAID.fightsPerDay);
 
     const a = await makeCharacter(30), b = await makeCharacter(31), idle = await makeCharacter(32);
+    // daily raid fights last 25 turns (the weekly raid's 15)
+    await db.raid.update({ where: { id: raid.id }, data: { deadline: new Date(Date.now() + 86_400_000) } });
+    const start = await raidMod.startRaidFight(a, at, "daily");
+    expect(start.stage.turnLimit).toBe(25);
+    const fin = await raidMod.finishRaidFight(a, start.fightId, autoPlay(start.seed, start.stage, start.profile).inputs);
+    expect(fin.damage).toBeGreaterThan(0);
+    await db.raid.update({ where: { id: raid.id }, data: { hp: raid.maxHp } });
+    await db.raidContribution.deleteMany({ where: { raidId: raid.id } });
     const state = await raidMod.raidState(a, at, "daily");
     expect(state.kind).toBe("daily");
     expect(state.theme?.prize.id).toBe("gundam-helmet");

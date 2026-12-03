@@ -15,6 +15,8 @@ export interface RaidSetup {
   buffs: SupportKind[];
   /** campaign stage whose enemy strength the boss uses (the hero's frontier) */
   tierStage: number;
+  /** turns per fight (default RAID.turnLimit; daily raid fights are longer) */
+  turnLimit?: number;
 }
 
 export function raidStage(setup: RaidSetup): StageSpec {
@@ -31,7 +33,7 @@ export function raidStage(setup: RaidSetup): StageSpec {
     name: boss.name,
     isBoss: true,
     zone: { ...base.zone, boss: { ...base.zone.boss, intro: boss.intro } },
-    turnLimit: RAID.turnLimit,
+    turnLimit: setup.turnLimit ?? RAID.turnLimit,
     enemies: [
       {
         ...e,

@@ -22,7 +22,10 @@ import { itemView } from "./run";
 type Tx = Parameters<Parameters<typeof db.$transaction>[0]>[0];
 /** Which raid a request is about: the weekly one (or its event boss) or today's daily raid. */
 export type RaidWhich = "weekly" | "daily";
-const MAX_INPUTS = RAID.turnLimit + 5;
+/** the longest input log a fight with this setup can have */
+const maxInputs = (setup: RaidSetup) => (setup.turnLimit ?? RAID.turnLimit) + 5;
+/** a raid's fight length */
+const turnLimitFor = (kind: string) => (kind === "daily" ? DAILY_RAID.turnLimit : RAID.turnLimit);
 
 /** Monday (day key) of the week containing `dayKey`. */
 export function weekKeyFor(dayKey: string): string {
@@ -39,9 +42,9 @@ export async function heroProfile(c: Character) {
 export const tierStageOf = (c: Pick<Character, "highestStage">) => Math.max(1, Math.min(TOTAL_STAGES, c.highestStage + 1));
 
 /** Expected damage of one raid fight for a hero (average of a few auto-played fights). */
-export async function estimateFightDamage(c: Character, bossId: string): Promise<number> {
+export async function estimateFightDamage(c: Character, bossId: string, turnLimit: number = RAID.turnLimit): Promise<number> {
   const profile = await heroProfile(c);
-  const setup: RaidSetup = { bossId, phase: 0, buffs: [], tierStage: tierStageOf(c) };
+  const setup: RaidSetup = { bossId, phase: 0, buffs: [], tierStage: tierStageOf(c), turnLimit };
   const stage = raidStage(setup);
   const p = raidProfile(profile, setup);
   let sum = 0;
@@ -107,10 +110,10 @@ async function syncEventHp(raid: Raid, maxHp: number): Promise<Raid> {
 }
 
 /** Recently active heroes and their expected damage per raid fight against `bossId` (sizes a raid's shared HP). */
-async function activeEstimates(bossId: string, now: Date) {
+async function activeEstimates(bossId: string, now: Date, turnLimit: number = RAID.turnLimit) {
   const since = addDays(dayKeyFor(now), -RAID.activeDays);
   const active = await db.character.findMany({ where: { OR: [{ lastRunDay: { gte: since } }, { battleAttempts: { some: { createdAt: { gte: startOfDay(since) } } } }] } });
-  const estimates = active.length ? await Promise.all(active.map((c) => estimateFightDamage(c, bossId))) : [5000];
+  const estimates = active.length ? await Promise.all(active.map((c) => estimateFightDamage(c, bossId, turnLimit))) : [5000];
   const sum = estimates.reduce((a, b) => a + b, 0);
   return { players: Math.max(1, active.length), sum, refDamage: Math.max(1, Math.round(sum / estimates.length)) };
 }
@@ -124,7 +127,7 @@ export async function ensureDailyRaid(now = new Date()): Promise<Raid> {
   const existing = await db.raid.findUnique({ where: key });
   if (existing) return existing;
   const boss = dailyBossFor(dayKey);
-  const { players, sum, refDamage } = await activeEstimates(boss.id, now);
+  const { players, sum, refDamage } = await activeEstimates(boss.id, now, DAILY_RAID.turnLimit);
   const maxHp = Math.max(DAILY_RAID.minHp, Math.round(sum * DAILY_RAID.fightsPerDay * DAILY_RAID.hpShare));
   try {
     const raid = await db.raid.create({ data: { weekKey: dayKey, kind: "daily", bossId: boss.id, maxHp: BigInt(maxHp), hp: BigInt(maxHp), refDamage, players, deadline: startOfDay(addDays(dayKey, 1)) } });
@@ -377,7 +380,7 @@ export async function startRaidFight(c: Character, now = new Date(), which: Raid
   if (raid.status !== "active") throw new HttpError(409, raid.status === "killed" ? "The boss is already dead — loot is in your bag!" : which === "daily" ? "The boss escaped today." : "The boss escaped this week.");
   const today = dayKeyFor(now);
   const buffs = [...new Set((await activeBuffs(raid.id, now)).map((b) => b.kind as SupportKind))];
-  const setup: RaidSetup = { bossId: raid.bossId, phase: phaseFor(Number(raid.hp), Number(raid.maxHp)), buffs, tierStage: tierStageOf(c) };
+  const setup: RaidSetup = { bossId: raid.bossId, phase: phaseFor(Number(raid.hp), Number(raid.maxHp)), buffs, tierStage: tierStageOf(c), turnLimit: turnLimitFor(raid.kind) };
   const seed = randomInt(1, 2 ** 31 - 1);
   const fight = await db.$transaction(async (tx) => {
     await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`raidfight:${c.id}`}))`;
@@ -395,11 +398,12 @@ export async function startRaidFight(c: Character, now = new Date(), which: Raid
 }
 
 export async function finishRaidFight(c: Character, fightId: string, inputs: InputLog) {
-  if (inputs.length > MAX_INPUTS) throw new HttpError(400, "Input log too long.");
+  if (inputs.length > Math.max(RAID.turnLimit, DAILY_RAID.turnLimit) + 5) throw new HttpError(400, "Input log too long.");
   const fight = await db.raidFight.findFirst({ where: { id: fightId, characterId: c.id } });
   if (!fight) throw new HttpError(404, "Raid fight not found.");
   if (fight.status !== "pending") throw new HttpError(409, "That fight is already finished.");
   const setup = fight.setup as unknown as RaidSetup;
+  if (inputs.length > maxInputs(setup)) throw new HttpError(400, "Input log too long.");
   const fresh = await db.character.findUniqueOrThrow({ where: { id: c.id } });
   // server-authoritative replay with the server's view of the hero
   const profile = raidProfile(await heroProfile(fresh), setup);

@@ -27,5 +27,6 @@ describe("raid config", () => {
     expect(raidProfile(p, buffed).stats.critChance).toBeGreaterThan(p.stats.critChance);
     expect(raidStage(buffed).enemies[0].attack).toBeLessThan(raidStage(setup).enemies[0].attack);
     expect(raidStage(setup).turnLimit).toBe(15);
+    expect(raidStage({ ...setup, turnLimit: 25 }).turnLimit).toBe(25);
   });
 });
