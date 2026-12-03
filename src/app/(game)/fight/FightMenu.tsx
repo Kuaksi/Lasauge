@@ -4,7 +4,7 @@ import { useGame } from "@/components/game/GameContext";
 import { cn } from "@/components/ui";
 import { TOTAL_STAGES } from "@/lib/combat/stages";
 
-/** One Battle tab: pick Boss Battle (campaign), Duel (arena) or Raid. */
+/** One Battle tab: pick Boss Battle (campaign), Duel (arena), the Weekly Raid or the Daily Raid. */
 export function FightMenu() {
   const { hero } = useGame();
   const modes = [
@@ -28,16 +28,24 @@ export function FightMenu() {
     {
       href: "/raid",
       icon: "🐉",
-      title: "Raid",
-      desc: "Team up against the weekly and daily raid bosses. One HP bar for everyone.",
-      note: "Weekly boss + a new daily boss every day",
+      title: "Weekly Raid",
+      desc: "Team up against this week's raid boss. One HP bar for everyone.",
+      note: "New boss every Monday · fights every day",
       color: "from-[#6a2fa0] to-[#43206a]",
+    },
+    {
+      href: "/raid?raid=daily",
+      icon: "🌅",
+      title: "Daily Raid",
+      desc: "A new boss every day. Kill it before midnight for a prize.",
+      note: "Resets at midnight · 3 fights a day",
+      color: "from-[#b8741f] to-[#7a4a12]",
     },
   ];
   return (
     <div className="px-3 pb-6 pt-4 lg:mx-auto lg:max-w-[880px]">
       <h1 className="mb-3 text-center font-pixel text-2xl text-gold-300">⚔ Battle</h1>
-      <ul className="grid gap-3 lg:grid-cols-3">
+      <ul className="grid gap-3 lg:grid-cols-2">
         {modes.map((m) => (
           <li key={m.href}>
             <Link

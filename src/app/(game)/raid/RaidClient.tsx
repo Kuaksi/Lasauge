@@ -48,7 +48,7 @@ function RaidTabs({ which }: { which: RaidWhich }) {
     <nav aria-label="Raids" className="grid grid-cols-2 gap-1.5">
       {(["weekly", "daily"] as const).map((w) => (
         <Link key={w} href={w === "daily" ? "/raid?raid=daily" : "/raid"} scroll={false} aria-current={which === w ? "page" : undefined} className={cn("btn-pixel py-2 text-center font-pixel text-[13px]", which === w ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>
-          {w === "daily" ? "☀ Daily raid" : "🐉 Weekly raid"}
+          {w === "daily" ? "🌅 Daily raid" : "🐉 Weekly raid"}
         </Link>
       ))}
     </nav>
@@ -130,7 +130,7 @@ export function RaidClient({ which }: { which: RaidWhich }) {
       <section aria-label="Raid boss" className="relative overflow-hidden rounded-[10px] border-4 border-[#3a1f2a] bg-[radial-gradient(ellipse_at_50%_80%,#5a2a3a_0%,#2a1622_55%,#140a12_100%)] p-3 shadow-[0_4px_0_#1a0c12]">
         <div className="flex items-start justify-between gap-2">
           <div>
-            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">{daily ? (raid.theme ? `☀ DAILY RAID · ${raid.theme.set.toUpperCase()} WEEK` : "☀ DAILY RAID") : raid.event ? "🩸 EVENT RAID" : "WEEKLY RAID"} · {raid.phases[raid.phase]?.name}</p>
+            <p className="font-pixel text-[11px] tracking-[0.2em] text-[#ffb3a8]">{daily ? (raid.theme ? `🌅 DAILY RAID · ${raid.theme.set.toUpperCase()} WEEK` : "🌅 DAILY RAID") : raid.event ? "🩸 EVENT RAID" : "WEEKLY RAID"} · {raid.phases[raid.phase]?.name}</p>
             <h1 className="font-pixel text-[22px] text-white [text-shadow:2px_2px_0_#000]">{raid.boss.name}</h1>
           </div>
           <div className="text-right font-pixel text-[12px] text-[#ffe066]">
