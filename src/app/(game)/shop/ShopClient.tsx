@@ -290,7 +290,7 @@ export function ShopClient() {
         </div>
         <div className="relative z-[1] flex items-start justify-between gap-2 px-3 pt-2.5">
           <div>
-            <p className="font-pixel text-[11px] uppercase tracking-widest text-[#a8f4ff]">
+            <p className="font-pixel text-[11px] uppercase tracking-widest text-[#a8f4ff] drop-shadow-[0_1px_0_#000]">
               {col.kicker}
             </p>
             <h1 className="font-pixel text-[20px] leading-tight text-white drop-shadow-[0_2px_0_#000]">
