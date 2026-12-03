@@ -62,6 +62,15 @@ test("shop: try on the Final Fantasy set, buy a piece with gold and one with Ess
   await expect(page.getByText("Looking sharp!")).toBeVisible();
   await expect(page.getByRole("button", { name: /^Materia Belt,.*owned/ })).toBeVisible();
 
+  // the other collections are a tab away, each with its own set to preview
+  await page.getByRole("tab", { name: /Transformers/ }).click();
+  await expect(page.getByRole("heading", { name: "Transformers Collection" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Try on Energon Axe" })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("tab", { name: /Pokémon/ }).click();
+  await expect(page.getByRole("heading", { name: "Pokémon Collection" })).toBeVisible();
+  await page.getByRole("button", { name: "👁 Preview the full set on me" }).click();
+  await expect(page.getByRole("img", { name: "You wearing Pokémon Set" })).toBeVisible();
+
   const inv = (await (await page.request.get("/api/items")).json()) as { gold: number; essence: number; items: { cosmeticId?: string; equipped: boolean }[] };
   expect([inv.gold, inv.essence]).toEqual([250, 500]);
   expect(inv.items.find((i) => i.cosmeticId === "ff-materia-belt")?.equipped).toBe(true);

@@ -28,7 +28,11 @@ describe("shop", () => {
     expect(new Set(SHOP_COSMETICS.map((u) => u.price.gold)).size).toBeGreaterThan(4);
     // one weapon per class, all the same price
     expect(new Set(SHOP_COSMETICS.filter((u) => u.slot === "weapon").map((u) => `${u.price.gold}/${u.price.essence}`)).size).toBe(1);
-    expect(SHOP_COSMETICS.filter((u) => u.slot === "weapon").map((u) => u.cls).sort()).toEqual(["hunter", "rogue", "shaman", "warrior", "wizard"]);
+    for (const set of ["Final Fantasy", "Transformers", "Pokémon"]) {
+      const pieces = SHOP_COSMETICS.filter((u) => u.set === set);
+      expect(pieces.filter((u) => u.slot === "weapon").map((u) => u.cls).sort()).toEqual(["hunter", "rogue", "shaman", "warrior", "wizard"]);
+      expect(pieces.filter((u) => u.slot !== "weapon").map((u) => u.slot).sort()).toEqual(["belt", "boots", "cape", "chest", "gloves", "helmet", "pants"]);
+    }
   });
 
   it("buys with gold or with Essence, only charging that currency, and the piece can be worn", async () => {

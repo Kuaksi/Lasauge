@@ -21,6 +21,13 @@ interface Catalog { cls: ClassId; gold: number; essence: number; items: ShopItem
 const COIN: Record<Currency, string> = { gold: "🪙", essence: "💠" };
 const fmt = (n: number) => n.toLocaleString("en-US");
 
+/** The collections on sale, in tab order, each with its own look for the showcase. */
+const COLLECTIONS: { set: string; tab: string; stage: string; kicker: string }[] = [
+  { set: "Final Fantasy", tab: "💎 Final Fantasy", stage: "shop-stage-ff", kicker: "The Crystal Emporium" },
+  { set: "Transformers", tab: "🤖 Transformers", stage: "shop-stage-tf", kicker: "Cybertron Surplus" },
+  { set: "Pokémon", tab: "⚡ Pokémon", stage: "shop-stage-pk", kicker: "The Trainer's Mart" },
+];
+
 /** The Crystal Emporium: cosmetics sold one piece at a time, for gold OR Essence. */
 export function ShopClient() {
   const { hero, refresh } = useGame();
@@ -28,6 +35,7 @@ export function ShopClient() {
   const [cat, setCat] = useState<Catalog | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [tryOn, setTryOn] = useState<Set<string> | null>(null);
+  const [collection, setCollection] = useState(COLLECTIONS[0].set);
   const [view, setView] = useState<HeroView>("front");
   const [picked, setPicked] = useState<string | null>(null);
   const [confirm, setConfirm] = useState<Currency | null>(null);
@@ -53,12 +61,13 @@ export function ShopClient() {
   }, []);
 
   /** by default you try on the whole set, with your own class's weapon */
-  const worn = useMemo(() => tryOn ?? new Set(cat?.items.filter((i) => i.forYou).map((i) => i.id) ?? []), [tryOn, cat]);
+  const inSet = useMemo(() => cat?.items.filter((i) => i.set === collection) ?? [], [cat, collection]);
+  const worn = useMemo(() => tryOn ?? new Set(inSet.filter((i) => i.forYou).map((i) => i.id)), [tryOn, inSet]);
   const previewGear = useMemo(() => {
     const g: EquippedTiers = { ...hero.gear };
-    for (const it of cat?.items ?? []) if (worn.has(it.id) && it.forYou) g[it.slot] = `lasauge@${it.id}`;
+    for (const it of inSet) if (worn.has(it.id) && it.forYou) g[it.slot] = `lasauge@${it.id}`;
     return g;
-  }, [hero.gear, cat, worn]);
+  }, [hero.gear, inSet, worn]);
 
   const gearWith = (ids: string[]) => {
     const g: EquippedTiers = { ...hero.gear };
@@ -103,19 +112,38 @@ export function ShopClient() {
   if (!cat) return <p className="px-3 pt-10 text-center font-pixel text-[#c9c3b6]">Unpacking the cart…</p>;
 
   const sel = cat.items.find((i) => i.id === picked) ?? null;
-  const armor = cat.items.filter((i) => i.slot !== "weapon");
-  const weapons = [...cat.items.filter((i) => i.slot === "weapon")].sort((a, b) => Number(b.forYou) - Number(a.forYou));
-  const ownedCount = cat.items.filter((i) => i.owned).length;
+  const col = COLLECTIONS.find((c) => c.set === collection) ?? COLLECTIONS[0];
+  const armor = inSet.filter((i) => i.slot !== "weapon");
+  const weapons = [...inSet.filter((i) => i.slot === "weapon")].sort((a, b) => Number(b.forYou) - Number(a.forYou));
+  const ownedCount = inSet.filter((i) => i.owned).length;
+  const forYou = inSet.filter((i) => i.forYou).map((i) => i.id);
 
   return (
     <div className="space-y-3 px-3 pb-8 pt-3 lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-x-6 lg:space-y-0 lg:px-0">
       {/* the showcase: your hero wearing what you're trying on */}
-      <section aria-label="Try-on preview" className="shop-stage relative overflow-hidden rounded-[10px] border-4 border-[#1d2224] shadow-[0_4px_0_#1d2224] lg:sticky lg:top-24">
+      <section aria-label="Try-on preview" className={cn("shop-stage relative overflow-hidden rounded-[10px] border-4 border-[#1d2224] shadow-[0_4px_0_#1d2224] lg:sticky lg:top-24", col.stage)}>
+        <div role="tablist" aria-label="Collections" className="relative z-[1] flex gap-1 overflow-x-auto bg-black/35 p-1.5">
+          {COLLECTIONS.map((c) => {
+            const n = cat.items.filter((i) => i.set === c.set);
+            return (
+              <button
+                key={c.set}
+                type="button"
+                role="tab"
+                aria-selected={c.set === collection}
+                onClick={() => { setCollection(c.set); setTryOn(null); play("click"); }}
+                className={cn("btn-pixel shrink-0 grow px-2 py-1 font-pixel text-[12px]", c.set === collection ? "bg-k-yellow text-ink" : "bg-night-700 text-white")}
+              >
+                {c.tab} <span className="opacity-70">{n.filter((i) => i.owned).length}/{n.length}</span>
+              </button>
+            );
+          })}
+        </div>
         <div className="relative z-[1] flex items-start justify-between gap-2 px-3 pt-2.5">
           <div>
-            <p className="font-pixel text-[11px] uppercase tracking-widest text-[#a8f4ff]">The Crystal Emporium</p>
-            <h1 className="font-pixel text-[20px] leading-tight text-white drop-shadow-[0_2px_0_#000]">Final Fantasy Collection</h1>
-            <p className="text-[12px] text-[#d9d2ff]">{ownedCount}/{cat.items.length} owned · sold one piece at a time</p>
+            <p className="font-pixel text-[11px] uppercase tracking-widest text-[#a8f4ff]">{col.kicker}</p>
+            <h1 className="font-pixel text-[20px] leading-tight text-white drop-shadow-[0_2px_0_#000]">{collection} Collection</h1>
+            <p className="text-[12px] text-[#e6e2ff]">{ownedCount}/{inSet.length} owned · sold one piece at a time</p>
           </div>
           <div className="shrink-0 space-y-1 text-right font-pixel text-[13px]">
             <p className="rounded bg-black/40 px-2 py-0.5 text-gold-300" title="Your gold">🪙 {fmt(cat.gold)}</p>
@@ -128,7 +156,7 @@ export function ShopClient() {
         <div className="relative z-[1] px-3 pb-2">
           <button
             type="button"
-            onClick={() => { setPreview({ title: "Final Fantasy Set", ids: cat.items.filter((i) => i.forYou).map((i) => i.id) }); play("click"); }}
+            onClick={() => { setPreview({ title: `${collection} Set`, ids: forYou }); play("click"); }}
             className="btn-pixel block w-full bg-[#7fe3ff] py-2 font-pixel text-[15px] text-ink"
           >
             👁 Preview the full set on me
@@ -138,7 +166,7 @@ export function ShopClient() {
           <button type="button" className="btn-pixel bg-night-700 px-2.5 py-1 font-pixel text-[12px] text-white" onClick={() => setView(view === "front" ? "side" : "front")}>
             ↻ Turn
           </button>
-          <button type="button" className="btn-pixel bg-night-700 px-2.5 py-1 font-pixel text-[12px] text-white" onClick={() => setTryOn(new Set(cat.items.filter((i) => i.forYou).map((i) => i.id)))}>
+          <button type="button" className="btn-pixel bg-night-700 px-2.5 py-1 font-pixel text-[12px] text-white" onClick={() => setTryOn(new Set(forYou))}>
             Try on all
           </button>
           <button type="button" className="btn-pixel bg-night-700 px-2.5 py-1 font-pixel text-[12px] text-white" onClick={() => setTryOn(new Set())}>

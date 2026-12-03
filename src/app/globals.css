@@ -258,6 +258,23 @@ canvas.pixelated {
   animation: pet-aura-pulse 2.4s ease-in-out infinite;
 }
 
+/* each shop collection has its own showcase backdrop (Final Fantasy keeps the default night sky) */
+.shop-stage-tf {
+  background:
+    radial-gradient(ellipse 45% 30% at 50% 88%, rgba(255, 120, 60, 0.45), transparent 70%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 24px),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 24px),
+    linear-gradient(180deg, #1c2a44 0%, #3a3f52 55%, #5a2a2a 100%);
+}
+.shop-stage-tf::after { background: radial-gradient(ellipse, rgba(255, 170, 90, 0.6), transparent 70%); }
+.shop-stage-pk {
+  background:
+    radial-gradient(ellipse 45% 30% at 50% 88%, rgba(255, 236, 120, 0.5), transparent 70%),
+    radial-gradient(circle 26px at 82% 22%, #fff7c2, transparent),
+    linear-gradient(180deg, #5ab6ff 0%, #9ad8ff 52%, #5fbf5a 53%, #3f9a3f 100%);
+}
+.shop-stage-pk::after { background: radial-gradient(ellipse, rgba(255, 245, 170, 0.6), transparent 70%); }
+
 /* Creator aura badge: a slowly drifting galaxy gradient */
 .glow-creator { background: linear-gradient(90deg, #3b1f8f, #a83cff, #ff5cc8, #2fb8ff, #3b1f8f); background-size: 300% 100%; animation: creator-drift 5s linear infinite, glow-pulse 1.6s steps(6) infinite; --glow: #c07bff; }
 @keyframes creator-drift { from { background-position: 0% 0; } to { background-position: 300% 0; } }
