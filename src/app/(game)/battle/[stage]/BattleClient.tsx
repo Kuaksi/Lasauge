@@ -261,7 +261,7 @@ export function BattleClient({ stageId, raid = false }: { stageId: number; raid?
         {/* top-left status */}
         <div className="absolute left-2 top-2 flex items-start gap-1.5">
           <div className="relative h-14 w-14 overflow-hidden rounded-full border-[3px] border-[#1d2224] bg-[#24304d] shadow-[0_0_0_2px_#f2c94c]">
-            <div className="absolute -left-[70px] -top-[111px]"><PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} animate={false} /></div>
+            <div className="absolute -left-[70px] -top-[102px]"><PaperDoll appearance={hero.appearance} cls={hero.cls} gear={hero.gear} scale={3} animate={false} /></div>
             <span className="absolute bottom-0 left-0 right-0 bg-black/70 text-center font-pixel text-[11px] leading-4 text-gold-300 [text-shadow:1px_1px_0_#000]">{hero.level}</span>
           </div>
           <div className="w-[132px] space-y-1">

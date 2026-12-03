@@ -40,7 +40,7 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
   // bag: equip whatever is there
   await page.goto("/bag");
   await expect(page.getByRole("tablist", { name: "Bag sections" })).toBeVisible();
-  const bagItem = page.locator("ul li button").first();
+  const bagItem = page.getByRole("list", { name: "Bag items" }).getByRole("button").first();
   if (await bagItem.isVisible().catch(() => false)) {
     await bagItem.click();
     const equip = page.getByRole("button", { name: "Equip" });

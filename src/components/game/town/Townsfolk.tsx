@@ -156,7 +156,7 @@ export function Townsfolk({ S, hide }: { S: number; hide?: Set<string> }) {
             <div ref={(el) => { els.current[f.id] = el; }} className="absolute left-0 top-0" style={{ transform: "translate3d(-999px,-999px,0)" }}>
               <span
                 className="pointer-events-none absolute left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-[#1d2224]/75 px-1 font-pixel text-white"
-                style={{ top: 25 * S, fontSize: S >= 4 ? 13 : 10 }}
+                style={{ top: 22 * S, fontSize: S >= 4 ? 13 : 10 }}
               >
                 {MEDAL[f.rank - 1] ?? `#${f.rank}`} {f.name}
               </span>

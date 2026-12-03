@@ -40,13 +40,20 @@ export function RanksClient() {
         {TABS.map((t) => (
           <button key={t.kind} role="tab" aria-selected={kind === t.kind} onClick={() => { setBoard(null); setKind(t.kind); }} className={cn("btn-pixel px-2.5 py-1.5 text-[12px]", kind === t.kind ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}>{t.label}</button>
         ))}
-        <select aria-label="Class leaderboard" value={kind.startsWith("class:") ? kind : ""} onChange={(e) => { if (e.target.value) { setBoard(null); setKind(e.target.value); } }} className="border-[3px] border-[#1d2224] bg-night-700 px-1 font-pixel text-[12px] text-[#f4ecd8]">
-          <option value="">By class…</option>
-          {CLASS_IDS.map((c) => <option key={c} value={`class:${c}`}>{CLASSES[c].icon} {CLASSES[c].name}</option>)}
-        </select>
-        <select aria-label="Fastest boss win" value={raid ? kind : ""} onChange={(e) => { if (e.target.value) { setBoard(null); setKind(e.target.value); } }} className="border-[3px] border-[#1d2224] bg-night-700 px-1 font-pixel text-[12px] text-[#f4ecd8]">
-          <option value="">Fastest win vs…</option>
-          {BOSSES.map((b) => <option key={b.id} value={`raid:${b.id}`}>{b.id}. {b.name}</option>)}
+        {/* class boards and fastest-boss boards share one picker */}
+        <select
+          aria-label="More leaderboards"
+          value={kind.startsWith("class:") || raid ? kind : ""}
+          onChange={(e) => { if (e.target.value) { setBoard(null); setKind(e.target.value); } }}
+          className={cn("btn-pixel w-[92px] px-1.5 py-1.5 font-pixel text-[12px]", kind.startsWith("class:") || raid ? "bg-gold-400 text-ink" : "bg-night-700 text-[#f4ecd8]")}
+        >
+          <option value="">More ▾</option>
+          <optgroup label="Best of each class">
+            {CLASS_IDS.map((c) => <option key={c} value={`class:${c}`}>{CLASSES[c].icon} {CLASSES[c].name}</option>)}
+          </optgroup>
+          <optgroup label="Fastest win vs a boss">
+            {BOSSES.map((b) => <option key={b.id} value={`raid:${b.id}`}>{b.id}. {b.name}</option>)}
+          </optgroup>
         </select>
       </div>
       <Panel title={kind === "today" ? "Today's Champions" : kind === "week" ? "This Week" : kind === "stage" ? "Furthest Boss Beaten" : raid ? `Fastest vs ${raid.name}` : kind.startsWith("class:") ? `${CLASSES[kind.slice(6) as ClassId].name} Legends` : "All-Time"} className="mt-10">
@@ -60,7 +67,7 @@ export function RanksClient() {
               <li key={`${r.name}-${i}`} className={cn("flex items-center gap-2 border-b-2 border-[#3a3448] py-1", i === board.rows.length && "mt-2 border-t-2 border-gold-400")}>
                 <span className={cn("w-8 text-center font-pixel text-[15px]", r.rank === 1 ? "text-gold-300" : r.rank <= 3 ? "text-[#d8dde8]" : "text-[#c9c3b6]")}>{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
                 <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full border-2 border-[#1d2224] bg-[#24304d]">
-                  <span className="absolute -left-[75px] -top-[116px]"><PaperDoll appearance={parseAppearance(r.appearance)} cls={r.cls} gear={r.gear} scale={3} animate={false} label={r.name} /></span>
+                  <span className="absolute -left-[75px] -top-[107px]"><PaperDoll appearance={parseAppearance(r.appearance)} cls={r.cls} gear={r.gear} scale={3} animate={false} label={r.name} /></span>
                 </span>
                 <Link href={`/u/${encodeURIComponent(r.name)}`} className="min-w-0 flex-1 truncate text-[15px] underline-offset-2 hover:underline">
                   {r.name} <span className="text-[12px] text-[#c9c3b6]">{CLASSES[r.cls].icon} Lv {r.level}</span>

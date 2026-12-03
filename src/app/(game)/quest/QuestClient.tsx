@@ -146,15 +146,18 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   return (
     <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
       <div className="space-y-3 text-[15px] leading-snug">
-        <p>Seven questions with many right answers. Keep guessing until you hit one. The <b>rarer</b> your answer, the more points and the better the loot. Small typos are fixed for you.</p>
-        <ul className="space-y-1 text-[14px]">
-          <li>⏳ {TRIVIA.timerSeconds} seconds per question.</li>
-          <li>🎁 Every right answer drops a random piece of gear (any slot you&apos;ve unlocked). The rarer your answer, the rarer the item.</li>
-          <li>💠 Skipped or out of time: no drop, +5 Essence.</li>
+        <p>7 questions, many right answers. The <b>rarer</b> your answer, the better the loot.</p>
+        <ul className="grid grid-cols-3 gap-1.5 text-center text-[12px] leading-tight">
+          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">⏳</span>{TRIVIA.timerSeconds}s each</li>
+          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">🎁</span>Gear for every right answer</li>
+          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">💠</span>Skip: +5 Essence</li>
         </ul>
-        <div className="flex flex-wrap gap-1">
-          {(["mythic", "legendary", "epic", "rare", "uncommon", "common"] as Tier[]).map((t) => <TierBadge key={t} tier={t} size="sm" />)}
-        </div>
+        <p className="flex items-center justify-center gap-1 text-[11px] text-[#c9c3b6]">
+          <span>Common</span>
+          {(["common", "uncommon", "rare", "epic", "legendary", "mythic"] as Tier[]).map((t) => <span key={t} title={TIER_BY_ID[t].label} className="inline-block h-2.5 w-5 rounded-sm" style={{ background: TIER_BY_ID[t].color }} />)}
+          <span>Mythic</span>
+        </p>
+        <p className="text-center text-[11px] text-[#9aa3b5]">Small typos are fixed for you.</p>
       </div>
       <Button size="lg" block className="mt-4" onClick={onStart} disabled={busy}>
         {resuming ? `Continue (question ${state.nextIndex + 1} of ${state.total})` : "Start Daily Quest"}

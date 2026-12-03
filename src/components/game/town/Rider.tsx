@@ -6,6 +6,8 @@ import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { vehicleSprite } from "@/lib/town/vehicles";
 
 const FRAME = 64;
+/** Heroes are drawn with longer legs (LEG_EXTRA in the sprite build); seated, they sink by that much so the torso sits where the seat is. */
+const SEAT_DROP = 3;
 
 /** A hero in town: on foot, or seated in a vehicle (the vehicle's back layer behind the hero, its front layer over the legs). */
 export function Rider({ appearance, cls, gear, scale, view, facing, riding, label }: {
@@ -23,7 +25,7 @@ export function Rider({ appearance, cls, gear, scale, view, facing, riding, labe
   return (
     <span className="relative inline-block" style={{ width: size, height: size }}>
       {img("back")}
-      <span className="absolute left-0 top-0">{doll}</span>
+      <span className="absolute left-0" style={{ top: SEAT_DROP * scale }}>{doll}</span>
       {img("front")}
     </span>
   );

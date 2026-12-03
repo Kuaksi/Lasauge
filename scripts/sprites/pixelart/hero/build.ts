@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { PixBuf, hex } from "../../../../src/lib/sprites/pixbuf";
+import { KEY_COLORS } from "../../../../src/lib/character/appearance";
 import { TIERS } from "../../../../src/lib/game/config";
 import { gradeFor, renderFront, renderHead, renderPosed, validateRows } from "./render";
 import type { Anchors, FrontLayer, Graded, HeadLayer, PosedLayer, PoseKey } from "./types";
@@ -146,5 +147,60 @@ export function buildHandHeroSprites(): Record<string, PixBuf> {
   const drawn: Record<string, Graded<IconArt>> = {};
   for (const f of fs.readdirSync(dir).filter((n) => /^icons-[a-z0-9]+\.ts$/.test(n))) Object.assign(drawn, load<{ icons: Record<string, Graded<IconArt>> }>(f)?.icons ?? {});
   // hand-drawn unique icons (art.icon) win over icons cropped from the sprites
-  return { ...buildArtIcons(out, drawn), ...out };
+  const all = { ...buildArtIcons(out, drawn), ...out };
+  for (const [k, sheet] of Object.entries(all)) if (k.startsWith("hero/")) all[k] = stretchLegs(sheet, !/\/(weapon|offhand|amulet)-/.test(k));
+  return all;
+}
+
+/**
+ * Taller heroes: 3 extra rows spread over the body instead of one stretched shin, so nothing looks pulled:
+ *  - after the chest row: a waist seam (the clothes, shaded a step darker),
+ *  - after the thigh row: a fabric highlight across the pants (a step lighter),
+ *  - after the shin row: a plain copy (legs/boots).
+ * Feet stay on the ground; everything above moves up. Applied to every hero layer, so all layers still line up.
+ * Skin/hair/eye key colours are never shaded (they are palette-swapped at runtime), and neither is the dark outline.
+ */
+const GROW: { after: number; shade: number }[] = [
+  { after: 53, shade: -0.16 },
+  { after: 55, shade: 0.12 },
+  { after: 57, shade: 0 },
+];
+export const HERO_EXTRA_ROWS = GROW.length;
+const KEYS = new Set<string>([...KEY_COLORS.skin, ...KEY_COLORS.hair, ...KEY_COLORS.eye].map((c) => c.toLowerCase()));
+const hexOf = (d: Uint8Array, i: number) => "#" + [d[i], d[i + 1], d[i + 2]].map((v) => v.toString(16).padStart(2, "0")).join("");
+
+function stretchLegs(src: PixBuf, detail: boolean): PixBuf {
+  const F = 64;
+  const W = src.width;
+  const out = new PixBuf(W, src.height);
+  const n = GROW.length;
+  for (let band = 0; band + F <= src.height; band += F) {
+    // the frame's rows from the bottom up: rows below the first insert stay put, the rest shift up
+    const rows: { sy: number; shade: number }[] = [];
+    for (let y = 0; y < F; y++) {
+      rows.push({ sy: y, shade: 0 });
+      const g = GROW.find((r) => r.after === y);
+      if (g) rows.push({ sy: y, shade: g.shade });
+    }
+    const keep = rows.slice(n); // drop the (empty) top rows
+    keep.forEach(({ sy, shade }, y) => {
+      for (let x = 0; x < W; x++) {
+        const si = ((band + sy) * W + x) * 4;
+        const di = ((band + y) * W + x) * 4;
+        const a = src.data[si + 3];
+        out.data[di] = src.data[si]; out.data[di + 1] = src.data[si + 1]; out.data[di + 2] = src.data[si + 2]; out.data[di + 3] = a;
+        if (!detail || !shade || !a) continue;
+        // only the inside of the clothes: both neighbours painted, not outline-dark, not a palette key
+        const l = x > 0 ? src.data[si - 1] : 0, r = x < W - 1 ? src.data[si + 7] : 0;
+        if (!l || !r) continue;
+        const lum = 0.3 * src.data[si] + 0.59 * src.data[si + 1] + 0.11 * src.data[si + 2];
+        if (lum < 60 || KEYS.has(hexOf(src.data, si))) continue;
+        for (let k = 0; k < 3; k++) {
+          const v = src.data[si + k];
+          out.data[di + k] = Math.max(0, Math.min(255, Math.round(shade < 0 ? v * (1 + shade) : v + (255 - v) * shade)));
+        }
+      }
+    });
+  }
+  return out;
 }

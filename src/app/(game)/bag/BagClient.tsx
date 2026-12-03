@@ -11,6 +11,7 @@ import type { CombatStats } from "@/lib/combat/stats";
 import { GEAR, SLOT_META, TIER_RANK, type Slot, type Tier } from "@/lib/game/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { play } from "@/lib/client/sfx";
+import { HeroTabs } from "@/components/game/HeroTabs";
 import type { ItemView } from "@/lib/server/run";
 
 interface Inventory {
@@ -81,7 +82,7 @@ export function BagClient() {
     return sorted;
   }, [inv, sort]);
 
-  if (!inv) return <p className="p-6 text-center font-pixel text-gold-300">Opening your bag…</p>;
+  if (!inv) return (<><HeroTabs /><p className="p-6 text-center font-pixel text-gold-300">Opening your bag…</p></>);
   const gear: EquippedTiers = {
     ...Object.fromEntries([...equipped.entries()].map(([s, i]) => [s, i.uniqueId ? `${i.tier}@${i.uniqueId}` : i.tier])),
     ...Object.fromEntries(cosmetics.map((i) => [i.slot, `lasauge@${i.cosmeticId}`])),
@@ -123,14 +124,10 @@ export function BagClient() {
   const overfull = bag.length > inv.bagSize;
 
   return (
+    <>
+    <HeroTabs />
     <div className="px-2 pt-3 lg:grid lg:grid-cols-[460px_minmax(0,1fr)] lg:items-start lg:gap-6 lg:px-0">
       <div className="frame-parchment lg:sticky lg:top-24">
-        {/* currency header like a ledger */}
-        <div className="mb-2 grid grid-cols-2 gap-x-4 border-b-2 border-dashed border-[#b9c5c9] pb-1.5 font-pixel text-[15px]">
-          <div className="flex justify-between"><span className="text-[#9b3b2c]">Gold</span><span>{inv.gold}</span></div>
-          <div className="flex justify-between"><span className="text-[#2a4f7a]">Essence</span><span>{inv.essence}</span></div>
-        </div>
-
         {/* equipment around the hero */}
         <div className="grid grid-cols-4 gap-1.5" style={{ gridTemplateRows: "repeat(4, 72px)" }}>
           {LAYOUT.flatMap((row, r) =>
@@ -140,7 +137,7 @@ export function BagClient() {
                 return (
                   <div key="doll" className="relative col-span-2 row-span-2 overflow-hidden rounded-full bg-[radial-gradient(circle,#f3e4c0_55%,transparent_70%)]">
                     {/* the hero sits low in its 64-px frame (body centre ≈ x32, y48): shift so it's centred in the circle */}
-                    <div className="absolute" style={{ left: `calc(50% - ${32 * DOLL_SCALE}px)`, top: `calc(50% - ${47 * DOLL_SCALE}px)` }}>
+                    <div className="absolute" style={{ left: `calc(50% - ${32 * DOLL_SCALE}px)`, top: `calc(50% - ${46 * DOLL_SCALE}px)` }}>
                       <PaperDoll appearance={hero.appearance} cls={inv.cls} gear={gear} scale={DOLL_SCALE} label={`${hero.name} wearing your gear`} />
                     </div>
                   </div>
@@ -245,10 +242,9 @@ export function BagClient() {
             <Button size="sm" variant="dark" onClick={() => markBelow("rare")}>≤ Rare</Button>
           </div>
         )}
-        <ul className="grid grid-cols-5 gap-1.5 lg:grid-cols-6 xl:grid-cols-8">
-          {Array.from({ length: Math.max(inv.bagSize, bag.length) }, (_, i) => {
-            const it = bag[i];
-            if (!it) return <li key={`empty-${i}`} className="aspect-square rounded-[6px] border-[3px] border-dashed border-[#b9c5c9] bg-[#dde5e8]/60" aria-hidden />;
+        {bag.length === 0 && <p className="py-6 text-center text-[13px] text-[#6b4426]">Your bag is empty. Win battles and quests to find gear!</p>}
+        <ul aria-label="Bag items" className="grid grid-cols-5 gap-1.5 lg:grid-cols-6 xl:grid-cols-8">
+          {bag.map((it) => {
             const isMarked = marked.has(it.id);
             const cosmetic = it.tier === "lasauge";
             const better = !cosmetic && (equipped.get(it.slot)?.power ?? -1) < it.power && !locked(it.slot);
@@ -325,5 +321,6 @@ export function BagClient() {
         )}
       </Modal>
     </div>
+    </>
   );
 }

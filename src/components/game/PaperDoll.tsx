@@ -248,7 +248,7 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
         const a = t / 650 + (i * Math.PI * 2) / n;
         if (Math.sin(a) > 0 !== front) return;
         // below the face: around the chest, waist and knees
-        const cx = 32, cy = [50, 54, 57][i % 3], rx = [21, 19, 17][i % 3], ry = 5;
+        const cx = 32, cy = [48, 52, 56][i % 3], rx = [21, 19, 17][i % 3], ry = 5;
         // fading trail, then the world itself (2×2 with a bright core)
         for (let k = 6; k >= 1; k--) {
           const b = a - k * 0.09;

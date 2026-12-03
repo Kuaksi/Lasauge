@@ -16,6 +16,7 @@ import { ABILITIES, LOADOUT_SIZE, specOf } from "@/lib/combat/abilities";
 import { TalentTree } from "@/components/hero/TalentTree";
 import { CLASS_TRAITS } from "@/lib/combat/traits";
 import { play } from "@/lib/client/sfx";
+import { HeroTabs, useHeroTab } from "@/components/game/HeroTabs";
 import type { PoseName } from "@/lib/sprites/hero-manifest";
 import { PET_GRADE_BY_ID, type PetGrade } from "@/lib/game/pets";
 
@@ -40,6 +41,7 @@ export function HeroClient() {
   const [node, setNode] = useState<TalentNode | null>(null);
   const [pets, setPets] = useState<PetState | null>(null);
   const [petInfo, setPetInfo] = useState<PetRow | null>(null);
+  const tab = useHeroTab();
   const def = CLASSES[hero.cls];
   const aura = auraFor(hero.gear);
 
@@ -107,7 +109,10 @@ export function HeroClient() {
   const left = talents ? talents.total - talents.spent : 0;
 
   return (
+    <>
+    <HeroTabs />
     <div className="space-y-2 px-3 pb-6 pt-3 lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:space-y-0 lg:px-0">
+      {tab === "overview" && (<>
       {/* Preview stage */}
       <section aria-label="Hero preview" className="lg:col-start-1 lg:row-start-1 overflow-hidden rounded-[10px] border-4 border-[#24304d] bg-[#24304d] shadow-[0_4px_0_#141a2c]">
         <div className="flex items-center justify-between bg-[#2f3f66] px-3 py-1.5">
@@ -167,7 +172,7 @@ export function HeroClient() {
       </Panel>
 
       {stats && (
-        <Panel title="Stats" className="mt-10 lg:col-start-2 lg:row-start-1">
+        <Panel title="Stats" className="mt-10 lg:col-start-2 lg:row-span-2 lg:row-start-1">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-[14px]">
             {[
               ["❤ HP", stats.hp],
@@ -206,8 +211,10 @@ export function HeroClient() {
         </Panel>
       )}
 
-      {pets && (
-        <Panel title="Pets" className="mt-10 lg:col-start-2 lg:row-start-2">
+      </>)}
+
+      {tab === "pets" && pets && (
+        <Panel title="Pets" className="mt-10 lg:col-span-2">
           <p className="mb-2 text-[12px] text-[#c9c3b6]">Every monster you defeat joins you as a pet. Bring up to {pets.max} into each fight{hero.cls === "hunter" ? " (your wolf takes the third spot)" : ""} — they attack every turn and add max HP.</p>
           <div className="mb-2 flex items-center gap-1.5">
             <span className="font-pixel text-[12px] text-gold-300">Party</span>
@@ -220,7 +227,7 @@ export function HeroClient() {
               );
             })}
           </div>
-          <ul className="grid grid-cols-4 gap-1.5">
+          <ul className="grid grid-cols-4 gap-1.5 sm:grid-cols-6 lg:grid-cols-9">
             {pets.pets.map((p) => (
               <li key={p.id}>
                 <button
@@ -270,9 +277,9 @@ export function HeroClient() {
         )}
       </Modal>
 
-      {talents && (
-        <Panel title="Abilities" className="mt-10 lg:col-span-2 lg:row-start-3">
-          <p className="mb-2 text-[12px] text-[#c9c3b6]">Take {LOADOUT_SIZE} abilities into battle. Learn more in the talent tree below.</p>
+      {tab === "abilities" && talents && (
+        <Panel title="Abilities" className="mt-10 lg:col-span-2">
+          <p className="mb-2 text-[12px] text-[#c9c3b6]">Take {LOADOUT_SIZE} abilities into battle. Unlock more in Talents.</p>
           <div className="grid grid-cols-4 gap-1.5">
             {Array.from({ length: LOADOUT_SIZE }, (_, i) => {
               const ab = ABILITIES[talents.loadout[i]];
@@ -304,8 +311,8 @@ export function HeroClient() {
         </Panel>
       )}
 
-      {talents && (
-        <Panel title="Talent Tree" className="mt-10 lg:col-span-2 lg:row-start-4">
+      {tab === "talents" && talents && (
+        <Panel title="Talent Tree" className="mt-10 lg:col-span-2">
           <div className="mb-2 flex items-center justify-between">
             <p className="font-pixel text-[14px]">
               Points: <span className={left > 0 ? "text-[#8fd3ff]" : ""}>{left}</span> / {talents.total}
@@ -341,6 +348,7 @@ export function HeroClient() {
         )}
       </Modal>
     </div>
+    </>
   );
 }
 

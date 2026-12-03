@@ -27,7 +27,7 @@ export function Bubble({ text, S, high }: { text: string; S: number; high?: bool
   return (
     <span
       className="pop-in pointer-events-none absolute left-1/2 z-[2] w-max max-w-[180px] -translate-x-1/2 -translate-y-full break-words rounded-[8px] border-2 border-[#1d2224] bg-white px-2 py-1 text-center text-[12px] font-semibold leading-tight text-ink shadow-[0_2px_0_#1d2224]"
-      style={{ top: (high ? 12 : 22) * S }}
+      style={{ top: (high ? 12 : 19) * S }}
     >
       {text}
     </span>
@@ -99,7 +99,7 @@ export function TownPlayers({ S, players, bubbles }: { S: number; players: TownP
               </div>
             )}
             <div ref={(el) => { els.current[p.id] = el; }} className="absolute left-0 top-0" style={{ transform: "translate3d(-999px,-999px,0)" }}>
-              <span className="pointer-events-none absolute left-1/2 z-[1] -translate-x-1/2 whitespace-nowrap rounded bg-[#1d6b2c]/85 px-1 font-pixel text-white" style={{ top: (p.riding ? 15 : 25) * S, fontSize: S >= 4 ? 13 : 10 }}>
+              <span className="pointer-events-none absolute left-1/2 z-[1] -translate-x-1/2 whitespace-nowrap rounded bg-[#1d6b2c]/85 px-1 font-pixel text-white" style={{ top: (p.riding ? 15 : 22) * S, fontSize: S >= 4 ? 13 : 10 }}>
                 ● {p.name}
               </span>
               {bubbles[p.id] && <Bubble text={bubbles[p.id]} S={S} high={!!p.riding} />}
