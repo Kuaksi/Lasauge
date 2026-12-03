@@ -46,6 +46,7 @@ const AURA_GEAR: [string, EquippedTiers][] = [
   ["AC/FF", { helmet: "mythic@creed-hood" }],
   ["Wife Aggro", { ring: "lasauge@wife-aggro" }],
   ["Creator", { ring: "lasauge@creator-spark", cape: "lasauge@angel-wings" }],
+  ["Newtype (Gundam)", { ring: "lasauge@gundam-aura" }],
 ];
 function AurasShowcase() {
   return (

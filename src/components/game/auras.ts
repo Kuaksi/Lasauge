@@ -4,6 +4,7 @@
  *   • Mythic — an exotic aura themed on the game the Mythic item references (holy light, dark frost,
  *     energy shield, star power, radiant neon, dragon fire…). The first Mythic in slot order picks it.
  *   • Wife Aggro (LASAUGE!) — a Super Saiyan aura: tall golden flames and crackling blue lightning.
+ *   • Psycho-Frame Core (Gundam daily raid) — the Newtype Aura: green psycho-frame glow with white flashes.
  *   • Creator's Spark (Kuaksi only) — GENESIS: a living galaxy with twinkling stars, a golden halo,
  *     three little worlds orbiting the hero and a constellation ring at the feet.
  * Other LASAUGE! cosmetics give no aura.
@@ -102,6 +103,11 @@ export const AURAS: Record<string, AuraStyle> = {
     id: "saiyan", name: "⚡ Super Saiyan Aura", radius: 5, spikes: 11, alpha: 1, speed: 2.2,
     color: (_t, _x, y, f) => mix([255, 160, 0], [255, 240, 110], Math.min(1, f * 0.7 + (64 - y) / 160)), sparks: 0.8, sparkColor: () => pick(["#ffe14a", "#fff7b0", "#ffffff", "#7fd3ff"]), runes: [255, 220, 60], lightning: true,
   },
+  // Psycho-Frame Core (Gundam daily raid) — NEWTYPE: a green psycho-frame glow pulsing up the body, white flashes
+  newtype: {
+    id: "newtype", name: "✧ Newtype Aura", radius: 4, spikes: 5, alpha: 0.95, speed: 1.6,
+    color: (t, x, y, f) => (Math.sin(t / 140 - y / 3 + x / 9) > 0.75 ? [225, 255, 235] : mix([20, 190, 100], [120, 255, 180], f)), sparks: 0.55, sparkColor: () => pick(["#7dffb4", "#ffffff", "#1fbf6a", "#b6ffd6"]), runes: [60, 230, 140], lightning: false, twinkle: true,
+  },
   // Kuaksi, the Creator — GENESIS: a living galaxy (violet → magenta → cyan), stars, halo, orbiting worlds
   creator: {
     id: "creator", name: "✦ Creator Aura · Genesis", radius: 4, spikes: 6, alpha: 1, speed: 1.1,
@@ -139,6 +145,7 @@ const SLOT_ORDER = ["weapon", "chest", "helmet", "offhand", "cape", "amulet", "r
 export function auraFor(gear: EquippedTiers): AuraStyle | null {
   if (String(gear.ring ?? "").endsWith("@creator-spark")) return AURAS.creator;
   if (String(gear.ring ?? "").endsWith("@wife-aggro")) return AURAS.saiyan;
+  if (String(gear.ring ?? "").endsWith("@gundam-aura")) return AURAS.newtype;
   for (const slot of SLOT_ORDER) {
     const k = gear[slot];
     if (!k || gearTier(k) !== "mythic") continue;

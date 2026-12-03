@@ -183,7 +183,7 @@ export function RaidClient({ which }: { which: RaidWhich }) {
       {raid.theme && (
         <Panel>
           <div className="flex items-center gap-3">
-            <ItemIcon slot={raid.theme.prize.slot} tier="lasauge" cls={hero.cls} uniqueId={raid.theme.prize.id} size={64} label={raid.theme.prize.name} />
+            <div className="shrink-0"><ItemIcon slot={raid.theme.prize.slot} tier="lasauge" cls={hero.cls} uniqueId={raid.theme.prize.id} size={64} label={raid.theme.prize.name} /></div>
             <p className="text-[13px]">
               {raid.status === "killed" ? (
                 <>🎉 Done! Everyone who fought got the <b className="text-gold-300">{raid.theme.prize.name}</b>. Wear it from the ✨ Cosmetics tab in your Bag.</>
@@ -195,8 +195,9 @@ export function RaidClient({ which }: { which: RaidWhich }) {
           <ul className="mt-2 grid grid-cols-7 gap-1" aria-label={`${raid.theme.set} set`}>
             {raid.theme.pieces.map((p) => (
               <li key={p.id} className={cn("flex flex-col items-center rounded border-2 p-0.5", p.id === raid.theme!.prize.id ? "border-gold-400 bg-black/30" : "border-[#1d2224] bg-black/10", !p.owned && p.id !== raid.theme!.prize.id && "opacity-60")} title={`${p.name}: ${p.boss}, ${weekday(p.dayKey)}${p.owned ? " (owned)" : ""}`}>
-                <ItemIcon slot={p.slot} tier="lasauge" cls={hero.cls} uniqueId={p.id} size={36} label={p.name} badge={p.owned ? <span aria-label="owned">✅</span> : undefined} />
-                <span className="font-pixel text-[9px] text-[#c9c3b6]">{weekday(p.dayKey)}</span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/sprites/icons/unique-${p.id}.png`} alt={p.name} width={32} height={32} className="pixelated" draggable={false} />
+                <span className="font-pixel text-[10px] text-[#c9c3b6]">{p.owned ? "✅" : weekday(p.dayKey)}</span>
               </li>
             ))}
           </ul>

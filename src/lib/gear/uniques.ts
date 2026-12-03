@@ -193,7 +193,7 @@ export const RAID_COSMETICS: (UniqueDef & { set: string })[] = [
   { id: "gundam-belt", set: "Gundam", name: "V-Waist Armor", slot: "belt", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. The V stands for Victory. (Gundam)", look: "red waist with a yellow V and white skirt plates" },
   { id: "gundam-pants", set: "Gundam", name: "Mobile Suit Leg Armor", slot: "pants", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. 18 meters tall, give or take. (Gundam)", look: "white leg armor with panel lines" },
   { id: "gundam-boots", set: "Gundam", name: "Thruster Feet", slot: "boots", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Built for atmospheric re-entry. (Gundam)", look: "chunky red and white mech feet with thrusters" },
-  { id: "gundam-shield", set: "Gundam", name: "Federation Shield", slot: "offhand", cls: null, tier: "lasauge", effect: "Cosmetic", lore: "Daily raid drop. Blocks a Zaku bazooka. Once. (Gundam)", look: "red and white shield with a yellow star" },
+  { id: "gundam-aura", set: "Gundam", name: "Psycho-Frame Core", slot: "ring", cls: null, tier: "lasauge", effect: "Cosmetic: the Newtype Aura, a green psycho-frame glow", lore: "Daily raid drop. Feel the Newtype flash. (Gundam)", look: "white mech ring with a gold V-fin holding a glowing green crystal" },
 ];
 for (const u of RAID_COSMETICS) LASAUGE_BY_ID[u.id] = u;
 
