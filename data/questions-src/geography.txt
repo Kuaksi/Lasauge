@@ -1,0 +1,1792 @@
+## map-0001 | g1 | Name a continent
+notes: The 7 continents
+North America | N America | C
+Africa | C
+Europe | C
+Asia | U
+South America | S America | U
+Australia | Oceania; Australia/Oceania; Australasia | R
+Antarctica | Antarctic | L
+
+## map-0002 | g1 | Name an ocean
+notes: The 5 oceans
+Pacific Ocean | Pacific | C
+Atlantic Ocean | Atlantic | C
+Indian Ocean | Indian | U
+Arctic Ocean | Arctic | R
+Southern Ocean | Southern; Antarctic Ocean | L
+
+## map-0003 | g1 | Name a direction on a compass
+notes: Any of the 16 points of the compass rose
+North | N | C
+South | S | C
+East | E | C
+West | W | C
+Northeast | NE | U
+Northwest | NW | U
+Southeast | SE | U
+Southwest | SW | U
+North-northeast | NNE | R
+North-northwest | NNW | R
+South-southeast | SSE | R
+South-southwest | SSW | R
+East-northeast | ENE | E
+East-southeast | ESE | E
+West-northwest | WNW | L
+West-southwest | WSW | M
+
+## map-0004 | g1 | Name a body of water
+Ocean | Oceans | C
+Sea | Seas | C
+Lake | Lakes | C
+River | Rivers | C
+Pond | Ponds | C
+Stream | Streams | U
+Creek | Creeks | U
+Bay | Bays | U
+Gulf | Gulfs | U
+Puddle | Puddles | U
+Brook | Brooks | R
+Lagoon | Lagoons | R
+Canal | Canals | R
+Strait | Straits | R
+Channel | Channels | R
+Harbor | Harbors; harbour; harbours | R
+Reservoir | Reservoirs | R
+Marsh | Marshes | R
+Swamp | Swamps | R
+Spring | Springs | R
+Pool | Pools | R
+Waterhole | Waterholes; watering hole | R
+Inlet | Inlets | E
+Cove | Coves | E
+Fjord | Fjords; fiord | E
+Sound | Sounds | E
+Estuary | Estuaries | E
+Bayou | Bayous | E
+Wetland | Wetlands | E
+Bog | Bogs | E
+Loch | Lochs | E
+Moat | Moats | E
+Tide pool | Tide pools; rock pool | E
+Hot spring | Hot springs | E
+Bight | Bights | E
+Rill | Rills; rivulet | E
+Oasis | Oases | E
+Tarn | Tarns | L
+Mere | Meres | L
+Oxbow lake | Oxbow lakes; oxbow | M
+
+## map-0005 | g2 | Name a landform
+Mountain | Mountains; mount | C
+Hill | Hills | C
+Volcano | Volcanoes; volcanos | C
+Island | Islands | C
+Valley | Valleys | C
+Desert | Deserts | U
+Canyon | Canyons | U
+Beach | Beaches | U
+Cave | Caves | U
+Plain | Plains | U
+Plateau | Plateaus; plateaux | U
+Cliff | Cliffs | U
+Peninsula | Peninsulas | U
+Glacier | Glaciers | R
+Mesa | Mesas | R
+Butte | Buttes | R
+Sand dune | Sand dunes; dune; dunes | R
+Delta | Deltas | R
+Cape | Capes | R
+Isthmus | Isthmuses | R
+Gorge | Gorges | R
+Ridge | Ridges | R
+Coast | Coasts; coastline; shore | R
+Archipelago | Archipelagos | R
+Basin | Basins | R
+Peak | Peaks; summit | R
+Prairie | Prairies | R
+Bluff | Bluffs | E
+Atoll | Atolls | E
+Ravine | Ravines | E
+Gulch | Gulches | E
+Hoodoo | Hoodoos | E
+Natural arch | Arch; arches | E
+Escarpment | Escarpments | E
+Badlands | E
+Reef | Reefs | E
+Sinkhole | Sinkholes | E
+Crater | Craters | E
+Floodplain | Floodplains | E
+Spit | Spits | E
+Headland | Headlands | E
+Knoll | Knolls | E
+Foothills | Foothill | E
+Moraine | Moraines | L
+Esker | Eskers | L
+Drumlin | Drumlins | M
+Tombolo | Tombolos | M
+
+## map-0006 | g2 | Name a big city in the United States
+notes: US cities with at least 250,000 people (as of 2025)
+New York City | New York; NYC | C
+Los Angeles | LA | C
+Chicago | C
+Houston | C
+Miami | C
+San Francisco | SF | C
+Boston | U
+Seattle | U
+Philadelphia | Philly | U
+Washington, D.C. | Washington; DC; District of Columbia | U
+Las Vegas | Vegas | U
+Dallas | U
+Phoenix | U
+Atlanta | U
+Denver | U
+Detroit | U
+San Diego | U
+Austin | U
+Nashville | R
+Orlando | R
+New Orleans | R
+Portland | R
+San Antonio | R
+Baltimore | R
+Honolulu | R
+Cleveland | R
+Pittsburgh | R
+St. Louis | Saint Louis | R
+Cincinnati | R
+Minneapolis | R
+Kansas City | R
+Milwaukee | R
+Tampa | R
+Charlotte | R
+Indianapolis | R
+Columbus | R
+Jacksonville | R
+Memphis | R
+Louisville | R
+Oklahoma City | R
+Sacramento | R
+San Jose | R
+Fort Worth | R
+El Paso | E
+Tucson | E
+Albuquerque | E
+Fresno | E
+Mesa | E
+Omaha | E
+Raleigh | E
+Colorado Springs | E
+Long Beach | E
+Oakland | E
+Virginia Beach | E
+Tulsa | E
+Wichita | E
+Arlington | E
+Bakersfield | E
+Aurora | E
+Anaheim | E
+Henderson | E
+Riverside | E
+Corpus Christi | E
+Lexington | E
+Stockton | E
+Irvine | E
+Newark | E
+St. Paul | Saint Paul | E
+Santa Ana | E
+Anchorage | E
+Buffalo | E
+Greensboro | E
+Plano | E
+Lincoln | E
+Durham | E
+Jersey City | E
+Chandler | E
+Madison | E
+Reno | E
+North Las Vegas | E
+Toledo | E
+Fort Wayne | E
+St. Petersburg | Saint Petersburg | E
+Chula Vista | L
+Lubbock | M
+
+## map-0007 | g2 | Name something you can find on a map
+notes: Parts, symbols, lines and features shown on a map or globe
+Compass rose | Compass | C
+Legend | Key; map key; map legend | C
+Scale | Map scale; scale bar | C
+Roads | Road | C
+Rivers | River | C
+Title | Map title | U
+Cities | City | U
+Borders | Border; boundary; boundaries | U
+Mountains | Mountain | U
+Lakes | Lake | U
+Oceans | Ocean | U
+Countries | Country | U
+States | State | U
+Capitals | Capital; capital city | U
+Symbols | Symbol | U
+Equator | U
+Streets | Street | U
+Islands | Island | R
+Grid | Grid lines | R
+Latitude lines | Latitude; parallels | R
+Longitude lines | Longitude; meridians | R
+Prime meridian | R
+North arrow | R
+Labels | Label | R
+Index | R
+Inset map | Inset | R
+Highways | Highway | R
+Parks | Park | R
+Railroads | Railroad; railways; train tracks | R
+Forests | Forest | R
+Deserts | Desert | R
+Bridges | Bridge | E
+Airports | Airport | E
+Coordinates | E
+Elevation | E
+Tropic of Cancer | E
+Tropic of Capricorn | E
+International Date Line | Date line | E
+Arctic Circle | E
+Antarctic Circle | E
+Hemispheres | Hemisphere | E
+Contour lines | Contour line; contours | L
+Graticule | M
+
+## map-0008 | g2 | Name a country in North America
+notes: The 23 independent countries of North America, including Central America and the Caribbean
+United States | USA; US; United States of America; America | C
+Canada | C
+Mexico | C
+Cuba | U
+Jamaica | U
+Panama | U
+Costa Rica | U
+Haiti | R
+Dominican Republic | R
+Guatemala | R
+Honduras | R
+El Salvador | R
+Nicaragua | R
+Belize | R
+Bahamas | R
+Barbados | R
+Trinidad and Tobago | Trinidad | E
+Grenada | E
+Saint Lucia | St Lucia | E
+Dominica | E
+Antigua and Barbuda | Antigua | E
+Saint Kitts and Nevis | St Kitts and Nevis; Saint Kitts; St Kitts | L
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; Saint Vincent; St Vincent | M
+
+## map-0009 | g3 | Name a US state
+notes: Any of the 50 states
+California | CA | C
+Texas | TX | C
+Florida | FL | C
+New York | NY; New York State | C
+Alaska | AK | C
+Hawaii | HI | C
+Washington | WA; Washington State | U
+Georgia | GA | U
+Arizona | AZ | U
+Colorado | CO | U
+Michigan | MI | U
+Illinois | IL | U
+Pennsylvania | PA | U
+Nevada | NV | U
+Oregon | OR | U
+Virginia | VA | U
+New Jersey | NJ | U
+Massachusetts | MA | U
+Ohio | OH | U
+North Carolina | NC | U
+Tennessee | TN | U
+Utah | UT | U
+Louisiana | LA | U
+Kentucky | KY | U
+Montana | MT | U
+Maine | ME | U
+South Carolina | SC | R
+Alabama | AL | R
+Mississippi | MS | R
+Minnesota | MN | R
+Wisconsin | WI | R
+Iowa | IA | R
+Missouri | MO | R
+Kansas | KS | R
+Nebraska | NE | R
+Oklahoma | OK | R
+Arkansas | AR | R
+Indiana | IN | R
+Idaho | ID | R
+Wyoming | WY | R
+New Mexico | NM | R
+North Dakota | ND | R
+South Dakota | SD | R
+West Virginia | WV | R
+Maryland | MD | R
+Connecticut | CT | R
+Vermont | VT | R
+New Hampshire | NH | R
+Rhode Island | RI | R
+Delaware | DE | L
+
+## map-0010 | g3 | Name a South American country
+notes: The 12 independent countries; French Guiana (part of France) also counts
+Brazil | C
+Argentina | C
+Peru | C
+Chile | C
+Colombia | C
+Venezuela | U
+Ecuador | U
+Bolivia | U
+Uruguay | R
+Paraguay | R
+Guyana | E
+Suriname | Surinam | L
+French Guiana | M
+
+## map-0011 | g3 | Name a famous river outside the United States
+notes: Major rivers of the world (not mainly in the US)
+Nile | Nile River; River Nile | C
+Amazon | Amazon River; River Amazon | C
+Thames | River Thames; Thames River | C
+Yangtze | Yangtze River; Chang Jiang; Yangzi | U
+Danube | Danube River; River Danube | U
+Rhine | Rhine River; River Rhine | U
+Ganges | Ganges River; Ganga | U
+Seine | Seine River; River Seine | U
+Tigris | Tigris River | R
+Euphrates | Euphrates River | R
+Congo | Congo River | R
+Niger | Niger River | R
+Volga | Volga River | R
+Mekong | Mekong River | R
+Yellow River | Huang He; Huang Ho | R
+Jordan | Jordan River | R
+Indus | Indus River | R
+Zambezi | Zambezi River; Zambesi | R
+Murray | Murray River | R
+Tiber | Tiber River | R
+Orinoco | Orinoco River | R
+Parana | Parana River | E
+Mackenzie | Mackenzie River | E
+Yukon | Yukon River | E
+Fraser | Fraser River | E
+Ob | Ob River | E
+Yenisei | Yenisei River; Yenisey | E
+Lena | Lena River | E
+Amur | Amur River | E
+Po | Po River | E
+Loire | Loire River | E
+Elbe | Elbe River | E
+Oder | Oder River | E
+Dnieper | Dnieper River | E
+Don | Don River | E
+Ural | Ural River | E
+Brahmaputra | Brahmaputra River | E
+Irrawaddy | Irrawaddy River; Ayeyarwady | E
+Limpopo | Limpopo River | E
+Orange | Orange River | E
+Rhone | Rhone River | E
+Tagus | Tagus River; Tejo | E
+Ebro | Ebro River | E
+Vistula | Vistula River | E
+Shannon | River Shannon | E
+Severn | River Severn | E
+Darling | Darling River | E
+Salween | Salween River | E
+Pearl River | Zhujiang | E
+Dniester | Dniester River | E
+Neva | Neva River | E
+Arno | Arno River | E
+Liffey | River Liffey | E
+Mersey | River Mersey | E
+Douro | Douro River | E
+Magdalena | Magdalena River | E
+Sao Francisco | Sao Francisco River | E
+Senegal River | E
+Okavango | Okavango River | L
+Godavari | Godavari River | L
+Kolyma | Kolyma River | M
+
+## map-0012 | g3 | Name an island country
+notes: Countries made up entirely of islands (sharing an island counts, e.g. Haiti); Australia counts
+Japan | C
+United Kingdom | UK; Britain; Great Britain | C
+Australia | C
+Iceland | C
+Ireland | U
+New Zealand | U
+Madagascar | U
+Philippines | U
+Indonesia | U
+Cuba | U
+Jamaica | U
+Sri Lanka | U
+Fiji | U
+Bahamas | R
+Haiti | R
+Dominican Republic | R
+Taiwan | R
+Singapore | R
+Malta | R
+Cyprus | R
+Maldives | R
+Barbados | R
+Trinidad and Tobago | Trinidad | R
+Papua New Guinea | PNG | R
+Samoa | R
+Tonga | R
+Mauritius | R
+Seychelles | R
+Bahrain | E
+Cape Verde | Cabo Verde | E
+Comoros | E
+Sao Tome and Principe | Sao Tome | E
+Timor-Leste | East Timor | E
+Solomon Islands | E
+Vanuatu | E
+Kiribati | E
+Tuvalu | E
+Nauru | E
+Marshall Islands | E
+Micronesia | Federated States of Micronesia | E
+Palau | E
+Grenada | E
+Saint Lucia | St Lucia | E
+Dominica | E
+Antigua and Barbuda | Antigua | E
+Saint Kitts and Nevis | St Kitts and Nevis | E
+Brunei | L
+Saint Vincent and the Grenadines | St Vincent and the Grenadines; St Vincent | L
+
+## map-0013 | g4 | Name a US state with an ocean coastline
+notes: The 23 states on the Atlantic, Pacific or Arctic Ocean or the Gulf of Mexico
+California | CA | C
+Florida | FL | C
+Hawaii | HI | C
+Texas | TX | C
+Washington | WA; Washington State | U
+Oregon | OR | U
+Alaska | AK | U
+New York | NY | U
+Maine | ME | U
+Massachusetts | MA | U
+North Carolina | NC | U
+South Carolina | SC | U
+New Jersey | NJ | R
+Georgia | GA | R
+Virginia | VA | R
+Louisiana | LA | R
+Alabama | AL | R
+Mississippi | MS | R
+Maryland | MD | R
+Connecticut | CT | R
+Rhode Island | RI | R
+Delaware | DE | E
+New Hampshire | NH | L
+
+## map-0014 | g4 | Name a US national park
+notes: The 63 national parks (as of 2025)
+Yellowstone | Yellowstone National Park | C
+Grand Canyon | Grand Canyon National Park | C
+Yosemite | Yosemite National Park | C
+Zion | Zion National Park | C
+Everglades | Everglades National Park | C
+Glacier | Glacier National Park | U
+Rocky Mountain | Rocky Mountain National Park | U
+Great Smoky Mountains | Smoky Mountains; Smokies | U
+Arches | Arches National Park | U
+Acadia | Acadia National Park | U
+Joshua Tree | Joshua Tree National Park | U
+Bryce Canyon | Bryce | U
+Grand Teton | Tetons | U
+Death Valley | U
+Denali | U
+Sequoia | U
+Olympic | U
+Mount Rainier | Rainier | U
+Redwood | Redwoods | U
+Badlands | R
+Big Bend | R
+Biscayne | R
+Canyonlands | R
+Capitol Reef | R
+Carlsbad Caverns | R
+Crater Lake | R
+Hawaii Volcanoes | R
+Haleakala | R
+Hot Springs | R
+Kings Canyon | R
+Mammoth Cave | R
+Mesa Verde | R
+Petrified Forest | R
+Saguaro | R
+Shenandoah | R
+White Sands | R
+Wind Cave | R
+Glacier Bay | R
+Great Sand Dunes | R
+Gateway Arch | R
+Indiana Dunes | R
+New River Gorge | R
+Theodore Roosevelt | R
+Channel Islands | E
+Cuyahoga Valley | E
+Dry Tortugas | E
+Great Basin | E
+Guadalupe Mountains | E
+Isle Royale | E
+Katmai | E
+Kenai Fjords | E
+Lassen Volcanic | Lassen | E
+North Cascades | E
+Pinnacles | E
+Virgin Islands | E
+Voyageurs | E
+Wrangell-St. Elias | Wrangell-Saint Elias | E
+Black Canyon of the Gunnison | Black Canyon | E
+American Samoa | E
+Lake Clark | E
+Congaree | L
+Kobuk Valley | L
+Gates of the Arctic | M
+
+## map-0015 | g4 | Name a US state capital
+notes: Capitals of the 50 states
+Sacramento | C
+Austin | C
+Boston | C
+Atlanta | C
+Denver | C
+Honolulu | C
+Nashville | C
+Phoenix | C
+Albany | C
+Tallahassee | C
+Salt Lake City | U
+Indianapolis | U
+Columbus | U
+Richmond | U
+Raleigh | U
+Oklahoma City | U
+Baton Rouge | U
+Springfield | U
+Harrisburg | U
+Juneau | U
+Santa Fe | U
+Providence | U
+Little Rock | U
+Annapolis | U
+Hartford | U
+Montgomery | R
+Dover | R
+Boise | R
+Des Moines | R
+Topeka | R
+Frankfort | R
+Augusta | R
+Lansing | R
+Saint Paul | St Paul | R
+Jackson | R
+Jefferson City | R
+Helena | R
+Lincoln | R
+Carson City | R
+Concord | R
+Trenton | R
+Bismarck | R
+Salem | R
+Columbia | R
+Olympia | R
+Charleston | R
+Madison | R
+Cheyenne | R
+Montpelier | E
+Pierre | L
+
+## map-0016 | g4 | Name a mountain range
+Rocky Mountains | Rockies; Rocky | C
+Himalayas | Himalaya; Himalayan Mountains | C
+Alps | Swiss Alps; European Alps | C
+Andes | Andes Mountains | C
+Appalachian Mountains | Appalachians; Appalachian | C
+Sierra Nevada | Sierra Nevada Mountains; Sierras | U
+Ural Mountains | Urals | U
+Pyrenees | U
+Great Smoky Mountains | Smoky Mountains; Smokies | U
+Cascade Range | Cascades; Cascade Mountains | U
+Atlas Mountains | Atlas | U
+Alaska Range | R
+Carpathian Mountains | Carpathians | R
+Caucasus Mountains | Caucasus | R
+Apennines | Apennine Mountains | R
+Blue Ridge Mountains | Blue Ridge | R
+Adirondack Mountains | Adirondacks | R
+Ozark Mountains | Ozarks | R
+Black Hills | R
+Teton Range | Tetons | R
+Catskill Mountains | Catskills | R
+White Mountains | R
+Green Mountains | R
+Hindu Kush | R
+Karakoram | R
+Great Dividing Range | R
+Drakensberg | R
+Dolomites | R
+Sierra Madre | Sierra Madre Occidental; Sierra Madre Oriental | R
+Brooks Range | R
+Wasatch Range | Wasatch | R
+Bighorn Mountains | R
+Olympic Mountains | R
+Coast Mountains | R
+Scandinavian Mountains | R
+Balkan Mountains | R
+Pamir Mountains | Pamirs | E
+Tian Shan | E
+Altai Mountains | Altai | E
+Zagros Mountains | Zagros | E
+Kunlun Mountains | Kunlun | E
+Western Ghats | E
+Eastern Ghats | E
+Southern Alps | E
+Transantarctic Mountains | E
+Rwenzori Mountains | Ruwenzori | E
+San Juan Mountains | E
+Alborz | Elburz | E
+Taurus Mountains | E
+Pindus Mountains | E
+Jura Mountains | E
+Vosges | E
+Grampian Mountains | Grampians | E
+Pennines | E
+Cantabrian Mountains | E
+Mid-Atlantic Ridge | L
+Ellsworth Mountains | M
+
+## map-0017 | g5 | Name a European country
+notes: Independent countries of Europe; transcontinental countries (Russia, Turkey, Georgia, Armenia, Azerbaijan, Kazakhstan, Cyprus) and the UK's nations count
+France | C
+Germany | C
+Italy | C
+Spain | C
+United Kingdom | UK; Britain; Great Britain | C
+England | C
+Portugal | U
+Greece | U
+Ireland | U
+Netherlands | Holland | U
+Belgium | U
+Switzerland | U
+Austria | U
+Poland | U
+Sweden | U
+Norway | U
+Denmark | U
+Finland | U
+Russia | U
+Scotland | U
+Iceland | U
+Ukraine | U
+Czech Republic | Czechia | R
+Hungary | R
+Romania | R
+Croatia | R
+Wales | R
+Turkey | Turkiye | R
+Bulgaria | R
+Serbia | R
+Slovakia | R
+Slovenia | R
+Luxembourg | R
+Monaco | R
+Belarus | R
+Estonia | R
+Latvia | R
+Lithuania | R
+Malta | R
+Cyprus | R
+Vatican City | Vatican; Holy See | R
+Albania | R
+Northern Ireland | E
+Bosnia and Herzegovina | Bosnia | E
+Montenegro | E
+Liechtenstein | E
+San Marino | E
+Andorra | E
+Georgia | E
+Armenia | E
+Azerbaijan | E
+Kazakhstan | E
+Kosovo | E
+Moldova | L
+North Macedonia | Macedonia | L
+
+## map-0018 | g5 | Name an African country
+notes: The 54 independent countries of Africa
+Egypt | C
+South Africa | C
+Nigeria | C
+Kenya | C
+Morocco | C
+Ethiopia | U
+Ghana | U
+Madagascar | U
+Algeria | U
+Somalia | U
+Libya | U
+Sudan | U
+Tanzania | U
+Uganda | U
+Zimbabwe | U
+Tunisia | U
+Rwanda | U
+Senegal | U
+Cameroon | R
+Angola | R
+Mozambique | R
+Namibia | R
+Botswana | R
+Zambia | R
+Mali | R
+Niger | R
+Chad | R
+Ivory Coast | Cote d'Ivoire | R
+Democratic Republic of the Congo | DR Congo; DRC; Congo-Kinshasa | R
+Republic of the Congo | Congo; Congo-Brazzaville | R
+Liberia | R
+Sierra Leone | R
+South Sudan | R
+Malawi | R
+Eritrea | R
+Gambia | R
+Guinea | R
+Burkina Faso | R
+Mauritania | R
+Benin | R
+Togo | R
+Gabon | R
+Lesotho | E
+Eswatini | Swaziland | E
+Djibouti | E
+Burundi | E
+Central African Republic | CAR | E
+Equatorial Guinea | E
+Guinea-Bissau | E
+Mauritius | E
+Seychelles | E
+Cape Verde | Cabo Verde | E
+Comoros | L
+Sao Tome and Principe | Sao Tome | M
+
+## map-0019 | g5 | Name a famous lake
+Lake Superior | Superior | C
+Lake Michigan | Michigan | C
+Lake Erie | Erie | U
+Lake Huron | Huron | U
+Lake Ontario | Ontario | U
+Great Salt Lake | U
+Lake Tahoe | Tahoe | U
+Loch Ness | U
+Lake Victoria | Victoria | U
+Lake Titicaca | Titicaca | U
+Lake Baikal | Baikal | R
+Lake Tanganyika | Tanganyika | R
+Lake Malawi | Lake Nyasa | R
+Lake Geneva | Geneva; Lac Leman | R
+Lake Como | Como | R
+Lake Okeechobee | Okeechobee | R
+Lake Champlain | Champlain | R
+Crater Lake | R
+Lake Mead | R
+Lake Powell | R
+Caspian Sea | Caspian | R
+Dead Sea | R
+Lake Chad | R
+Lake Winnipeg | E
+Great Bear Lake | E
+Great Slave Lake | E
+Lake Louise | E
+Lake Nicaragua | E
+Lake Maracaibo | E
+Lake Balaton | Balaton | E
+Lake Constance | Bodensee | E
+Lake Lucerne | E
+Lake Garda | E
+Lake Toba | E
+Lake Kivu | E
+Lake Turkana | E
+Lake Albert | E
+Lake Volta | E
+Aral Sea | E
+Loch Lomond | E
+Lake Taupo | E
+Lake Eyre | Kati Thanda | E
+Lake Ladoga | E
+Lake Onega | E
+Lake Placid | E
+Lake of the Woods | E
+Lake Winnebago | E
+Mono Lake | E
+Lake Pontchartrain | E
+Lake Lugano | E
+Lake Bled | E
+Lake Vanern | Vanern | E
+Inle Lake | L
+Issyk-Kul | Lake Issyk-Kul | L
+Lake Peipus | M
+
+## map-0020 | g5 | Name a desert
+Sahara | Sahara Desert | C
+Gobi | Gobi Desert | C
+Mojave | Mojave Desert; Mohave | U
+Kalahari | Kalahari Desert | U
+Arabian Desert | Arabian | U
+Sonoran | Sonoran Desert | U
+Atacama | Atacama Desert | U
+Antarctic Desert | Antarctica | R
+Arctic Desert | R
+Namib | Namib Desert | R
+Great Victoria Desert | R
+Chihuahuan | Chihuahuan Desert | R
+Great Basin Desert | Great Basin | R
+Thar | Thar Desert; Great Indian Desert | R
+Taklamakan | Taklamakan Desert | R
+Painted Desert | R
+Syrian Desert | R
+Negev | Negev Desert | R
+Patagonian Desert | Patagonia | R
+Great Sandy Desert | R
+Gibson Desert | E
+Simpson Desert | E
+Karakum | Karakum Desert | E
+Kyzylkum | Kyzylkum Desert | E
+Rub al Khali | Empty Quarter | E
+Libyan Desert | E
+Nubian Desert | E
+Sechura Desert | E
+Colorado Desert | E
+Black Rock Desert | E
+Dasht-e Kavir | E
+Dasht-e Lut | Lut Desert | E
+Danakil Desert | E
+Tanami Desert | E
+Little Sandy Desert | E
+Strzelecki Desert | E
+Judean Desert | E
+Sinai Desert | E
+Ordos Desert | L
+Badain Jaran Desert | L
+Chalbi Desert | M
+
+## map-0021 | g6 | Name a country in Asia
+notes: Countries of Asia, including transcontinental Russia, Turkey, Kazakhstan, Georgia, Armenia, Azerbaijan, Cyprus and Egypt; Taiwan and Palestine count
+China | C
+Japan | C
+India | C
+South Korea | Korea | C
+Russia | C
+Thailand | U
+Vietnam | U
+Philippines | U
+Indonesia | U
+North Korea | U
+Pakistan | U
+Iran | U
+Iraq | U
+Israel | U
+Saudi Arabia | U
+Turkey | Turkiye | U
+Afghanistan | U
+Nepal | U
+Mongolia | U
+Malaysia | U
+Singapore | U
+Bangladesh | R
+Sri Lanka | R
+Cambodia | R
+Laos | R
+Myanmar | Burma | R
+Taiwan | R
+Syria | R
+Jordan | R
+Lebanon | R
+United Arab Emirates | UAE | R
+Qatar | R
+Kuwait | R
+Oman | R
+Yemen | R
+Bahrain | R
+Kazakhstan | R
+Uzbekistan | R
+Bhutan | R
+Maldives | R
+Palestine | R
+Georgia | E
+Armenia | E
+Azerbaijan | E
+Kyrgyzstan | E
+Tajikistan | E
+Turkmenistan | E
+Brunei | E
+Cyprus | E
+Egypt | E
+Timor-Leste | East Timor | L
+
+## map-0022 | g6 | Name a famous mountain
+notes: Individual mountains and volcanoes, not ranges
+Mount Everest | Everest | C
+Mount Kilimanjaro | Kilimanjaro; Kili | C
+Mount Fuji | Fuji; Fujiyama | C
+K2 | Mount Godwin-Austen | C
+Mount Rushmore | Rushmore | C
+Mount St. Helens | Mount Saint Helens; St Helens | U
+Denali | Mount McKinley; McKinley | U
+Matterhorn | U
+Mont Blanc | U
+Mount Olympus | Olympus | U
+Mount Vesuvius | Vesuvius | U
+Mount Rainier | Rainier | U
+Pikes Peak | U
+Mount Etna | Etna | U
+Mount Whitney | Whitney | R
+Aconcagua | R
+Mount Elbrus | Elbrus | R
+Mount Kosciuszko | Kosciuszko; Kosciusko | R
+Vinson Massif | Mount Vinson | R
+Mount Hood | R
+Mount Shasta | R
+Mount Washington | R
+Mount Mitchell | R
+Mount Ararat | Ararat | R
+Mount Sinai | R
+Mount Kenya | R
+Aoraki | Mount Cook | R
+Table Mountain | R
+Mauna Kea | R
+Mauna Loa | R
+Kilauea | R
+Ben Nevis | R
+Snowdon | Yr Wyddfa | R
+Half Dome | R
+El Capitan | R
+Stone Mountain | R
+Grand Teton | R
+Kangchenjunga | Kanchenjunga | E
+Lhotse | E
+Makalu | E
+Annapurna | E
+Nanga Parbat | E
+Mount Logan | E
+Eiger | E
+Cotopaxi | E
+Chimborazo | E
+Popocatepetl | E
+Pico de Orizaba | Citlaltepetl | E
+Krakatoa | Krakatau | E
+Mount Pinatubo | E
+Mount Tambora | E
+Mount Elbert | E
+Longs Peak | E
+Mount Kinabalu | E
+Mount Erebus | E
+Mount Kailash | E
+Sugarloaf Mountain | E
+Zugspitze | E
+Monte Rosa | E
+Huascaran | E
+Ojos del Salado | E
+Mount Elgon | E
+Mount Ruapehu | Ruapehu | E
+Mount Marcy | E
+Clingmans Dome | E
+Mount Katahdin | Katahdin | L
+Mount Athos | M
+
+## map-0023 | g6 | Name a country whose flag is only red and white
+notes: National flags with no other colors (Peru's plain civil flag counts; England counts)
+Canada | C
+Japan | C
+Switzerland | C
+Poland | U
+Denmark | U
+Austria | U
+Turkey | Turkiye | U
+Indonesia | R
+Monaco | R
+Peru | R
+Tunisia | R
+Latvia | R
+Singapore | R
+Georgia | R
+England | R
+Bahrain | E
+Tonga | L
+
+## map-0024 | g6 | Name a kind of map
+Road map | C
+World map | C
+Political map | U
+Physical map | U
+Weather map | U
+Street map | U
+Treasure map | U
+Topographic map | Topo map; topographical map; contour map | R
+Climate map | R
+Population map | Population density map | R
+Resource map | Natural resource map | R
+Relief map | R
+Transit map | Subway map; metro map; bus map | R
+Trail map | Hiking map | R
+Star map | Star chart; sky map | R
+City map | Town map | R
+Satellite map | R
+Historical map | History map | E
+Elevation map | E
+Thematic map | E
+Nautical chart | Sea chart; nautical map | E
+Land use map | E
+Time zone map | E
+Vegetation map | E
+Geologic map | Geological map | E
+Economic map | E
+Heat map | E
+Dot map | Dot density map | E
+Choropleth map | L
+Flow map | L
+Cadastral map | M
+
+## map-0025 | g7 | Name a capital city in Europe
+notes: Capitals of European countries, the UK's nations and transcontinental countries
+London | C
+Paris | C
+Rome | C
+Berlin | C
+Madrid | C
+Athens | U
+Dublin | U
+Lisbon | U
+Amsterdam | U
+Brussels | U
+Vienna | U
+Moscow | U
+Stockholm | U
+Oslo | U
+Copenhagen | U
+Warsaw | R
+Prague | R
+Budapest | R
+Helsinki | R
+Bern | Berne | R
+Kyiv | Kiev | R
+Bucharest | R
+Reykjavik | R
+Edinburgh | R
+Sofia | R
+Belgrade | R
+Zagreb | R
+Cardiff | E
+Belfast | E
+Ljubljana | E
+Bratislava | E
+Tallinn | E
+Riga | E
+Vilnius | E
+Minsk | E
+Chisinau | E
+Tirana | E
+Sarajevo | E
+Skopje | E
+Pristina | E
+Luxembourg | Luxembourg City | E
+Valletta | E
+Monaco | Monaco-Ville | E
+Andorra la Vella | E
+San Marino | City of San Marino | E
+Vatican City | E
+Nicosia | E
+Ankara | E
+Tbilisi | E
+Yerevan | E
+Baku | E
+Astana | E
+Podgorica | L
+Vaduz | M
+
+## map-0026 | g7 | Name a country where Spanish is an official language
+notes: Puerto Rico (a US territory) counts
+Spain | C
+Mexico | C
+Argentina | U
+Colombia | U
+Peru | U
+Chile | U
+Cuba | U
+Venezuela | U
+Ecuador | R
+Bolivia | R
+Uruguay | R
+Paraguay | R
+Guatemala | R
+Honduras | R
+El Salvador | R
+Nicaragua | R
+Costa Rica | R
+Panama | R
+Dominican Republic | R
+Puerto Rico | R
+Equatorial Guinea | L
+
+## map-0027 | g7 | Name a river in the United States
+Mississippi | Mississippi River | C
+Colorado | Colorado River | C
+Missouri | Missouri River | U
+Rio Grande | U
+Ohio | Ohio River | U
+Hudson | Hudson River | U
+Columbia | Columbia River | R
+Potomac | Potomac River | R
+Snake | Snake River | R
+Arkansas | Arkansas River | R
+Tennessee | Tennessee River | R
+Delaware | Delaware River | R
+Red River | R
+Susquehanna | Susquehanna River | R
+Yukon | Yukon River | R
+Platte | Platte River | R
+Sacramento | Sacramento River | R
+Connecticut | Connecticut River | R
+Savannah | Savannah River | R
+St. Lawrence | Saint Lawrence River; St Lawrence River | R
+Charles | Charles River | R
+Niagara | Niagara River | R
+James | James River | R
+Cumberland | Cumberland River | E
+Illinois | Illinois River | E
+Wabash | Wabash River | E
+Kansas | Kansas River | E
+Brazos | Brazos River | E
+Pecos | Pecos River | E
+Gila | Gila River | E
+Green | Green River | E
+Yellowstone | Yellowstone River | E
+Willamette | Willamette River | E
+Merrimack | Merrimack River | E
+Penobscot | Penobscot River | E
+Allegheny | Allegheny River | E
+Monongahela | Monongahela River | E
+Chattahoochee | Chattahoochee River | E
+St. Johns | Saint Johns River; St Johns River | E
+Suwannee | Suwannee River | E
+Kennebec | Kennebec River | E
+Shenandoah | Shenandoah River | E
+Mohawk | Mohawk River | E
+Alabama | Alabama River | E
+Pearl | Pearl River | E
+Atchafalaya | Atchafalaya River | E
+Trinity | Trinity River | E
+Canadian | Canadian River | E
+Cimarron | Cimarron River | E
+Salmon | Salmon River | E
+Klamath | Klamath River | E
+San Joaquin | San Joaquin River | E
+Minnesota | Minnesota River | E
+Wisconsin | Wisconsin River | E
+Des Moines | Des Moines River | E
+Chicago | Chicago River | E
+Detroit | Detroit River | E
+Kissimmee | Kissimmee River | E
+Rappahannock | Rappahannock River | E
+Roanoke | Roanoke River | E
+Apalachicola | Apalachicola River | L
+Tombigbee | Tombigbee River | L
+Niobrara | Niobrara River | M
+
+## map-0028 | g7 | Name a famous waterfall
+Niagara Falls | Niagara | C
+Victoria Falls | Mosi-oa-Tunya | C
+Angel Falls | U
+Iguazu Falls | Iguazu; Iguacu Falls; Iguassu Falls | U
+Yosemite Falls | U
+Horseshoe Falls | R
+American Falls | R
+Multnomah Falls | R
+Bridalveil Fall | Bridalveil Falls | R
+Gullfoss | R
+Skogafoss | R
+Seljalandsfoss | E
+Dettifoss | E
+Kaieteur Falls | E
+Sutherland Falls | E
+Rhine Falls | E
+Tugela Falls | E
+Havasu Falls | E
+Shoshone Falls | E
+Snoqualmie Falls | E
+Burney Falls | E
+Lower Falls of the Yellowstone | Yellowstone Falls | E
+Vernal Fall | E
+Nevada Fall | E
+Jog Falls | E
+Dudhsagar Falls | E
+Huangguoshu Falls | E
+Murchison Falls | E
+Blue Nile Falls | E
+Gocta Falls | E
+Kaaterskill Falls | E
+Detian Falls | Ban Gioc Falls | E
+Khone Falls | E
+Ruacana Falls | E
+Ribbon Fall | L
+Kjosfossen | M
+
+## map-0029 | g8 | Name a country that borders China or Russia
+notes: Countries sharing a land border with China or Russia
+Russia | C
+China | C
+Mongolia | C
+India | C
+North Korea | C
+Kazakhstan | U
+Vietnam | U
+Pakistan | U
+Nepal | U
+Ukraine | U
+Finland | U
+Norway | U
+Afghanistan | R
+Laos | R
+Myanmar | Burma | R
+Bhutan | R
+Kyrgyzstan | R
+Tajikistan | R
+Belarus | R
+Estonia | R
+Latvia | R
+Lithuania | R
+Poland | R
+Georgia | R
+Azerbaijan | L
+
+## map-0030 | g8 | Name a sea
+notes: Named seas of the world (inland seas and salt lakes called seas count)
+Mediterranean Sea | Mediterranean | C
+Caribbean Sea | Caribbean | C
+Red Sea | C
+Dead Sea | U
+Black Sea | U
+Caspian Sea | Caspian | U
+North Sea | U
+Baltic Sea | Baltic | U
+Arabian Sea | U
+South China Sea | R
+East China Sea | R
+Yellow Sea | R
+Bering Sea | R
+Coral Sea | R
+Sargasso Sea | Sargasso | R
+Adriatic Sea | Adriatic | R
+Aegean Sea | Aegean | R
+Irish Sea | R
+Sea of Japan | East Sea | R
+Norwegian Sea | R
+Barents Sea | R
+Tasman Sea | R
+Sea of Galilee | R
+Ionian Sea | E
+Tyrrhenian Sea | E
+Ligurian Sea | E
+Kara Sea | E
+Laptev Sea | E
+Beaufort Sea | E
+Chukchi Sea | E
+Sea of Okhotsk | E
+Philippine Sea | E
+Java Sea | E
+Celebes Sea | E
+Sulu Sea | E
+Banda Sea | E
+Timor Sea | E
+Arafura Sea | E
+Solomon Sea | E
+Weddell Sea | E
+Ross Sea | E
+Labrador Sea | E
+Greenland Sea | E
+White Sea | E
+Sea of Azov | E
+Sea of Marmara | E
+Andaman Sea | E
+Aral Sea | E
+Salton Sea | E
+Bismarck Sea | E
+Scotia Sea | E
+Amundsen Sea | E
+Bellingshausen Sea | E
+Celtic Sea | E
+Wadden Sea | E
+Alboran Sea | E
+Balearic Sea | E
+East Siberian Sea | E
+Flores Sea | E
+Molucca Sea | E
+Sibuyan Sea | L
+Halmahera Sea | M
+
+## map-0031 | g8 | Name a peninsula
+Florida | Florida Peninsula | C
+Iberian Peninsula | Iberia | C
+Italian Peninsula | Italy | U
+Korean Peninsula | Korea | U
+Arabian Peninsula | Arabia | U
+Scandinavian Peninsula | Scandinavia | U
+Balkan Peninsula | Balkans | U
+Baja California | Baja | U
+Yucatan Peninsula | Yucatan | U
+Upper Peninsula | Upper Peninsula of Michigan; UP | R
+Lower Peninsula | Lower Peninsula of Michigan | R
+Alaska Peninsula | R
+Kamchatka | Kamchatka Peninsula | R
+Crimea | Crimean Peninsula | R
+Jutland | R
+Malay Peninsula | R
+Sinai Peninsula | Sinai | R
+Anatolia | Asia Minor | R
+Indian Peninsula | Indian subcontinent | R
+Horn of Africa | Somali Peninsula | R
+Cape Cod | R
+Delmarva Peninsula | Delmarva | E
+Kenai Peninsula | E
+Olympic Peninsula | E
+Labrador Peninsula | E
+Antarctic Peninsula | E
+Indochina | E
+Kola Peninsula | E
+Taymyr Peninsula | E
+Chukchi Peninsula | E
+Peloponnese | Peloponnesus | E
+Brittany | E
+Gallipoli | E
+Shandong Peninsula | E
+Liaodong Peninsula | E
+Cape York Peninsula | E
+Eyre Peninsula | E
+Istria | E
+Gaspe Peninsula | E
+Avalon Peninsula | E
+Nova Scotia | E
+Qatar | E
+Cotentin Peninsula | L
+Kowloon | L
+Mani Peninsula | M
+
+## map-0032 | g8 | Name the capital of an Asian country
+notes: Capitals of countries in Asia (Taipei and Jerusalem accepted)
+Tokyo | C
+Beijing | Peking | C
+New Delhi | Delhi | C
+Seoul | C
+Bangkok | U
+Manila | U
+Jakarta | U
+Hanoi | U
+Kabul | U
+Baghdad | U
+Tehran | U
+Islamabad | U
+Kathmandu | U
+Riyadh | U
+Phnom Penh | U
+Singapore | R
+Kuala Lumpur | R
+Dhaka | R
+Taipei | R
+Ulaanbaatar | Ulan Bator | R
+Pyongyang | R
+Damascus | R
+Beirut | R
+Amman | R
+Doha | R
+Abu Dhabi | R
+Kuwait City | R
+Jerusalem | R
+Ankara | R
+Muscat | E
+Sanaa | E
+Manama | E
+Colombo | E
+Male | E
+Thimphu | E
+Vientiane | E
+Naypyidaw | Nay Pyi Taw | E
+Dili | E
+Tashkent | E
+Astana | Nur-Sultan | E
+Bishkek | E
+Dushanbe | E
+Ashgabat | E
+Tbilisi | E
+Yerevan | E
+Baku | E
+Nicosia | E
+Moscow | E
+Bandar Seri Begawan | L
+Sri Jayawardenepura Kotte | Kotte | M
+
+## map-0033 | g9 | Name a country with a Mediterranean coast
+notes: Countries touching the Mediterranean Sea (including its arms such as the Adriatic and Aegean)
+Italy | C
+Greece | C
+Spain | C
+France | C
+Egypt | U
+Turkey | Turkiye | U
+Israel | U
+Croatia | U
+Morocco | U
+Malta | R
+Cyprus | R
+Lebanon | R
+Libya | R
+Tunisia | R
+Algeria | R
+Syria | R
+Monaco | R
+Albania | R
+Montenegro | E
+Palestine | Gaza | E
+Slovenia | L
+Bosnia and Herzegovina | Bosnia | M
+
+## map-0034 | g9 | Name a landlocked country
+notes: Countries with no ocean coastline (Caspian Sea coasts do not count)
+Switzerland | C
+Austria | C
+Bolivia | C
+Paraguay | C
+Mongolia | C
+Nepal | U
+Afghanistan | U
+Hungary | U
+Czech Republic | Czechia | U
+Luxembourg | U
+Vatican City | Vatican | U
+Kazakhstan | U
+Ethiopia | U
+Uganda | U
+Zimbabwe | U
+Zambia | U
+Belarus | R
+Slovakia | R
+Serbia | R
+Liechtenstein | R
+San Marino | R
+Andorra | R
+Rwanda | R
+Mali | R
+Niger | R
+Chad | R
+Botswana | R
+Laos | R
+Bhutan | R
+Armenia | R
+Azerbaijan | R
+Uzbekistan | R
+Turkmenistan | R
+Kyrgyzstan | R
+Tajikistan | R
+Moldova | R
+North Macedonia | Macedonia | R
+Kosovo | R
+Burkina Faso | R
+Burundi | R
+Malawi | R
+South Sudan | R
+Central African Republic | CAR | R
+Lesotho | L
+Eswatini | Swaziland | M
+
+## map-0035 | g9 | Name a capital city in North or South America
+notes: Capitals of the 35 independent countries of the Americas (Bolivia's Sucre and La Paz both count)
+Washington, D.C. | Washington; DC | C
+Ottawa | C
+Mexico City | Ciudad de Mexico | C
+Havana | U
+Buenos Aires | U
+Lima | U
+Brasilia | U
+Santiago | U
+Bogota | U
+Caracas | U
+Quito | R
+La Paz | R
+Sucre | R
+Montevideo | R
+Asuncion | R
+Kingston | R
+Panama City | R
+San Jose | R
+Managua | R
+San Salvador | R
+Guatemala City | R
+Santo Domingo | R
+Port-au-Prince | R
+Nassau | R
+Tegucigalpa | E
+Georgetown | E
+Paramaribo | E
+Belmopan | E
+Bridgetown | E
+Port of Spain | E
+Roseau | E
+St. George's | Saint George's | E
+St. John's | Saint John's | E
+Castries | L
+Basseterre | L
+Kingstown | M
+
+## map-0036 | g9 | Name a famous island that is not a country
+Hawaii | Big Island; Hawaii Island; Hawaiian Islands | C
+Greenland | C
+Puerto Rico | U
+Long Island | U
+Manhattan | U
+Tasmania | U
+Sicily | U
+Bali | U
+Galapagos Islands | Galapagos | U
+Easter Island | Rapa Nui | U
+Sardinia | R
+Corsica | R
+Crete | R
+Borneo | R
+Sumatra | R
+Java | R
+Honshu | R
+Hokkaido | R
+New Guinea | R
+Baffin Island | R
+Vancouver Island | R
+Newfoundland | R
+Prince Edward Island | PEI | R
+Ellis Island | R
+Alcatraz | R
+Martha's Vineyard | R
+Nantucket | R
+Maui | R
+Oahu | R
+Guam | R
+Bermuda | R
+Canary Islands | Canaries | R
+Santorini | R
+Tahiti | R
+Florida Keys | R
+Staten Island | R
+Kauai | E
+Tenerife | E
+Mallorca | Majorca | E
+Ibiza | E
+Capri | E
+Mykonos | E
+Rhodes | E
+Zanzibar | E
+Bora Bora | E
+Isle of Man | E
+Isle of Wight | E
+Skye | Isle of Skye | E
+Faroe Islands | Faroes | E
+Svalbard | E
+Falkland Islands | Falklands | E
+Cape Breton Island | Cape Breton | E
+Key West | E
+Mackinac Island | E
+Catalina Island | Santa Catalina | E
+Kodiak Island | Kodiak | E
+Okinawa | E
+Sakhalin | E
+Ellesmere Island | E
+Victoria Island | E
+Kyushu | E
+Shikoku | E
+Phuket | E
+Sulawesi | E
+Mindanao | E
+Luzon | E
+Hainan | E
+Elba | E
+Saint Helena | St Helena | L
+Pitcairn Island | Pitcairn | L
+Tristan da Cunha | M
+
+## map-0037 | g10 | Name a strait or channel
+notes: Natural sea straits, channels and passages (not man-made canals)
+English Channel | C
+Strait of Gibraltar | Gibraltar | C
+Bering Strait | C
+Strait of Magellan | Magellan | U
+Strait of Hormuz | Hormuz | U
+Bosporus | Bosphorus | U
+Strait of Malacca | Malacca | R
+Drake Passage | R
+Dardanelles | R
+Cook Strait | R
+Bass Strait | R
+Taiwan Strait | Formosa Strait | R
+Strait of Dover | Dover | R
+Golden Gate | R
+Torres Strait | E
+Korea Strait | E
+Strait of Messina | E
+Davis Strait | E
+Denmark Strait | E
+Hudson Strait | E
+Strait of Juan de Fuca | Juan de Fuca | E
+Straits of Florida | Florida Straits | E
+Bab-el-Mandeb | E
+Mozambique Channel | E
+Palk Strait | E
+Sunda Strait | E
+Strait of Otranto | E
+Kerch Strait | E
+Strait of Bonifacio | E
+Tsugaru Strait | E
+La Perouse Strait | E
+Cabot Strait | E
+North Channel | E
+St George's Channel | Saint George's Channel | E
+Bristol Channel | E
+Straits of Mackinac | E
+Yucatan Channel | E
+Windward Passage | E
+Mona Passage | E
+Skagerrak | E
+Kattegat | E
+Oresund | E
+Menai Strait | E
+Solent | E
+Strait of Belle Isle | E
+Northumberland Strait | E
+Lombok Strait | E
+Makassar Strait | E
+Strait of Tiran | L
+Tatar Strait | L
+Fehmarn Belt | M
+
+## map-0038 | g10 | Name an African capital city
+notes: Capitals of the 54 African countries (South Africa's three capitals all count)
+Cairo | C
+Nairobi | C
+Pretoria | C
+Cape Town | U
+Abuja | U
+Addis Ababa | U
+Accra | U
+Dakar | U
+Rabat | U
+Algiers | U
+Tunis | U
+Tripoli | R
+Khartoum | R
+Kinshasa | R
+Kampala | R
+Kigali | R
+Dodoma | R
+Lusaka | R
+Harare | R
+Luanda | R
+Maputo | R
+Antananarivo | R
+Mogadishu | R
+Bamako | R
+Ouagadougou | R
+Monrovia | R
+Niamey | E
+N'Djamena | E
+Yaounde | E
+Libreville | E
+Brazzaville | E
+Bangui | E
+Malabo | E
+Sao Tome | E
+Yamoussoukro | E
+Freetown | E
+Conakry | E
+Bissau | E
+Banjul | E
+Nouakchott | E
+Lome | E
+Porto-Novo | E
+Windhoek | E
+Gaborone | E
+Maseru | E
+Mbabane | E
+Lilongwe | E
+Asmara | E
+Djibouti | Djibouti City | E
+Juba | E
+Victoria | E
+Port Louis | E
+Praia | E
+Bloemfontein | E
+Moroni | L
+Gitega | L
+Lobamba | M
+
+## map-0039 | g10 | Name a country with more than 100 million people
+notes: As of 2025
+China | C
+India | C
+United States | USA; US; United States of America; America | C
+Indonesia | U
+Brazil | U
+Russia | U
+Japan | U
+Mexico | U
+Nigeria | U
+Pakistan | U
+Bangladesh | R
+Egypt | R
+Philippines | R
+Ethiopia | R
+Vietnam | R
+Democratic Republic of the Congo | DR Congo; DRC; Congo | L
+
+## map-0040 | g10 | Name a country in the European Union
+notes: The 27 member countries (as of 2025)
+France | C
+Germany | C
+Italy | C
+Spain | C
+Netherlands | Holland | C
+Belgium | U
+Portugal | U
+Greece | U
+Ireland | U
+Austria | U
+Sweden | U
+Denmark | U
+Finland | U
+Poland | U
+Czech Republic | Czechia | R
+Hungary | R
+Romania | R
+Bulgaria | R
+Croatia | R
+Slovakia | R
+Slovenia | R
+Luxembourg | R
+Estonia | R
+Latvia | R
+Lithuania | R
+Malta | R
+Cyprus | L

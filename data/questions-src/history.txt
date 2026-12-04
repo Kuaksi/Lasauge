@@ -1,0 +1,1838 @@
+## past-0001 | g1 | Name a community helper
+notes: People whose jobs help a town or neighborhood
+Firefighter | Fireman; firemen; firefighters | C
+Police officer | Police; policeman; policewoman; cop | C
+Doctor | Doctors | C
+Nurse | Nurses | C
+Teacher | Teachers | C
+Mail carrier | Mailman; postman; letter carrier; postal worker | U
+Dentist | Dentists | U
+Farmer | Farmers | U
+Garbage collector | Garbage man; trash collector; sanitation worker | U
+Librarian | Librarians | U
+Bus driver | School bus driver | U
+Crossing guard | R
+Paramedic | EMT; ambulance driver | R
+Veterinarian | Vet | R
+Construction worker | Builder | R
+Chef | Cook | R
+Baker | Bakers | R
+Pharmacist | R
+Mechanic | R
+Plumber | R
+Electrician | R
+Cashier | Grocer | R
+Lifeguard | R
+Principal | R
+Janitor | Custodian | R
+Pilot | R
+Judge | E
+Mayor | E
+Soldier | E
+Coach | E
+Barber | E
+Hairdresser | Hairstylist | E
+Cafeteria worker | Lunch lady | E
+Social worker | E
+Park ranger | E
+Counselor | School counselor | E
+Carpenter | E
+Zookeeper | E
+Bank teller | E
+Dispatcher | 911 operator | L
+Street sweeper | L
+Lineworker | Lineman | M
+
+## past-0002 | g1 | Name a holiday
+Christmas | Xmas | C
+Halloween | C
+Thanksgiving | C
+Easter | C
+New Year's Day | New Year; New Year's; New Year's Eve | C
+Valentine's Day | Valentines | C
+Fourth of July | Independence Day; July 4th; July Fourth | C
+Hanukkah | Chanukah | U
+St. Patrick's Day | Saint Patrick's Day; St Paddy's Day | U
+Mother's Day | U
+Father's Day | U
+Memorial Day | U
+Labor Day | U
+Martin Luther King Jr. Day | MLK Day; Martin Luther King Day | U
+Presidents' Day | Washington's Birthday | U
+Veterans Day | U
+Kwanzaa | U
+Diwali | R
+Eid al-Fitr | Eid | R
+Ramadan | R
+Passover | R
+Rosh Hashanah | R
+Yom Kippur | R
+Lunar New Year | Chinese New Year | R
+Columbus Day | R
+Juneteenth | R
+Groundhog Day | R
+Earth Day | R
+April Fools' Day | April Fools | R
+Cinco de Mayo | R
+Day of the Dead | Dia de los Muertos | R
+Mardi Gras | R
+Boxing Day | R
+Christmas Eve | R
+Indigenous Peoples' Day | E
+Flag Day | E
+Arbor Day | E
+Holi | E
+Eid al-Adha | E
+Canada Day | E
+Bastille Day | E
+Grandparents Day | E
+Good Friday | E
+Ash Wednesday | E
+Pentecost | E
+Epiphany | Three Kings Day | E
+Purim | E
+Sukkot | E
+Guy Fawkes Night | Bonfire Night | E
+Pi Day | E
+Patriot Day | E
+Election Day | E
+All Saints' Day | E
+Constitution Day | E
+Nowruz | Persian New Year | L
+Vesak | Buddha Day | L
+Shavuot | M
+
+## past-0003 | g1 | Name a place you can find in a town
+School | C
+Library | C
+Fire station | Firehouse | C
+Police station | C
+Hospital | C
+Post office | C
+Park | C
+Grocery store | Supermarket | C
+Bank | U
+Restaurant | U
+Church | U
+Playground | U
+Museum | U
+Gas station | U
+Town hall | City hall | U
+Doctor's office | Clinic | U
+Zoo | U
+Swimming pool | Pool | R
+Movie theater | Cinema | R
+Bakery | R
+Farm | R
+Shopping mall | Mall | R
+Courthouse | R
+Airport | R
+Train station | R
+Bus stop | Bus station | R
+Pharmacy | Drugstore | R
+Dentist's office | R
+Hotel | R
+Gym | R
+Laundromat | E
+Barbershop | Hair salon | E
+Cafe | Coffee shop | E
+Stadium | E
+Daycare | E
+Factory | E
+Farmers market | E
+Community center | Recreation center | E
+Temple | E
+Mosque | E
+Synagogue | E
+Hardware store | E
+Bookstore | E
+Animal hospital | Vet clinic | E
+Ice rink | E
+Cemetery | Graveyard | L
+Water tower | L
+Recycling center | M
+
+## past-0004 | g1 | Name a way people traveled long ago
+Horse | Horseback; riding a horse | C
+Walking | Walk; on foot | C
+Wagon | C
+Train | Steam train; railroad | C
+Ship | Sailing ship | C
+Boat | C
+Canoe | U
+Carriage | Horse and carriage; buggy | U
+Stagecoach | U
+Covered wagon | U
+Steamboat | Paddle steamer | U
+Camel | U
+Sailboat | R
+Raft | R
+Elephant | R
+Sleigh | Sled | R
+Dog sled | R
+Bicycle | Bike | R
+Hot air balloon | R
+Chariot | R
+Ox cart | Cart | R
+Donkey | R
+Mule | R
+Rowboat | R
+Trolley | Streetcar; tram | R
+Kayak | E
+Rickshaw | E
+Gondola | E
+Airship | Zeppelin; blimp | E
+Llama | E
+Penny-farthing | High wheeler | E
+Longship | Viking ship | E
+Litter | Sedan chair | L
+Travois | L
+Junk | M
+
+## past-0005 | g2 | Name a symbol of the United States
+American flag | Flag; US flag; Stars and Stripes; Old Glory | C
+Bald eagle | Eagle | C
+Statue of Liberty | Lady Liberty | C
+Liberty Bell | C
+White House | C
+Uncle Sam | U
+Mount Rushmore | U
+Washington Monument | U
+US Capitol | Capitol; Capitol Building | U
+Great Seal | Great Seal of the United States | U
+Lincoln Memorial | U
+Star-Spangled Banner | National anthem | U
+Pledge of Allegiance | U
+Rose | National flower | R
+Oak tree | Oak; national tree | R
+American bison | Bison; buffalo | R
+E pluribus unum | R
+In God We Trust | R
+Declaration of Independence | R
+Constitution | US Constitution | R
+Independence Hall | R
+Jefferson Memorial | R
+Gateway Arch | E
+Ellis Island | E
+Bill of Rights | E
+Plymouth Rock | E
+Marine Corps War Memorial | Iwo Jima Memorial | E
+Yankee Doodle | E
+Liberty Tree | L
+Columbia | L
+Brother Jonathan | M
+
+## past-0006 | g2 | Name a kind of home people lived in long ago
+Log cabin | C
+Castle | C
+Teepee | Tipi; tepee | C
+Igloo | C
+Cave | C
+Hut | Grass hut | U
+Longhouse | U
+Wigwam | U
+Tent | U
+Pueblo | U
+Palace | U
+Sod house | Soddy | R
+Adobe house | Adobe | R
+Mud hut | R
+Cottage | Thatched cottage | R
+Farmhouse | R
+Mansion | R
+Yurt | Ger | R
+Cliff dwelling | R
+Treehouse | E
+Houseboat | E
+Hogan | E
+Lean-to | E
+Stilt house | E
+Plank house | E
+Earth lodge | E
+Manor house | Manor | E
+Tenement | E
+Villa | Roman villa | E
+Fort | E
+Chickee | L
+Wickiup | L
+Crannog | M
+
+## past-0007 | g2 | Name an invention that changed the world
+Wheel | C
+Light bulb | Light bulbs | C
+Telephone | Phone | C
+Airplane | Plane; aeroplane | C
+Car | Automobile | C
+Computer | C
+Internet | C
+Printing press | U
+Television | TV | U
+Radio | U
+Steam engine | U
+Camera | U
+Telescope | U
+Microscope | U
+Train | Locomotive; steam locomotive | R
+Clock | R
+Compass | R
+Paper | R
+Gunpowder | R
+Calculator | R
+Refrigerator | Fridge | R
+Bicycle | Bike | R
+Typewriter | R
+Telegraph | R
+Vaccine | Vaccines | R
+Cell phone | Mobile phone; smartphone | R
+Microwave | Microwave oven | R
+Washing machine | R
+Sewing machine | R
+Cotton gin | R
+Battery | R
+Eyeglasses | Glasses | R
+X-ray | E
+Plow | Plough | E
+Rocket | E
+Satellite | E
+Elevator | E
+Air conditioner | Air conditioning | E
+Flush toilet | Toilet | E
+Pencil | E
+Matches | E
+Phonograph | Record player | E
+Zipper | E
+Thermometer | E
+Abacus | E
+Sundial | E
+Stethoscope | E
+Steamboat | E
+Helicopter | E
+Submarine | E
+Parachute | E
+Laser | E
+GPS | E
+Transistor | L
+Seismograph | L
+Astrolabe | M
+
+## past-0008 | g2 | Name a famous American from long ago
+notes: Famous Americans from history (no living people)
+George Washington | Washington | C
+Abraham Lincoln | Lincoln; Abe Lincoln | C
+Martin Luther King Jr. | MLK; Martin Luther King | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+Rosa Parks | Parks | C
+Thomas Jefferson | Jefferson | U
+Thomas Edison | Edison | U
+Harriet Tubman | Tubman | U
+Amelia Earhart | Earhart | U
+Wright brothers | Orville Wright; Wilbur Wright; Wright | U
+Neil Armstrong | Armstrong | U
+Helen Keller | Keller | U
+Susan B. Anthony | R
+Sacagawea | Sakakawea | R
+Pocahontas | R
+Betsy Ross | R
+Paul Revere | Revere | R
+John F. Kennedy | JFK; Kennedy | R
+Franklin D. Roosevelt | FDR; Franklin Roosevelt | R
+Theodore Roosevelt | Teddy Roosevelt | R
+Frederick Douglass | Douglass | R
+Eleanor Roosevelt | R
+Clara Barton | R
+Johnny Appleseed | John Chapman | R
+Davy Crockett | R
+Daniel Boone | R
+George Washington Carver | Carver | R
+Meriwether Lewis | Lewis and Clark | R
+William Clark | R
+Sitting Bull | R
+Jackie Robinson | R
+Alexander Hamilton | Hamilton | R
+John Adams | R
+Mark Twain | Samuel Clemens | R
+Ruby Bridges | R
+Sally Ride | R
+Henry Ford | R
+Albert Einstein | Einstein | E
+Harriet Beecher Stowe | E
+Booker T. Washington | E
+Cesar Chavez | E
+Crazy Horse | E
+Annie Oakley | E
+Buffalo Bill | William Cody | E
+Sojourner Truth | E
+Crispus Attucks | L
+Sybil Ludington | M
+
+## past-0009 | g3 | Name a US president
+notes: The 45 people who have served as president (as of 2025)
+George Washington | Washington | C
+Abraham Lincoln | Lincoln; Abe Lincoln | C
+Barack Obama | Obama | C
+Donald Trump | Trump | C
+Joe Biden | Biden | C
+John F. Kennedy | JFK; Kennedy | C
+Thomas Jefferson | Jefferson | C
+John Adams | Adams | U
+Franklin D. Roosevelt | FDR; Franklin Roosevelt; Roosevelt | U
+Theodore Roosevelt | Teddy Roosevelt; TR | U
+Ronald Reagan | Reagan | U
+Bill Clinton | Clinton | U
+George W. Bush | Bush; Bush Jr; George Bush Jr | U
+George H. W. Bush | Bush Sr; George Bush Sr; HW Bush | U
+Richard Nixon | Nixon | U
+Jimmy Carter | Carter | U
+Dwight D. Eisenhower | Eisenhower; Ike | U
+Harry S. Truman | Truman; Harry Truman | U
+Andrew Jackson | Jackson | U
+Ulysses S. Grant | Grant | U
+James Madison | Madison | U
+James Monroe | Monroe | R
+John Quincy Adams | JQA | R
+Gerald Ford | Ford | R
+Lyndon B. Johnson | LBJ; Johnson; Lyndon Johnson | R
+Woodrow Wilson | Wilson | R
+Herbert Hoover | Hoover | R
+William Howard Taft | Taft | R
+William McKinley | McKinley | R
+James K. Polk | Polk | R
+Calvin Coolidge | Coolidge | R
+Martin Van Buren | Van Buren | R
+Warren G. Harding | Harding | R
+Andrew Johnson | R
+James Buchanan | Buchanan | R
+Rutherford B. Hayes | Hayes | R
+James A. Garfield | Garfield | R
+Grover Cleveland | Cleveland | R
+Zachary Taylor | Taylor | R
+John Tyler | Tyler | R
+Benjamin Harrison | R
+William Henry Harrison | Harrison | R
+Chester A. Arthur | Arthur; Chester Arthur | E
+Franklin Pierce | Pierce | L
+Millard Fillmore | Fillmore | L
+
+## past-0010 | g3 | Name a Native American tribe or nation
+Cherokee | C
+Navajo | Navaho; Dine | C
+Sioux | C
+Apache | C
+Iroquois | Haudenosaunee | U
+Wampanoag | U
+Hopi | U
+Cheyenne | U
+Comanche | U
+Seminole | U
+Shawnee | R
+Blackfoot | Blackfeet | R
+Pueblo | Pueblo people | R
+Creek | Muscogee | R
+Choctaw | R
+Chickasaw | R
+Mohawk | R
+Seneca | R
+Lakota | R
+Ojibwe | Chippewa; Ojibwa; Anishinaabe | R
+Cree | R
+Crow | R
+Nez Perce | R
+Shoshone | R
+Ute | R
+Pawnee | R
+Arapaho | R
+Kiowa | R
+Powhatan | R
+Lenape | Delaware | R
+Algonquin | R
+Inuit | R
+Dakota | E
+Oneida | E
+Onondaga | E
+Cayuga | E
+Tuscarora | E
+Osage | E
+Mohican | Mahican | E
+Zuni | E
+Paiute | E
+Miami | E
+Huron | Wyandot | E
+Ottawa | Odawa | E
+Potawatomi | E
+Menominee | E
+Ho-Chunk | Winnebago | E
+Sauk | Sac | E
+Meskwaki | Fox | E
+Narragansett | E
+Pequot | E
+Abenaki | E
+Tlingit | E
+Haida | E
+Chinook | E
+Yakama | E
+Lumbee | E
+Catawba | E
+Natchez | E
+Caddo | E
+Wichita | E
+Modoc | E
+Pomo | E
+Chumash | E
+Mandan | E
+Tonkawa | L
+Karankawa | L
+Tohono O'odham | M
+
+## past-0011 | g3 | Name a famous explorer
+Christopher Columbus | Columbus | C
+Marco Polo | C
+Ferdinand Magellan | Magellan | C
+Meriwether Lewis | Lewis; Lewis and Clark | C
+William Clark | Clark | U
+Leif Erikson | Leif Ericson; Leif Eriksson; Leif | U
+Amerigo Vespucci | Vespucci | U
+Vasco da Gama | da Gama | U
+Hernan Cortes | Cortes; Cortez | U
+Henry Hudson | Hudson | U
+Francis Drake | Sir Francis Drake; Drake | U
+James Cook | Captain Cook; Cook | U
+Francisco Pizarro | Pizarro | R
+Juan Ponce de Leon | Ponce de Leon | R
+Hernando de Soto | de Soto | R
+Jacques Cartier | Cartier | R
+Samuel de Champlain | Champlain | R
+Walter Raleigh | Sir Walter Raleigh; Raleigh | R
+John Cabot | Cabot | R
+Bartolomeu Dias | Dias; Diaz | R
+Sacagawea | R
+Roald Amundsen | Amundsen | R
+Robert Peary | Peary | R
+Ernest Shackleton | Shackleton | R
+Robert Falcon Scott | Captain Scott | R
+Edmund Hillary | Hillary | R
+David Livingstone | Livingstone | R
+Francisco Vasquez de Coronado | Coronado | R
+Vasco Nunez de Balboa | Balboa | R
+Neil Armstrong | Armstrong | R
+Matthew Henson | Henson | E
+Tenzing Norgay | Tenzing | E
+Henry Morton Stanley | Stanley | E
+Zheng He | E
+Ibn Battuta | E
+Abel Tasman | Tasman | E
+Vitus Bering | Bering | E
+Juan Rodriguez Cabrillo | Cabrillo | E
+Giovanni da Verrazzano | Verrazzano | E
+Rene-Robert de La Salle | La Salle | E
+Jacques Marquette | Marquette | E
+Louis Jolliet | Jolliet; Joliet | E
+Daniel Boone | Boone | E
+Zebulon Pike | E
+John C. Fremont | Fremont | E
+Erik the Red | E
+Henry the Navigator | Prince Henry | E
+Jacques Cousteau | Cousteau | E
+Amelia Earhart | Earhart | E
+Pedro Alvares Cabral | Cabral | L
+Estevanico | Esteban | M
+
+## past-0012 | g3 | Name a famous inventor
+Thomas Edison | Edison | C
+Alexander Graham Bell | Graham Bell; Bell | C
+Wright brothers | Orville Wright; Wilbur Wright; Wright | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+Henry Ford | Ford | U
+Nikola Tesla | Tesla | U
+Johannes Gutenberg | Gutenberg | U
+James Watt | Watt | U
+Samuel Morse | Morse | U
+Eli Whitney | Whitney | U
+George Washington Carver | Carver | U
+Leonardo da Vinci | Leonardo; da Vinci | U
+Guglielmo Marconi | Marconi | R
+Robert Fulton | Fulton | R
+Archimedes | R
+Galileo Galilei | Galileo | R
+Alessandro Volta | Volta | R
+Michael Faraday | Faraday | R
+Karl Benz | Benz | R
+Rudolf Diesel | Diesel | R
+Alfred Nobel | Nobel | R
+Elisha Otis | Otis | R
+Charles Babbage | Babbage | R
+Ada Lovelace | Lovelace | R
+Tim Berners-Lee | Berners-Lee | R
+Louis Braille | Braille | R
+Isaac Newton | Newton | R
+Isaac Singer | Singer | E
+Samuel Colt | Colt | E
+George Westinghouse | Westinghouse | E
+George Eastman | Eastman | E
+Cyrus McCormick | McCormick | E
+John Logie Baird | Baird | E
+Philo Farnsworth | Farnsworth | E
+Louis Daguerre | Daguerre | E
+Montgolfier brothers | Montgolfier | E
+George Stephenson | Stephenson | E
+Hedy Lamarr | Lamarr | E
+Madam C. J. Walker | Madam Walker | E
+Garrett Morgan | E
+Thomas Newcomen | Newcomen | E
+James Hargreaves | Hargreaves | E
+Richard Arkwright | Arkwright | E
+Charles Goodyear | Goodyear | E
+Grace Hopper | E
+Lewis Latimer | Latimer | E
+Elijah McCoy | McCoy | E
+Benjamin Banneker | Banneker | E
+Granville Woods | L
+Mary Anderson | L
+Josephine Cochrane | M
+
+## past-0013 | g4 | Name a Founding Father of the United States
+notes: Signers of the Declaration of Independence or Constitution and other leaders of the founding
+George Washington | Washington | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+Thomas Jefferson | Jefferson | C
+John Adams | Adams | C
+Alexander Hamilton | Hamilton | C
+James Madison | Madison | U
+John Jay | Jay | U
+John Hancock | Hancock | U
+Samuel Adams | Sam Adams | U
+Patrick Henry | R
+Paul Revere | Revere | R
+James Monroe | Monroe | R
+Thomas Paine | Paine | R
+Gouverneur Morris | E
+Robert Morris | E
+Roger Sherman | Sherman | E
+George Mason | Mason | E
+Benjamin Rush | Rush | E
+Charles Carroll | E
+Richard Henry Lee | E
+John Dickinson | Dickinson | E
+Elbridge Gerry | Gerry | E
+Charles Pinckney | Pinckney | E
+Rufus King | E
+James Wilson | E
+Oliver Ellsworth | E
+Caesar Rodney | E
+Edmund Randolph | Randolph | E
+John Witherspoon | E
+Robert Livingston | E
+Josiah Bartlett | E
+George Wythe | L
+Button Gwinnett | M
+
+## past-0014 | g4 | Name an ancient civilization
+Ancient Egypt | Egypt; Egyptians; Egyptian | C
+Ancient Greece | Greece; Greeks; Greek | C
+Ancient Rome | Rome; Romans; Roman | C
+Maya | Mayans; Mayan | U
+Aztec | Aztecs | U
+Inca | Incas | U
+Ancient China | China; Chinese | U
+Mesopotamia | U
+Sumer | Sumerians; Sumerian | U
+Babylon | Babylonians; Babylonian | U
+Persia | Persians; Persian Empire | R
+Indus Valley | Harappa; Harappan; Indus Valley civilization | R
+Phoenicia | Phoenicians | R
+Vikings | Norse | R
+Assyria | Assyrians | R
+Olmec | Olmecs | R
+Carthage | Carthaginians | R
+Ancient India | India | R
+Celts | Celtic | E
+Hittites | E
+Minoans | Minoan | E
+Mycenaeans | Mycenaean | E
+Etruscans | E
+Kush | Kingdom of Kush; Nubia; Kushites | E
+Aksum | Axum | E
+Mali Empire | Mali | E
+Ghana Empire | E
+Songhai | E
+Byzantine Empire | Byzantines | E
+Akkadians | Akkad | E
+Israelites | Hebrews | E
+Toltec | Toltecs | E
+Zapotec | E
+Khmer | Khmer Empire | E
+Mongols | Mongol Empire | E
+Ancestral Puebloans | Anasazi | E
+Great Zimbabwe | E
+Moche | L
+Nazca | L
+Scythians | L
+Elamites | Elam | M
+
+## past-0015 | g4 | Name a job people had in colonial times
+Blacksmith | C
+Farmer | C
+Carpenter | U
+Baker | U
+Shoemaker | Cobbler | U
+Tailor | U
+Candle maker | Chandler | U
+Miller | U
+Printer | R
+Schoolmaster | Teacher | R
+Cooper | Barrel maker | R
+Silversmith | R
+Wheelwright | R
+Weaver | R
+Innkeeper | Tavern keeper | R
+Doctor | Physician | R
+Minister | Preacher; pastor | R
+Merchant | Shopkeeper | R
+Shipbuilder | R
+Sailor | R
+Fisherman | R
+Hunter | R
+Fur trader | Trapper | R
+Barber | R
+Apothecary | R
+Midwife | E
+Glassblower | E
+Potter | E
+Tanner | E
+Saddler | Harness maker | E
+Gunsmith | E
+Milliner | Hatter | E
+Wigmaker | E
+Bookbinder | E
+Brickmaker | E
+Stonemason | Mason | E
+Lawyer | E
+Soldier | E
+Servant | Indentured servant | E
+Town crier | E
+Surveyor | E
+Rope maker | L
+Joiner | L
+Housewright | M
+
+## past-0016 | g4 | Name a famous woman in history
+notes: Historical women (no living people)
+Harriet Tubman | Tubman | C
+Rosa Parks | C
+Amelia Earhart | Earhart | C
+Cleopatra | C
+Joan of Arc | C
+Marie Curie | Madame Curie | C
+Elizabeth I | Queen Elizabeth I | U
+Susan B. Anthony | U
+Helen Keller | U
+Sacagawea | U
+Pocahontas | U
+Florence Nightingale | U
+Eleanor Roosevelt | U
+Betsy Ross | U
+Clara Barton | U
+Anne Frank | U
+Queen Victoria | Victoria | U
+Mother Teresa | U
+Abigail Adams | R
+Sojourner Truth | R
+Martha Washington | R
+Sally Ride | R
+Ada Lovelace | R
+Elizabeth Cady Stanton | R
+Catherine the Great | R
+Marie Antoinette | R
+Nefertiti | R
+Queen Isabella | Isabella I | R
+Frida Kahlo | R
+Elizabeth II | Queen Elizabeth II | R
+Hatshepsut | E
+Mary, Queen of Scots | E
+Rachel Carson | E
+Ruth Bader Ginsburg | E
+Sandra Day O'Connor | E
+Dolley Madison | E
+Madam C. J. Walker | E
+Bessie Coleman | E
+Mary McLeod Bethune | E
+Ida B. Wells | E
+Phillis Wheatley | E
+Emily Dickinson | E
+Louisa May Alcott | E
+Coretta Scott King | E
+Shirley Chisholm | E
+Golda Meir | E
+Indira Gandhi | E
+Margaret Thatcher | E
+Boudica | Boadicea | E
+Katherine Johnson | E
+Grace Hopper | E
+Dorothea Dix | E
+Juliette Gordon Low | E
+Annie Oakley | E
+Molly Pitcher | E
+Mary Shelley | E
+Wu Zetian | L
+Hypatia | L
+Liliuokalani | Queen Liliuokalani | M
+
+## past-0017 | g5 | Name a civil rights leader
+notes: Leaders in the fight for equal rights in the US or around the world
+Martin Luther King Jr. | MLK; Martin Luther King; Dr. King | C
+Rosa Parks | C
+Malcolm X | C
+Harriet Tubman | U
+Frederick Douglass | U
+Ruby Bridges | U
+John Lewis | U
+Thurgood Marshall | U
+Cesar Chavez | U
+Susan B. Anthony | U
+Sojourner Truth | U
+Nelson Mandela | Mandela | U
+Mahatma Gandhi | Gandhi | U
+Medgar Evers | R
+W. E. B. Du Bois | Du Bois | R
+Booker T. Washington | R
+Ida B. Wells | R
+Coretta Scott King | R
+Jesse Jackson | R
+Ralph Abernathy | R
+Fannie Lou Hamer | R
+Bayard Rustin | R
+A. Philip Randolph | R
+Dorothy Height | R
+Mary McLeod Bethune | R
+Claudette Colvin | R
+Dolores Huerta | R
+Little Rock Nine | R
+Diane Nash | E
+Stokely Carmichael | E
+Andrew Young | E
+James Farmer | E
+Whitney Young | E
+Roy Wilkins | E
+Elizabeth Cady Stanton | E
+James Meredith | E
+Shirley Chisholm | E
+Harvey Milk | E
+Fred Korematsu | E
+Sylvia Mendez | E
+Ella Baker | E
+Daisy Bates | E
+Fred Shuttlesworth | E
+Desmond Tutu | E
+Septima Clark | L
+Pauli Murray | L
+
+## past-0018 | g5 | Name a Greek god or goddess
+notes: Gods, goddesses and Titans of Greek mythology
+Zeus | C
+Poseidon | C
+Hades | C
+Athena | Athene | C
+Apollo | C
+Aphrodite | C
+Hera | U
+Ares | U
+Hermes | U
+Artemis | U
+Dionysus | U
+Hephaestus | U
+Demeter | U
+Persephone | U
+Hestia | R
+Eros | R
+Nike | R
+Gaia | Gaea | R
+Uranus | Ouranos | R
+Cronus | Kronos | R
+Rhea | R
+Helios | R
+Selene | R
+Eos | R
+Pan | R
+Hecate | R
+Nemesis | R
+Iris | R
+Atlas | R
+Prometheus | R
+Hebe | E
+Hypnos | E
+Thanatos | E
+Tyche | E
+Asclepius | E
+Morpheus | E
+Oceanus | E
+Tethys | E
+Themis | E
+Mnemosyne | E
+Hyperion | E
+Eris | E
+Nyx | E
+Boreas | E
+Aeolus | E
+Triton | E
+Harmonia | E
+Phobos | E
+Deimos | E
+Leto | E
+Metis | E
+Chaos | L
+Ananke | L
+Erebus | M
+
+## past-0019 | g5 | Name a job in the US government
+notes: Public offices and officials at the federal, state or local level
+President | C
+Vice President | VP | C
+Senator | C
+Mayor | C
+Governor | C
+Judge | C
+Representative | Congressman; congresswoman; member of Congress | U
+Supreme Court justice | Justice | U
+Speaker of the House | Speaker | U
+Secretary of State | U
+Chief Justice | R
+Attorney General | R
+Lieutenant Governor | R
+City council member | Councilman; councilwoman; council member | R
+Sheriff | R
+Ambassador | R
+Cabinet secretary | Secretary | R
+District attorney | DA; prosecutor | R
+Surgeon General | R
+Secretary of Defense | E
+Secretary of the Treasury | E
+Treasurer | E
+Postmaster General | E
+Press secretary | E
+Chief of staff | E
+Majority leader | E
+Whip | E
+County clerk | Clerk | E
+School board member | E
+Commissioner | E
+Alderman | E
+Diplomat | E
+Comptroller | L
+President pro tempore | L
+Inspector general | L
+Ombudsman | M
+
+## past-0020 | g5 | Name an Egyptian god or goddess
+notes: Gods and goddesses of ancient Egypt
+Ra | Re | C
+Osiris | C
+Isis | C
+Anubis | C
+Horus | C
+Set | Seth | U
+Thoth | U
+Bastet | Bast | U
+Hathor | U
+Amun | Amon; Amun-Ra; Amon-Ra | U
+Ptah | R
+Sobek | R
+Nut | R
+Geb | R
+Shu | R
+Tefnut | R
+Nephthys | R
+Sekhmet | R
+Khnum | R
+Maat | R
+Aten | R
+Atum | R
+Bes | R
+Taweret | R
+Apep | Apophis | R
+Khonsu | E
+Mut | E
+Hapi | E
+Neith | E
+Serket | Selket | E
+Wadjet | E
+Nekhbet | E
+Montu | E
+Min | E
+Khepri | E
+Sopdet | E
+Anuket | E
+Seshat | E
+Heqet | L
+Meretseger | M
+
+## past-0021 | g6 | Name a Roman emperor
+notes: Emperors of Rome, including the Eastern Roman (Byzantine) Empire; Julius Caesar was a dictator, not an emperor
+Augustus | Octavian; Caesar Augustus | C
+Nero | C
+Caligula | C
+Marcus Aurelius | C
+Constantine | Constantine the Great; Constantine I | U
+Hadrian | U
+Trajan | U
+Claudius | U
+Tiberius | U
+Commodus | U
+Vespasian | R
+Titus | R
+Domitian | R
+Diocletian | R
+Septimius Severus | R
+Caracalla | R
+Antoninus Pius | R
+Nerva | R
+Romulus Augustulus | R
+Justinian | Justinian I | R
+Galba | E
+Otho | E
+Vitellius | E
+Lucius Verus | E
+Pertinax | E
+Elagabalus | E
+Severus Alexander | E
+Maximinus Thrax | E
+Philip the Arab | E
+Decius | E
+Valerian | E
+Gallienus | E
+Aurelian | E
+Probus | E
+Theodosius | Theodosius I; Theodosius the Great | E
+Julian | Julian the Apostate | E
+Valentinian | Valentinian I | E
+Valens | E
+Honorius | E
+Macrinus | E
+Galerius | E
+Gratian | E
+Constantine XI | E
+Didius Julianus | L
+Jovian | L
+Carus | M
+
+## past-0022 | g6 | Name one of the Seven Wonders (ancient, new or natural)
+notes: The Seven Wonders of the Ancient World, the New Seven Wonders and the Seven Natural Wonders
+Great Pyramid of Giza | Pyramids; Pyramids of Giza; Great Pyramid | C
+Great Wall of China | Great Wall | C
+Colosseum | Coliseum | C
+Taj Mahal | C
+Machu Picchu | U
+Hanging Gardens of Babylon | Hanging Gardens | U
+Colossus of Rhodes | Colossus | U
+Christ the Redeemer | U
+Chichen Itza | U
+Grand Canyon | U
+Petra | R
+Lighthouse of Alexandria | Pharos of Alexandria; Pharos | R
+Statue of Zeus at Olympia | Statue of Zeus | R
+Temple of Artemis at Ephesus | Temple of Artemis | R
+Great Barrier Reef | R
+Mount Everest | Everest | R
+Victoria Falls | R
+Northern Lights | Aurora; aurora borealis | R
+Harbor of Rio de Janeiro | Guanabara Bay; Rio harbor | E
+Mausoleum at Halicarnassus | Mausoleum of Halicarnassus | L
+Paricutin | M
+
+## past-0023 | g6 | Name a famous ancient Greek
+notes: Real people of ancient Greece (not gods or myths)
+Socrates | C
+Plato | C
+Aristotle | C
+Alexander the Great | Alexander | C
+Homer | U
+Pythagoras | U
+Archimedes | U
+Hippocrates | U
+Euclid | R
+Herodotus | R
+Pericles | R
+Leonidas | R
+Sappho | R
+Aesop | R
+Thales | R
+Democritus | R
+Diogenes | R
+Epicurus | R
+Sophocles | R
+Euripides | R
+Aeschylus | R
+Heraclitus | E
+Parmenides | E
+Zeno | E
+Aristophanes | E
+Thucydides | E
+Solon | E
+Draco | E
+Cleisthenes | E
+Themistocles | E
+Ptolemy | E
+Eratosthenes | E
+Hypatia | E
+Phidias | E
+Philip II of Macedon | Philip of Macedon | E
+Demosthenes | E
+Xenophon | E
+Anaximander | E
+Empedocles | E
+Galen | E
+Pindar | E
+Hesiod | E
+Plutarch | E
+Praxiteles | E
+Protagoras | L
+Aristarchus | L
+Hipparchus | M
+
+## past-0024 | g6 | Name a pharaoh of ancient Egypt
+Tutankhamun | King Tut; Tut; Tutankhamen | C
+Ramses II | Ramesses II; Ramses the Great; Ramses | C
+Cleopatra | Cleopatra VII | C
+Khufu | Cheops | U
+Hatshepsut | U
+Akhenaten | Amenhotep IV | U
+Thutmose III | Thutmose; Tuthmosis III | R
+Khafre | Chephren | R
+Menkaure | Mycerinus | R
+Djoser | Zoser | R
+Narmer | Menes | R
+Amenhotep III | R
+Seti I | Seti | R
+Ptolemy I | Ptolemy; Ptolemy I Soter | R
+Sneferu | Snefru | R
+Thutmose I | E
+Pepi II | E
+Merneptah | E
+Ramses III | Ramesses III | E
+Ahmose I | Ahmose | E
+Mentuhotep II | E
+Senusret III | E
+Amenemhat III | E
+Horemheb | E
+Ay | E
+Taharqa | E
+Piye | E
+Psamtik I | E
+Nectanebo II | E
+Ptolemy XIII | E
+Caesarion | Ptolemy XV | E
+Unas | E
+Sobekneferu | L
+Den | L
+Hor-Aha | M
+
+## past-0025 | g7 | Name a war the United States fought in
+American Revolution | Revolutionary War; War of Independence; American Revolutionary War | C
+Civil War | American Civil War | C
+World War II | WWII; WW2; Second World War | C
+World War I | WWI; WW1; First World War; Great War | C
+Vietnam War | Vietnam | U
+Korean War | Korea | U
+War of 1812 | U
+Gulf War | Persian Gulf War; Desert Storm | R
+Iraq War | R
+War in Afghanistan | Afghanistan War | R
+Mexican-American War | Mexican War | R
+Spanish-American War | R
+French and Indian War | Seven Years' War | R
+Cold War | R
+Indian Wars | American Indian Wars | E
+Barbary Wars | E
+Philippine-American War | E
+Seminole Wars | E
+Black Hawk War | E
+War on Terror | E
+Kosovo War | E
+Invasion of Grenada | E
+Invasion of Panama | E
+Boxer Rebellion | E
+Banana Wars | L
+Quasi-War | M
+
+## past-0026 | g7 | Name a Civil War battle
+Gettysburg | Battle of Gettysburg | C
+Fort Sumter | Battle of Fort Sumter | C
+Antietam | Battle of Antietam; Sharpsburg | U
+Bull Run | First Bull Run; Manassas; First Manassas | U
+Vicksburg | Siege of Vicksburg | U
+Shiloh | Battle of Shiloh | U
+Appomattox Court House | Appomattox | U
+Fredericksburg | R
+Chancellorsville | R
+Chickamauga | R
+Chattanooga | R
+Second Bull Run | Second Manassas | R
+Wilderness | Battle of the Wilderness | R
+Spotsylvania | Spotsylvania Court House | R
+Cold Harbor | R
+Petersburg | Siege of Petersburg | R
+Atlanta | Battle of Atlanta | R
+Franklin | E
+Nashville | E
+Mobile Bay | E
+Seven Days Battles | Seven Days | E
+Fort Donelson | E
+Fort Henry | E
+Wilson's Creek | E
+Pea Ridge | Elkhorn Tavern | E
+Stones River | Murfreesboro | E
+Fort Wagner | E
+Cedar Creek | E
+Hampton Roads | Monitor and Merrimack | E
+Kennesaw Mountain | E
+Brandy Station | E
+Perryville | E
+Fort Pillow | E
+Harpers Ferry | E
+Port Hudson | E
+Monocacy | E
+New Market | E
+Five Forks | E
+Sailor's Creek | Sayler's Creek | E
+Battle of the Crater | Crater | E
+Glorieta Pass | L
+Olustee | L
+Picacho Pass | M
+
+## past-0027 | g7 | Name a Roman god or goddess
+notes: Gods and goddesses of ancient Rome
+Jupiter | C
+Neptune | C
+Mars | C
+Venus | C
+Mercury | C
+Pluto | U
+Juno | U
+Minerva | U
+Apollo | U
+Diana | U
+Vulcan | U
+Cupid | U
+Bacchus | U
+Saturn | U
+Ceres | U
+Vesta | R
+Janus | R
+Aurora | R
+Fortuna | R
+Faunus | R
+Sol | R
+Luna | R
+Terra | Tellus | R
+Proserpina | R
+Victoria | R
+Flora | R
+Dis Pater | E
+Bellona | E
+Pomona | E
+Quirinus | E
+Somnus | E
+Mors | E
+Nox | E
+Liber | E
+Lares | E
+Penates | E
+Fides | E
+Concordia | E
+Pax | E
+Portunus | E
+Orcus | E
+Ops | E
+Libertas | E
+Silvanus | Sylvanus | E
+Mithras | E
+Spes | L
+Salacia | L
+Trivia | M
+
+## past-0028 | g7 | Name a person from the American Revolution
+George Washington | Washington | C
+Paul Revere | Revere | C
+Benjamin Franklin | Franklin; Ben Franklin | C
+Thomas Jefferson | Jefferson | C
+King George III | George III; King George | C
+John Adams | U
+Alexander Hamilton | Hamilton | U
+Benedict Arnold | Arnold | U
+Marquis de Lafayette | Lafayette | U
+Nathan Hale | U
+Samuel Adams | Sam Adams | U
+John Hancock | Hancock | U
+Patrick Henry | U
+Betsy Ross | U
+Thomas Paine | Paine | U
+Molly Pitcher | U
+Lord Cornwallis | Cornwallis | R
+Crispus Attucks | Attucks | R
+Abigail Adams | R
+Nathanael Greene | Greene | R
+Henry Knox | Knox | R
+Baron von Steuben | Steuben; von Steuben | R
+Ethan Allen | R
+Francis Marion | Swamp Fox | R
+John Paul Jones | R
+John Burgoyne | Burgoyne | R
+William Howe | R
+Sybil Ludington | R
+Deborah Sampson | R
+Tadeusz Kosciuszko | Kosciuszko | R
+Casimir Pulaski | Pulaski | R
+Martha Washington | R
+James Madison | R
+John Jay | R
+Daniel Morgan | E
+Horatio Gates | E
+Israel Putnam | E
+William Prescott | E
+Henry Clinton | E
+Banastre Tarleton | Tarleton | E
+John Andre | E
+Mercy Otis Warren | E
+Phillis Wheatley | E
+Haym Salomon | E
+James Armistead Lafayette | James Armistead | E
+William Dawes | E
+Samuel Prescott | E
+Joseph Warren | E
+Lord North | E
+Thomas Gage | E
+Peter Salem | E
+Nancy Hart | L
+Margaret Corbin | L
+Jack Jouett | M
+
+## past-0029 | g8 | Name a country that fought in World War I
+notes: Allied or Central Powers countries, including British dominions
+Germany | German Empire | C
+France | C
+United Kingdom | UK; Britain; Great Britain; England; British Empire | C
+United States | USA; US; United States of America; America | C
+Russia | Russian Empire | C
+Austria-Hungary | Austria; Hungary; Austro-Hungarian Empire | C
+Italy | U
+Ottoman Empire | Ottomans; Turkey | U
+Belgium | U
+Serbia | U
+Japan | U
+Canada | U
+Australia | U
+Bulgaria | R
+Romania | R
+Greece | R
+Portugal | R
+New Zealand | R
+India | R
+South Africa | R
+Montenegro | R
+China | R
+Brazil | R
+Cuba | E
+Siam | Thailand | L
+Liberia | L
+Panama | M
+
+## past-0030 | g8 | Name a revolution from history
+American Revolution | Revolutionary War; American War of Independence | C
+French Revolution | C
+Industrial Revolution | C
+Russian Revolution | Bolshevik Revolution; October Revolution | U
+Haitian Revolution | U
+Mexican Revolution | U
+Chinese Communist Revolution | Chinese Revolution; Communist Revolution | R
+Glorious Revolution | R
+Cuban Revolution | R
+Iranian Revolution | Islamic Revolution | R
+Agricultural Revolution | Neolithic Revolution | R
+Scientific Revolution | R
+Texas Revolution | R
+Cultural Revolution | R
+Green Revolution | E
+Digital Revolution | E
+Xinhai Revolution | 1911 Revolution | E
+February Revolution | E
+Velvet Revolution | E
+Hungarian Revolution | E
+Revolutions of 1848 | E
+Carnation Revolution | E
+Egyptian Revolution | E
+Jasmine Revolution | Tunisian Revolution | E
+Orange Revolution | E
+Rose Revolution | E
+Singing Revolution | E
+Belgian Revolution | E
+Greek Revolution | Greek War of Independence | E
+Nicaraguan Revolution | Sandinista Revolution | E
+Philippine Revolution | E
+People Power Revolution | EDSA Revolution | E
+Russian Revolution of 1905 | Revolution of 1905 | E
+Commercial Revolution | E
+Second Industrial Revolution | E
+Copernican Revolution | L
+Bolivarian Revolution | L
+Saur Revolution | M
+
+## past-0031 | g8 | Name a king or queen of England or Britain
+notes: Monarchs of England, Great Britain or the United Kingdom
+Henry VIII | King Henry VIII | C
+Elizabeth II | Queen Elizabeth II; Queen Elizabeth | C
+Elizabeth I | Queen Elizabeth I; Good Queen Bess; Virgin Queen | C
+Queen Victoria | Victoria | C
+Charles III | King Charles III; King Charles | C
+George III | King George III; King George | U
+William the Conqueror | William I | U
+Richard the Lionheart | Richard I; Lionheart | U
+King John | John | U
+Alfred the Great | Alfred | U
+Mary I | Bloody Mary; Mary Tudor | U
+Henry VII | R
+Henry V | R
+Richard III | R
+Edward VIII | R
+George VI | R
+George V | R
+Edward VII | R
+Charles I | R
+Charles II | R
+James I | James VI and I | R
+James II | R
+William III | William of Orange | R
+Mary II | R
+Queen Anne | Anne | R
+George I | R
+George II | R
+George IV | R
+William IV | R
+Edward I | Longshanks | R
+Edward III | R
+Edward VI | R
+Henry II | R
+Lady Jane Grey | Jane Grey | R
+Edward II | E
+Henry III | E
+Henry IV | E
+Henry VI | E
+Edward IV | E
+Edward V | E
+Richard II | E
+Stephen | King Stephen | E
+Cnut | Canute; Knut | E
+Harold II | Harold Godwinson | E
+Edward the Confessor | E
+William II | William Rufus | E
+Henry I | E
+Athelstan | L
+Aethelred the Unready | Ethelred the Unready | L
+Sweyn Forkbeard | M
+
+## past-0032 | g8 | Name an Allied or Axis country of World War II
+notes: Allied or Axis countries and their co-belligerents
+Germany | Nazi Germany | C
+Japan | C
+Italy | C
+United States | USA; US; United States of America; America | C
+United Kingdom | UK; Britain; Great Britain; England | C
+Soviet Union | USSR; Russia | C
+France | C
+China | U
+Canada | U
+Australia | U
+Poland | U
+Hungary | R
+Romania | R
+Bulgaria | R
+New Zealand | R
+India | R
+Netherlands | Holland | R
+Belgium | R
+Norway | R
+Greece | R
+Yugoslavia | R
+South Africa | R
+Czechoslovakia | R
+Philippines | R
+Brazil | R
+Mexico | E
+Ethiopia | E
+Luxembourg | E
+Thailand | L
+Finland | L
+Mongolia | M
+
+## past-0033 | g9 | Name an empire from history
+Roman Empire | Rome; Romans; Roman | C
+British Empire | British | C
+Ottoman Empire | Ottoman; Ottomans | C
+Mongol Empire | Mongols; Mongol | C
+Egyptian Empire | Ancient Egypt; Egypt | U
+Persian Empire | Persia; Achaemenid Empire | U
+Aztec Empire | Aztecs; Aztec | U
+Inca Empire | Incas; Inca | U
+Byzantine Empire | Byzantine | U
+Holy Roman Empire | U
+Russian Empire | R
+Spanish Empire | R
+French Empire | Napoleonic Empire | R
+Austro-Hungarian Empire | Austria-Hungary | R
+German Empire | R
+Japanese Empire | Empire of Japan | R
+Chinese Empire | Imperial China | R
+Mughal Empire | Mughals | R
+Mali Empire | R
+Songhai Empire | Songhai | R
+Ghana Empire | R
+Carolingian Empire | Frankish Empire | R
+Macedonian Empire | R
+Assyrian Empire | R
+Babylonian Empire | R
+Akkadian Empire | E
+Maurya Empire | E
+Gupta Empire | E
+Khmer Empire | E
+Portuguese Empire | E
+Dutch Empire | E
+Seljuk Empire | E
+Umayyad Caliphate | E
+Abbasid Caliphate | E
+Ethiopian Empire | E
+Zulu Kingdom | Zulu Empire | E
+Benin Empire | Kingdom of Benin | E
+Kingdom of Kush | Kushite Empire | E
+Hittite Empire | E
+Parthian Empire | E
+Sasanian Empire | Sassanid Empire | E
+Timurid Empire | E
+Safavid Empire | E
+Majapahit Empire | E
+Maratha Empire | E
+Sikh Empire | E
+Empire of Brazil | Brazilian Empire | E
+Austrian Empire | E
+Carthaginian Empire | Carthage | E
+Ashanti Empire | E
+Vijayanagara Empire | L
+Kanem-Bornu Empire | L
+Srivijaya | M
+
+## past-0034 | g9 | Name a Chinese dynasty
+Qin | Qin dynasty; Chin | C
+Han | Han dynasty | C
+Ming | Ming dynasty | C
+Tang | Tang dynasty | U
+Qing | Qing dynasty; Manchu | U
+Song | Song dynasty; Northern Song; Southern Song | U
+Yuan | Yuan dynasty | U
+Zhou | Zhou dynasty; Eastern Zhou; Western Zhou | U
+Shang | Shang dynasty | U
+Xia | Xia dynasty | R
+Sui | Sui dynasty | R
+Jin | Jin dynasty; Western Jin; Eastern Jin; Jurchen Jin | R
+Liao | Liao dynasty | E
+Western Xia | E
+Xin | Xin dynasty | E
+Cao Wei | Wei | E
+Shu Han | Shu | E
+Eastern Wu | Wu | E
+Northern Wei | E
+Later Liang | E
+Later Tang | E
+Later Jin | E
+Later Han | E
+Later Zhou | E
+Chen | Chen dynasty | E
+Southern Qi | E
+Liu Song | L
+Northern Zhou | L
+Northern Qi | M
+
+## past-0035 | g9 | Name a famous document or speech in American history
+Declaration of Independence | C
+Constitution | US Constitution | C
+Gettysburg Address | C
+I Have a Dream | I Have a Dream speech | C
+Bill of Rights | C
+Emancipation Proclamation | U
+Mayflower Compact | U
+Pledge of Allegiance | U
+Articles of Confederation | U
+Federalist Papers | R
+Monroe Doctrine | R
+Common Sense | R
+Washington's Farewell Address | Farewell Address | R
+Fourteen Points | R
+Four Freedoms | R
+Missouri Compromise | R
+Treaty of Paris | R
+Declaration of Sentiments | R
+Day of Infamy speech | Pearl Harbor speech | R
+Civil Rights Act | R
+Voting Rights Act | R
+Letter from Birmingham Jail | R
+Give Me Liberty or Give Me Death | R
+Stamp Act | R
+Brown v. Board of Education | Brown vs Board of Education | R
+13th Amendment | Thirteenth Amendment | R
+19th Amendment | Nineteenth Amendment | R
+14th Amendment | Fourteenth Amendment | E
+Kennedy's inaugural address | Ask not what your country can do for you | E
+Tear down this wall | E
+Truman Doctrine | E
+Northwest Ordinance | E
+Homestead Act | E
+Kansas-Nebraska Act | E
+Ain't I a Woman | E
+Lincoln's Second Inaugural Address | E
+House Divided speech | E
+Compromise of 1850 | E
+Louisiana Purchase | E
+Marshall Plan | E
+Fugitive Slave Act | E
+Indian Removal Act | E
+Social Security Act | E
+Olive Branch Petition | E
+Intolerable Acts | E
+Dred Scott decision | E
+Plessy v. Ferguson | E
+Marbury v. Madison | E
+Cross of Gold speech | L
+Atlanta Compromise | L
+Albany Plan of Union | M
+
+## past-0036 | g9 | Name a famous person from the Renaissance
+notes: People who lived in Europe during the Renaissance (about 1300 to 1600)
+Leonardo da Vinci | Leonardo; da Vinci | C
+Michelangelo | C
+Raphael | U
+Donatello | U
+Galileo Galilei | Galileo | U
+William Shakespeare | Shakespeare | U
+Sandro Botticelli | Botticelli | R
+Nicolaus Copernicus | Copernicus | R
+Johannes Gutenberg | Gutenberg | R
+Niccolo Machiavelli | Machiavelli | R
+Lorenzo de' Medici | Lorenzo the Magnificent; Medici | R
+Martin Luther | Luther | R
+Christopher Columbus | Columbus | R
+Elizabeth I | Queen Elizabeth I | R
+Henry VIII | R
+Petrarch | E
+Erasmus | E
+Thomas More | E
+Filippo Brunelleschi | Brunelleschi | E
+Titian | E
+Albrecht Durer | Durer | E
+Jan van Eyck | van Eyck | E
+Hieronymus Bosch | Bosch | E
+Pieter Bruegel | Bruegel; Brueghel | E
+Miguel de Cervantes | Cervantes | E
+Michel de Montaigne | Montaigne | E
+Johannes Kepler | Kepler | E
+Andreas Vesalius | Vesalius | E
+Giovanni Boccaccio | Boccaccio | E
+Giotto | E
+Lorenzo Ghiberti | Ghiberti | E
+Masaccio | E
+Giovanni Bellini | Bellini | E
+Hans Holbein | Holbein | E
+El Greco | E
+Andrea Palladio | Palladio | E
+Fra Angelico | E
+Tintoretto | E
+Christopher Marlowe | Marlowe | E
+Edmund Spenser | Spenser | E
+Dante Alighieri | Dante | E
+Cosimo de' Medici | E
+Tycho Brahe | E
+Paracelsus | E
+Francis Bacon | E
+Isabella d'Este | L
+Pico della Mirandola | L
+Leon Battista Alberti | L
+Sofonisba Anguissola | M
+
+## past-0037 | g10 | Name a leader in World War II
+Winston Churchill | Churchill | C
+Franklin D. Roosevelt | FDR; Roosevelt; Franklin Roosevelt | C
+Adolf Hitler | Hitler | C
+Joseph Stalin | Stalin | C
+Benito Mussolini | Mussolini | U
+Harry S. Truman | Truman; Harry Truman | U
+Dwight D. Eisenhower | Eisenhower; Ike | U
+Hirohito | Emperor Hirohito | U
+Charles de Gaulle | de Gaulle | U
+George S. Patton | Patton | U
+Douglas MacArthur | MacArthur | U
+Bernard Montgomery | Montgomery; Monty | R
+Erwin Rommel | Rommel; Desert Fox | R
+Hideki Tojo | Tojo | R
+Chiang Kai-shek | R
+Georgy Zhukov | Zhukov | R
+Chester Nimitz | Nimitz | R
+George C. Marshall | Marshall | R
+Omar Bradley | Bradley | R
+Isoroku Yamamoto | Yamamoto | R
+Neville Chamberlain | Chamberlain | R
+William Halsey | Halsey | E
+Philippe Petain | Petain | E
+Josip Broz Tito | Tito | E
+Hermann Goring | Goring; Goering | E
+Heinrich Himmler | Himmler | E
+Joseph Goebbels | Goebbels | E
+Clement Attlee | Attlee | E
+Louis Mountbatten | Mountbatten | E
+Jimmy Doolittle | Doolittle | E
+Mao Zedong | Mao | E
+Wladyslaw Sikorski | Sikorski | E
+Haile Selassie | E
+Mackenzie King | E
+John Curtin | E
+Vyacheslav Molotov | Molotov | E
+Karl Donitz | Donitz; Doenitz | E
+Miklos Horthy | Horthy | E
+Queen Wilhelmina | Wilhelmina | E
+King George VI | George VI | E
+Carl Gustaf Mannerheim | Mannerheim | L
+Ion Antonescu | Antonescu | M
+
+## past-0038 | g10 | Name a famous treaty
+notes: Treaties, pacts and peace agreements from history
+Treaty of Versailles | Versailles | C
+Treaty of Paris | C
+North Atlantic Treaty | NATO | U
+Treaty of Ghent | U
+Treaty of Guadalupe Hidalgo | Guadalupe Hidalgo | U
+Treaty of Tordesillas | Tordesillas | U
+Peace of Westphalia | Treaty of Westphalia | R
+Treaty of Utrecht | R
+Treaty of Brest-Litovsk | Brest-Litovsk | R
+Treaty of Nanking | Treaty of Nanjing | R
+Treaty of Waitangi | R
+Treaty of Kanagawa | R
+Treaty of Portsmouth | R
+Treaty of Rome | R
+Maastricht Treaty | Treaty of Maastricht | R
+Treaty of Lisbon | R
+Treaty of Fort Laramie | Fort Laramie Treaty | R
+Treaty of Trianon | R
+Treaty of Saint-Germain | R
+Treaty of Sevres | R
+Treaty of Lausanne | R
+Congress of Vienna | R
+Jay Treaty | R
+Oregon Treaty | R
+Munich Agreement | R
+Molotov-Ribbentrop Pact | Nazi-Soviet Pact | R
+Warsaw Pact | R
+Camp David Accords | R
+Paris Agreement | Paris climate agreement | R
+Kyoto Protocol | R
+Geneva Conventions | R
+Treaty of Kadesh | E
+Treaty of Verdun | E
+Pinckney's Treaty | E
+Adams-Onis Treaty | E
+Webster-Ashburton Treaty | E
+Gadsden Purchase | E
+Treaty of Shimonoseki | E
+Treaty of Nerchinsk | E
+Treaty of Aix-la-Chapelle | E
+Treaty of Amiens | E
+Treaties of Tilsit | Treaty of Tilsit | E
+Locarno Treaties | E
+Kellogg-Briand Pact | E
+Oslo Accords | E
+Antarctic Treaty | E
+Outer Space Treaty | E
+Nuclear Non-Proliferation Treaty | NPT | E
+SALT | SALT I; SALT II | E
+INF Treaty | E
+START | New START | E
+Treaty of Greenville | E
+Peace of Augsburg | E
+Treaty of New Echota | L
+Medicine Lodge Treaty | L
+Treaty of Zaragoza | M
+
+## past-0039 | g10 | Name a country that was once part of the Soviet Union
+notes: The 15 Soviet republics
+Russia | C
+Ukraine | C
+Belarus | U
+Kazakhstan | U
+Georgia | U
+Lithuania | U
+Latvia | U
+Estonia | U
+Armenia | R
+Azerbaijan | R
+Uzbekistan | R
+Moldova | R
+Kyrgyzstan | R
+Turkmenistan | R
+Tajikistan | L
+
+## past-0040 | g10 | Name a famous battle in world history
+Battle of Waterloo | Waterloo | C
+Battle of Hastings | Hastings | C
+D-Day | Normandy; Normandy landings | C
+Pearl Harbor | Attack on Pearl Harbor | C
+Battle of Gettysburg | Gettysburg | C
+Battle of Stalingrad | Stalingrad | U
+Battle of Thermopylae | Thermopylae | U
+Battle of Marathon | Marathon | U
+Battle of Midway | Midway | U
+Battle of Britain | U
+Battle of Bunker Hill | Bunker Hill | U
+Siege of Yorktown | Yorktown | U
+Battle of the Alamo | Alamo | U
+Battle of Little Bighorn | Little Bighorn; Custer's Last Stand | U
+Battle of Agincourt | Agincourt | U
+Battle of Trafalgar | Trafalgar | U
+Battle of Iwo Jima | Iwo Jima | U
+Battles of Lexington and Concord | Lexington and Concord; Lexington; Concord | U
+Battle of the Bulge | Bulge | R
+Battle of Verdun | Verdun | R
+Battle of the Somme | Somme | R
+Battle of Okinawa | Okinawa | R
+Battle of El Alamein | El Alamein | R
+Battle of Saratoga | Saratoga | R
+Battle of Tours | R
+Battle of Salamis | Salamis | R
+Battle of Gaugamela | Gaugamela | R
+Battle of Cannae | Cannae | R
+Battle of Actium | Actium | R
+Battle of Zama | Zama | R
+Battle of Crecy | Crecy | R
+Spanish Armada | Defeat of the Spanish Armada | R
+Battle of Austerlitz | Austerlitz | R
+Gallipoli | Gallipoli campaign | R
+Siege of Orleans | E
+Battle of Bosworth Field | Bosworth | E
+Battle of Lepanto | Lepanto | E
+Siege of Vienna | Battle of Vienna | E
+Battle of Leipzig | Leipzig | E
+Battle of Borodino | Borodino | E
+Battle of the Marne | Marne | E
+Battle of Ypres | Ypres | E
+Battle of Tannenberg | Tannenberg | E
+Battle of Jutland | Jutland | E
+Battle of Kursk | Kursk | E
+Battle of Guadalcanal | Guadalcanal | E
+Battle of Leyte Gulf | Leyte Gulf | E
+Battle of Dien Bien Phu | Dien Bien Phu | E
+Tet Offensive | E
+Battle of Inchon | Inchon | E
+Battle of Antietam | Antietam | E
+Siege of Vicksburg | Vicksburg | E
+Battle of New Orleans | E
+Battle of Plassey | Plassey | E
+Battle of Sekigahara | Sekigahara | E
+Battle of Stamford Bridge | Stamford Bridge | E
+Battle of Bannockburn | Bannockburn | E
+Battle of Culloden | Culloden | E
+Battle of Kadesh | Kadesh | E
+Battle of Red Cliffs | Red Cliffs | L
+Battle of Manzikert | Manzikert | L
+Battle of Talas | Talas | M
