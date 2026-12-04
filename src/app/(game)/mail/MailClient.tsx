@@ -146,7 +146,7 @@ export function MailClient() {
                         <div className="flex flex-wrap justify-center gap-2">
                           {claimed[l.id].map((it) => (
                             <div key={it.id} className="pop-in flex w-20 flex-col items-center gap-1">
-                              <ItemIcon slot={it.slot} tier="lasauge" cls={hero.cls} size={60} uniqueId={it.id} label={it.name} />
+                              <ItemIcon slot={it.slot} tier="mythic" cls={hero.cls} size={60} uniqueId={it.id} label={it.name} />
                               <span className="text-center text-[11px] leading-tight">{it.name}</span>
                             </div>
                           ))}

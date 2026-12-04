@@ -333,7 +333,7 @@ function RewardCard({ reward }: { reward: DailyReward }) {
   }, []);
   return (
     <div className="pop-in mt-3 flex items-center gap-3 rounded border-[3px] border-[#1d2224] bg-[#3a2f5a] p-2 text-left">
-      {reward.kind === "pet" ? <PetSprite sprite={reward.sprite} size={56} label={reward.name} /> : <ItemIcon slot={reward.slot} tier="lasauge" cls={hero.cls} size={60} uniqueId={reward.id} label={reward.name} />}
+      {reward.kind === "pet" ? <PetSprite sprite={reward.sprite} size={56} label={reward.name} /> : <ItemIcon slot={reward.slot} tier="mythic" cls={hero.cls} size={60} uniqueId={reward.id} label={reward.name} />}
       <div className="min-w-0">
         <p className="font-pixel text-[13px] text-[#ffe066]">🎁 Daily reward!</p>
         <p className="text-[15px]"><b>{reward.name}</b>{reward.kind === "pet" ? " (pet)" : ` (${SLOT_META[reward.slot].label})`}</p>

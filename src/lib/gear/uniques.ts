@@ -262,5 +262,37 @@ export const MYTHIC_COSMETICS: UniqueDef[] = UNIQUES.filter((u) => u.tier !== "l
 for (const u of UNIQUES) if (!LASAUGE_BY_ID[u.id]) LASAUGE_BY_ID[u.id] = u;
 export const isMythicCosmetic = (id: string) => !!UNIQUE_BY_ID[id] && UNIQUE_BY_ID[id].tier !== "lasauge";
 
-/** Daily quest rewards: a random piece from these that the hero doesn't own yet (or a pet). */
-export const DAILY_REWARD_COSMETICS: UniqueDef[] = [...GIFT_COSMETICS, ...SHOP_COSMETICS, ...FUNNY_COSMETICS];
+/** Every hero owns these: all the Mythic one-of-a-kinds and every gift set. */
+export const STARTER_COSMETICS: UniqueDef[] = [...MYTHIC_COSMETICS, ...GIFT_COSMETICS];
+
+/** Daily quest rewards: a random piece the hero doesn't own yet from the old Shop sets (more sets to come). */
+export const DAILY_REWARD_COSMETICS: UniqueDef[] = [...SHOP_COSMETICS];
+
+/** How the Wardrobe groups cosmetics. Every cosmetic is in exactly one group. */
+export interface CosmeticSet {
+  name: string;
+  /** how you get it */
+  how: string;
+  ids: string[];
+  /** a real outfit (one piece per slot, plus a weapon per class): has a "Wear set" button */
+  outfit: boolean;
+}
+const setsOf = (list: { id: string; set: string }[], how: string): CosmeticSet[] =>
+  [...new Set(list.map((u) => u.set))].map((name) => ({ name, how, outfit: true, ids: list.filter((u) => u.set === name).map((u) => u.id) }));
+export const COSMETIC_SETS: CosmeticSet[] = [
+  ...setsOf(GIFT_COSMETICS, "Everyone has it"),
+  ...setsOf(SHOP_COSMETICS, "Daily quest rewards"),
+  ...setsOf(RAID_COSMETICS, "Raid boss kills"),
+  { name: "Mythic one-of-a-kinds", how: "Everyone has them", outfit: false, ids: MYTHIC_COSMETICS.map((u) => u.id) },
+  { name: "Funny prizes", how: "#1 on the daily leaderboard", outfit: false, ids: FUNNY_COSMETICS.map((u) => u.id) },
+  { name: "LASAUGE! specials", how: "Very rare gifts", outfit: false, ids: [...LASAUGE_ITEMS.map((u) => u.id), ...UNIQUES.filter((u) => u.tier === "lasauge").map((u) => u.id), ...PERSONAL_COSMETICS.map((u) => u.id)] },
+];
+export const SET_OF: Record<string, string> = Object.fromEntries(COSMETIC_SETS.flatMap((s) => s.ids.map((id) => [id, s.name])));
+
+/** Weapons and off-hands belong to a class: a Wizard's staff can't go in a Warrior's hand. */
+export const CLASS_LOCKED_SLOTS: readonly Slot[] = ["weapon", "offhand"];
+/** The class a cosmetic is locked to, or null if any hero can wear it. */
+export function cosmeticClassLock(id: string): ClassId | null {
+  const d = LASAUGE_BY_ID[id];
+  return d && d.cls && CLASS_LOCKED_SLOTS.includes(d.slot) ? d.cls : null;
+}

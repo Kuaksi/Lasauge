@@ -1,6 +1,7 @@
 import "server-only";
 import { SLOTS, type Slot } from "@/lib/game/config";
-import { DAILY_REWARD_COSMETICS, LASAUGE_BY_ID, MYTHIC_COSMETICS, UNIQUE_BY_ID } from "@/lib/gear/uniques";
+import { fromDbClass, CLASSES } from "@/lib/character/classes";
+import { COSMETIC_SETS, DAILY_REWARD_COSMETICS, LASAUGE_BY_ID, SET_OF, STARTER_COSMETICS, cosmeticClassLock, MYTHIC_COSMETICS } from "@/lib/gear/uniques";
 import { PETS, PET_BY_ID, partyEntry, parsePartyEntry, type PetGrade } from "@/lib/game/pets";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
@@ -41,8 +42,15 @@ export async function grantPet(tx: Client, c: Pick<Character, "id" | "party">, p
  *  1. take off all old battle gear (cosmetics stay on),
  *  2. every hero owns every Mythic one-of-a-kind as a cosmetic,
  *  3. a Mythic / LASAUGE! item they were wearing is put back on as its cosmetic, so their look doesn't change.
+ * Version 2:
+ *  4. weapons and off-hands of another class come off,
+ *  5. the Dec 3 make-good: everyone who finished that day's quest gets the V-Fin Gundam Helmet (the letter
+ *     was only sent when they loaded a page after finishing, so some never got it).
+ * Version 3:
+ *  6. every hero owns every gift set (the old "pick one set" letter goes away).
  */
-export const SIMPLE_VERSION = 1;
+export const SIMPLE_VERSION = 3;
+export const HELMET_MAKE_GOOD_DAY = "2026-12-03";
 export async function ensureSimple(c: Character): Promise<Character> {
   if (c.simpleVersion >= SIMPLE_VERSION) return c;
   return db.$transaction(async (tx) => {
@@ -50,27 +58,54 @@ export async function ensureSimple(c: Character): Promise<Character> {
     await tx.$queryRaw`SELECT id FROM "Character" WHERE id = ${c.id} FOR UPDATE`;
     const fresh = await tx.character.findUniqueOrThrow({ where: { id: c.id } });
     if (fresh.simpleVersion >= SIMPLE_VERSION) return fresh;
-    const items = await tx.item.findMany({ where: { characterId: c.id }, select: { id: true, slot: true, tier: true, baseType: true, uniqueId: true, equipped: true } });
-    const ownedCosmetics = new Set(items.filter((i) => i.tier === "lasauge").map((i) => i.baseType));
-    const wear: { slot: string; id: string }[] = [];
-    const coveredSlots = new Set(items.filter((i) => i.equipped && i.tier === "lasauge").map((i) => i.slot));
-    for (const it of items) {
-      if (it.tier === "lasauge" || !it.uniqueId || !LASAUGE_BY_ID[it.uniqueId]) continue;
-      if (!ownedCosmetics.has(it.uniqueId)) {
-        await grantCosmetic(tx, c.id, it.uniqueId, "simple-owned");
-        ownedCosmetics.add(it.uniqueId);
-      }
-      if (it.equipped && !coveredSlots.has(it.slot)) wear.push({ slot: it.slot, id: it.uniqueId });
-    }
-    for (const u of MYTHIC_COSMETICS) if (!ownedCosmetics.has(u.id)) await grantCosmetic(tx, c.id, u.id, "simple-mythic");
-    await tx.item.updateMany({ where: { characterId: c.id, equipped: true, tier: { not: "lasauge" } }, data: { equipped: false } });
-    for (const w of wear) await tx.item.updateMany({ where: { characterId: c.id, tier: "lasauge", baseType: w.id }, data: { equipped: true } });
-    // one copy of each cosmetic (keep the worn one)
-    await tx.$executeRaw`DELETE FROM "Item" i WHERE i."characterId" = ${c.id} AND i.tier = 'lasauge' AND EXISTS (
-      SELECT 1 FROM "Item" j WHERE j."characterId" = i."characterId" AND j.tier = 'lasauge' AND j."baseType" = i."baseType" AND j.id <> i.id
-        AND (j.equipped, j."createdAt", j.id) > (i.equipped, i."createdAt", i.id))`;
+    if (fresh.simpleVersion < 1) await convertV1(tx, c);
+    await takeOffOtherClassGear(tx, fresh);
+    const played = await tx.run.findFirst({ where: { characterId: c.id, dayKey: HELMET_MAKE_GOOD_DAY, finishedAt: { not: null } }, select: { id: true } });
+    if (played) await grantCosmetic(tx, c.id, "gundam-helmet", "raid-quest-gift-2026-12-03");
+    await grantStarterCosmetics(tx, c.id);
+    await tx.mail.deleteMany({ where: { characterId: c.id, key: "gift-choose-a-set", claimedAt: null } });
     return tx.character.update({ where: { id: c.id }, data: { simpleVersion: SIMPLE_VERSION } });
   });
+}
+
+/** Every hero owns all the Mythic one-of-a-kinds and every gift set. */
+export async function grantStarterCosmetics(tx: Client, characterId: string) {
+  const have = new Set((await tx.item.findMany({ where: { characterId, tier: "lasauge" }, select: { baseType: true } })).map((i) => i.baseType));
+  const missing = STARTER_COSMETICS.filter((u) => !have.has(u.id));
+  if (missing.length)
+    await tx.item.createMany({
+      data: missing.map((u) => ({ characterId, slot: u.slot, tier: "lasauge", baseType: u.id, name: u.name, itemLevel: 1, stats: {}, source: "simple-starter" })),
+    });
+}
+
+/** Weapons and off-hands that belong to another class come off (after a class change, or old conversions). */
+export async function takeOffOtherClassGear(tx: Client, c: Pick<Character, "id" | "class">) {
+  const cls = fromDbClass(c.class);
+  const worn = await tx.item.findMany({ where: { characterId: c.id, equipped: true, tier: "lasauge" }, select: { id: true, baseType: true } });
+  const off = worn.filter((i) => { const lock = cosmeticClassLock(i.baseType); return lock && lock !== cls; }).map((i) => i.id);
+  if (off.length) await tx.item.updateMany({ where: { id: { in: off } }, data: { equipped: false } });
+}
+
+async function convertV1(tx: Tx, c: Pick<Character, "id">) {
+  const items = await tx.item.findMany({ where: { characterId: c.id }, select: { id: true, slot: true, tier: true, baseType: true, uniqueId: true, equipped: true } });
+  const ownedCosmetics = new Set(items.filter((i) => i.tier === "lasauge").map((i) => i.baseType));
+  const wear: { slot: string; id: string }[] = [];
+  const coveredSlots = new Set(items.filter((i) => i.equipped && i.tier === "lasauge").map((i) => i.slot));
+  for (const it of items) {
+    if (it.tier === "lasauge" || !it.uniqueId || !LASAUGE_BY_ID[it.uniqueId]) continue;
+    if (!ownedCosmetics.has(it.uniqueId)) {
+      await grantCosmetic(tx, c.id, it.uniqueId, "simple-owned");
+      ownedCosmetics.add(it.uniqueId);
+    }
+    if (it.equipped && !coveredSlots.has(it.slot)) wear.push({ slot: it.slot, id: it.uniqueId });
+  }
+  for (const u of MYTHIC_COSMETICS) if (!ownedCosmetics.has(u.id)) await grantCosmetic(tx, c.id, u.id, "simple-mythic");
+  await tx.item.updateMany({ where: { characterId: c.id, equipped: true, tier: { not: "lasauge" } }, data: { equipped: false } });
+  for (const w of wear) await tx.item.updateMany({ where: { characterId: c.id, tier: "lasauge", baseType: w.id }, data: { equipped: true } });
+  // one copy of each cosmetic (keep the worn one)
+  await tx.$executeRaw`DELETE FROM "Item" i WHERE i."characterId" = ${c.id} AND i.tier = 'lasauge' AND EXISTS (
+    SELECT 1 FROM "Item" j WHERE j."characterId" = i."characterId" AND j.tier = 'lasauge' AND j."baseType" = i."baseType" AND j.id <> i.id
+      AND (j.equipped, j."createdAt", j.id) > (i.equipped, i."createdAt", i.id))`;
 }
 
 /** The wardrobe: every cosmetic the hero owns, by slot, and what's worn. */
@@ -80,12 +115,23 @@ export async function wardrobe(c: Character) {
     .filter((i) => LASAUGE_BY_ID[i.baseType])
     .map((i) => {
       const d = LASAUGE_BY_ID[i.baseType] as (typeof LASAUGE_BY_ID)[string] & { set?: string };
-      return { id: d.id, name: d.name, slot: d.slot as Slot, lore: d.lore, set: d.set ?? (UNIQUE_BY_ID[d.id] ? "Mythic" : null), mythic: !!UNIQUE_BY_ID[d.id], equipped: i.equipped };
+      return { id: d.id, name: d.name, slot: d.slot as Slot, lore: d.lore, set: SET_OF[d.id] ?? null, mythic: true, locked: cosmeticClassLock(d.id), equipped: i.equipped };
     });
+  const owned = new Set(pieces.map((p) => p.id));
+  // every set, with the pieces still to collect (hidden for collections you can't complete)
+  const sets = COSMETIC_SETS.map((set) => ({
+    name: set.name,
+    how: set.how,
+    outfit: set.outfit,
+    pieces: set.ids
+      .filter((id) => set.outfit || owned.has(id))
+      .map((id) => ({ id, name: LASAUGE_BY_ID[id].name, slot: LASAUGE_BY_ID[id].slot as Slot, owned: owned.has(id), locked: cosmeticClassLock(id) })),
+  })).filter((set) => set.pieces.length > 0);
   const pets = await db.characterPet.findMany({ where: { characterId: c.id }, orderBy: { obtainedAt: "asc" } });
   const following = Array.isArray(c.party) && (c.party as string[]).length ? parsePartyEntry((c.party as string[])[0]).id : null;
   return {
     pieces,
+    sets,
     pets: pets
       .filter((p) => PET_BY_ID[p.petId])
       .map((p) => ({ id: p.petId, name: PET_BY_ID[p.petId].name, sprite: PET_BY_ID[p.petId].sprite, grade: p.grade, following: p.petId === following })),
@@ -98,6 +144,8 @@ export async function wearCosmetic(c: Character, input: { id?: string | null; sl
     if (input.id) {
       const it = await tx.item.findFirst({ where: { characterId: c.id, tier: "lasauge", baseType: input.id } });
       if (!it) throw new HttpError(404, "You don't own that cosmetic.");
+      const lock = cosmeticClassLock(it.baseType);
+      if (lock && lock !== fromDbClass(c.class)) throw new HttpError(400, `Only ${CLASSES[lock].name}s can use that.`);
       await tx.item.updateMany({ where: { characterId: c.id, slot: it.slot, equipped: true }, data: { equipped: false } });
       await tx.item.update({ where: { id: it.id }, data: { equipped: true } });
     } else {
@@ -105,6 +153,30 @@ export async function wearCosmetic(c: Character, input: { id?: string | null; sl
       await tx.item.updateMany({ where: { characterId: c.id, slot: input.slot, equipped: true }, data: { equipped: false } });
     }
   });
+}
+
+/** Put on every piece of a set you own that fits your class (one per slot). */
+export async function wearSet(c: Character, name: string) {
+  const set = COSMETIC_SETS.find((s) => s.name === name && s.outfit);
+  if (!set) throw new HttpError(404, "No such set.");
+  const cls = fromDbClass(c.class);
+  await db.$transaction(async (tx) => {
+    const items = await tx.item.findMany({ where: { characterId: c.id, tier: "lasauge", baseType: { in: set.ids } } });
+    const bySlot = new Map<string, string>();
+    for (const it of items) {
+      const lock = cosmeticClassLock(it.baseType);
+      if (lock && lock !== cls) continue;
+      if (!bySlot.has(it.slot)) bySlot.set(it.slot, it.id);
+    }
+    if (!bySlot.size) throw new HttpError(400, "You don't have any piece of that set yet.");
+    await tx.item.updateMany({ where: { characterId: c.id, equipped: true, slot: { in: [...bySlot.keys()] } }, data: { equipped: false } });
+    await tx.item.updateMany({ where: { id: { in: [...bySlot.values()] } }, data: { equipped: true } });
+  });
+}
+
+/** Take every cosmetic off. */
+export async function undress(c: Character) {
+  await db.item.updateMany({ where: { characterId: c.id, equipped: true }, data: { equipped: false } });
 }
 
 /** Choose the pet that follows you around (or none). */

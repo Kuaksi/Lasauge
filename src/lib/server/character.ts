@@ -14,9 +14,7 @@ import { PET_BY_ID, parsePartyEntry } from "@/lib/game/pets";
 import { pendingDuels } from "./arena";
 import { HttpError } from "./api";
 import { unreadMail } from "./mail";
-import { SET_CHOICE_GIFT } from "@/lib/game/gifts";
-import { SIMPLE_VERSION, ensureSimple, grantCosmetic } from "./cosmetics";
-import { MYTHIC_COSMETICS } from "@/lib/gear/uniques";
+import { SIMPLE_VERSION, ensureSimple, grantStarterCosmetics } from "./cosmetics";
 
 export async function isNameTaken(name: string): Promise<boolean> {
   const found = await db.character.findUnique({ where: { nameKey: nameKey(name) }, select: { id: true } });
@@ -37,10 +35,8 @@ export async function createCharacter(userId: string, input: { name: string; cls
           simpleVersion: SIMPLE_VERSION,
         },
       });
-      // every hero owns every Mythic one-of-a-kind as a cosmetic
-      for (const u of MYTHIC_COSMETICS) await grantCosmetic(tx, character.id, u.id, "simple-mythic");
-      // every new hero gets the "pick a cosmetic set" gift letter
-      await tx.mail.create({ data: { characterId: character.id, key: SET_CHOICE_GIFT.key, from: SET_CHOICE_GIFT.from, subject: SET_CHOICE_GIFT.subject, body: SET_CHOICE_GIFT.body, attachment: SET_CHOICE_GIFT.attachment } });
+      // every hero owns every Mythic one-of-a-kind and every gift set
+      await grantStarterCosmetics(tx, character.id);
       return character;
     });
   } catch (e) {

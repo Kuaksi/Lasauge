@@ -9,10 +9,10 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 
 const { db } = await import("@/lib/server/db");
 const raidMod = await import("@/lib/server/raid");
-const { ensureSimple, SIMPLE_VERSION, grantDailyReward } = await import("@/lib/server/cosmetics");
+const { ensureSimple, SIMPLE_VERSION, grantDailyReward, wearCosmetic, wearSet, wardrobe, takeOffOtherClassGear } = await import("@/lib/server/cosmetics");
 const { dayKeyFor } = await import("@/lib/time/day");
 const { STRIKE_DAMAGE, EVENT_BOSSES, GUNDAM_BOSSES, RAID_BOSSES, RAID_QUEUE_HEAD_LENGTH, queuedBoss } = await import("@/lib/raid/config");
-const { MYTHIC_COSMETICS } = await import("@/lib/gear/uniques");
+const { MYTHIC_COSMETICS, STARTER_COSMETICS, SHOP_COSMETICS, GIFT_SETS } = await import("@/lib/gear/uniques");
 const { equippedTiers } = await import("@/lib/server/character");
 
 const tag = `rd${Date.now()}`;
@@ -109,7 +109,7 @@ describe("simple-game conversion", () => {
   it("takes off battle gear, gives every Mythic as a cosmetic, and keeps a worn Mythic on as its cosmetic", async () => {
     const user = await db.user.create({ data: { id: `${tag}-conv`, name: "t", email: `${tag}-conv@x.test`, emailVerified: true } });
     const c = await db.character.create({ data: { userId: user.id, name: `${tag}cv`, nameKey: `${tag}cv`, class: "ROGUE", appearance: {}, level: 20 } });
-    const unique = MYTHIC_COSMETICS[0];
+    const unique = MYTHIC_COSMETICS.find((u) => !["weapon", "offhand"].includes(u.slot))!;
     await db.item.deleteMany({ where: { uniqueId: unique.id } });
     await db.item.createMany({
       data: [
@@ -120,16 +120,16 @@ describe("simple-game conversion", () => {
     const done = await ensureSimple(c);
     expect(done.simpleVersion).toBe(SIMPLE_VERSION);
     expect(await db.item.count({ where: { characterId: c.id, equipped: true, tier: { not: "lasauge" } } })).toBe(0);
-    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(STARTER_COSMETICS.length);
     const worn = await db.item.findMany({ where: { characterId: c.id, equipped: true } });
     expect(equippedTiers(worn)[unique.slot]).toBe(`lasauge@${unique.id}`);
     // first visit fires several requests at once: still one copy of each
     await db.character.update({ where: { id: c.id }, data: { simpleVersion: 0 } });
     await Promise.all([1, 2, 3].map(() => ensureSimple({ ...c, simpleVersion: 0 })));
-    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(STARTER_COSMETICS.length);
     // running it again changes nothing
     await ensureSimple(done);
-    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(STARTER_COSMETICS.length);
   });
 
   it("the daily reward is always something new", async () => {
@@ -139,7 +139,45 @@ describe("simple-game conversion", () => {
       const r = await db.$transaction((tx) => grantDailyReward(tx, c, "2026-12-04"));
       expect(r).not.toBeNull();
       expect(got.has(r!.id)).toBe(false);
+      if (r!.kind === "cosmetic") expect(SHOP_COSMETICS.some((u) => u.id === r!.id)).toBe(true);
       got.add(r!.id);
     }
+  });
+
+  it("weapons and off-hands only fit their own class; a class change takes the old one off", async () => {
+    const c = await makeCharacter(7);
+    await db.character.update({ where: { id: c.id }, data: { simpleVersion: 0 } });
+    await ensureSimple({ ...c, simpleVersion: 0 });
+    await expect(wearCosmetic(c, { id: "bow-of-light" })).rejects.toThrow(/Hunters/);
+    await wearCosmetic(c, { id: "guardian-greatstaff" });
+    await wearCosmetic(c, { id: "cs-rifle" }).catch(() => {}); // any-class weapon: allowed
+    await wearCosmetic(c, { id: "hylian-tome" });
+    const hunter = await db.character.update({ where: { id: c.id }, data: { class: "HUNTER" } });
+    await db.$transaction((tx) => takeOffOtherClassGear(tx, hunter));
+    expect(await db.item.count({ where: { characterId: c.id, equipped: true, baseType: { in: ["guardian-greatstaff", "hylian-tome"] } } })).toBe(0);
+    expect(await db.item.count({ where: { characterId: c.id, equipped: true, baseType: "cs-rifle" } })).toBe(1);
+  });
+
+  it("everyone who finished the Dec 3 quest gets the V-Fin Gundam Helmet", async () => {
+    const [played, skipped] = await Promise.all([8, 9].map(makeCharacter));
+    await db.run.create({ data: { characterId: played.id, dayKey: "2026-12-03", finishedAt: new Date() } });
+    await db.character.updateMany({ where: { id: { in: [played.id, skipped.id] } }, data: { simpleVersion: 1 } });
+    await Promise.all([played, skipped].map((c) => ensureSimple({ ...c, simpleVersion: 1 })));
+    expect(await db.item.count({ where: { characterId: played.id, baseType: "gundam-helmet" } })).toBe(1);
+    expect(await db.item.count({ where: { characterId: skipped.id, baseType: "gundam-helmet" } })).toBe(0);
+  });
+
+  it("every hero has every gift set and can put a whole set on at once", async () => {
+    const c = await makeCharacter(10);
+    await db.character.update({ where: { id: c.id }, data: { simpleVersion: 0 } });
+    await ensureSimple({ ...c, simpleVersion: 0 });
+    const w = await wardrobe(c);
+    for (const name of GIFT_SETS) expect(w.sets.find((s) => s.name === name)?.pieces.every((p) => p.owned)).toBe(true);
+    // shop sets are still to collect
+    expect(w.sets.find((s) => s.name === "Final Fantasy")?.pieces.some((p) => !p.owned)).toBe(true);
+    await wearSet(c, "Zelda");
+    const on = (await wardrobe(c)).pieces.filter((p) => p.equipped);
+    expect(on.length).toBe(w.sets.find((s) => s.name === "Zelda")!.pieces.length);
+    expect(on.every((p) => p.set === "Zelda")).toBe(true);
   });
 });

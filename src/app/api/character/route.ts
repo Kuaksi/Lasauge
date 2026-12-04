@@ -1,3 +1,4 @@
+import { takeOffOtherClassGear } from "@/lib/server/cosmetics";
 import { z } from "zod";
 import { appearanceSchema, parseAppearance } from "@/lib/character/appearance";
 import { isNameAccount } from "@/lib/auth/name-login";
@@ -40,6 +41,10 @@ export const PATCH = handler(async (req) => {
   const input = await parseBody(req, lookBody);
   const keepsRace = parseAppearance(character.appearance).race === input.appearance.race;
   if (RACES[input.appearance.race]?.hidden && !keepsRace) throw new HttpError(400, "That race isn't available.");
-  await db.character.update({ where: { id: character.id }, data: { class: toDbClass(input.cls as ClassId), appearance: input.appearance } });
+  await db.$transaction(async (tx) => {
+    const updated = await tx.character.update({ where: { id: character.id }, data: { class: toDbClass(input.cls as ClassId), appearance: input.appearance } });
+    // a new class can't keep the old class's weapon
+    await takeOffOtherClassGear(tx, updated);
+  });
   return json({ ok: true });
 });

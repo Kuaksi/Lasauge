@@ -1,13 +1,12 @@
 /**
- * Hero auras, from equipped gear (drawn around the hero's silhouette in PaperDoll):
- *   • Legendary — just a soft gold highlight.
- *   • Mythic — an exotic aura themed on the game the Mythic item references (holy light, dark frost,
- *     energy shield, star power, radiant neon, dragon fire…). The first Mythic in slot order picks it.
+ * Hero auras come ONLY from the ring you wear (drawn around the hero's silhouette in PaperDoll):
+ *   • A Mythic ring — an exotic aura themed on the game it references (Deagle ring → dragon fire,
+ *     1-Up signet → star power…).
  *   • Wife Aggro (LASAUGE!) — a Super Saiyan aura: tall golden flames and crackling blue lightning.
  *   • Psycho-Frame Core (Gundam daily raid) — the Newtype Aura: green psycho-frame glow with white flashes.
  *   • Creator's Spark (Kuaksi only) — GENESIS: a living galaxy with twinkling stars, a golden halo,
  *     three little worlds orbiting the hero and a constellation ring at the feet.
- * Other LASAUGE! cosmetics give no aura.
+ * Nothing else gives an aura.
  */
 import { UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import { gearTier, gearUnique, type EquippedTiers } from "@/lib/sprites/hero-manifest";
@@ -140,21 +139,15 @@ export function franchiseOf(uniqueId: string): string | null {
   return lore.match(/\(([^)]+)\)\s*$/)?.[1] ?? null;
 }
 
-const SLOT_ORDER = ["weapon", "chest", "helmet", "offhand", "cape", "amulet", "ring", "gloves", "pants", "boots", "belt"] as const;
 
 export function auraFor(gear: EquippedTiers): AuraStyle | null {
-  if (String(gear.ring ?? "").endsWith("@creator-spark")) return AURAS.creator;
-  if (String(gear.ring ?? "").endsWith("@wife-aggro")) return AURAS.saiyan;
-  if (String(gear.ring ?? "").endsWith("@gundam-aura")) return AURAS.newtype;
-  for (const slot of SLOT_ORDER) {
-    const k = gear[slot];
-    if (!k) continue;
-    const u = gearUnique(k);
-    // a Mythic one-of-a-kind, or the cosmetic copy of one that every hero owns
-    if (gearTier(k) !== "mythic" && !(u && UNIQUE_BY_ID[u] && UNIQUE_BY_ID[u].tier !== "lasauge")) continue;
-    const style = (u && FRANCHISE_AURA[franchiseOf(u) ?? ""]) || "star";
-    return AURAS[style];
-  }
-  if (Object.values(gear).some((k) => k && gearTier(k) === "legendary")) return AURAS.legendary;
-  return null;
+  // only a ring gives an aura
+  const ring = gear.ring;
+  if (!ring) return null;
+  if (ring.endsWith("@creator-spark")) return AURAS.creator;
+  if (ring.endsWith("@wife-aggro")) return AURAS.saiyan;
+  if (ring.endsWith("@gundam-aura")) return AURAS.newtype;
+  const u = gearUnique(ring);
+  if (gearTier(ring) !== "mythic" && !(u && UNIQUE_BY_ID[u])) return null;
+  return AURAS[(u && FRANCHISE_AURA[franchiseOf(u) ?? ""]) || "star"];
 }

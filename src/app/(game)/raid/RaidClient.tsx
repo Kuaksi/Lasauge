@@ -17,7 +17,7 @@ const TIERS: Tier[] = ["common", "uncommon", "rare", "epic", "legendary", "mythi
 function Reward({ reward, size = 48 }: { reward: RaidState["reward"]; size?: number }) {
   const { hero } = useGame();
   if (reward.kind === "pet" && reward.sprite) return <PetSprite sprite={reward.sprite} size={size} grade="mythic" label={reward.name} />;
-  if (reward.kind === "cosmetic" && reward.slot) return <ItemIcon slot={reward.slot} tier="lasauge" cls={hero.cls} size={size + 8} uniqueId={reward.id} label={reward.name} />;
+  if (reward.kind === "cosmetic" && reward.slot) return <ItemIcon slot={reward.slot} tier="mythic" cls={hero.cls} size={size + 8} uniqueId={reward.id} label={reward.name} />;
   return null;
 }
 

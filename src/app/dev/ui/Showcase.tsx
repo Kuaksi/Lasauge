@@ -1,11 +1,17 @@
 "use client";
 import { useState } from "react";
 import { PetSprite } from "@/components/game/PetSprite";
+import { RaidStrikeScene } from "@/components/game/RaidStrikeScene";
+import { CLASS_IDS } from "@/lib/character/classes";
+import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
+import { DEFAULT_APPEARANCE } from "@/lib/character/appearance";
 import { Button, ItemFrame, Modal, Panel, Parchment, StatBar, TierBadge, Tooltip, useToast } from "@/components/ui";
 import { TIERS } from "@/lib/game/config";
 
 export function Showcase() {
   const [open, setOpen] = useState(false);
+  const [race, setRace] = useState<RaceId>("orc");
+  const [replay, setReplay] = useState(0);
   const toast = useToast();
   return (
     <main className="space-y-8 p-4 pb-16">
@@ -53,6 +59,24 @@ export function Showcase() {
           ))}
         </div>
         <div className="mt-4 space-y-3" data-testid="item-cards">
+        </div>
+      </Panel>
+
+      <Panel title="Special hits">
+        <div className="mb-3 flex flex-wrap gap-1" data-testid="special-races">
+          {RACE_IDS.map((r) => (
+            <Button key={r} size="sm" variant={r === race ? "gold" : "dark"} onClick={() => { setRace(r); setReplay((x) => x + 1); }}>{r}</Button>
+          ))}
+          <Button size="sm" variant="blue" onClick={() => setReplay((x) => x + 1)}>Replay</Button>
+        </div>
+        <div className="grid gap-3 lg:grid-cols-2" data-testid="special-hits">
+          {CLASS_IDS.map((cls) => (
+            <RaidStrikeScene
+              key={`${cls}-${race}-${replay}`}
+              hero={{ name: cls, cls, appearance: { ...DEFAULT_APPEARANCE, race, skinTone: RACES[race].skinTones[0] }, gear: {}, pet: cls === "hunter" ? { sprite: "beast-fox" } : null }}
+              strike={{ bossName: "Carnage", sprite: "raid-carnage", dealt: 1000, hp: 9000, maxHp: 21000, killed: false, tier: "mythic" }}
+            />
+          ))}
         </div>
       </Panel>
 

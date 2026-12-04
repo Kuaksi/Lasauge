@@ -45,13 +45,18 @@ test("core loop: sign up → create hero → daily quest hits the raid boss → 
   await expect(page.getByRole("meter", { name: "Boss HP" }).first()).toBeVisible();
   await expect(page.getByText(/Damage per right answer/)).toBeVisible();
 
-  // wardrobe: every hero owns the Mythic cosmetics; wear one, then take it off
+  // wardrobe: every hero owns every gift set and the Mythics; put a whole set on, then one piece by slot
   await page.goto("/hero");
   await expect(page.getByRole("region", { name: /Wardrobe · \d+/ })).toBeVisible();
+  const zelda = page.getByRole("region", { name: "Zelda" });
+  await zelda.getByRole("button", { name: "Wear set" }).click();
+  await expect(zelda.getByRole("button", { name: /Wearing/ })).toBeVisible();
+  await page.getByRole("tab", { name: /By slot/ }).click();
   await page.getByRole("tab", { name: /Helmet/ }).click();
-  const helmet = page.locator("ul button[aria-pressed]").first();
+  const helmet = page.locator("ul button[aria-pressed=false]").first();
+  const name = (await helmet.locator("span").first().textContent())!;
   await helmet.click();
-  await expect(helmet).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("ul button", { hasText: name }).first()).toHaveAttribute("aria-pressed", "true");
 
   // change class and race any time
   await page.getByRole("link", { name: /Change race, class/ }).click();

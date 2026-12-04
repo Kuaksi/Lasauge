@@ -1,4 +1,5 @@
 "use client";
+import { CLASS_SPECIALS, RACE_FLOURISHES } from "@/lib/character/specials";
 import { useMaybeGame } from "@/components/game/GameContext";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -223,7 +224,11 @@ export function CharacterCreator({ fixedName, edit }: { fixedName?: string | nul
             </div>
             <Panel title={def.name} className="mt-8">
               <p className="text-[15px] leading-snug">{def.pitch}</p>
-              <p className="mt-2 text-[13px] text-[#c9c3b6]">Your class is just your look: it picks your starter outfit and weapon. Change it any time from your Wardrobe.</p>
+              <p className="mt-2 text-[14px]" style={{ color: CLASS_SPECIALS[cls].color }}>
+                <span className="font-pixel">{CLASS_SPECIALS[cls].icon} Special hit: {CLASS_SPECIALS[cls].name}</span>
+              </p>
+              <p className="text-[13px]">Every time you hit the raid boss, your hero {CLASS_SPECIALS[cls].blurb}.</p>
+              <p className="mt-2 text-[13px] text-[#c9c3b6]">Just for show: your class picks your look, your weapons and your special hit. Change it any time from your Wardrobe.</p>
             </Panel>
           </div>
         )}
@@ -247,6 +252,9 @@ export function CharacterCreator({ fixedName, edit }: { fixedName?: string | nul
               ))}
             </div>
             <p className="mt-2 text-[13px]">{RACES[look.race].blurb}</p>
+            <p className="mt-1 text-[13px]" style={{ color: RACE_FLOURISHES[look.race].color }}>
+              <span className="font-pixel">{RACE_FLOURISHES[look.race].emoji} {RACE_FLOURISHES[look.race].name}</span>: your hits burst with {RACE_FLOURISHES[look.race].blurb}.
+            </p>
             <p className="mt-1 text-[11px] text-[#c9c3b6]">You can change your race and look any time from your Wardrobe.</p>
           </Panel>
           <Panel title="Appearance" className="mt-8">
