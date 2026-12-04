@@ -2,15 +2,18 @@ import { CATEGORIES, QUESTIONS_PER_CATEGORY, TOTAL_QUESTIONS } from "./categorie
 import { questionSchema, type QuestionData } from "./schema";
 import { damerauLevenshtein, matchKey, normalize } from "../trivia/normalize";
 
-export const MIN_ANSWERS = 20;
+/** School questions can be small complete sets (the 5 oceans, the 7 continents); most have many more. */
+export const MIN_ANSWERS = 5;
+/** below this many answers a question gets a warning (fine only for small complete sets) */
+export const GOOD_ANSWERS = 15;
 /** Allowed number of answers per tier in each question. */
 export const TIER_COUNTS = {
-  common: [5, 15],
-  uncommon: [4, 20],
-  rare: [3, 80],
-  epic: [2, 600],
-  legendary: [2, 3],
-  mythic: [1, 2],
+  common: [1, 15],
+  uncommon: [1, 25],
+  rare: [1, 80],
+  epic: [0, 600],
+  legendary: [0, 3],
+  mythic: [0, 2],
 } as const;
 export const MAX_PROMPT_LENGTH = 100;
 
@@ -59,6 +62,8 @@ export function validatePool(
 
     if (q.prompt.length > MAX_PROMPT_LENGTH) err(`Prompt is ${q.prompt.length} chars (max ${MAX_PROMPT_LENGTH})`, q.id);
     if (q.answers.length < MIN_ANSWERS) err(`Only ${q.answers.length} answers (min ${MIN_ANSWERS})`, q.id);
+    else if (q.answers.length < GOOD_ANSWERS) warn(`Only ${q.answers.length} answers: fine for a small complete set`, q.id);
+    if (!q.grade) err("Missing school grade (header must be ## id | g1…g10 | prompt)", q.id);
 
     const counts: Record<string, number> = {};
     for (const a of q.answers) {
@@ -69,6 +74,7 @@ export function validatePool(
       const n = counts[tier] ?? 0;
       if (n < min || n > max) err(`${n} ${tier} answers (needs ${min}–${max})`, q.id);
     }
+    if ((counts.legendary ?? 0) + (counts.mythic ?? 0) < 1) err("Needs at least one Legendary or Mythic answer", q.id);
 
     const sum = q.answers.reduce((s, a) => s + a.seedPopularity, 0);
     if (sum < 0.9 || sum > 1.1) err(`seedPopularity sums to ${sum.toFixed(3)} (must be 0.9–1.1)`, q.id);

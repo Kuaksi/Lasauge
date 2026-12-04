@@ -142,7 +142,7 @@ function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => voi
   return (
     <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
       <div className="space-y-3 text-[15px] leading-snug">
-        <p>{state.total} questions, many right answers. Every right answer <b>hits the raid boss</b>, and the <b>rarer</b> your answer, the harder you hit.</p>
+        <p>{state.total} school questions, from 1st grade up to 10th grade, each with many right answers. Every right answer <b>hits the raid boss</b>, and the <b>rarer</b> your answer, the harder you hit.</p>
         <RaidCard raid={state.raid} />
         <ul className="grid grid-cols-3 gap-1 text-center text-[11px] leading-tight sm:grid-cols-6">
           {tiers.map((t) => (
@@ -175,7 +175,7 @@ function RaidCard({ raid }: { raid: QuestState["raid"] }) {
   );
 }
 
-function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullable<QuestState["current"]>, "index" | "slot" | "prompt" | "difficulty" | "msLeft" | "timerMs">; total: number; onSubmit: (a: string, final?: boolean) => Promise<string | null>; busy: boolean; heading?: string }) {
+function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullable<QuestState["current"]>, "index" | "slot" | "prompt" | "difficulty" | "grade" | "subject" | "msLeft" | "timerMs">; total: number; onSubmit: (a: string, final?: boolean) => Promise<string | null>; busy: boolean; heading?: string }) {
   const [value, setValue] = useState("");
   const [miss, setMiss] = useState<{ text: string; msg: string; n: number } | null>(null);
   const deadline = useRef(0);
@@ -212,7 +212,7 @@ function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullab
         <span className="border-2 border-[#1d2224] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
           ⚔ Raid Strike
         </span>
-        <span className="font-pixel text-[13px] text-[#c9c3b6]">{heading ?? `Q${q.index + 1}/${total}`} · {q.difficulty}</span>
+        <span className="font-pixel text-[13px] text-[#c9c3b6]">{heading ?? `Q${q.index + 1}/${total}`} · {q.grade ? `Grade ${q.grade} · ${q.subject}` : q.difficulty}</span>
       </div>
       <h1 className="mt-4 text-[22px] font-bold leading-snug text-[#fff7e6]">{q.prompt}</h1>
       <div className="mt-4 flex items-center gap-2">

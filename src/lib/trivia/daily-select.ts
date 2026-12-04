@@ -7,6 +7,16 @@ export interface Candidate {
   category: string;
   shuffleKey: string;
   lastUsedDay: string | null;
+  /** school grade 1–10 (null for old questions) */
+  grade?: number | null;
+}
+
+/** The day ramps up: question 1 is for little kids, the last one is high-school level. */
+export function gradeBandsFor(count: number): [number, number][] {
+  return Array.from({ length: count }, (_, i) => {
+    const mid = 1 + Math.round((i * 9) / Math.max(1, count - 1));
+    return [Math.max(1, mid - 1), Math.min(10, mid + 1)] as [number, number];
+  });
 }
 
 /**
@@ -27,6 +37,17 @@ export function selectDailyQuestions(candidates: Candidate[], dayKey: string, co
       cats.add(c.category);
     }
   };
+  // first try: one question per grade band (easy → hard), distinct subjects
+  const graded = candidates.some((c) => c.grade);
+  if (graded) {
+    for (const [lo, hi] of gradeBandsFor(count)) {
+      const c = ordered.find((x) => fresh(x) && !picked.includes(x) && !cats.has(x.category) && x.grade != null && x.grade >= lo && x.grade <= hi);
+      if (c) {
+        picked.push(c);
+        cats.add(c.category);
+      }
+    }
+  }
   take(ordered.filter(fresh));
   if (picked.length < count) {
     const byAge = ordered.filter((c) => !fresh(c)).sort((a, b) => (a.lastUsedDay ?? "").localeCompare(b.lastUsedDay ?? ""));
@@ -39,6 +60,8 @@ export function selectDailyQuestions(candidates: Candidate[], dayKey: string, co
       if (!picked.includes(c)) picked.push(c);
     }
   }
+  // easiest first
+  if (graded) picked.sort((a, b) => (a.grade ?? 99) - (b.grade ?? 99));
   return picked.map((c) => c.id);
 }
 

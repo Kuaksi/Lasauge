@@ -20,7 +20,7 @@ export async function ensureDailySet(dayKey: string): Promise<DailySetInfo> {
 
   const candidates = await db.question.findMany({
     where: { active: true, answers: { some: {} } },
-    select: { id: true, category: true, shuffleKey: true, lastUsedDay: true },
+    select: { id: true, category: true, shuffleKey: true, lastUsedDay: true, grade: true },
   });
   // Never consider usage from today or later (a pre-warmed future set shouldn't block itself).
   const eligible = candidates.map((c) => ({ ...c, lastUsedDay: c.lastUsedDay && c.lastUsedDay >= dayKey ? null : c.lastUsedDay }));

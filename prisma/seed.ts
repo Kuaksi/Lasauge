@@ -36,8 +36,8 @@ async function main() {
       await db.$transaction(async (tx) => {
         await tx.question.upsert({
           where: { id: q.id },
-          create: { id: q.id, category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
-          update: { category: q.category, difficulty: q.difficulty, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
+          create: { id: q.id, category: q.category, difficulty: q.difficulty, grade: q.grade ?? null, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
+          update: { category: q.category, difficulty: q.difficulty, grade: q.grade ?? null, prompt: q.prompt, notes: q.notes ?? null, shuffleKey: shuffleKeyFor(q.id) },
         });
         await tx.question.update({ where: { id: q.id }, data: { active: true } });
         const existing = await tx.answer.findMany({ where: { questionId: q.id }, select: { id: true, canonical: true, aliases: true, tier: true } });

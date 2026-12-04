@@ -1,5 +1,5 @@
 /**
- * Validate the question pool. Strict by default (exact 100 per category, 2,000 total).
+ * Validate the question pool. Strict by default (exact QUESTIONS_PER_CATEGORY per category).
  *   --partial            skip the count checks (used while the pool is being written)
  *   --category=<slug>    only report issues for that category (pool-wide dupes still checked)
  */

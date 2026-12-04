@@ -10,13 +10,13 @@ export default async function Landing() {
   return (
     <main className="flex min-h-[100dvh] flex-col items-center justify-center gap-6 px-5 py-10 text-center sm:min-h-full">
       <h1 className="flex justify-center"><Logo scale={2} /></h1>
-      <p className="font-pixel text-[15px] text-[#dde5e8]">Daily trivia · Rare answers · Epic loot</p>
+      <p className="font-pixel text-[15px] text-[#dde5e8]">School trivia · Rare answers · One giant raid boss</p>
       <Panel className="w-full text-left">
         <ol className="space-y-2 text-[15px] leading-snug">
-          <li>📜 Every day at midnight Eastern: <b>7 questions</b> with many right answers, the same for everyone. Keep guessing until you hit one!</li>
-          <li>💎 <b>The rarer your answer, the more points</b>, and the better the loot.</li>
-          <li>⚔ Build your hero: 8 races, 5 classes, gear sets, Mythic one-of-a-kinds… and the legendary LASAUGE! drops.</li>
-          <li>🐉 Gear up your hero and take on 50 boss fights across 5 zones.</li>
+          <li>📜 Every day at midnight Eastern: <b>7 school questions</b>, from 1st grade up to 10th grade, each with many right answers. Keep guessing until you hit one!</li>
+          <li>💎 <b>The rarer your answer, the more points</b>, and the harder you hit the raid boss everyone is fighting together.</li>
+          <li>⚔ Pick your look: 8 races, 5 classes, each with its own special hit, plus sets, Mythic cosmetics and pets.</li>
+          <li>🧠 Challenge friends to trivia duels, live or on your own time.</li>
         </ol>
         <div className="mt-3 flex flex-wrap gap-1">
           {TIER_DEFS.filter((t) => t.id !== "lasauge").reverse().map((t) => (

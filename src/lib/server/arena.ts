@@ -240,8 +240,8 @@ export async function nextDuelQuestion(me: Character, duelId: string, now = new 
     if (!served || served.index !== index) served = { index, at: now.toISOString(), tries: 0 };
     t.served[side] = served;
     await tx.duel.update({ where: { id: d.id }, data: { data: json(t) } });
-    const q = await tx.question.findUniqueOrThrow({ where: { id: t.questionIds[index] }, select: { prompt: true, difficulty: true } });
-    return { done: false as const, index, rounds: t.questionIds.length, prompt: q.prompt, difficulty: q.difficulty, msLeft: Math.max(0, Date.parse(served.at) + TIMER_MS - now.getTime()), timerMs: TIMER_MS };
+    const q = await tx.question.findUniqueOrThrow({ where: { id: t.questionIds[index] }, select: { prompt: true, difficulty: true, grade: true } });
+    return { done: false as const, index, rounds: t.questionIds.length, prompt: q.prompt, difficulty: q.difficulty, grade: q.grade, msLeft: Math.max(0, Date.parse(served.at) + TIMER_MS - now.getTime()), timerMs: TIMER_MS };
   });
 }
 

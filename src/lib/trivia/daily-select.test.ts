@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { TRIVIA_SLOTS as SLOTS } from "@/lib/game/config";
-import { selectDailyQuestions, slotOrderFor, type Candidate } from "./daily-select";
+import { gradeBandsFor, selectDailyQuestions, slotOrderFor, type Candidate } from "./daily-select";
 
 const cats = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"];
 const pool: Candidate[] = Array.from({ length: 100 }, (_, i) => ({
@@ -35,6 +35,29 @@ describe("selectDailyQuestions", () => {
     const out = selectDailyQuestions(all, "2026-11-29");
     expect(out).toHaveLength(7);
     for (const id of out) expect(Number(id.slice(1))).toBeLessThan(50);
+  });
+});
+
+describe("school grades", () => {
+  const school: Candidate[] = Array.from({ length: 320 }, (_, i) => ({
+    id: `s${i}`,
+    category: cats[i % 8],
+    shuffleKey: String((i * 7919) % 1000).padStart(4, "0"),
+    lastUsedDay: null,
+    grade: 1 + (Math.floor(i / 8) % 10),
+  }));
+  it("ramps from grade 1–2 up to grade 9–10, easiest first, distinct subjects", () => {
+    const out = selectDailyQuestions(school, "2026-12-05");
+    const grades = out.map((id) => school.find((q) => q.id === id)!.grade!);
+    expect(grades).toEqual([...grades].sort((a, b) => a - b));
+    expect(grades[0]).toBeLessThanOrEqual(2);
+    expect(grades.at(-1)).toBeGreaterThanOrEqual(9);
+    expect(new Set(out.map((id) => school.find((q) => q.id === id)!.category)).size).toBe(7);
+  });
+  it("bands cover 1 to 10", () => {
+    const b = gradeBandsFor(7);
+    expect(b[0][0]).toBe(1);
+    expect(b.at(-1)![1]).toBe(10);
   });
 });
 

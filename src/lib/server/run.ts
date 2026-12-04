@@ -1,4 +1,5 @@
 import "server-only";
+import { CATEGORY_BY_SLUG } from "@/lib/questions/categories";
 import { TIER_BY_ID, TRIVIA, WRONG_ANSWER, tierForShare, type Slot, type Tier } from "@/lib/game/config";
 import { formatDayShort, msUntilReset } from "@/lib/time/day";
 import { matchAnswer, normalize } from "@/lib/trivia/normalize";
@@ -21,7 +22,11 @@ export interface ServedQuestion {
   slot: Slot;
   prompt: string;
   category: string;
+  /** school subject shown on the card, e.g. "🔬 Science" */
+  subject: string;
   difficulty: string;
+  /** school grade 1–10 (null for old questions) */
+  grade: number | null;
   msLeft: number;
   timerMs: number;
 }
@@ -71,13 +76,16 @@ async function loadRun(characterId: string, dayKey: string) {
   });
 }
 
-function served(sub: Submission, q: { prompt: string; category: string; difficulty: string }, now: Date): ServedQuestion {
+function served(sub: Submission, q: { prompt: string; category: string; difficulty: string; grade: number | null }, now: Date): ServedQuestion {
+  const cat = CATEGORY_BY_SLUG[q.category];
   return {
     index: sub.index,
     slot: sub.slot as Slot,
     prompt: q.prompt,
     category: q.category,
+    subject: cat ? `${cat.icon} ${cat.name}` : q.category,
     difficulty: q.difficulty,
+    grade: q.grade,
     msLeft: Math.max(0, sub.servedAt.getTime() + TIMER_MS - now.getTime()),
     timerMs: TIMER_MS,
   };
@@ -110,7 +118,7 @@ export async function getQuestState(character: Character, dayKey: string, now = 
   let current: ServedQuestion | null = null;
   const stillOpen = run?.submissions.find((s) => !s.submittedAt);
   if (stillOpen) {
-    const q = await db.question.findUniqueOrThrow({ where: { id: stillOpen.questionId }, select: { prompt: true, category: true, difficulty: true } });
+    const q = await db.question.findUniqueOrThrow({ where: { id: stillOpen.questionId }, select: { prompt: true, category: true, difficulty: true, grade: true } });
     current = served(stillOpen, q, now);
   }
   return {

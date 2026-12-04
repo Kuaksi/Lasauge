@@ -152,7 +152,7 @@ function AnswerCell({ a, hidden }: { a?: DuelAnswerView; hidden?: boolean }) {
 
 function TriviaRun({ duelId, foe, onDone }: { duelId: string; foe: DuelState["foe"]; onDone: (res: Resolved | null) => void }) {
   const { hero } = useGame();
-  const [q, setQ] = useState<{ index: number; rounds: number; prompt: string; msLeft: number; timerMs: number; at: number } | null>(null);
+  const [q, setQ] = useState<{ index: number; rounds: number; prompt: string; grade?: number | null; msLeft: number; timerMs: number; at: number } | null>(null);
   const [text, setText] = useState("");
   const [msg, setMsg] = useState<string | null>(null);
   const [last, setLast] = useState<{ answer: string | null; tier: string | null } | null>(null);
@@ -216,7 +216,7 @@ function TriviaRun({ duelId, foe, onDone }: { duelId: string; foe: DuelState["fo
   if (!q) return <p className="p-6 text-center font-pixel">{msg ?? "…"}</p>;
   return (
     <div className="space-y-3 px-3 pb-8 pt-6 lg:px-0">
-      <p className="text-center font-pixel text-[13px] text-[#c9c3b6]">Question {q.index + 1} / {q.rounds}</p>
+      <p className="text-center font-pixel text-[13px] text-[#c9c3b6]">Question {q.index + 1} / {q.rounds}{q.grade ? ` · Grade ${q.grade}` : ""}</p>
       <Panel className="text-center">
         <p className="font-pixel text-[18px]">{q.prompt}</p>
         <div className="mt-2 h-2 overflow-hidden rounded bg-[#1a1626]"><div className="h-full bg-[#ffb13d] transition-[width] duration-200" style={{ width: `${(left / q.timerMs) * 100}%` }} /></div>

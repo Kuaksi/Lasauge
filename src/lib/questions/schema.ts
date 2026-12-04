@@ -25,6 +25,8 @@ export const questionSchema = z.object({
   id: z.string().regex(/^[a-z]+-\d{4}$/),
   category: z.string().min(1),
   difficulty: z.enum(DIFFICULTIES),
+  /** school grade (1–10) the question is written for */
+  grade: z.number().int().min(1).max(10).optional(),
   prompt: z.string().min(8),
   notes: z.string().optional(),
   answers: z.array(answerSchema),

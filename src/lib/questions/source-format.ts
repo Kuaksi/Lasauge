@@ -12,6 +12,7 @@
  * Lines starting with `#` (but not `##`) are comments. Blank lines are ignored.
  */
 import { TIER_LETTERS, type QuestionData } from "./schema";
+import { difficultyForGrade } from "./categories";
 
 /** Relative popularity used for a tier letter (only for ordering / legacy stats). */
 const TIER_WEIGHT: Record<string, number> = { C: 30, U: 12, R: 6, E: 3, L: 1.5, M: 0.5 };
@@ -51,8 +52,12 @@ export function parseQuestionSource(text: string, category: string): { questions
         errors.push({ line: lineNo, message: `Header must be "## id | difficulty | prompt", got: ${line}` });
         return;
       }
-      const [id, difficulty, prompt] = parts;
-      current = { id, category, difficulty: difficulty as QuestionData["difficulty"], prompt, answers: [], weights: [] };
+      const [id, level, prompt] = parts;
+      // "g1"…"g10" = school grade (difficulty follows from it); or a plain easy/medium/hard
+      const g = /^g(?:rade)?\s*(\d+)$/i.exec(level);
+      const grade = g ? Number(g[1]) : undefined;
+      const difficulty = grade ? difficultyForGrade(grade) : (level as QuestionData["difficulty"]);
+      current = { id, category, difficulty, ...(grade ? { grade } : {}), prompt, answers: [], weights: [] };
       return;
     }
     if (line.startsWith("#")) return;

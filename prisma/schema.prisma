@@ -159,6 +159,8 @@ model Question {
   id          String   @id
   category    String
   difficulty  String
+  /// school grade (1–10) the question is written for
+  grade       Int?
   prompt      String
   notes       String?
   active      Boolean  @default(true)
