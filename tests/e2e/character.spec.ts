@@ -4,7 +4,6 @@ import { signUp, uniqueEmail, uniqueName } from "./helpers";
 test("create a character (named after the login name) and land in the hub", async ({ page }) => {
   const name = await signUp(page);
   await page.getByRole("radio", { name: /Shaman/ }).click();
-  await expect(page.getByText("Chain Lightning", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: /Next: Look/ }).click();
   await page.getByRole("button", { name: "Next Hair" }).click();
   await page.getByRole("radio", { name: "Crimson" }).first().click();

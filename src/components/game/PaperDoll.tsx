@@ -102,6 +102,7 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
       if (t || !rings || !aura) return t;
       t = new Int16Array(FRAME).fill(-1);
       const dist = rings[poseIdx];
+      if (!dist) return t;
       for (let x = 0; x < FRAME; x++)
         for (let y = 0; y < FRAME; y++)
           if (dist[y * FRAME + x] <= aura.radius) {
@@ -126,6 +127,8 @@ export function PaperDoll({ appearance, cls, gear = {}, scale = 4, facing = "rig
     const drawAura = (poseIdx: number, now: number) => {
       if (!aura || !rings) return;
       const dist = rings[poseIdx];
+      // the sheet for a new view may still be loading
+      if (!dist) return;
       const d = auraImg.data;
       const t = reduced ? 0 : now;
       const sp = aura.speed;

@@ -15,64 +15,13 @@ async function newHero(browser: Browser, cls: RegExp, name: string): Promise<Pag
   return page;
 }
 
-/** Play a turn-based fight on screen until it ends (any of the end texts). */
-async function playFight(page: Page, end: RegExp) {
-  await expect(page.getByRole("button", { name: /Attack/ })).toBeEnabled({ timeout: 30_000 });
-  for (let i = 0; i < 80; i++) {
-    if (await page.getByText(end).count()) break;
-    const attack = page.getByRole("button", { name: /Attack/ });
-    if (await attack.isEnabled().catch(() => false)) await attack.click().catch(() => {});
-    await page.waitForTimeout(400);
-  }
-  await expect(page.getByText(end)).toBeVisible({ timeout: 30_000 });
-}
-
-test("weekly raid: support skill, a raid fight hits the shared HP", async ({ browser }) => {
-  const page = await newHero(browser, /Warrior/, `Raid${Date.now().toString().slice(-7)}`);
-  await page.goto("/raid");
-  const bar = page.getByRole("progressbar", { name: /shared health/ });
-  await expect(bar).toBeVisible({ timeout: 60_000 });
-  const before = Number(await bar.getAttribute("aria-valuenow"));
-  await page.getByRole("button", { name: /Rallying Banner/ }).click();
-  await expect(page.getByText(/Rallying Banner ·/)).toBeVisible();
-  await page.getByRole("button", { name: /Fight \(3\/3\)/ }).click();
-  await playFight(page, /Raid fight over|KILL SHOT/);
-  await page.getByRole("button", { name: /Back to the raid/ }).click();
-  await expect(bar).toBeVisible();
-  expect(Number(await bar.getAttribute("aria-valuenow"))).toBeLessThan(before);
-  await expect(page.getByRole("button", { name: /Fight \(2\/3\)/ })).toBeVisible();
-});
-
-test("arena: hero battle and trivia duel between two players update ratings and head-to-head", async ({ browser }) => {
+test("arena: a trivia duel between two players updates ratings and head-to-head", async ({ browser }) => {
   const stamp = Date.now().toString().slice(-6);
   const a = await newHero(browser, /Rogue/, `DuelA${stamp}`);
   const b = await newHero(browser, /Wizard/, `DuelB${stamp}`);
 
-  // Hero Battle: A challenges B (Fair Fight) and fights B's ghost
-  await a.goto("/arena");
-  await a.locator("li", { hasText: `DuelB${stamp}` }).getByRole("button", { name: "Challenge" }).click();
-  await a.getByLabel(/Fair Fight/).check();
-  await a.getByRole("button", { name: "Send challenge" }).click();
-  await expect(a).toHaveURL(/\/arena\/duel\//);
-  await a.getByRole("button", { name: "Fight!" }).click();
-  await playFight(a, /VICTORY!|DEFEAT/);
-  await a.getByRole("button", { name: "Continue" }).click();
-
-  // B sees the badge, accepts, fights back
-  await b.goto("/arena");
-  await expect(b.getByLabel(/duels waiting for you/)).toBeVisible();
-  await b.getByRole("button", { name: "Accept" }).first().click();
-  await expect(b).toHaveURL(/\/arena\/duel\//);
-  await b.getByRole("button", { name: "Fight!" }).click();
-  await playFight(b, /VICTORY!|DEFEAT/);
-  await b.getByRole("button", { name: "Continue" }).click();
-  await expect(b.getByText(/YOU WIN!|DEFEAT|DRAW/)).toBeVisible();
-  await expect(b.getByRole("button", { name: "Watch" })).toBeVisible();
-
-  // Trivia Duel: B challenges A
   await b.goto("/arena");
   await b.locator("li", { hasText: `DuelA${stamp}` }).getByRole("button", { name: "Challenge" }).click();
-  await b.getByRole("button", { name: /Trivia Duel/ }).last().click();
   await b.getByRole("button", { name: "Send challenge" }).click();
   await expect(b).toHaveURL(/\/arena\/duel\//);
   const duelUrl = b.url();

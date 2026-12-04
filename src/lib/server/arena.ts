@@ -5,26 +5,19 @@ import { fromDbClass, type ClassId } from "@/lib/character/classes";
 import { ARENA, elo, rankFor } from "@/lib/arena/config";
 import { LIVE } from "@/lib/live/config";
 import { triviaWinner, type DuelAnswer } from "@/lib/arena/trivia";
-import type { Action, HeroProfile, InputLog } from "@/lib/combat/engine";
-import { buildProfile } from "@/lib/combat/profile";
-import { replayDuel } from "@/lib/combat/pvp";
-import { SLOTS, TRIVIA, rollDropTier, unlockedSlots, type Tier } from "@/lib/game/config";
-import { generateItem } from "@/lib/gear/items";
+import { TRIVIA, type Tier } from "@/lib/game/config";
 import { matchAnswer } from "@/lib/trivia/normalize";
 import { addDays, dayKeyFor, startOfDay } from "@/lib/time/day";
 import type { Character, Duel, Prisma } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { equippedTiers } from "./character";
 import { db } from "./db";
-import { createDrop } from "./drops";
-import { itemView } from "./run";
 
 type Tx = Prisma.TransactionClient;
-export type DuelMode = "hero" | "trivia";
+/** Only trivia duels exist now; "hero" survives only on old rows (closed as expired). */
+export type DuelMode = "trivia";
 type Side = "challenger" | "opponent";
 
-interface HeroFight { seed: number; attacker: HeroProfile; ghost: HeroProfile; inputs: Action[] | null; result: "win" | "loss" | null; turns: number | null }
-interface HeroData { fights: Partial<Record<Side, HeroFight>> }
 interface TriviaData { questionIds: string[]; answers: Record<Side, DuelAnswer[]>; served: Record<Side, { index: number; at: string; tries: number } | null> }
 
 const TIMER_MS = ARENA.triviaSeconds * 1000;
@@ -37,31 +30,24 @@ function sideOf(d: Duel, characterId: string): Side {
   throw new HttpError(403, "That's not your duel.");
 }
 
-/** A hero for PvP: real gear and talents, no captured pets. Fair Fight: same level and standard gear for both. */
-async function pvpProfile(c: Character, fairLevel: number | null): Promise<HeroProfile> {
-  const cls = fromDbClass(c.class);
-  const extras = { race: parseAppearance(c.appearance).race, loadout: c.loadout, party: [] };
-  if (fairLevel) {
-    const gear = SLOTS.map((slot) => ({ ...generateItem({ cls, slot, tier: ARENA.fairTier, itemLevel: fairLevel, rand: () => 0.5 }), upgradeLevel: 0 }));
-    return buildProfile(c.name, cls, fairLevel, gear, c.talents, extras);
-  }
-  const equipped = await db.item.findMany({ where: { characterId: c.id, equipped: true } });
-  return buildProfile(c.name, cls, c.level, equipped, c.talents, extras);
-}
-
 async function ratingOf(tx: Tx | typeof db, characterId: string, mode: DuelMode) {
   return (await tx.arenaRating.findUnique({ where: { characterId_mode: { characterId, mode } } })) ?? { characterId, mode, rating: ARENA.startRating, wins: 0, losses: 0 };
 }
 
-/** Expire stale challenges and refund wagers (lazy; idempotent). */
+/** Refund old wagers (duels made before wagers were removed). */
+async function refundWager(tx: Tx, d: Duel) {
+  if (!d.wager) return;
+  await tx.character.update({ where: { id: d.challengerId }, data: { essence: { increment: d.wager } } });
+  if (d.accepted) await tx.character.update({ where: { id: d.opponentId }, data: { essence: { increment: d.wager } } });
+}
+
+/** Expire stale challenges and close any leftover hero-mode duels (lazy; idempotent). */
 async function expireDuels(now = new Date()) {
-  const stale = await db.duel.findMany({ where: { status: "open", expiresAt: { lte: now } } });
+  const stale = await db.duel.findMany({ where: { status: "open", OR: [{ expiresAt: { lte: now } }, { mode: "hero" }] } });
   for (const d of stale) {
     await db.$transaction(async (tx) => {
       const done = await tx.duel.updateMany({ where: { id: d.id, status: "open" }, data: { status: "expired", finishedAt: now } });
-      if (!done.count || !d.wager) return;
-      await tx.character.update({ where: { id: d.challengerId }, data: { essence: { increment: d.wager } } });
-      if (d.accepted) await tx.character.update({ where: { id: d.opponentId }, data: { essence: { increment: d.wager } } });
+      if (done.count) await refundWager(tx, d);
     });
   }
 }
@@ -92,13 +78,13 @@ async function pickTriviaQuestions(a: string, b: string): Promise<string[]> {
 export async function arenaLobby(me: Character) {
   await expireDuels();
   const [players, ratings, duels] = await Promise.all([
-    db.character.findMany({ select: { id: true, name: true, class: true, level: true, appearance: true, titles: true, lastSeenAt: true, items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true, uniqueId: true, baseType: true } } }, orderBy: { level: "desc" } }),
-    db.arenaRating.findMany(),
+    db.character.findMany({ select: { id: true, name: true, class: true, appearance: true, lastSeenAt: true, items: { where: { equipped: true }, select: { slot: true, tier: true, equipped: true, uniqueId: true, baseType: true } } }, orderBy: { name: "asc" } }),
+    db.arenaRating.findMany({ where: { mode: "trivia" } }),
     db.duel.findMany({ where: { OR: [{ challengerId: me.id }, { opponentId: me.id }] }, orderBy: { createdAt: "desc" }, take: 200 }),
   ]);
-  const rating = (id: string, mode: DuelMode) => ratings.find((r) => r.characterId === id && r.mode === mode) ?? { rating: ARENA.startRating, wins: 0, losses: 0 };
-  const champion = (mode: DuelMode) => ratings.filter((r) => r.mode === mode && r.wins + r.losses > 0).sort((a, b) => b.rating - a.rating)[0]?.characterId ?? null;
-  const champs = { hero: champion("hero"), trivia: champion("trivia") };
+  const rating = (id: string) => ratings.find((r) => r.characterId === id) ?? { rating: ARENA.startRating, wins: 0, losses: 0 };
+  const champ = ratings.filter((r) => r.wins + r.losses > 0).sort((a, b) => b.rating - a.rating)[0]?.characterId ?? null;
+  const rankOf = (id: string) => (champ === id ? "Lasauge Champion" : rankFor(rating(id).rating).name);
   // head-to-head and rival
   const h2h = new Map<string, { w: number; l: number }>();
   for (const d of duels.filter((x) => x.status === "done")) {
@@ -114,9 +100,7 @@ export async function arenaLobby(me: Character) {
     const side = sideOf(d, me.id);
     return {
       id: d.id,
-      mode: d.mode as DuelMode,
-      fair: d.fair,
-      wager: d.wager,
+      mode: d.mode,
       status: d.status,
       accepted: d.accepted,
       side,
@@ -130,60 +114,50 @@ export async function arenaLobby(me: Character) {
     };
   };
   return {
-    me: { id: me.id, hero: rating(me.id, "hero"), trivia: rating(me.id, "trivia"), essence: me.essence },
+    me: { id: me.id, trivia: { ...rating(me.id), rank: rankOf(me.id) } },
     players: players
       .filter((p) => p.id !== me.id)
-      .map((p) => {
-        const hero = rating(p.id, "hero"), trivia = rating(p.id, "trivia");
-        return {
-          id: p.id,
-          name: p.name,
-          cls: fromDbClass(p.class) as ClassId,
-          level: p.level,
-          appearance: parseAppearance(p.appearance),
-          gear: equippedTiers(p.items),
-          hero: { ...hero, rank: champs.hero === p.id ? "Lasauge Champion" : rankFor(hero.rating).name },
-          trivia: { ...trivia, rank: champs.trivia === p.id ? "Lasauge Champion" : rankFor(trivia.rating).name },
-          h2h: h2h.get(p.id) ?? { w: 0, l: 0 },
-          rival: rival === p.id,
-          online: !!p.lastSeenAt && Date.now() - p.lastSeenAt.getTime() < LIVE.onlineMs,
-        };
-      }),
-    myRanks: { hero: champs.hero === me.id ? "Lasauge Champion" : rankFor(rating(me.id, "hero").rating).name, trivia: champs.trivia === me.id ? "Lasauge Champion" : rankFor(rating(me.id, "trivia").rating).name },
-    duels: duels.slice(0, 30).map(view),
+      .map((p) => ({
+        id: p.id,
+        name: p.name,
+        cls: fromDbClass(p.class) as ClassId,
+        appearance: parseAppearance(p.appearance),
+        gear: equippedTiers(p.items),
+        trivia: { ...rating(p.id), rank: rankOf(p.id) },
+        h2h: h2h.get(p.id) ?? { w: 0, l: 0 },
+        rival: rival === p.id,
+        online: !!p.lastSeenAt && Date.now() - p.lastSeenAt.getTime() < LIVE.onlineMs,
+      })),
+    // only trivia duels are shown (old hero duels are history nobody can open any more)
+    duels: duels.filter((d) => d.mode === "trivia").slice(0, 30).map(view),
   };
 }
 
 function myPartLeft(d: Duel, side: Side) {
-  if (d.mode === "hero") return !(d.data as unknown as HeroData).fights?.[side]?.result;
+  if (d.mode !== "trivia") return false;
   const t = d.data as unknown as TriviaData;
   return (t.answers?.[side]?.length ?? 0) < (t.questionIds?.length ?? ARENA.triviaQuestions);
 }
 
 /** Duels waiting for me (for the nav badge). */
 export async function pendingDuels(characterId: string) {
-  const open = await db.duel.findMany({ where: { status: "open", expiresAt: { gt: new Date() }, OR: [{ challengerId: characterId }, { opponentId: characterId }] } });
-  return open.filter((d) => myPartLeft(d, sideOf(d, characterId)) && (d.opponentId === characterId || true)).length;
+  const open = await db.duel.findMany({ where: { status: "open", mode: "trivia", expiresAt: { gt: new Date() }, OR: [{ challengerId: characterId }, { opponentId: characterId }] } });
+  return open.filter((d) => myPartLeft(d, sideOf(d, characterId))).length;
 }
 
 // ───────────── challenge flow ─────────────
 
-export async function challenge(me: Character, input: { opponentId: string; mode: DuelMode; fair: boolean; wager: number }) {
+/** Challenge someone to a trivia duel. Hero duels and wagers are gone: `mode: "hero"` is rejected, and nothing is staked. */
+export async function challenge(me: Character, input: { opponentId: string; mode?: string }) {
+  if (input.mode && input.mode !== "trivia") throw new HttpError(400, "Hero duels are gone — challenge them to a trivia duel!");
   if (input.opponentId === me.id) throw new HttpError(400, "You can't duel yourself.");
   const foe = await db.character.findUnique({ where: { id: input.opponentId } });
   if (!foe) throw new HttpError(404, "No such player.");
-  const wager = Math.max(0, Math.min(ARENA.maxWager, Math.floor(input.wager)));
-  const existing = await db.duel.findFirst({ where: { status: "open", mode: input.mode, OR: [{ challengerId: me.id, opponentId: foe.id }, { challengerId: foe.id, opponentId: me.id }] } });
-  if (existing) throw new HttpError(409, "You already have an open duel with them in this mode.");
-  const data: HeroData | TriviaData = input.mode === "hero" ? { fights: {} } : { questionIds: await pickTriviaQuestions(me.id, foe.id), answers: { challenger: [], opponent: [] }, served: { challenger: null, opponent: null } };
-  return db.$transaction(async (tx) => {
-    if (wager) {
-      const paid = await tx.character.updateMany({ where: { id: me.id, essence: { gte: wager } }, data: { essence: { decrement: wager } } });
-      if (!paid.count) throw new HttpError(400, `You need ${wager} Essence to wager.`);
-    }
-    const d = await tx.duel.create({ data: { mode: input.mode, challengerId: me.id, opponentId: foe.id, fair: input.mode === "hero" && input.fair, wager, data: json(data), expiresAt: new Date(Date.now() + ARENA.expireMs) } });
-    return { id: d.id };
-  });
+  const existing = await db.duel.findFirst({ where: { status: "open", mode: "trivia", OR: [{ challengerId: me.id, opponentId: foe.id }, { challengerId: foe.id, opponentId: me.id }] } });
+  if (existing) throw new HttpError(409, "You already have an open duel with them.");
+  const data: TriviaData = { questionIds: await pickTriviaQuestions(me.id, foe.id), answers: { challenger: [], opponent: [] }, served: { challenger: null, opponent: null } };
+  const d = await db.duel.create({ data: { mode: "trivia", challengerId: me.id, opponentId: foe.id, fair: false, wager: 0, data: json(data), expiresAt: new Date(Date.now() + ARENA.expireMs) } });
+  return { id: d.id };
 }
 
 export async function respond(me: Character, duelId: string, accept: boolean) {
@@ -194,12 +168,8 @@ export async function respond(me: Character, duelId: string, accept: boolean) {
     if (d.status !== "open" || d.accepted) throw new HttpError(409, "That challenge isn't waiting for an answer.");
     if (!accept) {
       await tx.duel.update({ where: { id: d.id }, data: { status: "declined", finishedAt: new Date() } });
-      if (d.wager) await tx.character.update({ where: { id: d.challengerId }, data: { essence: { increment: d.wager } } });
+      await refundWager(tx, d);
       return { ok: true };
-    }
-    if (d.wager) {
-      const paid = await tx.character.updateMany({ where: { id: me.id, essence: { gte: d.wager } }, data: { essence: { decrement: d.wager } } });
-      if (!paid.count) throw new HttpError(400, `You need ${d.wager} Essence to match the wager.`);
     }
     await tx.duel.update({ where: { id: d.id }, data: { accepted: true } });
     return { ok: true };
@@ -219,71 +189,28 @@ async function loadDuel(me: Character, duelId: string) {
 
 export async function duelState(me: Character, duelId: string) {
   const { d, side } = await loadDuel(me, duelId);
+  if (d.mode !== "trivia") throw new HttpError(410, "Hero duels are gone.");
   const foeId = side === "challenger" ? d.opponentId : d.challengerId;
   const foe = await db.character.findUniqueOrThrow({ where: { id: foeId }, include: { items: { where: { equipped: true } } } });
-  const base = { id: d.id, mode: d.mode as DuelMode, side, fair: d.fair, wager: d.wager, status: d.status, accepted: d.accepted, expiresAt: d.expiresAt.toISOString(), winner: d.winnerId ? (d.winnerId === me.id ? "me" : "foe") : null, ratingDelta: d.ratingDelta, foe: { id: foe.id, name: foe.name, cls: fromDbClass(foe.class), level: foe.level, appearance: parseAppearance(foe.appearance), gear: equippedTiers(foe.items) } };
-  if (d.mode === "hero") {
-    const h = d.data as unknown as HeroData;
-    const fightView = (f?: HeroFight) => (f ? { seed: f.seed, attacker: f.attacker, ghost: f.ghost, inputs: f.result ? f.inputs : null, result: f.result, turns: f.turns } : null);
-    const mine = h.fights?.[side], theirs = h.fights?.[side === "challenger" ? "opponent" : "challenger"];
-    // you can watch their attack once you've done yours (or the duel is over)
-    return { ...base, myFight: fightView(mine), theirFight: mine?.result || d.status !== "open" ? fightView(theirs) : theirs?.result ? { done: true } : null };
-  }
   const t = d.data as unknown as TriviaData;
   const other: Side = side === "challenger" ? "opponent" : "challenger";
   const doneMine = (t.answers[side]?.length ?? 0) >= t.questionIds.length;
   const showAll = d.status !== "open" || (doneMine && (t.answers[other]?.length ?? 0) >= t.questionIds.length);
   const prompts = showAll || doneMine ? await db.question.findMany({ where: { id: { in: t.questionIds } }, select: { id: true, prompt: true } }) : [];
   return {
-    ...base,
+    id: d.id,
+    side,
+    status: d.status,
+    accepted: d.accepted,
+    expiresAt: d.expiresAt.toISOString(),
+    winner: d.winnerId ? (d.winnerId === me.id ? "me" : "foe") : null,
+    ratingDelta: d.ratingDelta,
+    foe: { id: foe.id, name: foe.name, cls: fromDbClass(foe.class), appearance: parseAppearance(foe.appearance), gear: equippedTiers(foe.items) },
     rounds: t.questionIds.length,
     myAnswers: t.answers[side] ?? [],
     theirAnswers: showAll ? t.answers[other] ?? [] : (t.answers[other] ?? []).map((a) => ({ index: a.index })),
     prompts: t.questionIds.map((id) => prompts.find((p) => p.id === id)?.prompt ?? null),
   };
-}
-
-// ───────────── Hero Battle ─────────────
-
-export async function startDuelFight(me: Character, duelId: string) {
-  const { d, side } = await loadDuel(me, duelId);
-  if (d.mode !== "hero" || d.status !== "open") throw new HttpError(409, "That duel isn't open.");
-  if (side === "opponent" && !d.accepted) throw new HttpError(409, "Accept the challenge first.");
-  const h = d.data as unknown as HeroData;
-  const existing = h.fights?.[side];
-  if (existing?.result) throw new HttpError(409, "You've already fought this duel.");
-  if (existing) return { seed: existing.seed, attacker: existing.attacker, ghost: existing.ghost };
-  const foe = await db.character.findUniqueOrThrow({ where: { id: side === "challenger" ? d.opponentId : d.challengerId } });
-  const fairLevel = d.fair ? Math.max(me.level, foe.level) : null;
-  const fight: HeroFight = { seed: randomInt(1, 2 ** 31 - 1), attacker: await pvpProfile(me, fairLevel), ghost: await pvpProfile(foe, fairLevel), inputs: null, result: null, turns: null };
-  // store the snapshot (gear changes later don't affect this fight; the server replays exactly this)
-  await db.$transaction(async (tx) => {
-    const fresh = await tx.duel.findUniqueOrThrow({ where: { id: d.id } });
-    const data = fresh.data as unknown as HeroData;
-    if (data.fights?.[side]) return;
-    await tx.duel.update({ where: { id: d.id }, data: { data: json({ ...data, fights: { ...data.fights, [side]: fight } }) } });
-  });
-  const stored = ((await db.duel.findUniqueOrThrow({ where: { id: d.id } })).data as unknown as HeroData).fights[side]!;
-  return { seed: stored.seed, attacker: stored.attacker, ghost: stored.ghost };
-}
-
-export async function finishDuelFight(me: Character, duelId: string, inputs: InputLog) {
-  if (inputs.length > 80) throw new HttpError(400, "Input log too long.");
-  const { d, side } = await loadDuel(me, duelId);
-  if (d.mode !== "hero" || d.status !== "open") throw new HttpError(409, "That duel isn't open.");
-  return db.$transaction(async (tx) => {
-    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`duel:${d.id}`}))`;
-    const fresh = await tx.duel.findUniqueOrThrow({ where: { id: d.id } });
-    const data = fresh.data as unknown as HeroData;
-    const f = data.fights?.[side];
-    if (!f) throw new HttpError(409, "Start the fight first.");
-    if (f.result) throw new HttpError(409, "You've already fought this duel.");
-    const sim = replayDuel(f.seed, f.attacker, f.ghost, inputs);
-    const next: HeroData = { fights: { ...data.fights, [side]: { ...f, inputs, result: sim.result, turns: sim.turns } } };
-    await tx.duel.update({ where: { id: d.id }, data: { data: json(next) } });
-    const resolved = next.fights.challenger?.result && next.fights.opponent?.result ? await resolveDuel(tx, { ...fresh, data: json(next) } as Duel) : null;
-    return { result: sim.result, turns: sim.turns, resolved };
-  });
 }
 
 // ───────────── Trivia Duel ─────────────
@@ -356,54 +283,26 @@ async function maybeResolveTrivia(tx: Tx, d: Duel) {
 // ───────────── results ─────────────
 
 export async function resolveDuel(tx: Tx, d: Duel) {
-  let winnerId: string | null = null;
-  if (d.mode === "hero") {
-    const h = d.data as unknown as HeroData;
-    const a = h.fights.challenger!, b = h.fights.opponent!;
-    // fight A: challenger attacks; fight B: opponent attacks
-    const pts = { challenger: (a.result === "win" ? 1 : 0) + (b.result === "loss" ? 1 : 0), opponent: (a.result === "loss" ? 1 : 0) + (b.result === "win" ? 1 : 0) };
-    if (pts.challenger !== pts.opponent) winnerId = pts.challenger > pts.opponent ? d.challengerId : d.opponentId;
-    else {
-      // 1–1: the faster win wins
-      const ta = a.result === "win" ? a.turns! : b.turns!, tb = b.result === "win" ? b.turns! : a.turns!;
-      winnerId = ta <= tb ? (a.result === "win" ? d.challengerId : d.opponentId) : b.result === "win" ? d.opponentId : d.challengerId;
-    }
-  } else {
-    const t = d.data as unknown as TriviaData;
-    const ids = [...t.answers.challenger, ...t.answers.opponent].map((x) => x.answerId).filter((x): x is string => !!x);
-    const counts = await tx.answerDailyCount.groupBy({ by: ["answerId"], where: { answerId: { in: ids } }, _sum: { count: true } });
-    const picks = Object.fromEntries(counts.map((c) => [c.answerId, c._sum.count ?? 0]));
-    const w = triviaWinner(t.answers.challenger, t.answers.opponent, t.questionIds.length, picks).winner;
-    winnerId = w === "a" ? d.challengerId : w === "b" ? d.opponentId : null;
-  }
+  const t = d.data as unknown as TriviaData;
+  const ids = [...t.answers.challenger, ...t.answers.opponent].map((x) => x.answerId).filter((x): x is string => !!x);
+  const counts = await tx.answerDailyCount.groupBy({ by: ["answerId"], where: { answerId: { in: ids } }, _sum: { count: true } });
+  const picks = Object.fromEntries(counts.map((c) => [c.answerId, c._sum.count ?? 0]));
+  const w = triviaWinner(t.answers.challenger, t.answers.opponent, t.questionIds.length, picks).winner;
+  const winnerId = w === "a" ? d.challengerId : w === "b" ? d.opponentId : null;
   const loserId = winnerId === d.challengerId ? d.opponentId : winnerId === d.opponentId ? d.challengerId : null;
   let delta = 0;
-  let chest = null;
   if (winnerId && loserId) {
-    const mode = d.mode as DuelMode;
+    const mode: DuelMode = "trivia";
     const [rw, rl] = await Promise.all([ratingOf(tx, winnerId, mode), ratingOf(tx, loserId, mode)]);
     const next = elo(rw.rating, rl.rating);
     delta = next.winner - rw.rating;
     await tx.arenaRating.upsert({ where: { characterId_mode: { characterId: winnerId, mode } }, create: { characterId: winnerId, mode, rating: next.winner, wins: 1 }, update: { rating: next.winner, wins: { increment: 1 } } });
     await tx.arenaRating.upsert({ where: { characterId_mode: { characterId: loserId, mode } }, create: { characterId: loserId, mode, rating: next.loser, losses: 1 }, update: { rating: next.loser, losses: { increment: 1 } } });
-    // first win of the day: a small loot chest
-    const today = startOfDay(dayKeyFor());
-    const earlier = await tx.duel.count({ where: { winnerId, status: "done", finishedAt: { gte: today } } });
-    const w = await tx.character.findUniqueOrThrow({ where: { id: winnerId } });
-    await tx.character.update({ where: { id: winnerId }, data: { essence: { increment: ARENA.winEssence + (d.accepted ? d.wager * 2 : d.wager) } } });
-    if (earlier === 0) {
-      const cls = fromDbClass(w.class);
-      const slots = unlockedSlots(w.level);
-      const tier = rollDropTier("rare");
-      chest = itemView(await createDrop(tx, { characterId: w.id, cls, slot: slots[randomInt(0, slots.length)], tier: tier === "lasauge" ? "rare" : tier, itemLevel: w.level, source: "arena" }), cls);
-    }
-  } else if (d.wager) {
-    // draw: refund
-    await tx.character.update({ where: { id: d.challengerId }, data: { essence: { increment: d.wager } } });
-    if (d.accepted) await tx.character.update({ where: { id: d.opponentId }, data: { essence: { increment: d.wager } } });
   }
+  // an old wagered duel: everyone gets their stake back (no prizes any more)
+  await refundWager(tx, d);
   await tx.duel.update({ where: { id: d.id }, data: { status: "done", winnerId, ratingDelta: delta, finishedAt: new Date() } });
-  return { winnerId, ratingDelta: delta, chest };
+  return { winnerId, ratingDelta: delta };
 }
 
 /** Head-to-head records for a profile page. */

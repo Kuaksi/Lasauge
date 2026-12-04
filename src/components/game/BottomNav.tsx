@@ -11,13 +11,13 @@ interface Tab { href: string; label: string; icon: string; /** other sections th
 /** The 4 places you go every day. Phone: these + "More" in the tab bar. PC: the sidebar lists everything. */
 const MAIN: Tab[] = [
   { href: "/hub", label: "Town", icon: "🏛", also: ["/town"] },
-  { href: "/hero", label: "Hero", icon: "🧙", also: ["/bag"] },
   { href: "/quest", label: "Quest", icon: "📜" },
-  { href: "/fight", label: "Battle", icon: "⚔", also: ["/battle", "/arena", "/raid"] },
+  { href: "/raid", label: "Raid", icon: "⚔" },
+  { href: "/hero", label: "Me", icon: "🧙", also: ["/bag"] },
 ];
 /** Everything else, under "More" on the phone. */
 const MORE: Tab[] = [
-  { href: "/shop", label: "Shop", icon: "🛒" },
+  { href: "/arena", label: "Duel", icon: "🤺" },
   { href: "/ranks", label: "Ranks", icon: "🏆" },
   { href: "/mail", label: "Mail", icon: "📬" },
   { href: "/settings", label: "Settings", icon: "⚙" },
@@ -35,8 +35,7 @@ export function BottomNav() {
   const moreActive = MORE.some((t) => isActive(path, t));
 
   const badge = (t: Tab) => {
-    if (t.href === "/hero" && hero.abilityPoints > 0) return <Badge color="#1f5fb8" label={`${hero.abilityPoints} ability points to spend`}>{hero.abilityPoints}</Badge>;
-    if (t.href === "/fight" && hero.arenaPending > 0) return <Badge color="#d6453c" label={`${hero.arenaPending} duels waiting for you`}>{hero.arenaPending}</Badge>;
+    if (t.href === "/arena" && hero.arenaPending > 0) return <Badge color="#d6453c" label={`${hero.arenaPending} duels waiting for you`}>{hero.arenaPending}</Badge>;
     if (t.href === "/mail" && hero.mailUnread > 0) return <Badge color="#d6453c" label={`${hero.mailUnread} new letters`}>{hero.mailUnread}</Badge>;
     if (t.href === "/quest" && !hero.quest.finished) return <span className="absolute right-3 top-1 h-3 w-3 animate-pulse border-2 border-[#1d2224] bg-[#ff4d5e] lg:static lg:ml-auto" aria-label="Daily quest available" />;
     return null;
@@ -63,7 +62,7 @@ export function BottomNav() {
     );
   };
 
-  const moreDot = hero.mailUnread > 0;
+  const moreDot = hero.mailUnread > 0 || hero.arenaPending > 0;
   return (
     <nav aria-label="Main" className={cn("fixed inset-x-0 bottom-0 sm:sticky sm:inset-x-auto border-t-4 border-[#1d2224] bg-gradient-to-b from-[#3d484c] to-[#323b3e] pb-[env(safe-area-inset-bottom)] shadow-[0_-3px_0_#1d2224] lg:order-first lg:top-0 lg:h-[100dvh] lg:w-52 lg:shrink-0 lg:border-r-4 lg:border-t-0 lg:pb-0 lg:shadow-[3px_0_0_#1d2224]", moreOpen ? "z-[2000]" : "z-40")}>
       <Link href="/hub" aria-label="Lasauge — town square" className="hidden px-3 pb-3 pt-5 focus-pixel lg:block"><Logo scale={1} /></Link>

@@ -148,8 +148,10 @@ export function auraFor(gear: EquippedTiers): AuraStyle | null {
   if (String(gear.ring ?? "").endsWith("@gundam-aura")) return AURAS.newtype;
   for (const slot of SLOT_ORDER) {
     const k = gear[slot];
-    if (!k || gearTier(k) !== "mythic") continue;
+    if (!k) continue;
     const u = gearUnique(k);
+    // a Mythic one-of-a-kind, or the cosmetic copy of one that every hero owns
+    if (gearTier(k) !== "mythic" && !(u && UNIQUE_BY_ID[u] && UNIQUE_BY_ID[u].tier !== "lasauge")) continue;
     const style = (u && FRANCHISE_AURA[franchiseOf(u) ?? ""]) || "star";
     return AURAS[style];
   }

@@ -15,12 +15,6 @@ describe("pets", () => {
 });
 
 describe("raid special drop", () => {
-  it("everyone who helped has a chance; it grows with damage; the top dealer has the best odds", async () => {
-    const { specialDropChance } = await import("@/lib/raid/config");
-    expect(specialDropChance(0, 1000)).toBeCloseTo(0.05);
-    expect(specialDropChance(500, 1000)).toBeCloseTo(0.225);
-    expect(specialDropChance(1000, 1000)).toBeCloseTo(0.4);
-  });
   it("raid bosses can be pets, the strongest of all", () => {
     const raidPet = PETS.find((p) => p.id.startsWith("raid-"))!;
     expect(raidPet).toBeTruthy();

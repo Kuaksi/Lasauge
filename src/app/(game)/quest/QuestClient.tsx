@@ -1,16 +1,16 @@
 "use client";
-import { BLESSING_INFO } from "@/lib/game/blessings";
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ItemCard } from "@/components/game/ItemCard";
-import { LasaugeCelebration } from "@/components/game/LasaugeCelebration";
+import { ItemIcon } from "@/components/game/ItemIcon";
 import { PetSprite } from "@/components/game/PetSprite";
 import { useGame } from "@/components/game/GameContext";
-import { Button, Modal, Panel, TierBadge, cn, useToast } from "@/components/ui";
+import { HpBar, IdleBoss, RaidStrikeScene } from "@/components/game/RaidStrikeScene";
+import { Button, Panel, TierBadge, cn, useToast } from "@/components/ui";
 import { SLOT_META, TIER_BY_ID, TIER_RANK, TRIVIA, type Tier } from "@/lib/game/config";
+import { STRIKE_DAMAGE } from "@/lib/raid/config";
 import { play, playClip, playLoot } from "@/lib/client/sfx";
-import { prefersReducedMotion } from "@/lib/client/prefs";
+import type { DailyReward } from "@/lib/server/cosmetics";
 import type { RetryResult } from "@/lib/server/run";
-import type { BonusState } from "@/lib/server/bonus";
 import type { AnswerResult, QuestState, RunResults } from "@/lib/server/run";
 
 type Phase = { kind: "loading" } | { kind: "intro" } | { kind: "question" } | { kind: "reveal"; result: AnswerResult } | { kind: "results" } | { kind: "error"; message: string };
@@ -23,7 +23,7 @@ async function api<T>(url: string, body?: unknown): Promise<T> {
 }
 
 export function QuestClient() {
-  const { hero, refresh } = useGame();
+  const { refresh } = useGame();
   const [state, setState] = useState<QuestState | null>(null);
   const [phase, setPhase] = useState<Phase>({ kind: "loading" });
   const [results, setResults] = useState<RunResults | null>(null);
@@ -111,13 +111,8 @@ export function QuestClient() {
       <Progress state={state} reveal={phase.kind === "reveal" ? phase.result : null} />
       {phase.kind === "intro" && <Intro state={state} onStart={start} busy={busy} />}
       {phase.kind === "question" && state.current && <QuestionCard key={state.current.index} q={state.current} total={state.total} onSubmit={submit} busy={busy} />}
-      {phase.kind === "reveal" && <Reveal result={phase.result} cls={hero.cls} onNext={() => next(phase.result)} busy={busy} />}
-      {phase.kind === "results" && results && (
-        <>
-          <BonusQuestions cls={hero.cls} onChange={() => void refresh()} />
-          <Results results={results} cls={hero.cls} />
-        </>
-      )}
+      {phase.kind === "reveal" && <Reveal result={phase.result} raid={state.raid} onNext={() => next(phase.result)} busy={busy} />}
+      {phase.kind === "results" && results && <Results results={results} raid={state.raid} />}
     </div>
   );
 }
@@ -131,8 +126,8 @@ function Progress({ state, reveal }: { state: QuestState; reveal: AnswerResult |
         const a = answered.get(i);
         const color = a ? (a.tier ? TIER_BY_ID[a.tier].color : "#3a3448") : "#2f383b";
         return (
-          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#1d2224] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`Question ${i + 1}: ${a ? (a.tier ? `${TIER_BY_ID[a.tier].label} ${SLOT_META[a.slot].label}` : "no drop") : "not answered"}`}>
-            <span aria-hidden>{a?.tier ? SLOT_META[a.slot].emoji : a ? "✗" : i + 1}</span>
+          <li key={i} className={cn("flex h-11 w-11 flex-col items-center justify-center border-[3px] border-[#1d2224] text-[18px] leading-none", state.current?.index === i && "outline-2 outline-dashed outline-gold-300")} style={{ background: color }} aria-label={`Question ${i + 1}: ${a ? (a.tier ? `${TIER_BY_ID[a.tier].label} answer` : "missed") : "not answered"}`}>
+            <span aria-hidden>{a?.tier ? TIER_BY_ID[a.tier].glyph : a ? "✗" : i + 1}</span>
             {a && <span className="font-pixel text-[9px] text-white [text-shadow:1px_1px_0_#000]">{a.points}</span>}
           </li>
         );
@@ -143,26 +138,40 @@ function Progress({ state, reveal }: { state: QuestState; reveal: AnswerResult |
 
 function Intro({ state, onStart, busy }: { state: QuestState; onStart: () => void; busy: boolean }) {
   const resuming = state.status === "in_progress";
+  const tiers: Tier[] = ["common", "uncommon", "rare", "epic", "legendary", "mythic"];
   return (
     <Panel title={`Daily Quest · ${state.dayLabel}`} className="mt-8">
       <div className="space-y-3 text-[15px] leading-snug">
-        <p>7 questions, many right answers. The <b>rarer</b> your answer, the better the loot.</p>
-        <ul className="grid grid-cols-3 gap-1.5 text-center text-[12px] leading-tight">
-          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">⏳</span>{TRIVIA.timerSeconds}s each</li>
-          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">🎁</span>Gear for every right answer</li>
-          <li className="rounded bg-black/20 p-2"><span aria-hidden className="block text-[20px]">💠</span>Skip: +5 Essence</li>
+        <p>{state.total} questions, many right answers. Every right answer <b>hits the raid boss</b>, and the <b>rarer</b> your answer, the harder you hit.</p>
+        <RaidCard raid={state.raid} />
+        <ul className="grid grid-cols-3 gap-1 text-center text-[11px] leading-tight sm:grid-cols-6">
+          {tiers.map((t) => (
+            <li key={t} className="rounded border-2 border-[#1d2224] bg-black/20 px-1 py-1">
+              <span className="block font-pixel" style={{ color: TIER_BY_ID[t].color }}>{TIER_BY_ID[t].label}</span>
+              <span className="font-pixel text-white">{STRIKE_DAMAGE[t].toLocaleString("en-US")}</span>
+            </li>
+          ))}
         </ul>
-        <p className="flex items-center justify-center gap-1 text-[11px] text-[#c9c3b6]">
-          <span>Common</span>
-          {(["common", "uncommon", "rare", "epic", "legendary", "mythic"] as Tier[]).map((t) => <span key={t} title={TIER_BY_ID[t].label} className="inline-block h-2.5 w-5 rounded-sm" style={{ background: TIER_BY_ID[t].color }} />)}
-          <span>Mythic</span>
-        </p>
-        <p className="text-center text-[11px] text-[#9aa3b5]">Small typos are fixed for you.</p>
+        <p className="text-center text-[12px] text-[#c9c3b6]">⏳ {TRIVIA.timerSeconds}s each · 🎁 a new cosmetic or pet when you finish · small typos are fixed for you</p>
       </div>
       <Button size="lg" block className="mt-4" onClick={onStart} disabled={busy}>
         {resuming ? `Continue (question ${state.nextIndex + 1} of ${state.total})` : "Start Daily Quest"}
       </Button>
     </Panel>
+  );
+}
+
+/** The raid boss your answers hit, its HP and what it drops. */
+function RaidCard({ raid }: { raid: QuestState["raid"] }) {
+  return (
+    <Link href="/raid" className="flex items-center gap-3 rounded border-[3px] border-[#1d2224] bg-[#2a1a22] p-2 focus-pixel">
+      <IdleBoss sprite={raid.boss.sprite} size={64} label={raid.boss.name} className="shrink-0" />
+      <div className="min-w-0 flex-1">
+        <p className="truncate font-pixel text-[14px] text-[#ffb3a8]">⚔ {raid.boss.name}</p>
+        <HpBar hp={raid.hp} maxHp={raid.maxHp} className="mt-1" animate={false} />
+        <p className="mt-1 truncate text-[11px] text-[#c9c3b6]">Drops: {raid.reward.name}{raid.reward.kind === "pet" ? " (pet)" : ""} for everyone who hits it</p>
+      </div>
+    </Link>
   );
 }
 
@@ -201,7 +210,7 @@ function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullab
     <Panel variant="stone" className="mt-2">
       <div className="flex items-center justify-between">
         <span className="border-2 border-[#1d2224] bg-gold-400 px-2 py-1 font-pixel text-[13px] text-ink">
-          🎁 Loot Drop
+          ⚔ Raid Strike
         </span>
         <span className="font-pixel text-[13px] text-[#c9c3b6]">{heading ?? `Q${q.index + 1}/${total}`} · {q.difficulty}</span>
       </div>
@@ -250,7 +259,7 @@ function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullab
           ✗ “{miss.text}” — {miss.msg}
         </p>
       ) : (
-        <p className="mt-2 text-[12px] text-[#c9c3b6]">Keep guessing until you hit an answer. Rare answers drop rare loot.</p>
+        <p className="mt-2 text-[12px] text-[#c9c3b6]">Keep guessing until you hit an answer. Rarer answers hit the boss harder.</p>
       )}
       <button
         type="button"
@@ -268,132 +277,73 @@ function QuestionCard({ q, total, onSubmit, busy, heading }: { q: Pick<NonNullab
   );
 }
 
-function Reveal({ result, cls, onNext, busy, nextLabel }: { result: AnswerResult; cls: Parameters<typeof ItemCard>[0]["cls"]; onNext: () => void; busy: boolean; nextLabel?: string }) {
-  const [opened, setOpened] = useState(false);
-  const [upgradeOpen, setUpgradeOpen] = useState(false);
-  const toast = useToast();
+function Reveal({ result, raid, onNext, busy }: { result: AnswerResult; raid: QuestState["raid"]; onNext: () => void; busy: boolean }) {
+  const { hero } = useGame();
+  const [done, setDone] = useState(false);
   useEffect(() => {
-    if (!result.correct) {
-      play("wrong");
-      return;
-    }
+    if (!result.correct) return;
     // Epic, Legendary or Mythic answer → the special recorded sound
     if (result.tier && TIER_RANK[result.tier] >= TIER_RANK.epic) playClip("epic-answer");
     else play("correct");
-    const t = setTimeout(() => {
-      setOpened(true);
-      if (result.item?.tier !== "lasauge") playLoot(result.item?.tier ?? result.tier!);
-      if (result.pet) setTimeout(() => playLoot(result.pet!.rarity), 500);
-      if (result.item && result.equipped && result.item.power > result.equipped.power) setTimeout(() => setUpgradeOpen(true), 900);
-    }, prefersReducedMotion() ? 50 : 900);
-    return () => clearTimeout(t);
   }, [result]);
-
-  async function equip() {
-    if (!result.item) return;
-    const res = await fetch("/api/items/equip", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ itemId: result.item.id }) });
-    if (res.ok) {
-      play("equip");
-      toast(`Equipped ${result.item.name}`, "success");
-    } else toast("Could not equip.", "error");
-    setUpgradeOpen(false);
-  }
+  const s = result.strike;
+  const strike = s
+    ? { bossName: s.bossName, sprite: s.sprite, dealt: s.dealt, hp: s.hp, maxHp: s.maxHp, killed: s.killed, tier: result.tier }
+    : { bossName: raid.boss.name, sprite: raid.boss.sprite, dealt: 0, hp: raid.hp, maxHp: raid.maxHp, killed: false, tier: null };
 
   return (
-    <Panel variant="stone" className="mt-2">
-      <p className="text-[14px] text-[#c9c3b6]">{result.prompt}</p>
-      <p className="mt-1 text-[17px]">
-        You said: <b>{result.rawText ?? (result.timedOut ? "(time ran out)" : "—")}</b>
-      </p>
-      {result.correct ? (
-        <div className="mt-3 text-center">
-          {result.matched && result.matched.toLowerCase() !== (result.rawText ?? "").toLowerCase() && <p className="text-[13px] text-[#c9c3b6]">Counted as <b>{result.matched}</b></p>}
-          <p className="mt-1 text-[12px] text-[#c9c3b6]">Answer rarity</p>
-          <div className="pop-in flex justify-center"><TierBadge tier={result.tier!} size="lg" /></div>
-          <p className="mt-2 font-pixel text-[15px]">
-            <span className="text-gold-300">+{result.points} pts</span>
-          </p>
-          <div className="relative mx-auto mt-4 h-28 w-28">
-            {!opened ? (
-              <div className="shake absolute inset-0 flex items-center justify-center text-[72px]" style={{ animationIterationCount: "infinite" }} aria-label="Opening loot chest">🧰</div>
-            ) : (
-              <>
-                <Burst color={TIER_BY_ID[result.item?.tier ?? result.tier!].color} rainbow={result.item?.tier === "mythic" || result.item?.tier === "lasauge"} count={result.item?.tier === "lasauge" ? 80 : result.item?.tier === "mythic" ? 40 : result.item?.tier === "legendary" ? 28 : result.item?.tier === "common" ? 8 : 16} />
-                <div className="pop-in absolute inset-0 flex items-center justify-center text-[64px]" aria-hidden>✨</div>
-              </>
-            )}
-          </div>
-          {opened && result.item && (
-            <div className="pop-in mt-2 text-left">
-              <ItemCard item={result.item} cls={cls} />
-            </div>
-          )}
-          {opened && result.item?.tier === "lasauge" && <LasaugeCelebration itemName={result.item.name} />}
-        </div>
-      ) : (
-        <div className="mt-4 text-center">
-          <p className="pop-in font-pixel text-[28px] text-[#ff6b6b]">✗ {result.timedOut ? "Time's up" : "Wrong"}</p>
-          <p className="mt-2 text-[14px]">No drop this time. <span className="text-essence">+{result.essenceGained} 💠 Essence</span></p>
-        </div>
-      )}
-      {result.levelUp && <p className="pop-in mt-3 text-center font-pixel text-[18px] text-gold-300">⬆ LEVEL UP! Lv {result.levelUp.to}</p>}
-      {result.raidStrike && (
-        <p className={cn("pop-in mt-2 text-center font-pixel text-[13px]", result.tier === "mythic" ? "glow-mythic text-[#ff8fa0] text-[16px]" : "text-[#ffb3a8]")}>
-          {result.tier === "mythic" ? "💥 MYTHIC RARITY STRIKE! " : "⚔ Raid strike: "}{result.raidStrike.dealt.toLocaleString("en-US")} damage to the weekly raid boss{result.raidStrike.killed ? " — and it's DEAD!" : "!"}
+    <div className="mt-2 space-y-2">
+      <RaidStrikeScene hero={hero} strike={strike} onDone={() => setDone(true)} />
+      <Panel variant="stone">
+        <p className="text-[14px] text-[#c9c3b6]">{result.prompt}</p>
+        <p className="mt-1 text-[17px]">
+          You said: <b>{result.rawText ?? (result.timedOut ? "(time ran out)" : "—")}</b>
         </p>
-      )}
-      {result.blessing && (
-        <p className="pop-in mt-3 rounded border-2 border-[#1d2224] bg-[#3a2f5a] px-2 py-1.5 text-center font-pixel text-[14px] text-[#ffe066]">
-          ✨ {BLESSING_INFO[result.blessing.kind].icon} {BLESSING_INFO[result.blessing.kind].name}: +{Math.round(result.blessing.pct * 100)}% {BLESSING_INFO[result.blessing.kind].what} until the daily reset!
-        </p>
-      )}
-      {opened && result.pet && (
-        <div className="pop-in mt-3 flex items-center gap-3 border-[3px] border-[#1d2224] bg-[#3a4447] p-2">
-          <PetSprite sprite={result.pet.sprite} size={56} label={result.pet.name} />
-          <div className="text-left">
-            <p className="font-pixel text-[14px] text-gold-300">🥚 A pet egg hatched!</p>
-            <p className="text-[14px]"><b>{result.pet.name}</b> <TierBadge tier={result.pet.rarity} size="sm" /></p>
-            <p className="text-[12px] text-[#c9c3b6]">{result.pet.isNew ? "New companion! Set it active on the Hero screen." : `Already owned — converted to +${result.pet.essence} 💠`}</p>
+        {result.correct ? (
+          <div className="mt-3 text-center">
+            {result.matched && result.matched.toLowerCase() !== (result.rawText ?? "").toLowerCase() && <p className="text-[13px] text-[#c9c3b6]">Counted as <b>{result.matched}</b></p>}
+            <p className="mt-1 text-[12px] text-[#c9c3b6]">Answer rarity</p>
+            <div className="pop-in flex justify-center"><TierBadge tier={result.tier!} size="lg" /></div>
+            <p className="mt-2 font-pixel text-[15px]">
+              <span className="text-gold-300">+{result.points} pts</span>
+              {s && <span className="text-[#ffb3a8]"> · {s.dealt.toLocaleString("en-US")} damage</span>}
+            </p>
+            {s?.killed && <p className="pop-in mt-2 font-pixel text-[15px] text-gold-300">💀 You landed the KILL SHOT on {s.bossName}! Everyone who hit it gets {raid.reward.name}.</p>}
           </div>
-        </div>
-      )}
-      <Button size="lg" block className="mt-4" onClick={onNext} disabled={busy || (result.correct && !opened)}>
-        {nextLabel ?? (result.runFinished ? "See Results" : "Next Question")}
-      </Button>
-
-      {result.item && result.equipped && (
-        <Modal open={upgradeOpen} onClose={() => setUpgradeOpen(false)} title="UPGRADE! ⬆">
-          <ItemCard item={result.item} cls={cls} compareTo={result.equipped} />
-          <p className="mt-3 text-[12px] text-[#c9c3b6]">Replaces: {result.equipped.name} (Power {result.equipped.power})</p>
-          <div className="mt-3 flex gap-2">
-            <Button variant="dark" onClick={() => setUpgradeOpen(false)}>Keep in bag</Button>
-            <Button block variant="green" onClick={equip}>Equip</Button>
+        ) : (
+          <div className="mt-4 text-center">
+            <p className="pop-in font-pixel text-[28px] text-[#ff6b6b]">✗ {result.timedOut ? "Time's up" : "Wrong"}</p>
+            <p className="mt-2 text-[14px]">Your swing missed {raid.boss.name}. Get the next one!</p>
           </div>
-        </Modal>
-      )}
-    </Panel>
-  );
-}
-
-function Burst({ color, count, rainbow }: { color: string; count: number; rainbow?: boolean }) {
-  const [parts] = useState(() =>
-    Array.from({ length: count }, (_, i) => {
-      const a = (i / count) * Math.PI * 2 + Math.random() * 0.3;
-      const d = 40 + Math.random() * 40;
-      return { x: Math.cos(a) * d, y: Math.sin(a) * d, c: rainbow ? `hsl(${(i * 360) / count} 100% 65%)` : color, s: 4 + Math.floor(Math.random() * 3) * 2 };
-    }),
-  );
-  return (
-    <div aria-hidden className="absolute inset-0">
-      {parts.map((p, i) => (
-        <span key={i} className="absolute left-1/2 top-1/2" style={{ width: p.s, height: p.s, background: p.c, animation: "burst 900ms steps(9) forwards", ["--x" as string]: `${p.x}px`, ["--y" as string]: `${p.y}px` }} />
-      ))}
-      <style>{`@keyframes burst { from { transform: translate(0,0); opacity: 1; } to { transform: translate(var(--x), var(--y)); opacity: 0; } }`}</style>
+        )}
+        {result.reward && done && <RewardCard reward={result.reward} />}
+        <Button size="lg" block className="mt-4" onClick={onNext} disabled={busy || !done}>
+          {result.runFinished ? "See Results" : "Next Question"}
+        </Button>
+      </Panel>
     </div>
   );
 }
 
-function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof ItemCard>[0]["cls"] }) {
+/** Today's reward for finishing the quest: a new cosmetic or a pet. */
+function RewardCard({ reward }: { reward: DailyReward }) {
+  const { hero } = useGame();
+  useEffect(() => {
+    playLoot("legendary");
+  }, []);
+  return (
+    <div className="pop-in mt-3 flex items-center gap-3 rounded border-[3px] border-[#1d2224] bg-[#3a2f5a] p-2 text-left">
+      {reward.kind === "pet" ? <PetSprite sprite={reward.sprite} size={56} label={reward.name} /> : <ItemIcon slot={reward.slot} tier="lasauge" cls={hero.cls} size={60} uniqueId={reward.id} label={reward.name} />}
+      <div className="min-w-0">
+        <p className="font-pixel text-[13px] text-[#ffe066]">🎁 Daily reward!</p>
+        <p className="text-[15px]"><b>{reward.name}</b>{reward.kind === "pet" ? " (pet)" : ` (${SLOT_META[reward.slot].label})`}</p>
+        <p className="text-[12px] text-[#c9c3b6]">It&apos;s in your <Link href="/hero" className="underline">Wardrobe</Link>.</p>
+      </div>
+    </div>
+  );
+}
+
+function Results({ results, raid }: { results: RunResults; raid: QuestState["raid"] }) {
   const toast = useToast();
   /** Copy the results text (ends with a link to the daily quest) — paste it into WhatsApp. */
   async function copy() {
@@ -422,23 +372,17 @@ function Results({ results, cls }: { results: RunResults; cls: Parameters<typeof
           </div>
         </div>
         {results.milestone && (
-          <p className="mt-2 text-center text-[13px] text-gold-300">🏅 {results.streak}-day streak! +{results.milestone.essence} 💠{results.milestone.title ? ` · Title: ${results.milestone.title}` : ""}</p>
+          <p className="mt-2 text-center text-[13px] text-gold-300">🏅 {results.streak}-day streak!{results.milestone.title ? ` Title: ${results.milestone.title}` : ""}</p>
         )}
         <pre className="mt-3 whitespace-pre-wrap border-2 border-[#1d2224] bg-[#262e31] p-2 text-center text-[14px] leading-relaxed">{results.shareText}</pre>
         <Button block className="mt-3" onClick={() => void copy()} icon="📋">Copy results</Button>
+        {results.reward && <RewardCard reward={results.reward} />}
+        <div className="mt-3"><RaidCard raid={raid} /></div>
       </Panel>
 
       <AnswerBoard results={results} />
 
-      {results.answers.some((a) => a.item) && (
-        <Panel title="Your Loot" className="mt-10">
-          <ul className="space-y-3">
-            {results.answers.filter((a) => a.item).map((a) => (
-              <li key={a.index}><ItemCard item={a.item!} cls={cls} /></li>
-            ))}
-          </ul>
-        </Panel>
-      )}
+
     </div>
   );
 }
@@ -556,73 +500,5 @@ function AllAnswers({ answers }: { answers: { canonical: string; tier: Tier; poi
         </ul>
       )}
     </div>
-  );
-}
-
-/** Extra questions bought with Essence after the daily quest: XP + loot (30× rarer), no leaderboard points. */
-function BonusQuestions({ cls, onChange }: { cls: Parameters<typeof ItemCard>[0]["cls"]; onChange: () => void }) {
-  const [state, setState] = useState<BonusState | null>(null);
-  const [reveal, setReveal] = useState<AnswerResult | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  useEffect(() => {
-    let alive = true;
-    api<BonusState>("/api/bonus").then((s) => alive && setState(s)).catch(() => {});
-    return () => {
-      alive = false;
-    };
-  }, []);
-  if (!state?.unlocked) return null;
-
-  async function buy() {
-    setBusy(true);
-    setError(null);
-    try {
-      setState(await api<BonusState>("/api/bonus/start", {}));
-      onChange();
-    } catch (e) {
-      setError((e as Error).message);
-    }
-    setBusy(false);
-  }
-  async function answer(text: string, final = false): Promise<string | null> {
-    if (!state?.current || busy) return null;
-    setBusy(true);
-    try {
-      const res = await api<AnswerResult | RetryResult>("/api/bonus/answer", { index: state.current.index, answer: text, final });
-      setBusy(false);
-      if ("retry" in res) {
-        play("wrong");
-        return res.message;
-      }
-      setReveal(res);
-      onChange();
-    } catch (e) {
-      setBusy(false);
-      setError((e as Error).message);
-    }
-    return null;
-  }
-  async function done() {
-    setReveal(null);
-    setState(await api<BonusState>("/api/bonus"));
-  }
-
-  if (reveal) return <Reveal result={reveal} cls={cls} onNext={() => void done()} busy={busy} nextLabel="Done" />;
-  if (state.current)
-    return <QuestionCard key={`bonus-${state.current.index}`} q={state.current} total={0} heading={`Bonus #${state.current.index + 1}`} onSubmit={answer} busy={busy} />;
-  return (
-    <Panel title="Bonus Questions" className="mt-10">
-      <p className="text-[14px] leading-snug">
-        Want more? Spend <b>Essence</b> on extra questions. You get XP and loot, but good loot is <b>30× rarer</b> than on daily questions, and they don&apos;t count for the leaderboards.
-      </p>
-      <Button block className="mt-3" icon="💠" onClick={() => void buy()} disabled={busy || state.essence < state.cost}>
-        Bonus question · {state.cost} Essence
-      </Button>
-      <p className="mt-1.5 text-center text-[12px] text-[#c9c3b6]">
-        You have {state.essence} 💠 · {state.played} played today · price goes up each time
-      </p>
-      {error && <p className="mt-1 text-center text-[13px] text-[#ff8f8f]">{error}</p>}
-    </Panel>
   );
 }

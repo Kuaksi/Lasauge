@@ -29,16 +29,16 @@ export interface Building extends Rect {
 }
 
 export const BUILDINGS: Building[] = [
-  { id: "gate", x: 28, y: 0, w: 8, h: 4, href: "/battle", label: "Boss Gate", icon: "⚔", door: { x: 31, w: 2 } },
+  { id: "gate", x: 28, y: 0, w: 8, h: 4, href: "/raid", label: "Raid Gate", icon: "⚔", door: { x: 31, w: 2 } },
   { id: "arena", x: 3, y: 3, w: 14, h: 11, href: "/arena", label: "Arena", icon: "🤺", door: { x: 9, w: 2 } },
   { id: "raid", x: 47, y: 3, w: 14, h: 11, href: "/raid", label: "Raid Portal", icon: "🐉", door: { x: 53, w: 2 } },
   { id: "cathedral", x: 24, y: 6, w: 16, h: 12, href: "/town/cathedral", door: { x: 31, w: 2 }, secret: true },
   { id: "quest", x: 37, y: 21, w: 3, h: 2, href: "/quest", label: "Quest Board", icon: "📜", door: { x: 37, w: 3 } },
   { id: "fame", x: 24, y: 21, w: 3, h: 3, href: "/ranks", label: "Hall of Fame", icon: "🏆", door: { x: 24, w: 3 } },
-  { id: "academy", x: 3, y: 18, w: 12, h: 9, href: "/hero", label: "Hero Academy", icon: "🧙", door: { x: 8, w: 2 } },
+  { id: "academy", x: 3, y: 18, w: 12, h: 9, href: "/hero/edit", label: "Hero Academy", icon: "🧙", door: { x: 8, w: 2 } },
   { id: "phburgers", x: 49, y: 18, w: 11, h: 9, href: "/town/ph-burgers", door: { x: 54, w: 2 }, secret: true },
-  { id: "shop", x: 50, y: 32, w: 10, h: 6, href: "/shop", label: "Market", icon: "🛒", door: { x: 54, w: 2 } },
-  { id: "inn", x: 4, y: 33, w: 11, h: 8, href: "/bag", label: "Your Home", icon: "🎒", door: { x: 9, w: 2 } },
+  { id: "shop", x: 50, y: 32, w: 10, h: 6, href: "/hero", label: "Wardrobe", icon: "👗", door: { x: 54, w: 2 } },
+  { id: "inn", x: 4, y: 33, w: 11, h: 8, href: "/hero", label: "Your Home", icon: "🏠", door: { x: 9, w: 2 } },
   { id: "cobblestone", x: 37, y: 36, w: 10, h: 8, href: "/town/cobblestone", door: { x: 41, w: 2 }, secret: true },
   { id: "houseA", x: 17, y: 33, w: 6, h: 4, href: null },
   { id: "houseB", x: 50, y: 40, w: 6, h: 5, href: null },

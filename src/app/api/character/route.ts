@@ -1,10 +1,11 @@
 import { z } from "zod";
-import { appearanceSchema } from "@/lib/character/appearance";
+import { appearanceSchema, parseAppearance } from "@/lib/character/appearance";
 import { isNameAccount } from "@/lib/auth/name-login";
-import { CLASS_IDS } from "@/lib/character/classes";
+import { CLASS_IDS, toDbClass, type ClassId } from "@/lib/character/classes";
 import { RACES } from "@/lib/character/races";
 import { validateName } from "@/lib/character/names";
-import { HttpError, handler, json, limit, parseBody, requireApiUser } from "@/lib/server/api";
+import { HttpError, handler, json, limit, parseBody, requireApiCharacter, requireApiUser } from "@/lib/server/api";
+import { db } from "@/lib/server/db";
 import { createCharacter, isNameTaken } from "@/lib/server/character";
 
 const body = z.object({
@@ -25,4 +26,20 @@ export const POST = handler(async (req) => {
   if (await isNameTaken(input.name)) throw new HttpError(409, "That name is taken.");
   const character = await createCharacter(user.id, { name: input.name, cls: input.cls as (typeof CLASS_IDS)[number], appearance: input.appearance });
   return json({ id: character.id, name: character.name }, { status: 201 });
+});
+
+const lookBody = z.object({
+  cls: z.enum(CLASS_IDS as [string, ...string[]]),
+  appearance: appearanceSchema,
+});
+
+/** Change your class, race and appearance (any time — they're only looks). */
+export const PATCH = handler(async (req) => {
+  const { character } = await requireApiCharacter(req);
+  await limit(req, "edit-look", 20, 60_000, character.id);
+  const input = await parseBody(req, lookBody);
+  const keepsRace = parseAppearance(character.appearance).race === input.appearance.race;
+  if (RACES[input.appearance.race]?.hidden && !keepsRace) throw new HttpError(400, "That race isn't available.");
+  await db.character.update({ where: { id: character.id }, data: { class: toDbClass(input.cls as ClassId), appearance: input.appearance } });
+  return json({ ok: true });
 });

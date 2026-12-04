@@ -11,7 +11,6 @@ import { SLOTS, unlockedSlots, type Slot } from "../src/lib/game/config";
 import { GIFT_COSMETICS, UNIQUE_BY_ID, uniquesFor } from "../src/lib/gear/uniques";
 import { generateItem } from "../src/lib/gear/items";
 import type { Slot as GearSlot, Tier } from "../src/lib/game/config";
-import { RAID_BOSSES, raiderTitle } from "../src/lib/raid/config";
 import { SET_CHOICE_GIFT } from "../src/lib/game/gifts";
 
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
@@ -122,21 +121,6 @@ async function titleGifts() {
   }
 }
 
-/** Everyone who already took part in a raid gets its raider title (new raiders get it as they play). */
-async function raiderTitles() {
-  let n = 0;
-  for (const raid of await db.raid.findMany({ select: { id: true, bossId: true } })) {
-    const boss = RAID_BOSSES.find((b) => b.id === raid.bossId);
-    if (!boss) continue;
-    const title = raiderTitle(boss);
-    n += await db.$executeRaw`UPDATE "Character" c SET titles = array_append(c.titles, ${title})
-      FROM "RaidContribution" rc
-      WHERE rc."raidId" = ${raid.id} AND rc."characterId" = c.id
-        AND (rc."fightDamage" > 0 OR rc."triviaDamage" > 0 OR rc."supportCasts" > 0)
-        AND NOT (${title} = ANY(c.titles))`;
-  }
-  console.log(`raider titles: ${n} given`);
-}
 
 /**
  * One-time hero makeovers. Kuaksi (the game's creator) becomes a Warrior of the hidden Creator race with bright
@@ -285,7 +269,6 @@ main()
   .then(cosmeticGifts)
   .then(vehicleGifts)
   .then(titleGifts)
-  .then(raiderTitles)
   .then(setChoiceForEveryone)
   .catch((e) => {
     console.error(e);

@@ -73,7 +73,7 @@ test("town: two players see each other and chat", async ({ browser }) => {
   await expect(a.page.getByText(`${b.name}:`)).toBeVisible();
 
   // b leaves the town: a stops seeing them
-  await b.page.goto("/bag");
+  await b.page.goto("/hero");
   await expect(a.page.getByRole("button", { name: `${b.name}, in town now` })).toHaveCount(0, { timeout: 20_000 });
   await a.ctx.close();
   await b.ctx.close();

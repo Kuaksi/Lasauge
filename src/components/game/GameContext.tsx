@@ -34,3 +34,8 @@ export function useGame(): GameCtx {
   if (!c) throw new Error("useGame outside GameProvider");
   return c;
 }
+
+/** The game shell's context when there is one (the character creator also runs outside it). */
+export function useMaybeGame(): GameCtx | null {
+  return useContext(Ctx);
+}

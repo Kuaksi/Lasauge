@@ -1,11 +1,9 @@
 import "server-only";
 import { rivalries } from "./arena";
-import { TOTAL_STAGES } from "@/lib/combat/stages";
-import { createDrop } from "./drops";
 import { parseAppearance } from "@/lib/character/appearance";
 import { CLASS_IDS, fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
-import { buildProfile, partyPets } from "@/lib/combat/profile";
-import { TRIVIA, rollDropTier, tierForShare, unlockedSlots, type Tier } from "@/lib/game/config";
+import { partyPets } from "@/lib/combat/profile";
+import { TRIVIA, tierForShare, type Tier } from "@/lib/game/config";
 import { addDays, dayKeyFor } from "@/lib/time/day";
 import { matchKey } from "@/lib/trivia/normalize";
 import { estimatedShare, finalTier, pointsFor, updatePriors } from "@/lib/trivia/scoring";
@@ -14,10 +12,9 @@ import { equippedTiers } from "./character";
 import { ensureDailySet } from "./daily";
 import { db } from "./db";
 import { awardDailyChampions } from "./champions";
-import { applyXp } from "./progression";
-import { itemView } from "./run";
+import { strikeRaid } from "./raid";
 
-export type BoardKind = "today" | "week" | "alltime" | "stage" | `class:${ClassId}` | `raid:${number}`;
+export type BoardKind = "today" | "week" | "alltime" | `class:${ClassId}`;
 
 interface BoardRow { characterId: string; name: string; cls: ClassId; level: number; score: number; appearance: unknown; gear: Record<string, string> }
 
@@ -57,16 +54,6 @@ export async function leaderboard(kind: BoardKind, meId: string | null, limit = 
         JOIN "Character" c ON c.id = r."characterId" JOIN "user" u ON u.id = c."userId"
         WHERE r."dayKey" >= ${since} AND r."finishedAt" IS NOT NULL
         GROUP BY r."characterId" ORDER BY score DESC LIMIT 500`;
-  } else if (kind.startsWith("raid:")) {
-    // Fastest win (fewest turns) against one boss.
-    const stageId = Number(kind.slice(5));
-    rows = await db.$queryRaw`
-      SELECT p."characterId", p."bestTicks"::int AS score FROM "StageProgress" p
-      WHERE p."stageId" = ${stageId} ORDER BY p."bestTicks" ASC, p."clearedAt" ASC LIMIT 500`;
-  } else if (kind === "stage") {
-    rows = await db.$queryRaw`
-      SELECT c.id AS "characterId", c."highestStage"::int AS score FROM "Character" c JOIN "user" u ON u.id = c."userId"
-      WHERE c."highestStage" > 0 ORDER BY c."highestStage" DESC, c.level DESC, c."updatedAt" ASC LIMIT 500`;
   }
   const myIndex = meId ? rows.findIndex((r) => r.characterId === meId) : -1;
   const top = await decorate(rows.slice(0, limit));
@@ -78,16 +65,13 @@ export const BOARD_KINDS: BoardKind[] = [
   "today",
   "week",
   "alltime",
-  "stage",
   ...CLASS_IDS.map((c) => `class:${c}` as BoardKind),
-  ...Array.from({ length: TOTAL_STAGES }, (_, i) => `raid:${i + 1}` as BoardKind),
 ];
 
 export async function publicProfile(name: string) {
   const c = await db.character.findUnique({ where: { nameKey: name.trim().toLowerCase() }, include: { items: { where: { equipped: true } } } });
   if (!c) return null;
   const cls = fromDbClass(c.class);
-  const profile = buildProfile(c.name, cls, c.level, c.items, c.talents, { race: parseAppearance(c.appearance).race, party: c.party, loadout: c.loadout });
   const [best, rarest, runs] = await Promise.all([
     db.run.findFirst({ where: { characterId: c.id, finishedAt: { not: null } }, orderBy: { finalScore: "desc" }, select: { finalScore: true, dayKey: true } }),
     db.$queryRaw<{ canonical: string; share: number; dayKey: string; prompt: string }[]>`
@@ -100,17 +84,14 @@ export async function publicProfile(name: string) {
   const [h2h, ratings] = await Promise.all([rivalries(c.id), db.arenaRating.findMany({ where: { characterId: c.id } })]);
   return {
     h2h,
-    arena: { hero: ratings.find((r) => r.mode === "hero") ?? null, trivia: ratings.find((r) => r.mode === "trivia") ?? null },
+    arena: { trivia: ratings.find((r) => r.mode === "trivia") ?? null },
     name: c.name,
     cls,
-    level: c.level,
     appearance: parseAppearance(c.appearance),
     gear: equippedTiers(c.items),
-    items: c.items.map((i) => itemView(i, cls)),
-    stats: profile.stats,
+    pet: partyPets(cls, c.party)[0] ?? null,
     streak: c.streak,
     bestStreak: c.bestStreak,
-    highestStage: c.highestStage,
     titles: c.titles,
     activeTitle: c.activeTitle,
     bestScore: best ? { score: best.finalScore, dayKey: best.dayKey } : null,
@@ -240,13 +221,10 @@ export async function approveAppeal(dayKey: string, questionId: string, normaliz
       const tier = tierForShare(share);
       const points = pointsFor(tier);
       const c = s.run.character;
-      const cls = fromDbClass(c.class);
-      const slots = unlockedSlots(c.level);
-      const item = await createDrop(tx, { characterId: c.id, cls, slot: slots[Math.floor(Math.random() * slots.length)], tier: rollDropTier(tier as Tier), itemLevel: c.level, source: "appeal" });
-      await tx.submission.update({ where: { id: s.id }, data: { answerId, estimatedShare: share, estimatedTier: tier, finalTier: tier, points, finalPoints: points, itemId: item.id } });
+      await tx.submission.update({ where: { id: s.id }, data: { answerId, estimatedShare: share, estimatedTier: tier, finalTier: tier, points, finalPoints: points } });
       await tx.run.update({ where: { id: s.runId }, data: { totalScore: { increment: points }, finalScore: { increment: points } } });
-      const xp = applyXp(c.level, c.xp, points);
-      await tx.character.update({ where: { id: c.id }, data: { level: xp.level, xp: xp.xp } });
+      // the accepted answer still lands its hit on the raid boss
+      await strikeRaid(tx, c, tier as Tier);
     });
     rescored++;
   }
@@ -287,14 +265,9 @@ export async function adminAddAnswer(questionId: string, canonical: string, alia
   return db.answer.create({ data: { questionId, canonical, aliases, seedPopularity: 0.01, approvedAt: new Date(), source: "admin" } });
 }
 
-/** The town's townsfolk: the all-time top 10 (by score; falls back to furthest stage), with their looks, gear and first pet. */
+/** The town's townsfolk: the all-time top 10 (by score), with their looks, gear and first pet. */
 export async function townFolk(meId: string | null) {
-  let board = await leaderboard("alltime", null, 10);
-  if (board.rows.length < 10) {
-    const stage = await leaderboard("stage", null, 10);
-    const seen = new Set(board.rows.map((r) => r.characterId));
-    board = { ...board, rows: [...board.rows, ...stage.rows.filter((r) => !seen.has(r.characterId))].slice(0, 10).map((r, i) => ({ ...r, rank: i + 1 })) };
-  }
+  const board = await leaderboard("alltime", null, 10);
   const chars = await db.character.findMany({ where: { id: { in: board.rows.map((r) => r.characterId) } }, select: { id: true, class: true, party: true, activeTitle: true } });
   const byId = new Map(chars.map((c) => [c.id, c]));
   return board.rows

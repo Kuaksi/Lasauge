@@ -3,7 +3,7 @@ import { signUp } from "./helpers";
 
 test.setTimeout(180_000);
 
-test("core loop: sign up → create hero → daily trivia → equip gear → boss stage fight", async ({ page }) => {
+test("core loop: sign up → create hero → daily quest hits the raid boss → wardrobe → change look", async ({ page }) => {
   await signUp(page);
 
   // character
@@ -31,30 +31,35 @@ test("core loop: sign up → create hero → daily trivia → equip gear → bos
     await expect(next.or(retry)).toBeVisible({ timeout: 15_000 });
     if (await retry.isVisible().catch(() => false)) await page.getByRole("button", { name: /Skip/ }).click();
     await expect(next).toBeEnabled({ timeout: 15_000 });
-    if (await page.getByRole("dialog").isVisible().catch(() => false)) await page.getByRole("button", { name: "Equip" }).click();
     await next.click();
   }
   await expect(page.getByRole("heading", { name: /^Results/ })).toBeVisible();
   await expect(page.getByText(/LASAUGE —/)).toBeVisible();
 
-  // bag: equip whatever is there
-  await page.goto("/bag");
-  await expect(page.getByRole("tablist", { name: "Bag sections" })).toBeVisible();
-  const bagItem = page.getByRole("list", { name: "Bag items" }).getByRole("button").first();
-  if (await bagItem.isVisible().catch(() => false)) {
-    await bagItem.click();
-    const equip = page.getByRole("button", { name: "Equip" });
-    if (await equip.isEnabled().catch(() => false)) await equip.click();
-  }
+  // finishing the quest gives a daily reward
+  await expect(page.getByText("🎁 Daily reward!").first()).toBeVisible();
 
-  // battle stage 1 and see a verified result
-  await page.goto("/battle");
-  await page.getByRole("link", { name: /^Green Slime/ }).click();
-  await expect(page).toHaveURL(/\/battle\/1/);
-  for (let i = 0; i < 120; i++) {
-    await page.keyboard.press(["KeyA", "Digit1", "Digit2", "KeyD", "Digit3"][i % 5]);
-    if (await page.getByText(/VICTORY!|DEFEAT/).isVisible().catch(() => false)) break;
-    await page.waitForTimeout(400);
-  }
-  await expect(page.getByText(/VICTORY!|DEFEAT/)).toBeVisible({ timeout: 30_000 });
+  // the raid page shows the one boss everyone is hitting
+  await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: /Raid/ }).click();
+  await expect(page).toHaveURL(/\/raid/);
+  await expect(page.getByRole("meter", { name: "Boss HP" }).first()).toBeVisible();
+  await expect(page.getByText(/Damage per right answer/)).toBeVisible();
+
+  // wardrobe: every hero owns the Mythic cosmetics; wear one, then take it off
+  await page.goto("/hero");
+  await expect(page.getByRole("region", { name: /Wardrobe · \d+/ })).toBeVisible();
+  await page.getByRole("tab", { name: /Helmet/ }).click();
+  const helmet = page.locator("ul button[aria-pressed]").first();
+  await helmet.click();
+  await expect(helmet).toHaveAttribute("aria-pressed", "true");
+
+  // change class and race any time
+  await page.getByRole("link", { name: /Change race, class/ }).click();
+  await page.getByRole("radio", { name: /Wizard/ }).click();
+  await page.getByRole("button", { name: /Next: Look/ }).click();
+  await page.getByRole("radio", { name: /Orc/ }).click();
+  await page.getByRole("button", { name: /Next: Save/ }).click();
+  await page.getByRole("button", { name: "Save My Look" }).click();
+  await expect(page).toHaveURL(/\/hero$/);
+  await expect(page.getByText(/Orc · .* Wizard/)).toBeVisible();
 });

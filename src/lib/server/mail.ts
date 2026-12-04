@@ -1,14 +1,15 @@
 import "server-only";
-import { fromDbClass } from "@/lib/character/classes";
-import { SLOTS, TIERS, type Slot, type Tier } from "@/lib/game/config";
-import { generateItem } from "@/lib/gear/items";
-import { GIFT_COSMETICS, LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
+import { TIERS, type Slot, type Tier } from "@/lib/game/config";
+import { DAILY_REWARD_COSMETICS, GIFT_COSMETICS, LASAUGE_BY_ID, UNIQUE_BY_ID } from "@/lib/gear/uniques";
 import type { Character } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { db } from "./db";
-import { createDrop } from "./drops";
-import { itemView } from "./run";
+import { grantCosmetic } from "./cosmetics";
 import { VEHICLES, isVehicle } from "@/lib/town/vehicles";
+
+/** A cosmetic handed over by a letter. */
+export interface CosmeticView { id: string; name: string; slot: Slot }
+const view = (id: string): CosmeticView => ({ id, name: LASAUGE_BY_ID[id].name, slot: LASAUGE_BY_ID[id].slot });
 
 /** What a letter can hold: one item, or a set of cosmetics (created in the bag when claimed). */
 export type ItemAttachment =
@@ -58,7 +59,10 @@ export async function readMail(character: Character, id: string) {
   await db.mail.updateMany({ where: { id, characterId: character.id, readAt: null }, data: { readAt: new Date() } });
 }
 
-/** Claim a letter's item into the bag (exactly once). A one-of-a-kind that someone else got meanwhile becomes another Mythic. */
+/**
+ * Claim a letter's attachment (exactly once). Everything is a cosmetic now: an old "item" letter gives its
+ * one-of-a-kind as a cosmetic, or a random cosmetic the hero doesn't have yet.
+ */
 export async function claimMail(character: Character, id: string, choice?: string) {
   return db.$transaction(async (tx) => {
     const m = await tx.mail.findFirst({ where: { id, characterId: character.id } });
@@ -69,33 +73,24 @@ export async function claimMail(character: Character, id: string, choice?: strin
     const won = await tx.mail.updateMany({ where: { id: m.id, claimedAt: null }, data: { claimedAt: new Date(), readAt: m.readAt ?? new Date() } });
     if (!won.count) throw new HttpError(409, "Already claimed.");
     const c = await tx.character.findUniqueOrThrow({ where: { id: character.id } });
-    const cls = fromDbClass(c.class);
     if (m.attachment.kind === "vehicle") {
       const v = m.attachment.id;
       if (!c.vehicles.includes(v)) await tx.character.update({ where: { id: c.id }, data: { vehicles: { push: v }, riding: c.riding ?? v } });
-      return { items: [] as ReturnType<typeof itemView>[], vehicle: { id: v, name: VEHICLES[v].name } };
+      return { items: [] as CosmeticView[], vehicle: { id: v, name: VEHICLES[v].name } };
     }
     const a = m.attachment.kind === "choice" ? { kind: "cosmetics" as const, set: choice!, ids: GIFT_COSMETICS.filter((g) => g.set === choice).map((g) => g.id) } : m.attachment;
     if (m.attachment.kind === "choice") await tx.mail.update({ where: { id: m.id }, data: { chosen: choice } });
-    if (a.kind === "cosmetics") {
-      // every piece of the set (one of each per hero)
-      const items = [];
-      for (const cid of a.ids) {
-        const u = LASAUGE_BY_ID[cid];
-        if (await tx.item.findFirst({ where: { characterId: c.id, tier: "lasauge", baseType: cid }, select: { id: true } })) continue;
-        items.push(await createDrop(tx, { characterId: c.id, cls, slot: u.slot, tier: "lasauge", itemLevel: c.level, source: `mail-${m.key}`, lasaugeId: cid }));
-      }
-      return { items: items.map((it) => itemView(it, cls)) };
+    let ids: string[];
+    if (a.kind === "cosmetics") ids = a.ids;
+    else if (a.uniqueId && LASAUGE_BY_ID[a.uniqueId]) ids = [a.uniqueId];
+    else {
+      const have = new Set((await tx.item.findMany({ where: { characterId: c.id, tier: "lasauge" }, select: { baseType: true } })).map((i) => i.baseType));
+      const left = DAILY_REWARD_COSMETICS.filter((u) => !have.has(u.id));
+      ids = left.length ? [left[Math.floor(Math.random() * left.length)].id] : [];
     }
-    const u = a.uniqueId ? UNIQUE_BY_ID[a.uniqueId] : null;
-    let item;
-    if (u && !(await tx.item.findFirst({ where: { uniqueId: u.id }, select: { id: true } }))) {
-      const gen = generateItem({ cls, slot: u.slot, tier: a.tier, itemLevel: Math.max(c.level, 5), unique: u });
-      item = await tx.item.create({ data: { characterId: c.id, ...gen, stats: gen.stats, source: `mail-${m.key}` } });
-    } else {
-      const slot = a.slot ?? u?.slot ?? SLOTS[Math.floor(Math.random() * SLOTS.length)];
-      item = await createDrop(tx, { characterId: c.id, cls, slot, tier: a.tier, itemLevel: Math.max(c.level, 5), source: `mail-${m.key}` });
-    }
-    return { items: [itemView(item, cls)] };
+    // every piece (one of each per hero)
+    const items: CosmeticView[] = [];
+    for (const id of ids) if (await grantCosmetic(tx, c.id, id, `mail-${m.key}`)) items.push(view(id));
+    return { items };
   });
 }

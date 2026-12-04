@@ -1,12 +1,6 @@
-import { Suspense } from "react";
-import { BagClient } from "./BagClient";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "Bag" };
-
+/** The Bag is now the Wardrobe (on the Hero page). */
 export default function BagPage() {
-  return (
-    <Suspense>
-      <BagClient />
-    </Suspense>
-  );
+  redirect("/hero");
 }

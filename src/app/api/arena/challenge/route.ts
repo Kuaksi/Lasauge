@@ -2,7 +2,8 @@ import { z } from "zod";
 import { handler, json, limit, parseBody, requireApiCharacter } from "@/lib/server/api";
 import { challenge } from "@/lib/server/arena";
 
-const body = z.object({ opponentId: z.string().min(1).max(64), mode: z.enum(["hero", "trivia"]), fair: z.boolean().default(false), wager: z.number().int().min(0).max(100000).default(0) });
+/** Trivia duels only; `mode: "hero"` is rejected with a friendly message (old clients may still send it). */
+const body = z.object({ opponentId: z.string().min(1).max(64), mode: z.enum(["hero", "trivia"]).default("trivia") });
 
 export const POST = handler(async (req) => {
   const { character } = await requireApiCharacter(req);

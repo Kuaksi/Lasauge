@@ -163,7 +163,7 @@ export function Townsfolk({ S, hide }: { S: number; hide?: Set<string> }) {
               <button
                 type="button"
                 data-no-walk
-                aria-label={`#${f.rank} ${f.name}, level ${f.level}`}
+                aria-label={`#${f.rank} ${f.name}`}
                 onPointerDown={(e) => e.stopPropagation()}
                 onClick={() => setPicked(picked === f.id ? null : f.id)}
                 className={cn("block cursor-pointer", v.moving && "walk-bob")}
@@ -187,7 +187,7 @@ export function FolkCard({ f, onClose }: { f: Pick<Folk, "name" | "title" | "lev
         <div className="min-w-0 flex-1">
           <p className="truncate font-pixel text-[17px] text-gold-300">{f.name}</p>
           {f.title && <p className="truncate font-pixel text-[12px] text-[#b9e6ff]">“{f.title}”</p>}
-          <p className="text-[13px] text-[#c9c3b6]">{f.rank ? `#${f.rank} on the all-time board · ` : ""}Lv {f.level} <span className="capitalize">{f.cls}</span></p>
+          <p className="text-[13px] text-[#c9c3b6]">{f.rank ? `#${f.rank} on the all-time board · ` : ""}<span className="capitalize">{f.cls}</span></p>
           {f.live && <p className="text-[12px] text-[#9fe0a0]">● In town right now{f.riding ? " · cruising in their Caponera" : ""}</p>}
         </div>
         <button type="button" aria-label="Close" onClick={onClose} className="flex h-7 w-7 items-center justify-center rounded bg-black/30">✕</button>

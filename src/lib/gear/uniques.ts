@@ -253,3 +253,14 @@ export function uniquesFor(cls: ClassId, slot: Slot): UniqueDef[] {
 
 /** The gift sets in the order they're offered. */
 export const GIFT_SETS: string[] = [...new Set(GIFT_COSMETICS.map((g) => g.set))];
+
+/**
+ * Simple game: every Mythic one-of-a-kind is also a cosmetic that EVERY hero owns (worn like any other
+ * cosmetic; its art and franchise aura come along).
+ */
+export const MYTHIC_COSMETICS: UniqueDef[] = UNIQUES.filter((u) => u.tier !== "lasauge");
+for (const u of UNIQUES) if (!LASAUGE_BY_ID[u.id]) LASAUGE_BY_ID[u.id] = u;
+export const isMythicCosmetic = (id: string) => !!UNIQUE_BY_ID[id] && UNIQUE_BY_ID[id].tier !== "lasauge";
+
+/** Daily quest rewards: a random piece from these that the hero doesn't own yet (or a pet). */
+export const DAILY_REWARD_COSMETICS: UniqueDef[] = [...GIFT_COSMETICS, ...SHOP_COSMETICS, ...FUNNY_COSMETICS];

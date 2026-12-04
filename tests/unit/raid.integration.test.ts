@@ -1,237 +1,145 @@
 /**
- * Weekly raid: shared HP, exactly-once kill, loot, fights and support skills (needs Postgres; TEST_DATABASE_URL).
+ * The raid of the simple game: one boss until it dies, hit only by quest answers (flat damage per rarity),
+ * exactly-once kill, a reward for everyone who hit it, then the next boss. Also the per-hero conversion.
+ * Needs Postgres (TEST_DATABASE_URL).
  */
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeEach, describe, expect, it } from "vitest";
 
 process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasauge:lasauge@localhost:5432/lasauge_test";
 
 const { db } = await import("@/lib/server/db");
 const raidMod = await import("@/lib/server/raid");
-const { autoPlay } = await import("@/lib/combat/engine");
+const { ensureSimple, SIMPLE_VERSION, grantDailyReward } = await import("@/lib/server/cosmetics");
 const { dayKeyFor } = await import("@/lib/time/day");
-const { DAILY_RAID, DAILY_THEMES, EVENT_BOSSES, fightsPerDayFor, raidFightXp } = await import("@/lib/raid/config");
-const { createDrop } = await import("@/lib/server/drops");
-const { sendQuestGift } = await import("@/lib/server/raid-gifts");
-const { claimMail } = await import("@/lib/server/mail");
-const { raidStage } = await import("@/lib/raid/fight");
-const { stageSpec } = await import("@/lib/combat/stages");
+const { STRIKE_DAMAGE, EVENT_BOSSES, GUNDAM_BOSSES, RAID_BOSSES, RAID_QUEUE_HEAD_LENGTH, queuedBoss } = await import("@/lib/raid/config");
+const { MYTHIC_COSMETICS } = await import("@/lib/gear/uniques");
+const { equippedTiers } = await import("@/lib/server/character");
 
 const tag = `rd${Date.now()}`;
-const week = raidMod.weekKeyFor(dayKeyFor());
 
-async function makeCharacter(n: number, cls: "WIZARD" | "WARRIOR" = "WIZARD") {
+async function makeCharacter(n: number) {
   const user = await db.user.create({ data: { id: `${tag}-u${n}`, name: "t", email: `${tag}-${n}@x.test`, emailVerified: true } });
-  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: cls, appearance: {}, level: 5, lastRunDay: dayKeyFor() } });
+  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: "WIZARD", appearance: {}, lastRunDay: dayKeyFor(), simpleVersion: SIMPLE_VERSION } });
 }
+const strike = (c: { id: string; name: string }, tier: Parameters<typeof raidMod.strikeRaid>[2]) => db.$transaction((tx) => raidMod.strikeRaid(tx, c, tier));
 
-async function freshRaid(hp: number, refDamage = 1000) {
-  await db.raid.deleteMany({ where: { weekKey: week } });
-  return db.raid.create({ data: { weekKey: week, bossId: "mimic", maxHp: BigInt(hp), hp: BigInt(hp), refDamage, players: 3, deadline: new Date(Date.now() + 3 * 86_400_000) } });
-}
-
-beforeAll(async () => {
-  await db.raid.deleteMany({ where: { weekKey: week } });
+beforeEach(async () => {
+  await db.raid.deleteMany({});
 });
 afterAll(async () => {
-  await db.raid.deleteMany({ where: { weekKey: week } });
+  await db.raid.deleteMany({});
   await db.user.deleteMany({ where: { id: { startsWith: tag } } });
   await db.$disconnect();
 });
 
-describe("weekly raid", () => {
-  it("creates one raid per week with HP scaled to active players", async () => {
-    await makeCharacter(0);
-    const a = await raidMod.ensureRaid();
-    const b = await raidMod.ensureRaid();
-    expect(a.id).toBe(b.id);
-    expect(a.weekKey).toBe(week);
-    expect(Number(a.maxHp)).toBeGreaterThan(0);
+describe("the raid boss queue", () => {
+  it("Carnage first, then the rest of the Gundam set, then the classic bosses round and round", () => {
+    expect(queuedBoss(1).boss.id).toBe("carnage");
+    expect(queuedBoss(1).reward).toEqual({ kind: "pet", id: EVENT_BOSSES[0].rewardPet.id });
+    expect(queuedBoss(2)).toMatchObject({ boss: { id: "char-zaku" }, reward: { kind: "cosmetic", id: "gundam-chest" } });
+    expect(queuedBoss(RAID_QUEUE_HEAD_LENGTH).reward).toEqual({ kind: "cosmetic", id: GUNDAM_BOSSES.at(-1)!.cosmetic });
+    const loop = RAID_BOSSES.map((_, i) => queuedBoss(RAID_QUEUE_HEAD_LENGTH + 1 + i).boss.id);
+    expect(loop).toEqual(RAID_BOSSES.map((b) => b.id));
+    expect(queuedBoss(RAID_QUEUE_HEAD_LENGTH + 1 + RAID_BOSSES.length).boss.id).toBe(RAID_BOSSES[0].id);
+  });
+  it("damage is flat per rarity: rarer hits harder", () => {
+    expect(STRIKE_DAMAGE.common).toBe(100);
+    expect(STRIKE_DAMAGE.mythic).toBe(1000);
+    expect(STRIKE_DAMAGE.rare).toBeGreaterThan(STRIKE_DAMAGE.uncommon);
+  });
+});
+
+describe("one boss until it dies", () => {
+  it("takes over a live Carnage event raid: same share of HP left, its fighters still count, the old raids retire", async () => {
+    const [a] = await Promise.all([makeCharacter(1)]);
+    const old = await db.raid.create({ data: { weekKey: "2026-11-30", kind: "event", bossId: "carnage", maxHp: 1_000_000n, hp: 250_000n, refDamage: 1, players: 3, deadline: new Date(Date.now() + 86_400_000) } });
+    const weekly = await db.raid.create({ data: { weekKey: "2026-11-30", kind: "weekly", bossId: "mimic", maxHp: 10n, hp: 10n, refDamage: 1, players: 3, deadline: new Date(Date.now() + 86_400_000) } });
+    await db.raidContribution.create({ data: { raidId: old.id, characterId: a.id, fightDamage: 5000n } });
+    const [r1, r2] = await Promise.all([raidMod.ensureRaid(), raidMod.ensureRaid()]);
+    expect(r1.id).toBe(r2.id);
+    expect(r1).toMatchObject({ kind: "main", weekKey: "main-1", bossId: "carnage", status: "active" });
+    expect(Number(r1.hp) / Number(r1.maxHp)).toBeCloseTo(0.25, 2);
+    expect((await db.raid.findUniqueOrThrow({ where: { id: old.id } })).status).toBe("retired");
+    expect((await db.raid.findUniqueOrThrow({ where: { id: weekly.id } })).status).toBe("retired");
+    expect(await db.raidContribution.findUnique({ where: { raidId_characterId: { raidId: r1.id, characterId: a.id } } })).toMatchObject({ triviaDamage: 5000n });
   });
 
-  it("awards the kill exactly once when two strikes land at the same moment, and loots helpers", async () => {
-    const raid = await freshRaid(1500, 2000);
-    const [x, y] = await Promise.all([makeCharacter(1), makeCharacter(2, "WARRIOR")]);
-    // two mythic trivia strikes at once, each big enough to kill
-    const results = await Promise.all([x, y].map((c) => db.$transaction((tx) => raidMod.triviaStrike(tx, c, "mythic"))));
+  it("each right answer hits for its rarity; the kill is awarded exactly once; everyone who hit gets the reward", async () => {
+    const [x, y, z] = await Promise.all([2, 3, 4].map(makeCharacter));
+    const raid = await raidMod.ensureRaid();
+    await db.raid.update({ where: { id: raid.id }, data: { hp: 2000n } });
+    expect((await strike(z, "common"))?.dealt).toBe(100);
+    // two mythic strikes at once, each big enough to kill what's left
+    await db.raid.update({ where: { id: raid.id }, data: { hp: 900n } });
+    const results = await Promise.all([x, y].map((c) => strike(c, "mythic")));
     expect(results.filter((r) => r?.killed)).toHaveLength(1);
     const after = await db.raid.findUniqueOrThrow({ where: { id: raid.id } });
     expect(after.status).toBe("killed");
     expect(Number(after.hp)).toBe(0);
-    const killer = await db.character.findUniqueOrThrow({ where: { id: after.killerId! } });
-    expect(killer.titles).toContain("Kill Shot");
-    const loot = await db.item.findMany({ where: { characterId: killer.id, source: "raid" } });
-    expect(loot.length).toBeGreaterThanOrEqual(1);
-    // the shared HP never goes below zero and total damage equals max HP
-    const sum = (await db.raidContribution.findMany({ where: { raidId: raid.id } })).reduce((a, c) => a + Number(c.fightDamage + c.triviaDamage), 0);
-    expect(sum).toBe(1500);
-  });
-
-  it("raid fights are server-replayed, count toward the shared HP, and are limited to 3 per day", async () => {
-    await freshRaid(10_000_000);
-    const c = await makeCharacter(3);
-    let total = 0;
-    for (let i = 0; i < 3; i++) {
-      const start = await raidMod.startRaidFight(c);
-      const run = autoPlay(start.seed, start.stage, start.profile);
-      const fin = await raidMod.finishRaidFight(c, start.fightId, run.inputs);
-      expect(fin.damage).toBeGreaterThan(0);
-      total += fin.dealt;
-      await expect(raidMod.finishRaidFight(c, start.fightId, run.inputs)).rejects.toThrow(/already finished/);
+    // the strike that lands after the kill hits nothing (that hero never hit it)
+    expect(results.filter((r) => r === null)).toHaveLength(1);
+    const hitters = [z, ...[x, y].filter((_, i) => results[i])];
+    // Carnage → Venom (Mythic) for everyone who hit it, a letter and the boss title
+    for (const c of hitters) {
+      expect(await db.characterPet.findUnique({ where: { characterId_petId: { characterId: c.id, petId: "pet-venom" } } })).toMatchObject({ grade: "mythic" });
+      expect(await db.mail.count({ where: { characterId: c.id, key: `raid-kill-${raid.id}` } })).toBe(1);
+      expect((await db.character.findUniqueOrThrow({ where: { id: c.id } })).titles).toContain("Carnage Wrangler");
     }
-    await expect(raidMod.startRaidFight(c)).rejects.toThrow(/3 raid fights/);
-    const raid = await db.raid.findUniqueOrThrow({ where: { weekKey_kind: { weekKey: week, kind: "weekly" } } });
-    expect(Number(raid.hp)).toBe(10_000_000 - total);
+    // no live boss → strikes miss until the next one arrives
+    expect(await strike(x, "rare")).toBeNull();
   });
 
-  it("support skills last 2 hours for everyone and have a cooldown", async () => {
-    await freshRaid(10_000_000);
-    const w = await makeCharacter(4, "WARRIOR");
-    await raidMod.castSupport(w);
-    await expect(raidMod.castSupport(w)).rejects.toThrow(/recharging/);
-    const other = await makeCharacter(5);
-    const state = await raidMod.raidState(other);
-    expect(state.buffs.map((b) => b.kind)).toContain("banner");
-    const start = await raidMod.startRaidFight(other);
-    expect(start.setup.buffs).toContain("banner");
+  it("the next boss arrives after a kill and drops its Gundam piece", async () => {
+    const c = await makeCharacter(5);
+    const first = await raidMod.ensureRaid();
+    await db.raid.update({ where: { id: first.id }, data: { hp: 0n, status: "killed", killedAt: new Date() } });
+    const next = await raidMod.ensureRaid();
+    expect(next).toMatchObject({ weekKey: "main-2", bossId: "char-zaku" });
+    expect(Number(next.hp)).toBe(Number(next.maxHp));
+    await db.raid.update({ where: { id: next.id }, data: { hp: 50n } });
+    expect((await strike(c, "epic"))?.killed).toBe(true);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge", baseType: "gundam-chest" } })).toBe(1);
+    const state = await raidMod.raidState(c);
+    expect(state.boss.id).toBe("gouf");
+    expect(state.celebrate).toMatchObject({ boss: "Char's Zaku", reward: { id: "gundam-chest" } });
+  });
+});
+
+describe("simple-game conversion", () => {
+  it("takes off battle gear, gives every Mythic as a cosmetic, and keeps a worn Mythic on as its cosmetic", async () => {
+    const user = await db.user.create({ data: { id: `${tag}-conv`, name: "t", email: `${tag}-conv@x.test`, emailVerified: true } });
+    const c = await db.character.create({ data: { userId: user.id, name: `${tag}cv`, nameKey: `${tag}cv`, class: "ROGUE", appearance: {}, level: 20 } });
+    const unique = MYTHIC_COSMETICS[0];
+    await db.item.deleteMany({ where: { uniqueId: unique.id } });
+    await db.item.createMany({
+      data: [
+        { characterId: c.id, slot: "chest", tier: "epic", baseType: "Vest", name: "Epic Vest", itemLevel: 20, stats: {}, equipped: true, source: "t" },
+        { characterId: c.id, slot: unique.slot, tier: "mythic", baseType: "Unique", name: unique.name, itemLevel: 20, stats: {}, uniqueId: unique.id, equipped: true, source: "t" },
+      ],
+    });
+    const done = await ensureSimple(c);
+    expect(done.simpleVersion).toBe(SIMPLE_VERSION);
+    expect(await db.item.count({ where: { characterId: c.id, equipped: true, tier: { not: "lasauge" } } })).toBe(0);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
+    const worn = await db.item.findMany({ where: { characterId: c.id, equipped: true } });
+    expect(equippedTiers(worn)[unique.slot]).toBe(`lasauge@${unique.id}`);
+    // first visit fires several requests at once: still one copy of each
+    await db.character.update({ where: { id: c.id }, data: { simpleVersion: 0 } });
+    await Promise.all([1, 2, 3].map(() => ensureSimple({ ...c, simpleVersion: 0 })));
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
+    // running it again changes nothing
+    await ensureSimple(done);
+    expect(await db.item.count({ where: { characterId: c.id, tier: "lasauge" } })).toBe(MYTHIC_COSMETICS.length);
   });
 
-  it("everyone who takes part earns the boss's raider title", async () => {
-    const raid = await freshRaid(10_000_000);
-    const { RAID_BOSSES, raiderTitle } = await import("@/lib/raid/config");
-    const title = raiderTitle(RAID_BOSSES.find((b) => b.id === raid.bossId)!);
-    const helper = await makeCharacter(6, "WARRIOR");
-    await raidMod.castSupport(helper);
-    const striker = await makeCharacter(7);
-    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, striker, 1000, "fight"));
-    const bystander = await makeCharacter(8);
-    for (const [c, has] of [[helper, true], [striker, true], [bystander, false]] as const) {
-      const fresh = await db.character.findUniqueOrThrow({ where: { id: c.id } });
-      expect(fresh.titles.includes(title), fresh.name).toBe(has);
+  it("the daily reward is always something new", async () => {
+    const c = await makeCharacter(6);
+    const got = new Set<string>();
+    for (let i = 0; i < 12; i++) {
+      const r = await db.$transaction((tx) => grantDailyReward(tx, c, "2026-12-04"));
+      expect(r).not.toBeNull();
+      expect(got.has(r!.id)).toBe(false);
+      got.add(r!.id);
     }
-    // only once, however much they play
-    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, striker, 1000, "fight"));
-    expect((await db.character.findUniqueOrThrow({ where: { id: striker.id } })).titles.filter((t) => t === title)).toHaveLength(1);
-  });
-
-  it("Carnage event: appears once the week's boss is dead, 1,000,000 HP, 5 fights a day, Venom for every raider", async () => {
-    const ev = EVENT_BOSSES.find((b) => b.id === "carnage")!;
-    const at = new Date(`${ev.weekKey}T17:00:00Z`); // a day inside the event week
-    at.setUTCDate(at.getUTCDate() + 2);
-    await db.raid.deleteMany({ where: { weekKey: ev.weekKey } });
-    await db.raid.create({ data: { weekKey: ev.weekKey, bossId: "lagspike", maxHp: 1000n, hp: 0n, refDamage: 500, players: 3, status: "killed", killedAt: at, deadline: new Date(Date.now() + 3 * 86_400_000) } });
-    const raid = await raidMod.ensureRaid(at);
-    expect(raid.kind).toBe("event");
-    expect(raid.bossId).toBe("carnage");
-    expect(Number(raid.maxHp)).toBe(1_000_000);
-    expect((await raidMod.ensureRaid(at)).id).toBe(raid.id);
-
-    // a Carnage that spawned at the old 2M HP is retuned to 1M, keeping the damage already dealt
-    await db.raid.update({ where: { id: raid.id }, data: { maxHp: 2_000_000n, hp: 1_700_000n } });
-    const retuned = await raidMod.ensureRaid(at);
-    expect(Number(retuned.maxHp)).toBe(1_000_000);
-    expect(Number(retuned.hp)).toBe(700_000);
-    expect(Number((await raidMod.ensureRaid(at)).hp)).toBe(700_000);
-
-    // as weak as the stage-1 Green Slime, whatever the hero's level
-    const stage = raidStage({ bossId: "carnage", phase: 0, buffs: [], tierStage: 40 });
-    expect(stage.enemies[0].attack).toBeLessThanOrEqual(Math.round(stageSpec(1).enemies[0].attack * 1.1) + 1);
-
-    const a = await makeCharacter(20), b = await makeCharacter(21), idle = await makeCharacter(22);
-    expect(fightsPerDayFor("carnage")).toBe(5);
-    // after the 5 fights: a bonus fight every hour, like the daily raid
-    await db.raid.update({ where: { id: raid.id }, data: { deadline: new Date(Date.now() + 3 * 86_400_000) } });
-    for (let i = 0; i < 5; i++) {
-      const f = await raidMod.startRaidFight(a, at);
-      await raidMod.finishRaidFight(a, f.fightId, autoPlay(f.seed, f.stage, f.profile).inputs);
-    }
-    const tired = await raidMod.raidState(a, at);
-    expect(tired.bonusFights).toBe(true);
-    expect(tired.fightsLeft).toBe(0);
-    await expect(raidMod.startRaidFight(a, at)).rejects.toThrow(/bonus fight is ready in/);
-    expect((await raidMod.raidState(a, new Date(Date.parse(tired.nextFightAt!) + 1000))).fightsLeft).toBe(1);
-    await db.raid.update({ where: { id: raid.id }, data: { hp: raid.maxHp } });
-    await db.raidContribution.deleteMany({ where: { raidId: raid.id } });
-    await db.raid.update({ where: { id: raid.id }, data: { hp: 1500n } });
-    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, a, 600, "fight"));
-    const kill = await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, b, 5000, "trivia"));
-    expect(kill.killed).toBe(true);
-    const pets = await db.characterPet.findMany({ where: { petId: ev.rewardPet.id, characterId: { in: [a.id, b.id, idle.id] } } });
-    expect(pets.map((p) => p.characterId).sort()).toEqual([a.id, b.id].sort());
-    expect(pets.every((p) => p.grade === "mythic")).toBe(true);
-    await db.raid.deleteMany({ where: { weekKey: ev.weekKey } });
-  });
-
-  it("daily raid: its own boss and HP each day; on Gundam days every raider gets that day's piece once", async () => {
-    const day = DAILY_THEMES[0];
-    expect(day.cosmetic).toBe("gundam-helmet");
-    const at = new Date(`${day.dayKey}T17:00:00Z`);
-    await db.raid.deleteMany({ where: { weekKey: day.dayKey, kind: "daily" } });
-    const raid = await raidMod.ensureDailyRaid(at);
-    expect(raid.kind).toBe("daily");
-    expect(raid.bossId).toBe(day.boss.id);
-    expect(raid.deadline.getTime() - at.getTime()).toBeLessThanOrEqual(86_400_000);
-    expect((await raidMod.ensureDailyRaid(at)).id).toBe(raid.id);
-    expect(fightsPerDayFor(raid.bossId, "daily")).toBe(DAILY_RAID.fightsPerDay);
-
-    const a = await makeCharacter(30), b = await makeCharacter(31), idle = await makeCharacter(32);
-    // daily raid fights last 25 turns (the weekly raid's 15)
-    await db.raid.update({ where: { id: raid.id }, data: { deadline: new Date(Date.now() + 86_400_000) } });
-    const start = await raidMod.startRaidFight(a, at, "daily");
-    expect(start.stage.turnLimit).toBe(25);
-    const fin = await raidMod.finishRaidFight(a, start.fightId, autoPlay(start.seed, start.stage, start.profile).inputs);
-    expect(fin.damage).toBeGreaterThan(0);
-    // after the 3 daily fights: one bonus fight an hour (they don't stack)
-    for (let i = 0; i < 2; i++) {
-      const f = await raidMod.startRaidFight(a, at, "daily");
-      await raidMod.finishRaidFight(a, f.fightId, autoPlay(f.seed, f.stage, f.profile).inputs);
-    }
-    const out = await raidMod.raidState(a, at, "daily");
-    expect(out.fightsLeft).toBe(0);
-    expect(out.bonusFights).toBe(true);
-    await expect(raidMod.startRaidFight(a, at, "daily")).rejects.toThrow(/bonus fight is ready in/);
-    const later = new Date(Date.parse(out.nextFightAt!) + 1000);
-    expect((await raidMod.raidState(a, later, "daily")).fightsLeft).toBe(1);
-    const bonus = await raidMod.startRaidFight(a, later, "daily");
-    await raidMod.finishRaidFight(a, bonus.fightId, autoPlay(bonus.seed, bonus.stage, bonus.profile).inputs);
-    expect((await raidMod.raidState(a, new Date(later.getTime() + 3 * 3_600_000), "daily")).fightsLeft).toBe(1); // hours away ≠ a pile of fights
-    await db.raid.update({ where: { id: raid.id }, data: { hp: raid.maxHp } });
-    await db.raidContribution.deleteMany({ where: { raidId: raid.id } });
-    const state = await raidMod.raidState(a, at, "daily");
-    expect(state.kind).toBe("daily");
-    expect(state.theme?.prize.id).toBe("gundam-helmet");
-    expect(state.theme?.pieces).toHaveLength(7);
-
-    // b already has the helmet: no duplicate
-    await db.$transaction((tx) => createDrop(tx, { characterId: b.id, cls: "wizard", slot: "helmet", tier: "lasauge", itemLevel: 5, source: "raid", lasaugeId: "gundam-helmet" }));
-    await db.raid.update({ where: { id: raid.id }, data: { hp: 1500n, deadline: new Date(Date.now() + 86_400_000) } });
-    await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, a, 600, "fight"));
-    const kill = await db.$transaction((tx) => raidMod.applyDamage(tx, raid.id, b, 5000, "fight"));
-    expect(kill.killed).toBe(true);
-    const helmets = await db.item.findMany({ where: { baseType: "gundam-helmet", characterId: { in: [a.id, b.id, idle.id] } } });
-    expect(helmets.map((i) => i.characterId).sort()).toEqual([a.id, b.id].sort());
-    expect((await raidMod.raidState(a, at, "daily")).theme?.pieces.find((p) => p.id === "gundam-helmet")?.owned).toBe(true);
-    await db.raid.deleteMany({ where: { weekKey: day.dayKey, kind: "daily" } });
-  });
-
-  it("raid fights give XP", async () => {
-    const c = await makeCharacter(40);
-    const res = await db.$transaction((tx) => raidMod.giveRaidXp(tx, c.id, 10));
-    expect(res.gained).toBe(raidFightXp(10));
-    expect(res.gained).toBeGreaterThan(0);
-    expect((await db.character.findUniqueOrThrow({ where: { id: c.id } })).xp).toBe(res.gained);
-  });
-
-  it("make-good: everyone who played the Dec 3 quest gets the Gundam Helmet by mail, once", async () => {
-    const c = await makeCharacter(50), owner = await makeCharacter(51), lazy = await makeCharacter(52);
-    await sendQuestGift(c.id, "2026-12-03", true);
-    await sendQuestGift(c.id, "2026-12-03", true);
-    await sendQuestGift(lazy.id, "2026-12-03", false); // didn't finish the quest
-    await sendQuestGift(c.id, "2026-12-04", true); // no gift that day
-    await db.$transaction((tx) => createDrop(tx, { characterId: owner.id, cls: "wizard", slot: "helmet", tier: "lasauge", itemLevel: 5, source: "raid", lasaugeId: "gundam-helmet" }));
-    await sendQuestGift(owner.id, "2026-12-03", true); // already has it
-    const mails = await db.mail.findMany({ where: { characterId: { in: [c.id, owner.id, lazy.id] }, key: { startsWith: "raid-quest-gift-" } } });
-    expect(mails.map((m) => m.characterId)).toEqual([c.id]);
-    await claimMail(c, mails[0].id);
-    expect(await db.item.count({ where: { characterId: c.id, baseType: "gundam-helmet" } })).toBe(1);
   });
 });

@@ -1,4 +1,5 @@
 "use client";
+import { useMaybeGame } from "@/components/game/GameContext";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { PaperDoll } from "@/components/game/PaperDoll";
@@ -16,13 +17,9 @@ import {
 } from "@/lib/character/appearance";
 import { CLASSES, CLASS_IDS, type ClassId } from "@/lib/character/classes";
 import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
-import { SPECS } from "@/lib/combat/abilities";
-import { CLASS_TRAITS } from "@/lib/combat/traits";
 import { NAME_MAX, suggestName, validateName } from "@/lib/character/names";
 import { play } from "@/lib/client/sfx";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
-import { ClassRadar } from "./ClassRadar";
-import { SkillPreview } from "./SkillPreview";
 
 const STEPS = ["Class", "Look", "Name", "Begin"] as const;
 const STARTER: EquippedTiers = { weapon: "common", helmet: "common", chest: "common", pants: "common", amulet: "common" };
@@ -40,20 +37,26 @@ function useSceneFit() {
   }, []);
   return { ref, dollScale: Math.min(5, Math.max(2, Math.ceil((w / 200) * 1.25))) };
 }
-const STAT_NAMES = { str: "STR", agi: "AGI", int: "INT", spi: "SPI" } as const;
 
 type NameState = { status: "idle" | "checking" | "ok" | "bad"; reason?: string | null };
 
-/** fixedName: name-login accounts — the hero is named after the login name, so the Name step is skipped. */
-export function CharacterCreator({ fixedName }: { fixedName?: string | null } = {}) {
+/** An existing hero changing their look (class, race, appearance) from the Wardrobe. */
+export interface EditHero { name: string; cls: ClassId; appearance: Appearance; gear: EquippedTiers }
+
+/**
+ * fixedName: name-login accounts — the hero is named after the login name, so the Name step is skipped.
+ * edit: change an existing hero's class and look (no Name step; saves instead of creating).
+ */
+export function CharacterCreator({ fixedName, edit }: { fixedName?: string | null; edit?: EditHero } = {}) {
   const router = useRouter();
+  const game = useMaybeGame();
   const [step, setStep] = useState(0);
-  const [cls, setCls] = useState<ClassId>("wizard");
-  const [look, setLook] = useState<Appearance>(DEFAULT_APPEARANCE);
+  const [cls, setCls] = useState<ClassId>(edit?.cls ?? "wizard");
+  const [look, setLook] = useState<Appearance>(edit?.appearance ?? DEFAULT_APPEARANCE);
   const [facing, setFacing] = useState<"left" | "right">("right");
   const { ref: sceneRef, dollScale } = useSceneFit();
   const [rolling, setRolling] = useState(false);
-  const [name, setName] = useState(fixedName ?? "");
+  const [name, setName] = useState(edit?.name ?? fixedName ?? "");
   const [submitting, setSubmitting] = useState(false);
   const [flash, setFlash] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -64,7 +67,7 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
   const [remote, setRemote] = useState<{ name: string; ok: boolean; reason: string | null } | null>(null);
   const localProblem = name.trim() ? validateName(name) : null;
   useEffect(() => {
-    if (fixedName || !name.trim() || validateName(name)) return;
+    if (fixedName || edit || !name.trim() || validateName(name)) return;
     const seq = ++checkSeq.current;
     const t = setTimeout(async () => {
       try {
@@ -77,7 +80,7 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
       }
     }, 400);
     return () => clearTimeout(t);
-  }, [name, fixedName]);
+  }, [name, fixedName, edit]);
   const nameState: NameState = !name.trim()
     ? { status: "idle" }
     : localProblem
@@ -89,8 +92,9 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
         : { status: "checking" };
 
   const def = CLASSES[cls];
-  const canNext = step === 0 || step === 1 || (step === 2 && (!!fixedName || nameState.status === "ok"));
-  const nextStep = fixedName && step === 1 ? 3 : step + 1;
+  const skipName = !!fixedName || !!edit;
+  const canNext = step === 0 || step === 1 || (step === 2 && (skipName || nameState.status === "ok"));
+  const nextStep = skipName && step === 1 ? 3 : step + 1;
 
   function update<K extends keyof Appearance>(key: K, value: Appearance[K]) {
     setLook((l) => ({ ...l, [key]: value }));
@@ -126,9 +130,9 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
     setSubmitting(true);
     setError(null);
     const res = await fetch("/api/character", {
-      method: "POST",
+      method: edit ? "PATCH" : "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, cls, appearance: look }),
+      body: JSON.stringify(edit ? { cls, appearance: look } : { name, cls, appearance: look }),
     });
     const data = (await res.json().catch(() => ({}))) as { error?: string };
     if (!res.ok) {
@@ -140,14 +144,18 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
     play("flash");
     setFlash(true);
     setTimeout(() => {
-      router.push("/hub?welcome=1");
-      router.refresh();
+      // the game shell keeps the hero in client state: refetch it so the new look shows everywhere
+      if (edit) void game?.refresh().then(() => router.push("/hero"));
+      else {
+        router.push("/hub?welcome=1");
+        router.refresh();
+      }
     }, 650);
   }
 
   const stepper = (
     <ol className="flex items-center justify-center gap-1 px-2 pt-3" aria-label="Character creation steps">
-      {STEPS.map((s, i) => (fixedName && s === "Name" ? null : (
+      {STEPS.map((s, i) => (skipName && s === "Name" ? null : (
         <li key={s} className="flex items-center gap-1">
           <button
             type="button"
@@ -159,7 +167,7 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
               i === step ? "bg-gold-400 text-ink" : i < step ? "bg-wood-500 text-gold-300" : "bg-night-700 text-[#8f87a3]",
             )}
           >
-            {fixedName && i > 2 ? i : i + 1}. {s}
+            {skipName && i > 2 ? i : i + 1}. {s === "Begin" && edit ? "Save" : s}
           </button>
           {i < STEPS.length - 1 && <span aria-hidden className="text-[#5a5270]">›</span>}
         </li>
@@ -179,7 +187,7 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
         style={{ aspectRatio: "200 / 85", backgroundImage: "url(/sprites/scenes/ph-burgers.png)", backgroundSize: "100% 100%" }}
       >
         <div className={cn("absolute left-1/2 -translate-x-1/2", rolling && "shake")} style={{ top: `calc(${(80 / 85) * 100}% - ${61 * dollScale}px)` }}>
-          <PaperDoll appearance={look} cls={cls} gear={STARTER} scale={dollScale} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
+          <PaperDoll appearance={look} cls={cls} gear={edit?.gear ?? STARTER} scale={dollScale} facing={facing} pose={pose} label={`Preview of your ${def.name}`} />
           {step === 1 && (
             <>
               <button type="button" aria-label="Face left" onClick={() => { setFacing("left"); play("click"); }} className="btn-pixel absolute -left-6 bottom-[10%] h-10 w-10 bg-night-700 text-gold-300">◀</button>
@@ -214,38 +222,8 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
               ))}
             </div>
             <Panel title={def.name} className="mt-8">
-              <div className="flex gap-3">
-                <div className="flex-1 space-y-1.5">
-                  <p className="text-[15px] leading-snug">{def.pitch}</p>
-                  <p className="text-[13px] text-[#c9c3b6]">{def.role}</p>
-                  <p className="font-pixel text-[13px]">
-                    Primary: <span style={{ color: def.color }}>{STAT_NAMES[def.primary]}</span>
-                  </p>
-                </div>
-                <ClassRadar values={def.radar} color={def.color} size={124} />
-              </div>
-              <div className="mt-2 border-2 border-[#1d2224] bg-[#262e31]">
-                <SkillPreview cls={cls} width={330} height={60} />
-              </div>
-              <ul className="mt-3 space-y-1.5 text-[14px]">
-                {def.skills.map((s) => (
-                  <li key={s.name}>
-                    <span className="font-pixel text-gold-300">{s.name}</span> — {s.desc}
-                  </li>
-                ))}
-                <li>
-                  <span className="font-pixel text-[#8fd3ff]">Passive · {def.passive.name}</span> — {def.passive.desc}
-                </li>
-                <li>
-                  <span className="font-pixel text-[#9fe0a0]">Trait · {CLASS_TRAITS[cls].name}</span> — {CLASS_TRAITS[cls].desc}
-                </li>
-              </ul>
-              <p className="mt-3 font-pixel text-[12px] text-[#c9c3b6]">5 specializations to grow into:</p>
-              <div className="mt-1 flex flex-wrap gap-1">
-                {SPECS[cls].map((sp) => (
-                  <span key={sp.id} title={sp.blurb} className="border-2 border-[#1d2224] px-1.5 py-0.5 font-pixel text-[11px] text-[#1d2224]" style={{ background: sp.color }}>{sp.icon} {sp.name}</span>
-                ))}
-              </div>
+              <p className="text-[15px] leading-snug">{def.pitch}</p>
+              <p className="mt-2 text-[13px] text-[#c9c3b6]">Your class is just your look: it picks your starter outfit and weapon. Change it any time from your Wardrobe.</p>
             </Panel>
           </div>
         )}
@@ -269,8 +247,7 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
               ))}
             </div>
             <p className="mt-2 text-[13px]">{RACES[look.race].blurb}</p>
-            <p className="text-[13px] text-[#9fe0a0]">✦ {RACES[look.race].perk}</p>
-            <p className="mt-1 text-[11px] text-[#ffb3a8]">Choose carefully: your race can&apos;t be changed later.</p>
+            <p className="mt-1 text-[11px] text-[#c9c3b6]">You can change your race and look any time from your Wardrobe.</p>
           </Panel>
           <Panel title="Appearance" className="mt-8">
             <div className="space-y-3">
@@ -325,27 +302,28 @@ export function CharacterCreator({ fixedName }: { fixedName?: string | null } = 
         )}
 
         {step === 3 && (
-          <Panel title="Ready?" className="mt-8">
+          <Panel title={edit ? "Save your new look?" : "Ready?"} className="mt-8">
             <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[15px]">
               <dt className="font-pixel text-gold-300">Name</dt>
               <dd>{name}{fixedName && <span className="text-[13px] text-[#c9c3b6]"> (your login name)</span>}</dd>
               <dt className="font-pixel text-gold-300">Class</dt>
               <dd>{def.icon} {def.name}</dd>
-              <dt className="font-pixel text-gold-300">Starter gear</dt>
-              <dd>{def.weaponBase} and Common armor</dd>
+              <dt className="font-pixel text-gold-300">Race</dt>
+              <dd>{RACES[look.race].icon} {RACES[look.race].name}</dd>
             </dl>
             {error && <p role="alert" className="mt-3 border-2 border-[#1d2224] bg-[#8f2a2a] px-3 py-2 text-[14px] text-white">{error}</p>}
             <Button size="lg" block className="mt-4" onClick={begin} disabled={submitting}>
-              {submitting ? "Forging…" : "Begin Your Legend"}
+              {submitting ? (edit ? "Saving…" : "Forging…") : edit ? "Save My Look" : "Begin Your Legend"}
             </Button>
           </Panel>
         )}
 
         {step < 3 && (
           <div className="mt-4 flex gap-3">
-            {step > 0 && <Button variant="dark" onClick={() => setStep(fixedName && step === 3 ? 1 : step - 1)}>Back</Button>}
+            {step > 0 && <Button variant="dark" onClick={() => setStep(skipName && step === 3 ? 1 : step - 1)}>Back</Button>}
+            {step === 0 && edit && <Button variant="dark" onClick={() => router.push("/hero")}>Cancel</Button>}
             <Button block disabled={!canNext} onClick={() => { setStep(nextStep); play("select"); }}>
-              Next: {STEPS[nextStep]}
+              Next: {STEPS[nextStep] === "Begin" && edit ? "Save" : STEPS[nextStep]}
             </Button>
           </div>
         )}

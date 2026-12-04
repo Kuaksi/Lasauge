@@ -2,12 +2,12 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useGame } from "@/components/game/GameContext";
-import { ItemCard } from "@/components/game/ItemCard";
+import { ItemIcon } from "@/components/game/ItemIcon";
 import { PaperDoll } from "@/components/game/PaperDoll";
 import { Button, Panel, TierBadge, cn } from "@/components/ui";
 import type { Tier } from "@/lib/game/config";
 import { play } from "@/lib/client/sfx";
-import type { ItemView } from "@/lib/server/run";
+import type { CosmeticView } from "@/lib/server/mail";
 
 interface Letter {
   id: string; from: string; subject: string; body: string; createdAt: string; read: boolean; claimed: boolean;
@@ -76,7 +76,7 @@ export function MailClient() {
   const { hero, refresh } = useGame();
   const [mail, setMail] = useState<Letter[] | null>(null);
   const [open, setOpen] = useState<string | null>(null);
-  const [claimed, setClaimed] = useState<Record<string, ItemView[]>>({});
+  const [claimed, setClaimed] = useState<Record<string, CosmeticView[]>>({});
   const [rides, setRides] = useState<Record<string, string>>({});
   const [err, setErr] = useState<string | null>(null);
 
@@ -101,7 +101,7 @@ export function MailClient() {
   async function claim(l: Letter, set?: string) {
     setErr(null);
     const r = await fetch(`/api/mail/${l.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim", set }) });
-    const d = (await r.json().catch(() => ({}))) as { items?: ItemView[]; vehicle?: { id: string; name: string }; error?: string };
+    const d = (await r.json().catch(() => ({}))) as { items?: CosmeticView[]; vehicle?: { id: string; name: string }; error?: string };
     if (!r.ok || !d.items) return setErr(d.error ?? "Could not claim.");
     play("levelUp");
     setClaimed((c) => ({ ...c, [l.id]: d.items! }));
@@ -143,11 +143,18 @@ export function MailClient() {
                       </div>
                     ) : claimed[l.id] ? (
                       <div className="space-y-2">
-                        {claimed[l.id].map((it) => <ItemCard key={it.id} item={it} cls={hero.cls} className="pop-in" />)}
-                        {claimed[l.id].some((it) => it.tier === "lasauge") && <p className="font-pixel text-[12px] text-[#9fe0a0]">Wear them from the ✨ Cosmetics tab in your Bag — they don&apos;t change your stats.</p>}
+                        <div className="flex flex-wrap justify-center gap-2">
+                          {claimed[l.id].map((it) => (
+                            <div key={it.id} className="pop-in flex w-20 flex-col items-center gap-1">
+                              <ItemIcon slot={it.slot} tier="lasauge" cls={hero.cls} size={60} uniqueId={it.id} label={it.name} />
+                              <span className="text-center text-[11px] leading-tight">{it.name}</span>
+                            </div>
+                          ))}
+                        </div>
+                        <p className="font-pixel text-[12px] text-[#9fe0a0]">{claimed[l.id].length ? "Wear them from your Wardrobe (🧙 Me)." : "You already had everything in this letter."}</p>
                       </div>
                     ) : l.claimed ? (
-                      <p className="font-pixel text-[13px] text-[#9fe0a0]">✔ Claimed{l.attachment.chosen ? ` the ${l.attachment.chosen} set` : ""} — it&apos;s in your bag.</p>
+                      <p className="font-pixel text-[13px] text-[#9fe0a0]">✔ Claimed{l.attachment.chosen ? ` the ${l.attachment.chosen} set` : ""} — it&apos;s in your Wardrobe.</p>
                     ) : l.attachment.choices ? (
                       <SetChooser letter={l} onClaim={(set) => claim(l, set)} />
                     ) : (

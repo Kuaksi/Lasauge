@@ -1,5 +1,5 @@
 /**
- * 1v1 arena: hero battles vs ghosts, trivia duels, Elo, wagers, rivalries, expiry (needs Postgres).
+ * 1v1 arena: trivia duels only — Elo, rivalries, expiry; hero duels and wagers are gone (needs Postgres).
  */
 import { afterAll, describe, expect, it } from "vitest";
 
@@ -7,14 +7,13 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 
 const { db } = await import("@/lib/server/db");
 const arena = await import("@/lib/server/arena");
-const { autoDuel } = await import("@/lib/combat/pvp");
 
 const tag = `ar${Date.now()}`;
 let n = 0;
 async function makeCharacter(cls: "WIZARD" | "WARRIOR" | "ROGUE" = "WIZARD", essence = 500) {
   n++;
   const user = await db.user.create({ data: { id: `${tag}-u${n}`, name: "t", email: `${tag}-${n}@x.test`, emailVerified: true } });
-  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: cls, appearance: {}, level: 12, essence } });
+  return db.character.create({ data: { userId: user.id, name: `${tag}${n}`, nameKey: `${tag}${n}`.toLowerCase(), class: cls, appearance: {}, essence } });
 }
 async function qs(count: number) {
   for (let i = 0; i < count; i++)
@@ -39,61 +38,44 @@ afterAll(async () => {
   await db.$disconnect();
 });
 
-describe("hero battle", () => {
-  it("both sides fight the other's ghost; the server replays; Elo, wager and head-to-head update", async () => {
+describe("hero duels and wagers are gone", () => {
+  it("rejects hero-mode challenges and charges no Essence", async () => {
     const a = await makeCharacter("WARRIOR"), b = await makeCharacter("ROGUE");
-    const { id } = await arena.challenge(a, { opponentId: b.id, mode: "hero", fair: true, wager: 100 });
-    expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(400);
-    await expect(arena.startDuelFight(b, id)).rejects.toThrow(/Accept/);
-    // the challenger attacks first
-    const fa = await arena.startDuelFight(a, id);
-    expect(fa.attacker.level).toBe(fa.ghost.level); // Fair Fight
-    const ra = await arena.finishDuelFight(a, id, autoDuel(fa.seed, fa.attacker, fa.ghost).inputs);
-    expect(ra.resolved).toBeNull();
-    await expect(arena.finishDuelFight(a, id, [])).rejects.toThrow(/already/);
-    await arena.respond(b, id, true);
-    const st = (await arena.duelState(b, id)) as { theirFight?: { inputs?: unknown } | null };
-    expect(st.theirFight?.inputs ?? null).toBeNull(); // no peeking before fighting
-    const fb = await arena.startDuelFight(b, id);
-    const rb = await arena.finishDuelFight(b, id, autoDuel(fb.seed, fb.attacker, fb.ghost).inputs);
-    expect(rb.resolved).not.toBeNull();
-    const d = await db.duel.findUniqueOrThrow({ where: { id } });
-    expect(d.status).toBe("done");
-    const winner = d.winnerId!, loser = winner === a.id ? b.id : a.id;
-    const [rw, rl] = await Promise.all([
-      db.arenaRating.findUniqueOrThrow({ where: { characterId_mode: { characterId: winner, mode: "hero" } } }),
-      db.arenaRating.findUniqueOrThrow({ where: { characterId_mode: { characterId: loser, mode: "hero" } } }),
-    ]);
-    expect(rw.rating).toBe(1016);
-    expect(rl.rating).toBe(984);
-    const w = await db.character.findUniqueOrThrow({ where: { id: winner } });
-    expect(w.essence).toBe(400 + 200 + 20); // the pot + win Essence
-    const rec = await arena.rivalries(winner);
-    expect(rec[0]).toMatchObject({ id: loser, w: 1, l: 0, rival: true });
+    await expect(arena.challenge(a, { opponentId: b.id, mode: "hero" })).rejects.toThrow(/trivia duel/);
+    expect(await db.duel.count({ where: { challengerId: a.id } })).toBe(0);
+    expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(500);
   });
 
-  it("declining or letting a challenge expire refunds wagers", async () => {
+  it("closes leftover open hero duels as expired and refunds their old wagers", async () => {
     const a = await makeCharacter(), b = await makeCharacter();
-    const { id } = await arena.challenge(a, { opponentId: b.id, mode: "hero", fair: false, wager: 50 });
-    await arena.respond(b, id, false);
-    expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(500);
-    const c2 = await arena.challenge(a, { opponentId: b.id, mode: "hero", fair: false, wager: 50 });
-    await arena.respond(b, c2.id, true);
-    await db.duel.update({ where: { id: c2.id }, data: { expiresAt: new Date(Date.now() - 1000) } });
-    await arena.arenaLobby(a);
-    expect((await db.duel.findUniqueOrThrow({ where: { id: c2.id } })).status).toBe("expired");
-    expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(500);
-    expect((await db.character.findUniqueOrThrow({ where: { id: b.id } })).essence).toBe(500);
+    const d = await db.duel.create({ data: { mode: "hero", challengerId: a.id, opponentId: b.id, wager: 50, accepted: true, data: { fights: {} }, expiresAt: new Date(Date.now() + 86_400_000) } });
+    const lobby = await arena.arenaLobby(a);
+    expect(lobby.duels.find((x) => x.id === d.id)).toBeUndefined();
+    expect((await db.duel.findUniqueOrThrow({ where: { id: d.id } })).status).toBe("expired");
+    expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(550);
+    expect((await db.character.findUniqueOrThrow({ where: { id: b.id } })).essence).toBe(550);
   });
 });
 
 describe("trivia duel", () => {
+  it("declining a challenge closes it", async () => {
+    const a = await makeCharacter(), b = await makeCharacter();
+    const { id } = await arena.challenge(a, { opponentId: b.id });
+    await arena.respond(b, id, false);
+    expect((await db.duel.findUniqueOrThrow({ where: { id } })).status).toBe("declined");
+    const c2 = await arena.challenge(a, { opponentId: b.id });
+    await db.duel.update({ where: { id: c2.id }, data: { expiresAt: new Date(Date.now() - 1000) } });
+    await arena.arenaLobby(a);
+    expect((await db.duel.findUniqueOrThrow({ where: { id: c2.id } })).status).toBe("expired");
+  });
+
   it("both get the same 5 questions; the rarer correct answer wins each round", async () => {
     await db.question.updateMany({ where: { NOT: { id: { startsWith: tag } } }, data: { active: false } });
     try {
       await qs(6);
       const a = await makeCharacter(), b = await makeCharacter();
-      const { id } = await arena.challenge(a, { opponentId: b.id, mode: "trivia", fair: false, wager: 0 });
+      const { id } = await arena.challenge(a, { opponentId: b.id, mode: "trivia" });
+      await expect(arena.challenge(b, { opponentId: a.id })).rejects.toThrow(/already/);
       await arena.respond(b, id, true);
       for (const [c, word] of [[a, "durian"], [b, "apple"]] as const) {
         for (let i = 0; i < 5; i++) {
@@ -110,6 +92,20 @@ describe("trivia duel", () => {
       const st = (await arena.duelState(a, id)) as { myAnswers?: unknown[]; theirAnswers?: unknown[] };
       expect(st.myAnswers).toHaveLength(5);
       expect(st.theirAnswers?.[0]).toMatchObject({ answer: "Apple", tier: "common" });
+      // Elo moves, nobody earns Essence or loot
+      const [rw, rl] = await Promise.all([
+        db.arenaRating.findUniqueOrThrow({ where: { characterId_mode: { characterId: a.id, mode: "trivia" } } }),
+        db.arenaRating.findUniqueOrThrow({ where: { characterId_mode: { characterId: b.id, mode: "trivia" } } }),
+      ]);
+      expect(rw.rating).toBe(1016);
+      expect(rl.rating).toBe(984);
+      expect((await db.character.findUniqueOrThrow({ where: { id: a.id } })).essence).toBe(500);
+      expect(await db.item.count({ where: { characterId: a.id } })).toBe(0);
+      const rec = await arena.rivalries(a.id);
+      expect(rec[0]).toMatchObject({ id: b.id, w: 1, l: 0, rival: true });
+      const lobby = await arena.arenaLobby(a);
+      expect(lobby.me.trivia.wins).toBe(1);
+      expect(lobby.players.find((p) => p.id === b.id)).toMatchObject({ h2h: { w: 1, l: 0 }, rival: true });
     } finally {
       await db.question.updateMany({ data: { active: true } });
     }

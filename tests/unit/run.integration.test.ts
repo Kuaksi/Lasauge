@@ -9,7 +9,7 @@ process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgresql://lasaug
 const { db } = await import("@/lib/server/db");
 const { startRun, submitAnswer, getQuestState, serveNext, runResults } = await import("@/lib/server/run");
 const { ensureDailySet } = await import("@/lib/server/daily");
-const { bonusState, startBonus, answerBonus } = await import("@/lib/server/bonus");
+const { STRIKE_DAMAGE } = await import("@/lib/raid/config");
 const { dayKeyFor } = await import("@/lib/time/day");
 type AnswerResult = import("@/lib/server/run").AnswerResult;
 
@@ -76,10 +76,9 @@ describe("daily run", () => {
     const ok = (await submitAnswer(ch, day, 0, "kotr", new Date(t0.getTime() + 31_000))) as AnswerResult;
     expect(ok.correct).toBe(true);
     expect(ok.matched).toBe("Knights of the Round");
-    expect(ok.item).not.toBeNull();
-    // any unlocked gear type can drop (level 1: weapon, helmet, chest, pants, amulet)
-    expect(["weapon", "helmet", "chest", "pants", "amulet"]).toContain(ok.item!.slot);
-    expect(ok.slot).toBe(ok.item!.slot);
+    // a right answer hits the raid boss for its rarity's damage — and drops no gear
+    expect(ok.strike?.dealt).toBe(STRIKE_DAMAGE[ok.tier!]);
+    expect(await db.item.count({ where: { characterId: ch.id, tier: { not: "lasauge" } } })).toBe(0);
     await expect(submitAnswer(ch, day, 0, "ifrit", new Date(t0.getTime() + 22_000))).rejects.toThrow(/already answered/);
 
     const t1 = new Date(t0.getTime() + 60_000);
@@ -87,7 +86,7 @@ describe("daily run", () => {
     const late = (await submitAnswer(ch, day, 1, "Ifrit", new Date(t1.getTime() + 31_600))) as AnswerResult;
     expect(late.correct).toBe(false);
     expect(late.timedOut).toBe(true);
-    expect(late.essenceGained).toBe(5);
+    expect(late.strike).toBeNull();
   });
 
   it("expires an unanswered question when the next one is requested, and finishes after 7", async () => {
@@ -104,8 +103,12 @@ describe("daily run", () => {
     expect(final.status).toBe("finished");
     expect(final.totalScore).toBe(0);
     const fresh = await db.character.findUniqueOrThrow({ where: { id: ch.id } });
-    expect(fresh.essence).toBe(35);
+    expect(fresh.essence).toBe(0);
+    expect(fresh.xp).toBe(0);
     expect(fresh.streak).toBe(1);
+    // finishing the quest hands out a daily reward (a new cosmetic or a pet), remembered on the run
+    const run = await db.run.findUniqueOrThrow({ where: { characterId_dayKey: { characterId: ch.id, dayKey: day } } });
+    expect(run.reward).toMatchObject({ kind: expect.stringMatching(/^(cosmetic|pet)$/) });
   });
 
   it("counts answers atomically under concurrency", async () => {
@@ -138,30 +141,22 @@ describe("daily run", () => {
     expect(res!.answers[0].others).toContainEqual(expect.objectContaining({ name: b.name, answer: "Knights of the Round" }));
   });
 
-  it("sells bonus questions for Essence after the daily quest (no leaderboard points)", async () => {
+  it("gives XP, Essence and gear for nothing: only points, raid damage and the daily reward", async () => {
     const c = await makeCharacter(11);
     const day = "2026-11-01";
     let t = new Date("2026-11-01T21:00:00Z");
     await startRun(c, day, t);
-    await expect(startBonus(c, day, t)).rejects.toThrow(/daily quest first/);
-    for (let i = 1; i < 7; i++) {
+    let last: AnswerResult | null = null;
+    for (let i = 0; i < 7; i++) {
+      last = (await submitAnswer(c, day, i, "Ifrit", new Date(t.getTime() + 2000))) as AnswerResult;
       t = new Date(t.getTime() + 40_000);
-      await serveNext(c, day, t);
+      if (i < 6) await serveNext(c, day, t);
     }
-    t = new Date(t.getTime() + 40_000);
-    await getQuestState(c, day, t);
-    await db.character.update({ where: { id: c.id }, data: { essence: 100 } });
-    const s0 = await bonusState(c, day, t);
-    expect(s0.unlocked).toBe(true);
-    expect(s0.cost).toBe(30);
-    const s1 = await startBonus(c, day, t);
-    expect(s1.current).not.toBeNull();
-    expect(s1.essence).toBe(70);
-    expect((await answerBonus(c, day, 0, "definitely not an answer", new Date(t.getTime() + 2000))) as { retry?: boolean }).toMatchObject({ retry: true });
-    const res = (await answerBonus(c, day, 0, "Ifrit", new Date(t.getTime() + 3000))) as AnswerResult;
-    expect(res.correct).toBe(true);
+    expect(last!.runFinished).toBe(true);
+    expect(last!.reward).toBeTruthy();
+    const fresh = await db.character.findUniqueOrThrow({ where: { id: c.id } });
+    expect([fresh.level, fresh.xp, fresh.essence, fresh.gold]).toEqual([1, 0, 0, 0]);
     const run = await db.run.findUniqueOrThrow({ where: { characterId_dayKey: { characterId: c.id, dayKey: day } } });
-    expect(run.totalScore).toBe(0); // bonus points never reach the leaderboard
-    expect((await bonusState(c, day, t)).cost).toBe(45);
+    expect(run.totalScore).toBeGreaterThan(0);
   });
 });

@@ -1,9 +1,8 @@
-import { fromDbClass } from "@/lib/character/classes";
 import { SECRETS, SECRET_IDS, TITLE_SECRETS, type SecretId, type TitleSecretId } from "@/lib/game/secrets";
 import { HttpError, handler, json, limit, requireApiCharacter } from "@/lib/server/api";
 import { db } from "@/lib/server/db";
-import { createDrop } from "@/lib/server/drops";
-import { itemView } from "@/lib/server/run";
+import { grantCosmetic } from "@/lib/server/cosmetics";
+import { LASAUGE_BY_ID } from "@/lib/gear/uniques";
 
 /**
  * Hidden: clicking one of the five secret objects in town or a location gives that LASAUGE! item —
@@ -27,13 +26,11 @@ export const POST = handler(async (req, ctx: { params: Promise<{ egg: string }> 
     return json({ title, isNew });
   }
   if (!SECRET_IDS.includes(egg)) throw new HttpError(404, "Nothing here.");
-  const cls = fromDbClass(character.class);
   const source = `secret-${egg}`;
-  const item = await db.$transaction(async (tx) => {
+  const id = SECRETS[egg].item;
+  const isNew = await db.$transaction(async (tx) => {
     await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`${character.id}:${source}`}))`;
-    const had = await tx.item.findFirst({ where: { characterId: character.id, source } });
-    if (had) return null;
-    return createDrop(tx, { characterId: character.id, cls, slot: "helmet", tier: "lasauge", itemLevel: character.level, source, lasaugeId: SECRETS[egg].item });
+    return grantCosmetic(tx, character.id, id, source);
   });
-  return json({ item: item ? itemView(item, cls) : null });
+  return json({ item: isNew ? { id, name: LASAUGE_BY_ID[id].name, slot: LASAUGE_BY_ID[id].slot } : null });
 });

@@ -4,21 +4,19 @@ import type { Appearance } from "@/lib/character/appearance";
 import { parseAppearance } from "@/lib/character/appearance";
 import { fromDbClass, toDbClass, type ClassId } from "@/lib/character/classes";
 import { cleanName, nameKey } from "@/lib/character/names";
-import { generateItem } from "@/lib/gear/items";
-import { PROGRESSION, STAMINA, TRIVIA_SLOTS, type Slot, type Tier } from "@/lib/game/config";
+import { TRIVIA_SLOTS, type Slot, type Tier } from "@/lib/game/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 import { dayKeyFor, msUntilReset } from "@/lib/time/day";
-import { sendQuestGift } from "./raid-gifts";
 import type { Character, Item } from "@/generated/prisma/client";
 import { Prisma } from "@/generated/prisma/client";
 import { db } from "./db";
-import { parseTalents, pointsSpent, pointsTotal } from "@/lib/combat/talents";
-import { partyPets } from "@/lib/combat/profile";
-import { blessingsFor } from "@/lib/game/blessings";
+import { PET_BY_ID, parsePartyEntry } from "@/lib/game/pets";
 import { pendingDuels } from "./arena";
 import { HttpError } from "./api";
 import { unreadMail } from "./mail";
 import { SET_CHOICE_GIFT } from "@/lib/game/gifts";
+import { SIMPLE_VERSION, ensureSimple, grantCosmetic } from "./cosmetics";
+import { MYTHIC_COSMETICS } from "@/lib/gear/uniques";
 
 export async function isNameTaken(name: string): Promise<boolean> {
   const found = await db.character.findUnique({ where: { nameKey: nameKey(name) }, select: { id: true } });
@@ -36,14 +34,11 @@ export async function createCharacter(userId: string, input: { name: string; cls
           nameKey: nameKey(name),
           class: toDbClass(input.cls),
           appearance: input.appearance,
+          simpleVersion: SIMPLE_VERSION,
         },
       });
-      for (const slot of TRIVIA_SLOTS) {
-        const item = generateItem({ cls: input.cls, slot, tier: "common", itemLevel: 1, starter: true });
-        await tx.item.create({
-          data: { characterId: character.id, ...item, stats: item.stats, equipped: true, source: "starter" },
-        });
-      }
+      // every hero owns every Mythic one-of-a-kind as a cosmetic
+      for (const u of MYTHIC_COSMETICS) await grantCosmetic(tx, character.id, u.id, "simple-mythic");
       // every new hero gets the "pick a cosmetic set" gift letter
       await tx.mail.create({ data: { characterId: character.id, key: SET_CHOICE_GIFT.key, from: SET_CHOICE_GIFT.from, subject: SET_CHOICE_GIFT.subject, body: SET_CHOICE_GIFT.body, attachment: SET_CHOICE_GIFT.attachment } });
       return character;
@@ -57,56 +52,44 @@ export async function createCharacter(userId: string, input: { name: string; cls
   }
 }
 
+/**
+ * What a hero looks like: the cosmetic worn in each slot, and the plain starter look (Common) for the
+ * starter slots with nothing in them, so nobody walks around in their underwear.
+ */
 export function equippedTiers(items: Pick<Item, "slot" | "tier" | "equipped" | "uniqueId" | "baseType">[]): EquippedTiers {
   const out: EquippedTiers = {};
-  for (const it of items) if (it.equipped && it.tier !== "lasauge") out[it.slot as Slot] = it.uniqueId ? `${it.tier as Tier}@${it.uniqueId}` : (it.tier as Tier);
-  // cosmetics override the look of their slot
+  for (const slot of TRIVIA_SLOTS) if (slot !== "amulet") out[slot] = "common";
   for (const it of items) if (it.equipped && it.tier === "lasauge") out[it.slot as Slot] = `lasauge@${it.baseType}`;
+  // old gear still worn by a hero who hasn't been converted yet
+  for (const it of items) if (it.equipped && it.tier !== "lasauge" && !out[it.slot as Slot]?.startsWith("lasauge@")) out[it.slot as Slot] = it.uniqueId ? `${it.tier as Tier}@${it.uniqueId}` : (it.tier as Tier);
   return out;
 }
 
-/** Stamina for today, resetting lazily at the ET day boundary. Units are half-attempts. */
-export function staminaFor(c: Pick<Character, "staminaDay" | "staminaSpentHalves" | "staminaBonus">, today = dayKeyFor()) {
-  const spentHalves = c.staminaDay === today ? c.staminaSpentHalves : 0;
-  const bonus = c.staminaDay === today ? c.staminaBonus : 0;
-  const max = STAMINA.baseAttempts + bonus;
-  return { max, remaining: Math.max(0, max - spentHalves / 2), spentHalves, bonus };
-}
-
-export async function heroSummary(character: Character) {
+export async function heroSummary(original: Character) {
+  const character = await ensureSimple(original);
   const today = dayKeyFor();
   const [items, run] = await Promise.all([
     db.item.findMany({ where: { characterId: character.id, equipped: true } }),
     db.run.findUnique({ where: { characterId_dayKey: { characterId: character.id, dayKey: today } }, select: { finishedAt: true, totalScore: true } }),
   ]);
-  // daily-raid make-good gift for today's quest players (a letter, before the unread count below)
-  await sendQuestGift(character.id, today, !!run?.finishedAt);
-  const stamina = staminaFor(character, today);
   const streakAlive = character.lastRunDay === today || character.lastRunDay === prevDay(today);
   return {
     id: character.id,
     name: character.name,
     cls: fromDbClass(character.class),
     appearance: parseAppearance(character.appearance),
-    level: character.level,
-    xp: character.xp,
-    xpToNext: character.level >= PROGRESSION.maxLevel ? 0 : PROGRESSION.xpToNext(character.level),
-    gold: character.gold,
-    essence: character.essence,
     streak: streakAlive ? character.streak : 0,
-    stamina,
-    highestStage: character.highestStage,
     gear: equippedTiers(items),
     activeTitle: character.activeTitle,
     vehicles: character.vehicles.filter(isVehicle),
     riding: character.riding && character.vehicles.includes(character.riding) && isVehicle(character.riding) ? character.riding : null,
     titles: character.titles,
     pet: (() => {
-      const first = partyPets(fromDbClass(character.class), character.party)[0];
-      return first ? { id: first.id, name: first.name, sprite: first.sprite, grade: first.grade } : null;
+      const entry = Array.isArray(character.party) ? (character.party as string[])[0] : undefined;
+      const first = entry ? parsePartyEntry(entry) : null;
+      const def = first ? PET_BY_ID[first.id] : undefined;
+      return first && def ? { id: def.id, name: def.name, sprite: def.sprite, grade: first.grade } : null;
     })(),
-    abilityPoints: pointsTotal(character.level) - pointsSpent(parseTalents(character.talents)),
-    blessings: blessingsFor(character.blessings, today),
     arenaPending: await pendingDuels(character.id),
     mailUnread: await unreadMail(character.id),
     dayKey: today,
