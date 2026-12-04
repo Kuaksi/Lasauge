@@ -1,0 +1,1944 @@
+## lab-0001 | g1 | Name a part of the body
+Head | Heads | C
+Hand | Hands | C
+Arm | Arms | C
+Leg | Legs | C
+Foot | Feet; foots | C
+Eye | Eyes | C
+Nose | Noses | C
+Mouth | Mouths | C
+Ear | Ears | C
+Finger | Fingers | C
+Toe | Toes | C
+Hair | Hairs | U
+Knee | Knees | U
+Elbow | Elbows | U
+Neck | Necks | U
+Shoulder | Shoulders | U
+Tooth | Teeth | U
+Tongue | Tongues | U
+Lips | Lip | U
+Stomach | Stomachs; belly; tummy | U
+Heart | Hearts | U
+Brain | Brains | U
+Back | Backs | U
+Chest | Chests | U
+Face | Faces | U
+Thumb | Thumbs | R
+Ankle | Ankles | R
+Wrist | Wrists | R
+Hip | Hips | R
+Chin | Chins | R
+Cheek | Cheeks | R
+Forehead | Foreheads | R
+Eyebrow | Eyebrows | R
+Eyelash | Eyelashes | R
+Eyelid | Eyelids | R
+Nail | Nails; fingernail; fingernails; toenail; toenails | R
+Skin | R
+Bone | Bones | R
+Muscle | Muscles | R
+Lungs | Lung | R
+Heel | Heels | R
+Palm | Palms | R
+Waist | Waists | R
+Bottom | Bottoms; butt; buttocks | R
+Belly button | Belly buttons; navel; tummy button | R
+Throat | Throats | R
+Jaw | Jaws | R
+Thigh | Thighs | R
+Shin | Shins | R
+Calf | Calves | E
+Gums | Gum | E
+Knuckle | Knuckles | E
+Liver | Livers | E
+Kidney | Kidneys | E
+Skull | Skulls | E
+Spine | Spines; backbone | E
+Rib | Ribs | E
+Nostril | Nostrils | E
+Earlobe | Earlobes | E
+Armpit | Armpits | E
+Pinky | Pinkies; pinky finger; little finger | E
+Torso | Torsos; trunk | E
+Forearm | Forearms | E
+Temple | Temples | E
+Instep | Insteps | L
+Philtrum | M
+
+## lab-0002 | g1 | Name a type of weather
+Sunny | Sun; sunshine | C
+Rain | Rainy; raining | C
+Snow | Snowy; snowing | C
+Windy | Wind | C
+Cloudy | Clouds; cloud | C
+Storm | Stormy; storms | C
+Thunderstorm | Thunderstorms; thunder | U
+Fog | Foggy | U
+Hot | Heat | U
+Cold | Chilly | U
+Lightning | U
+Hail | Hailstorm; hailing | U
+Tornado | Tornadoes; twister | U
+Hurricane | Hurricanes | U
+Drizzle | Drizzly | R
+Sleet | R
+Blizzard | Blizzards | R
+Rainbow | Rainbows | R
+Frost | Frosty | R
+Mist | Misty | R
+Freezing | Freezing rain | R
+Overcast | R
+Humid | Humidity; muggy | R
+Partly cloudy | R
+Breezy | Breeze | R
+Heat wave | R
+Snowstorm | R
+Ice | Icy | R
+Warm | R
+Dew | E
+Gale | Gales | E
+Monsoon | Monsoons | E
+Typhoon | Typhoons | E
+Cyclone | Cyclones | E
+Dust storm | Sandstorm | E
+Drought | E
+Shower | Showers | E
+Downpour | E
+Clear | Clear sky | E
+Haze | Hazy | E
+Graupel | L
+Virga | M
+
+## lab-0003 | g1 | Name something you can see in the sky
+Sun | C
+Moon | C
+Stars | Star | C
+Clouds | Cloud | C
+Rainbow | Rainbows | C
+Airplane | Plane; airplanes; aeroplane | C
+Birds | Bird | C
+Lightning | U
+Helicopter | Helicopters | U
+Kite | Kites | U
+Hot air balloon | Hot air balloons; balloon | U
+Planets | Planet | U
+Shooting star | Shooting stars; meteor; meteors | U
+Rain | U
+Snow | U
+Comet | Comets | R
+Satellite | Satellites | R
+Rocket | Rockets | R
+Jet | Jets | R
+Drone | Drones | R
+Fireworks | Firework | R
+Sunset | R
+Sunrise | R
+Smoke | R
+Blue sky | Sky | R
+Venus | Evening star | E
+Mars | E
+Constellation | Constellations | E
+Big Dipper | E
+Milky Way | E
+Northern lights | Aurora; aurora borealis | E
+Blimp | Airship | E
+Parachute | Parachutes | E
+Glider | E
+International Space Station | ISS; space station | E
+Eclipse | Solar eclipse | E
+Contrail | Contrails; vapor trail | L
+Halo | Sun halo; moon halo | M
+
+## lab-0004 | g1 | Name something that floats in water
+Boat | Boats | C
+Duck | Ducks | C
+Leaf | Leaves | C
+Ball | Balls | C
+Rubber duck | Rubber ducky | C
+Wood | Stick; sticks; log | C
+Ice | Ice cube; iceberg | U
+Cork | U
+Sponge | U
+Beach ball | U
+Feather | Feathers | U
+Pool noodle | Pool noodles | U
+Life jacket | Life vest | U
+Raft | U
+Ship | Ships | U
+Bottle | Plastic bottle; empty bottle | U
+Balloon | Balloons | R
+Paper boat | R
+Canoe | Canoes; kayak | R
+Surfboard | R
+Buoy | Buoys | R
+Apple | Apples | R
+Orange | Oranges | R
+Lily pad | Lily pads | R
+Coconut | Coconuts | R
+Bubble | Bubbles | R
+Styrofoam | Foam | R
+Ping pong ball | Table tennis ball | R
+Inner tube | Swim ring; pool float; float | R
+Oil | R
+Plastic cup | Cup | E
+Toy boat | E
+Paper | E
+Pumpkin | E
+Banana | E
+Candle | E
+Pinecone | E
+Pumice | Pumice stone | L
+Bamboo | M
+
+## lab-0005 | g2 | Name something you can find in space
+Sun | C
+Moon | Moons | C
+Stars | Star | C
+Planets | Planet | C
+Astronaut | Astronauts | C
+Rocket | Rockets | C
+Earth | C
+Mars | C
+Comet | Comets | U
+Asteroid | Asteroids | U
+Meteor | Meteors; meteoroid; shooting star | U
+Satellite | Satellites | U
+Black hole | Black holes | U
+Galaxy | Galaxies | U
+Space station | International Space Station; ISS | U
+Jupiter | U
+Saturn | U
+Milky Way | R
+Venus | R
+Mercury | R
+Uranus | R
+Neptune | R
+Pluto | Dwarf planet | R
+Space shuttle | Spaceship; spacecraft | R
+Nebula | Nebulas; nebulae | R
+Constellation | Constellations | R
+Space junk | Space debris | R
+Rover | Mars rover | R
+Telescope | Space telescope; Hubble | R
+Asteroid belt | E
+Dust | Space dust; cosmic dust | E
+Gas | E
+Supernova | E
+Gravity | E
+Radiation | E
+Moon rocks | Moon rock | E
+Ice | E
+Dark matter | L
+Quasar | M
+
+## lab-0006 | g2 | Name something that gives off light
+Sun | C
+Lamp | Lamps | C
+Light bulb | Bulb | C
+Candle | Candles | C
+Fire | C
+Flashlight | Torch; flashlights | C
+Stars | Star | C
+Lightning | U
+Firefly | Fireflies; lightning bug | U
+TV | Television | U
+Phone | Cell phone; phone screen | U
+Computer | Computer screen; screen; monitor | U
+Lantern | U
+Campfire | U
+Fireworks | U
+Traffic light | Traffic lights | U
+Street light | street lamp | U
+Glow stick | Glow sticks | U
+Night light | U
+Lighthouse | R
+Headlights | Car lights; headlight | R
+Match | Matches | R
+Laser | R
+Lava | R
+Christmas lights | Fairy lights | R
+Neon sign | Neon light | R
+LED | R
+Tablet | R
+Sparkler | R
+Spotlight | R
+Fireplace | R
+Lighter | R
+Torch fire | E
+Glowworm | Glowworms | E
+Jellyfish | E
+Anglerfish | E
+Comet | E
+Oil lamp | E
+Northern lights | Aurora | E
+Glow-in-the-dark stars | Glow in the dark | E
+Bioluminescent plankton | Plankton | L
+Foxfire | Glowing mushrooms | M
+
+## lab-0007 | g2 | Name something that melts
+Ice | Ice cube | C
+Ice cream | C
+Chocolate | C
+Snow | Snowman | C
+Butter | C
+Candle | Candle wax; wax | C
+Popsicle | Ice pop; ice lolly | U
+Cheese | U
+Crayon | Crayons | U
+Icicle | Icicles | U
+Metal | U
+Plastic | U
+Glacier | Glaciers | U
+Sugar | R
+Marshmallow | Marshmallows | R
+Gold | R
+Iron | R
+Glass | R
+Rock | Rocks; lava | R
+Lollipop | Candy | R
+Frost | R
+Iceberg | R
+Ice sheet | Polar ice caps; ice cap | R
+Jelly | Gelatin | R
+Steel | R
+Silver | R
+Copper | R
+Aluminum | Aluminium | R
+Lead | E
+Tin | E
+Solder | E
+Gummy bears | Gummies | E
+Margarine | E
+Lard | E
+Coconut oil | E
+Snow cone | E
+Frozen yogurt | E
+Hailstones | Hail | E
+Honey | E
+Salt | L
+Gallium | M
+
+## lab-0008 | g2 | Name a liquid
+Water | C
+Milk | C
+Juice | Orange juice; apple juice | C
+Oil | Cooking oil | C
+Soda | Pop; soft drink | C
+Tea | U
+Coffee | U
+Honey | U
+Shampoo | U
+Soap | Liquid soap; dish soap | U
+Vinegar | U
+Lemonade | U
+Rain | Rainwater | U
+Blood | U
+Syrup | Maple syrup | U
+Gasoline | Gas; petrol | R
+Ketchup | R
+Paint | R
+Ink | R
+Sea water | salt water | R
+Lava | Magma | R
+Mercury | R
+Smoothie | R
+Hot chocolate | Cocoa | R
+Soup | R
+Broth | R
+Sweat | R
+Tears | R
+Saliva | Spit | R
+Bleach | R
+Perfume | R
+Mouthwash | R
+Glue | R
+Nail polish | R
+Lotion | R
+Sauce | Soy sauce | R
+Yogurt drink | E
+Melted butter | E
+Alcohol | Rubbing alcohol | E
+Liquid nitrogen | E
+Acid | E
+Antifreeze | E
+Kerosene | E
+Molasses | E
+Bromine | L
+Gallium | M
+
+## lab-0009 | g3 | Name a planet in our solar system
+notes: The eight planets. Pluto is a dwarf planet and does not count.
+Earth | C
+Mars | C
+Jupiter | C
+Saturn | C
+Venus | U
+Mercury | U
+Uranus | R
+Neptune | L
+
+## lab-0010 | g3 | Name something a magnet attracts
+notes: Things made of or containing iron, steel, nickel or cobalt.
+Iron | C
+Paper clip | Paper clips | C
+Nail | Nails | C
+Metal | C
+Steel | C
+Fridge | Refrigerator; fridge door | C
+Another magnet | Magnet; magnets | U
+Pin | Pins | U
+Screw | Screws | U
+Needle | Needles | U
+Iron filings | U
+Nickel | U
+Safety pin | Safety pins | U
+Staple | Staples | U
+Steel can | Tin can; can | U
+Cobalt | R
+Bolt | Bolts | R
+Thumbtack | Thumbtacks; drawing pin | R
+Scissors | R
+Bobby pin | Bobby pins; hair clip | R
+Washer | Washers | R
+Nut | Nuts | R
+Compass needle | Compass | R
+Car | Car door | R
+Filing cabinet | R
+Whiteboard | Magnetic board | R
+Steel wool | R
+Wrench | R
+Screwdriver | R
+Hammer | R
+Key ring | R
+Spring | Springs | E
+Cast iron pan | Frying pan; cast iron | E
+Locker | Lockers | E
+Steel ruler | E
+Magnetite | Lodestone | E
+Iron ore | E
+Gadolinium | L
+Meteorite | Iron meteorite | M
+
+## lab-0011 | g3 | Name something that uses electricity
+TV | Television | C
+Computer | Laptop; computers | C
+Phone | Cell phone; smartphone | C
+Fridge | Refrigerator | C
+Lamp | Light; lights; light bulb | C
+Microwave | Microwave oven | C
+Oven | Stove | U
+Washing machine | Washer | U
+Toaster | U
+Fan | U
+Air conditioner | AC; air conditioning | U
+Hair dryer | Blow dryer | U
+Dishwasher | U
+Vacuum cleaner | Vacuum | U
+Tablet | U
+Radio | U
+Electric car | U
+Clock | Alarm clock | U
+Kettle | Electric kettle | U
+Dryer | Clothes dryer; tumble dryer | R
+Blender | R
+Heater | Space heater | R
+Printer | R
+Game console | R
+Iron | Clothes iron | R
+Coffee maker | Coffee machine | R
+Train | Electric train | R
+Elevator | Lift | R
+Escalator | R
+Traffic light | Traffic lights | R
+Street light | R
+Electric toothbrush | R
+Speaker | Speakers | R
+Doorbell | R
+Freezer | R
+Mixer | R
+Electric guitar | R
+Calculator | E
+Flashlight | Torch | E
+Security camera | Camera | E
+Router | Wifi router | E
+Garage door opener | E
+Shaver | Electric razor | E
+Treadmill | E
+Projector | E
+Sewing machine | E
+Slow cooker | E
+Rice cooker | E
+Water heater | E
+Hearing aid | E
+Electric fence | L
+Pacemaker | M
+
+## lab-0012 | g3 | Name a gas
+Oxygen | O2 | C
+Air | C
+Carbon dioxide | CO2 | C
+Helium | He | C
+Hydrogen | H2 | C
+Steam | Water vapor; water vapour | C
+Nitrogen | N2 | U
+Natural gas | U
+Methane | CH4 | U
+Neon | Ne | U
+Argon | Ar | R
+Carbon monoxide | CO | R
+Propane | R
+Ozone | O3 | R
+Chlorine | Cl | R
+Ammonia | NH3 | R
+Butane | R
+Fart gas | Farts | R
+Gasoline vapor | E
+Fluorine | F | E
+Xenon | Xe | E
+Krypton | Kr | E
+Radon | Rn | E
+Nitrous oxide | Laughing gas | E
+Sulfur dioxide | SO2 | E
+Hydrogen sulfide | E
+Nitrogen dioxide | NO2 | E
+Ethylene | Ethene | E
+Acetylene | E
+Tear gas | E
+Chlorofluorocarbon | CFC; CFCs | L
+Oganesson | M
+
+## lab-0013 | g4 | Name a source of energy
+Sun | Solar; solar power; sunlight | C
+Wind | Wind power | C
+Water | Hydropower; hydroelectric; hydro | C
+Coal | C
+Oil | Petroleum; crude oil | C
+Natural gas | Gas | C
+Nuclear | Nuclear power; uranium | U
+Battery | Batteries | U
+Food | U
+Wood | Firewood | U
+Fire | U
+Electricity | U
+Geothermal | Geothermal energy | U
+Gasoline | Petrol | U
+Biomass | R
+Waves | Wave power | R
+Tides | Tidal power; tidal | R
+Fossil fuels | R
+Biofuel | Ethanol; biodiesel | R
+Hydrogen | Hydrogen fuel | R
+Propane | R
+Steam | R
+Plants | R
+Diesel | R
+Kerosene | E
+Peat | E
+Charcoal | E
+Methane | Biogas | E
+Muscles | Human power | E
+Animal power | E
+Fuel cell | E
+Nuclear fusion | Fusion | L
+Thorium | M
+
+## lab-0014 | g4 | Name a simple machine or something that uses one
+Lever | Levers | C
+Pulley | Pulleys | C
+Wheel and axle | Wheel; axle | C
+Inclined plane | Ramp | C
+Wedge | C
+Screw | C
+Seesaw | Teeter-totter | U
+Scissors | U
+Wheelbarrow | U
+Slide | Playground slide | U
+Knife | U
+Axe | Ax | U
+Bottle opener | U
+Hammer | Claw hammer | U
+Doorknob | U
+Flagpole | U
+Crowbar | R
+Doorstop | R
+Bicycle | Bike | R
+Nail | R
+Jar lid | Bottle cap | R
+Shovel | R
+Broom | R
+Tweezers | R
+Stairs | Staircase | R
+Pliers | R
+Nutcracker | R
+Can opener | R
+Screwdriver | R
+Wrench | Spanner | R
+Steering wheel | R
+Rolling pin | R
+Zipper | R
+Crane | E
+Fishing rod | E
+Window blinds | Blinds | E
+Pizza cutter | E
+Wagon | E
+Car | E
+Skateboard | E
+Elevator | E
+Chisel | E
+Light bulb base | E
+Ferris wheel | E
+Stapler | E
+Nail clippers | E
+Tongs | E
+Wheelchair ramp | E
+Spiral staircase | E
+Archimedes screw | L
+Block and tackle | M
+
+## lab-0015 | g4 | Name a type of rock or mineral
+Granite | C
+Marble | C
+Diamond | C
+Quartz | C
+Limestone | C
+Sandstone | C
+Lava rock | Basalt | U
+Obsidian | U
+Slate | U
+Pumice | U
+Chalk | U
+Coal | U
+Salt | Halite; rock salt | U
+Gold | U
+Igneous | Igneous rock | U
+Sedimentary | Sedimentary rock | U
+Metamorphic | Metamorphic rock | U
+Shale | R
+Flint | R
+Gypsum | R
+Mica | R
+Talc | R
+Feldspar | R
+Clay | R
+Gneiss | R
+Schist | R
+Conglomerate | R
+Amethyst | R
+Pyrite | Fool's gold | R
+Calcite | R
+Jade | R
+Geode | R
+Crystal | R
+Iron ore | E
+Hematite | E
+Magnetite | Lodestone | E
+Copper | E
+Silver | E
+Graphite | E
+Turquoise | E
+Agate | E
+Topaz | E
+Fluorite | E
+Garnet | E
+Jasper | E
+Opal | E
+Corundum | E
+Tuff | E
+Andesite | E
+Diorite | E
+Gabbro | E
+Rhyolite | E
+Quartzite | E
+Breccia | E
+Soapstone | E
+Malachite | E
+Bauxite | E
+Galena | E
+Serpentine | E
+Peridotite | L
+Komatiite | M
+
+## lab-0016 | g4 | Name an organ in the human body
+Heart | C
+Brain | C
+Lungs | Lung | C
+Stomach | C
+Liver | C
+Kidneys | Kidney | C
+Skin | U
+Intestines | Intestine; guts; bowel | U
+Small intestine | U
+Large intestine | Colon | U
+Bladder | Urinary bladder | U
+Eyes | Eye | U
+Pancreas | U
+Gallbladder | R
+Appendix | R
+Spleen | R
+Esophagus | Oesophagus; food pipe | R
+Thyroid | Thyroid gland | R
+Tongue | R
+Ears | Ear | R
+Nose | R
+Uterus | Womb | R
+Ovaries | Ovary | R
+Testes | Testicles | R
+Trachea | Windpipe | R
+Larynx | Voice box | R
+Spinal cord | R
+Tonsils | E
+Thymus | E
+Adrenal glands | Adrenal gland | E
+Pituitary gland | Pituitary | E
+Diaphragm | E
+Rectum | E
+Prostate | E
+Bone marrow | E
+Duodenum | E
+Pharynx | E
+Ureter | Ureters | E
+Salivary glands | E
+Pineal gland | L
+Mesentery | M
+
+## lab-0017 | g5 | Name a force
+Gravity | Gravitational force | C
+Push | C
+Pull | C
+Friction | C
+Magnetism | Magnetic force | C
+Air resistance | Drag | U
+Buoyancy | Upthrust | U
+Tension | U
+Weight | U
+Thrust | U
+Lift | U
+Wind | R
+Electric force | Electrostatic force; static electricity | R
+Normal force | R
+Spring force | Elastic force | R
+Applied force | R
+Water resistance | R
+Centripetal force | R
+Muscle force | Muscular force | R
+Electromagnetic force | Electromagnetism | E
+Strong nuclear force | Strong force | E
+Weak nuclear force | Weak force | E
+Surface tension | E
+Torque | E
+Centrifugal force | E
+Contact force | E
+Compression | E
+Shear force | E
+Pressure | E
+Coriolis force | Coriolis effect | L
+Van der Waals force | M
+
+## lab-0018 | g5 | Name a natural disaster
+Earthquake | C
+Tornado | C
+Hurricane | C
+Flood | C
+Tsunami | C
+Volcano | Volcanic eruption | C
+Wildfire | Forest fire; bushfire | U
+Drought | U
+Blizzard | U
+Avalanche | U
+Landslide | U
+Typhoon | U
+Cyclone | U
+Mudslide | R
+Heat wave | R
+Hailstorm | Hail | R
+Sinkhole | R
+Thunderstorm | R
+Lightning | R
+Ice storm | R
+Dust storm | Sandstorm | R
+Monsoon | R
+Storm surge | R
+Rockslide | E
+Meteor strike | Asteroid impact | E
+Cold wave | Cold snap | E
+Flash flood | E
+Waterspout | E
+Lahar | E
+Derecho | L
+Limnic eruption | M
+
+## lab-0019 | g5 | Name something that conducts electricity
+Metal | C
+Copper | C
+Water | C
+Wire | Wires; copper wire | C
+Iron | C
+Silver | U
+Gold | U
+Aluminum | Aluminium; aluminum foil; tin foil | U
+Steel | U
+Salt water | seawater | U
+Human body | People; you | U
+Coin | Coins | U
+Lightning rod | R
+Paper clip | R
+Nail | R
+Key | Keys | R
+Spoon | Metal spoon | R
+Graphite | Pencil lead | R
+Brass | R
+Tin | R
+Nickel | R
+Zinc | R
+Lead | R
+Platinum | R
+Mercury | R
+Lemon | Lemon juice | R
+Potato | R
+Wet ground | Earth; ground; soil | E
+Bronze | E
+Titanium | E
+Carbon | E
+Tungsten | E
+Battery acid | E
+Plasma | E
+Trees | E
+Mud | E
+Graphene | L
+Superconductor | M
+
+## lab-0020 | g5 | Name a bone in the human body
+Skull | Cranium | C
+Rib | Ribs | C
+Femur | Thigh bone | C
+Spine | Backbone; vertebrae; vertebra | C
+Jaw | Jawbone; mandible | U
+Collarbone | Clavicle | U
+Kneecap | Patella | U
+Hip bone | Pelvis | U
+Shoulder blade | Scapula | U
+Tibia | Shinbone | U
+Humerus | Funny bone | U
+Fibula | R
+Radius | R
+Ulna | R
+Breastbone | Sternum | R
+Tailbone | Coccyx | R
+Phalanges | Finger bones; toe bones | R
+Hyoid | E
+Carpals | Wrist bones | E
+Metacarpals | E
+Tarsals | Ankle bones | E
+Metatarsals | E
+Sacrum | E
+Stirrup | Stapes | E
+Anvil | Incus | E
+Hammer | Malleus | E
+Cheekbone | Zygomatic bone | E
+Calcaneus | Heel bone | E
+Talus | E
+Maxilla | Upper jaw | E
+Nasal bone | E
+Atlas | E
+Axis | E
+Ilium | E
+Ischium | E
+Pubis | E
+Scaphoid | E
+Frontal bone | E
+Parietal bone | E
+Occipital bone | E
+Temporal bone | E
+Sphenoid | L
+Ethmoid | L
+Hamate | M
+
+## lab-0021 | g6 | Name a gemstone
+Diamond | Diamonds | C
+Ruby | Rubies | C
+Emerald | Emeralds | C
+Sapphire | Sapphires | C
+Pearl | Pearls | C
+Amethyst | U
+Opal | U
+Topaz | U
+Jade | U
+Turquoise | U
+Garnet | U
+Aquamarine | U
+Quartz | Rose quartz | R
+Onyx | R
+Amber | R
+Peridot | R
+Citrine | R
+Tanzanite | R
+Moonstone | R
+Lapis lazuli | R
+Tourmaline | R
+Agate | R
+Jasper | R
+Coral | R
+Tiger's eye | E
+Zircon | E
+Alexandrite | E
+Malachite | E
+Spinel | E
+Bloodstone | E
+Obsidian | E
+Jet | E
+Beryl | E
+Morganite | E
+Carnelian | E
+Kunzite | E
+Iolite | E
+Chrysoberyl | E
+Sunstone | E
+Labradorite | E
+Rhodochrosite | E
+Hematite | E
+Painite | L
+Benitoite | M
+
+## lab-0022 | g6 | Name a form of energy
+Heat | Thermal energy; thermal | C
+Light | Light energy | C
+Sound | Sound energy | C
+Electrical | Electricity; electrical energy; electric | C
+Kinetic | Kinetic energy; motion | C
+Potential | Potential energy | C
+Chemical | Chemical energy | U
+Nuclear | Nuclear energy; atomic energy | U
+Mechanical | Mechanical energy | U
+Solar | Solar energy | U
+Wind | Wind energy | U
+Gravitational potential | Gravitational energy | R
+Elastic potential | Elastic energy; elastic | R
+Magnetic | Magnetic energy | R
+Radiant | Radiant energy; electromagnetic | R
+Geothermal | R
+Hydroelectric | Hydro; water energy | R
+Tidal | E
+Wave | Wave energy | E
+Ionization | Ionization energy | E
+Rest mass energy | Mass energy | L
+Dark energy | M
+
+## lab-0023 | g6 | Name a famous scientist
+Albert Einstein | Einstein | C
+Isaac Newton | Newton | C
+Marie Curie | Curie; Madame Curie | C
+Charles Darwin | Darwin | C
+Galileo | Galileo Galilei | C
+Thomas Edison | Edison | C
+Nikola Tesla | Tesla | U
+Stephen Hawking | Hawking | U
+Benjamin Franklin | Franklin | U
+Louis Pasteur | Pasteur | U
+Nicolaus Copernicus | Copernicus | U
+Gregor Mendel | Mendel | U
+Leonardo da Vinci | Da Vinci; Leonardo | U
+Archimedes | U
+Aristotle | U
+Michael Faraday | Faraday | R
+Johannes Kepler | Kepler | R
+Niels Bohr | Bohr | R
+Dmitri Mendeleev | Mendeleev | R
+Alexander Fleming | Fleming | R
+Rosalind Franklin | R
+George Washington Carver | Carver | R
+Jane Goodall | Goodall | R
+Carl Sagan | Sagan | R
+Edwin Hubble | Hubble | R
+Alexander Graham Bell | Graham Bell; Bell | R
+Robert Hooke | Hooke | R
+Rachel Carson | Carson | R
+Antoine Lavoisier | Lavoisier | R
+James Watson | Watson | R
+Francis Crick | Crick | R
+Ernest Rutherford | Rutherford | R
+Max Planck | Planck | R
+Pythagoras | R
+Euclid | E
+Hippocrates | E
+Ada Lovelace | Lovelace | E
+Alan Turing | Turing | E
+Edward Jenner | Jenner | E
+Robert Boyle | Boyle | E
+John Dalton | Dalton | E
+James Clerk Maxwell | Maxwell | E
+Richard Feynman | Feynman | E
+Werner Heisenberg | Heisenberg | E
+Erwin Schrodinger | Schrodinger | E
+Enrico Fermi | Fermi | E
+J. Robert Oppenheimer | Oppenheimer | E
+Tycho Brahe | Brahe | E
+Antonie van Leeuwenhoek | Leeuwenhoek; van Leeuwenhoek | E
+Carl Linnaeus | Linnaeus | E
+Alfred Wegener | Wegener | E
+Alessandro Volta | Volta | E
+Andre-Marie Ampere | Ampere | E
+James Watt | Watt | E
+Blaise Pascal | Pascal | E
+Lise Meitner | Meitner | E
+Mae Jemison | Jemison | E
+Katherine Johnson | E
+Barbara McClintock | McClintock | E
+Ibn al-Haytham | Alhazen | L
+Emmy Noether | Noether | L
+Henrietta Leavitt | Leavitt | M
+
+## lab-0024 | g6 | Name a piece of lab equipment
+Microscope | C
+Beaker | Beakers | C
+Test tube | Test tubes | C
+Bunsen burner | Burner | C
+Goggles | Safety goggles; safety glasses | C
+Thermometer | C
+Flask | Erlenmeyer flask; conical flask | U
+Graduated cylinder | Measuring cylinder | U
+Pipette | Dropper; eyedropper | U
+Petri dish | Petri dishes | U
+Scale | Balance; electronic balance | U
+Lab coat | U
+Gloves | U
+Funnel | U
+Test tube rack | U
+Magnifying glass | Hand lens | U
+Tongs | R
+Ring stand | Retort stand | R
+Clamp | R
+Stirring rod | Glass rod | R
+Spatula | Scoopula | R
+Tripod | R
+Wire gauze | Gauze | R
+Burette | Buret | R
+Mortar and pestle | Mortar; pestle | R
+Hot plate | R
+Slide | Microscope slide | R
+Watch glass | R
+Wash bottle | R
+Filter paper | R
+Stopwatch | Timer | R
+Ruler | Meter stick | R
+Evaporating dish | R
+Crucible | R
+Test tube holder | R
+Fume hood | R
+Volumetric flask | E
+Centrifuge | E
+Spring scale | Newton meter | E
+pH meter | E
+Litmus paper | E
+Thermometer probe | E
+Eyewash station | E
+Fire extinguisher | E
+Fire blanket | E
+Desiccator | E
+Condenser | E
+Round-bottom flask | E
+Triple beam balance | E
+Incubator | E
+Autoclave | E
+Spectrophotometer | E
+Glass slide cover | Cover slip | E
+Pipette bulb | E
+Clay triangle | L
+Kipp's apparatus | M
+
+## lab-0025 | g7 | Name a chemical element
+Oxygen | O | C
+Hydrogen | H | C
+Carbon | C | C
+Gold | Au | C
+Iron | Fe | C
+Helium | He | C
+Nitrogen | N | C
+Silver | Ag | C
+Copper | Cu | U
+Sodium | Na | U
+Calcium | Ca | U
+Aluminum | Aluminium; Al | U
+Chlorine | Cl | U
+Lead | Pb | U
+Uranium | U | U
+Neon | Ne | U
+Potassium | K | U
+Mercury | Hg | U
+Zinc | Zn | U
+Magnesium | Mg | U
+Sulfur | Sulphur; S | U
+Lithium | Li | U
+Platinum | Pt | U
+Tin | Sn | U
+Silicon | Si | U
+Phosphorus | P | R
+Fluorine | F | R
+Iodine | I | R
+Nickel | Ni | R
+Titanium | Ti | R
+Argon | Ar | R
+Plutonium | Pu | R
+Radon | Rn | R
+Cobalt | Co | R
+Tungsten | W | R
+Chromium | Cr | R
+Krypton | Kr | R
+Xenon | Xe | R
+Beryllium | Be | R
+Boron | B | R
+Manganese | Mn | R
+Radium | Ra | R
+Bromine | Br | R
+Cesium | Caesium; Cs | E
+Arsenic | As | E
+Barium | Ba | E
+Bismuth | Bi | E
+Cadmium | Cd | E
+Gallium | Ga | E
+Germanium | Ge | E
+Selenium | Se | E
+Strontium | Sr | E
+Antimony | Sb | E
+Osmium | Os | E
+Iridium | Ir | E
+Palladium | Pd | E
+Rhodium | Rh | E
+Ruthenium | Ru | E
+Vanadium | V | E
+Scandium | Sc | E
+Rubidium | Rb | E
+Yttrium | Y | E
+Zirconium | Zr | E
+Niobium | Nb | E
+Molybdenum | Mo | E
+Technetium | Tc | E
+Indium | In | E
+Tellurium | Te | E
+Hafnium | Hf | E
+Tantalum | Ta | E
+Rhenium | Re | E
+Thallium | Tl | E
+Polonium | Po | E
+Astatine | At | E
+Francium | Fr | E
+Actinium | Ac | E
+Thorium | Th | E
+Protactinium | Pa | E
+Neptunium | Np | E
+Americium | Am | E
+Curium | Cm | E
+Berkelium | Bk | E
+Californium | Cf | E
+Einsteinium | Es | E
+Fermium | Fm | E
+Mendelevium | Md | E
+Nobelium | No | E
+Lawrencium | Lr | E
+Rutherfordium | Rf | E
+Dubnium | Db | E
+Seaborgium | Sg | E
+Bohrium | Bh | E
+Hassium | Hs | E
+Meitnerium | Mt | E
+Darmstadtium | Ds | E
+Roentgenium | Rg | E
+Copernicium | Cn | E
+Nihonium | Nh | E
+Flerovium | Fl | E
+Moscovium | Mc | M
+Livermorium | Lv | E
+Lanthanum | La | E
+Cerium | Ce | E
+Praseodymium | Pr | E
+Neodymium | Nd | E
+Promethium | Pm | E
+Samarium | Sm | E
+Europium | Eu | E
+Gadolinium | Gd | E
+Terbium | Tb | E
+Dysprosium | Dy | E
+Holmium | Ho | E
+Erbium | Er | E
+Thulium | Tm | E
+Ytterbium | Yb | E
+Lutetium | Lu | E
+Tennessine | Ts | L
+Oganesson | Og | L
+
+## lab-0026 | g7 | Name a part of a cell
+Nucleus | Nuclei | C
+Cell membrane | Membrane; plasma membrane | C
+Cytoplasm | C
+Mitochondria | Mitochondrion | C
+Cell wall | C
+Chloroplast | Chloroplasts | C
+Vacuole | Vacuoles | U
+Ribosome | Ribosomes | U
+Endoplasmic reticulum | ER; rough ER; smooth ER | U
+Golgi apparatus | Golgi body; Golgi | U
+Lysosome | Lysosomes | U
+Nucleolus | U
+DNA | R
+Chromosomes | Chromosome | R
+Nuclear membrane | Nuclear envelope | R
+Centriole | Centrioles | R
+Cytoskeleton | R
+Vesicle | Vesicles | R
+Flagellum | Flagella | R
+Cilia | Cilium | R
+Chromatin | R
+Centrosome | R
+Peroxisome | Peroxisomes | E
+Nuclear pore | Nuclear pores | E
+Microtubules | Microtubule | E
+Cytosol | E
+Plasmid | Plasmids | E
+Pili | Pilus | E
+Capsule | E
+Genes | Gene | E
+RNA | E
+Microfilaments | Actin filaments | E
+Central vacuole | E
+Contractile vacuole | E
+Plastid | Plastids | E
+Amyloplast | L
+Glyoxysome | M
+
+## lab-0027 | g7 | Name a metal or metal alloy
+Gold | C
+Silver | C
+Iron | C
+Copper | C
+Aluminum | Aluminium | C
+Steel | C
+Bronze | U
+Brass | U
+Platinum | U
+Lead | U
+Tin | U
+Zinc | U
+Titanium | U
+Nickel | U
+Mercury | U
+Stainless steel | R
+Chromium | Chrome | R
+Tungsten | R
+Magnesium | R
+Sodium | R
+Potassium | R
+Lithium | R
+Calcium | R
+Cobalt | R
+Uranium | R
+Plutonium | R
+Pewter | R
+Cast iron | R
+Wrought iron | R
+Manganese | R
+Palladium | R
+Sterling silver | R
+Solder | E
+White gold | E
+Rose gold | E
+Osmium | E
+Iridium | E
+Rhodium | E
+Cadmium | E
+Bismuth | E
+Gallium | E
+Indium | E
+Barium | E
+Beryllium | E
+Vanadium | E
+Molybdenum | E
+Cesium | Caesium | E
+Rubidium | E
+Strontium | E
+Zirconium | E
+Tantalum | E
+Niobium | E
+Thorium | E
+Radium | E
+Francium | E
+Neodymium | E
+Europium | E
+Lanthanum | E
+Cerium | E
+Hafnium | E
+Rhenium | E
+Thallium | E
+Scandium | E
+Yttrium | E
+Electrum | E
+Duralumin | E
+Nichrome | L
+Invar | M
+
+## lab-0028 | g7 | Name a unit of measurement used in science
+Meter | Metre; meters; m | C
+Gram | Grams; g | C
+Kilogram | Kilograms; kg | C
+Liter | Litre; liters; L | C
+Second | Seconds; s | C
+Celsius | Degrees Celsius | C
+Centimeter | Centimetre; cm | U
+Kilometer | Kilometre; km | U
+Millimeter | Millimetre; mm | U
+Milliliter | Millilitre; ml | U
+Fahrenheit | Degrees Fahrenheit | U
+Kelvin | K | U
+Newton | Newtons; N | U
+Joule | Joules; J | U
+Watt | Watts; W | U
+Volt | Volts; V | U
+Minute | Minutes | U
+Hour | Hours | U
+Ampere | Amp; amps; A | R
+Ohm | Ohms | R
+Calorie | Calories | R
+Mole | Moles; mol | R
+Hertz | Hz | R
+Pascal | Pascals; Pa | R
+Light-year | light years | R
+Milligram | mg | R
+Micrometer | Micron | R
+Nanometer | nm | R
+Decibel | Decibels; dB | R
+Kilowatt | kW | R
+Kilojoule | kJ | R
+Coulomb | Coulombs | R
+Astronomical unit | AU | R
+Atmosphere | atm | R
+Candela | E
+Tesla | E
+Farad | E
+Weber | E
+Henry | E
+Becquerel | E
+Gray | E
+Sievert | E
+Lumen | E
+Lux | E
+Watt-hour | Kilowatt-hour; kWh | E
+Electronvolt | eV | E
+Bar | Millibar | E
+Parsec | E
+Angstrom | E
+Cubic centimeter | cc | E
+Radian | E
+Degree | Degrees | E
+Inch | E
+Foot | Feet | E
+Pound | E
+Mile | E
+Steradian | L
+Katal | M
+
+## lab-0029 | g8 | Name a moon in our solar system
+The Moon | Luna; Earth's moon; our moon | C
+Titan | C
+Europa | C
+Io | C
+Ganymede | C
+Callisto | U
+Phobos | U
+Deimos | U
+Triton | U
+Enceladus | U
+Charon | U
+Mimas | R
+Oberon | R
+Titania | R
+Miranda | R
+Ariel | R
+Umbriel | R
+Rhea | R
+Iapetus | R
+Dione | R
+Tethys | R
+Hyperion | E
+Phoebe | E
+Nereid | E
+Proteus | E
+Janus | E
+Epimetheus | E
+Pandora | E
+Prometheus | E
+Puck | E
+Amalthea | E
+Himalia | E
+Thebe | E
+Metis | E
+Adrastea | E
+Pan | E
+Atlas | E
+Nix | E
+Hydra | E
+Kerberos | E
+Styx | E
+Dysnomia | E
+Larissa | E
+Galatea | E
+Despina | E
+Thalassa | E
+Naiad | E
+Cordelia | E
+Ophelia | E
+Bianca | E
+Cressida | E
+Desdemona | E
+Juliet | E
+Portia | E
+Rosalind | E
+Belinda | E
+Sycorax | E
+Caliban | E
+Hi'iaka | E
+Namaka | E
+Elara | E
+Pasiphae | E
+Carme | E
+Ananke | E
+Sinope | E
+Lysithea | E
+Leda | E
+Daphnis | E
+Calypso | E
+Telesto | E
+Helene | E
+Halimede | L
+Margaret | M
+
+## lab-0030 | g8 | Name a tool scientists use to measure something
+Thermometer | C
+Ruler | Meter stick | C
+Scale | Balance; weighing scale | C
+Stopwatch | Timer; clock | C
+Measuring tape | Tape measure | C
+Graduated cylinder | Measuring cylinder | U
+Barometer | U
+Anemometer | U
+Rain gauge | U
+Measuring cup | Measuring jug | U
+Beaker | U
+Protractor | U
+Speedometer | U
+Compass | U
+Spring scale | Newton meter; force meter | U
+Hygrometer | R
+Seismograph | Seismometer | R
+Weather vane | Wind vane | R
+Voltmeter | R
+Ammeter | R
+Multimeter | R
+Odometer | R
+pH meter | pH paper; litmus paper | R
+Caliper | Calipers; vernier caliper | R
+Micrometer | Micrometer screw gauge | R
+Triple beam balance | R
+Pipette | R
+Burette | Buret | R
+Sound level meter | Decibel meter | R
+Light meter | R
+Geiger counter | R
+Altimeter | R
+Sundial | R
+Ohmmeter | E
+Galvanometer | E
+Pedometer | E
+Manometer | E
+Sextant | E
+Hydrometer | E
+Spectrometer | Spectroscope | E
+Oscilloscope | E
+Calorimeter | E
+Thermostat | E
+Radar | E
+Sonar | E
+Psychrometer | E
+Theodolite | E
+Densitometer | E
+Viscometer | E
+Pyranometer | L
+Ombrometer | M
+
+## lab-0031 | g8 | Name a system of the human body
+notes: The organ systems taught in school.
+Digestive system | Digestive | C
+Respiratory system | Respiratory | C
+Circulatory system | Circulatory; cardiovascular system; cardiovascular | C
+Nervous system | Nervous | C
+Skeletal system | Skeletal | C
+Muscular system | Muscular | U
+Immune system | Immune | U
+Reproductive system | Reproductive | U
+Endocrine system | Endocrine | R
+Excretory system | Excretory; urinary system; urinary | R
+Integumentary system | Integumentary; skin system | R
+Lymphatic system | Lymphatic | L
+
+## lab-0032 | g8 | Name a constellation
+Orion | Orion the Hunter | C
+Ursa Major | Great Bear; Big Dipper | C
+Ursa Minor | Little Bear; Little Dipper | C
+Leo | C
+Scorpius | Scorpio | C
+Cassiopeia | U
+Gemini | U
+Taurus | U
+Aries | U
+Cancer | U
+Virgo | U
+Libra | U
+Sagittarius | U
+Capricornus | Capricorn | U
+Aquarius | U
+Pisces | U
+Pegasus | U
+Draco | U
+Andromeda | R
+Cygnus | Northern Cross | R
+Perseus | R
+Hercules | R
+Lyra | R
+Canis Major | Great Dog | R
+Canis Minor | Little Dog | R
+Southern Cross | Crux | R
+Aquila | R
+Cepheus | R
+Centaurus | R
+Ophiuchus | R
+Bootes | R
+Auriga | R
+Phoenix | R
+Hydra | R
+Lepus | E
+Monoceros | E
+Corona Borealis | E
+Corona Australis | E
+Delphinus | E
+Lupus | E
+Columba | E
+Eridanus | E
+Carina | E
+Vela | E
+Puppis | E
+Pavo | E
+Grus | E
+Tucana | E
+Cetus | E
+Camelopardalis | E
+Lynx | E
+Vulpecula | E
+Sagitta | E
+Serpens | E
+Triangulum | E
+Coma Berenices | E
+Canes Venatici | E
+Corvus | E
+Crater | E
+Musca | E
+Ara | E
+Lacerta | E
+Fornax | E
+Sculptor | E
+Indus | E
+Dorado | E
+Volans | E
+Mensa | L
+Microscopium | L
+Antlia | M
+
+## lab-0033 | g9 | Name an acid
+Hydrochloric acid | HCl; hydrochloric | C
+Sulfuric acid | Sulphuric acid; H2SO4; sulfuric | C
+Citric acid | Citric | C
+Vinegar | Acetic acid; ethanoic acid | C
+Nitric acid | HNO3; nitric | C
+Lemon juice | U
+Lactic acid | Lactic | U
+Stomach acid | Gastric acid | U
+Carbonic acid | Carbonic | U
+Ascorbic acid | Vitamin C | U
+Phosphoric acid | Phosphoric | U
+Amino acid | Amino acids | U
+DNA | Deoxyribonucleic acid | U
+Battery acid | U
+Formic acid | Methanoic acid | R
+Hydrofluoric acid | HF | R
+Boric acid | R
+Malic acid | R
+Tartaric acid | R
+Oxalic acid | R
+Folic acid | R
+Uric acid | R
+RNA | Ribonucleic acid | R
+Fatty acid | Fatty acids | R
+Salicylic acid | R
+Acetylsalicylic acid | Aspirin | R
+Hydrobromic acid | E
+Hydroiodic acid | E
+Perchloric acid | E
+Hypochlorous acid | E
+Nitrous acid | E
+Sulfurous acid | E
+Benzoic acid | E
+Butyric acid | E
+Propionic acid | E
+Oleic acid | E
+Stearic acid | E
+Palmitic acid | E
+Glycolic acid | E
+Hyaluronic acid | E
+Hydrocyanic acid | E
+Chromic acid | E
+Tannic acid | E
+Fluoroantimonic acid | L
+Aqua regia | M
+
+## lab-0034 | g9 | Name a type of chemical reaction
+Combustion | Burning | C
+Synthesis | Combination | C
+Decomposition | C
+Single replacement | Single displacement | C
+Double replacement | Double displacement | C
+Neutralization | Acid-base | C
+Oxidation | U
+Reduction | U
+Redox | Oxidation-reduction | U
+Photosynthesis | U
+Rusting | Corrosion | U
+Exothermic | U
+Endothermic | U
+Precipitation | U
+Cellular respiration | Respiration | U
+Fermentation | R
+Polymerization | R
+Hydrolysis | R
+Esterification | R
+Saponification | R
+Electrolysis | R
+Dehydration | Condensation reaction | R
+Substitution | R
+Addition | R
+Elimination | R
+Hydrogenation | R
+Digestion | R
+Cooking | Baking | R
+Nuclear fission | Fission | E
+Nuclear fusion | Fusion | E
+Isomerization | E
+Catalysis | Catalytic reaction | E
+Reversible reaction | E
+Chain reaction | E
+Decay | Rotting | E
+Halogenation | E
+Nitration | E
+Cracking | E
+Thermite reaction | Thermite | L
+Disproportionation | M
+
+## lab-0035 | g9 | Name a hormone
+Insulin | C
+Adrenaline | Epinephrine | C
+Testosterone | C
+Estrogen | Oestrogen | C
+Growth hormone | HGH; somatotropin | C
+Cortisol | U
+Melatonin | U
+Serotonin | U
+Dopamine | U
+Oxytocin | U
+Thyroxine | Thyroid hormone; T4 | U
+Progesterone | U
+Glucagon | U
+Endorphins | Endorphin | R
+Noradrenaline | Norepinephrine | R
+Leptin | R
+Ghrelin | R
+Prolactin | R
+Calcitonin | R
+Parathyroid hormone | PTH | R
+Antidiuretic hormone | ADH; vasopressin | R
+Aldosterone | R
+FSH | Follicle-stimulating hormone | R
+LH | Luteinizing hormone | R
+TSH | Thyroid-stimulating hormone | R
+ACTH | Adrenocorticotropic hormone | R
+Triiodothyronine | T3 | E
+Erythropoietin | EPO | E
+Gastrin | E
+Secretin | E
+Cholecystokinin | CCK | E
+hCG | Human chorionic gonadotropin | E
+Relaxin | E
+Renin | E
+Thymosin | E
+Somatostatin | E
+Inhibin | E
+GnRH | Gonadotropin-releasing hormone | E
+Calcitriol | Vitamin D | E
+Atrial natriuretic peptide | ANP | L
+Motilin | M
+
+## lab-0036 | g9 | Name a chemical compound by its common name
+notes: Everyday names of compounds, with their chemical names as aliases.
+Water | H2O | C
+Salt | Table salt; sodium chloride; NaCl | C
+Sugar | Sucrose; table sugar | C
+Carbon dioxide | CO2 | C
+Baking soda | Sodium bicarbonate; bicarbonate of soda; NaHCO3 | C
+Vinegar | Acetic acid | C
+Ammonia | NH3 | U
+Bleach | Sodium hypochlorite | U
+Rust | Iron oxide | U
+Chalk | Calcium carbonate; limestone; CaCO3 | U
+Glucose | U
+Methane | CH4 | U
+Hydrogen peroxide | H2O2 | U
+Alcohol | Ethanol | U
+Carbon monoxide | CO | U
+Ozone | O3 | U
+Lye | Sodium hydroxide; caustic soda; NaOH | R
+Quicklime | Calcium oxide; lime | R
+Slaked lime | Calcium hydroxide | R
+Epsom salt | Magnesium sulfate | R
+Laughing gas | Nitrous oxide | R
+Dry ice | Solid carbon dioxide | R
+Plaster of Paris | Gypsum; calcium sulfate | R
+Washing soda | Sodium carbonate | R
+Fructose | Fruit sugar | R
+Lactose | Milk sugar | R
+Propane | R
+Butane | R
+Aspirin | R
+Caffeine | R
+Nicotine | R
+Cholesterol | R
+Starch | R
+Cellulose | R
+Rubbing alcohol | Isopropyl alcohol | R
+Muriatic acid | Hydrochloric acid | R
+Battery acid | Sulfuric acid | R
+Silica | Sand; silicon dioxide | R
+Borax | E
+Saltpeter | Potassium nitrate | E
+Blue vitriol | Copper sulfate | E
+Milk of magnesia | Magnesium hydroxide | E
+Cream of tartar | Potassium bitartrate | E
+Acetone | Nail polish remover | E
+Formaldehyde | E
+Fool's gold | Iron pyrite; pyrite | E
+Alum | E
+Wood alcohol | Methanol | E
+Potash | Potassium carbonate | E
+Glycerin | Glycerol | E
+Freon | E
+Calomel | Mercury chloride | L
+Oil of vitriol | M
+
+## lab-0037 | g10 | Name a subatomic particle
+Proton | Protons | C
+Neutron | Neutrons | C
+Electron | Electrons | C
+Quark | Quarks | U
+Photon | Photons | U
+Neutrino | Neutrinos | U
+Positron | Antielectron | U
+Higgs boson | Higgs | U
+Muon | R
+Tau | Tauon | R
+Gluon | R
+Up quark | R
+Down quark | R
+Strange quark | R
+Charm quark | R
+Top quark | R
+Bottom quark | Beauty quark | R
+Antiproton | R
+Antineutron | R
+Boson | Bosons | R
+Fermion | Fermions | R
+Hadron | Hadrons | R
+Lepton | Leptons | R
+Meson | Mesons | R
+Baryon | Baryons | R
+W boson | W | E
+Z boson | Z | E
+Pion | Pi meson | E
+Kaon | K meson | E
+Antineutrino | E
+Electron neutrino | E
+Muon neutrino | E
+Tau neutrino | E
+Alpha particle | E
+Beta particle | E
+Antiquark | E
+Lambda baryon | Lambda | E
+Sigma baryon | E
+Xi baryon | E
+Omega baryon | E
+Eta meson | E
+J/psi meson | J/psi | E
+Deuteron | E
+Nucleon | Nucleons | E
+Tetraquark | L
+Pentaquark | M
+
+## lab-0038 | g10 | Name a part of the brain
+Cerebrum | C
+Cerebellum | C
+Brain stem | C
+Frontal lobe | C
+Hippocampus | U
+Amygdala | U
+Hypothalamus | U
+Thalamus | U
+Medulla oblongata | Medulla | U
+Pons | U
+Temporal lobe | U
+Parietal lobe | U
+Occipital lobe | U
+Cerebral cortex | Cortex | U
+Corpus callosum | U
+Pituitary gland | Pituitary | R
+Pineal gland | Pineal | R
+Midbrain | Mesencephalon | R
+Left hemisphere | R
+Right hemisphere | R
+Prefrontal cortex | R
+Motor cortex | R
+Sensory cortex | Somatosensory cortex | R
+Broca's area | Broca | R
+Wernicke's area | Wernicke | R
+Limbic system | R
+Basal ganglia | R
+Gray matter | Grey matter | R
+White matter | R
+Ventricles | Ventricle | R
+Meninges | E
+Visual cortex | E
+Auditory cortex | E
+Insula | E
+Cingulate gyrus | E
+Striatum | E
+Caudate nucleus | E
+Putamen | E
+Substantia nigra | E
+Olfactory bulb | E
+Fornix | E
+Optic chiasm | E
+Neurons | Neuron | E
+Gyrus | Gyri | E
+Sulcus | Sulci | E
+Choroid plexus | E
+Reticular formation | E
+Claustrum | L
+Habenula | M
+
+## lab-0039 | g10 | Name a scientific law or theory
+Gravity | Law of gravity; theory of gravity; universal gravitation | C
+Newton's laws of motion | Newtons laws; laws of motion; Newton's first law; Newton's second law; Newton's third law | C
+Theory of relativity | Relativity; general relativity; special relativity | C
+Evolution | Theory of evolution; natural selection | C
+Big Bang theory | Big Bang | C
+Cell theory | U
+Atomic theory | U
+Plate tectonics | Continental drift | U
+Conservation of energy | Law of conservation of energy | U
+Conservation of mass | Law of conservation of mass | U
+Germ theory | Germ theory of disease | U
+Ohm's law | U
+Boyle's law | U
+Charles's law | Charles law | U
+Quantum theory | Quantum mechanics | U
+Laws of thermodynamics | Thermodynamics; first law of thermodynamics; second law of thermodynamics | U
+Archimedes' principle | R
+Hooke's law | R
+Kepler's laws | R
+Bernoulli's principle | R
+Pascal's law | Pascal's principle | R
+Mendel's laws | Laws of inheritance; Mendelian inheritance | R
+Heliocentric theory | Heliocentrism | R
+Periodic law | R
+Law of conservation of momentum | Conservation of momentum | R
+Snell's law | R
+Coulomb's law | R
+Avogadro's law | R
+Gay-Lussac's law | R
+Ideal gas law | R
+Hubble's law | R
+Doppler effect | R
+Law of reflection | R
+Heisenberg uncertainty principle | Uncertainty principle | E
+Pauli exclusion principle | Exclusion principle | E
+Dalton's law | E
+Faraday's law | E
+Lenz's law | E
+Kirchhoff's laws | E
+Le Chatelier's principle | E
+Law of definite proportions | E
+Law of multiple proportions | E
+Hess's law | Hess law | E
+Graham's law | E
+Henry's law | E
+Hardy-Weinberg principle | Hardy Weinberg | E
+String theory | E
+Chaos theory | E
+Superposition principle | E
+Stefan-Boltzmann law | E
+Wien's law | E
+Planck's law | E
+Law of superposition | E
+Uniformitarianism | E
+Endosymbiotic theory | Endosymbiosis | L
+Torricelli's law | M
+
+## lab-0040 | g10 | Name a chemical element named after a place or a person
+Einsteinium | C
+Curium | C
+Americium | C
+Californium | C
+Francium | C
+Germanium | U
+Polonium | U
+Nobelium | U
+Mendelevium | U
+Europium | U
+Berkelium | U
+Copernicium | U
+Gallium | R
+Scandium | R
+Fermium | R
+Rutherfordium | R
+Bohrium | R
+Meitnerium | R
+Seaborgium | R
+Lawrencium | R
+Roentgenium | R
+Flerovium | R
+Nihonium | R
+Moscovium | R
+Tennessine | R
+Livermorium | R
+Darmstadtium | R
+Dubnium | R
+Hassium | R
+Oganesson | R
+Gadolinium | R
+Samarium | R
+Ruthenium | R
+Lutetium | M
+Hafnium | R
+Rhenium | R
+Magnesium | E
+Manganese | E
+Strontium | E
+Copper | E
+Yttrium | E
+Ytterbium | E
+Terbium | E
+Erbium | E
+Holmium | E
+Thulium | L
