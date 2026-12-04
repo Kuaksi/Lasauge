@@ -5,7 +5,7 @@ import type { RaceId } from "./races";
  * Special hits: every class strikes the raid boss its own way, and every race adds its own flourish.
  * Looks only: damage comes from how rare your answer is, nothing else.
  */
-export type ClassFx = "slam" | "shadow" | "fireball" | "lightning" | "volley";
+export type ClassFx = "slam" | "shadow" | "fireball" | "lightning" | "volley" | "genesis";
 export interface ClassSpecial { name: string; icon: string; fx: ClassFx; blurb: string; color: string }
 export const CLASS_SPECIALS: Record<ClassId, ClassSpecial> = {
   warrior: { name: "Earthshaker Slam", icon: "🛡", fx: "slam", blurb: "leaps high and slams down: the ground cracks in a shockwave", color: "#ffb347" },
@@ -25,5 +25,22 @@ export const RACE_FLOURISHES: Record<RaceId, RaceFlourish> = {
   goblin: { name: "Bomb Bonus", emoji: "💣", color: "#ffb000", blurb: "a little bomb goes BOOM" },
   undead: { name: "Plague Touch", emoji: "☠️", color: "#8dff6a", blurb: "green plague skulls" },
   halfling: { name: "Lucky Clover", emoji: "🍀", color: "#6fe36f", blurb: "four-leaf clovers everywhere" },
-  creator: { name: "Genesis", emoji: "✨", color: "#7fb8ff", blurb: "a burst of new stars" },
+  creator: { name: "Starfall", emoji: "🌟", color: "#7fb8ff", blurb: "a burst of new stars" },
 };
+
+/**
+ * The Creator doesn't use a class special: they rewrite the world. Space opens up, three little worlds orbit
+ * them, a pillar of light comes down and the target gets edited out of reality.
+ */
+export const CREATOR_SPECIAL: ClassSpecial = {
+  name: "Genesis",
+  icon: "✨",
+  fx: "genesis",
+  blurb: "opens up the cosmos, sends three worlds crashing down and rewrites the target with a pillar of light",
+  color: "#ffe9a8",
+};
+
+/** The special hit a hero uses: their class's, or Genesis for the Creator. */
+export function specialFor(cls: ClassId, race: RaceId | string): ClassSpecial {
+  return race === "creator" ? CREATOR_SPECIAL : CLASS_SPECIALS[cls];
+}

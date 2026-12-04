@@ -8,6 +8,9 @@ import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { ARENA } from "@/lib/arena/config";
 import { TIER_DEFS } from "@/lib/game/config";
 import { play } from "@/lib/client/sfx";
+import { StrikeScene } from "@/components/game/RaidStrikeScene";
+import { STRIKE_DAMAGE } from "@/lib/raid/config";
+import type { Tier } from "@/lib/game/config";
 import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 
 interface Look { appearance: Appearance; cls: ClassId; gear: EquippedTiers }
@@ -75,7 +78,7 @@ export function DuelClient({ duelId }: { duelId: string }) {
   if (error) return <p className="p-6 text-center">{error} <Link href="/arena" className="underline">Back to the arena</Link></p>;
   if (!state) return <p className="p-6 text-center font-pixel">Loading duel…</p>;
 
-  if (view === "trivia") return <TriviaRun duelId={duelId} onDone={onResolved} />;
+  if (view === "trivia") return <TriviaRun duelId={duelId} foe={state.foe} onDone={onResolved} />;
 
   const needAccept = state.side === "opponent" && !state.accepted && state.status === "open";
   const myDone = (state.myAnswers?.length ?? 0) >= (state.rounds ?? ARENA.triviaQuestions);
@@ -147,7 +150,8 @@ function AnswerCell({ a, hidden }: { a?: DuelAnswerView; hidden?: boolean }) {
 
 // ───────────── Trivia Duel questions ─────────────
 
-function TriviaRun({ duelId, onDone }: { duelId: string; onDone: (res: Resolved | null) => void }) {
+function TriviaRun({ duelId, foe, onDone }: { duelId: string; foe: DuelState["foe"]; onDone: (res: Resolved | null) => void }) {
+  const { hero } = useGame();
   const [q, setQ] = useState<{ index: number; rounds: number; prompt: string; msLeft: number; timerMs: number; at: number } | null>(null);
   const [text, setText] = useState("");
   const [msg, setMsg] = useState<string | null>(null);
@@ -218,6 +222,16 @@ function TriviaRun({ duelId, onDone }: { duelId: string; onDone: (res: Resolved 
         <div className="mt-2 h-2 overflow-hidden rounded bg-[#1a1626]"><div className="h-full bg-[#ffb13d] transition-[width] duration-200" style={{ width: `${(left / q.timerMs) * 100}%` }} /></div>
         <p className="mt-1 font-pixel text-[13px]">{Math.ceil(left / 1000)}s</p>
       </Panel>
+      {last && (
+        <StrikeScene
+          key={q.index}
+          attacker={hero}
+          target={{ kind: "hero", look: foe }}
+          tier={last.tier as Tier | null}
+          dealt={last.tier ? STRIKE_DAMAGE[last.tier as Tier] : 0}
+          caption={`Question ${q.index + 1}: you vs ${foe.name}`}
+        />
+      )}
       {last ? (
         <div className="text-center">
           <p className="font-pixel text-[16px]">{last.tier ? <>✓ {last.answer} <span className="border border-black px-1 text-[12px] text-[#1d2224]" style={{ background: tierColor(last.tier) }}>{tierLabel(last.tier)}</span></> : "✗ Time's up"}</p>

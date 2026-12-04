@@ -9,6 +9,8 @@ import type { Character, Prisma } from "@/generated/prisma/client";
 import { HttpError } from "./api";
 import { challenge as createChallenge, resolveDuel } from "./arena";
 import { db } from "./db";
+import { equippedTiers } from "./character";
+import { parseAppearance } from "@/lib/character/appearance";
 
 type Tx = Prisma.TransactionClient;
 const json = (v: unknown) => JSON.parse(JSON.stringify(v)) as Prisma.InputJsonValue;
@@ -101,7 +103,7 @@ export async function liveTriviaState(me: Character, id: string, now = new Date(
   if (!t.live) throw new HttpError(404, "That isn't a live duel.");
   const side = d.challengerId === me.id ? "challenger" : "opponent";
   const other = side === "challenger" ? "opponent" : "challenger";
-  const foe = await db.character.findUniqueOrThrow({ where: { id: side === "challenger" ? d.opponentId : d.challengerId } });
+  const foe = await db.character.findUniqueOrThrow({ where: { id: side === "challenger" ? d.opponentId : d.challengerId }, include: { items: { where: { equipped: true } } } });
   const L = t.live;
   const rounds = t.questionIds.length;
   const startAt = L?.startAt ? Date.parse(L.startAt) : null;
@@ -117,7 +119,7 @@ export async function liveTriviaState(me: Character, id: string, now = new Date(
     round: Math.min(L?.round ?? 0, rounds - 1),
     rounds,
     side,
-    foe: { id: foe.id, name: foe.name, cls: fromDbClass(foe.class), online: isOnline(foe.lastSeenAt, now.getTime()) },
+    foe: { id: foe.id, name: foe.name, cls: fromDbClass(foe.class), appearance: parseAppearance(foe.appearance), gear: equippedTiers(foe.items), online: isOnline(foe.lastSeenAt, now.getTime()) },
     prompt: q?.prompt ?? null,
     msUntilStart: startAt ? Math.max(0, startAt - now.getTime()) : null,
     msLeft: startAt && phase === "question" ? Math.max(0, startAt + TIMER_MS - now.getTime()) : 0,

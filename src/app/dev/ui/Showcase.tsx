@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { PetSprite } from "@/components/game/PetSprite";
-import { RaidStrikeScene } from "@/components/game/RaidStrikeScene";
+import { RaidStrikeScene, StrikeScene } from "@/components/game/RaidStrikeScene";
 import { CLASS_IDS } from "@/lib/character/classes";
 import { RACES, RACE_IDS, type RaceId } from "@/lib/character/races";
 import { DEFAULT_APPEARANCE } from "@/lib/character/appearance";
@@ -64,7 +64,7 @@ export function Showcase() {
 
       <Panel title="Special hits">
         <div className="mb-3 flex flex-wrap gap-1" data-testid="special-races">
-          {RACE_IDS.map((r) => (
+          {[...RACE_IDS, "creator" as const].map((r) => (
             <Button key={r} size="sm" variant={r === race ? "gold" : "dark"} onClick={() => { setRace(r); setReplay((x) => x + 1); }}>{r}</Button>
           ))}
           <Button size="sm" variant="blue" onClick={() => setReplay((x) => x + 1)}>Replay</Button>
@@ -77,6 +77,25 @@ export function Showcase() {
               strike={{ bossName: "Carnage", sprite: "raid-carnage", dealt: 1000, hp: 9000, maxHp: 21000, killed: false, tier: "mythic" }}
             />
           ))}
+        </div>
+        <div className="mt-3 grid gap-3 lg:grid-cols-2" data-testid="duel-hits">
+          <StrikeScene
+            key={`duel-a-${race}-${replay}`}
+            attacker={{ name: "You", cls: "wizard", appearance: { ...DEFAULT_APPEARANCE, race, skinTone: RACES[race].skinTones[0] }, gear: {} }}
+            target={{ kind: "hero", look: { name: "Rival", cls: "warrior", appearance: { ...DEFAULT_APPEARANCE, race: "orc", skinTone: 8 }, gear: {} } }}
+            tier="legendary"
+            dealt={700}
+            caption="Round 2: you win it!"
+          />
+          <StrikeScene
+            key={`duel-b-${race}-${replay}`}
+            flip
+            attacker={{ name: "Rival", cls: "warrior", appearance: { ...DEFAULT_APPEARANCE, race: "orc", skinTone: 8 }, gear: {} }}
+            target={{ kind: "hero", look: { name: "You", cls: "wizard", appearance: { ...DEFAULT_APPEARANCE, race, skinTone: RACES[race].skinTones[0] }, gear: {} } }}
+            tier="rare"
+            dealt={350}
+            caption="Round 3: Rival wins it"
+          />
         </div>
       </Panel>
 

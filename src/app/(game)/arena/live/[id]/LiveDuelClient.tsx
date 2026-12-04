@@ -8,6 +8,11 @@ import { CLASSES, type ClassId } from "@/lib/character/classes";
 import { TIER_DEFS } from "@/lib/game/config";
 import { LIVE } from "@/lib/live/config";
 import { play } from "@/lib/client/sfx";
+import { StrikeScene, type HeroLook } from "@/components/game/RaidStrikeScene";
+import { STRIKE_DAMAGE } from "@/lib/raid/config";
+import type { Tier } from "@/lib/game/config";
+import type { Appearance } from "@/lib/character/appearance";
+import type { EquippedTiers } from "@/lib/sprites/hero-manifest";
 
 interface Ans { answer: string | null; tier: string | null; ms: number }
 interface LiveState {
@@ -16,7 +21,7 @@ interface LiveState {
   round: number;
   rounds: number;
   side: "challenger" | "opponent";
-  foe: { id: string; name: string; cls: ClassId; online: boolean };
+  foe: { id: string; name: string; cls: ClassId; appearance: Appearance; gear: EquippedTiers; online: boolean };
   prompt: string | null;
   msUntilStart: number | null;
   msLeft: number;
@@ -169,7 +174,12 @@ export function LiveDuelClient({ duelId }: { duelId: string }) {
         </>
       )}
 
-      {s.phase === "reveal" && last && <RoundCard r={last} foe={s.foe.name} big />}
+      {s.phase === "reveal" && last && (
+        <>
+          <RoundStrike key={last.index} r={last} me={hero} foe={{ ...s.foe, pet: null }} />
+          <RoundCard r={last} foe={s.foe.name} big />
+        </>
+      )}
 
       {s.phase === "done" && (
         <Panel className="text-center">
@@ -190,6 +200,24 @@ export function LiveDuelClient({ duelId }: { duelId: string }) {
         </div>
       )}
     </div>
+  );
+}
+
+/** The round's winner hits the loser with their special hit (your opponent hits from the right). */
+function RoundStrike({ r, me, foe }: { r: LiveState["revealed"][number]; me: HeroLook; foe: HeroLook }) {
+  const foeWins = r.result === "foe";
+  const a = foeWins ? r.theirs : r.mine;
+  const tier = (a?.tier ?? null) as Tier | null;
+  const caption = r.result === "me" ? `Round ${r.index + 1}: you win it!` : foeWins ? `Round ${r.index + 1}: ${foe.name} wins it` : `Round ${r.index + 1}: tie!`;
+  return (
+    <StrikeScene
+      attacker={foeWins ? foe : me}
+      target={{ kind: "hero", look: foeWins ? me : foe }}
+      flip={foeWins}
+      tier={tier}
+      dealt={tier ? STRIKE_DAMAGE[tier] : 0}
+      caption={caption}
+    />
   );
 }
 
