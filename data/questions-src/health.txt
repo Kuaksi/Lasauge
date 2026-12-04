@@ -1,0 +1,1941 @@
+## gym-0001 | g1 | Name a sport
+Soccer | Football; association football | C
+Basketball | C
+Baseball | C
+Tennis | C
+Swimming | Swim | C
+American football | Gridiron | C
+Hockey | Ice hockey | C
+Volleyball | C
+Golf | C
+Running | Track; athletics; track and field | U
+Gymnastics | U
+Cycling | Biking; bike racing | U
+Skiing | U
+Softball | U
+Boxing | U
+Wrestling | U
+Rugby | U
+Cricket | U
+Bowling | Ten-pin bowling | U
+Badminton | U
+Table tennis | Ping pong | U
+Skateboarding | U
+Snowboarding | U
+Surfing | U
+Karate | U
+Lacrosse | R
+Ice skating | Figure skating; skating | R
+Field hockey | R
+Handball | R
+Dodgeball | R
+Rowing | Crew | R
+Fencing | R
+Diving | R
+Archery | R
+Judo | R
+Taekwondo | R
+Water polo | R
+Kickball | R
+Netball | R
+Horse riding | Horseback riding; equestrian | R
+Sailing | R
+Kayaking | Canoeing | R
+Climbing | Rock climbing | R
+Weightlifting | R
+Triathlon | R
+Marathon | R
+Squash | R
+Pickleball | R
+Curling | R
+Bobsled | Bobsleigh | R
+Ultimate frisbee | Ultimate | R
+Cheerleading | R
+Polo | E
+Rounders | E
+Darts | E
+Snooker | Pool; billiards | E
+Bobsledding | E
+Luge | E
+Biathlon | E
+Motor racing | Car racing; auto racing | E
+Hurling | E
+Gaelic football | E
+Australian rules football | Aussie rules | E
+Orienteering | L
+Korfball | L
+Sepak takraw | M
+
+## gym-0002 | g1 | Name a fruit for a healthy lunch
+Apple | Apples | C
+Banana | Bananas | C
+Orange | Oranges | C
+Grapes | Grape | C
+Strawberry | Strawberries | C
+Watermelon | Watermelons | C
+Pear | Pears | C
+Peach | Peaches | U
+Pineapple | Pineapples | U
+Blueberry | Blueberries | U
+Mango | Mangoes; mangos | U
+Cherry | Cherries | U
+Kiwi | Kiwis; kiwifruit | U
+Lemon | Lemons | U
+Plum | Plums | U
+Raspberry | Raspberries | U
+Clementine | Clementines; mandarin; mandarins; tangerine; tangerines; satsuma | U
+Melon | Cantaloupe; honeydew; honeydew melon | U
+Lime | Limes | R
+Apricot | Apricots | R
+Grapefruit | Grapefruits | R
+Blackberry | Blackberries | R
+Nectarine | Nectarines | R
+Papaya | Papayas | R
+Coconut | Coconuts | R
+Pomegranate | Pomegranates | R
+Avocado | Avocados | R
+Fig | Figs | R
+Cranberry | Cranberries | R
+Raisins | Raisin | R
+Dates | Date | R
+Tomato | Tomatoes | R
+Passion fruit | R
+Plantain | Plantains | R
+Guava | Guavas | E
+Lychee | Lychees; litchi | E
+Dragon fruit | Pitaya | E
+Star fruit | Carambola | E
+Persimmon | Persimmons | E
+Gooseberry | Gooseberries | E
+Currant | Currants; blackcurrant; redcurrant | E
+Kumquat | Kumquats | E
+Quince | Quinces | E
+Rhubarb | E
+Jackfruit | E
+Mulberry | Mulberries | E
+Elderberry | Elderberries | E
+Prune | Prunes | E
+Boysenberry | E
+Durian | E
+Rambutan | L
+Mangosteen | L
+Pawpaw | M
+
+## gym-0003 | g1 | Name a vegetable for a healthy dinner
+Carrot | Carrots | C
+Broccoli | C
+Peas | Pea; green peas | C
+Corn | Sweetcorn; corn on the cob | C
+Potato | Potatoes | C
+Green beans | Green bean; string beans; French beans | C
+Lettuce | C
+Tomato | Tomatoes | C
+Cucumber | Cucumbers | C
+Spinach | C
+Cauliflower | U
+Cabbage | U
+Onion | Onions | U
+Pepper | Peppers; bell pepper; bell peppers; capsicum | U
+Celery | U
+Zucchini | Courgette; courgettes | U
+Sweet potato | Sweet potatoes; yam; yams | U
+Mushroom | Mushrooms | U
+Brussels sprouts | Brussel sprouts; sprouts | U
+Asparagus | U
+Pumpkin | U
+Kale | U
+Eggplant | Aubergine | U
+Beet | Beets; beetroot | R
+Radish | Radishes | R
+Squash | Butternut squash | R
+Garlic | R
+Leek | Leeks | R
+Artichoke | Artichokes | R
+Turnip | Turnips | R
+Parsnip | Parsnips | R
+Okra | R
+Avocado | R
+Bok choy | Pak choi | R
+Chickpeas | Chickpea; garbanzo beans | R
+Lentils | Lentil | R
+Beans | Kidney beans; black beans | R
+Edamame | R
+Snow peas | Mangetout; sugar snap peas | R
+Arugula | Rocket | R
+Collard greens | Collards | E
+Swiss chard | Chard | E
+Fennel | E
+Kohlrabi | E
+Rutabaga | Swede | E
+Watercress | E
+Endive | E
+Bean sprouts | E
+Scallion | Spring onion; green onion | E
+Shallot | Shallots | E
+Cassava | Yuca | E
+Taro | E
+Celeriac | L
+Jicama | L
+Salsify | M
+
+## gym-0004 | g1 | Name a game you play on the playground
+Tag | Tig; it | C
+Hide and seek | C
+Hopscotch | C
+Jump rope | Skipping; skipping rope; jumping rope | C
+Four square | C
+Red Rover | C
+Duck Duck Goose | C
+Freeze tag | U
+Kickball | U
+Dodgeball | U
+Red Light Green Light | U
+Simon Says | U
+Tetherball | U
+Hot potato | U
+Marbles | U
+Hula hoop | Hula hooping | U
+Double Dutch | U
+Capture the flag | U
+What's the Time Mr Wolf | Mr Wolf | U
+Cops and robbers | R
+Leapfrog | R
+Sharks and minnows | R
+Statues | Musical statues | R
+Tug of war | R
+Wall ball | R
+Ring around the rosie | Ring a ring o' roses | R
+London Bridge | London Bridge is falling down | R
+Hand clapping games | Clapping games | R
+Rock paper scissors | Paper scissors rock | R
+Mother May I | R
+Sardines | R
+Kiss chase | R
+British bulldog | Bulldog | R
+Follow the leader | R
+Octopus | R
+Stuck in the mud | R
+Tunnel tag | R
+Grandmother's footsteps | E
+Fruit salad | E
+Tic-tac-toe | Noughts and crosses | E
+Jacks | E
+Elastics | Chinese jump rope | E
+Kick the can | E
+Ball tag | E
+Shadow tag | E
+Cat and mouse | E
+Sleeping lions | E
+Hula hoop race | E
+Sack race | E
+Egg and spoon race | E
+Three-legged race | E
+Mother hen | L
+Conkers | L
+Kabaddi | M
+
+## gym-0005 | g2 | Name a sport you play with a ball
+Soccer | Football; association football | C
+Basketball | C
+Baseball | C
+Tennis | C
+Volleyball | C
+American football | Gridiron | C
+Golf | C
+Softball | U
+Rugby | U
+Cricket | U
+Kickball | U
+Dodgeball | U
+Bowling | Ten-pin bowling | U
+Table tennis | Ping pong | U
+Handball | U
+Netball | U
+Water polo | U
+Lacrosse | U
+Field hockey | U
+Squash | R
+Pickleball | R
+Racquetball | R
+Polo | R
+Rounders | R
+Tetherball | R
+Four square | R
+Wall ball | R
+Beach volleyball | R
+Pool | Billiards; snooker | R
+Croquet | R
+Bocce | Bocce ball; petanque | R
+Australian rules football | Aussie rules | R
+Gaelic football | R
+Hurling | R
+Korfball | R
+Floorball | R
+Lawn bowls | Bowls | R
+Paintball | R
+Wiffle ball | Whiffle ball | R
+Stickball | E
+Sepak takraw | E
+Jai alai | E
+Goalball | E
+Fistball | E
+Tchoukball | E
+Teqball | E
+Footvolley | E
+Padel | E
+Bossaball | E
+Underwater rugby | L
+Shinty | L
+Pesäpallo | M
+
+## gym-0006 | g2 | Name a healthy snack
+Apple | Apples; apple slices | C
+Banana | Bananas | C
+Carrot sticks | Carrots; baby carrots | C
+Grapes | C
+Yogurt | Yoghurt | C
+Cheese | Cheese stick; string cheese | C
+Nuts | Mixed nuts | C
+Orange | Oranges; orange slices | U
+Celery sticks | Celery; ants on a log | U
+Almonds | U
+Popcorn | U
+Strawberries | Strawberry | U
+Berries | Blueberries | U
+Granola bar | Granola; cereal bar | U
+Peanut butter | U
+Crackers | Whole grain crackers | U
+Rice cakes | Rice cake | U
+Hummus | Hummus and veggies | U
+Trail mix | U
+Fruit salad | U
+Raisins | U
+Cucumber | Cucumber slices | U
+Smoothie | R
+Hard-boiled egg | Boiled egg; eggs | R
+Dried fruit | R
+Edamame | R
+Pear | R
+Watermelon | R
+Cherry tomatoes | Tomatoes | R
+Pretzels | R
+Cottage cheese | R
+Sunflower seeds | Seeds | R
+Pumpkin seeds | R
+Bell pepper strips | Pepper strips | R
+Oatmeal | Porridge | R
+Avocado toast | R
+Whole grain toast | Toast | R
+Walnuts | R
+Cashews | R
+Pistachios | R
+Kiwi | R
+Mango | R
+Peach | R
+Plums | R
+Clementine | Clementines | R
+Applesauce | R
+Milk | R
+Snap peas | Sugar snap peas | R
+Broccoli | E
+Kale chips | E
+Roasted chickpeas | E
+Seaweed snacks | Seaweed | E
+Greek yogurt | E
+Banana bread | E
+Fruit leather | E
+Energy balls | Energy bites | L
+Sliced radishes | L
+Chia pudding | M
+
+## gym-0007 | g2 | Name something you use to keep clean
+Soap | Bar of soap; hand soap | C
+Toothbrush | C
+Toothpaste | C
+Shampoo | C
+Towel | C
+Water | C
+Hand sanitizer | Sanitizer; hand gel | C
+Comb | U
+Hairbrush | Brush | U
+Conditioner | U
+Body wash | Shower gel | U
+Deodorant | U
+Floss | Dental floss | U
+Mouthwash | U
+Washcloth | Flannel; face cloth | U
+Tissues | Tissue; kleenex | U
+Sponge | Loofah | U
+Nail clippers | Nail clipper | U
+Toilet paper | Toilet roll | U
+Wet wipes | Wipes; baby wipes | R
+Bathtub | Bath | R
+Shower | R
+Sink | R
+Nail brush | R
+Cotton swabs | Cotton buds; q-tips | R
+Face wash | Cleanser | R
+Lotion | Moisturizer | R
+Razor | R
+Nail file | R
+Bath towel | R
+Hand towel | R
+Paper towel | Paper towels | R
+Laundry detergent | Detergent; washing powder | R
+Tongue scraper | R
+Bubble bath | R
+Antibacterial soap | E
+Shower cap | E
+Electric toothbrush | E
+Interdental brush | E
+Pumice stone | E
+Washing machine | E
+Hand dryer | E
+Bath bomb | E
+Toothpick | E
+Back scrubber | E
+Dry shampoo | L
+Bidet | L
+Tweezers | M
+
+## gym-0008 | g2 | Name a way to stay healthy
+Exercise | Work out; working out; be active; physical activity | C
+Eat fruits and vegetables | Eat vegetables; eat fruit; eat healthy; healthy eating; eat healthy food | C
+Drink water | Stay hydrated; hydration | C
+Sleep | Get enough sleep; go to bed early; rest | C
+Wash your hands | Wash hands; handwashing | C
+Brush your teeth | Brush teeth | C
+Play outside | Play sports | C
+Take a bath | Shower; bathe; take a shower | U
+Wear sunscreen | Sunscreen; sun cream | U
+Eat breakfast | U
+Go to the doctor | Doctor visits; checkups | U
+Walk | Go for a walk; walking | U
+Run | Go for a run; running | U
+Ride a bike | Cycling; biking | U
+Swim | Swimming | U
+Eat less sugar | Less candy; avoid junk food; less junk food | U
+Floss | Flossing | U
+Stretch | Stretching | U
+Cover your cough | Cover your sneeze; sneeze into your elbow | U
+Wear a helmet | R
+Go to the dentist | Dentist | R
+Get vaccinated | Vaccines; shots; vaccination | R
+Limit screen time | Less screen time; less TV | R
+Don't smoke | No smoking | R
+Wear a seatbelt | Buckle up; seatbelt | R
+Dance | Dancing | R
+Yoga | R
+Eat a balanced diet | Balanced diet | R
+Laugh | R
+Fresh air | Get fresh air | R
+Meditate | Meditation | R
+Keep clean | Good hygiene; hygiene | R
+Spend time with friends | Have friends | R
+Talk about your feelings | R
+Eat whole grains | E
+Cut your nails | Trim your nails | E
+Wear a mask | E
+Take vitamins | Vitamins | E
+Relax | Reduce stress | E
+Hike | Hiking | E
+Jump rope | Skipping | E
+Garden | Gardening | E
+Read | Reading | E
+Deep breathing | Breathe deeply | E
+Eat slowly | L
+Stand up straight | Good posture | L
+Sit less | M
+
+## gym-0009 | g3 | Name a piece of playground equipment
+Slide | Slides | C
+Swings | Swing; swing set | C
+Monkey bars | C
+Seesaw | Teeter-totter | C
+Sandbox | Sandpit | C
+Jungle gym | Climbing frame | C
+Merry-go-round | Roundabout | U
+Climbing wall | Rock wall | U
+Tire swing | Tyre swing | U
+Spring rider | Rocking horse; spring horse | U
+Balance beam | U
+Zip line | flying fox | U
+Tube slide | Tunnel slide | U
+Fireman's pole | Fire pole | U
+Rope ladder | Ladder | U
+Trampoline | U
+Tunnel | U
+Climbing net | Cargo net; rope net | R
+Tetherball pole | Tetherball | R
+Basketball hoop | Basketball net | R
+Spiral slide | R
+Rope bridge | Wobbly bridge | R
+Playhouse | R
+Bench | R
+Hopscotch court | R
+Spinner | R
+Rings | R
+Water fountain | Drinking fountain | R
+Picnic table | R
+Pull-up bar | E
+Track ride | E
+Overhead ladder | E
+Baby swing | Bucket swing | E
+Stepping stones | E
+Splash pad | E
+Wobble bridge | E
+Chain walk | L
+Clatter bridge | L
+Witch's hat | M
+
+## gym-0010 | g3 | Name an exercise
+Push-ups | Push-up; press-ups | C
+Sit-ups | Sit-up | C
+Jumping jacks | Star jumps | C
+Running | Run; jogging | C
+Squats | Squat | C
+Lunges | Lunge | C
+Plank | Planks | C
+Burpees | Burpee | U
+Pull-ups | Pull-up; chin-ups | U
+Crunches | Crunch | U
+Jump rope | Skipping | U
+Toe touches | Touch your toes | U
+Mountain climbers | U
+High knees | U
+Swimming | U
+Cycling | Biking | U
+Walking | U
+Stretching | U
+Yoga | U
+Arm circles | U
+Wall sit | U
+Bear crawl | R
+Butt kicks | R
+Leg raises | R
+Calf raises | R
+Bicep curls | Curls | R
+Dips | Tricep dips | R
+Bench press | R
+Deadlift | R
+Shuttle run | R
+Box jumps | R
+Frog jumps | R
+Crab walk | R
+Sprints | Sprinting | R
+Side plank | R
+Glute bridge | Bridge | R
+Russian twists | R
+Superman | E
+Bicycle crunches | E
+Flutter kicks | E
+Inchworm | E
+Skater jumps | E
+Tuck jumps | E
+Lateral raise | E
+Shoulder press | E
+Rowing | E
+Step-ups | E
+Hip thrust | E
+Kettlebell swing | E
+Dead bug | L
+Pistol squat | L
+Turkish get-up | M
+
+## gym-0011 | g3 | Name a winter sport
+Skiing | Ski | C
+Snowboarding | C
+Ice skating | Skating | C
+Ice hockey | Hockey | C
+Sledding | Sledging; tobogganing | C
+Figure skating | U
+Speed skating | U
+Bobsled | Bobsleigh | U
+Curling | U
+Luge | U
+Cross-country skiing | U
+Ski jumping | U
+Biathlon | U
+Skeleton | R
+Snowshoeing | R
+Alpine skiing | Downhill skiing | R
+Freestyle skiing | R
+Moguls | R
+Slalom | R
+Nordic combined | R
+Dog sledding | Mushing | R
+Ice climbing | R
+Ice fishing | R
+Snowmobiling | R
+Short track | Short-track speed skating | R
+Ski cross | R
+Snowboard cross | R
+Halfpipe | R
+Ice dancing | R
+Bandy | E
+Aerials | E
+Big air | E
+Slopestyle | E
+Skijoring | E
+Snowkiting | E
+Ski mountaineering | E
+Ice stock sport | E
+Kicksled | L
+Snow polo | L
+Ringette | M
+
+## gym-0012 | g3 | Name a sport you do in the water
+Swimming | C
+Surfing | C
+Diving | C
+Water polo | C
+Water skiing | C
+Kayaking | C
+Rowing | C
+Canoeing | U
+Sailing | U
+Snorkeling | Snorkelling | U
+Scuba diving | Scuba | U
+Wakeboarding | U
+Synchronized swimming | Artistic swimming | U
+Windsurfing | U
+Paddleboarding | Stand-up paddleboarding; SUP | U
+Rafting | White-water rafting | U
+Bodyboarding | Boogie boarding | U
+Kitesurfing | Kiteboarding | R
+Jet skiing | R
+Cliff diving | R
+Fishing | R
+Dragon boat racing | Dragon boat | R
+Open water swimming | R
+Free diving | R
+Underwater hockey | R
+Tubing | R
+Triathlon | R
+Canoe polo | R
+Parasailing | R
+Spearfishing | R
+Knee boarding | R
+Skimboarding | R
+Aqua aerobics | E
+Lifesaving | E
+Underwater rugby | E
+Flyboarding | E
+Hydrofoiling | Foiling | E
+Barefoot skiing | E
+Wakesurfing | E
+Powerboat racing | E
+Outrigger canoeing | Outrigger | L
+Gig racing | L
+Coasteering | M
+
+## gym-0013 | g4 | Name a food group
+notes: Groups from MyPlate and the classic food pyramid
+Fruits | Fruit | C
+Vegetables | Vegetable; veggies | C
+Grains | Grain; cereals; bread | C
+Protein | Proteins; meat; meat and beans | C
+Dairy | Milk; milk and dairy | U
+Fats and oils | Fats; oils; fat | R
+Sweets | Sugars; sugar; fats oils and sweets | L
+
+## gym-0014 | g4 | Name something in a first aid kit
+Band-aid | plasters; plaster; adhesive bandage | C
+Bandage | Bandages | C
+Gauze | Gauze pads | C
+Medical tape | Tape | C
+Scissors | C
+Tweezers | C
+Antiseptic wipes | Alcohol wipes; antiseptic | C
+Gloves | Disposable gloves; latex gloves | U
+Cotton balls | Cotton wool | U
+Ice pack | Cold pack | U
+Ointment | Antibiotic cream; antiseptic cream | U
+Thermometer | U
+Safety pins | Safety pin | U
+Sling | Triangular bandage | U
+Pain relievers | Painkillers; medicine | U
+Elastic bandage | Ace bandage; compression bandage | U
+Hand sanitizer | U
+Cotton swabs | Cotton buds | R
+Hydrogen peroxide | R
+Burn cream | Burn gel | R
+Eye wash | R
+Eye pad | R
+Instructions | First aid manual | R
+Splint | R
+CPR mask | Face shield | R
+Space blanket | Emergency blanket; foil blanket | R
+Hydrocortisone cream | R
+Antihistamine | Allergy medicine | R
+Calamine lotion | R
+Saline | R
+Butterfly closures | Steri-strips | R
+Whistle | E
+Flashlight | Torch | E
+Wound dressing | Dressing | E
+Non-stick pads | E
+Aloe vera | E
+Finger splint | E
+Tongue depressor | E
+Plastic bags | E
+Oral rehydration salts | L
+Tourniquet | L
+EpiPen | M
+
+## gym-0015 | g4 | Name a piece of equipment used in PE class
+Ball | Balls | C
+Cones | Cone | C
+Jump rope | Skipping rope | C
+Hula hoop | Hoop; hoops | C
+Mats | Mat; gym mat | C
+Bean bags | Bean bag | C
+Whistle | C
+Parachute | U
+Basketball hoop | Basket | U
+Soccer ball | Football | U
+Basketball | U
+Bat | Bats | U
+Racket | Racquet; rackets | U
+Net | Nets | U
+Pinnies | Bibs; vests | U
+Stopwatch | U
+Goal | Goals | U
+Scooter | Scooter boards; scooters | U
+Bench | Benches | U
+Volleyball | U
+Hockey stick | Hockey sticks | U
+Dodgeball | U
+Frisbee | Flying disc | R
+Balance beam | R
+Climbing rope | Rope | R
+Wall bars | Climbing wall | R
+Medicine ball | R
+Tennis ball | R
+Foam ball | R
+Hurdles | R
+Spots | Floor spots; poly spots | R
+Batons | Relay baton | R
+Shuttlecock | Birdie | R
+Vaulting horse | Pommel horse | R
+Springboard | R
+Trampoline | R
+Tug of war rope | R
+Kickball | R
+Tee | Batting tee | R
+Agility ladder | R
+Stilts | E
+Pogo stick | E
+Scoreboard | E
+Clipboard | E
+Ball pump | E
+Gym horse | E
+Skittles | Bowling pins | E
+Tumbling mat | E
+Bases | E
+Ropes course | L
+Gymnastics rings | L
+Ribbon wand | M
+
+## gym-0016 | g4 | Name a piece of safety gear you wear
+Helmet | Bike helmet | C
+Knee pads | C
+Elbow pads | C
+Life jacket | Life vest; buoyancy aid | C
+Seatbelt | C
+Mouthguard | gum shield | C
+Shin guards | Shin pads | C
+Goggles | U
+Wrist guards | U
+Gloves | U
+Sunglasses | U
+Hard hat | U
+Safety glasses | U
+Reflective vest | High-vis vest; hi-vis; high visibility vest | U
+Sunhat | hat | U
+Ear plugs | U
+Face mask | Mask | U
+Chest protector | R
+Shoulder pads | R
+Ear muffs | Ear protectors | R
+Steel-toe boots | safety boots | R
+Catcher's mask | R
+Batting helmet | R
+Cup | Athletic cup; box | R
+Leg guards | Pads | R
+Arm floaties | Water wings; armbands | R
+Respirator | R
+Lab coat | R
+Apron | R
+Hip pads | R
+Neck guard | R
+Fencing mask | R
+Headgear | E
+Back brace | E
+Ankle brace | E
+Knee brace | E
+Welding mask | E
+Harness | E
+Avalanche beacon | E
+Wetsuit | E
+Mitts | E
+Faceguard | E
+Ski goggles | E
+Rash guard | E
+Hearing protection | E
+Groin guard | L
+Spine protector | L
+Airbag vest | M
+
+## gym-0017 | g5 | Name a summer Olympic sport
+Swimming | C
+Gymnastics | C
+Track and field | Athletics; running | C
+Basketball | C
+Soccer | Football | C
+Volleyball | C
+Tennis | C
+Diving | U
+Boxing | U
+Cycling | U
+Wrestling | U
+Rowing | U
+Fencing | U
+Archery | U
+Judo | U
+Taekwondo | U
+Weightlifting | U
+Table tennis | Ping pong | U
+Badminton | U
+Water polo | U
+Golf | U
+Beach volleyball | U
+Handball | U
+Field hockey | Hockey | U
+Sailing | R
+Canoeing | Kayaking; canoe | R
+Equestrian | Horse riding; dressage; show jumping | R
+Shooting | R
+Triathlon | R
+Rugby sevens | Rugby | R
+Skateboarding | R
+Surfing | R
+Sport climbing | Climbing | R
+Modern pentathlon | Pentathlon | R
+Artistic swimming | Synchronized swimming | R
+Trampoline | R
+Rhythmic gymnastics | R
+BMX | R
+Mountain biking | R
+Marathon | R
+Decathlon | R
+Breaking | Breakdancing | E
+Marathon swimming | Open water swimming | E
+Heptathlon | E
+Karate | E
+Baseball | E
+Softball | E
+Track cycling | E
+Race walking | E
+Pole vault | E
+Javelin | E
+Discus | E
+Hammer throw | E
+Shot put | E
+Canoe slalom | L
+Keirin | L
+Madison | M
+
+## gym-0018 | g5 | Name a food that is high in protein
+Chicken | C
+Eggs | Egg | C
+Beef | Steak | C
+Fish | C
+Meat | C
+Beans | C
+Peanut butter | C
+Nuts | C
+Milk | U
+Cheese | U
+Yogurt | Yoghurt; Greek yogurt | U
+Tofu | U
+Turkey | U
+Salmon | U
+Tuna | U
+Pork | U
+Lentils | U
+Almonds | U
+Peanuts | U
+Shrimp | Prawns | U
+Chickpeas | Garbanzo beans | R
+Ham | R
+Lamb | R
+Cottage cheese | R
+Black beans | R
+Kidney beans | R
+Edamame | R
+Soy milk | R
+Quinoa | R
+Seeds | R
+Pumpkin seeds | R
+Sunflower seeds | R
+Chia seeds | R
+Hemp seeds | R
+Hummus | R
+Protein shake | Protein powder | R
+Oats | Oatmeal | R
+Bacon | R
+Sardines | R
+Cod | R
+Crab | R
+Lobster | R
+Venison | R
+Duck | R
+Tempeh | E
+Seitan | E
+Whey | E
+Jerky | Beef jerky | E
+Pistachios | E
+Cashews | E
+Walnuts | E
+Peas | E
+Mussels | E
+Scallops | E
+Anchovies | E
+Bison | E
+Spirulina | L
+Lupin beans | L
+Quark | M
+
+## gym-0019 | g5 | Name a dairy food
+Milk | C
+Cheese | C
+Yogurt | Yoghurt | C
+Butter | C
+Ice cream | C
+Cream | Whipped cream | U
+Cottage cheese | U
+Cream cheese | U
+Sour cream | U
+Cheddar | Cheddar cheese | U
+Mozzarella | U
+Chocolate milk | U
+Milkshake | U
+Parmesan | U
+Frozen yogurt | Froyo | U
+Swiss cheese | R
+Buttermilk | R
+Greek yogurt | R
+Custard | R
+Pudding | R
+Feta | R
+Brie | R
+Ricotta | R
+Goat cheese | R
+Gouda | R
+Kefir | R
+Condensed milk | R
+Evaporated milk | R
+Ghee | R
+Heavy cream | Double cream | R
+Half and half | R
+Camembert | R
+Blue cheese | R
+Mascarpone | R
+Crème fraîche | E
+Paneer | E
+Halloumi | E
+Clotted cream | E
+Gelato | E
+Lassi | E
+Eggnog | E
+Skyr | E
+Provolone | E
+Edam | E
+Quark | L
+Curds | Cheese curds | L
+Clabber | M
+
+## gym-0020 | g5 | Name a grain food
+Bread | C
+Rice | C
+Pasta | Noodles; spaghetti | C
+Cereal | C
+Oatmeal | Oats; porridge | C
+Tortilla | Tortillas | U
+Bagel | Bagels | U
+Crackers | U
+Popcorn | U
+Muffin | U
+Pancakes | U
+Granola | U
+Whole wheat bread | Brown bread; whole grain bread | U
+Brown rice | U
+Corn | U
+Quinoa | U
+Pita | Pita bread | U
+Couscous | R
+Barley | R
+Rye | Rye bread | R
+Waffles | R
+English muffin | R
+Rice cakes | R
+Pretzels | R
+Bulgur | R
+Grits | R
+Polenta | R
+Cornbread | R
+Wheat | R
+Buckwheat | R
+Millet | R
+Naan | R
+Croissant | R
+Biscuits | R
+Muesli | R
+Bran flakes | Bran | R
+Flatbread | R
+Sourdough | R
+Farro | E
+Spelt | E
+Sorghum | E
+Teff | E
+Amaranth | E
+Wild rice | E
+Rolls | Bread rolls | E
+Chapati | Roti | E
+Dumplings | E
+Freekeh | L
+Kamut | L
+Triticale | M
+
+## gym-0021 | g6 | Name a track and field event
+100-meter dash | 100m; 100 meters; 100 metres | C
+Long jump | C
+High jump | C
+Relay | Relay race; 4x100 | C
+Hurdles | C
+Shot put | C
+Javelin | Javelin throw | C
+Discus | Discus throw | U
+Pole vault | U
+Triple jump | U
+Marathon | U
+200 meters | 200m; 200 metres | U
+400 meters | 400m; 400 metres | U
+800 meters | 800m | U
+1500 meters | 1500m; metric mile | U
+Mile | Mile run | U
+Hammer throw | U
+Decathlon | U
+Heptathlon | U
+Sprint | Dash | U
+5000 meters | 5000m; 5K | R
+10,000 meters | 10000m; 10K | R
+Steeplechase | R
+Race walk | Race walking | R
+110-meter hurdles | 110m hurdles | R
+100-meter hurdles | 100m hurdles | R
+400-meter hurdles | 400m hurdles | R
+4x400 relay | R
+Cross country | R
+Half marathon | R
+Pentathlon | R
+60 meters | 60m | R
+3000 meters | 3000m | E
+Standing long jump | E
+Weight throw | E
+Ultramarathon | E
+Mixed relay | E
+Medley relay | E
+Indoor pentathlon | E
+Standing high jump | L
+Shuttle hurdle relay | L
+Distance medley relay | M
+
+## gym-0022 | g6 | Name a sport played with a racket, bat, club or stick
+Tennis | C
+Baseball | C
+Golf | C
+Hockey | Ice hockey | C
+Badminton | C
+Table tennis | Ping pong | C
+Cricket | C
+Softball | U
+Field hockey | U
+Lacrosse | U
+Squash | U
+Racquetball | U
+Pickleball | U
+Polo | R
+Croquet | R
+Rounders | R
+Hurling | R
+Padel | R
+Pool | Billiards; snooker | R
+Floorball | R
+Bandy | R
+Stickball | R
+Wiffle ball | R
+Shinty | R
+Camogie | R
+Beach tennis | E
+Platform tennis | E
+Real tennis | E
+Jai alai | E
+Paddle tennis | E
+Kendo | E
+Underwater hockey | E
+Ringette | E
+Roller hockey | E
+Fencing | E
+Kickball | E
+Stoolball | L
+Pesäpallo | L
+Bossaball | E
+Chueca | M
+
+## gym-0023 | g6 | Name a martial art
+Karate | C
+Kung fu | C
+Judo | C
+Taekwondo | C
+Jiu-jitsu | Jujitsu; Brazilian jiu-jitsu; BJJ | U
+Boxing | U
+Wrestling | U
+Kickboxing | U
+Aikido | U
+Muay Thai | Thai boxing | U
+Tai chi | U
+Krav Maga | U
+Sumo | Sumo wrestling | U
+Capoeira | U
+Fencing | U
+Mixed martial arts | MMA | U
+Kendo | U
+Ninjutsu | R
+Hapkido | R
+Wing Chun | R
+Jeet Kune Do | R
+Sambo | R
+Savate | R
+Kenpo | R
+Silat | Pencak silat | R
+Eskrima | Escrima; Kali; Arnis | R
+Shaolin kung fu | Shaolin | R
+Wushu | R
+Iaido | R
+Kyudo | R
+Tang Soo Do | R
+Kalaripayattu | R
+Hwa Rang Do | E
+Shotokan | E
+Kyokushin | E
+Lethwei | E
+Bokator | E
+Pankration | E
+Systema | E
+Glima | E
+Bartitsu | E
+Sanda | Sanshou | E
+Shorinji kempo | E
+Vovinam | E
+Gatka | E
+Kurash | L
+Bajiquan | L
+Lua | M
+
+## gym-0024 | g6 | Name a gymnastics move
+Cartwheel | Cartwheels | C
+Handstand | C
+Somersault | Forward roll | C
+Backflip | C
+Splits | Split | C
+Bridge | Backbend | C
+Headstand | U
+Round-off | U
+Back handspring | U
+Front flip | U
+Front handspring | U
+Walkover | Back walkover; front walkover | U
+Backward roll | Back roll | U
+Aerial | U
+Handspring | U
+Pike | U
+Tuck | U
+Straddle | U
+Layout | R
+Twist | R
+Salto | R
+Kip | R
+Giant swing | Giant | R
+Flare | Thomas flair | R
+Scale | Arabesque | R
+Pirouette | R
+Leap | Split leap | R
+Back tuck | R
+Front tuck | R
+Full twist | R
+Double back | Double backflip | R
+Cartwheel on beam | E
+Straddle jump | E
+Tuck jump | E
+Back extension roll | E
+Dive roll | E
+Tinsica | E
+Valdez | E
+Yurchenko | E
+Tsukahara | E
+Kasamatsu | E
+Iron cross | Cross | E
+Planche | E
+L-sit | E
+Handstand pirouette | E
+Switch leap | E
+Wolf jump | E
+Sheep jump | E
+Arabian | L
+Amanar | L
+Produnova | M
+
+## gym-0025 | g7 | Name a position on a sports team
+Goalkeeper | Goalie; keeper | C
+Pitcher | C
+Quarterback | QB | C
+Striker | C
+Defender | Defense | C
+Catcher | C
+Point guard | C
+Center | Centre | C
+Forward | U
+Midfielder | Midfield | U
+Shortstop | U
+First baseman | First base | U
+Second baseman | Second base | U
+Third baseman | Third base | U
+Outfielder | Outfield | U
+Left fielder | Left field | U
+Center fielder | Center field | U
+Right fielder | Right field | U
+Shooting guard | U
+Small forward | U
+Power forward | U
+Wide receiver | Receiver | U
+Running back | U
+Linebacker | U
+Winger | Wing | U
+Tight end | R
+Safety | R
+Cornerback | R
+Kicker | R
+Punter | R
+Offensive lineman | Lineman | R
+Defensive end | R
+Fullback | R
+Sweeper | R
+Left back | Right back | R
+Center back | Centre back | R
+Wicketkeeper | R
+Batter | Batsman | R
+Bowler | R
+Setter | R
+Libero | R
+Outside hitter | R
+Middle blocker | R
+Goal attack | R
+Goal shooter | R
+Wing attack | R
+Wing defence | Wing defense | R
+Goal defence | Goal defense | R
+Prop | E
+Hooker | E
+Scrum-half | E
+Fly-half | E
+Lock | E
+Flanker | E
+Designated hitter | E
+Relief pitcher | Closer | E
+Nose tackle | E
+Long snapper | E
+Defensive midfielder | E
+Attacking midfielder | E
+Enforcer | E
+Slip | E
+Silly point | L
+Rover | L
+Gully | M
+
+## gym-0026 | g7 | Name a vitamin or mineral
+Vitamin C | C | C
+Vitamin D | D | C
+Calcium | C
+Iron | C
+Vitamin A | A | C
+Vitamin B | B; B vitamins | U
+Vitamin E | E | U
+Vitamin K | K | U
+Potassium | U
+Zinc | U
+Magnesium | U
+Vitamin B12 | B12; cobalamin | U
+Sodium | Salt | U
+Iodine | U
+Vitamin B6 | B6 | R
+Folic acid | Folate; vitamin B9; B9 | R
+Phosphorus | R
+Fluoride | R
+Selenium | R
+Copper | R
+Manganese | R
+Chromium | R
+Niacin | Vitamin B3; B3 | R
+Riboflavin | Vitamin B2; B2 | R
+Thiamine | Thiamin; vitamin B1; B1 | R
+Biotin | Vitamin B7; B7 | E
+Pantothenic acid | Vitamin B5; B5 | E
+Chloride | E
+Molybdenum | E
+Sulfur | Sulphur | E
+Cobalt | E
+Retinol | E
+Vitamin D3 | Cholecalciferol | E
+Ascorbic acid | E
+Beta-carotene | E
+Silicon | L
+Boron | M
+
+## gym-0027 | g7 | Name an aerobic or cardio activity
+Running | Jogging; run | C
+Swimming | C
+Cycling | Biking; bike riding | C
+Jumping rope | Jump rope; skipping | C
+Walking | Brisk walking | C
+Dancing | Dance | C
+Hiking | U
+Rowing | U
+Jumping jacks | U
+Aerobics | U
+Zumba | U
+Elliptical | Elliptical trainer | U
+Stair climbing | Stairs; stair climber | U
+Basketball | U
+Soccer | U
+Tennis | U
+Spinning | Spin class | U
+Kickboxing | U
+Cross-country skiing | R
+Skating | Roller skating; ice skating | R
+Rollerblading | Inline skating | R
+Burpees | R
+Boxing | R
+Step aerobics | R
+Water aerobics | Aqua aerobics | R
+Kayaking | R
+Hula hooping | R
+Trampolining | R
+HIIT | High-intensity interval training | R
+Circuit training | R
+Sprinting | R
+Shadowboxing | R
+Treadmill | R
+Mountain climbers | R
+Badminton | R
+Squash | R
+Hockey | R
+Lacrosse | R
+Skiing | R
+Snowshoeing | E
+Nordic walking | E
+Rucking | E
+Battle ropes | E
+Paddleboarding | E
+Racquetball | E
+Fartlek | L
+Stair sprints | L
+Ski erg | M
+
+## gym-0028 | g7 | Name a swimming stroke
+Freestyle | Front crawl; crawl | C
+Backstroke | Back crawl | C
+Breaststroke | C
+Butterfly | Fly | C
+Doggy paddle | Dog paddle | U
+Sidestroke | R
+Elementary backstroke | R
+Trudgen | L
+Survival backstroke | M
+
+## gym-0029 | g8 | Name a way to score points in a sport
+Goal | Goals | C
+Touchdown | C
+Home run | Homer | C
+Basket | Field goal; layup; slam dunk; dunk | C
+Three-pointer | 3-pointer | C
+Run | Runs | C
+Point | Points | C
+Free throw | U
+Try | U
+Field goal kick | U
+Extra point | PAT; point after | U
+Safety | U
+Penalty kick | Penalty | U
+Strike | U
+Spare | U
+Ace | U
+Hole in one | U
+Birdie | U
+Eagle | U
+Boundary | Four; six | U
+Conversion | R
+Two-point conversion | R
+Drop goal | R
+Penalty goal | R
+Grand slam | R
+Bullseye | R
+Checkmate | R
+Wicket | R
+Free kick | R
+Header | R
+Power play goal | R
+Hat trick | R
+Albatross | Double eagle | R
+Par | R
+Behind | R
+Ippon | R
+Knockout | KO | R
+Takedown | R
+Pin | Fall | R
+Touch | R
+Kill | Spike | R
+Service ace | R
+Break point | R
+Inside-the-park home run | E
+Grand slam home run | E
+Sacrifice fly | E
+RBI | Run batted in | E
+Wazari | Waza-ari | E
+Yuko | E
+Bye | E
+Leg bye | E
+Wide | E
+No ball | E
+Rouge | L
+Golden goal | L
+Pick-six | M
+
+## gym-0030 | g8 | Name a piece of equipment in a fitness gym
+Treadmill | C
+Dumbbells | Dumbbell; weights; free weights | C
+Barbell | C
+Exercise bike | Stationary bike; spin bike | C
+Bench | Weight bench | C
+Kettlebell | Kettlebells | C
+Rowing machine | Rower | U
+Elliptical | Elliptical trainer; cross trainer | U
+Yoga mat | Mat | U
+Exercise ball | Stability ball; Swiss ball; yoga ball | U
+Medicine ball | U
+Jump rope | Skipping rope | U
+Resistance bands | Resistance band | U
+Pull-up bar | Chin-up bar | U
+Squat rack | Power rack | U
+Stair climber | StairMaster; stepper | U
+Punching bag | Heavy bag; boxing bag | U
+Weight plates | Plates | U
+Smith machine | R
+Cable machine | Cable crossover | R
+Leg press | Leg press machine | R
+Lat pulldown | Lat pulldown machine | R
+Leg extension | R
+Leg curl | R
+Chest press | R
+Pec deck | R
+Foam roller | R
+Battle ropes | R
+Plyo box | Plyometric box | R
+Step platform | Aerobic step | R
+Ab roller | Ab wheel | R
+Dip station | Dip bars | R
+Preacher bench | R
+EZ bar | Curl bar | R
+Trap bar | Hex bar | R
+Hack squat machine | R
+Sled | Prowler | E
+Sandbag | E
+Slam ball | E
+TRX | Suspension trainer | E
+Bosu ball | E
+Gymnastic rings | E
+Weight belt | Lifting belt | E
+Chalk | E
+Mirror | E
+Air bike | Assault bike | E
+Hip abductor machine | E
+Calf raise machine | E
+Climbing rope | E
+Glute ham developer | GHD | L
+Landmine | L
+Reverse hyper | M
+
+## gym-0031 | g8 | Name a nut or seed you can eat
+Peanut | Peanuts | C
+Almond | Almonds | C
+Cashew | Cashews | C
+Walnut | Walnuts | C
+Sunflower seeds | Sunflower seed | C
+Pistachio | Pistachios | C
+Pecan | Pecans | U
+Hazelnut | Hazelnuts; filbert | U
+Pumpkin seeds | Pepitas | U
+Macadamia | Macadamia nuts | U
+Coconut | U
+Brazil nut | Brazil nuts | U
+Chestnut | Chestnuts | U
+Pine nuts | Pine nut | U
+Sesame seeds | Sesame | U
+Chia seeds | Chia | U
+Flaxseed | Flax seeds; linseed | U
+Acorn | R
+Hemp seeds | Hemp | R
+Poppy seeds | R
+Quinoa | R
+Watermelon seeds | R
+Pomegranate seeds | R
+Caraway seeds | R
+Cumin seeds | R
+Fennel seeds | R
+Mustard seeds | R
+Coriander seeds | R
+Beech nut | R
+Candlenut | E
+Kola nut | E
+Tiger nut | E
+Hickory nut | E
+Butternut | E
+Pili nut | E
+Baru nut | E
+Nigella seeds | Black seeds | E
+Lotus seeds | E
+Gingko nut | E
+Chufa | E
+Sacha inchi | L
+Breadnut | L
+Mongongo | M
+
+## gym-0032 | g8 | Name a skill you practice in basketball or soccer
+Dribbling | Dribble | C
+Passing | Pass | C
+Shooting | Shoot | C
+Kicking | Kick | C
+Defending | Defense | C
+Rebounding | Rebound | U
+Layup | U
+Free throw | U
+Heading | Header | U
+Tackling | Tackle | U
+Blocking | Block | U
+Jump shot | U
+Chest pass | U
+Bounce pass | U
+Crossover | U
+Trapping | Receiving; first touch | U
+Throw-in | U
+Goalkeeping | Saving | U
+Dunking | Dunk | U
+Juggling | Keepy-uppy | U
+Pivoting | Pivot | R
+Stealing | Steal | R
+Boxing out | Box out | R
+Screening | Pick and roll; pick | R
+Fast break | R
+Volley | R
+Penalty kick | R
+Corner kick | R
+Free kick | R
+Crossing | R
+Overhead pass | R
+Hook shot | R
+Bank shot | R
+Three-point shot | R
+Ball handling | R
+Footwork | R
+Marking | R
+Through ball | R
+Bicycle kick | Overhead kick | R
+Chip | R
+Nutmeg | R
+Step-over | R
+Fadeaway | E
+Euro step | E
+Alley-oop | E
+Behind-the-back pass | E
+No-look pass | E
+Sliding tackle | E
+Give-and-go | One-two | E
+Shielding | E
+Cruyff turn | L
+Rabona | L
+Elastico | M
+
+## gym-0033 | g9 | Name a sport with the word ball in its name
+Basketball | C
+Football | American football; soccer | C
+Baseball | C
+Volleyball | C
+Softball | C
+Dodgeball | C
+Kickball | U
+Handball | U
+Netball | U
+Pickleball | U
+Paintball | U
+Racquetball | U
+Beach volleyball | U
+Tetherball | U
+Wiffle ball | Whiffle ball | R
+Goalball | R
+Floorball | R
+Korfball | R
+Stickball | R
+Wallyball | R
+Fistball | R
+Speedball | R
+Gaelic football | R
+Flag football | R
+Touch football | R
+Australian rules football | R
+Bossaball | R
+Tchoukball | R
+Teqball | R
+Stoolball | R
+Footvolley | E
+Punchball | E
+Pushball | E
+Bocce ball | E
+Sitting volleyball | E
+Beach handball | E
+Cornerball | E
+Wheelchair basketball | E
+Matball | L
+Pesäpallo | Finnish baseball | M
+
+## gym-0034 | g9 | Name something listed on a nutrition facts label
+Calories | Calorie | C
+Fat | Total fat | C
+Sugar | Sugars; total sugars | C
+Protein | C
+Sodium | Salt | C
+Carbohydrates | Carbs; total carbohydrate | C
+Serving size | U
+Saturated fat | U
+Trans fat | U
+Cholesterol | U
+Fiber | Dietary fiber; fibre | U
+Added sugars | Added sugar | U
+Vitamin D | U
+Calcium | U
+Iron | U
+Potassium | U
+Servings per container | R
+Percent daily value | Daily value | R
+Vitamin A | R
+Vitamin C | R
+Ingredients | R
+Allergens | R
+Calories from fat | R
+Polyunsaturated fat | R
+Monounsaturated fat | R
+Sugar alcohols | E
+Soluble fiber | E
+Insoluble fiber | E
+Vitamin E | E
+Thiamin | E
+Riboflavin | E
+Niacin | E
+Vitamin B6 | E
+Folate | E
+Vitamin B12 | E
+Phosphorus | E
+Magnesium | E
+Zinc | E
+Kilojoules | kJ | L
+Caffeine | L
+Choline | M
+
+## gym-0035 | g9 | Name an extreme or action sport
+Skateboarding | C
+Snowboarding | C
+Surfing | C
+BMX | BMX biking | C
+Rock climbing | Climbing | C
+Skydiving | C
+Bungee jumping | C
+Mountain biking | U
+Motocross | U
+Parkour | Freerunning | U
+White-water rafting | Rafting | U
+Wakeboarding | U
+Kitesurfing | Kiteboarding | U
+Paragliding | U
+Hang gliding | U
+BASE jumping | U
+Windsurfing | U
+Freestyle skiing | U
+Cliff diving | U
+Inline skating | Rollerblading; aggressive inline | R
+Ice climbing | R
+Free diving | R
+Wingsuit flying | Wingsuit | R
+Big wave surfing | R
+Sandboarding | R
+Zorbing | R
+Canyoning | R
+Caving | Spelunking | R
+Ziplining | R
+Street luge | R
+Slacklining | R
+Highlining | R
+Heli-skiing | R
+Kayaking | Whitewater kayaking | R
+Scuba diving | R
+Mountaineering | R
+Free solo | Free solo climbing | R
+Downhill mountain biking | E
+FMX | Freestyle motocross | E
+Kite skiing | Snowkiting | E
+Bouldering | E
+Speed riding | E
+Scooter riding | Freestyle scooter | E
+Skysurfing | E
+Volcano boarding | E
+Barefoot skiing | E
+Flyboarding | E
+Jet skiing | E
+Coasteering | L
+Mountainboarding | L
+Buildering | M
+
+## gym-0036 | g9 | Name a common sports injury
+Sprained ankle | Sprain; ankle sprain | C
+Broken bone | Fracture; broken arm; broken leg | C
+Concussion | C
+Bruise | Bruises | C
+Pulled muscle | Muscle strain; strain | C
+Cramp | Muscle cramp | C
+Scrape | Graze; cut | C
+Dislocation | Dislocated shoulder | U
+Torn ACL | ACL tear; ACL | U
+Shin splints | U
+Tennis elbow | U
+Blister | Blisters | U
+Black eye | U
+Nosebleed | Bloody nose | U
+Tendonitis | Tendinitis | U
+Pulled hamstring | Hamstring strain | U
+Runner's knee | U
+Whiplash | R
+Golfer's elbow | R
+Jumper's knee | R
+Rotator cuff tear | Rotator cuff | R
+Stress fracture | R
+Groin strain | Groin pull | R
+Achilles tendon rupture | Achilles injury; torn Achilles | R
+Torn meniscus | Meniscus tear | R
+Turf toe | R
+Plantar fasciitis | R
+Jammed finger | R
+Sprained wrist | R
+Hip pointer | R
+Bursitis | R
+Heat stroke | R
+Dehydration | R
+Athlete's foot | R
+Swimmer's ear | R
+Carpal tunnel | Carpal tunnel syndrome | E
+Patellar dislocation | E
+Separated shoulder | E
+Broken nose | E
+Knocked-out tooth | Broken tooth | E
+Muscle tear | E
+Sunburn | E
+Frostbite | E
+Hypothermia | E
+Cauliflower ear | E
+Ligament tear | E
+Sever's disease | L
+Osgood-Schlatter disease | Osgood-Schlatter | L
+Mallet finger | M
+
+## gym-0037 | g10 | Name a healthy cooking method
+Steaming | Steam; steamed | C
+Baking | Bake; baked | C
+Grilling | Grill; grilled | C
+Boiling | Boil; boiled | C
+Roasting | Roast; roasted | C
+Stir-frying | Stir fry | U
+Poaching | Poach; poached | U
+Broiling | Broil | U
+Sautéing | Saute; sauteed | U
+Microwaving | Microwave | U
+Air frying | Air fryer; air-fry | U
+Slow cooking | Slow cooker; crockpot | U
+Raw | Eating raw | U
+Braising | Braise | R
+Stewing | Stew | R
+Pressure cooking | Pressure cooker | R
+Simmering | Simmer | R
+Blanching | Blanch | R
+Barbecuing | Barbecue; BBQ | R
+Sous vide | R
+Dehydrating | Dehydrate | R
+Pickling | R
+Fermenting | Fermentation | R
+Smoking | R
+Toasting | R
+Searing | R
+Parboiling | R
+En papillote | Cooking in parchment | E
+Dry roasting | E
+Water sautéing | E
+Pan-searing | E
+Coddling | E
+Tagine cooking | E
+Clay pot cooking | E
+Steam roasting | E
+Spatchcocking | L
+Curing | L
+Plancha cooking | M
+
+## gym-0038 | g10 | Name a type of workout or fitness training
+Yoga | C
+Cardio | C
+Weightlifting | Weight training; lifting weights | C
+Running | C
+Pilates | C
+HIIT | High-intensity interval training | C
+Strength training | U
+Aerobics | U
+Circuit training | U
+Interval training | U
+Zumba | U
+CrossFit | U
+Calisthenics | Bodyweight training | U
+Spinning | Spin class; indoor cycling | U
+Boot camp | U
+Kickboxing | U
+Stretching | Flexibility training | U
+Resistance training | U
+Tai chi | U
+Plyometrics | Plyometric training | R
+Tabata | R
+Endurance training | R
+Powerlifting | R
+Olympic weightlifting | R
+Bodybuilding | R
+Kettlebell training | R
+Functional training | R
+Barre | R
+Agility training | R
+Speed training | R
+Core training | Core workout | R
+Balance training | R
+Cross-training | R
+Step aerobics | R
+Aqua aerobics | Water aerobics | R
+Dynamic stretching | R
+Static stretching | R
+Isometrics | Isometric training | R
+Hill training | Hill sprints | R
+Tempo runs | E
+Fartlek | E
+Ballistic stretching | E
+PNF stretching | E
+EMOM | E
+AMRAP | E
+Pyramid training | E
+Supersets | E
+Strongman | E
+Rucking | E
+Animal flow | E
+Suspension training | TRX | E
+Rebounding | E
+Isokinetic training | L
+Concurrent training | L
+Eccentric training | M
+
+## gym-0039 | g10 | Name a component of physical fitness
+notes: Health-related and skill-related components taught in PE
+Strength | Muscular strength | C
+Endurance | Cardiovascular endurance; stamina; cardio | C
+Flexibility | C
+Speed | C
+Balance | U
+Agility | U
+Coordination | U
+Power | U
+Muscular endurance | R
+Reaction time | R
+Body composition | L
+
+## gym-0040 | g10 | Name a famous sporting event or tournament
+Olympics | Olympic Games; Summer Olympics | C
+World Cup | FIFA World Cup | C
+Super Bowl | C
+Wimbledon | C
+Tour de France | C
+World Series | C
+Winter Olympics | U
+Paralympics | Paralympic Games | U
+Stanley Cup | Stanley Cup Final | U
+NBA Finals | U
+The Masters | U
+Kentucky Derby | U
+Indianapolis 500 | Indy 500 | U
+Boston Marathon | U
+US Open | U
+French Open | Roland Garros | U
+Australian Open | U
+Daytona 500 | U
+London Marathon | U
+New York City Marathon | NYC Marathon | U
+Commonwealth Games | U
+Champions League | UEFA Champions League | U
+March Madness | U
+Rugby World Cup | U
+Cricket World Cup | U
+Ryder Cup | R
+Six Nations | Six Nations Championship | R
+The Ashes | R
+Asian Games | R
+Pan American Games | Pan Am Games | R
+European Championship | Euros | R
+Copa América | R
+Africa Cup of Nations | R
+Grand National | R
+Monaco Grand Prix | R
+24 Hours of Le Mans | Le Mans | R
+Giro d'Italia | R
+Vuelta a España | Vuelta | R
+America's Cup | R
+Davis Cup | R
+The Open Championship | British Open | R
+PGA Championship | R
+X Games | R
+Iditarod | R
+The Boat Race | R
+Melbourne Cup | R
+World Athletics Championships | R
+Little League World Series | R
+Rose Bowl | R
+Women's World Cup | R
+Youth Olympics | Youth Olympic Games | E
+World Baseball Classic | E
+Solheim Cup | E
+Dakar Rally | E
+Tour de France Femmes | E
+Calgary Stampede | E
+Royal Ascot | E
+FA Cup | E
+Ironman World Championship | Ironman | E
+Henley Royal Regatta | L
+Vendée Globe | L
+Palio di Siena | M

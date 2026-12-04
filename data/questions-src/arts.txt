@@ -1,0 +1,2221 @@
+## arts-0001 | g1 | Name a color
+Red | C
+Blue | C
+Yellow | C
+Green | C
+Orange | C
+Purple | C
+Pink | C
+Black | C
+White | C
+Brown | C
+Gray | Grey | U
+Gold | Golden | U
+Silver | U
+Violet | U
+Turquoise | R
+Navy | Navy blue | R
+Beige | R
+Tan | R
+Teal | R
+Maroon | R
+Indigo | R
+Magenta | R
+Cyan | R
+Lavender | R
+Lime | Lime green | R
+Peach | R
+Cream | R
+Burgundy | R
+Olive | Olive green | R
+Coral | R
+Crimson | R
+Scarlet | R
+Aqua | R
+Lilac | R
+Mint | Mint green | R
+Bronze | R
+Khaki | E
+Ivory | E
+Amber | E
+Mauve | E
+Fuchsia | E
+Ochre | Ocher | E
+Charcoal | E
+Emerald | Emerald green | E
+Sky blue | E
+Ruby | E
+Rust | E
+Salmon | E
+Plum | E
+Copper | E
+Sepia | L
+Vermilion | Vermillion | L
+Chartreuse | M
+
+## arts-0002 | g1 | Name an art supply you use in class
+Crayon | Crayons | C
+Paint | Paints | C
+Paintbrush | Paintbrushes; brush; brushes | C
+Pencil | Pencils | C
+Marker | Markers; felt tip; felt-tip pen; felt pen | C
+Scissors | C
+Glue | Glue stick; glue sticks; glue bottle | C
+Paper | Construction paper; colored paper; coloured paper | C
+Colored pencil | Colored pencils; coloured pencil; coloured pencils; colouring pencils; coloring pencils | C
+Eraser | Erasers; rubber | U
+Chalk | Sidewalk chalk | U
+Clay | Modeling clay; modelling clay | U
+Play dough | play-doh; dough | U
+Glitter | U
+Ruler | Rulers | U
+Watercolors | Watercolor; watercolours; watercolour; watercolor paints | U
+Sketchbook | sketchpad | U
+Pastels | Pastel; oil pastels; chalk pastels | U
+Easel | Easels | U
+Sharpener | Pencil sharpener | R
+Tape | Masking tape; sticky tape | R
+Stickers | Sticker | R
+Cardboard | R
+Card | Cardstock | R
+Smock | Apron; art smock | R
+Palette | Paint palette | R
+Charcoal | R
+Pipe cleaners | Pipe cleaner; chenille stems | R
+Pom-poms | Pom pom | R
+Googly eyes | Googly eye; wiggly eyes | R
+Felt | R
+Sequins | Sequin | R
+Beads | Bead | R
+Yarn | Wool | R
+Stencil | Stencils | R
+Feathers | Feather | R
+Tissue paper | R
+Popsicle sticks | Craft sticks; lollipop sticks; lolly sticks | R
+Canvas | E
+Ink | E
+Sponge | Sponges | E
+Stamp | Stamps; stamp pad; ink pad | E
+Crepe paper | E
+Water cup | Water pot; water jar | E
+Paper plate | Paper plates | E
+Hole punch | Hole puncher | E
+Highlighter | Highlighters | E
+Fabric | Cloth | E
+Pen | Pens | E
+Tracing paper | L
+Rolling pin | L
+Glue gun | Hot glue gun; hot glue | M
+
+## arts-0003 | g1 | Name a musical instrument
+Piano | C
+Guitar | C
+Drum | Drums; drum set; drum kit | C
+Violin | Fiddle | C
+Flute | C
+Trumpet | C
+Recorder | U
+Saxophone | Sax | U
+Clarinet | U
+Cello | U
+Harp | U
+Tambourine | U
+Xylophone | U
+Trombone | U
+Keyboard | U
+Triangle | U
+Ukulele | Uke | U
+Harmonica | Mouth organ | U
+Bass | Bass guitar; electric bass | U
+Banjo | U
+Tuba | U
+Maracas | Maraca | U
+Accordion | R
+Organ | Pipe organ | R
+French horn | Horn | R
+Oboe | R
+Bassoon | R
+Viola | R
+Double bass | Upright bass; string bass; contrabass | R
+Cymbals | Cymbal | R
+Bagpipes | Bagpipe | R
+Bongos | Bongo drums | R
+Glockenspiel | R
+Piccolo | R
+Kazoo | R
+Mandolin | R
+Harpsichord | R
+Sousaphone | R
+Castanets | R
+Bells | Hand bells; jingle bells; sleigh bells | R
+Electric guitar | R
+Synthesizer | Synth | R
+Marimba | R
+Sitar | R
+Steel drum | Steel drums; steelpan | E
+Timpani | Kettle drum; kettledrums | E
+Gong | E
+Didgeridoo | E
+Lute | E
+Panpipes | Pan flute | E
+Cowbell | E
+Bugle | E
+Tin whistle | Penny whistle | E
+Melodica | L
+Zither | L
+Theremin | M
+
+## arts-0004 | g1 | Name a children's song you sing in school
+Twinkle Twinkle Little Star | Twinkle Twinkle | C
+The Wheels on the Bus | C
+Old MacDonald Had a Farm | Old MacDonald | C
+Happy Birthday | Happy Birthday to You | C
+The ABC Song | alphabet song; ABCs | C
+Head Shoulders Knees and Toes | Head and shoulders | C
+If You're Happy and You Know It | If you're happy | C
+Itsy Bitsy Spider | Incy Wincy Spider; Eensy Weensy Spider | C
+Row Row Row Your Boat | Row your boat | C
+Baa Baa Black Sheep | U
+Mary Had a Little Lamb | U
+Five Little Ducks | U
+The Hokey Pokey | Hokey Cokey | U
+London Bridge Is Falling Down | London Bridge | U
+Bingo | There was a farmer had a dog | U
+Five Little Monkeys | Five little monkeys jumping on the bed | U
+I'm a Little Teapot | Little teapot | U
+Ring Around the Rosie | Ring a ring o' roses; ring around the rosy | U
+Humpty Dumpty | U
+Hickory Dickory Dock | R
+Rain Rain Go Away | R
+Frère Jacques | Are you sleeping; Brother John | R
+Ten Green Bottles | R
+Ten in the Bed | R
+The Farmer in the Dell | R
+Pop Goes the Weasel | R
+Hot Cross Buns | R
+This Old Man | R
+Do Your Ears Hang Low | R
+The Ants Go Marching | R
+Days of the Week song | Days of the week | R
+Rock-a-bye Baby | R
+Jack and Jill | R
+Hey Diddle Diddle | R
+Little Bo Peep | R
+Hush Little Baby | R
+You Are My Sunshine | R
+The More We Get Together | R
+Skip to My Lou | R
+Old King Cole | R
+The Muffin Man | Do you know the muffin man | R
+Five Little Speckled Frogs | Five green and speckled frogs | E
+Mulberry Bush | Here we go round the mulberry bush | E
+Oranges and Lemons | E
+Kookaburra | Kookaburra sits in the old gum tree | E
+She'll Be Coming Round the Mountain | Coming round the mountain | E
+Down by the Bay | E
+Polly Put the Kettle On | E
+One Two Buckle My Shoe | E
+Shoo Fly | Shoo fly don't bother me | E
+Oh My Darling Clementine | Clementine | E
+Yankee Doodle | E
+There Was an Old Lady Who Swallowed a Fly | Old lady who swallowed a fly | E
+Here We Go Looby Loo | Looby Loo | L
+Miss Polly Had a Dolly | L
+Michael Finnegan | M
+
+## arts-0005 | g2 | Name a color of the rainbow
+notes: The 7 traditional colors (ROYGBIV)
+Red | C
+Orange | U
+Yellow | C
+Green | C
+Blue | C
+Violet | Purple | R
+Indigo | L
+
+## arts-0006 | g2 | Name something you can make in arts and crafts
+Collage | Collages | C
+Paper airplane | Paper plane; paper airplanes | C
+Mask | Masks; paper plate mask | C
+Bracelet | Friendship bracelet; bracelets; friendship bracelets | C
+Card | Greeting card; birthday card; cards | C
+Puppet | Sock puppet; paper bag puppet; puppets; finger puppet | C
+Painting | Paintings; picture; drawing | C
+Necklace | Bead necklace; necklaces; macaroni necklace | U
+Origami | Paper crane; origami crane | U
+Paper chain | Paper chains | U
+Snowflake | Paper snowflake; paper snowflakes | U
+Kite | Kites | U
+Pinwheel | Pinwheels | U
+Crown | Paper crown | U
+Clay pot | Pot; pinch pot; coil pot; pottery | U
+Mosaic | Mosaics | U
+Bookmark | Bookmarks | U
+Papier-mâché | paper mache | U
+Fortune teller | Cootie catcher | R
+Lantern | Paper lantern | R
+Bird feeder | R
+Dreamcatcher | R
+Pom-pom | R
+Slime | R
+Sculpture | Clay model; model | R
+Wreath | R
+Poster | R
+Fan | Paper fan | R
+Paper doll | Paper dolls | R
+Hand turkey | Handprint turkey; handprint | R
+Tie-dye shirt | Tie dye | R
+Woven placemat | Weaving; placemat | R
+Ornament | Christmas ornament; ornaments | R
+Flower | Paper flower; tissue paper flower | R
+Snow globe | E
+Wind chime | Wind chimes | E
+Rain stick | E
+Piñata | E
+Diorama | E
+Pet rock | Painted rock; painted rocks | E
+Butterfly | Paper butterfly | E
+Picture frame | Frame | E
+Paperweight | E
+Shaker | Maraca; homemade maraca | E
+Stained glass window | Tissue paper stained glass | E
+Mobile | L
+Sand art | L
+Pressed flower picture | Pressed flowers | M
+
+## arts-0007 | g2 | Name a musical instrument you hit or shake
+Drum | Drums; drum kit; drum set | C
+Tambourine | C
+Xylophone | C
+Maracas | Maraca | C
+Triangle | C
+Cymbals | Cymbal | C
+Bongos | Bongo; bongo drums | U
+Cowbell | U
+Bells | Jingle bells; sleigh bells; handbells | U
+Glockenspiel | U
+Castanets | U
+Gong | U
+Snare drum | Snare | U
+Bass drum | Kick drum | U
+Steel drum | Steel drums; steelpan | U
+Timpani | Kettle drum; kettledrums | U
+Marimba | U
+Shaker | Egg shaker | R
+Wood block | temple block | R
+Claves | Rhythm sticks | R
+Conga | Congas; conga drum | R
+Djembe | R
+Rain stick | R
+Tabla | R
+Vibraphone | Vibes | R
+Tubular bells | Chimes | R
+Washboard | R
+Bodhrán | R
+Tom-tom | Tom; toms | R
+Hi-hat | R
+Cajón | R
+Guiro | R
+Agogo bells | Agogo | E
+Taiko | Taiko drum | E
+Timbales | E
+Celesta | E
+Kalimba | Thumb piano; mbira | E
+Hand drum | Frame drum | E
+Spoons | E
+Cabasa | E
+Vibraslap | E
+Ratchet | E
+Bell tree | E
+Finger cymbals | Zills | E
+Washtub bass | L
+Slapstick | Whip | L
+Darbuka | Doumbek; goblet drum | M
+
+## arts-0008 | g2 | Name a type of dance
+Ballet | C
+Tap | Tap dance; tap dancing | C
+Hip hop | C
+Jazz | Jazz dance | C
+Salsa | C
+Ballroom | Ballroom dance | C
+Breakdance | Breakdancing; breaking | C
+Waltz | U
+Tango | U
+Line dance | Line dancing | U
+Square dance | Square dancing | U
+Disco | U
+Swing | Swing dance | U
+Contemporary | U
+Modern | Modern dance | U
+Irish dance | Irish dancing; jig; Irish jig | U
+Belly dance | Belly dancing | U
+Cha-cha | cha-cha-cha | U
+Samba | U
+Flamenco | U
+Polka | U
+Conga | R
+Foxtrot | R
+Rumba | R
+Folk dance | Folk dancing | R
+Hula | R
+Limbo | R
+Lindy hop | R
+Jive | R
+Quickstep | R
+Bollywood | Bollywood dance | R
+Zumba | R
+Cheerleading | Cheer | R
+Paso doble | R
+Mambo | R
+Merengue | R
+Bachata | R
+Krumping | Krump | R
+Clogging | R
+Charleston | R
+Can-can | R
+Twist | R
+Macarena | R
+Lyrical | Lyrical dance | R
+Highland dance | Highland dancing; Highland fling | E
+Morris dance | Morris dancing | E
+Bhangra | E
+Kathak | E
+Bharatanatyam | E
+Haka | E
+Kizomba | E
+Minuet | E
+Polonaise | E
+Mazurka | E
+Popping | E
+Locking | E
+Tarantella | E
+Capoeira | E
+Bolero | E
+Viennese waltz | E
+Maypole dance | Maypole | L
+Sword dance | L
+Butoh | M
+
+## arts-0009 | g3 | Name a shade of blue
+Navy blue | Navy | C
+Sky blue | C
+Light blue | C
+Dark blue | C
+Baby blue | C
+Royal blue | C
+Turquoise | C
+Teal | U
+Aqua | U
+Cyan | U
+Indigo | U
+Cobalt | Cobalt blue | U
+Sapphire | U
+Ocean blue | U
+Powder blue | U
+Electric blue | R
+Azure | R
+Cerulean | R
+Ultramarine | R
+Midnight blue | R
+Aquamarine | R
+Denim | Denim blue | R
+Periwinkle | R
+Steel blue | R
+Prussian blue | R
+Cornflower blue | Cornflower | R
+Ice blue | R
+Robin's egg blue | Robin egg blue | R
+Slate blue | R
+Teal blue | E
+Peacock blue | E
+Oxford blue | E
+Air Force blue | E
+Duck egg blue | E
+Petrol blue | E
+Alice blue | E
+Egyptian blue | E
+Tiffany blue | E
+Persian blue | E
+Lapis lazuli | Lapis | E
+Pale blue | E
+Bright blue | E
+Blue-green | E
+Blue-gray | Blue grey | E
+Cambridge blue | L
+Phthalo blue | Phthalocyanine blue | L
+Zaffre | M
+
+## arts-0010 | g3 | Name a Christmas carol
+Jingle Bells | C
+Silent Night | C
+Deck the Halls | C
+We Wish You a Merry Christmas | C
+Joy to the World | C
+O Christmas Tree | Oh Christmas Tree; O Tannenbaum | C
+Rudolph the Red-Nosed Reindeer | Rudolph | C
+Frosty the Snowman | Frosty | C
+Away in a Manger | C
+Jingle Bell Rock | U
+Hark the Herald Angels Sing | Hark the Herald | U
+O Come All Ye Faithful | Adeste Fideles | U
+The First Noel | The First Nowell | U
+Twelve Days of Christmas | 12 Days of Christmas | U
+Little Drummer Boy | U
+O Holy Night | Oh Holy Night | U
+Santa Claus Is Coming to Town | Santa Claus is comin' to town | U
+Let It Snow | Let It Snow! Let It Snow! Let It Snow! | U
+White Christmas | U
+Winter Wonderland | U
+God Rest Ye Merry Gentlemen | U
+O Little Town of Bethlehem | U
+We Three Kings | U
+Here Comes Santa Claus | R
+Up on the Housetop | R
+Good King Wenceslas | R
+Angels We Have Heard on High | R
+It Came Upon the Midnight Clear | R
+Go Tell It on the Mountain | R
+Feliz Navidad | R
+Have a Holly Jolly Christmas | Holly Jolly Christmas | R
+Rockin' Around the Christmas Tree | Rocking around the Christmas tree | R
+Silver Bells | R
+I Saw Mommy Kissing Santa Claus | R
+Do You Hear What I Hear | R
+The Holly and the Ivy | R
+Ding Dong Merrily on High | R
+O Come O Come Emmanuel | O Come O Come Immanuel | R
+What Child Is This | R
+I Saw Three Ships | R
+Carol of the Bells | R
+Once in Royal David's City | R
+Auld Lang Syne | E
+Mary's Boy Child | E
+In the Bleak Midwinter | E
+The Christmas Song | Chestnuts Roasting on an Open Fire | E
+Have Yourself a Merry Little Christmas | E
+Sleigh Ride | E
+It's Beginning to Look a Lot Like Christmas | E
+Wassail Song | Here we come a-wassailing; Wassailing | E
+Coventry Carol | L
+Gaudete | L
+Huron Carol | M
+
+## arts-0011 | g3 | Name a musical instrument with strings
+Guitar | C
+Violin | Fiddle | C
+Piano | C
+Harp | C
+Cello | C
+Ukulele | Uke | C
+Banjo | U
+Bass guitar | Bass; electric bass | U
+Viola | U
+Double bass | Upright bass; string bass; contrabass | U
+Electric guitar | U
+Mandolin | U
+Acoustic guitar | U
+Sitar | U
+Lute | R
+Harpsichord | R
+Lyre | R
+Zither | R
+Dulcimer | Hammered dulcimer; Appalachian dulcimer | R
+Balalaika | R
+Koto | R
+Bouzouki | R
+Autoharp | R
+Twelve-string guitar | 12-string guitar | R
+Steel guitar | Pedal steel; lap steel | R
+Oud | R
+Clavichord | R
+Erhu | R
+Shamisen | R
+Guzheng | R
+Pipa | R
+Hurdy-gurdy | E
+Charango | E
+Kora | E
+Veena | E
+Sarod | E
+Santoor | E
+Cimbalom | E
+Viol | Viola da gamba | E
+Kantele | E
+Bandurria | E
+Rebec | E
+Tanpura | Tambura | E
+Sarangi | E
+Psaltery | E
+Theorbo | L
+Nyckelharpa | L
+Gusli | M
+
+## arts-0012 | g3 | Name a style of music
+Pop | Pop music | C
+Rock | Rock and roll; rock music; rock n roll | C
+Jazz | C
+Classical | Classical music | C
+Hip hop | rap | C
+Country | Country music | C
+Blues | C
+Reggae | U
+Heavy metal | Metal | U
+R&B | Rhythm and blues; RnB | U
+Gospel | U
+Folk | Folk music | U
+Disco | U
+Electronic | EDM; electronic dance music; techno | U
+Soul | U
+Punk | Punk rock | U
+Opera | U
+Funk | R
+Latin | Latin music | R
+Salsa | R
+Reggaeton | R
+K-pop | R
+Bluegrass | R
+Indie | Indie rock | R
+Alternative | Alternative rock | R
+Grunge | R
+Ska | R
+House | House music | R
+Swing | R
+Dubstep | R
+Lullaby | Lullabies | R
+Ragtime | R
+Calypso | R
+Gregorian chant | Chant | R
+Baroque | R
+Country and western | Western | E
+Samba | E
+Bossa nova | E
+Flamenco | E
+Mariachi | E
+Tango | E
+Zydeco | E
+Trance | E
+Afrobeat | Afrobeats | E
+Bebop | E
+Motown | E
+Barbershop | E
+A cappella | Acapella | E
+Celtic | Celtic music | E
+Soundtrack | Film music | E
+Emo | E
+Polka | E
+Klezmer | L
+Fado | L
+Gamelan | M
+
+## arts-0013 | g4 | Name a woodwind instrument
+Flute | C
+Clarinet | C
+Saxophone | Sax | C
+Recorder | C
+Oboe | C
+Bassoon | C
+Piccolo | U
+Alto saxophone | Alto sax | U
+Tenor saxophone | Tenor sax | U
+Bass clarinet | U
+English horn | Cor anglais | U
+Bagpipes | Bagpipe | U
+Pan flute | Panpipes | R
+Baritone saxophone | Bari sax; baritone sax | R
+Soprano saxophone | Soprano sax | R
+Contrabassoon | Double bassoon | R
+Fife | R
+Tin whistle | Penny whistle | R
+Harmonica | Mouth organ | R
+Ocarina | R
+Alto flute | R
+E-flat clarinet | Eb clarinet | R
+Bass flute | E
+Shakuhachi | E
+Bansuri | E
+Didgeridoo | E
+Duduk | E
+Shawm | E
+Crumhorn | E
+Melodica | E
+Oboe d'amore | E
+Basset horn | E
+Sopranino saxophone | E
+Contrabass clarinet | E
+Uilleann pipes | E
+Zurna | L
+Sheng | L
+Heckelphone | M
+
+## arts-0014 | g4 | Name a brass instrument
+Trumpet | C
+Trombone | C
+Tuba | C
+French horn | Horn | C
+Cornet | U
+Bugle | U
+Sousaphone | U
+Euphonium | U
+Baritone horn | Baritone | U
+Flugelhorn | R
+Mellophone | R
+Bass trombone | R
+Piccolo trumpet | R
+Alto horn | Tenor horn | R
+Valve trombone | R
+Post horn | E
+Hunting horn | E
+Natural trumpet | E
+Sackbut | E
+Wagner tuba | E
+Cimbasso | E
+Alphorn | Alpenhorn | E
+Slide trumpet | E
+Contrabass trombone | E
+Bass trumpet | E
+Ophicleide | L
+Serpent | L
+Vuvuzela | M
+
+## arts-0015 | g4 | Name a famous painter from history
+Leonardo da Vinci | Leonardo; da Vinci | C
+Vincent van Gogh | Van Gogh | C
+Pablo Picasso | Picasso | C
+Claude Monet | Monet | C
+Michelangelo | Michelangelo Buonarroti | C
+Salvador Dalí | Dali | C
+Rembrandt | Rembrandt van Rijn | C
+Andy Warhol | Warhol | U
+Frida Kahlo | Kahlo; Frida | U
+Henri Matisse | Matisse | U
+Pierre-Auguste Renoir | Renoir | U
+Edgar Degas | Degas | U
+Johannes Vermeer | Vermeer | U
+Raphael | Raffaello | U
+Jackson Pollock | Pollock | U
+Georgia O'Keeffe | O'Keeffe | U
+Paul Cézanne | Cezanne | U
+Botticelli | Sandro Botticelli | U
+Gustav Klimt | Klimt | U
+Édouard Manet | Manet | R
+Paul Gauguin | Gauguin | R
+Wassily Kandinsky | Kandinsky | R
+Piet Mondrian | Mondrian | R
+René Magritte | Magritte | R
+Edvard Munch | Munch | R
+Joan Miró | Miro | R
+Mark Rothko | Rothko | R
+Marc Chagall | Chagall | R
+Francisco Goya | Goya | R
+Diego Velázquez | Velazquez | R
+El Greco | R
+Titian | R
+Caravaggio | R
+Jan van Eyck | Van Eyck | R
+Albrecht Dürer | Durer | R
+Mary Cassatt | Cassatt | R
+Georges Seurat | Seurat | R
+Paul Klee | Klee | R
+Edward Hopper | Hopper | R
+Norman Rockwell | Rockwell | R
+Roy Lichtenstein | Lichtenstein | R
+Keith Haring | Haring | R
+Jean-Michel Basquiat | Basquiat | R
+Diego Rivera | Rivera | R
+J. M. W. Turner | Turner; William Turner | R
+John Constable | Constable | R
+Hieronymus Bosch | Bosch | R
+Pieter Bruegel | Bruegel; Brueghel | R
+Peter Paul Rubens | Rubens | R
+Henri Rousseau | Rousseau | R
+Grant Wood | R
+Camille Pissarro | Pissarro | E
+Berthe Morisot | Morisot | E
+Toulouse-Lautrec | Henri de Toulouse-Lautrec | E
+Alfred Sisley | Sisley | E
+Hokusai | Katsushika Hokusai | E
+Eugène Delacroix | Delacroix | E
+Jacques-Louis David | E
+Giotto | E
+Artemisia Gentileschi | Gentileschi | E
+Thomas Gainsborough | Gainsborough | E
+Joshua Reynolds | Reynolds | E
+Caspar David Friedrich | Caspar Friedrich | E
+John Singer Sargent | Sargent | E
+James Whistler | Whistler | E
+Winslow Homer | E
+Andrew Wyeth | Wyeth | E
+David Hockney | Hockney | E
+Francis Bacon | E
+Amedeo Modigliani | Modigliani | E
+Egon Schiele | Schiele | E
+Georges Braque | Braque | E
+Jan Steen | E
+Frans Hals | E
+Tintoretto | E
+Jacob Lawrence | E
+Grandma Moses | E
+Kazimir Malevich | Malevich | L
+Hilma af Klint | L
+Paolo Uccello | Uccello | M
+
+## arts-0016 | g4 | Name a famous painting
+Mona Lisa | La Gioconda | C
+The Starry Night | C
+The Scream | C
+The Last Supper | C
+Sunflowers | Van Gogh's Sunflowers | C
+Girl with a Pearl Earring | C
+The Persistence of Memory | Melting clocks | C
+Water Lilies | Monet's Water Lilies | U
+The Birth of Venus | U
+The Creation of Adam | U
+American Gothic | U
+Guernica | U
+The Night Watch | U
+The Kiss | Klimt's The Kiss | U
+Sistine Chapel ceiling | Sistine Chapel | U
+The Great Wave off Kanagawa | The Great Wave | U
+Campbell's Soup Cans | Soup cans | U
+Whistler's Mother | U
+Café Terrace at Night | R
+Impression, Sunrise | R
+A Sunday Afternoon on the Island of La Grande Jatte | Sunday Afternoon; La Grande Jatte | R
+Nighthawks | R
+The School of Athens | R
+Las Meninas | R
+The Son of Man | Man with an apple | R
+Bedroom in Arles | The Bedroom | R
+The Garden of Earthly Delights | R
+Liberty Leading the People | R
+The Arnolfini Portrait | R
+The Hay Wain | R
+Les Demoiselles d'Avignon | R
+The Girl with a Balloon | R
+Washington Crossing the Delaware | R
+The Blue Boy | R
+Wanderer above the Sea of Fog | R
+The Third of May 1808 | The Third of May | R
+The Raft of the Medusa | R
+Composition with Red, Blue and Yellow | Composition II | R
+Luncheon of the Boating Party | E
+Bal du moulin de la Galette | Dance at Le Moulin de la Galette | E
+The Fighting Temeraire | E
+Lady with an Ermine | E
+Self-Portrait with Bandaged Ear | E
+The Two Fridas | E
+Christina's World | E
+The Hunters in the Snow | E
+The Milkmaid | E
+Primavera | E
+The Laughing Cavalier | E
+Olympia | E
+Déjeuner sur l'herbe | Luncheon on the Grass | E
+The Gleaners | E
+The Card Players | E
+Irises | E
+Wheatfield with Crows | E
+Dogs Playing Poker | E
+The Ambassadors | E
+Saturn Devouring His Son | E
+Ophelia | E
+The Swing | E
+The Treachery of Images | Ceci n'est pas une pipe | E
+Rain, Steam and Speed | L
+The Tower of Babel | L
+Ivan the Terrible and His Son Ivan | M
+
+## arts-0017 | g5 | Name a classical composer
+Wolfgang Amadeus Mozart | Mozart | C
+Ludwig van Beethoven | Beethoven | C
+Johann Sebastian Bach | Bach; J. S. Bach | C
+Frédéric Chopin | Chopin | C
+Antonio Vivaldi | Vivaldi | C
+Pyotr Ilyich Tchaikovsky | Tchaikovsky | C
+George Frideric Handel | Handel | U
+Joseph Haydn | Haydn | U
+Johannes Brahms | Brahms | U
+Franz Schubert | Schubert | U
+Claude Debussy | Debussy | U
+Richard Wagner | Wagner | U
+Giuseppe Verdi | Verdi | U
+Johann Strauss | Strauss; Johann Strauss II | U
+Antonín Dvořák | Dvorak | U
+Franz Liszt | Liszt | U
+Felix Mendelssohn | Mendelssohn | U
+Johann Pachelbel | Pachelbel | U
+Robert Schumann | Schumann | R
+Sergei Rachmaninoff | Rachmaninov; Rachmaninoff | R
+Igor Stravinsky | Stravinsky | R
+Maurice Ravel | Ravel | R
+Edvard Grieg | Grieg | R
+Giacomo Puccini | Puccini | R
+Gustav Mahler | Mahler | R
+Sergei Prokofiev | Prokofiev | R
+Camille Saint-Saëns | Saint-Saens | R
+Georges Bizet | Bizet | R
+Gioachino Rossini | Rossini | R
+Erik Satie | Satie | R
+Edward Elgar | Elgar | R
+Gustav Holst | Holst | R
+George Gershwin | Gershwin | R
+Aaron Copland | Copland | R
+Richard Strauss | R
+Nikolai Rimsky-Korsakov | Rimsky-Korsakov | R
+Modest Mussorgsky | Mussorgsky | R
+Jean Sibelius | Sibelius | R
+Hector Berlioz | Berlioz | R
+Henry Purcell | Purcell | R
+Claudio Monteverdi | Monteverdi | E
+Dmitri Shostakovich | Shostakovich | E
+Benjamin Britten | Britten | E
+Ralph Vaughan Williams | Vaughan Williams | E
+Gabriel Fauré | Faure | E
+Bedřich Smetana | Smetana | E
+Samuel Barber | Barber | E
+Leonard Bernstein | Bernstein | E
+Arnold Schoenberg | Schoenberg | E
+Carl Orff | Orff | E
+Georg Philipp Telemann | Telemann | E
+Domenico Scarlatti | Scarlatti | E
+Christoph Willibald Gluck | Gluck | E
+Gaetano Donizetti | Donizetti | E
+Vincenzo Bellini | E
+Anton Bruckner | Bruckner | E
+Niccolò Paganini | Paganini | E
+Philip Glass | E
+Hildegard von Bingen | Hildegard | E
+Clara Schumann | E
+Jacques Offenbach | Offenbach | E
+Charles Gounod | Gounod | E
+Manuel de Falla | de Falla | E
+Béla Bartók | Bartok | E
+Antonio Salieri | Salieri | E
+Fanny Mendelssohn | L
+Josquin des Prez | Josquin | L
+Giovanni Pierluigi da Palestrina | Palestrina | M
+
+## arts-0018 | g5 | Name a kind of paint
+Watercolor | Watercolors; watercolour; watercolours | C
+Acrylic | Acrylics; acrylic paint | C
+Oil paint | Oil; oils; oil paints | C
+Finger paint | Finger paints; finger painting | C
+Poster paint | Poster paints | C
+Spray paint | Spray paints; aerosol paint | C
+Tempera | Tempera paint; egg tempera | U
+Gouache | U
+Face paint | Face paints | U
+Fabric paint | Fabric paints | U
+Puffy paint | Puff paint | U
+Glitter paint | U
+Chalk paint | U
+Emulsion | Emulsion paint; latex paint; wall paint | U
+Gloss paint | Gloss | U
+Enamel | Enamel paint | R
+Glow-in-the-dark paint | R
+Metallic paint | R
+Ink | India ink | R
+Powder paint | Powdered paint; ready mix paint | R
+Fresco | R
+Encaustic | Wax paint | R
+Matte paint | Matt paint; flat paint | R
+Satin paint | Eggshell paint | R
+Primer | R
+Glass paint | R
+Ceramic paint | Pottery paint | R
+Distemper | E
+Casein | Casein paint | E
+Milk paint | E
+Fluorescent paint | Neon paint | E
+Water-mixable oil paint | Water-soluble oil | E
+Alkyd | Alkyd paint | E
+Whitewash | E
+Lacquer | E
+Body paint | E
+Pastel paint | E
+Watercolor pencil | Watercolour pencil | L
+Silicate paint | Mineral paint | M
+
+## arts-0019 | g5 | Name a symbol you see on sheet music
+Treble clef | G clef | C
+Bass clef | F clef | C
+Note | Notes; music note | C
+Sharp | C
+Flat | C
+Rest | Rests | C
+Quarter note | Crotchet | U
+Half note | Minim | U
+Whole note | Semibreve | U
+Eighth note | Quaver | U
+Staff | Stave | U
+Bar line | bar | U
+Time signature | U
+Key signature | U
+Natural | Natural sign | U
+Repeat sign | Repeat | U
+Double bar line | Final bar line; double bar | R
+Sixteenth note | Semiquaver | R
+Dotted note | Dot | R
+Tie | R
+Slur | R
+Fermata | Pause | R
+Crescendo | Crescendo hairpin | R
+Decrescendo | Diminuendo | R
+Accent | R
+Staccato | Staccato dot | R
+Forte | f | R
+Piano | p | R
+Alto clef | C clef | R
+Ledger line | Leger line; ledger lines | R
+Common time | R
+Quarter rest | Crotchet rest | R
+Whole rest | R
+Half rest | R
+Triplet | R
+Coda | R
+Da capo | D.C. | E
+Dal segno | D.S.; segno | E
+Trill | E
+Grace note | E
+Breath mark | E
+Tenor clef | E
+Cut time | Alla breve | E
+Double sharp | E
+Double flat | E
+Tremolo | E
+Mordent | E
+Turn | E
+Glissando | E
+Fine | E
+First ending | Volta; second ending | E
+Thirty-second note | Demisemiquaver | E
+Arpeggio sign | L
+Caesura | Railroad tracks | L
+Pedal mark | Ped | M
+
+## arts-0020 | g5 | Name a traditional folk dance from around the world
+Irish jig | Jig; Irish dance; Irish dancing | C
+Hula | C
+Flamenco | C
+Polka | C
+Square dance | Square dancing | C
+Salsa | C
+Tango | C
+Samba | U
+Line dance | Line dancing | U
+Bhangra | U
+Haka | U
+Maypole dance | Maypole | U
+Highland fling | Highland dance; Scottish dancing | U
+Morris dance | Morris dancing | U
+Clogging | Clog dance | U
+Hora | U
+Can-can | U
+Belly dance | Belly dancing | U
+Tarantella | R
+Mazurka | R
+Polonaise | R
+Kathak | R
+Bharatanatyam | R
+Lion dance | R
+Dragon dance | R
+Ceilidh | R
+Reel | R
+Hornpipe | R
+Sirtaki | Zorba dance | R
+Kalamatianos | R
+Garba | R
+Dandiya | Dandiya raas | R
+Csárdás | R
+Kolo | R
+Merengue | R
+Cumbia | R
+Bachata | R
+Capoeira | R
+Jarabe tapatío | Mexican hat dance | R
+Schuhplattler | E
+Ländler | E
+Fandango | E
+Sevillanas | E
+Jota | E
+Sardana | E
+Bon Odori | E
+Kecak | E
+Pow wow dance | Powwow; fancy dance; jingle dress dance | E
+Hoop dance | E
+Gumboot dance | E
+Dabke | E
+Sword dance | E
+Cossack dance | Hopak; gopak | E
+Troika | E
+Khorovod | E
+Fan dance | Buchaechum | E
+Tinikling | L
+Barn dance | L
+Kuchipudi | M
+
+## arts-0021 | g6 | Name a keyboard instrument
+Piano | C
+Organ | C
+Keyboard | Electronic keyboard | C
+Harpsichord | U
+Synthesizer | Synth | U
+Accordion | U
+Grand piano | U
+Upright piano | U
+Pipe organ | U
+Electric piano | Digital piano | U
+Celesta | R
+Clavichord | R
+Harmonium | Pump organ; reed organ | R
+Melodica | R
+Hammond organ | R
+Keytar | R
+Toy piano | R
+Player piano | Pianola | R
+Fortepiano | R
+Spinet | R
+Virginal | Virginals | R
+Carillon | R
+Clavinet | E
+Mellotron | E
+Ondes Martenot | E
+Concertina | E
+Theatre organ | Cinema organ | E
+Calliope | L
+Hurdy-gurdy | L
+Glasschord | M
+
+## arts-0022 | g6 | Name a tempo word in music
+Allegro | C
+Adagio | C
+Andante | C
+Presto | C
+Largo | C
+Moderato | U
+Lento | U
+Vivace | U
+Allegretto | U
+Accelerando | U
+Ritardando | Rit | U
+Prestissimo | U
+Andantino | R
+Larghetto | R
+Grave | R
+Rallentando | Rall | R
+A tempo | R
+Rubato | Tempo rubato | R
+Allegro moderato | R
+Adagietto | R
+Vivacissimo | R
+Lentissimo | R
+Larghissimo | R
+Ritenuto | R
+Allargando | E
+Accelerando poco a poco | E
+Allegro assai | E
+Allegro vivace | E
+Tempo primo | Tempo I | E
+Stringendo | E
+Meno mosso | E
+Più mosso | E
+Sostenuto | E
+Allegro ma non troppo | E
+Molto allegro | E
+L'istesso tempo | E
+Andante moderato | E
+Doppio movimento | L
+Calando | L
+Morendo | M
+
+## arts-0023 | g6 | Name a dynamics word in music
+Forte | f | C
+Piano | p | C
+Crescendo | Cresc | C
+Fortissimo | ff | C
+Pianissimo | pp | C
+Mezzo forte | mf | U
+Mezzo piano | mp | U
+Decrescendo | Decresc | U
+Diminuendo | Dim | U
+Sforzando | sfz | U
+Fortississimo | fff | R
+Pianississimo | ppp | R
+Fortepiano | fp | R
+Accent | R
+Subito | Subito piano; subito forte | R
+Sforzato | sf | R
+Rinforzando | rfz; rf | R
+Poco a poco | R
+Niente | Al niente; dal niente | R
+Morendo | R
+Calando | E
+Smorzando | E
+Perdendosi | E
+Forzando | fz | E
+Più forte | E
+Meno forte | E
+Sotto voce | E
+Mezza voce | E
+Dolce | E
+Crescendo poco a poco | E
+Fortissimo possibile | ffff | E
+Marcato | E
+Messa di voce | L
+Pianissimo possibile | pppp | M
+
+## arts-0024 | g6 | Name a famous sculptor
+Michelangelo | Michelangelo Buonarroti | C
+Auguste Rodin | Rodin | C
+Donatello | C
+Gian Lorenzo Bernini | Bernini | U
+Henry Moore | U
+Alexander Calder | Calder | U
+Constantin Brâncuși | Brancusi | U
+Alberto Giacometti | Giacometti | U
+Edgar Degas | Degas | U
+Pablo Picasso | Picasso | U
+Frédéric Auguste Bartholdi | Bartholdi | U
+Gutzon Borglum | Borglum | U
+Barbara Hepworth | Hepworth | U
+Louise Bourgeois | Bourgeois | U
+Antonio Canova | Canova | R
+Lorenzo Ghiberti | Ghiberti | R
+Andrea del Verrocchio | Verrocchio | R
+Benvenuto Cellini | Cellini | R
+Phidias | Pheidias | R
+Praxiteles | R
+Myron | R
+Polykleitos | Polyclitus | R
+Camille Claudel | Claudel | R
+Daniel Chester French | R
+Augustus Saint-Gaudens | Saint-Gaudens | R
+Jean-Antoine Houdon | Houdon | R
+Isamu Noguchi | Noguchi | R
+Yayoi Kusama | Kusama | R
+Jeff Koons | Koons | R
+Antony Gormley | Gormley | R
+Anish Kapoor | Kapoor | R
+Henri Matisse | Matisse | R
+Edmonia Lewis | R
+Augusta Savage | R
+Frederic Remington | Remington | R
+Louise Nevelson | Nevelson | R
+Niki de Saint Phalle | E
+Jean Arp | Hans Arp | E
+Umberto Boccioni | Boccioni | E
+Naum Gabo | Gabo | E
+Claes Oldenburg | Oldenburg | E
+Marcel Duchamp | Duchamp | E
+Ron Mueck | Mueck | E
+Jacob Epstein | Epstein | E
+Maya Lin | E
+Giambologna | Giovanni da Bologna | E
+Nicola Pisano | Pisano | E
+Tilman Riemenschneider | Riemenschneider | E
+Aristide Maillol | Maillol | E
+Elisabeth Frink | Frink | E
+Richard Serra | Serra | E
+Andy Goldsworthy | Goldsworthy | E
+Lysippos | Lysippus | L
+Ernst Barlach | Barlach | L
+Aleijadinho | M
+
+## arts-0025 | g7 | Name an art movement or style
+Impressionism | Impressionist | C
+Cubism | Cubist | C
+Surrealism | Surrealist | C
+Renaissance | C
+Pop Art | C
+Abstract | Abstract art; abstraction | C
+Realism | Realist | U
+Baroque | U
+Expressionism | Expressionist | U
+Abstract Expressionism | U
+Post-Impressionism | U
+Romanticism | Romantic | U
+Modernism | Modern art | U
+Art Nouveau | U
+Art Deco | U
+Pointillism | U
+Gothic | Gothic art | U
+Fauvism | Fauves | R
+Dadaism | Dada | R
+Neoclassicism | Neoclassical | R
+Rococo | R
+Minimalism | Minimalist | R
+Futurism | R
+Street art | Graffiti | R
+Contemporary art | Contemporary | R
+Op Art | Optical art | R
+Mannerism | R
+Classicism | Classical | R
+Byzantine | Byzantine art | R
+Bauhaus | R
+Folk art | R
+Photorealism | Hyperrealism | R
+Conceptual art | R
+Primitivism | Naive art | R
+Symbolism | R
+Constructivism | R
+Pre-Raphaelites | Pre-Raphaelite | R
+De Stijl | R
+Suprematism | E
+Cubo-Futurism | E
+Vorticism | E
+Arts and Crafts | Arts and Crafts movement | E
+Hudson River School | E
+Harlem Renaissance | E
+Romanesque | E
+Ukiyo-e | E
+Pop surrealism | Lowbrow | E
+Neo-expressionism | E
+Orphism | E
+Tonalism | E
+Precisionism | E
+Social realism | Socialist realism | E
+Land art | Earth art | E
+Performance art | E
+Fluxus | E
+Color field | Colour field | E
+Kinetic art | E
+Installation art | E
+Les Nabis | Nabis | L
+Vienna Secession | Secession | L
+Tenebrism | M
+
+## arts-0026 | g7 | Name an Impressionist or Post-Impressionist painter
+Claude Monet | Monet | C
+Vincent van Gogh | Van Gogh | C
+Pierre-Auguste Renoir | Renoir | C
+Edgar Degas | Degas | C
+Paul Cézanne | Cezanne | U
+Édouard Manet | Manet | U
+Paul Gauguin | Gauguin | U
+Georges Seurat | Seurat | U
+Camille Pissarro | Pissarro | U
+Mary Cassatt | Cassatt | U
+Henri de Toulouse-Lautrec | Toulouse-Lautrec; Lautrec | U
+Berthe Morisot | Morisot | R
+Alfred Sisley | Sisley | R
+Gustave Caillebotte | Caillebotte | R
+Paul Signac | Signac | R
+Frédéric Bazille | Bazille | R
+Henri Rousseau | Rousseau | R
+Armand Guillaumin | Guillaumin | R
+Childe Hassam | Hassam | R
+Eva Gonzalès | Gonzales | R
+Émile Bernard | E
+Paul Sérusier | Serusier | E
+Henri-Edmond Cross | E
+Maximilien Luce | E
+Théo van Rysselberghe | Van Rysselberghe | E
+Max Liebermann | Liebermann | E
+Lovis Corinth | E
+William Merritt Chase | E
+John Henry Twachtman | Twachtman | E
+Theodore Robinson | E
+Marie Bracquemond | Bracquemond | E
+Pierre Bonnard | Bonnard | E
+Édouard Vuillard | Vuillard | E
+Odilon Redon | Redon | E
+Joaquín Sorolla | Sorolla | E
+Walter Sickert | Sickert | L
+Federico Zandomeneghi | Zandomeneghi | L
+Gustave Loiseau | M
+
+## arts-0027 | g7 | Name an artist from the Renaissance
+Leonardo da Vinci | Leonardo; da Vinci | C
+Michelangelo | Michelangelo Buonarroti | C
+Raphael | Raffaello; Raffaello Sanzio | C
+Donatello | C
+Sandro Botticelli | Botticelli | U
+Titian | Tiziano | U
+Albrecht Dürer | Durer | U
+Jan van Eyck | Van Eyck | U
+Filippo Brunelleschi | Brunelleschi | U
+Giotto | Giotto di Bondone | R
+Masaccio | R
+Lorenzo Ghiberti | Ghiberti | R
+Fra Angelico | R
+Piero della Francesca | R
+Andrea Mantegna | Mantegna | R
+Giovanni Bellini | Bellini | R
+Giorgione | R
+Tintoretto | R
+Paolo Veronese | Veronese | R
+Hans Holbein | Holbein | R
+Hieronymus Bosch | Bosch | R
+Pieter Bruegel | Bruegel; Brueghel | R
+Perugino | Pietro Perugino | R
+Domenico Ghirlandaio | Ghirlandaio | R
+Andrea del Verrocchio | Verrocchio | R
+Paolo Uccello | Uccello | R
+Filippo Lippi | Fra Filippo Lippi | R
+Correggio | R
+Lucas Cranach | Cranach | R
+Rogier van der Weyden | Van der Weyden | E
+Hans Memling | Memling | E
+Benvenuto Cellini | Cellini | E
+Parmigianino | E
+Jacopo Pontormo | Pontormo | E
+Agnolo Bronzino | Bronzino | E
+Luca Signorelli | Signorelli | E
+Andrea del Sarto | E
+Sofonisba Anguissola | Anguissola | E
+Lavinia Fontana | E
+Donato Bramante | Bramante | E
+Leon Battista Alberti | Alberti | E
+Andrea Palladio | Palladio | E
+Benozzo Gozzoli | Gozzoli | E
+Filippino Lippi | E
+Antonello da Messina | E
+Duccio | E
+Giulio Romano | E
+Albrecht Altdorfer | Altdorfer | E
+Matthias Grünewald | Grunewald | L
+Hugo van der Goes | L
+Properzia de' Rossi | M
+
+## arts-0028 | g7 | Name a famous art museum
+The Louvre | Louvre Museum | C
+Metropolitan Museum of Art | The Met; Met Museum; the Metropolitan | C
+Museum of Modern Art | MoMA | C
+Guggenheim Museum | Guggenheim | C
+Tate Modern | Tate | C
+National Gallery | National Gallery London | U
+Uffizi Gallery | Uffizi | U
+Prado Museum | Prado; Museo del Prado | U
+Rijksmuseum | U
+Musée d'Orsay | Orsay | U
+Van Gogh Museum | U
+Vatican Museums | Vatican Museum | U
+Hermitage Museum | Hermitage; State Hermitage | U
+Art Institute of Chicago | U
+Getty Center | Getty Museum; the Getty | U
+British Museum | U
+Centre Pompidou | Pompidou; Pompidou Centre | R
+National Gallery of Art | R
+Smithsonian American Art Museum | Smithsonian | R
+Tate Britain | R
+Victoria and Albert Museum | V&A | R
+Museum of Fine Arts Boston | Museum of Fine Arts; MFA Boston | R
+Philadelphia Museum of Art | R
+Whitney Museum | Whitney | R
+Frick Collection | The Frick | R
+Los Angeles County Museum of Art | LACMA | R
+Museo Reina Sofía | Reina Sofia | R
+Musée de l'Orangerie | Orangerie | R
+Mauritshuis | R
+Belvedere | Belvedere Museum | R
+Kunsthistorisches Museum | R
+Galleria dell'Accademia | Accademia | R
+Borghese Gallery | Galleria Borghese | R
+Picasso Museum | Museu Picasso; Musee Picasso | R
+Dalí Theatre-Museum | Dali Museum | R
+Munch Museum | R
+Rodin Museum | Musée Rodin | R
+San Francisco Museum of Modern Art | SFMOMA | R
+Guggenheim Bilbao | E
+Louvre Abu Dhabi | E
+Thyssen-Bornemisza Museum | Thyssen | E
+Alte Pinakothek | E
+Pergamon Museum | E
+Kröller-Müller Museum | Kroller-Muller | E
+Hirshhorn Museum | Hirshhorn | E
+Brooklyn Museum | E
+Cleveland Museum of Art | E
+Detroit Institute of Arts | E
+National Portrait Gallery | E
+Scottish National Gallery | E
+Tretyakov Gallery | E
+Pushkin Museum | E
+National Palace Museum | E
+Tokyo National Museum | E
+Art Gallery of Ontario | E
+Musée Marmottan Monet | Marmottan | L
+Courtauld Gallery | Courtauld | L
+Gemäldegalerie | M
+
+## arts-0029 | g8 | Name a famous ballet
+Swan Lake | C
+The Nutcracker | C
+Sleeping Beauty | C
+Romeo and Juliet | C
+Giselle | U
+Cinderella | U
+Coppélia | U
+Don Quixote | U
+The Firebird | U
+The Rite of Spring | U
+La Sylphide | R
+La Bayadère | R
+Petrushka | Petrouchka | R
+Le Corsaire | R
+Les Sylphides | R
+Spartacus | R
+Raymonda | R
+Paquita | R
+Apollo | R
+Jewels | R
+Serenade | R
+Afternoon of a Faun | L'après-midi d'un faune | R
+Appalachian Spring | R
+Rodeo | R
+Billy the Kid | R
+Fancy Free | R
+Daphnis and Chloe | Daphnis et Chloé | R
+Manon | R
+Onegin | R
+La Fille mal gardée | R
+Carmen | Carmen Suite | R
+Boléro | R
+The Red Shoes | E
+Mayerling | E
+Le Spectre de la rose | E
+Scheherazade | E
+The Dying Swan | E
+Pulcinella | E
+Les Noces | E
+Agon | E
+The Four Temperaments | E
+Symphony in C | E
+Alice's Adventures in Wonderland | E
+The Dream | E
+A Midsummer Night's Dream | E
+Peter and the Wolf | E
+Marguerite and Armand | E
+Sylvia | E
+The Prodigal Son | E
+Napoli | L
+Le Parc | L
+Raymonda Variations | M
+
+## arts-0030 | g8 | Name a famous sculpture or statue
+Statue of Liberty | Lady Liberty | C
+David | Michelangelo's David | C
+The Thinker | C
+Venus de Milo | Aphrodite of Milos | C
+Mount Rushmore | C
+Christ the Redeemer | U
+Great Sphinx of Giza | Sphinx; Great Sphinx | U
+Pietà | U
+Terracotta Army | Terracotta Warriors | U
+The Little Mermaid | U
+Winged Victory of Samothrace | Winged Victory; Nike of Samothrace | U
+Easter Island heads | Moai | U
+The Kiss | Rodin's Kiss | U
+Lincoln Memorial | Statue of Abraham Lincoln | U
+Manneken Pis | R
+Discobolus | Discus Thrower | R
+Laocoön and His Sons | Laocoon | R
+Bust of Nefertiti | Nefertiti Bust | R
+Cloud Gate | The Bean | R
+Charging Bull | Wall Street Bull | R
+Angel of the North | R
+Little Dancer Aged Fourteen | Little Dancer | R
+Bird in Space | R
+Moses | Michelangelo's Moses | R
+The Burghers of Calais | R
+The Gates of Hell | R
+Ecstasy of Saint Teresa | R
+Apollo and Daphne | R
+Perseus with the Head of Medusa | Perseus | R
+Capitoline Wolf | R
+Dying Gaul | R
+Augustus of Prima Porta | R
+Venus of Willendorf | R
+The Motherland Calls | R
+Balloon Dog | R
+Maman | R
+Spoonbridge and Cherry | R
+Crazy Horse Memorial | R
+Leshan Giant Buddha | Giant Buddha | R
+Great Buddha of Kamakura | Kamakura Buddha | R
+Rape of Proserpina | Abduction of Proserpina | E
+The Three Graces | E
+Riace bronzes | Riace Warriors | E
+Fountain | E
+Unique Forms of Continuity in Space | E
+Walking Man | E
+Spiral Jetty | E
+Colossus of Rhodes | E
+Statue of Zeus at Olympia | E
+Athena Parthenos | E
+Equestrian Statue of Marcus Aurelius | Marcus Aurelius | E
+Bronze Horseman | E
+Mermaid of Warsaw | E
+Kouros | E
+Charioteer of Delphi | L
+Head of Constantine | Colossus of Constantine | L
+Gattamelata | M
+
+## arts-0031 | g8 | Name an element or principle of art
+Color | Colour | C
+Line | C
+Shape | C
+Texture | C
+Form | C
+Space | U
+Value | Tone | U
+Balance | U
+Contrast | U
+Pattern | U
+Movement | U
+Emphasis | Focal point | U
+Rhythm | R
+Unity | R
+Variety | R
+Proportion | R
+Harmony | R
+Scale | R
+Repetition | R
+Perspective | E
+Hue | E
+Composition | E
+Symmetry | E
+Asymmetry | E
+Negative space | E
+Light | E
+Gradation | L
+Dominance | M
+
+## arts-0032 | g8 | Name a musical instrument from around the world
+Bagpipes | Bagpipe | C
+Didgeridoo | C
+Sitar | C
+Steel drum | Steel drums; steelpan | C
+Ukulele | Uke | C
+Banjo | U
+Bongos | Bongo drums | U
+Maracas | Maraca | U
+Accordion | U
+Djembe | U
+Castanets | U
+Balalaika | U
+Panpipes | Pan flute | U
+Tabla | U
+Koto | U
+Kalimba | Thumb piano; mbira | U
+Taiko | Taiko drum | U
+Gong | U
+Marimba | R
+Bouzouki | R
+Oud | R
+Shamisen | R
+Erhu | R
+Pipa | R
+Guzheng | R
+Shakuhachi | R
+Kora | R
+Charango | R
+Bandoneon | R
+Harmonium | R
+Tanpura | Tambura | R
+Veena | R
+Sarangi | R
+Santoor | R
+Shehnai | R
+Bansuri | R
+Mridangam | R
+Dhol | R
+Cajón | R
+Berimbau | R
+Cuíca | R
+Quena | R
+Güiro | R
+Conga | Congas | R
+Darbuka | Doumbek | R
+Duduk | R
+Bodhrán | R
+Uilleann pipes | R
+Tin whistle | Penny whistle | R
+Alphorn | Alpenhorn | R
+Kazoo | R
+Mandolin | R
+Hurdy-gurdy | R
+Ocarina | R
+Gamelan | E
+Zither | E
+Kantele | E
+Nyckelharpa | E
+Hardanger fiddle | E
+Sheng | E
+Dizi | E
+Talking drum | E
+Balafon | E
+Ngoni | E
+Kecapi | E
+Angklung | E
+Morin khuur | Horsehead fiddle | E
+Dombra | E
+Cimbalom | E
+Zurna | E
+Saz | Bağlama | E
+Kanun | Qanun | E
+Ney | E
+Sarod | E
+Valiha | L
+Hulusi | L
+Txalaparta | M
+
+## arts-0033 | g9 | Name a famous opera
+The Magic Flute | Die Zauberflöte | C
+Carmen | C
+La Bohème | C
+The Marriage of Figaro | Le nozze di Figaro | C
+Madama Butterfly | Madame Butterfly | C
+La Traviata | C
+Aida | C
+The Barber of Seville | U
+Don Giovanni | U
+Tosca | U
+Rigoletto | U
+Turandot | U
+The Ring Cycle | Der Ring des Nibelungen; The Ring | U
+Porgy and Bess | U
+Otello | U
+Fidelio | R
+Nabucco | R
+Die Walküre | The Valkyrie | R
+Tristan und Isolde | Tristan and Isolde | R
+Lohengrin | R
+Parsifal | R
+Tannhäuser | R
+The Flying Dutchman | R
+Hansel and Gretel | R
+Pagliacci | R
+Cavalleria rusticana | R
+Eugene Onegin | R
+Boris Godunov | R
+Dido and Aeneas | R
+L'Orfeo | Orfeo | R
+Faust | R
+Lucia di Lammermoor | R
+L'elisir d'amore | The Elixir of Love | R
+Norma | R
+William Tell | Guillaume Tell | R
+Salome | R
+Der Rosenkavalier | R
+Peter Grimes | R
+Così fan tutte | R
+Il trovatore | R
+Falstaff | R
+Samson and Delilah | E
+The Pearl Fishers | E
+Manon | E
+Werther | E
+The Tales of Hoffmann | E
+Don Carlos | Don Carlo | E
+Simon Boccanegra | E
+Wozzeck | E
+Jenůfa | E
+Rusalka | E
+The Abduction from the Seraglio | E
+Orpheus in the Underworld | E
+Siegfried | E
+Götterdämmerung | E
+Das Rheingold | E
+Die Fledermaus | E
+Nixon in China | E
+Akhnaten | E
+Einstein on the Beach | E
+The Bartered Bride | E
+Prince Igor | E
+Julius Caesar | Giulio Cesare | E
+Lakmé | E
+Les Huguenots | L
+Pelléas et Mélisande | L
+Lulu | M
+
+## arts-0034 | g9 | Name a famous piece of classical music
+Für Elise | C
+The Four Seasons | C
+Moonlight Sonata | C
+Canon in D | Pachelbel's Canon | C
+Eine kleine Nachtmusik | A Little Night Music | C
+Ode to Joy | Beethoven's Ninth; Symphony No. 9; Choral Symphony | C
+Beethoven's Fifth | Symphony No. 5; Fifth Symphony | C
+Clair de Lune | U
+Boléro | U
+Flight of the Bumblebee | U
+In the Hall of the Mountain King | Hall of the Mountain King | U
+The Blue Danube | U
+Ride of the Valkyries | U
+William Tell Overture | U
+1812 Overture | U
+Nutcracker Suite | The Nutcracker | U
+Rhapsody in Blue | U
+Carnival of the Animals | U
+Peter and the Wolf | U
+The Planets | U
+Hallelujah Chorus | Messiah | U
+Toccata and Fugue in D minor | U
+Water Music | R
+Brandenburg Concertos | Brandenburg Concerto | R
+New World Symphony | Symphony from the New World | R
+Unfinished Symphony | R
+Pictures at an Exhibition | R
+Air on the G String | R
+Gymnopédie | R
+Radetzky March | R
+Wedding March | R
+Bridal Chorus | Here Comes the Bride | R
+Turkish March | Rondo alla Turca | R
+Minute Waltz | R
+Hungarian Dance No. 5 | Hungarian Dance | R
+Hungarian Rhapsody No. 2 | Hungarian Rhapsody | R
+Brahms' Lullaby | Cradle Song; Wiegenlied | R
+Requiem | Mozart's Requiem | R
+Carmina Burana | O Fortuna | R
+The Moldau | Vltava | R
+Finlandia | R
+Adagio for Strings | R
+Appalachian Spring | R
+Danse Macabre | R
+Night on Bald Mountain | R
+Morning Mood | Morning | R
+Pomp and Circumstance | R
+Can-can | Galop infernal | R
+Sabre Dance | R
+The Swan | R
+Liebestraum | R
+Pathétique Sonata | Pathetique | R
+Emperor Concerto | R
+The Rite of Spring | R
+Also sprach Zarathustra | R
+Symphonie fantastique | R
+Surprise Symphony | R
+Jupiter Symphony | R
+Swan Lake | R
+Prelude to the Afternoon of a Faun | E
+Träumerei | E
+Spring Song | E
+Dance of the Sugar Plum Fairy | E
+Waltz of the Flowers | E
+Dance of the Hours | E
+Lacrimosa | E
+Ave Maria | E
+Jesu, Joy of Man's Desiring | E
+The Lark Ascending | E
+Pavane | E
+Les Préludes | E
+Revolutionary Étude | E
+Raindrop Prelude | E
+Fantaisie-Impromptu | E
+La Campanella | E
+Peer Gynt Suite | E
+Trumpet Voluntary | Prince of Denmark's March | L
+Spem in alium | L
+Miserere | Allegri's Miserere | M
+
+## arts-0035 | g9 | Name a famous artist of the 1900s
+Pablo Picasso | Picasso | C
+Salvador Dalí | Dali | C
+Andy Warhol | Warhol | C
+Frida Kahlo | Kahlo | C
+Henri Matisse | Matisse | C
+Jackson Pollock | Pollock | U
+Georgia O'Keeffe | O'Keeffe | U
+René Magritte | Magritte | U
+Joan Miró | Miro | U
+Wassily Kandinsky | Kandinsky | U
+Piet Mondrian | Mondrian | U
+Mark Rothko | Rothko | U
+Marc Chagall | Chagall | U
+Paul Klee | Klee | U
+Roy Lichtenstein | Lichtenstein | U
+Keith Haring | Haring | U
+Jean-Michel Basquiat | Basquiat | U
+Edward Hopper | Hopper | U
+Norman Rockwell | Rockwell | U
+Gustav Klimt | Klimt | U
+Edvard Munch | Munch | R
+Marcel Duchamp | Duchamp | R
+Diego Rivera | Rivera | R
+Georges Braque | Braque | R
+Amedeo Modigliani | Modigliani | R
+Egon Schiele | Schiele | R
+Max Ernst | Ernst | R
+Giorgio de Chirico | De Chirico | R
+Fernand Léger | Leger | R
+Kazimir Malevich | Malevich | R
+Willem de Kooning | De Kooning | R
+David Hockney | Hockney | R
+Francis Bacon | R
+Lucian Freud | R
+Andrew Wyeth | Wyeth | R
+Grant Wood | R
+Jacob Lawrence | R
+Romare Bearden | Bearden | R
+Alexander Calder | Calder | R
+Henry Moore | R
+Robert Rauschenberg | Rauschenberg | R
+Jasper Johns | R
+Yayoi Kusama | Kusama | R
+M. C. Escher | Escher | R
+L. S. Lowry | Lowry | R
+Gerhard Richter | Richter | E
+Joseph Beuys | Beuys | E
+Friedensreich Hundertwasser | Hundertwasser | E
+Barbara Hepworth | Hepworth | E
+Louise Bourgeois | Bourgeois | E
+Lee Krasner | Krasner | E
+Helen Frankenthaler | Frankenthaler | E
+Agnes Martin | E
+Bridget Riley | E
+Faith Ringgold | E
+Tamara de Lempicka | Lempicka | E
+Sonia Delaunay | E
+Robert Delaunay | E
+Umberto Boccioni | Boccioni | E
+Joan Mitchell | E
+Cy Twombly | Twombly | E
+Frank Stella | E
+Jean Dubuffet | Dubuffet | E
+Alberto Giacometti | Giacometti | E
+Franz Marc | E
+Ernst Ludwig Kirchner | Kirchner | E
+André Derain | Derain | E
+Raoul Dufy | Dufy | E
+Grandma Moses | E
+Leonora Carrington | L
+Alma Thomas | L
+Remedios Varo | M
+
+## arts-0036 | g9 | Name a kind of musical group or ensemble
+Band | C
+Orchestra | C
+Choir | Chorus | C
+Duet | Duo | C
+Trio | C
+Quartet | C
+Rock band | U
+Marching band | U
+Jazz band | U
+Symphony orchestra | U
+String quartet | U
+Quintet | U
+Barbershop quartet | U
+Brass band | U
+Big band | U
+A cappella group | Acapella group | U
+Boy band | U
+Chamber orchestra | R
+String orchestra | R
+Philharmonic | Philharmonic orchestra | R
+Concert band | R
+Wind ensemble | Wind band; symphonic band | R
+Sextet | R
+Septet | R
+Octet | R
+Nonet | R
+Mariachi band | Mariachi | R
+Steel band | Steel drum band | R
+Gamelan | R
+Gospel choir | R
+Glee club | R
+Drumline | R
+Pipe band | R
+Military band | R
+Jug band | R
+Pit orchestra | R
+Folk band | R
+Bluegrass band | R
+Blues band | R
+Girl group | R
+Youth orchestra | R
+Ensemble | R
+Chamber choir | R
+Children's choir | R
+Piano trio | E
+Wind quintet | E
+Brass quintet | E
+Jazz combo | Combo | E
+Swing band | E
+Ska band | E
+Polka band | E
+Ceilidh band | E
+Handbell choir | E
+Drum corps | E
+Show choir | E
+Madrigal group | Madrigal singers | E
+Consort | E
+Concerto grosso | L
+Klezmer band | L
+Kapelle | M
+
+## arts-0037 | g10 | Name a form of classical music
+Symphony | C
+Sonata | C
+Concerto | C
+Opera | C
+Fugue | U
+Suite | U
+Overture | U
+Prelude | U
+Étude | U
+Nocturne | U
+Waltz | U
+Minuet | Menuet | U
+Rondo | U
+Requiem | U
+Mass | U
+Oratorio | U
+Cantata | U
+March | R
+Toccata | R
+Serenade | R
+Rhapsody | R
+Lullaby | Berceuse | R
+Polonaise | R
+Mazurka | R
+Scherzo | R
+Divertimento | R
+Madrigal | R
+Motet | R
+Chorale | R
+String quartet | R
+Impromptu | R
+Ballade | R
+Fantasia | Fantasy | R
+Theme and variations | Variations | R
+Symphonic poem | Tone poem | R
+Aria | R
+Recitative | R
+Operetta | R
+Partita | R
+Canon | R
+Invention | R
+Intermezzo | R
+Sonatina | R
+Lied | Lieder; art song | R
+Passacaglia | E
+Chaconne | E
+Barcarolle | E
+Bagatelle | E
+Concerto grosso | E
+Sinfonia | E
+Gigue | E
+Gavotte | E
+Sarabande | E
+Allemande | E
+Courante | E
+Bourrée | E
+Song cycle | E
+Masque | E
+Singspiel | E
+Ballet | E
+Anthem | E
+Hymn | E
+Concert overture | E
+Capriccio | E
+Pavane | E
+Galliard | L
+Ricercar | L
+Organum | M
+
+## arts-0038 | g10 | Name a famous architect
+Frank Lloyd Wright | Lloyd Wright | C
+Antoni Gaudí | Gaudi | C
+Le Corbusier | C
+Zaha Hadid | Hadid | C
+Frank Gehry | Gehry | C
+I. M. Pei | Pei; Ieoh Ming Pei | U
+Ludwig Mies van der Rohe | Mies van der Rohe; Mies | U
+Christopher Wren | Wren | U
+Filippo Brunelleschi | Brunelleschi | U
+Gustave Eiffel | Eiffel | U
+Michelangelo | U
+Andrea Palladio | Palladio | U
+Norman Foster | Foster | U
+Walter Gropius | Gropius | U
+Renzo Piano | U
+Oscar Niemeyer | Niemeyer | U
+Imhotep | R
+Vitruvius | R
+Gian Lorenzo Bernini | Bernini | R
+Donato Bramante | Bramante | R
+Eero Saarinen | Saarinen | R
+Louis Sullivan | Sullivan | R
+Jørn Utzon | Utzon; Jorn Utzon | R
+Alvar Aalto | Aalto | R
+Tadao Ando | Ando | R
+Rem Koolhaas | Koolhaas | R
+Philip Johnson | R
+Charles Rennie Mackintosh | Mackintosh | R
+Louis Kahn | R
+Richard Rogers | R
+Santiago Calatrava | Calatrava | R
+Daniel Libeskind | Libeskind | R
+Thomas Jefferson | Jefferson | R
+Pierre L'Enfant | L'Enfant | R
+Buckminster Fuller | R
+Mimar Sinan | Sinan | R
+Inigo Jones | R
+John Nash | R
+Kenzo Tange | Tange | E
+Jean Nouvel | Nouvel | E
+Herzog & de Meuron | E
+Peter Zumthor | Zumthor | E
+Otto Wagner | E
+Victor Horta | Horta | E
+Adolf Loos | Loos | E
+Robert Adam | E
+Charles Garnier | Garnier | E
+Augustus Pugin | Pugin | E
+Charles Barry | E
+Julia Morgan | E
+Shigeru Ban | E
+Lina Bo Bardi | E
+Richard Meier | E
+Moshe Safdie | Safdie | E
+Cass Gilbert | E
+Daniel Burnham | Burnham | E
+William Van Alen | Van Alen | E
+Henry Bacon | E
+Bjarke Ingels | E
+Leon Battista Alberti | Alberti | E
+Georges-Eugène Haussmann | Haussmann | E
+Eileen Gray | L
+Hassan Fathy | L
+Kisho Kurokawa | M
+
+## arts-0039 | g10 | Name a famous woman artist
+Frida Kahlo | Kahlo; Frida | C
+Georgia O'Keeffe | O'Keeffe | C
+Mary Cassatt | Cassatt | C
+Yayoi Kusama | Kusama | U
+Berthe Morisot | Morisot | U
+Artemisia Gentileschi | Gentileschi | U
+Louise Bourgeois | Bourgeois | U
+Grandma Moses | Anna Mary Robertson Moses | U
+Barbara Hepworth | Hepworth | U
+Tamara de Lempicka | Lempicka | U
+Rosa Bonheur | Bonheur | U
+Élisabeth Vigée Le Brun | Vigee Le Brun | U
+Camille Claudel | Claudel | U
+Käthe Kollwitz | Kollwitz | R
+Judith Leyster | Leyster | R
+Sofonisba Anguissola | Anguissola | R
+Lavinia Fontana | R
+Angelica Kauffman | Kauffman | R
+Paula Modersohn-Becker | Modersohn-Becker | R
+Gwen John | R
+Hilma af Klint | R
+Sonia Delaunay | R
+Helen Frankenthaler | Frankenthaler | R
+Lee Krasner | Krasner | R
+Agnes Martin | R
+Bridget Riley | R
+Faith Ringgold | Ringgold | R
+Kara Walker | R
+Cindy Sherman | R
+Dorothea Lange | R
+Augusta Savage | R
+Edmonia Lewis | R
+Maya Lin | R
+Leonora Carrington | R
+Remedios Varo | R
+Joan Mitchell | R
+Marina Abramović | Abramovic | R
+Tracey Emin | Emin | R
+Paula Rego | R
+Emily Carr | R
+Beatrix Potter | R
+Louise Nevelson | Nevelson | R
+Niki de Saint Phalle | R
+Elaine de Kooning | E
+Dorothea Tanning | E
+Alma Thomas | E
+Elizabeth Catlett | Catlett | E
+Lois Mailou Jones | E
+Suzanne Valadon | Valadon | E
+Marie Laurencin | Laurencin | E
+Natalia Goncharova | Goncharova | E
+Lyubov Popova | Popova | E
+Clara Peeters | E
+Rachel Ruysch | Ruysch | E
+Maria Sibylla Merian | Merian | E
+Amrita Sher-Gil | E
+Tarsila do Amaral | E
+Meret Oppenheim | Oppenheim | E
+Eva Hesse | E
+Carrie Mae Weems | E
+Jenny Saville | E
+Eva Gonzalès | E
+Leonor Fini | L
+Gwendolyn Knight | L
+Varvara Stepanova | M
+
+## arts-0040 | g10 | Name an art technique
+Collage | C
+Mosaic | C
+Sketching | Sketch | C
+Shading | C
+Printmaking | Printing | C
+Watercolor | Watercolour; watercolor painting | C
+Fresco | U
+Etching | U
+Engraving | U
+Woodcut | Woodblock printing | U
+Linocut | Lino printing | U
+Screen printing | Silkscreen; serigraphy | U
+Lithography | U
+Stippling | U
+Hatching | U
+Cross-hatching | U
+Pointillism | U
+Perspective | Linear perspective | U
+Sculpting | Carving | U
+Chiaroscuro | R
+Sfumato | R
+Impasto | R
+Glazing | R
+Trompe l'oeil | Trompe l'œil | R
+Sgraffito | R
+Encaustic | R
+Batik | R
+Tie-dye | R
+Decoupage | R
+Papier-mâché | R
+Marbling | R
+Stenciling | Stencilling; stencil | R
+Airbrushing | Airbrush | R
+Blending | R
+Smudging | R
+Scumbling | R
+Dry brush | R
+Wash | Watercolor wash | R
+Calligraphy | R
+Casting | Bronze casting | R
+Assemblage | R
+Photomontage | R
+Monotype | Monoprinting | R
+Embossing | R
+Gilding | R
+Foreshortening | R
+Contour drawing | Blind contour | R
+Gesture drawing | R
+Wet-on-wet | R
+Frottage | E
+Grattage | E
+Grisaille | E
+Tenebrism | E
+Pastiche | E
+Intaglio | E
+Aquatint | E
+Drypoint | E
+Mezzotint | E
+Relief printing | E
+Underpainting | E
+Alla prima | Wet on wet painting | E
+Pouring | Paint pouring; acrylic pour | E
+Sgraffito pottery | E
+Lost-wax casting | Lost wax | E
+Throwing | Wheel throwing | E
+Coil building | Coiling | E
+Anamorphosis | L
+Cloisonné | L
+Pietra dura | M
