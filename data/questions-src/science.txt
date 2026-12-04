@@ -474,7 +474,7 @@ Hearing aid | E
 Electric fence | L
 Pacemaker | M
 
-## lab-0012 | g3 | Name a gas
+## lab-0012 | g3 | Name something that is a gas
 Oxygen | O2 | C
 Air | C
 Carbon dioxide | CO2 | C

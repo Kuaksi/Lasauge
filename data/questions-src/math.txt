@@ -1,0 +1,1403 @@
+## math-0001 | g1 | Name a number from 1 to 20
+1 | one | C
+2 | two | C
+3 | three | C
+4 | four | U
+5 | five | C
+6 | six | U
+7 | seven | C
+8 | eight | U
+9 | nine | U
+10 | ten | C
+11 | eleven | R
+12 | twelve | U
+13 | thirteen | U
+14 | fourteen | R
+15 | fifteen | R
+16 | sixteen | R
+17 | seventeen | L
+18 | eighteen | R
+19 | nineteen | M
+20 | twenty | U
+
+## math-0002 | g1 | Name a flat shape
+notes: 2D shapes
+Circle | Circles | C
+Square | Squares | C
+Triangle | Triangles | C
+Rectangle | Rectangles | C
+Oval | Ovals | U
+Star | Stars | U
+Heart | Hearts | U
+Diamond | Diamonds | U
+Hexagon | Hexagons | U
+Pentagon | Pentagons | U
+Octagon | Octagons | U
+Rhombus | Rhombi; rhombuses | R
+Trapezoid | Trapezium; trapezoids | R
+Parallelogram | Parallelograms | R
+Semicircle | Half circle | R
+Kite | Kites | R
+Crescent | Crescent moon | R
+Heptagon | Septagon | R
+Nonagon | Enneagon | R
+Decagon | R
+Ellipse | R
+Quadrilateral | R
+Oblong | R
+Polygon | E
+Cross | E
+Arrow | E
+Dodecagon | E
+Hendecagon | Undecagon | E
+Quarter circle | Quadrant | E
+Sector | E
+Pentagram | E
+Hexagram | E
+Teardrop | E
+Annulus | Ring | L
+Trefoil | L
+Quatrefoil | M
+
+## math-0003 | g1 | Name an even number from 1 to 30
+2 | two | C
+4 | four | C
+6 | six | C
+8 | eight | C
+10 | ten | C
+12 | twelve | U
+14 | fourteen | U
+16 | sixteen | U
+18 | eighteen | R
+20 | twenty | U
+22 | twenty-two | R
+24 | twenty-four | R
+26 | twenty-six | L
+28 | twenty-eight | M
+30 | thirty | R
+
+## math-0004 | g1 | Name a position word
+notes: Words that tell where something is
+Above | C
+Below | C
+Under | C
+Over | C
+Left | C
+Right | C
+Inside | C
+Outside | C
+Behind | C
+In front of | In front | U
+Next to | Beside | U
+Between | U
+On | U
+On top of | On top | U
+Top | U
+Bottom | U
+Middle | Center; centre | U
+Near | Close to | U
+Up | U
+Down | U
+In | U
+Far | Far from | R
+Around | R
+Through | R
+Beneath | R
+Underneath | R
+Off | R
+Across | R
+Along | R
+Against | R
+Before | R
+After | R
+First | R
+Last | R
+Opposite | R
+Into | R
+Out | R
+Beyond | E
+Within | E
+Upon | E
+Onto | E
+Forward | Forwards | E
+Backward | Backwards | E
+Upside down | E
+Corner | E
+Side | E
+Ahead | E
+Among | Amongst | E
+Alongside | L
+Amid | L
+Adjacent | M
+
+## math-0005 | g2 | Name an odd number under 50
+1 | one | C
+3 | three | C
+5 | five | C
+7 | seven | C
+9 | nine | C
+11 | eleven | U
+13 | thirteen | U
+15 | fifteen | U
+17 | seventeen | U
+19 | nineteen | U
+21 | twenty-one | U
+23 | twenty-three | R
+25 | twenty-five | U
+27 | twenty-seven | R
+29 | twenty-nine | R
+31 | thirty-one | R
+33 | thirty-three | R
+35 | thirty-five | R
+37 | thirty-seven | R
+39 | thirty-nine | R
+41 | forty-one | R
+43 | forty-three | L
+45 | forty-five | R
+47 | forty-seven | M
+49 | forty-nine | R
+
+## math-0006 | g2 | Name a word that means add
+Plus | C
+Sum | C
+Total | C
+Altogether | All together | C
+More | C
+And | U
+Combine | Combined | U
+Increase | Increased | U
+In all | U
+Add up | U
+Together | U
+Join | U
+Put together | U
+Add on | R
+Addition | R
+Increased by | R
+More than | R
+Gain | R
+Raise | R
+Extra | R
+Count on | R
+Additional | E
+Grow | E
+Rise | E
+Tally | E
+Accumulate | E
+Append | E
+Attach | E
+Annex | E
+Supplement | E
+Bring together | E
+Gather | E
+Both | E
+Augment | L
+Tot up | Tot | L
+Aggregate | M
+
+## math-0007 | g2 | Name a number you say when counting by 5s to 100
+5 | five | C
+10 | ten | C
+15 | fifteen | C
+20 | twenty | C
+25 | twenty-five | C
+30 | thirty | U
+35 | thirty-five | U
+40 | forty | U
+45 | forty-five | U
+50 | fifty | C
+55 | fifty-five | U
+60 | sixty | U
+65 | sixty-five | R
+70 | seventy | R
+75 | seventy-five | R
+80 | eighty | R
+85 | eighty-five | L
+90 | ninety | R
+95 | ninety-five | M
+100 | one hundred | C
+
+## math-0008 | g2 | Name a tool used for measuring
+Ruler | Rulers | C
+Scale | Scales; weighing scale; bathroom scale | C
+Thermometer | C
+Tape measure | Measuring tape | C
+Clock | C
+Measuring cup | Measuring cups | C
+Measuring spoon | Measuring spoons | U
+Meter stick | Metre stick | U
+Yardstick | U
+Stopwatch | U
+Timer | U
+Protractor | U
+Watch | U
+Balance | Balance scale | U
+Calendar | R
+Measuring jug | R
+Beaker | R
+Graduated cylinder | Measuring cylinder | R
+Trundle wheel | Measuring wheel; click wheel | R
+Hourglass | Sand timer | R
+Speedometer | R
+Caliper | Calipers; callipers; vernier caliper | E
+Micrometer | E
+Spring scale | Newton meter; force meter | E
+Odometer | E
+Barometer | E
+Rain gauge | E
+Anemometer | E
+Spirit level | Level | E
+Sundial | E
+Pedometer | E
+Set square | Carpenter's square | E
+Laser measure | E
+Hygrometer | E
+Voltmeter | E
+Ammeter | E
+Multimeter | E
+Pipette | E
+Syringe | E
+Altimeter | E
+Seismograph | L
+Theodolite | L
+Sextant | M
+
+## math-0009 | g3 | Name a multiple of 7 from 1 to 140
+7 | seven | C
+14 | fourteen | C
+21 | twenty-one | C
+28 | twenty-eight | C
+35 | thirty-five | U
+42 | forty-two | U
+49 | forty-nine | U
+56 | fifty-six | U
+63 | sixty-three | U
+70 | seventy | U
+77 | seventy-seven | R
+84 | eighty-four | R
+91 | ninety-one | R
+98 | ninety-eight | R
+105 | one hundred five | R
+112 | one hundred twelve | R
+119 | one hundred nineteen | R
+126 | one hundred twenty-six | R
+133 | one hundred thirty-three | L
+140 | one hundred forty | M
+
+## math-0010 | g3 | Name a unit for measuring length
+Inch | Inches | C
+Foot | Feet; ft | C
+Yard | Yards; yd | C
+Mile | Miles | C
+Meter | Metre; meters; metres | C
+Centimeter | Centimetre; centimeters; centimetres; cm | C
+Kilometer | Kilometre; kilometers; kilometres; km | C
+Millimeter | Millimetre; millimeters; millimetres; mm | U
+Decimeter | Decimetre; decimeters; decimetres | R
+Nanometer | Nanometre; nanometers; nanometres | R
+Micrometer | Micrometre; micron; microns | R
+Light-year | Light-years | R
+Hand | Hands | R
+Furlong | Furlongs | R
+Nautical mile | Nautical miles | R
+Fathom | Fathoms | R
+League | Leagues | E
+Chain | E
+Rod | Pole; perch | E
+Cubit | Cubits | E
+Astronomical unit | AU | E
+Parsec | Parsecs | E
+Angstrom | E
+Span | E
+Pace | E
+Link | E
+Hectometer | Hectometre | E
+Decameter | Decametre; dekameter | E
+Thou | Mil | E
+Picometer | Picometre | E
+Cable | Cable length | L
+Barleycorn | L
+Planck length | M
+
+## math-0011 | g3 | Name a 3D shape
+Cube | Cubes | C
+Sphere | Ball | C
+Cylinder | C
+Cone | C
+Pyramid | C
+Cuboid | Rectangular prism; box | C
+Prism | U
+Triangular prism | U
+Square pyramid | U
+Hemisphere | U
+Torus | Donut; doughnut | R
+Tetrahedron | Triangular pyramid | R
+Octahedron | R
+Dodecahedron | R
+Icosahedron | R
+Hexagonal prism | R
+Pentagonal prism | R
+Ellipsoid | Spheroid | R
+Pentagonal pyramid | R
+Hexagonal pyramid | E
+Polyhedron | E
+Octagonal prism | E
+Frustum | E
+Cuboctahedron | E
+Truncated icosahedron | E
+Truncated octahedron | E
+Rhombohedron | E
+Parallelepiped | E
+Bipyramid | Dipyramid | E
+Antiprism | E
+Hexahedron | E
+Paraboloid | E
+Stellated dodecahedron | L
+Hyperboloid | L
+Rhombicuboctahedron | M
+
+## math-0012 | g3 | Name a unit of time
+Second | Seconds | C
+Minute | Minutes | C
+Hour | Hours | C
+Day | Days | C
+Week | Weeks | C
+Month | Months | C
+Year | Years | C
+Decade | Decades | U
+Century | Centuries | U
+Millennium | Millennia; millenium | U
+Fortnight | Fortnights | R
+Millisecond | Milliseconds | R
+Microsecond | Microseconds | R
+Nanosecond | Nanoseconds | R
+Leap year | R
+Season | Seasons | R
+Weekend | R
+Half hour | Half an hour | R
+Quarter hour | Quarter of an hour | R
+Semester | R
+Quarter | E
+Era | E
+Eon | Aeon | E
+Age | E
+Epoch | E
+Moment | E
+Instant | E
+Score | E
+Generation | E
+Picosecond | E
+Femtosecond | E
+Jiffy | L
+Olympiad | L
+Lustrum | M
+
+## math-0013 | g4 | Name a square number from 1 to 500
+1 | one | C
+4 | four | C
+9 | nine | C
+16 | sixteen | C
+25 | twenty-five | C
+36 | thirty-six | C
+49 | forty-nine | C
+64 | sixty-four | C
+81 | eighty-one | C
+100 | one hundred | C
+121 | one hundred twenty-one | U
+144 | one hundred forty-four | U
+169 | one hundred sixty-nine | R
+196 | one hundred ninety-six | R
+225 | two hundred twenty-five | R
+256 | two hundred fifty-six | R
+289 | two hundred eighty-nine | R
+324 | three hundred twenty-four | R
+361 | three hundred sixty-one | R
+400 | four hundred | R
+441 | four hundred forty-one | L
+484 | four hundred eighty-four | M
+
+## math-0014 | g4 | Name a unit of weight or mass
+notes: Units of weight or mass
+Gram | Grams | C
+Kilogram | Kilograms; kg; kilo; kilos | C
+Pound | Pounds; lb; lbs | C
+Ounce | Ounces; oz | C
+Ton | Tons | C
+Tonne | Tonnes; metric ton | U
+Milligram | Milligrams; mg | U
+Stone | Stones | U
+Microgram | Micrograms | R
+Carat | Carats | R
+Grain | Grains | R
+Hundredweight | cwt | R
+Centigram | E
+Decigram | E
+Nanogram | E
+Megagram | E
+Dram | Drachm | E
+Newton | Newtons | E
+Troy ounce | E
+Pennyweight | E
+Short ton | E
+Long ton | E
+Quintal | E
+Slug | L
+Atomic mass unit | Dalton; amu | L
+Scruple | M
+
+## math-0015 | g4 | Name a fraction equal to one half
+1/2 | one half; 1 over 2 | U
+2/4 | two fourths; two quarters; 2 over 4 | C
+3/6 | three sixths; 3 over 6 | C
+4/8 | four eighths; 4 over 8 | C
+5/10 | five tenths; 5 over 10 | C
+6/12 | six twelfths; 6 over 12 | U
+7/14 | seven fourteenths; 7 over 14 | R
+8/16 | eight sixteenths; 8 over 16 | U
+9/18 | nine eighteenths; 9 over 18 | R
+10/20 | ten twentieths; 10 over 20 | C
+11/22 | eleven twenty-seconds; 11 over 22 | R
+12/24 | twelve twenty-fourths; 12 over 24 | R
+13/26 | thirteen twenty-sixths; 13 over 26 | E
+14/28 | fourteen twenty-eighths; 14 over 28 | E
+15/30 | fifteen thirtieths; 15 over 30 | R
+16/32 | 16 over 32 | E
+17/34 | 17 over 34 | E
+18/36 | 18 over 36 | E
+19/38 | 19 over 38 | E
+20/40 | twenty fortieths; 20 over 40 | R
+21/42 | 21 over 42 | E
+22/44 | 22 over 44 | E
+23/46 | 23 over 46 | E
+24/48 | 24 over 48 | E
+25/50 | twenty-five fiftieths; 25 over 50 | R
+26/52 | 26 over 52 | E
+27/54 | 27 over 54 | E
+28/56 | 28 over 56 | E
+29/58 | 29 over 58 | E
+30/60 | thirty sixtieths; 30 over 60 | E
+31/62 | 31 over 62 | E
+32/64 | 32 over 64 | E
+33/66 | 33 over 66 | E
+34/68 | 34 over 68 | E
+35/70 | 35 over 70 | E
+36/72 | 36 over 72 | E
+37/74 | 37 over 74 | E
+38/76 | 38 over 76 | E
+39/78 | 39 over 78 | E
+40/80 | forty eightieths; 40 over 80 | E
+41/82 | 41 over 82 | E
+42/84 | 42 over 84 | E
+43/86 | 43 over 86 | E
+44/88 | 44 over 88 | E
+45/90 | 45 over 90 | E
+46/92 | 46 over 92 | E
+47/94 | 47 over 94 | E
+48/96 | 48 over 96 | E
+49/98 | 49 over 98 | E
+50/100 | fifty hundredths; 50 over 100 | U
+60/120 | 60 over 120 | E
+75/150 | 75 over 150 | E
+100/200 | 100 over 200 | R
+500/1000 | 500 over 1000 | L
+1000/2000 | 1000 over 2000 | M
+
+## math-0016 | g4 | Name a type of graph or chart
+Bar graph | Bar chart | C
+Line graph | Line chart | C
+Pie chart | Pie graph; circle graph | C
+Pictograph | Picture graph; pictogram | C
+Tally chart | Tally | U
+Histogram | U
+Scatter plot | Scatter graph; scatter diagram | U
+Venn diagram | U
+Line plot | U
+Frequency table | U
+Table | R
+Dot plot | R
+Stem-and-leaf plot | Stem and leaf; stem plot | R
+Box plot | Box and whisker plot | R
+Flowchart | R
+Tree diagram | R
+Carroll diagram | R
+Area chart | Area graph | R
+Double bar graph | R
+Column chart | Column graph | R
+Bubble chart | E
+Pareto chart | E
+Radar chart | Spider chart | E
+Gantt chart | E
+Waterfall chart | E
+Heat map | E
+Organization chart | Org chart; organizational chart | E
+Timeline | E
+Coordinate graph | E
+Frequency polygon | E
+Cumulative frequency graph | Ogive | E
+Stacked bar chart | E
+Donut chart | Doughnut chart | E
+Population pyramid | E
+Funnel chart | E
+Sankey diagram | L
+Treemap | L
+Rose diagram | Nightingale rose chart; polar area diagram | M
+
+## math-0017 | g5 | Name a prime number under 100
+2 | two | C
+3 | three | C
+5 | five | C
+7 | seven | C
+11 | eleven | C
+13 | thirteen | C
+17 | seventeen | U
+19 | nineteen | U
+23 | twenty-three | U
+29 | twenty-nine | U
+31 | thirty-one | U
+37 | thirty-seven | U
+41 | forty-one | R
+43 | forty-three | R
+47 | forty-seven | R
+53 | fifty-three | R
+59 | fifty-nine | R
+61 | sixty-one | R
+67 | sixty-seven | R
+71 | seventy-one | R
+73 | seventy-three | R
+79 | seventy-nine | R
+83 | eighty-three | L
+89 | eighty-nine | M
+97 | ninety-seven | R
+
+## math-0018 | g5 | Name a unit for measuring volume or capacity
+Liter | Litre; liters; litres | C
+Milliliter | Millilitre; milliliters; millilitres; ml | C
+Gallon | Gallons | C
+Cup | Cups | C
+Quart | Quarts | C
+Pint | Pints | C
+Fluid ounce | Fluid ounces; fl oz | U
+Tablespoon | Tablespoons; tbsp | U
+Teaspoon | Teaspoons; tsp | U
+Cubic meter | Cubic metre; cubic meters; cubic metres | U
+Cubic centimeter | Cubic centimetre; cc | U
+Cubic inch | Cubic inches | R
+Cubic foot | Cubic feet | R
+Cubic yard | Cubic yards | R
+Centiliter | Centilitre | R
+Deciliter | Decilitre | R
+Kiloliter | Kilolitre | R
+Barrel | Barrels | R
+Bushel | Bushels | R
+Peck | E
+Gill | E
+Hogshead | E
+Cord | E
+Acre-foot | E
+Cubic millimeter | Cubic millimetre | E
+Cubic decimeter | Cubic decimetre | E
+Cubic kilometer | Cubic kilometre | E
+Cubic mile | E
+Hectoliter | Hectolitre | E
+Microliter | Microlitre | E
+Drop | E
+Dash | E
+Pinch | E
+Firkin | L
+Minim | L
+Tun | M
+
+## math-0019 | g5 | Name a kind of angle in geometry
+Right angle | Right | C
+Acute angle | Acute | C
+Obtuse angle | Obtuse | C
+Straight angle | Straight | C
+Reflex angle | Reflex | U
+Full angle | Full turn; complete angle; full rotation; round angle; perigon | U
+Complementary angles | Complementary | U
+Supplementary angles | Supplementary | U
+Zero angle | R
+Adjacent angles | Adjacent | R
+Vertical angles | Vertically opposite angles; opposite angles | R
+Corresponding angles | Corresponding | R
+Alternate interior angles | Alternate interior; alternate angles; Z angles | R
+Alternate exterior angles | Alternate exterior | R
+Interior angle | Interior | R
+Exterior angle | Exterior | R
+Co-interior angles | Consecutive interior angles; same-side interior angles; allied angles | E
+Central angle | E
+Inscribed angle | E
+Angle of elevation | E
+Angle of depression | E
+Oblique angle | Oblique | E
+Included angle | E
+Angle of incidence | E
+Angle of reflection | E
+Base angles | E
+Linear pair | E
+Solid angle | L
+Dihedral angle | L
+Conjugate angles | Explementary angles | M
+
+## math-0020 | g5 | Name a polygon with more than four sides
+Pentagon | C
+Hexagon | C
+Octagon | C
+Heptagon | Septagon | U
+Decagon | U
+Nonagon | Enneagon | U
+Dodecagon | R
+Hendecagon | Undecagon | R
+Icosagon | E
+Tridecagon | Triskaidecagon | E
+Tetradecagon | E
+Pentadecagon | E
+Hexadecagon | E
+Heptadecagon | E
+Octadecagon | E
+Enneadecagon | E
+Triacontagon | E
+Tetracontagon | E
+Pentacontagon | E
+Hectogon | Hectagon | E
+Chiliagon | L
+Myriagon | L
+Megagon | M
+Googolgon | M
+
+## math-0021 | g6 | Name a metric prefix
+Kilo | C
+Centi | C
+Milli | C
+Mega | C
+Giga | U
+Micro | U
+Nano | U
+Deci | U
+Tera | U
+Hecto | R
+Deca | Deka | R
+Pico | R
+Peta | R
+Exa | E
+Femto | E
+Atto | E
+Zetta | E
+Yotta | E
+Zepto | E
+Yocto | E
+Ronna | L
+Quetta | L
+Ronto | L
+Quecto | M
+
+## math-0022 | g6 | Name a factor of 120
+1 | one | C
+2 | two | C
+3 | three | U
+4 | four | U
+5 | five | U
+6 | six | U
+8 | eight | R
+10 | ten | C
+12 | twelve | C
+15 | fifteen | L
+20 | twenty | U
+24 | twenty-four | R
+30 | thirty | U
+40 | forty | U
+60 | sixty | C
+120 | one hundred twenty | C
+
+## math-0023 | g6 | Name a cube number from 1 to 10,000
+1 | one | C
+8 | eight | C
+27 | twenty-seven | C
+64 | sixty-four | C
+125 | one hundred twenty-five | C
+216 | two hundred sixteen | U
+343 | three hundred forty-three | U
+512 | five hundred twelve | U
+729 | seven hundred twenty-nine | U
+1000 | one thousand | C
+1331 | one thousand three hundred thirty-one | R
+1728 | one thousand seven hundred twenty-eight | R
+2197 | two thousand one hundred ninety-seven | R
+2744 | two thousand seven hundred forty-four | R
+3375 | three thousand three hundred seventy-five | R
+4096 | four thousand ninety-six | R
+4913 | four thousand nine hundred thirteen | R
+5832 | five thousand eight hundred thirty-two | R
+6859 | six thousand eight hundred fifty-nine | R
+8000 | eight thousand | R
+9261 | nine thousand two hundred sixty-one | L
+
+## math-0024 | g6 | Name a part of a circle
+Radius | Radii | C
+Diameter | C
+Circumference | Perimeter | C
+Center | Centre | C
+Arc | U
+Chord | U
+Sector | U
+Segment | U
+Tangent | U
+Secant | R
+Semicircle | R
+Quadrant | R
+Major arc | R
+Minor arc | R
+Central angle | R
+Arc length | R
+Inscribed angle | E
+Major sector | E
+Minor sector | E
+Major segment | E
+Minor segment | E
+Point of tangency | E
+Interior | E
+Exterior | E
+Sagitta | L
+
+## math-0025 | g7 | Name a statistics word
+Mean | C
+Median | C
+Mode | C
+Range | C
+Average | C
+Data | C
+Outlier | U
+Frequency | U
+Sample | U
+Survey | U
+Population | U
+Probability | R
+Percentile | R
+Quartile | R
+Interquartile range | IQR | R
+Standard deviation | R
+Variance | R
+Distribution | R
+Correlation | R
+Tally | R
+Bias | R
+Spread | R
+Trend | R
+Census | R
+Variable | R
+Line of best fit | Trend line | R
+Normal distribution | Bell curve | E
+Regression | E
+Skew | Skewness; skewed | E
+Margin of error | E
+Confidence interval | E
+Hypothesis | E
+Null hypothesis | E
+Random sample | E
+Data set | E
+Cluster | E
+Gap | E
+Midrange | E
+Weighted mean | E
+Z-score | E
+Deviation | E
+Mean absolute deviation | MAD | E
+Significance | E
+P-value | E
+Qualitative data | E
+Quantitative data | E
+Discrete data | E
+Continuous data | E
+Kurtosis | L
+Heteroscedasticity | M
+
+## math-0026 | g7 | Name a power of 2 up to 1,000,000
+1 | one | U
+2 | two | C
+4 | four | C
+8 | eight | C
+16 | sixteen | C
+32 | thirty-two | C
+64 | sixty-four | C
+128 | one hundred twenty-eight | C
+256 | two hundred fifty-six | C
+512 | five hundred twelve | C
+1024 | one thousand twenty-four | C
+2048 | two thousand forty-eight | U
+4096 | four thousand ninety-six | U
+8192 | eight thousand one hundred ninety-two | R
+16384 | R
+32768 | R
+65536 | R
+131072 | R
+262144 | R
+524288 | L
+
+## math-0027 | g7 | Name a type of number
+Whole number | Whole numbers; whole | C
+Even number | Even | C
+Odd number | Odd | C
+Prime number | Prime | C
+Fraction | Fractions | C
+Decimal | Decimals | C
+Negative number | Negative | C
+Positive number | Positive | U
+Integer | Integers | U
+Natural number | Natural numbers; natural | U
+Composite number | Composite | U
+Square number | Perfect square | U
+Rational number | Rational | U
+Irrational number | Irrational | U
+Counting number | Counting numbers | R
+Real number | Real | R
+Imaginary number | Imaginary | R
+Complex number | Complex | R
+Cube number | Perfect cube | R
+Mixed number | R
+Improper fraction | R
+Triangular number | R
+Fibonacci number | R
+Perfect number | R
+Ordinal number | Ordinal | R
+Cardinal number | Cardinal | R
+Transcendental number | Transcendental | E
+Algebraic number | E
+Abundant number | E
+Deficient number | E
+Palindromic number | Palindrome | E
+Amicable numbers | E
+Happy number | E
+Surd | E
+Repeating decimal | Recurring decimal | E
+Terminating decimal | E
+Twin primes | E
+Mersenne prime | E
+Kaprekar number | L
+Hyperreal number | L
+Quaternion | M
+Surreal number | M
+
+## math-0028 | g7 | Name an algebra word
+Variable | C
+Equation | C
+Expression | C
+Coefficient | U
+Constant | U
+Term | U
+Like terms | Collect like terms | U
+Inequality | U
+Exponent | Power | U
+Solve | U
+Simplify | U
+Factor | Factorise; factorize | U
+Function | U
+Formula | U
+Slope | Gradient | R
+Intercept | Y-intercept | R
+Polynomial | R
+Linear | R
+Quadratic | R
+Binomial | R
+Monomial | R
+Trinomial | R
+Distributive property | Distribute | R
+Substitution | Substitute | R
+Evaluate | R
+Expand | R
+Unknown | R
+Inverse operation | E
+Domain | E
+Root | E
+Identity | E
+System of equations | Systems of equations | E
+Elimination | E
+Quadratic formula | E
+Absolute value | E
+Radical | E
+Sequence | E
+Parabola | E
+Vertex | E
+Literal equation | E
+Rearrange | E
+Isolate | E
+Order of operations | PEMDAS; BODMAS; BIDMAS | E
+Indices | Index | E
+Discriminant | L
+Abscissa | M
+
+## math-0029 | g8 | Name a prime number between 100 and 200
+101 | one hundred one | C
+103 | one hundred three | C
+107 | one hundred seven | C
+109 | one hundred nine | C
+113 | one hundred thirteen | C
+127 | one hundred twenty-seven | U
+131 | one hundred thirty-one | U
+137 | one hundred thirty-seven | U
+139 | one hundred thirty-nine | U
+149 | one hundred forty-nine | U
+151 | one hundred fifty-one | U
+157 | one hundred fifty-seven | R
+163 | one hundred sixty-three | R
+167 | one hundred sixty-seven | R
+173 | one hundred seventy-three | R
+179 | one hundred seventy-nine | R
+181 | one hundred eighty-one | M
+191 | one hundred ninety-one | R
+193 | one hundred ninety-three | L
+197 | one hundred ninety-seven | R
+199 | one hundred ninety-nine | R
+
+## math-0030 | g8 | Name a Greek letter used in math
+Pi | π | C
+Theta | θ | C
+Sigma | Σ | C
+Alpha | α | C
+Beta | β | C
+Delta | Δ | C
+Gamma | γ | U
+Lambda | λ | U
+Mu | μ | U
+Epsilon | ε | U
+Phi | φ | U
+Omega | ω | U
+Rho | ρ | R
+Tau | τ | R
+Chi | χ | R
+Psi | ψ | R
+Zeta | ζ | R
+Eta | η | R
+Kappa | κ | E
+Iota | ι | E
+Nu | ν | E
+Xi | ξ | E
+Upsilon | L
+Omicron | M
+
+## math-0031 | g8 | Name a famous mathematician
+notes: Historical mathematicians taught or mentioned in school
+Pythagoras | C
+Isaac Newton | Newton | C
+Euclid | C
+Archimedes | C
+Fibonacci | Leonardo of Pisa; Leonardo Fibonacci | C
+Leonhard Euler | Euler | U
+Carl Friedrich Gauss | Gauss | U
+René Descartes | Descartes | U
+Blaise Pascal | Pascal | U
+Pierre de Fermat | Fermat | U
+Gottfried Leibniz | Leibniz | U
+Hypatia | U
+Ada Lovelace | Lovelace | U
+Alan Turing | Turing | U
+Galileo Galilei | Galileo | R
+Srinivasa Ramanujan | Ramanujan | R
+Bernhard Riemann | Riemann | R
+Emmy Noether | Noether | R
+Al-Khwarizmi | Khwarizmi | R
+Thales | Thales of Miletus | R
+Eratosthenes | R
+Évariste Galois | Galois | R
+Georg Cantor | Cantor | R
+David Hilbert | Hilbert | R
+Katherine Johnson | R
+Kurt Gödel | Gödel | E
+Joseph-Louis Lagrange | Lagrange | E
+Pierre-Simon Laplace | Laplace | E
+Augustin-Louis Cauchy | Cauchy | E
+John Napier | Napier | E
+Brahmagupta | E
+Aryabhata | E
+Omar Khayyam | Khayyam | E
+Benoit Mandelbrot | Mandelbrot | E
+John von Neumann | Von Neumann | E
+John Nash | Nash | E
+George Boole | Boole | E
+Charles Babbage | Babbage | E
+Sophie Germain | Germain | E
+Sofia Kovalevskaya | Kovalevskaya | E
+Maryam Mirzakhani | Mirzakhani | E
+Andrew Wiles | Wiles | E
+Grigori Perelman | Perelman | E
+Henri Poincaré | Poincaré | E
+Joseph Fourier | Fourier | E
+Bernoulli | Jacob Bernoulli; Daniel Bernoulli; Johann Bernoulli | E
+G. H. Hardy | Hardy | E
+Bertrand Russell | Russell | E
+Paul Erdős | Erdős | E
+Diophantus | E
+Apollonius | E
+Zeno | Zeno of Elea | E
+Ptolemy | E
+Johannes Kepler | Kepler | E
+John Wallis | Wallis | E
+Hipparchus | E
+Bhaskara | E
+Brook Taylor | Taylor | E
+Niels Henrik Abel | Abel | E
+Marin Mersenne | Mersenne | E
+Gerolamo Cardano | Cardano | E
+Niccolò Tartaglia | Tartaglia | E
+Liu Hui | L
+Zu Chongzhi | L
+Alexander Grothendieck | Grothendieck | L
+
+## math-0032 | g8 | Name a unit for measuring area
+Square meter | Square metre; square meters; square metres | C
+Square foot | Square feet; sq ft | C
+Acre | Acres | C
+Square inch | Square inches | C
+Square centimeter | Square centimetre; square centimeters; square centimetres | C
+Square kilometer | Square kilometre; square kilometers; square kilometres | U
+Square mile | Square miles | U
+Hectare | Hectares | U
+Square yard | Square yards | U
+Square millimeter | Square millimetre | R
+Are | R
+Square decimeter | Square decimetre | E
+Rood | E
+Section | E
+Township | E
+Dunam | Dunum | E
+Square rod | Square perch | E
+Square league | E
+Square chain | E
+Barn | L
+Hide | L
+Circular mil | M
+
+## math-0033 | g9 | Name a Pythagorean triple with all numbers under 100
+notes: Type the three numbers, smallest first, like 3, 4, 5
+3, 4, 5 | C
+6, 8, 10 | U
+5, 12, 13 | C
+9, 12, 15 | U
+8, 15, 17 | U
+12, 16, 20 | R
+7, 24, 25 | U
+15, 20, 25 | R
+10, 24, 26 | R
+20, 21, 29 | R
+18, 24, 30 | E
+16, 30, 34 | E
+21, 28, 35 | E
+12, 35, 37 | E
+15, 36, 39 | E
+24, 32, 40 | E
+9, 40, 41 | R
+27, 36, 45 | E
+14, 48, 50 | E
+30, 40, 50 | R
+24, 45, 51 | E
+20, 48, 52 | E
+28, 45, 53 | E
+33, 44, 55 | E
+40, 42, 58 | E
+36, 48, 60 | E
+11, 60, 61 | E
+16, 63, 65 | E
+25, 60, 65 | E
+33, 56, 65 | E
+39, 52, 65 | E
+32, 60, 68 | E
+42, 56, 70 | E
+48, 55, 73 | E
+24, 70, 74 | E
+21, 72, 75 | E
+45, 60, 75 | E
+30, 72, 78 | E
+48, 64, 80 | E
+18, 80, 82 | E
+13, 84, 85 | E
+36, 77, 85 | E
+40, 75, 85 | E
+51, 68, 85 | E
+60, 63, 87 | E
+39, 80, 89 | E
+54, 72, 90 | E
+35, 84, 91 | E
+57, 76, 95 | M
+65, 72, 97 | L
+
+## math-0034 | g9 | Name a trigonometry word
+Sine | Sin | C
+Cosine | Cos | C
+Tangent | Tan | C
+Hypotenuse | C
+Angle | C
+Opposite | U
+Adjacent | U
+SOH CAH TOA | U
+Right triangle | Right-angled triangle | U
+Degree | Degrees | U
+Radian | Radians | U
+Secant | Sec | R
+Cosecant | Csc; cosec | R
+Cotangent | Cot | R
+Inverse sine | Arcsine; arcsin | R
+Inverse cosine | Arccosine; arccos | R
+Inverse tangent | Arctangent; arctan | R
+Unit circle | R
+Pythagorean theorem | Pythagoras theorem | R
+Law of sines | Sine rule | R
+Law of cosines | Cosine rule | R
+Amplitude | R
+Period | R
+Identity | Trig identity; trigonometric identity | R
+Triangle | R
+Ratio | R
+Angle of elevation | E
+Angle of depression | E
+Bearing | E
+Phase shift | E
+Frequency | E
+Sine wave | Sine curve | E
+Quadrant | E
+Reference angle | E
+Coterminal angles | E
+Side | E
+Theta | E
+Pi | E
+Periodic function | E
+Asymptote | E
+Cofunction | L
+Versine | L
+Haversine | M
+
+## math-0035 | g9 | Name a type of function
+notes: Functions studied in algebra and precalculus
+Linear function | Linear | C
+Quadratic function | Quadratic | C
+Exponential function | Exponential | C
+Cubic function | Cubic | U
+Logarithmic function | Logarithmic; log function | U
+Polynomial function | Polynomial | U
+Trigonometric function | Trigonometric; trig function | U
+Absolute value function | Absolute value; modulus function | U
+Sine function | Sine | R
+Cosine function | Cosine | R
+Tangent function | Tangent | R
+Square root function | Square root | R
+Rational function | Rational | R
+Constant function | Constant | R
+Identity function | Identity | R
+Step function | R
+Piecewise function | Piecewise | R
+Inverse function | Inverse | R
+Reciprocal function | Reciprocal | R
+Periodic function | Periodic | E
+Even function | E
+Odd function | E
+One-to-one function | Injective; injection | E
+Onto function | Surjective; surjection | E
+Bijective function | Bijection; bijective | E
+Composite function | Composition | E
+Floor function | Greatest integer function | E
+Ceiling function | E
+Quartic function | Quartic | E
+Quintic function | Quintic | E
+Power function | E
+Radical function | E
+Cube root function | E
+Logistic function | E
+Hyperbolic function | E
+Recursive function | E
+Continuous function | E
+Many-to-one function | Many-to-one | E
+Signum function | Sign function | L
+Gamma function | L
+Dirichlet function | M
+
+## math-0036 | g9 | Name a Fibonacci number under 1,000
+0 | zero | R
+1 | one | C
+2 | two | C
+3 | three | C
+5 | five | C
+8 | eight | C
+13 | thirteen | C
+21 | twenty-one | C
+34 | thirty-four | U
+55 | fifty-five | U
+89 | eighty-nine | U
+144 | one hundred forty-four | U
+233 | two hundred thirty-three | R
+377 | three hundred seventy-seven | R
+610 | six hundred ten | L
+987 | nine hundred eighty-seven | M
+
+## math-0037 | g10 | Name a branch of mathematics
+Algebra | C
+Geometry | C
+Calculus | C
+Trigonometry | Trig | C
+Statistics | Stats | C
+Arithmetic | C
+Probability | U
+Number theory | U
+Topology | U
+Logic | Mathematical logic | U
+Set theory | U
+Linear algebra | U
+Precalculus | R
+Prealgebra | R
+Combinatorics | R
+Discrete mathematics | Discrete math; discrete maths | R
+Differential equations | R
+Graph theory | R
+Game theory | R
+Real analysis | Analysis | R
+Complex analysis | R
+Abstract algebra | R
+Group theory | R
+Differential geometry | E
+Algebraic geometry | E
+Numerical analysis | E
+Cryptography | E
+Fractal geometry | E
+Euclidean geometry | E
+Non-Euclidean geometry | E
+Analytic geometry | Coordinate geometry; Cartesian geometry | E
+Vector calculus | E
+Multivariable calculus | E
+Functional analysis | E
+Measure theory | E
+Category theory | E
+Knot theory | E
+Chaos theory | E
+Information theory | E
+Operations research | E
+Actuarial science | E
+Mathematical physics | E
+Applied mathematics | Applied math; applied maths | E
+Pure mathematics | Pure math; pure maths | E
+Ring theory | E
+Dynamical systems | E
+Representation theory | L
+Homological algebra | L
+Tropical geometry | M
+
+## math-0038 | g10 | Name a calculus word
+Derivative | C
+Integral | C
+Limit | C
+Differentiation | Differentiate | C
+Integration | Integrate | U
+Slope | U
+Rate of change | U
+Tangent line | Tangent | U
+Function | U
+Area under the curve | Area under a curve | U
+Chain rule | U
+Product rule | U
+Infinity | R
+Continuity | Continuous | R
+Quotient rule | R
+Power rule | R
+Antiderivative | R
+Definite integral | R
+Indefinite integral | R
+Fundamental theorem of calculus | R
+Maximum | Maxima | R
+Minimum | Minima | R
+Inflection point | Point of inflection | R
+Critical point | R
+Concavity | Concave | R
+L'Hôpital's rule | L'Hospital's rule | E
+Riemann sum | E
+Series | E
+Sequence | E
+Convergence | Converge | E
+Divergence | Diverge | E
+Taylor series | E
+Maclaurin series | E
+Differential equation | E
+Partial derivative | E
+Gradient | E
+Optimization | Optimisation | E
+Related rates | E
+Implicit differentiation | E
+Asymptote | E
+Infinitesimal | E
+Second derivative | E
+Mean value theorem | E
+Squeeze theorem | Sandwich theorem | E
+Constant of integration | E
+Integration by parts | E
+U-substitution | E
+Volume of revolution | Solid of revolution | E
+Velocity | E
+Acceleration | E
+Epsilon-delta | L
+Jacobian | L
+Fluxion | M
+
+## math-0039 | g10 | Name a mathematical constant
+Pi | π | C
+e | Euler's number | C
+Golden ratio | Phi; φ; golden mean | C
+Square root of 2 | Root 2; Pythagoras' constant | U
+i | Imaginary unit | U
+Zero | 0 | R
+One | 1 | R
+Euler–Mascheroni constant | Euler-Mascheroni; gamma | R
+Square root of 3 | Root 3; Theodorus' constant | R
+Tau | τ; 2 pi | R
+Square root of 5 | Root 5 | E
+Feigenbaum constant | E
+Apéry's constant | E
+Catalan's constant | E
+Silver ratio | E
+Plastic number | Plastic ratio | E
+Khinchin's constant | E
+Champernowne constant | E
+Liouville's constant | E
+Omega constant | E
+Conway's constant | E
+Gelfond's constant | E
+Twin prime constant | E
+Supergolden ratio | E
+Natural logarithm of 2 | Ln 2; natural log of 2 | E
+Golden angle | E
+Brun's constant | E
+Lemniscate constant | E
+Gauss's constant | E
+Dottie number | E
+Cube root of 2 | E
+Glaisher–Kinkelin constant | L
+Meissel–Mertens constant | L
+Chaitin's constant | L
+Viswanath's constant | M
+
+## math-0040 | g10 | Name a triangular number from 1 to 500
+1 | one | C
+3 | three | C
+6 | six | C
+10 | ten | C
+15 | fifteen | C
+21 | twenty-one | C
+28 | twenty-eight | U
+36 | thirty-six | U
+45 | forty-five | U
+55 | fifty-five | U
+66 | sixty-six | R
+78 | seventy-eight | R
+91 | ninety-one | R
+105 | one hundred five | R
+120 | one hundred twenty | R
+136 | one hundred thirty-six | R
+153 | one hundred fifty-three | R
+171 | one hundred seventy-one | R
+190 | one hundred ninety | R
+210 | two hundred ten | R
+231 | two hundred thirty-one | R
+253 | two hundred fifty-three | R
+276 | two hundred seventy-six | R
+300 | three hundred | R
+325 | three hundred twenty-five | R
+351 | three hundred fifty-one | R
+378 | three hundred seventy-eight | R
+406 | four hundred six | R
+435 | four hundred thirty-five | R
+465 | four hundred sixty-five | L
+496 | four hundred ninety-six | M

@@ -3416,7 +3416,7 @@
     "category": "science",
     "difficulty": "easy",
     "grade": 3,
-    "prompt": "Name a gas",
+    "prompt": "Name something that is a gas",
     "answers": [
       {
         "canonical": "Oxygen",

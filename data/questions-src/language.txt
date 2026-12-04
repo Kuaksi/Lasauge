@@ -1,0 +1,3062 @@
+## lang-0001 | g1 | Name a word that rhymes with cat
+Hat | C
+Bat | C
+Mat | C
+Rat | C
+Sat | C
+Fat | C
+Pat | U
+Chat | U
+Flat | U
+That | U
+At | U
+Vat | R
+Spat | R
+Splat | R
+Brat | R
+Gnat | R
+Scat | R
+Stat | R
+Slat | E
+Drat | E
+Tat | E
+Sprat | E
+Acrobat | E
+Diplomat | E
+Thermostat | E
+Doormat | E
+Bobcat | E
+Copycat | E
+Tomcat | E
+Wildcat | E
+Pussycat | E
+Polecat | E
+Laundromat | E
+Democrat | E
+Chitchat | E
+Cravat | L
+Aristocrat | L
+Begat | L
+Ziggurat | M
+
+## lang-0002 | g1 | Name a fairy tale
+Cinderella | C
+Snow White | Snow White and the Seven Dwarfs | C
+Little Red Riding Hood | Red Riding Hood | C
+Goldilocks and the Three Bears | Goldilocks | C
+Jack and the Beanstalk | C
+Hansel and Gretel | C
+Sleeping Beauty | C
+The Three Little Pigs | C
+Rapunzel | C
+Beauty and the Beast | U
+The Little Mermaid | U
+The Frog Prince | U
+The Princess and the Pea | The Real Princess | U
+Rumpelstiltskin | U
+The Gingerbread Man | U
+The Ugly Duckling | U
+The Three Billy Goats Gruff | Billy Goats Gruff | U
+Puss in Boots | U
+The Elves and the Shoemaker | The Shoemaker and the Elves | R
+The Emperor's New Clothes | R
+Thumbelina | R
+The Snow Queen | R
+Aladdin | R
+The Little Match Girl | R
+Tom Thumb | R
+The Golden Goose | R
+The Twelve Dancing Princesses | R
+The Steadfast Tin Soldier | The Tin Soldier | R
+The Pied Piper of Hamelin | Pied Piper | R
+Chicken Little | Henny Penny | R
+The Little Red Hen | R
+Snow-White and Rose-Red | E
+The Fisherman and His Wife | E
+The Wild Swans | E
+Bluebeard | E
+The Brave Little Tailor | E
+The Goose Girl | E
+Ali Baba and the Forty Thieves | Ali Baba | E
+Sinbad the Sailor | Sinbad | E
+Dick Whittington | E
+Tom Tit Tot | E
+Mother Holle | E
+The Nightingale | E
+The Bremen Town Musicians | Town Musicians of Bremen | E
+East of the Sun and West of the Moon | E
+The Six Swans | E
+The Red Shoes | E
+Jack the Giant Killer | E
+The Juniper Tree | L
+Diamonds and Toads | L
+Donkeyskin | M
+
+## lang-0003 | g1 | Name a nursery rhyme
+Twinkle, Twinkle, Little Star | C
+Humpty Dumpty | C
+Baa, Baa, Black Sheep | C
+Mary Had a Little Lamb | C
+Jack and Jill | C
+Hickory Dickory Dock | C
+Old MacDonald Had a Farm | Old MacDonald; Old McDonald | C
+Itsy Bitsy Spider | Incy Wincy Spider; Itsy Bitsy | C
+Row, Row, Row Your Boat | Row Your Boat | C
+Little Miss Muffet | Miss Muffet | U
+Hey Diddle Diddle | The Cat and the Fiddle | U
+Little Bo Peep | Bo Peep | U
+Jack Be Nimble | U
+Ring a Ring o' Roses | Ring Around the Rosie; Ring Around the Rosy | U
+London Bridge Is Falling Down | London Bridge | U
+Pat-a-Cake | Patty Cake | U
+Three Blind Mice | U
+Old Mother Hubbard | U
+Little Boy Blue | U
+Mary, Mary, Quite Contrary | R
+Hot Cross Buns | R
+Pop Goes the Weasel | R
+Rock-a-Bye Baby | R
+Sing a Song of Sixpence | R
+Little Jack Horner | R
+The Grand Old Duke of York | R
+Georgie Porgie | R
+Peter Piper | R
+Peter, Peter, Pumpkin Eater | Peter Pumpkin Eater | R
+Wee Willie Winkie | R
+Polly Put the Kettle On | R
+This Little Piggy | This Little Pig Went to Market | R
+Pease Porridge Hot | R
+Old King Cole | R
+There Was an Old Woman Who Lived in a Shoe | Old Woman Who Lived in a Shoe | R
+Doctor Foster | R
+Diddle Diddle Dumpling | R
+Ding Dong Bell | R
+Hush, Little Baby | R
+Lavender's Blue | E
+Simple Simon | E
+Tom, Tom, the Piper's Son | E
+Ladybird, Ladybird | Ladybug Ladybug | E
+One, Two, Buckle My Shoe | E
+The Queen of Hearts | E
+Little Tommy Tucker | E
+Hark, Hark, the Dogs Do Bark | E
+Oranges and Lemons | E
+Rain, Rain, Go Away | E
+Five Little Ducks | E
+Five Little Monkeys | E
+Ten Green Bottles | E
+Here We Go Round the Mulberry Bush | Mulberry Bush | E
+Solomon Grundy | E
+Yankee Doodle | E
+Monday's Child | L
+The Lion and the Unicorn | L
+I Had a Little Nut Tree | M
+
+## lang-0004 | g1 | Name a word that means happy
+Glad | C
+Joyful | C
+Cheerful | C
+Pleased | C
+Merry | C
+Delighted | U
+Jolly | U
+Content | Contented | U
+Joyous | U
+Thrilled | U
+Ecstatic | U
+Excited | U
+Elated | R
+Overjoyed | R
+Upbeat | R
+Chipper | R
+Sunny | R
+Blissful | R
+Gleeful | R
+Jubilant | R
+Cheery | R
+Satisfied | R
+Bubbly | R
+Lighthearted | R
+Carefree | E
+Buoyant | E
+Blithe | E
+Jovial | E
+Euphoric | E
+Exuberant | E
+Radiant | E
+Beaming | E
+Tickled pink | E
+Over the moon | E
+On cloud nine | E
+Chuffed | E
+Peppy | E
+Perky | E
+Positive | E
+Optimistic | E
+Smiling | E
+Gratified | E
+Rapturous | E
+Gay | L
+Mirthful | L
+Exultant | L
+Sanguine | M
+Gladsome | M
+
+## lang-0005 | g2 | Name a pair of opposites
+notes: Type both words, like "hot and cold"
+Hot and cold | hot cold; cold and hot; cold hot | C
+Big and small | big small; small and big; small big | C
+Up and down | up down; down and up; down up | C
+Day and night | day night; night and day; night day | C
+Happy and sad | happy sad; sad and happy; sad happy | C
+Yes and no | yes no; no and yes; no yes | C
+In and out | in out; out and in; out in | C
+Fast and slow | fast slow; slow and fast; slow fast | C
+Black and white | black white; white and black; white black | C
+Tall and short | tall short; short and tall; short tall | C
+Open and closed | open closed; closed and open; closed open | C
+Wet and dry | wet dry; dry and wet; dry wet | U
+Old and new | old new; new and old; new old | U
+Young and old | young old; old and young; old young | U
+Left and right | left right; right and left; right left | U
+Hard and soft | hard soft; soft and hard; soft hard | U
+Light and dark | light dark; dark and light; dark light | U
+Top and bottom | top bottom; bottom and top; bottom top | U
+Good and bad | good bad; bad and good; bad good | U
+On and off | on off; off and on; off on | U
+Full and empty | full empty; empty and full; empty full | U
+Push and pull | push pull; pull and push; pull push | U
+Front and back | front back; back and front; back front | U
+Love and hate | love hate; hate and love; hate love | U
+Near and far | near far; far and near; far near | U
+High and low | high low; low and high; low high | U
+Loud and quiet | loud quiet; quiet and loud; quiet loud | U
+Boy and girl | boy girl; girl and boy; girl boy | R
+Start and finish | start finish; finish and start; finish start | R
+Rich and poor | rich poor; poor and rich; poor rich | R
+Thick and thin | thick thin; thin and thick; thin thick | R
+Heavy and light | heavy light; light and heavy; light heavy | R
+Long and short | long short; short and long; short long | R
+Win and lose | win lose; lose and win; lose win | R
+Early and late | early late; late and early; late early | R
+Clean and dirty | clean dirty; dirty and clean; dirty clean | R
+Strong and weak | strong weak; weak and strong; weak strong | R
+First and last | first last; last and first; last first | R
+Give and take | give take; take and give; take give | R
+Smooth and rough | smooth rough; rough and smooth; rough smooth | R
+Sweet and sour | sweet sour; sour and sweet; sour sweet | R
+True and false | true false; false and true; false true | R
+Above and below | above below; below and above; below above | R
+Inside and outside | inside outside; outside and inside; outside inside | R
+Always and never | always never; never and always; never always | R
+More and less | more less; less and more; less more | R
+Before and after | before after; after and before; after before | R
+Sunrise and sunset | sunrise sunset; sunset and sunrise; sunset sunrise | R
+Asleep and awake | asleep awake; awake and asleep; awake asleep | R
+Alive and dead | alive dead; dead and alive; dead alive | R
+Buy and sell | buy sell; sell and buy; sell buy | R
+Come and go | come go; go and come; go come | R
+Laugh and cry | laugh cry; cry and laugh; cry laugh | R
+Sit and stand | sit stand; stand and sit; stand sit | R
+Question and answer | question answer; answer and question; answer question | R
+Friend and enemy | friend enemy; enemy and friend; enemy friend | R
+Pretty and ugly | pretty ugly; ugly and pretty; ugly pretty | R
+Wide and narrow | wide narrow; narrow and wide; narrow wide | R
+Deep and shallow | deep shallow; shallow and deep; shallow deep | R
+Cheap and expensive | cheap expensive; expensive and cheap; expensive cheap | R
+Easy and hard | easy hard; hard and easy; hard easy | R
+North and south | north south; south and north; south north | R
+East and west | east west; west and east; west east | R
+Summer and winter | summer winter; winter and summer; winter summer | R
+Brave and scared | brave scared; scared and brave; scared brave | E
+Safe and dangerous | safe dangerous; dangerous and safe; dangerous safe | E
+Simple and complex | simple complex; complex and simple; complex simple | E
+Add and subtract | add subtract; subtract and add; subtract add | E
+Positive and negative | positive negative; negative and positive; negative positive | E
+Arrive and depart | arrive depart; depart and arrive; depart arrive | E
+Ancient and modern | ancient modern; modern and ancient; modern ancient | E
+Accept and refuse | accept refuse; refuse and accept; refuse accept | E
+Victory and defeat | victory defeat; defeat and victory; defeat victory | E
+Maximum and minimum | maximum minimum; minimum and maximum; minimum maximum | E
+Ascend and descend | ascend descend; descend and ascend; descend ascend | E
+Entrance and exit | entrance exit; exit and entrance; exit entrance | E
+Appear and disappear | appear disappear; disappear and appear; disappear appear | E
+Import and export | import export; export and import; export import | E
+Increase and decrease | increase decrease; decrease and increase; decrease increase | E
+Include and exclude | include exclude; exclude and include; exclude include | E
+Generous and selfish | generous selfish; selfish and generous; selfish generous | E
+Optimist and pessimist | optimist pessimist; pessimist and optimist; pessimist optimist | L
+Synonym and antonym | synonym antonym; antonym and synonym; antonym synonym | L
+Convex and concave | convex concave; concave and convex; concave convex | M
+
+## lang-0006 | g2 | Name a compound word
+Sunflower | C
+Rainbow | C
+Butterfly | C
+Football | C
+Snowman | C
+Cupcake | C
+Pancake | C
+Popcorn | C
+Toothbrush | C
+Sunshine | C
+Bedroom | C
+Playground | C
+Basketball | U
+Baseball | U
+Birthday | U
+Homework | U
+Doorbell | U
+Firefighter | U
+Raincoat | U
+Snowball | U
+Starfish | U
+Jellyfish | U
+Bookshelf | U
+Goldfish | U
+Ladybug | U
+Grasshopper | U
+Classroom | U
+Daydream | U
+Sunglasses | U
+Earthquake | U
+Waterfall | U
+Notebook | U
+Airplane | U
+Mailbox | U
+Seashell | U
+Bathroom | R
+Bookcase | R
+Backpack | R
+Bedtime | R
+Blueberry | R
+Strawberry | R
+Cowboy | R
+Doorknob | R
+Driveway | R
+Eyeball | R
+Fireplace | R
+Fireworks | R
+Flashlight | R
+Footprint | R
+Grandmother | R
+Grandfather | R
+Hairbrush | R
+Handbag | R
+Haircut | R
+Headache | R
+Horseshoe | R
+Houseboat | R
+Keyboard | R
+Lighthouse | R
+Moonlight | R
+Newspaper | R
+Outside | R
+Inside | R
+Pineapple | R
+Policeman | R
+Railroad | R
+Rattlesnake | R
+Sailboat | R
+Sandbox | R
+Scarecrow | R
+Skateboard | R
+Snowflake | R
+Somebody | R
+Something | R
+Spaceship | R
+Sunset | R
+Sunrise | R
+Teapot | R
+Thunderstorm | R
+Toothpaste | R
+Weekend | R
+Wheelchair | R
+Windmill | R
+Without | R
+Watermelon | R
+Upstairs | R
+Downstairs | R
+Underground | R
+Breakfast | R
+Earring | R
+Eyebrow | R
+Rainforest | R
+Fireman | R
+Honeybee | E
+Typewriter | E
+Cheeseburger | E
+Dragonfly | E
+Bookworm | E
+Butterscotch | E
+Toadstool | E
+Wallpaper | E
+Countdown | E
+Tablespoon | E
+Teaspoon | E
+Overcoat | E
+Paperclip | E
+Earthworm | E
+Hedgehog | E
+Peppermint | E
+Gingerbread | E
+Candlestick | E
+Masterpiece | E
+Quicksand | E
+Wristwatch | E
+Bulldog | E
+Cannot | E
+Everyone | E
+Anything | E
+Nobody | E
+Nevertheless | L
+Butterfingers | L
+Notwithstanding | M
+
+## lang-0007 | g2 | Name a synonym for big
+Large | C
+Huge | C
+Giant | C
+Enormous | C
+Gigantic | C
+Massive | C
+Great | U
+Jumbo | U
+Immense | U
+Vast | U
+Colossal | U
+Mammoth | U
+Humongous | U
+Tremendous | U
+Monstrous | R
+Hefty | R
+Bulky | R
+Whopping | R
+Ginormous | R
+Mighty | R
+Grand | R
+Gargantuan | R
+Titanic | R
+Monumental | R
+Mega | R
+Sizable | Sizeable | R
+Substantial | R
+Considerable | E
+Hulking | E
+Towering | E
+Astronomical | E
+Epic | E
+Supersized | E
+Oversized | E
+King-size | King-sized | E
+Extensive | E
+Spacious | E
+Roomy | E
+Ample | E
+Burly | E
+Mountainous | E
+Behemoth | E
+Herculean | E
+Voluminous | E
+Capacious | E
+Prodigious | L
+Elephantine | L
+Brobdingnagian | M
+Cyclopean | M
+
+## lang-0008 | g2 | Name a punctuation mark
+Period | Full stop | C
+Comma | C
+Question mark | C
+Exclamation mark | Exclamation point | C
+Apostrophe | C
+Quotation marks | Quotation mark; quotes; quote marks; speech marks; inverted commas | C
+Colon | U
+Semicolon | U
+Hyphen | U
+Dash | U
+Parentheses | Brackets; round brackets; parenthesis | U
+Ellipsis | Dot dot dot | U
+Em dash | R
+En dash | R
+Square brackets | R
+Curly brackets | Braces; curly braces | R
+Slash | Forward slash; oblique | R
+Asterisk | R
+Single quotation marks | Single quotes | E
+Angle brackets | E
+Backslash | E
+Ampersand | E
+Bullet point | Bullet | E
+Underscore | E
+Interrobang | L
+Pilcrow | Paragraph mark | L
+Guillemets | M
+
+## lang-0009 | g3 | Name a word that rhymes with night
+Light | C
+Kite | C
+Bite | C
+White | C
+Right | C
+Write | C
+Fight | C
+Sight | C
+Bright | C
+Tight | C
+Might | U
+Height | U
+Flight | U
+Fright | U
+Knight | U
+Site | U
+Quite | U
+Delight | U
+Polite | U
+Tonight | U
+Spite | R
+Sprite | R
+Slight | R
+Plight | R
+Blight | R
+Mite | R
+Rite | R
+Trite | R
+Excite | R
+Invite | R
+Ignite | R
+Recite | R
+Unite | R
+Despite | R
+Alright | R
+Midnight | R
+Sunlight | R
+Moonlight | R
+Daylight | R
+Flashlight | R
+Spotlight | R
+Highlight | R
+Upright | R
+Outright | R
+Dynamite | R
+Termite | R
+Satellite | R
+Appetite | R
+Parasite | R
+Overnight | R
+Fortnight | R
+Bullfight | E
+Socialite | E
+Insight | E
+Twilight | E
+Starlight | E
+Candlelight | E
+Firelight | E
+Floodlight | E
+Searchlight | E
+Stoplight | E
+Headlight | E
+Torchlight | E
+Taillight | E
+Lamplight | E
+Birthright | E
+Copyright | E
+Downright | E
+Forthright | E
+Foresight | E
+Hindsight | E
+Eyesight | E
+Oversight | E
+Uptight | E
+Airtight | E
+Watertight | E
+Skintight | E
+Smite | E
+Bight | E
+Byte | E
+Sleight | E
+Indict | E
+Erudite | E
+Expedite | E
+Contrite | E
+Anthracite | E
+Graphite | E
+Meteorite | E
+Stalagmite | E
+Stalactite | E
+Malachite | E
+Neophyte | E
+Acolyte | E
+Website | E
+Campsite | E
+Bauxite | E
+Recondite | L
+Requite | L
+Troglodyte | L
+Aconite | M
+
+## lang-0010 | g3 | Name a Dr. Seuss book
+The Cat in the Hat | C
+Green Eggs and Ham | C
+Oh, the Places You'll Go! | The Places You'll Go | C
+How the Grinch Stole Christmas! | The Grinch | C
+One Fish, Two Fish, Red Fish, Blue Fish | One Fish Two Fish | C
+The Lorax | C
+Horton Hears a Who! | Horton | U
+Fox in Socks | U
+Hop on Pop | U
+The Cat in the Hat Comes Back | U
+Oh, the Thinks You Can Think! | U
+Yertle the Turtle | U
+The Sneetches | U
+There's a Wocket in My Pocket! | R
+Dr. Seuss's ABC | ABC | R
+Horton Hatches the Egg | R
+Mr. Brown Can Moo! Can You? | R
+I Can Read with My Eyes Shut! | R
+Ten Apples Up On Top! | R
+The Foot Book | R
+Bartholomew and the Oobleck | R
+The 500 Hats of Bartholomew Cubbins | R
+And to Think That I Saw It on Mulberry Street | Mulberry Street | R
+If I Ran the Zoo | R
+Wacky Wednesday | E
+Marvin K. Mooney Will You Please Go Now! | E
+If I Ran the Circus | E
+McElligot's Pool | E
+Thidwick the Big-Hearted Moose | E
+Scrambled Eggs Super! | E
+On Beyond Zebra! | E
+Happy Birthday to You! | E
+Dr. Seuss's Sleep Book | E
+Did I Ever Tell You How Lucky You Are? | E
+The Butter Battle Book | E
+You're Only Old Once! | E
+Hunches in Bunches | E
+I Had Trouble in Getting to Solla Sollew | Solla Sollew | E
+The King's Stilts | E
+Gertrude McFuzz | E
+The Shape of Me and Other Stuff | E
+Great Day for Up! | E
+Oh Say Can You Say? | E
+I Am Not Going to Get Up Today! | E
+Daisy-Head Mayzie | E
+My Many Colored Days | E
+What Pet Should I Get? | E
+Hooper Humperdink...? Not Him! | E
+Because a Little Bug Went Ka-Choo! | L
+In a People House | L
+The Seven Lady Godivas | M
+
+## lang-0011 | g3 | Name a word you can use instead of said
+Shouted | C
+Yelled | C
+Whispered | C
+Asked | C
+Replied | C
+Screamed | C
+Cried | C
+Answered | C
+Exclaimed | U
+Called | U
+Laughed | U
+Mumbled | U
+Muttered | U
+Giggled | U
+Explained | U
+Added | U
+Stated | U
+Declared | U
+Announced | U
+Shrieked | U
+Roared | U
+Begged | U
+Pleaded | U
+Whined | U
+Sighed | U
+Groaned | R
+Grumbled | R
+Snapped | R
+Barked | R
+Growled | R
+Hissed | R
+Sobbed | R
+Wailed | R
+Bellowed | R
+Hollered | R
+Squealed | R
+Stammered | R
+Stuttered | R
+Murmured | R
+Responded | R
+Remarked | R
+Commented | R
+Insisted | R
+Argued | R
+Demanded | R
+Suggested | R
+Admitted | R
+Agreed | R
+Boasted | R
+Bragged | R
+Complained | R
+Warned | R
+Ordered | R
+Commanded | R
+Questioned | R
+Inquired | Enquired | R
+Chuckled | R
+Cackled | R
+Snickered | R
+Sneered | R
+Teased | R
+Joked | R
+Gasped | R
+Blurted | R
+Interrupted | R
+Continued | R
+Repeated | R
+Wondered | R
+Mentioned | R
+Confessed | R
+Promised | R
+Reminded | R
+Told | E
+Taunted | E
+Began | E
+Noted | E
+Observed | E
+Screeched | E
+Howled | E
+Uttered | E
+Spoke | E
+Chirped | E
+Chattered | E
+Babbled | E
+Gushed | E
+Ranted | E
+Raged | E
+Thundered | E
+Grunted | E
+Huffed | E
+Scoffed | E
+Snorted | E
+Retorted | E
+Quipped | E
+Jested | E
+Breathed | E
+Croaked | E
+Rasped | E
+Sang | E
+Crowed | E
+Implored | E
+Beseeched | Besought | E
+Proclaimed | E
+Asserted | E
+Affirmed | E
+Concluded | E
+Recalled | E
+Instructed | E
+Advised | E
+Lied | E
+Blubbered | E
+Wept | E
+Whimpered | E
+Vowed | E
+Swore | E
+Simpered | L
+Expostulated | L
+Opined | L
+Averred | M
+
+## lang-0012 | g3 | Name a word that is a contraction
+notes: Words shortened with an apostrophe
+Can't | C
+Don't | C
+Won't | C
+I'm | C
+It's | C
+Isn't | C
+Didn't | C
+Doesn't | U
+You're | U
+We're | U
+They're | U
+I'll | U
+She's | U
+He's | U
+That's | U
+Let's | U
+Aren't | U
+Wasn't | U
+Weren't | U
+Haven't | U
+Hasn't | U
+Couldn't | U
+Wouldn't | U
+Shouldn't | U
+I've | R
+You've | R
+We've | R
+They've | R
+I'd | R
+You'd | R
+He'd | R
+She'd | R
+We'd | R
+They'd | R
+You'll | R
+He'll | R
+She'll | R
+We'll | R
+They'll | R
+It'll | R
+What's | R
+Where's | R
+Who's | R
+There's | R
+Here's | R
+How's | R
+Hadn't | R
+Mustn't | R
+Could've | R
+Would've | R
+Should've | R
+Needn't | E
+Ain't | E
+Y'all | E
+Who'd | E
+What'll | E
+Might've | E
+Must've | E
+O'clock | E
+Mightn't | E
+Shan't | E
+That'll | E
+There'd | E
+When's | E
+Why's | E
+Who've | E
+Who'll | E
+It'd | E
+Ma'am | L
+'Tis | L
+Y'all'd've | M
+
+## lang-0013 | g4 | Name a pair of homophones
+notes: Words that sound the same but are spelled differently. Type both, like "sea and see"
+To, too and two | to and too; to too; to and two; to two; too and to; too to; too and two; too two; two and to; two to; two and too; two too; to and too and two; to too two; to and two and too; to two too; to, two and too; too and to and two; too to two; too, to and two; too and two and to; too two to; too, two and to; two and to and too; two to too; two, to and too; two and too and to; two too to; two, too and to | C
+There, their and they're | there and their; there their; there and they're; there they're; their and there; their there; their and they're; their they're; they're and there; they're there; they're and their; they're their; there and their and they're; there their they're; there and they're and their; there they're their; there, they're and their; their and there and they're; their there they're; their, there and they're; their and they're and there; their they're there; their, they're and there; they're and there and their; they're there their; they're, there and their; they're and their and there; they're their there; they're, their and there | C
+Your and you're | your you're; you're and your; you're your | C
+See and sea | see sea; sea and see; sea see | C
+Blue and blew | blue blew; blew and blue; blew blue | C
+Flower and flour | flower flour; flour and flower; flour flower | C
+Bear and bare | bear bare; bare and bear; bare bear | C
+Night and knight | night knight; knight and night; knight night | C
+Right and write | right write; write and right; write right | C
+Son and sun | son sun; sun and son; sun son | C
+Pair and pear | pair pear; pear and pair; pear pair | C
+Hear and here | hear here; here and hear; here hear | C
+Eye and I | eye I; I and eye; I eye | U
+Ate and eight | ate eight; eight and ate; eight ate | U
+No and know | no know; know and no; know no | U
+One and won | one won; won and one; won one | U
+For and four | for four; four and for; four for | U
+By, buy and bye | by and buy; by buy; by and bye; by bye; buy and by; buy by; buy and bye; buy bye; bye and by; bye by; bye and buy; bye buy; by and buy and bye; by buy bye; by and bye and buy; by bye buy; by, bye and buy; buy and by and bye; buy by bye; buy, by and bye; buy and bye and by; buy bye by; buy, bye and by; bye and by and buy; bye by buy; bye, by and buy; bye and buy and by; bye buy by; bye, buy and by | U
+Meet and meat | meet meat; meat and meet; meat meet | U
+Week and weak | week weak; weak and week; weak week | U
+Road and rode | road rode; rode and road; rode road | U
+Tail and tale | tail tale; tale and tail; tale tail | U
+Mail and male | mail male; male and mail; male mail | U
+Sail and sale | sail sale; sale and sail; sale sail | U
+Deer and dear | deer dear; dear and deer; dear deer | U
+Hole and whole | hole whole; whole and hole; whole hole | U
+Made and maid | made maid; maid and made; maid made | R
+Plain and plane | plain plane; plane and plain; plane plain | R
+Rain, reign and rein | rain and reign; rain reign; rain and rein; rain rein; reign and rain; reign rain; reign and rein; reign rein; rein and rain; rein rain; rein and reign; rein reign; rain and reign and rein; rain reign rein; rain and rein and reign; rain rein reign; rain, rein and reign; reign and rain and rein; reign rain rein; reign, rain and rein; reign and rein and rain; reign rein rain; reign, rein and rain; rein and rain and reign; rein rain reign; rein, rain and reign; rein and reign and rain; rein reign rain; rein, reign and rain | R
+Red and read | red read; read and red; read red | R
+Wood and would | wood would; would and wood; would wood | R
+Knew and new | knew new; new and knew; new knew | R
+Knot and not | knot not; not and knot; not knot | R
+Hair and hare | hair hare; hare and hair; hare hair | R
+Break and brake | break brake; brake and break; brake break | R
+Piece and peace | piece peace; peace and piece; peace piece | R
+Steal and steel | steal steel; steel and steal; steel steal | R
+Wait and weight | wait weight; weight and wait; weight wait | R
+Way and weigh | way weigh; weigh and way; weigh way | R
+Whether and weather | whether weather; weather and whether; weather whether | R
+Which and witch | which witch; witch and which; witch which | R
+Wear and where | wear where; where and wear; where wear | R
+Cell and sell | cell sell; sell and cell; sell cell | R
+Cent, scent and sent | cent and scent; cent scent; cent and sent; cent sent; scent and cent; scent cent; scent and sent; scent sent; sent and cent; sent cent; sent and scent; sent scent; cent and scent and sent; cent scent sent; cent and sent and scent; cent sent scent; cent, sent and scent; scent and cent and sent; scent cent sent; scent, cent and sent; scent and sent and cent; scent sent cent; scent, sent and cent; sent and cent and scent; sent cent scent; sent, cent and scent; sent and scent and cent; sent scent cent; sent, scent and cent | R
+Bee and be | bee be; be and bee; be bee | R
+Flew and flu | flew flu; flu and flew; flu flew | R
+Hour and our | hour our; our and hour; our hour | R
+Knows and nose | knows nose; nose and knows; nose knows | R
+Maize and maze | maize maze; maze and maize; maze maize | R
+Missed and mist | missed mist; mist and missed; mist missed | R
+Morning and mourning | morning mourning; mourning and morning; mourning morning | R
+Oh and owe | oh owe; owe and oh; owe oh | R
+Passed and past | passed past; past and passed; past passed | R
+Principal and principle | principal principle; principle and principal; principle principal | R
+Stair and stare | stair stare; stare and stair; stare stair | R
+Stationary and stationery | stationary stationery; stationery and stationary; stationery stationary | R
+Toe and tow | toe tow; tow and toe; tow toe | R
+Allowed and aloud | allowed aloud; aloud and allowed; aloud allowed | R
+Berry and bury | berry bury; bury and berry; bury berry | R
+Board and bored | board bored; bored and board; bored board | R
+Cereal and serial | cereal serial; serial and cereal; serial cereal | R
+Die and dye | die dye; dye and die; dye die | R
+Fair and fare | fair fare; fare and fair; fare fair | R
+Groan and grown | groan grown; grown and groan; grown groan | R
+Heel and heal | heel heal; heal and heel; heal heel | R
+Higher and hire | higher hire; hire and higher; hire higher | R
+Knead and need | knead need; need and knead; need knead | R
+Lead and led | lead led; led and lead; led lead | R
+Loan and lone | loan lone; lone and loan; lone loan | R
+Minor and miner | minor miner; miner and minor; miner minor | R
+Pause and paws | pause paws; paws and pause; paws pause | R
+Poor, pour and pore | poor and pour; poor pour; poor and pore; poor pore; pour and poor; pour poor; pour and pore; pour pore; pore and poor; pore poor; pore and pour; pore pour; poor and pour and pore; poor pour pore; poor and pore and pour; poor pore pour; poor, pore and pour; pour and poor and pore; pour poor pore; pour, poor and pore; pour and pore and poor; pour pore poor; pour, pore and poor; pore and poor and pour; pore poor pour; pore, poor and pour; pore and pour and poor; pore pour poor; pore, pour and poor | R
+Rose and rows | rose rows; rows and rose; rows rose | R
+Sew, so and sow | sew and so; sew so; sew and sow; sew sow; so and sew; so sew; so and sow; so sow; sow and sew; sow sew; sow and so; sow so; sew and so and sow; sew so sow; sew and sow and so; sew sow so; sew, sow and so; so and sew and sow; so sew sow; so, sew and sow; so and sow and sew; so sow sew; so, sow and sew; sow and sew and so; sow sew so; sow, sew and so; sow and so and sew; sow so sew; sow, so and sew | R
+Some and sum | some sum; sum and some; sum some | R
+Sole and soul | sole soul; soul and sole; soul sole | R
+Tea and tee | tea tee; tee and tea; tee tea | R
+Threw and through | threw through; through and threw; through threw | R
+Thrown and throne | thrown throne; throne and thrown; throne thrown | R
+Waste and waist | waste waist; waist and waste; waist waste | R
+Whine and wine | whine wine; wine and whine; wine whine | R
+Key and quay | key quay; quay and key; quay key | E
+Wave and waive | wave waive; waive and wave; waive wave | E
+Base and bass | base bass; bass and base; bass base | E
+Beach and beech | beach beech; beech and beach; beech beach | E
+Boy and buoy | boy buoy; buoy and boy; buoy boy | E
+Cheap and cheep | cheap cheep; cheep and cheap; cheep cheap | E
+Chews and choose | chews choose; choose and chews; choose chews | E
+Coarse and course | coarse course; course and coarse; course coarse | E
+Complement and compliment | complement compliment; compliment and complement; compliment complement | E
+Council and counsel | council counsel; counsel and council; counsel council | E
+Dew and due | dew due; due and dew; due dew | E
+Flea and flee | flea flee; flee and flea; flee flea | E
+Grate and great | grate great; great and grate; great grate | E
+Hay and hey | hay hey; hey and hay; hey hay | E
+Idle and idol | idle idol; idol and idle; idol idle | E
+In and inn | in inn; inn and in; inn in | E
+Isle and aisle | isle aisle; aisle and isle; aisle isle | E
+Main and mane | main mane; mane and main; mane main | E
+Medal and meddle | medal meddle; meddle and medal; meddle medal | E
+Moose and mousse | moose mousse; mousse and moose; mousse moose | E
+Muscle and mussel | muscle mussel; mussel and muscle; mussel muscle | E
+Naval and navel | naval navel; navel and naval; navel naval | E
+Pail and pale | pail pale; pale and pail; pale pail | E
+Pain and pane | pain pane; pane and pain; pane pain | E
+Peak, peek and pique | peak and peek; peak peek; peak and pique; peak pique; peek and peak; peek peak; peek and pique; peek pique; pique and peak; pique peak; pique and peek; pique peek; peak and peek and pique; peak peek pique; peak and pique and peek; peak pique peek; peak, pique and peek; peek and peak and pique; peek peak pique; peek, peak and pique; peek and pique and peak; peek pique peak; peek, pique and peak; pique and peak and peek; pique peak peek; pique, peak and peek; pique and peek and peak; pique peek peak; pique, peek and peak | E
+Pole and poll | pole poll; poll and pole; poll pole | E
+Prey and pray | prey pray; pray and prey; pray prey | E
+Profit and prophet | profit prophet; prophet and profit; prophet profit | E
+Role and roll | role roll; roll and role; roll role | E
+Root and route | root route; route and root; route root | E
+Scene and seen | scene seen; seen and scene; seen scene | E
+Sight, site and cite | sight and site; sight site; sight and cite; sight cite; site and sight; site sight; site and cite; site cite; cite and sight; cite sight; cite and site; cite site; sight and site and cite; sight site cite; sight and cite and site; sight cite site; sight, cite and site; site and sight and cite; site sight cite; site, sight and cite; site and cite and sight; site cite sight; site, cite and sight; cite and sight and site; cite sight site; cite, sight and site; cite and site and sight; cite site sight; cite, site and sight | E
+Stake and steak | stake steak; steak and stake; steak stake | E
+Suite and sweet | suite sweet; sweet and suite; sweet suite | E
+Vain, vein and vane | vain and vein; vain vein; vain and vane; vain vane; vein and vain; vein vain; vein and vane; vein vane; vane and vain; vane vain; vane and vein; vane vein; vain and vein and vane; vain vein vane; vain and vane and vein; vain vane vein; vain, vane and vein; vein and vain and vane; vein vain vane; vein, vain and vane; vein and vane and vain; vein vane vain; vein, vane and vain; vane and vain and vein; vane vain vein; vane, vain and vein; vane and vein and vain; vane vein vain; vane, vein and vain | E
+Wring and ring | wring ring; ring and wring; ring wring | E
+Wrap and rap | wrap rap; rap and wrap; rap wrap | E
+Yolk and yoke | yolk yoke; yoke and yolk; yoke yolk | E
+Bridal and bridle | bridal bridle; bridle and bridal; bridle bridal | E
+Ceiling and sealing | ceiling sealing; sealing and ceiling; sealing ceiling | E
+Hymn and him | hymn him; him and hymn; him hymn | E
+Packed and pact | packed pact; pact and packed; pact packed | E
+Patience and patients | patience patients; patients and patience; patients patience | E
+Whose and who's | whose who's; who's and whose; who's whose | E
+Its and it's | its it's | E
+Lessen and lesson | lessen lesson; lesson and lessen; lesson lessen | E
+Bolder and boulder | bolder boulder; boulder and bolder; boulder bolder | E
+Cymbal and symbol | cymbal symbol; symbol and cymbal; symbol cymbal | E
+Colonel and kernel | colonel kernel; kernel and colonel; kernel colonel | L
+Gorilla and guerrilla | gorilla guerrilla; guerrilla and gorilla; guerrilla gorilla | L
+Ewe, you and yew | ewe and you; ewe you; ewe and yew; ewe yew; you and ewe; you ewe; you and yew; you yew; yew and ewe; yew ewe; yew and you; yew you; ewe and you and yew; ewe you yew; ewe and yew and you; ewe yew you; ewe, yew and you; you and ewe and yew; you ewe yew; you, ewe and yew; you and yew and ewe; you yew ewe; you, yew and ewe; yew and ewe and you; yew ewe you; yew, ewe and you; yew and you and ewe; yew you ewe; yew, you and ewe | M
+
+## lang-0014 | g4 | Name a prefix
+notes: Word parts added to the start of a word, like un- in unhappy
+Un- | C
+Re- | C
+Pre- | C
+Dis- | C
+Mis- | C
+Non- | C
+In- | U
+Im- | U
+Sub- | U
+Super- | U
+Over- | U
+Under- | U
+Anti- | U
+Inter- | U
+Trans- | U
+Semi- | U
+Bi- | U
+Tri- | U
+Multi- | U
+De- | U
+Ex- | U
+Co- | U
+Il- | R
+Ir- | R
+Mid- | R
+Auto- | R
+Tele- | R
+Micro- | R
+Mega- | R
+Mini- | R
+Uni- | R
+Mono- | R
+Poly- | R
+Post- | R
+Fore- | R
+Out- | R
+Up- | R
+Self- | R
+Hyper- | R
+Ultra- | R
+Extra- | R
+Counter- | R
+Pro- | R
+Circum- | E
+Contra- | E
+Intra- | E
+Ante- | E
+Mal- | E
+Neo- | E
+Pan- | E
+Para- | E
+Peri- | E
+Photo- | E
+Bio- | E
+Geo- | E
+Hydro- | E
+Thermo- | E
+Omni- | E
+Quad- | E
+Penta- | E
+Hexa- | E
+Deca- | E
+Hemi- | E
+Demi- | E
+Retro- | E
+Pseudo- | E
+Proto- | E
+Sur- | E
+Be- | E
+En- | E
+Em- | E
+A- | E
+Ab- | E
+Ad- | E
+Dia- | E
+Epi- | E
+Hypo- | E
+Meta- | E
+Syn- | Sym- | E
+Homo- | E
+Hetero- | E
+Iso- | E
+Macro- | E
+Nano- | E
+Arch- | E
+Vice- | E
+Infra- | E
+Supra- | E
+Cis- | L
+Juxta- | L
+Ob- | L
+Se- | M
+
+## lang-0015 | g4 | Name a Roald Dahl book
+Charlie and the Chocolate Factory | C
+Matilda | C
+The BFG | Big Friendly Giant | C
+James and the Giant Peach | C
+The Witches | C
+Fantastic Mr Fox | Mr Fox | C
+The Twits | C
+George's Marvellous Medicine | George's Marvelous Medicine | U
+Charlie and the Great Glass Elevator | Great Glass Elevator | U
+Danny, the Champion of the World | Danny | U
+The Enormous Crocodile | U
+Esio Trot | U
+The Giraffe and the Pelly and Me | R
+The Magic Finger | R
+Boy | Boy: Tales of Childhood | R
+Going Solo | R
+Revolting Rhymes | R
+Dirty Beasts | R
+The Minpins | Billy and the Minpins | R
+The Wonderful Story of Henry Sugar | Henry Sugar | R
+Rhyme Stew | E
+The Vicar of Nibbleswicke | E
+The Gremlins | E
+Tales of the Unexpected | E
+Kiss Kiss | E
+Someone Like You | E
+My Uncle Oswald | E
+Over to You | E
+Ah, Sweet Mystery of Life | E
+The Great Automatic Grammatizator | E
+Roald Dahl's Guide to Railway Safety | L
+Memories with Food at Gipsy House | L
+Sometime Never | M
+
+## lang-0016 | g4 | Name a part of speech
+Noun | C
+Verb | C
+Adjective | C
+Adverb | C
+Pronoun | U
+Preposition | U
+Conjunction | U
+Interjection | Exclamation | U
+Article | R
+Determiner | R
+Auxiliary verb | Helping verb | E
+Modal verb | Modal | E
+Participle | L
+Numeral | L
+Particle | M
+
+## lang-0017 | g5 | Name a suffix used to make new words
+notes: Word parts added to the end of a word, like -ful in helpful
+-ing | C
+-ed | C
+-ly | C
+-er | C
+-est | C
+-s | C
+-ful | C
+-less | C
+-ness | U
+-ment | U
+-tion | U
+-sion | U
+-able | U
+-ible | U
+-y | U
+-es | U
+-ish | U
+-ist | U
+-ism | U
+-ity | U
+-ous | U
+-al | U
+-ize | -ise | U
+-en | U
+-ship | U
+-hood | U
+-ward | -wards | R
+-dom | R
+-ance | -ence | R
+-ant | -ent | R
+-ive | R
+-ic | R
+-or | R
+-ee | R
+-ess | R
+-ling | R
+-let | R
+-some | R
+-like | R
+-wise | R
+-fy | -ify | R
+-ate | R
+-ery | -ry | R
+-age | R
+-ure | R
+-ology | -logy | R
+-phobia | R
+-cracy | E
+-ectomy | E
+-itis | E
+-esque | E
+-ette | E
+-ian | -an | E
+-ary | E
+-ory | E
+-cy | E
+-ious | E
+-eous | E
+-ial | E
+-ical | E
+-ative | E
+-fold | E
+-most | E
+-th | E
+-ty | E
+-kin | E
+-arian | E
+-ock | L
+-orium | L
+-trix | M
+
+## lang-0018 | g5 | Name a word with a silent letter
+Knife | C
+Knee | C
+Know | C
+Write | C
+Lamb | C
+Thumb | C
+Knock | C
+Wrong | C
+Comb | C
+Climb | C
+Island | C
+Listen | C
+Hour | C
+Ghost | U
+Honest | U
+Knight | U
+Knot | U
+Knit | U
+Knuckle | U
+Wrist | U
+Wrap | U
+Castle | U
+Christmas | U
+Answer | U
+Knob | R
+Knowledge | R
+Kneel | R
+Knapsack | R
+Wreck | R
+Wren | R
+Wrestle | R
+Wrinkle | R
+Written | R
+Whistle | R
+Fasten | R
+Often | R
+Soften | R
+Sword | R
+Two | R
+Who | R
+Whole | R
+Doubt | R
+Debt | R
+Plumber | R
+Bomb | R
+Crumb | R
+Tomb | R
+Limb | R
+Numb | R
+Dumb | R
+Calm | R
+Palm | R
+Half | R
+Walk | R
+Talk | R
+Chalk | R
+Folk | R
+Yolk | R
+Could | R
+Would | R
+Should | R
+Salmon | R
+Autumn | R
+Column | R
+Hymn | R
+Scissors | R
+Science | R
+Scene | R
+Muscle | R
+Psychology | R
+Cupboard | R
+Gnome | R
+Gnat | R
+Sign | R
+Light | R
+Night | R
+High | R
+Daughter | R
+Thought | R
+Through | R
+Eight | R
+Honor | Honour | R
+Rhyme | R
+Rhythm | R
+Wednesday | R
+Guitar | R
+Guess | R
+Guest | R
+Solemn | E
+Condemn | E
+Ascent | E
+Psychic | E
+Pneumonia | E
+Psalm | E
+Receipt | E
+Raspberry | E
+Design | E
+Foreign | E
+Reign | E
+Campaign | E
+Champagne | E
+Gnaw | E
+Gnu | E
+Though | E
+Weigh | E
+Sigh | E
+Heir | E
+Herb | E
+Rhinoceros | Rhino | E
+Ballet | E
+Buffet | E
+Depot | E
+Debris | E
+Handsome | E
+Sandwich | E
+Guard | E
+Build | E
+Biscuit | E
+Tongue | E
+League | E
+Vague | E
+Plague | E
+Catalogue | E
+Aisle | E
+Isle | E
+Mortgage | E
+Subtle | E
+Indict | E
+Exhaust | E
+Mnemonic | L
+Victuals | L
+Corps | L
+Czar | M
+Pterodactyl | M
+
+## lang-0019 | g5 | Name a form of poetry
+Haiku | C
+Limerick | C
+Sonnet | C
+Acrostic | Acrostic poem; name poem | C
+Free verse | C
+Ballad | U
+Ode | U
+Epic | Epic poem | U
+Cinquain | U
+Shape poem | Concrete poem; calligram | U
+Elegy | R
+Narrative poem | Narrative | R
+Lyric poem | Lyric | R
+Villanelle | R
+Diamante | Diamante poem | R
+Tanka | R
+Rhyming poem | R
+Nursery rhyme | R
+Kenning | R
+Couplet | R
+Sestina | E
+Clerihew | E
+Epitaph | E
+Ghazal | E
+Pantoum | E
+Rondeau | E
+Triolet | E
+Terza rima | E
+Prose poem | E
+Blank verse | E
+Dramatic monologue | E
+Pastoral | E
+Idyll | E
+Epigram | E
+Aubade | E
+Ekphrastic poem | Ekphrasis | E
+Senryu | E
+Renga | E
+List poem | E
+Quatrain | E
+Spoken word | E
+Found poem | E
+Psalm | E
+Hymn | E
+Dirge | E
+Lament | E
+Rondel | L
+Canzone | L
+Rubai | Rubaiyat | L
+Ovillejo | M
+
+## lang-0020 | g5 | Name an onomatopoeia word
+notes: Words that sound like the noise they name
+Buzz | C
+Bang | C
+Boom | C
+Pop | C
+Splash | C
+Moo | C
+Woof | C
+Meow | Miaow | C
+Crash | C
+Hiss | C
+Zoom | C
+Oink | U
+Quack | U
+Tick-tock | U
+Ding-dong | U
+Achoo | U
+Beep | U
+Honk | U
+Knock | U
+Click | U
+Snap | U
+Crack | U
+Thud | U
+Boing | U
+Whoosh | U
+Sizzle | U
+Ring | U
+Clang | R
+Clap | R
+Clatter | R
+Crunch | R
+Drip | R
+Fizz | R
+Gulp | R
+Growl | R
+Grunt | R
+Hiccup | R
+Hoot | R
+Hum | R
+Jingle | R
+Kaboom | R
+Munch | R
+Neigh | R
+Plop | R
+Pow | R
+Purr | R
+Rattle | R
+Ribbit | R
+Roar | R
+Rumble | R
+Rustle | R
+Screech | R
+Slurp | R
+Smack | R
+Sniff | R
+Splat | R
+Squeak | R
+Squelch | R
+Squish | R
+Swish | R
+Tap | R
+Thump | R
+Tweet | R
+Vroom | R
+Wham | R
+Whack | R
+Whiz | Whizz | R
+Yelp | R
+Zap | R
+Zip | R
+Bark | R
+Baa | R
+Cock-a-doodle-doo | R
+Cuckoo | R
+Chirp | R
+Cluck | R
+Bow-wow | R
+Burp | R
+Bleep | R
+Creak | R
+Gurgle | R
+Thwack | E
+Twang | E
+Clink | E
+Clunk | E
+Plink | E
+Ping | E
+Pitter-patter | E
+Ahem | E
+Brrr | E
+Hmm | E
+Shh | E
+Ugh | E
+Glug | E
+Gargle | E
+Murmur | E
+Mumble | E
+Babble | E
+Bubble | E
+Cackle | E
+Chatter | E
+Crackle | E
+Fizzle | E
+Flutter | E
+Groan | E
+Howl | E
+Patter | E
+Puff | E
+Rip | E
+Tinkle | E
+Toot | E
+Twitter | E
+Whimper | E
+Whir | Whirr | E
+Yap | E
+Zing | E
+Kerplunk | L
+Susurrus | L
+Borborygmus | L
+Tintinnabulation | M
+
+## lang-0021 | g6 | Name a character from Greek mythology
+Zeus | C
+Hercules | Heracles | C
+Poseidon | C
+Hades | C
+Athena | Athene | C
+Apollo | C
+Medusa | C
+Aphrodite | C
+Achilles | C
+Ares | U
+Hermes | U
+Artemis | U
+Hera | U
+Odysseus | Ulysses | U
+Perseus | U
+Pegasus | U
+Cerberus | U
+Persephone | U
+Demeter | U
+Dionysus | Dionysos | U
+Hephaestus | U
+Theseus | U
+Minotaur | U
+Cronus | Kronos; Cronos | U
+Prometheus | U
+Pandora | U
+Icarus | U
+Jason | U
+Hestia | R
+Helen of Troy | Helen | R
+Paris | R
+Hector | R
+Agamemnon | R
+Atlas | R
+Gaia | Gaea | R
+Uranus | Ouranos | R
+Rhea | R
+Eros | R
+Nike | R
+Narcissus | R
+Echo | R
+Orpheus | R
+Eurydice | R
+Daedalus | R
+Midas | King Midas | R
+Arachne | R
+Ariadne | R
+Medea | R
+Cyclops | R
+Polyphemus | R
+Hydra | R
+Chimera | R
+Sphinx | R
+Sirens | Siren | R
+Centaur | Centaurs | R
+Pan | R
+Hecate | R
+Nemesis | R
+Helios | R
+Sisyphus | R
+Oedipus | R
+Cassandra | R
+Ajax | R
+Patroclus | R
+Penelope | R
+Circe | R
+Charon | R
+Minos | R
+Harpies | Harpy | E
+Satyr | E
+Hypnos | E
+Thanatos | E
+Morpheus | E
+Eos | E
+Selene | E
+Iris | E
+Hebe | E
+Ganymede | E
+Tantalus | E
+Antigone | E
+Priam | E
+Andromache | E
+Telemachus | E
+Calypso | E
+Scylla | E
+Charybdis | E
+Typhon | E
+Oceanus | E
+Tethys | E
+Themis | E
+Mnemosyne | E
+Muses | Muse | E
+Calliope | E
+Clio | E
+Furies | Erinyes | E
+Fates | Moirai | E
+Graeae | E
+Argus | E
+Atalanta | E
+Bellerophon | E
+Castor | E
+Pollux | E
+Leda | E
+Europa | E
+Io | E
+Danae | E
+Psyche | E
+Adonis | E
+Asclepius | E
+Hyperion | E
+Epimetheus | E
+Iapetus | E
+Triton | E
+Amphitrite | E
+Nereus | E
+Pallas | E
+Hippolyta | E
+Geryon | E
+Echidna | E
+Aeneas | E
+Ladon | E
+Penthesilea | L
+Laocoön | L
+Chrysaor | M
+
+## lang-0022 | g6 | Name a genre of book
+Mystery | C
+Fantasy | C
+Science fiction | Sci-fi | C
+Horror | C
+Romance | C
+Adventure | C
+Biography | C
+Nonfiction | U
+Fiction | U
+Autobiography | U
+Historical fiction | U
+Poetry | U
+Thriller | U
+Comic book | Comics | U
+Graphic novel | U
+Fairy tale | U
+Fable | U
+Myth | Mythology | U
+Legend | U
+Folktale | U
+Drama | U
+Comedy | U
+Realistic fiction | R
+Crime | Crime fiction | R
+Detective | Detective fiction | R
+Dystopian | Dystopia | R
+Western | R
+Memoir | R
+Humor | Humour | R
+Satire | R
+Tragedy | R
+Self-help | R
+Short story | Short stories | R
+Picture book | R
+Tall tale | R
+Gothic | Gothic fiction | R
+Epic | R
+Paranormal | R
+Cookbook | R
+Utopian | E
+Magical realism | E
+Travel writing | Travel | E
+Essay | E
+Diary | Journal | E
+Young adult | YA | E
+Spy fiction | Spy | E
+Steampunk | E
+Cyberpunk | E
+Post-apocalyptic | E
+Coming-of-age | Bildungsroman | E
+Literary fiction | E
+Psychological thriller | E
+Suspense | E
+Noir | E
+Legal thriller | E
+Urban fantasy | E
+High fantasy | E
+Space opera | E
+Alternate history | E
+Epistolary novel | Epistolary | L
+Picaresque | L
+Roman à clef | M
+
+## lang-0023 | g6 | Name a collective noun
+notes: A word for a group, like a flock of birds
+Flock | C
+Herd | C
+School | C
+Pack | C
+Swarm | C
+Pride | C
+Group | C
+Pod | U
+Litter | U
+Colony | U
+Gaggle | U
+Murder | U
+Troop | U
+Team | U
+Class | U
+Crowd | U
+Army | U
+Bunch | U
+Family | U
+Band | U
+Choir | U
+Crew | U
+Fleet | U
+Bevy | R
+Brood | R
+Clutch | R
+Cluster | R
+Parliament | R
+Shoal | R
+Gang | R
+Mob | R
+Drove | R
+Den | R
+Nest | R
+Hive | R
+Congregation | R
+Audience | R
+Orchestra | R
+Committee | R
+Staff | R
+Jury | R
+Panel | R
+Board | R
+Council | R
+Tribe | R
+Clan | R
+Batch | R
+Bundle | R
+Bouquet | R
+Set | R
+Stack | R
+Pile | R
+Heap | R
+Collection | R
+Galaxy | R
+Constellation | R
+Deck | R
+Range | R
+Grove | R
+Pair | R
+Couple | R
+Squad | R
+Company | R
+Platoon | E
+Regiment | E
+Battalion | E
+Troupe | E
+Cast | E
+Horde | E
+Throng | E
+Host | E
+Posse | E
+Flight | E
+Skein | E
+Covey | E
+Exaltation | E
+Murmuration | E
+Unkindness | E
+Conspiracy | E
+Ambush | E
+Crash | E
+Tower | E
+Bloat | E
+Business | E
+Leap | E
+Streak | E
+Dazzle | E
+Prickle | E
+Romp | E
+Sleuth | Sloth | E
+Shrewdness | E
+Pandemonium | E
+Charm | E
+Mischief | E
+Gam | E
+Raft | E
+Bale | E
+Clowder | E
+Kindle | E
+Parade | E
+Muster | E
+Rafter | E
+Siege | E
+Wake | E
+Cauldron | E
+Kaleidoscope | E
+Smack | E
+Bloom | E
+Cete | L
+Ostentation | L
+Implausibility | M
+
+## lang-0024 | g6 | Name a famous children's book author
+Roald Dahl | Dahl | C
+Dr. Seuss | Seuss; Theodor Geisel | C
+J. K. Rowling | Rowling | C
+Beatrix Potter | Potter | C
+Eric Carle | Carle | C
+Judy Blume | Blume | U
+Maurice Sendak | Sendak | U
+A. A. Milne | Milne | U
+Lewis Carroll | Carroll | U
+C. S. Lewis | U
+E. B. White | U
+Beverly Cleary | Cleary | U
+Shel Silverstein | Silverstein | U
+Enid Blyton | Blyton | U
+Mo Willems | Willems | U
+Jeff Kinney | Kinney | U
+Rick Riordan | Riordan | U
+Kate DiCamillo | DiCamillo | U
+Lemony Snicket | Snicket | R
+Hans Christian Andersen | Andersen | R
+Brothers Grimm | Grimm; Grimm brothers | R
+J. R. R. Tolkien | Tolkien | R
+Louisa May Alcott | Alcott | R
+L. Frank Baum | Baum | R
+Laura Ingalls Wilder | Wilder | R
+Lois Lowry | Lowry | R
+Madeleine L'Engle | L'Engle | R
+Michael Morpurgo | Morpurgo | R
+Jacqueline Wilson | R
+David Walliams | Walliams | R
+Julia Donaldson | Donaldson | R
+Kenneth Grahame | Grahame | R
+J. M. Barrie | Barrie | R
+Rudyard Kipling | Kipling | R
+Robert Louis Stevenson | R
+Mark Twain | Twain | R
+Astrid Lindgren | Lindgren | R
+Philip Pullman | Pullman | R
+Arnold Lobel | Lobel | R
+Dav Pilkey | Pilkey | R
+Gary Paulsen | Paulsen | R
+Louis Sachar | Sachar | R
+Katherine Paterson | R
+Lucy Maud Montgomery | L. M. Montgomery | R
+Anthony Browne | E
+Margaret Wise Brown | E
+Ezra Jack Keats | E
+Chris Van Allsburg | E
+Tomie dePaola | E
+Jerry Spinelli | E
+Cornelia Funke | E
+Michael Ende | E
+Neil Gaiman | E
+Eoin Colfer | E
+Anthony Horowitz | E
+Cressida Cowell | E
+R. L. Stine | Stine | E
+Ann M. Martin | E
+Norton Juster | E
+Frances Hodgson Burnett | E
+Anna Sewell | E
+Hugh Lofting | E
+P. L. Travers | E
+Mary Norton | E
+Edith Nesbit | E. Nesbit | E
+Charles Kingsley | E
+Tove Jansson | Jansson | E
+Carlo Collodi | Collodi | E
+H. A. Rey | E
+Shirley Hughes | E
+Quentin Blake | E
+Allan Ahlberg | E
+Raymond Briggs | E
+Oliver Jeffers | E
+Jon Klassen | E
+Robert McCloskey | E
+Virginia Lee Burton | E
+Erich Kästner | L
+Jean de Brunhoff | L
+Ludwig Bemelmans | L
+Wanda Gág | M
+
+## lang-0025 | g7 | Name a poet studied in school
+William Shakespeare | Shakespeare | C
+Robert Frost | Frost | C
+Emily Dickinson | Dickinson | C
+Edgar Allan Poe | Poe | C
+Maya Angelou | Angelou | C
+Langston Hughes | C
+Shel Silverstein | Silverstein | C
+Walt Whitman | Whitman | U
+William Wordsworth | Wordsworth | U
+Homer | U
+Lord Byron | Byron | U
+John Keats | Keats | U
+Percy Bysshe Shelley | Percy Shelley | U
+William Blake | Blake | U
+Henry Wadsworth Longfellow | Longfellow | U
+T. S. Eliot | U
+Sylvia Plath | Plath | U
+Dante Alighieri | Dante | U
+Rumi | U
+Alfred, Lord Tennyson | Tennyson | U
+Robert Burns | Burns | U
+E. E. Cummings | Cummings | U
+Geoffrey Chaucer | Chaucer | U
+John Milton | Milton | U
+Dylan Thomas | R
+W. B. Yeats | Yeats | R
+Rudyard Kipling | Kipling | R
+Samuel Taylor Coleridge | Coleridge | R
+Elizabeth Barrett Browning | R
+Robert Browning | R
+Christina Rossetti | Rossetti | R
+Gwendolyn Brooks | R
+Sappho | R
+Virgil | R
+Ovid | R
+Pablo Neruda | Neruda | R
+Rabindranath Tagore | Tagore | R
+Li Bai | Li Po | R
+Matsuo Bashō | Bashō | R
+Wilfred Owen | R
+Seamus Heaney | Heaney | R
+Allen Ginsberg | Ginsberg | R
+Carl Sandburg | Sandburg | R
+Edward Lear | R
+Ogden Nash | R
+Jack Prelutsky | Prelutsky | R
+William Carlos Williams | R
+Ezra Pound | R
+Wallace Stevens | R
+Amanda Gorman | Gorman | R
+Rupert Brooke | R
+Siegfried Sassoon | Sassoon | R
+John Donne | Donne | R
+Lewis Carroll | R
+Robert Louis Stevenson | R
+Ted Hughes | E
+Andrew Marvell | Marvell | E
+Alexander Pope | E
+Edmund Spenser | Spenser | E
+Philip Larkin | Larkin | E
+W. H. Auden | Auden | E
+Elizabeth Bishop | E
+Robert Lowell | E
+Paul Laurence Dunbar | E
+Phillis Wheatley | E
+Countee Cullen | E
+Claude McKay | E
+Rita Dove | E
+Mary Oliver | E
+Billy Collins | E
+Anne Sexton | E
+Charles Baudelaire | Baudelaire | E
+Arthur Rimbaud | Rimbaud | E
+Victor Hugo | E
+Johann Wolfgang von Goethe | Goethe | E
+Friedrich Schiller | Schiller | E
+Alexander Pushkin | Pushkin | E
+Federico García Lorca | Lorca | E
+Octavio Paz | E
+Khalil Gibran | Gibran | E
+Omar Khayyam | E
+Hafez | E
+Du Fu | E
+Wang Wei | E
+Gerard Manley Hopkins | E
+Thomas Hardy | E
+Robert Herrick | E
+Ben Jonson | E
+Philip Sidney | Sir Philip Sidney | E
+Anne Bradstreet | E
+Ralph Waldo Emerson | Emerson | E
+John Greenleaf Whittier | E
+James Whitcomb Riley | L
+Hilda Doolittle | L
+Pindar | M
+
+## lang-0026 | g7 | Name a conjunction
+And | C
+But | C
+Or | C
+So | C
+Because | C
+Yet | U
+Nor | U
+For | U
+Although | U
+If | U
+Unless | U
+While | U
+When | U
+Since | U
+Though | U
+Until | Till | R
+Before | R
+After | R
+Whereas | R
+Whether | R
+As | R
+Once | R
+Than | R
+Wherever | R
+Whenever | R
+Provided | R
+Even though | R
+Even if | R
+As long as | R
+As soon as | R
+So that | R
+Both...and | R
+Either...or | R
+Neither...nor | R
+Not only...but also | R
+Whether...or | E
+In order that | E
+Now that | E
+As if | E
+As though | E
+Supposing | E
+Providing | E
+In case | E
+Rather than | E
+Just as | E
+Whilst | E
+Whereupon | E
+Lest | L
+Albeit | L
+Inasmuch as | M
+
+## lang-0027 | g7 | Name a preposition
+In | C
+On | C
+Under | C
+Over | C
+At | C
+Above | C
+Below | C
+Behind | C
+Between | C
+With | C
+To | C
+From | C
+Into | U
+By | U
+Of | U
+For | U
+Near | U
+Beside | U
+Through | U
+Around | U
+Across | U
+Along | U
+Up | U
+Down | U
+About | U
+After | U
+Before | U
+During | U
+Without | U
+Inside | U
+Outside | R
+Against | R
+Among | R
+Beneath | R
+Underneath | R
+Beyond | R
+Toward | Towards | R
+Upon | R
+Onto | R
+Within | R
+Throughout | R
+Past | R
+Since | R
+Until | Till | R
+Off | R
+Out | R
+Like | R
+Except | R
+Despite | R
+Opposite | R
+Next to | R
+In front of | R
+Because of | R
+Instead of | R
+According to | R
+Out of | R
+Due to | E
+Along with | E
+Apart from | E
+Aside from | E
+Close to | E
+Far from | E
+On top of | E
+In spite of | E
+Regarding | E
+Concerning | E
+Considering | E
+Including | E
+Excluding | E
+Following | E
+Versus | E
+Via | E
+Per | E
+Unlike | E
+Plus | E
+Minus | E
+Amid | Amidst | E
+Atop | E
+Alongside | E
+Barring | E
+Save | E
+Notwithstanding | L
+Betwixt | L
+Anent | M
+
+## lang-0028 | g7 | Name a palindrome word
+notes: Words spelled the same forwards and backwards
+Mom | C
+Dad | C
+Wow | C
+Racecar | C
+Level | C
+Noon | C
+Kayak | C
+Eye | C
+Pop | C
+Mum | U
+Nun | U
+Peep | U
+Bob | U
+Madam | U
+Radar | U
+Civic | U
+Refer | U
+Rotor | U
+Stats | U
+Tenet | U
+Sagas | U
+Solos | U
+Deed | U
+Did | U
+Gag | U
+Pup | U
+Sis | U
+Tot | U
+Toot | U
+Ewe | R
+Bib | R
+Dud | R
+Gig | R
+Huh | R
+Pip | R
+Sees | R
+Minim | R
+Redder | R
+Aha | R
+Ma'am | R
+Repaper | E
+Reviver | E
+Rotator | E
+Deified | E
+Shahs | E
+Kook | E
+Pap | E
+Tut | E
+Ere | E
+Oho | E
+Pep | E
+Nan | E
+Yay | E
+Eke | E
+Detartrated | L
+Rotavator | L
+Reifier | L
+Tattarrattat | M
+
+## lang-0029 | g8 | Name a literary device
+Simile | C
+Metaphor | C
+Alliteration | C
+Personification | C
+Onomatopoeia | C
+Hyperbole | C
+Irony | U
+Foreshadowing | U
+Imagery | U
+Symbolism | U
+Rhyme | U
+Flashback | U
+Oxymoron | U
+Idiom | U
+Repetition | U
+Assonance | U
+Allusion | U
+Consonance | R
+Satire | R
+Analogy | R
+Euphemism | R
+Pun | R
+Rhetorical question | R
+Juxtaposition | R
+Paradox | R
+Anaphora | R
+Allegory | R
+Dramatic irony | R
+Situational irony | R
+Verbal irony | R
+Mood | R
+Tone | R
+Motif | R
+Cliffhanger | R
+Suspense | R
+Dialogue | R
+Enjambment | R
+Caesura | R
+Rhythm | R
+Meter | Metre | R
+Sarcasm | R
+Understatement | R
+Extended metaphor | R
+Litotes | E
+Synecdoche | E
+Metonymy | E
+Apostrophe | E
+Chiasmus | E
+Antithesis | E
+Ellipsis | E
+Epistrophe | E
+Anthropomorphism | E
+Pathetic fallacy | E
+Red herring | E
+Deus ex machina | E
+In medias res | E
+Frame story | Frame narrative | E
+Stream of consciousness | E
+Unreliable narrator | E
+Epiphany | E
+Archetype | E
+Hyperbaton | E
+Zeugma | E
+Polysyndeton | E
+Asyndeton | E
+Sibilance | E
+Cacophony | E
+Euphony | E
+Malapropism | E
+Spoonerism | E
+Tautology | E
+Bathos | E
+Aphorism | E
+Epigraph | E
+Epithet | E
+Kenning | E
+Conceit | E
+Foil | E
+Soliloquy | E
+Monologue | E
+Aside | E
+Catharsis | E
+Chekhov's gun | E
+Hypophora | E
+Pathos | E
+Anadiplosis | L
+Polyptoton | L
+Verisimilitude | L
+Anacoluthon | M
+Tmesis | M
+
+## lang-0030 | g8 | Name a novel often read in school
+To Kill a Mockingbird | C
+The Great Gatsby | Gatsby | C
+Of Mice and Men | C
+Lord of the Flies | C
+1984 | Nineteen Eighty-Four | C
+Animal Farm | C
+The Catcher in the Rye | C
+Pride and Prejudice | C
+The Outsiders | C
+Fahrenheit 451 | C
+Frankenstein | U
+Jane Eyre | U
+Wuthering Heights | U
+The Giver | U
+Little Women | U
+The Adventures of Huckleberry Finn | Huckleberry Finn; Huck Finn | U
+The Adventures of Tom Sawyer | Tom Sawyer | U
+Charlotte's Web | U
+Holes | U
+Hatchet | U
+Brave New World | U
+The Hobbit | U
+Treasure Island | U
+A Christmas Carol | U
+Great Expectations | U
+The Old Man and the Sea | R
+The Scarlet Letter | R
+Things Fall Apart | R
+Their Eyes Were Watching God | R
+The Grapes of Wrath | R
+Moby-Dick | R
+A Separate Peace | R
+The Call of the Wild | R
+Bridge to Terabithia | R
+Number the Stars | R
+Where the Red Fern Grows | R
+Island of the Blue Dolphins | R
+A Wrinkle in Time | R
+Tuck Everlasting | R
+The Hunger Games | R
+Wonder | R
+The Book Thief | R
+The House on Mango Street | R
+Beloved | R
+The Color Purple | R
+Invisible Man | R
+Heart of Darkness | R
+Dracula | R
+Strange Case of Dr Jekyll and Mr Hyde | Dr Jekyll and Mr Hyde; Jekyll and Hyde | R
+The Picture of Dorian Gray | Dorian Gray | R
+Oliver Twist | R
+A Tale of Two Cities | R
+Robinson Crusoe | R
+Gulliver's Travels | R
+Don Quixote | R
+Les Misérables | R
+Crime and Punishment | R
+The Count of Monte Cristo | R
+The Lion, the Witch and the Wardrobe | R
+Alice's Adventures in Wonderland | Alice in Wonderland | R
+Anne of Green Gables | R
+The Secret Garden | R
+Black Beauty | R
+Uncle Tom's Cabin | R
+Native Son | E
+Anna Karenina | E
+War and Peace | E
+The Three Musketeers | E
+Sense and Sensibility | E
+Emma | E
+Persuasion | E
+Mansfield Park | E
+Northanger Abbey | E
+Middlemarch | E
+Silas Marner | E
+Tess of the d'Urbervilles | E
+Far from the Madding Crowd | E
+The Mayor of Casterbridge | E
+Rebecca | E
+The Lord of the Rings | E
+Watership Down | E
+The Chocolate War | E
+The Pearl | E
+East of Eden | E
+Cannery Row | E
+The Red Badge of Courage | E
+The Last of the Mohicans | E
+The Jungle | E
+Slaughterhouse-Five | E
+Catch-22 | E
+The Handmaid's Tale | E
+Never Let Me Go | E
+The Kite Runner | E
+The Road | E
+Life of Pi | E
+The Bell Jar | E
+One Flew Over the Cuckoo's Nest | E
+Ethan Frome | E
+The Awakening | E
+The Age of Innocence | E
+A Farewell to Arms | E
+For Whom the Bell Tolls | E
+The Sun Also Rises | E
+Siddhartha | E
+The Metamorphosis | E
+The Stranger | E
+The Time Machine | E
+The War of the Worlds | E
+Twenty Thousand Leagues Under the Seas | Twenty Thousand Leagues Under the Sea; 20,000 Leagues Under the Sea | E
+Around the World in Eighty Days | Around the World in 80 Days | E
+The Pigman | E
+Johnny Tremain | E
+Esperanza Rising | E
+Walk Two Moons | E
+Maniac Magee | E
+The Westing Game | E
+Roll of Thunder, Hear My Cry | E
+The Watsons Go to Birmingham | E
+Speak | E
+Monster | E
+The Absolutely True Diary of a Part-Time Indian | E
+Cold Sassy Tree | L
+A Day No Pigs Would Die | L
+The Chosen | L
+Ivanhoe | M
+
+## lang-0031 | g8 | Name an element of a story
+Character | Characters | C
+Setting | C
+Plot | C
+Conflict | C
+Theme | C
+Climax | C
+Resolution | C
+Beginning | U
+Middle | U
+Ending | End | U
+Problem | U
+Solution | U
+Main character | U
+Protagonist | U
+Antagonist | U
+Rising action | U
+Falling action | U
+Exposition | U
+Point of view | U
+Narrator | U
+Mood | R
+Tone | R
+Dialogue | R
+Denouement | R
+Introduction | R
+Hero | R
+Villain | R
+Plot twist | Twist | R
+Foreshadowing | R
+Flashback | R
+Suspense | R
+Moral | R
+Title | R
+Style | R
+Atmosphere | R
+Backstory | R
+Subplot | R
+Characterization | R
+Motivation | R
+Turning point | R
+Inciting incident | R
+Epilogue | R
+Prologue | R
+Chapter | R
+Narrative arc | Story arc | R
+Sequence of events | E
+Time period | E
+Supporting character | E
+Sidekick | E
+Foil | E
+Minor character | E
+Round character | E
+Flat character | E
+Static character | E
+Dynamic character | E
+Internal conflict | E
+External conflict | E
+Symbol | Symbolism | E
+Voice | E
+Perspective | E
+Cliffhanger | E
+Hook | E
+Crisis | E
+Catastrophe | E
+Anagnorisis | L
+Peripeteia | L
+Hamartia | M
+
+## lang-0032 | g8 | Name one of Aesop's fables
+The Tortoise and the Hare | The Hare and the Tortoise | C
+The Boy Who Cried Wolf | C
+The Ant and the Grasshopper | The Grasshopper and the Ant | C
+The Fox and the Grapes | Sour grapes | C
+The Lion and the Mouse | The Mouse and the Lion | C
+The Crow and the Pitcher | The Thirsty Crow | C
+The Town Mouse and the Country Mouse | The Country Mouse and the Town Mouse; City Mouse and Country Mouse | U
+The Goose That Laid the Golden Eggs | The Goose with the Golden Eggs | U
+The Fox and the Crow | The Crow and the Fox | U
+The Dog and His Reflection | The Dog and the Bone; The Dog and the Shadow | U
+The North Wind and the Sun | The Wind and the Sun | U
+The Wolf in Sheep's Clothing | U
+The Fox and the Stork | The Fox and the Crane | U
+Belling the Cat | The Mice in Council | R
+The Frog and the Ox | R
+The Milkmaid and Her Pail | R
+The Ant and the Dove | R
+The Bundle of Sticks | The Old Man and His Sons | R
+The Fox and the Goat | R
+The Lion's Share | R
+The Wolf and the Crane | R
+The Wolf and the Lamb | R
+The Dog in the Manger | R
+The Frogs Who Desired a King | The Frogs Who Wanted a King | R
+The Farmer and the Viper | The Farmer and the Snake | R
+The Oak and the Reeds | The Oak and the Reed | R
+The Miser and His Gold | E
+The Two Pots | E
+The Bat and the Weasels | E
+The Eagle and the Arrow | E
+The Fox Without a Tail | The Fox Who Lost His Tail | E
+The Lion in Love | E
+The Mountain in Labour | E
+The Peacock and the Crane | E
+The Travellers and the Bear | The Two Friends and the Bear | E
+The Ass in the Lion's Skin | The Donkey in the Lion's Skin | E
+The Miller, His Son and the Donkey | The Man, the Boy and the Donkey | E
+The Jay and the Peacock | E
+The Stag at the Pool | E
+The Kid and the Wolf | E
+The Cock and the Jewel | The Rooster and the Jewel | E
+The Dog and the Wolf | E
+The Fisherman and the Little Fish | E
+Hercules and the Wagoner | E
+The Tortoise and the Eagle | E
+The Gnat and the Bull | L
+The Old Woman and the Physician | L
+The Astronomer | M
+
+## lang-0033 | g9 | Name a Shakespeare play
+Romeo and Juliet | C
+Hamlet | C
+Macbeth | C
+Othello | C
+King Lear | C
+A Midsummer Night's Dream | Midsummer Night's Dream | C
+Julius Caesar | C
+The Tempest | C
+Twelfth Night | C
+Much Ado About Nothing | C
+The Merchant of Venice | U
+The Taming of the Shrew | U
+As You Like It | U
+Richard III | Richard the Third | U
+Henry V | Henry the Fifth | U
+Antony and Cleopatra | U
+The Comedy of Errors | U
+The Winter's Tale | U
+Measure for Measure | R
+All's Well That Ends Well | R
+Coriolanus | R
+Titus Andronicus | R
+Henry IV, Part 1 | 1 Henry IV; Henry IV | R
+Henry IV, Part 2 | 2 Henry IV | R
+Richard II | Richard the Second | R
+The Two Gentlemen of Verona | R
+The Merry Wives of Windsor | R
+Henry VI, Part 1 | 1 Henry VI; Henry VI | E
+Henry VI, Part 2 | 2 Henry VI | E
+Henry VI, Part 3 | 3 Henry VI | E
+Henry VIII | Henry the Eighth | E
+King John | E
+Troilus and Cressida | E
+Timon of Athens | E
+Pericles, Prince of Tyre | Pericles | E
+Cymbeline | E
+Love's Labour's Lost | Love's Labor's Lost | E
+The Two Noble Kinsmen | L
+Edward III | L
+Cardenio | M
+
+## lang-0034 | g9 | Name a character from a Shakespeare play
+Romeo | C
+Juliet | C
+Hamlet | C
+Macbeth | C
+Lady Macbeth | C
+Othello | C
+King Lear | Lear | C
+Puck | Robin Goodfellow | C
+Julius Caesar | Caesar | C
+Brutus | U
+Iago | U
+Ophelia | U
+Mercutio | U
+Tybalt | U
+Friar Laurence | Friar Lawrence | U
+Shylock | U
+Portia | U
+Prospero | U
+Miranda | U
+Ariel | U
+Caliban | U
+Falstaff | Sir John Falstaff | U
+Oberon | U
+Titania | U
+Bottom | Nick Bottom | U
+Desdemona | U
+Banquo | U
+Horatio | U
+Polonius | U
+Gertrude | U
+The Nurse | Juliet's Nurse | R
+Claudius | R
+Laertes | R
+Yorick | R
+Rosencrantz | R
+Guildenstern | R
+Cordelia | R
+Goneril | R
+Regan | R
+Edmund | R
+Edgar | R
+Gloucester | R
+Mark Antony | Antony; Marc Antony | R
+Cleopatra | R
+Cassius | R
+Viola | R
+Olivia | R
+Malvolio | R
+Benedick | R
+Beatrice | R
+Rosalind | R
+Petruchio | R
+Katherina | Kate | R
+Lysander | R
+Demetrius | R
+Hermia | R
+Helena | R
+Duncan | R
+Macduff | R
+The Three Witches | Weird Sisters; witches | R
+Benvolio | R
+Cassio | R
+Henry V | Prince Hal; Hal | R
+Antonio | R
+Bassanio | R
+Kent | E
+Octavius | E
+Sebastian | E
+Orsino | E
+Feste | E
+Hero | E
+Claudio | E
+Orlando | E
+Touchstone | E
+Jaques | E
+Bianca | E
+Theseus | E
+Hippolyta | E
+Malcolm | E
+Fleance | E
+Paris | E
+Capulet | Lord Capulet | E
+Lady Capulet | E
+Emilia | E
+Roderigo | E
+Richard III | E
+Jessica | E
+Nerissa | E
+Gratiano | E
+Ferdinand | E
+Gonzalo | E
+Trinculo | E
+Stephano | E
+Fortinbras | E
+Osric | E
+Lady Anne | E
+Bolingbroke | E
+Hotspur | E
+Coriolanus | E
+Titus | E
+Lavinia | E
+Aaron | E
+Tamora | E
+Timon | E
+Pericles | E
+Imogen | E
+Leontes | E
+Hermione | E
+Perdita | E
+Autolycus | E
+Paulina | E
+Mistress Quickly | E
+Dogberry | E
+Pistol | E
+Bardolph | E
+Peaseblossom | E
+Cobweb | E
+Snout | E
+Peter Quince | Quince | E
+Flute | E
+Snug | E
+Starveling | E
+Pyramus | E
+Lucio | E
+Isabella | E
+Angelo | E
+Parolles | E
+Hecate | E
+Ross | E
+Sycorax | L
+Mustardseed | L
+Nym | L
+Seyton | M
+
+## lang-0035 | g9 | Name a type of essay
+Narrative essay | Narrative | C
+Persuasive essay | Persuasive | C
+Descriptive essay | Descriptive | C
+Expository essay | Expository | C
+Argumentative essay | Argumentative | C
+Informative essay | Informative; informational | C
+Compare and contrast essay | Compare and contrast; comparative | U
+Cause and effect essay | Cause and effect | U
+Opinion essay | Opinion | U
+Research paper | Research essay | U
+Literary analysis | U
+Personal narrative | U
+Five-paragraph essay | U
+Reflective essay | Reflective | U
+Analytical essay | Analytical | U
+Explanatory essay | Explanatory | U
+Critical essay | Critical | R
+Definition essay | Definition | R
+Classification essay | Classification | R
+Process essay | How-to essay | R
+Problem and solution essay | Problem and solution; problem-solution | R
+Rhetorical analysis | R
+Summary | R
+Synthesis essay | Synthesis | R
+Evaluative essay | Evaluative | R
+College essay | Admissions essay | R
+Personal essay | R
+Exemplification essay | E
+Satirical essay | E
+Speculative essay | E
+Philosophical essay | E
+Biographical essay | E
+Autobiographical essay | E
+Scholarship essay | E
+Document-based question | DBQ | E
+Photo essay | E
+Exploratory essay | E
+Position paper | E
+Op-ed | E
+Editorial | E
+Lyric essay | L
+Familiar essay | L
+Rogerian argument | Rogerian | L
+Toulmin argument | Toulmin | M
+
+## lang-0036 | g9 | Name a famous novelist
+Charles Dickens | Dickens | C
+Jane Austen | Austen | C
+Mark Twain | Twain | C
+George Orwell | Orwell | C
+Ernest Hemingway | Hemingway | C
+F. Scott Fitzgerald | Fitzgerald | C
+John Steinbeck | Steinbeck | C
+Harper Lee | C
+Leo Tolstoy | Tolstoy | C
+Fyodor Dostoevsky | Dostoevsky; Dostoyevsky | C
+J. K. Rowling | Rowling | U
+Victor Hugo | Hugo | U
+Charlotte Brontë | U
+Emily Brontë | U
+Mary Shelley | U
+Herman Melville | Melville | U
+Nathaniel Hawthorne | Hawthorne | U
+Toni Morrison | Morrison | U
+J. R. R. Tolkien | Tolkien | U
+Agatha Christie | Christie | U
+Arthur Conan Doyle | Conan Doyle | U
+H. G. Wells | U
+Jules Verne | Verne | U
+Alexandre Dumas | Dumas | U
+Virginia Woolf | Woolf | U
+Anne Brontë | R
+Thomas Hardy | R
+George Eliot | R
+Joseph Conrad | Conrad | R
+James Joyce | Joyce | R
+Oscar Wilde | Wilde | R
+Bram Stoker | Stoker | R
+Robert Louis Stevenson | R
+Daniel Defoe | Defoe | R
+Jonathan Swift | Swift | R
+Miguel de Cervantes | Cervantes | R
+Franz Kafka | Kafka | R
+Aldous Huxley | Huxley | R
+Ray Bradbury | Bradbury | R
+William Golding | Golding | R
+J. D. Salinger | Salinger | R
+Kurt Vonnegut | Vonnegut | R
+Chinua Achebe | Achebe | R
+Zora Neale Hurston | Hurston | R
+Gabriel García Márquez | García Márquez | R
+Louisa May Alcott | Alcott | R
+Jack London | R
+William Faulkner | Faulkner | R
+Margaret Atwood | Atwood | R
+Kazuo Ishiguro | Ishiguro | R
+Ralph Ellison | Ellison | R
+James Baldwin | Baldwin | R
+Edith Wharton | Wharton | R
+Willa Cather | Cather | R
+Harriet Beecher Stowe | Stowe | R
+Richard Wright | E
+Upton Sinclair | E
+Sinclair Lewis | E
+Henry James | E
+Stephen Crane | E
+Kate Chopin | Chopin | E
+Walter Scott | Sir Walter Scott | E
+Albert Camus | Camus | E
+Hermann Hesse | Hesse | E
+Thomas Mann | E
+Gustave Flaubert | Flaubert | E
+Émile Zola | Zola | E
+Honoré de Balzac | Balzac | E
+Marcel Proust | Proust | E
+Ivan Turgenev | Turgenev | E
+Nikolai Gogol | Gogol | E
+Boris Pasternak | Pasternak | E
+Vladimir Nabokov | Nabokov | E
+Aleksandr Solzhenitsyn | Solzhenitsyn | E
+Umberto Eco | E
+Italo Calvino | Calvino | E
+Haruki Murakami | Murakami | E
+Yukio Mishima | Mishima | E
+Salman Rushdie | Rushdie | E
+Cormac McCarthy | E
+Khaled Hosseini | Hosseini | E
+Isabel Allende | Allende | E
+Paulo Coelho | Coelho | E
+Amy Tan | E
+Sandra Cisneros | Cisneros | E
+S. E. Hinton | Hinton | E
+Henry Fielding | Fielding | E
+Wilkie Collins | E
+Elizabeth Gaskell | Gaskell | E
+Anthony Trollope | Trollope | E
+William Makepeace Thackeray | Thackeray | E
+E. M. Forster | Forster | E
+D. H. Lawrence | E
+Evelyn Waugh | Waugh | E
+Graham Greene | E
+Ian McEwan | McEwan | E
+Zadie Smith | E
+Chimamanda Ngozi Adichie | Adichie | E
+Samuel Richardson | L
+Laurence Sterne | L
+Murasaki Shikibu | L
+Ngũgĩ wa Thiong'o | M
+
+## lang-0037 | g10 | Name a poetry term
+Stanza | C
+Verse | C
+Rhyme | C
+Rhythm | C
+Meter | Metre | C
+Line | C
+Rhyme scheme | C
+Couplet | U
+Syllable | U
+Iambic pentameter | U
+Refrain | U
+Free verse | U
+Quatrain | U
+Alliteration | U
+Speaker | U
+Imagery | U
+Stress | U
+Iamb | R
+Trochee | R
+Spondee | R
+Dactyl | R
+Anapest | Anapaest | R
+Foot | R
+Enjambment | R
+Caesura | R
+Blank verse | R
+Tercet | R
+Sestet | R
+Octave | R
+Volta | R
+Internal rhyme | R
+Slant rhyme | Near rhyme; half rhyme | R
+End rhyme | R
+Eye rhyme | R
+Assonance | R
+Consonance | R
+Tone | R
+Theme | R
+Pentameter | R
+Tetrameter | R
+Trimeter | R
+Hexameter | R
+Scansion | E
+Elision | E
+Envoi | Envoy | E
+Persona | E
+Lyric | E
+Cinquain | E
+Quintain | E
+Sonnet | E
+Masculine rhyme | E
+Feminine rhyme | E
+Ballad stanza | Ballad meter | E
+Heroic couplet | E
+Terza rima | E
+Line break | E
+End-stopped line | End-stopped | E
+Unstressed syllable | E
+Accent | E
+Repetition | E
+Dimeter | E
+Monometer | E
+Heptameter | E
+Alexandrine | E
+Amphibrach | L
+Pyrrhic | L
+Catalexis | Catalectic | L
+Prosody | E
+Strophe | E
+Hemistich | M
+
+## lang-0038 | g10 | Name a literary movement
+Romanticism | Romantic | C
+Modernism | Modernist | C
+Realism | C
+Transcendentalism | C
+Renaissance | C
+Harlem Renaissance | C
+Victorian | Victorian era | C
+Postmodernism | Postmodern | C
+Naturalism | U
+Gothic | Gothic literature | U
+Enlightenment | Age of Enlightenment; Age of Reason | U
+Beat Generation | Beats | U
+Lost Generation | U
+Surrealism | U
+Existentialism | U
+Neoclassicism | Neoclassical; Augustan | R
+Symbolism | R
+Dadaism | Dada | R
+Imagism | R
+Elizabethan | R
+Metaphysical poets | Metaphysical poetry | R
+Magical realism | Magic realism | R
+Southern Gothic | R
+American Renaissance | R
+Absurdism | Theatre of the Absurd | R
+Expressionism | R
+Futurism | R
+Impressionism | E
+Pre-Raphaelites | Pre-Raphaelite Brotherhood | E
+Sturm und Drang | E
+Aestheticism | E
+Decadent movement | Decadence | E
+Local color | Regionalism | E
+Confessional poetry | E
+Bloomsbury Group | E
+Négritude | E
+Black Arts Movement | E
+Postcolonialism | Postcolonial | E
+Restoration | E
+Jacobean | E
+Lake Poets | E
+Classicism | E
+Baroque | E
+Dark Romanticism | E
+Vorticism | L
+Oulipo | L
+Acmeism | L
+Parnassianism | M
+
+## lang-0039 | g10 | Name a logical fallacy
+Ad hominem | C
+Straw man | C
+Slippery slope | C
+Red herring | C
+False dilemma | False dichotomy; either-or fallacy; black-and-white thinking | C
+Bandwagon | Bandwagon fallacy; appeal to popularity; ad populum | C
+Hasty generalization | C
+Circular reasoning | Begging the question; circular argument | U
+Appeal to authority | Argument from authority | U
+Appeal to emotion | U
+Post hoc | Post hoc ergo propter hoc; false cause | U
+Appeal to pity | Ad misericordiam | R
+Tu quoque | Appeal to hypocrisy | R
+Whataboutism | R
+Appeal to ignorance | Argument from ignorance; ad ignorantiam | R
+Appeal to tradition | R
+Appeal to nature | R
+Appeal to fear | Scare tactics | R
+Loaded question | R
+No true Scotsman | R
+Texas sharpshooter | R
+Gambler's fallacy | R
+Sunk cost fallacy | Sunk cost | R
+Anecdotal fallacy | Anecdotal evidence | R
+Non sequitur | R
+Cherry picking | R
+Guilt by association | R
+Moving the goalposts | R
+Appeal to novelty | E
+Burden of proof | Shifting the burden of proof | E
+Fallacy of composition | Composition fallacy | E
+Fallacy of division | Division fallacy | E
+Equivocation | E
+Genetic fallacy | E
+Middle ground | Argument to moderation; golden mean fallacy | E
+Correlation implies causation | Correlation vs causation; cum hoc | E
+Personal incredulity | Argument from incredulity | E
+Special pleading | E
+Poisoning the well | E
+Glittering generalities | E
+Ambiguity | E
+Fallacy fallacy | Argument from fallacy | E
+Appeal to consequences | E
+Appeal to force | Ad baculum | E
+Affirming the consequent | E
+Denying the antecedent | E
+Appeal to the stone | Ad lapidem | L
+Ecological fallacy | L
+Undistributed middle | L
+Ignoratio elenchi | M
+
+## lang-0040 | g10 | Name a book by Charles Dickens
+A Christmas Carol | C
+Oliver Twist | C
+Great Expectations | C
+A Tale of Two Cities | C
+David Copperfield | C
+Bleak House | U
+Hard Times | U
+Nicholas Nickleby | U
+The Pickwick Papers | Pickwick | U
+Little Dorrit | U
+The Old Curiosity Shop | U
+Our Mutual Friend | R
+Dombey and Son | R
+Martin Chuzzlewit | R
+Barnaby Rudge | R
+The Mystery of Edwin Drood | Edwin Drood | R
+The Cricket on the Hearth | E
+The Chimes | E
+Sketches by Boz | E
+American Notes | E
+Pictures from Italy | E
+The Uncommercial Traveller | E
+The Signal-Man | E
+Hunted Down | E
+A Child's History of England | E
+The Battle of Life | L
+The Haunted Man and the Ghost's Bargain | The Haunted Man | L
+The Life of Our Lord | M
