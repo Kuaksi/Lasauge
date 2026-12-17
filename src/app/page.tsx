@@ -6,5 +6,5 @@ export const dynamic = "force-dynamic";
 
 export default async function Home() {
   const s = await loadSettings();
-  return <Chat name={s.name} rebuttals={s.rebuttals} webSearch={s.webSearch} panel={providerStatus(s)} />;
+  return <Chat name={s.name} rebuttals={s.rebuttals} webSearch={s.webSearch} panel={providerStatus(s)} art={s.art} />;
 }

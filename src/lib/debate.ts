@@ -4,7 +4,11 @@ import { google } from "@ai-sdk/google";
 import { openai } from "@ai-sdk/openai";
 import { generateText, streamText, type LanguageModel, type ToolSet } from "ai";
 import { hasKey, member, mockMode, panelFor, type Member } from "./providers";
-import { NOTES_MARKER, type AskEvent, type PastTurn, type ProviderId, type Settings, type Source, type SpeakerId } from "./protocol";
+import { canDraw, drawPicture, redrawCharacter } from "./art";
+import { canCode, proposeCodeChange } from "./coder";
+import { artUrl, NOTES_MARKER, PROVIDER_INFO, type ArtKey, type AskEvent, type PastTurn, type ProviderId, type Settings, type Source, type SpeakerId } from "./protocol";
+import { route } from "./router";
+import { loadSettings, sanitize, saveSettings } from "./settings";
 
 type Emit = (e: AskEvent) => void;
 
@@ -123,6 +127,16 @@ export async function runAsk(
     emit({ type: "abort", message: "No model is ready. Turn models on in Settings and add their API keys in Vercel." });
     return;
   }
+  const writer: Member = (hasKey(s.writer) ? member(s.writer, s) : null) ?? panel[0];
+
+  // Is this a question, or a request for Lasauge to change itself?
+  emit({ type: "status", text: "Reading your message…" });
+  const r = await route(question, history, s, writer, signal);
+  if (r.action !== "chat") {
+    await selfEdit(r, s, writer, emit, signal);
+    return;
+  }
+
   const ctx = context(history);
   const rules = ownerRules(s);
   const names = panel.map((d) => d.name).join(", ");
@@ -196,8 +210,6 @@ export async function runAsk(
   emit({ type: "status", text: "Writing the answer…" });
   const finalRound = opts.rebuttals + 2;
   emit({ type: "round", round: finalRound, label: "Answer" });
-  const writer: Member =
-    (hasKey(s.writer) ? member(s.writer, s) : null) ?? panel.find((d) => latest.has(d.id)) ?? panel[0];
   const positions = panel.filter((d) => latest.has(d.id)).map((d) => `### ${d.name}\n${latest.get(d.id)}`).join("\n\n");
   const personality = s.personality.trim();
   await speak(
@@ -212,4 +224,66 @@ export async function runAsk(
     `${ctx}Question: ${question}${web}\n\nThe panel's final positions:\n\n${positions}`,
     FINAL_TOKENS, signal,
   );
+}
+
+const ART_NAMES: Record<string, string> = { lasauge: "my portrait", "lasauge-working": "me at my computer" };
+const SETTING_NAMES: Record<string, string> = {
+  name: "name", personality: "personality", rules: "rules", enabled: "team", writer: "answer writer", rebuttals: "debate rounds", webSearch: "web search",
+};
+
+/** Lasauge changing its own settings, art or code, as asked in chat. */
+async function selfEdit(
+  r: Awaited<ReturnType<typeof route>>,
+  s: Settings,
+  writer: Member,
+  emit: Emit,
+  signal: AbortSignal,
+): Promise<void> {
+  const say = (text: string) => emit({ type: "reply", text });
+  try {
+    if (r.action === "settings" && r.settings) {
+      const fresh = await loadSettings();
+      const after = sanitize({ ...fresh, ...r.settings, art: fresh.art });
+      const changed = (Object.keys(SETTING_NAMES) as (keyof Settings)[]).filter((k) => JSON.stringify(after[k]) !== JSON.stringify(fresh[k]));
+      if (!changed.length) return say("That's already how I'm set up, so nothing changed.");
+      await saveSettings(after);
+      emit({ type: "settings", changed: changed.map((k) => SETTING_NAMES[k]), before: fresh });
+      return say(r.reply || "Done!");
+    }
+    if (r.action === "art" && r.art) {
+      if (!canDraw()) return say("I draw with Gemini, so I need GOOGLE_GENERATIVE_AI_API_KEY set in Vercel first.");
+      const keys = [...new Set(r.art.who)] as ArtKey[];
+      for (let i = 0; i < keys.length; i += 3) {
+        await Promise.all(
+          keys.slice(i, i + 3).map(async (key) => {
+            const label = ART_NAMES[key] ?? PROVIDER_INFO[key as ProviderId].name;
+            emit({ type: "status", text: `Gemini is drawing ${label}…` });
+            const v = await redrawCharacter(s, key, r.art!.description, signal);
+            emit({ type: "image", url: artUrl(key, v), caption: `New look: ${label}` });
+          }),
+        );
+      }
+      return say(`${r.reply || "Here's the new look!"} You can reset any picture in Settings.`);
+    }
+    if (r.action === "draw" && r.draw) {
+      if (!canDraw()) return say("I draw with Gemini, so I need GOOGLE_GENERATIVE_AI_API_KEY set in Vercel first.");
+      emit({ type: "status", text: "Gemini is drawing…" });
+      const url = await drawPicture(s, r.draw.prompt, s.rules, signal);
+      emit({ type: "image", url, caption: r.draw.prompt });
+      return say(r.reply || "Here you go!");
+    }
+    if (r.action === "code" && r.code) {
+      if (!canCode()) {
+        return say("To change my own code I need GITHUB_TOKEN and GITHUB_REPO set in Vercel. Then I can open a pull request for you to approve.");
+      }
+      const res = await proposeCodeChange(writer, r.code.request, s.rules, (text) => emit({ type: "status", text }), signal);
+      emit({ type: "code", prUrl: res.prUrl, title: res.title, files: res.files });
+      return say(`${r.reply || "I wrote the change."} It's waiting for you as a pull request: nothing changes until you merge it.${res.summary ? `\n\n${res.summary}` : ""}`);
+    }
+    say("I wasn't sure what to change. Could you say it another way?");
+  } catch (err) {
+    if (signal.aborted) throw err;
+    console.error(`self-edit (${r.action}) failed`, err);
+    say(`I tried, but it didn't work: ${describe(err)}`);
+  }
 }

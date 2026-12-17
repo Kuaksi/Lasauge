@@ -1,6 +1,15 @@
 /** Password gate. The session cookie holds an HMAC of a fixed label, keyed by APP_PASSWORD,
  * so changing the password logs everyone out. Uses Web Crypto so it runs in the proxy too. */
 export const SESSION_COOKIE = "trio_session";
+/** Cookies are capped at 400 days by browsers; a remembered device stays in for a year after its last visit. */
+export const REMEMBER_SECONDS = 60 * 60 * 24 * 365;
+export const REMEMBER_COOKIE = "trio_remember";
+export const COOKIE_OPTIONS = {
+  httpOnly: true,
+  secure: process.env.NODE_ENV === "production",
+  sameSite: "lax" as const,
+  path: "/",
+};
 
 const enc = new TextEncoder();
 

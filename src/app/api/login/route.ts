@@ -1,5 +1,5 @@
 import { cookies } from "next/headers";
-import { checkPassword, SESSION_COOKIE, sessionToken } from "@/lib/auth";
+import { checkPassword, COOKIE_OPTIONS, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE, sessionToken } from "@/lib/auth";
 
 const fails = new Map<string, { n: number; until: number }>();
 
@@ -13,7 +13,7 @@ export async function POST(request: Request) {
   if (f && f.n >= 5 && f.until > Date.now()) {
     return Response.json({ error: "Too many tries. Wait a minute." }, { status: 429 });
   }
-  const body = (await request.json().catch(() => null)) as { password?: unknown } | null;
+  const body = (await request.json().catch(() => null)) as { password?: unknown; remember?: unknown } | null;
   const password = typeof body?.password === "string" ? body.password : "";
   if (!(await checkPassword(password))) {
     const n = f && f.until > Date.now() ? f.n + 1 : 1;
@@ -21,17 +21,19 @@ export async function POST(request: Request) {
     return Response.json({ error: "Wrong password." }, { status: 401 });
   }
   fails.delete(ip);
+  // "Remember this device": a long-lived cookie, renewed on every visit by the proxy.
+  // Otherwise a session cookie that ends when the browser closes.
   (await cookies()).set(SESSION_COOKIE, (await sessionToken())!, {
-    httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
-    sameSite: "lax",
-    path: "/",
-    maxAge: 60 * 60 * 24 * 30,
+    ...COOKIE_OPTIONS,
+    ...(body?.remember === false ? {} : { maxAge: REMEMBER_SECONDS }),
   });
+  if (body?.remember === false) (await cookies()).delete(REMEMBER_COOKIE);
+  else (await cookies()).set(REMEMBER_COOKIE, "1", { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
   return Response.json({ ok: true });
 }
 
 export async function DELETE() {
   (await cookies()).delete(SESSION_COOKIE);
+  (await cookies()).delete(REMEMBER_COOKIE);
   return Response.json({ ok: true });
 }

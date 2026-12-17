@@ -1,9 +1,10 @@
-import { sanitize, saveSettings } from "@/lib/settings";
+import { loadSettings, sanitize, saveSettings } from "@/lib/settings";
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
   if (!body) return Response.json({ error: "Nothing to save." }, { status: 400 });
-  const settings = sanitize(body);
+  // Art versions are managed by the art routes; keep whatever is stored.
+  const settings = { ...sanitize(body), art: (await loadSettings()).art };
   try {
     await saveSettings(settings);
   } catch (err) {

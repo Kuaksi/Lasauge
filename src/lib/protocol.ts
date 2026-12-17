@@ -24,6 +24,10 @@ export type AskEvent =
   | { type: "delta"; round: number; speaker: SpeakerId; text: string }
   | { type: "end"; round: number; speaker: SpeakerId }
   | { type: "fail"; round: number; speaker: SpeakerId; message: string }
+  | { type: "reply"; text: string }
+  | { type: "image"; url: string; caption: string }
+  | { type: "settings"; changed: string[]; before: Settings }
+  | { type: "code"; prUrl: string; title: string; files: string[] }
   | { type: "done" }
   | { type: "abort"; message: string };
 
@@ -45,7 +49,17 @@ export type Settings = {
   models: Partial<Record<ProviderId, string>>;
   rebuttals: number;
   webSearch: boolean;
+  /** Gemini image model used for art and drawings. */
+  imageModel: string;
+  /** Art drawn by Gemini: key -> version (timestamp). Missing key = built-in pixel art. */
+  art: Partial<Record<ArtKey, number>>;
 };
+
+/** Pictures Lasauge can redraw: itself, its working scene, and each team member. */
+export const ART_KEYS = ["lasauge", "lasauge-working", ...PROVIDER_IDS] as const;
+export type ArtKey = (typeof ART_KEYS)[number];
+export const DEFAULT_IMAGE_MODEL = "gemini-nano-banana-3";
+export const artUrl = (key: ArtKey, v: number) => `/api/art/${key}?v=${v}`;
 
 export type ProviderStatus = {
   id: ProviderId;

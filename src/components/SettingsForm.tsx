@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { MAX_REBUTTALS, type ProviderId, type ProviderStatus, type Settings } from "@/lib/protocol";
+import { ART_KEYS, DEFAULT_IMAGE_MODEL, MAX_REBUTTALS, PROVIDER_INFO, type ArtKey, type ProviderId, type ProviderStatus, type Settings } from "@/lib/protocol";
+import { Body, Face, Working } from "./Character";
 import { PANEL_HEX, PANEL_LOOKS } from "./looks";
-import { LASAUGE_LOOK, PixelFace, PixelPerson } from "./pixel";
+import { LASAUGE_LOOK } from "./pixel";
 
-type Props = { initial: Settings; panel: ProviderStatus[]; canSave: boolean; mock: boolean };
+type Props = { initial: Settings; panel: ProviderStatus[]; canSave: boolean; mock: boolean; canDraw: boolean };
 
-export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
+export default function SettingsForm({ initial, panel, canSave, mock, canDraw }: Props) {
   const router = useRouter();
   const [s, setS] = useState<Settings>(initial);
   const [saving, setSaving] = useState(false);
@@ -47,7 +48,7 @@ export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
   return (
     <div className="mx-auto min-h-dvh max-w-3xl px-4 pb-16">
       <header className="flex items-center gap-3 py-4">
-        <PixelFace look={LASAUGE_LOOK} size={34} />
+        <Face art={s.art} k="lasauge" look={LASAUGE_LOOK} size={34} />
         <h1 className="font-pixel text-xl font-bold">Settings</h1>
         <Link href="/" className="px-btn px-btn-plain ml-auto px-3 py-1 text-sm">
           ← Back to chat
@@ -63,7 +64,7 @@ export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
 
       <form onSubmit={save} className="flex flex-col gap-5">
         <section className="px-panel flex flex-col gap-4 p-4 sm:flex-row">
-          <PixelPerson look={LASAUGE_LOOK} size={120} className="bob mx-auto shrink-0" />
+          <Body art={s.art} k="lasauge" look={LASAUGE_LOOK} size={120} className="bob mx-auto shrink-0" />
           <div className="flex-1">
             <label className={label} htmlFor="name">Name</label>
             <input id="name" value={s.name} maxLength={40} onChange={(e) => set("name", e.target.value)} className="px-input w-full px-3 py-2" />
@@ -103,7 +104,7 @@ export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {panel.map((p) => (
               <li key={p.id} className="flex items-center gap-3 rounded-md border-[3px] border-[var(--line)] bg-[var(--panel-2)] p-2">
-                <PixelPerson look={PANEL_LOOKS[p.id]} size={52} />
+                <Body art={s.art} k={p.id} look={PANEL_LOOKS[p.id]} size={52} />
                 <div className="min-w-0 flex-1">
                   <label className="flex items-center gap-2">
                     <input type="checkbox" checked={s.enabled.includes(p.id)} onChange={() => toggle(p.id)} className="size-4 accent-[var(--gold)]" />
@@ -122,6 +123,28 @@ export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="px-panel p-4">
+          <p className={label}>Art by Gemini</p>
+          <p className={hint}>
+            Redraw any character with Gemini. Describe the look, or leave it empty for a fresh take. You can also just ask {s.name || "Lasauge"} in the chat, like
+            &quot;give yourself a wizard hat&quot;. {!canDraw && "Needs GOOGLE_GENERATIVE_AI_API_KEY in Vercel."}
+          </p>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            {ART_KEYS.map((k) => (
+              <ArtRow key={k} k={k} art={s.art} disabled={!canDraw || !canSave} onChange={(art) => setS((cur) => ({ ...cur, art }))} />
+            ))}
+          </ul>
+          <label className={`${label} mt-4`} htmlFor="imageModel">Gemini image model</label>
+          <input
+            id="imageModel"
+            value={s.imageModel}
+            placeholder={DEFAULT_IMAGE_MODEL}
+            maxLength={120}
+            onChange={(e) => set("imageModel", e.target.value)}
+            className="px-input w-full px-2 py-1 font-mono text-sm sm:w-80"
+          />
         </section>
 
         <section className="px-panel grid gap-4 p-4 sm:grid-cols-3">
@@ -161,5 +184,67 @@ export default function SettingsForm({ initial, panel, canSave, mock }: Props) {
         </div>
       </form>
     </div>
+  );
+}
+
+function artName(k: ArtKey): string {
+  if (k === "lasauge") return "Lasauge";
+  if (k === "lasauge-working") return "Lasauge at work";
+  return PROVIDER_INFO[k as ProviderId].name;
+}
+
+function ArtRow({ k, art, disabled, onChange }: { k: ArtKey; art: Settings["art"]; disabled: boolean; onChange: (art: Settings["art"]) => void }) {
+  const [desc, setDesc] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  const look = k === "lasauge" || k === "lasauge-working" ? LASAUGE_LOOK : PANEL_LOOKS[k as ProviderId];
+
+  async function redraw() {
+    setBusy(true);
+    setErr("");
+    const res = await fetch(`/api/art/${k}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ description: desc }) }).catch(() => null);
+    const body = await res?.json().catch(() => null);
+    setBusy(false);
+    if (res?.ok) onChange({ ...art, [k]: body.version });
+    else setErr(body?.error ?? "Couldn't reach the server.");
+  }
+
+  async function reset() {
+    const res = await fetch(`/api/art/${k}`, { method: "DELETE" }).catch(() => null);
+    if (res?.ok) {
+      const next = { ...art };
+      delete next[k];
+      onChange(next);
+    }
+  }
+
+  return (
+    <li className="flex gap-3 rounded-md border-[3px] border-[var(--line)] bg-[var(--panel-2)] p-2">
+      <div className="flex w-[90px] shrink-0 items-center justify-center">
+        {k === "lasauge-working" ? <Working art={art} look={look} size={90} label="Lasauge at work" /> : <Body art={art} k={k} look={look} size={64} />}
+      </div>
+      <div className="min-w-0 flex-1">
+        <p className="font-pixel text-sm">{artName(k)}</p>
+        <input
+          value={desc}
+          onChange={(e) => setDesc(e.target.value)}
+          placeholder="Describe the look…"
+          maxLength={1000}
+          aria-label={`Describe ${artName(k)}`}
+          className="px-input mt-1 w-full px-2 py-1 text-sm"
+        />
+        <div className="mt-1.5 flex gap-1.5">
+          <button type="button" disabled={disabled || busy} onClick={redraw} className="px-btn px-btn-green px-2 py-0.5 text-xs">
+            {busy ? "Drawing…" : "Draw with Gemini"}
+          </button>
+          {art[k] && (
+            <button type="button" disabled={busy} onClick={reset} className="px-btn px-btn-plain px-2 py-0.5 text-xs">
+              Reset
+            </button>
+          )}
+        </div>
+        {err && <p className="mt-1 text-xs text-red-300">{err}</p>}
+      </div>
+    </li>
   );
 }

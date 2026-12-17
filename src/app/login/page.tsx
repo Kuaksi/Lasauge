@@ -9,6 +9,7 @@ export default function Login() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [remember, setRemember] = useState(true);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -17,7 +18,7 @@ export default function Login() {
     const res = await fetch("/api/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ password }),
+      body: JSON.stringify({ password, remember }),
     }).catch(() => null);
     setBusy(false);
     if (res?.ok) {
@@ -44,6 +45,10 @@ export default function Login() {
           onChange={(e) => setPassword(e.target.value)}
           className="px-input px-3 py-2"
         />
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} className="size-4 accent-[var(--gold)]" />
+          Remember this device
+        </label>
         {error && <p role="alert" className="text-sm text-red-300">{error}</p>}
         <button disabled={busy || !password} className="px-btn px-btn-gold px-4 py-2 text-base font-bold">
           {busy ? "Checking…" : "Come in"}

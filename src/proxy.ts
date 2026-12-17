@@ -1,8 +1,17 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { isValidSession, SESSION_COOKIE } from "@/lib/auth";
+import { COOKIE_OPTIONS, isValidSession, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE } from "@/lib/auth";
 
 export async function proxy(request: NextRequest) {
-  if (await isValidSession(request.cookies.get(SESSION_COOKIE)?.value)) return NextResponse.next();
+  const token = request.cookies.get(SESSION_COOKIE)?.value;
+  if (await isValidSession(token)) {
+    const res = NextResponse.next();
+    // Remembered devices: push the expiry a year out on every page visit.
+    if (request.cookies.get(REMEMBER_COOKIE)?.value === "1" && !request.nextUrl.pathname.startsWith("/api/")) {
+      res.cookies.set(SESSION_COOKIE, token!, { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
+      res.cookies.set(REMEMBER_COOKIE, "1", { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
+    }
+    return res;
+  }
   if (request.nextUrl.pathname.startsWith("/api/")) {
     return NextResponse.json({ error: "Not logged in" }, { status: 401 });
   }
