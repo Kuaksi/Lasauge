@@ -1,5 +1,5 @@
 {
-  "name": "trio",
+  "name": "lasauge",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -11,10 +11,15 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.123",
+    "@ai-sdk/deepseek": "^3.0.101",
     "@ai-sdk/google": "^4.0.143",
+    "@ai-sdk/groq": "^4.0.98",
+    "@ai-sdk/mistral": "^4.0.103",
     "@ai-sdk/openai": "^4.0.138",
+    "@ai-sdk/xai": "^5.0.66",
     "ai": "^7.1.10",
     "next": "16.4.6",
+    "pg": "^8.23.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-markdown": "^10.1.0",
@@ -24,6 +29,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.3",
     "@types/node": "^22",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",

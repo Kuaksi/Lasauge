@@ -1,8 +1,10 @@
-import { debaterStatus } from "@/lib/debaters";
-import Debate from "@/components/Debate";
+import Chat from "@/components/Chat";
+import { providerStatus } from "@/lib/providers";
+import { loadSettings } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
-export default function Home() {
-  return <Debate panel={debaterStatus().map(({ id, name, modelId, ready, keyVar }) => ({ id, name, modelId, ready, keyVar }))} />;
+export default async function Home() {
+  const s = await loadSettings();
+  return <Chat name={s.name} rebuttals={s.rebuttals} webSearch={s.webSearch} panel={providerStatus(s)} />;
 }

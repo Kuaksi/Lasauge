@@ -1,8 +1,24 @@
-/** Shared between the debate route and the browser. One JSON object per line. */
-export type DebaterId = "claude" | "chatgpt" | "gemini";
-export type SpeakerId = DebaterId | "moderator";
+/** Shared between the server and the browser. */
+export const PROVIDER_IDS = ["claude", "chatgpt", "gemini", "grok", "mistral", "deepseek", "llama"] as const;
+export type ProviderId = (typeof PROVIDER_IDS)[number];
+export type SpeakerId = ProviderId | "final";
 
-export type DebateEvent =
+export const PROVIDER_INFO: Record<ProviderId, { name: string; color: string }> = {
+  claude: { name: "Claude", color: "var(--claude)" },
+  chatgpt: { name: "ChatGPT", color: "var(--chatgpt)" },
+  gemini: { name: "Gemini", color: "var(--gemini)" },
+  grok: { name: "Grok", color: "var(--grok)" },
+  mistral: { name: "Mistral", color: "var(--mistral)" },
+  deepseek: { name: "DeepSeek", color: "var(--deepseek)" },
+  llama: { name: "Llama", color: "var(--llama)" },
+};
+
+export type Source = { n: number; title: string; url: string };
+
+/** One JSON object per line on the /api/ask stream. */
+export type AskEvent =
+  | { type: "status"; text: string }
+  | { type: "sources"; sources: Source[]; notes: string }
   | { type: "round"; round: number; label: string }
   | { type: "start"; round: number; speaker: SpeakerId; name: string }
   | { type: "delta"; round: number; speaker: SpeakerId; text: string }
@@ -11,16 +27,32 @@ export type DebateEvent =
   | { type: "done" }
   | { type: "abort"; message: string };
 
-export type PastTurn = { question: string; verdict: string };
+export type PastTurn = { question: string; answer: string };
 
-export type DebateRequest = {
-  question: string;
-  /** Rebuttal rounds after the opening answers (0-3). */
-  rebuttals: number;
-  /** Earlier questions and verdicts in this conversation, oldest first. */
-  history?: PastTurn[];
-};
+/** The final writer puts its notes about the panel after this line. */
+export const NOTES_MARKER = "<<<PANEL NOTES>>>";
 
 export const MAX_QUESTION = 8000;
 export const MAX_REBUTTALS = 3;
-export const MAX_HISTORY = 4;
+export const MAX_HISTORY = 6;
+
+export type Settings = {
+  name: string;
+  personality: string;
+  rules: string;
+  enabled: ProviderId[];
+  writer: ProviderId;
+  models: Partial<Record<ProviderId, string>>;
+  rebuttals: number;
+  webSearch: boolean;
+};
+
+export type ProviderStatus = {
+  id: ProviderId;
+  name: string;
+  keyVar: string;
+  hasKey: boolean;
+  defaultModel: string;
+  model: string;
+  enabled: boolean;
+};

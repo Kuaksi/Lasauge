@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { LASAUGE_LOOK, PixelPerson } from "@/components/pixel";
 
 export default function Login() {
   const router = useRouter();
@@ -28,11 +29,12 @@ export default function Login() {
   }
 
   return (
-    <main className="mx-auto flex min-h-dvh max-w-sm flex-col justify-center px-4">
-      <h1 className="text-2xl font-semibold">Trio</h1>
-      <p className="mt-1 text-sm text-[var(--muted)]">Claude, ChatGPT and Gemini debate your question.</p>
-      <form onSubmit={submit} className="mt-6 flex flex-col gap-3">
-        <label className="text-sm font-medium" htmlFor="pw">Password</label>
+    <main className="mx-auto flex min-h-dvh max-w-sm flex-col items-center justify-center px-4">
+      <PixelPerson look={LASAUGE_LOOK} size={140} className="bob" title="Lasauge" />
+      <h1 className="font-pixel mt-3 text-3xl font-bold text-[var(--gold)]">Lasauge</h1>
+      <p className="mt-1 text-center text-sm text-[var(--muted)]">Your own AI, backed by a whole team of AIs.</p>
+      <form onSubmit={submit} className="px-panel mt-6 flex w-full flex-col gap-3 p-4">
+        <label className="font-pixel text-sm" htmlFor="pw">Password</label>
         <input
           id="pw"
           type="password"
@@ -40,14 +42,11 @@ export default function Login() {
           autoComplete="current-password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-          className="rounded-lg border border-[var(--line)] bg-[var(--panel)] px-3 py-2.5 outline-none focus:border-[var(--moderator)]"
+          className="px-input px-3 py-2"
         />
-        {error && <p role="alert" className="text-sm text-red-500">{error}</p>}
-        <button
-          disabled={busy || !password}
-          className="rounded-lg bg-[var(--ink)] px-4 py-2.5 font-medium text-[var(--bg)] disabled:opacity-50"
-        >
-          {busy ? "Checking…" : "Unlock"}
+        {error && <p role="alert" className="text-sm text-red-300">{error}</p>}
+        <button disabled={busy || !password} className="px-btn px-btn-gold px-4 py-2 text-base font-bold">
+          {busy ? "Checking…" : "Come in"}
         </button>
       </form>
     </main>

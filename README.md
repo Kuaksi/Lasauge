@@ -1,26 +1,25 @@
-# Trio
+# Lasauge
 
-Ask one question. **Claude, ChatGPT and Gemini** debate it, and a moderator writes the answer they land on.
+Your own AI. You ask **Lasauge** a question; behind the scenes a team of AIs answers it, debates it, and Lasauge gives you the best answer in its own name, voice and rules.
 
-1. **Opening answers:** all three answer on their own, at the same time.
-2. **Rebuttals (0–3 rounds, you choose):** each one reads the others' answers, points out mistakes, concedes where it was wrong and revises.
-3. **Verdict:** a moderator (Claude, or whichever model is available) writes the final answer, where they agreed, where they disagreed and who changed their mind.
+**The team:** Claude, ChatGPT, Gemini, Grok, Mistral, DeepSeek and Llama (via Groq). Each one needs its own API key; a model without a key sits out.
 
-Follow-up questions see the earlier verdicts. The app is locked behind one password.
+**How an answer is made:**
+1. **Web search** (optional): Claude, ChatGPT or Gemini searches the web, and the findings and links go to the whole team.
+2. **Opening answers:** every model answers at the same time.
+3. **Debate (0–3 rounds):** each model reads the others, points out mistakes, concedes and revises.
+4. **Answer:** the writer model (Claude by default) writes the final answer as Lasauge, with sources. "Behind the scenes" shows every model's answers and who changed their mind.
+
+**Settings page:** name, personality, your own rules (every model and the final answer follow them; empty means no extra rules), which models are on, model ids, who writes the answer, default debate rounds and web search. Saved in Postgres (`DATABASE_URL`).
+
+The look is original pixel art: Lasauge and each AI are pixel characters, and Lasauge types at a computer while it works.
 
 ## Setup
 
-Copy `.env.example` to `.env.local` and fill it in (on Vercel: Project Settings → Environment Variables):
+Set these in Vercel → Project Settings → Environment Variables (see `.env.example`):
+`APP_PASSWORD`, `DATABASE_URL`, and any of `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`, `XAI_API_KEY`, `MISTRAL_API_KEY`, `DEEPSEEK_API_KEY`, `GROQ_API_KEY`.
 
-| Variable | What it is |
-|---|---|
-| `APP_PASSWORD` | The password that unlocks the app. Required. |
-| `ANTHROPIC_API_KEY` | Claude, from console.anthropic.com |
-| `OPENAI_API_KEY` | ChatGPT, from platform.openai.com |
-| `GOOGLE_GENERATIVE_AI_API_KEY` | Gemini, from aistudio.google.com |
-| `CLAUDE_MODEL`, `OPENAI_MODEL`, `GEMINI_MODEL` | Optional model overrides |
-
-A model without a key sits the debate out. Each debate makes several calls per model, so a 1-rebuttal debate costs roughly 2 answers from each model plus the verdict.
+Each question calls every model once per round, plus the web search and the final answer, so more models and rounds cost more.
 
 ## Develop
 
@@ -29,6 +28,6 @@ pnpm install
 pnpm dev
 ```
 
-`TRIO_MOCK=1` in `.env.local` gives fake streamed answers so you can work on the UI without keys (ignored in production).
+Put `TRIO_MOCK=1` in `.env.local` for fake streamed answers without keys (ignored in production).
 
 The previous project (the LASAUGE! game) is kept on the `claude/lasauge-game-final` branch.
