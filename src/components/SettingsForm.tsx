@@ -8,9 +8,9 @@ import { Body, Face, Working } from "./Character";
 import { PANEL_HEX, PANEL_LOOKS } from "./looks";
 import { LASAUGE_LOOK } from "./pixel";
 
-type Props = { initial: Settings; panel: ProviderStatus[]; canSave: boolean; mock: boolean; canDraw: boolean };
+type Props = { initial: Settings; panel: ProviderStatus[]; canSave: boolean; mock: boolean; canDraw: boolean; defaultPassword: boolean };
 
-export default function SettingsForm({ initial, panel, canSave, mock, canDraw }: Props) {
+export default function SettingsForm({ initial, panel, canSave, mock, canDraw, defaultPassword }: Props) {
   const router = useRouter();
   const [s, setS] = useState<Settings>(initial);
   const [saving, setSaving] = useState(false);
@@ -183,7 +183,67 @@ export default function SettingsForm({ initial, panel, canSave, mock, canDraw }:
           {msg && <p role="status" className={msg.ok ? "text-[var(--green)]" : "text-red-300"}>{msg.text}</p>}
         </div>
       </form>
+
+      <PasswordForm canSave={canSave} isDefault={defaultPassword} />
     </div>
+  );
+}
+
+function PasswordForm({ canSave, isDefault }: { canSave: boolean; isDefault: boolean }) {
+  const router = useRouter();
+  const [cur, setCur] = useState("");
+  const [next, setNext] = useState("");
+  const [again, setAgain] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  async function change(e: React.FormEvent) {
+    e.preventDefault();
+    if (next !== again) return setMsg({ ok: false, text: "The two new passwords don't match." });
+    setBusy(true);
+    setMsg(null);
+    const res = await fetch("/api/password", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ current: cur, next }),
+    }).catch(() => null);
+    const body = await res?.json().catch(() => null);
+    setBusy(false);
+    if (res?.ok) {
+      setCur("");
+      setNext("");
+      setAgain("");
+      setMsg({ ok: true, text: "Password changed. Other devices are logged out; this one stays in." });
+      router.refresh();
+    } else {
+      setMsg({ ok: false, text: body?.error ?? "Couldn't reach the server." });
+    }
+  }
+
+  const field = "px-input w-full px-3 py-2";
+  return (
+    <form id="password" onSubmit={change} className="px-panel mt-5 flex flex-col gap-3 p-4">
+      <h2 className="font-pixel text-[var(--gold)]">Password</h2>
+      {isDefault && <p className="text-sm text-[var(--gold)]">You&apos;re still using the default password, 123. Anyone who guesses it gets in.</p>}
+      <label className="text-sm">
+        Current password
+        <input type="password" autoComplete="current-password" required value={cur} onChange={(e) => setCur(e.target.value)} className={field} />
+      </label>
+      <label className="text-sm">
+        New password
+        <input type="password" autoComplete="new-password" required minLength={3} maxLength={200} value={next} onChange={(e) => setNext(e.target.value)} className={field} />
+      </label>
+      <label className="text-sm">
+        New password again
+        <input type="password" autoComplete="new-password" required value={again} onChange={(e) => setAgain(e.target.value)} className={field} />
+      </label>
+      <div className="flex flex-wrap items-center gap-3">
+        <button disabled={busy || !canSave} className="px-btn px-btn-gold px-5 py-2 font-bold">
+          {busy ? "Changing…" : "Change password"}
+        </button>
+        {msg && <p role="status" className={msg.ok ? "text-[var(--green)]" : "text-red-300"}>{msg.text}</p>}
+      </div>
+    </form>
   );
 }
 

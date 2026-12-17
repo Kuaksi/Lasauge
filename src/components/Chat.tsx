@@ -110,9 +110,9 @@ function load(): Exchange[] {
   }
 }
 
-type Props = { name: string; rebuttals: number; webSearch: boolean; panel: ProviderStatus[]; art: Settings["art"] };
+type Props = { name: string; rebuttals: number; webSearch: boolean; panel: ProviderStatus[]; art: Settings["art"]; defaultPassword?: boolean };
 
-export default function Chat({ name, rebuttals: defaultRebuttals, webSearch: defaultWeb, panel, art }: Props) {
+export default function Chat({ name, rebuttals: defaultRebuttals, webSearch: defaultWeb, panel, art, defaultPassword }: Props) {
   const router = useRouter();
   const [chat, setChat] = useState<Exchange[]>([]);
   const [question, setQuestion] = useState("");
@@ -242,6 +242,14 @@ export default function Chat({ name, rebuttals: defaultRebuttals, webSearch: def
           </button>
         </nav>
       </header>
+      {defaultPassword && (
+        <p className="border-b-[3px] border-[var(--line)] bg-[var(--panel-2)] px-4 py-2 text-sm text-[var(--gold)]">
+          You&apos;re still using the default password <b>123</b>.{" "}
+          <Link href="/settings#password" className="underline">
+            Change it in Settings
+          </Link>
+        </p>
+      )}
 
       <main className="flex-1 px-4 py-6">
         {chat.length === 0 && (

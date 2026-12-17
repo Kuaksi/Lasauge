@@ -64,7 +64,8 @@ function db(): Pool | null {
       .query(
         `CREATE TABLE IF NOT EXISTS trio_settings (id INT PRIMARY KEY, data JSONB NOT NULL, updated_at TIMESTAMPTZ NOT NULL DEFAULT now());
          CREATE TABLE IF NOT EXISTS trio_art (key TEXT PRIMARY KEY, mime TEXT NOT NULL, data BYTEA NOT NULL, updated_at TIMESTAMPTZ NOT NULL DEFAULT now());
-         CREATE TABLE IF NOT EXISTS trio_images (id UUID PRIMARY KEY, mime TEXT NOT NULL, data BYTEA NOT NULL, prompt TEXT NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT now());`,
+         CREATE TABLE IF NOT EXISTS trio_images (id UUID PRIMARY KEY, mime TEXT NOT NULL, data BYTEA NOT NULL, prompt TEXT NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT now());
+         CREATE TABLE IF NOT EXISTS trio_auth (id INT PRIMARY KEY, hash TEXT NOT NULL, updated_at TIMESTAMPTZ NOT NULL DEFAULT now());`,
       )
       .then(() => undefined);
     ready.catch(() => {
@@ -142,4 +143,20 @@ export async function loadImage(id: string): Promise<{ mime: string; data: Buffe
   if (!/^[0-9a-f-]{36}$/.test(id)) return null;
   const rows = await q<{ mime: string; data: Buffer }>("SELECT mime, data FROM trio_images WHERE id = $1", [id]);
   return rows[0] ?? null;
+}
+
+/** The password set in the app (a salted scrypt hash), or null if none was set.
+ * Throws if the database can't be read, so a hiccup never falls back to the default password. */
+export async function loadPasswordHash(): Promise<string | null> {
+  if (!db()) return null;
+  const rows = await q<{ hash: string }>("SELECT hash FROM trio_auth WHERE id = 1", []);
+  return rows[0]?.hash ?? null;
+}
+
+export async function savePasswordHash(hash: string): Promise<void> {
+  await q(
+    `INSERT INTO trio_auth (id, hash, updated_at) VALUES (1, $1, now())
+     ON CONFLICT (id) DO UPDATE SET hash = EXCLUDED.hash, updated_at = now()`,
+    [hash],
+  );
 }

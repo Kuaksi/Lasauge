@@ -18,14 +18,14 @@ Your own AI. You ask **Lasauge** a question; behind the scenes a team of AIs ans
 - *Pictures:* "draw a castle on the moon". Gemini draws it in the chat.
 - *Code:* "add a dark/light switch". Lasauge reads its own code on GitHub, writes the change and opens a pull request. Nothing changes until you merge it (needs `GITHUB_TOKEN` and `GITHUB_REPO`).
 
-**Login:** one password (`APP_PASSWORD`). "Remember this device" keeps a device logged in for a year after its last visit; changing the password logs every device out.
+**Login:** the default password is `123`. Change it in **Settings → Password** (saved as a salted hash in the database; needs `DATABASE_URL`). Until you do, the app shows a reminder. A password set in the app beats `APP_PASSWORD`, which beats the default. Forgot it? Delete the row in the `trio_auth` table and the app falls back to `APP_PASSWORD`, or `123`. "Remember this device" keeps a device logged in for a year after its last visit; changing the password logs every other device out.
 
 The look is original pixel art: Lasauge and each AI are pixel characters, and Lasauge types at a computer while it works.
 
 ## Setup
 
 Set these in Vercel → Project Settings → Environment Variables (see `.env.example`):
-`APP_PASSWORD`, `DATABASE_URL`, optionally `GITHUB_TOKEN` + `GITHUB_REPO`, and any of `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`, `XAI_API_KEY`, `MISTRAL_API_KEY`, `DEEPSEEK_API_KEY`, `GROQ_API_KEY`.
+`DATABASE_URL`, optionally `APP_PASSWORD`, optionally `GITHUB_TOKEN` + `GITHUB_REPO`, and any of `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`, `XAI_API_KEY`, `MISTRAL_API_KEY`, `DEEPSEEK_API_KEY`, `GROQ_API_KEY`.
 
 Each question calls every model once per round, plus the web search and the final answer, so more models and rounds cost more.
 

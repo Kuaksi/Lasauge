@@ -4,9 +4,6 @@ import { checkPassword, COOKIE_OPTIONS, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSI
 const fails = new Map<string, { n: number; until: number }>();
 
 export async function POST(request: Request) {
-  if (!process.env.APP_PASSWORD) {
-    return Response.json({ error: "APP_PASSWORD isn't set on the server yet, so nobody can log in." }, { status: 503 });
-  }
   // Slow down password guessing: 5 misses per address locks it for a minute (per server instance).
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
   const f = fails.get(ip);
@@ -15,7 +12,14 @@ export async function POST(request: Request) {
   }
   const body = (await request.json().catch(() => null)) as { password?: unknown; remember?: unknown } | null;
   const password = typeof body?.password === "string" ? body.password : "";
-  if (!(await checkPassword(password))) {
+  let ok: boolean;
+  try {
+    ok = await checkPassword(password);
+  } catch (err) {
+    console.error("could not check the password", err);
+    return Response.json({ error: "Can't reach the database right now. Try again in a moment." }, { status: 503 });
+  }
+  if (!ok) {
     const n = f && f.until > Date.now() ? f.n + 1 : 1;
     fails.set(ip, { n, until: Date.now() + 60_000 });
     return Response.json({ error: "Wrong password." }, { status: 401 });
@@ -23,7 +27,7 @@ export async function POST(request: Request) {
   fails.delete(ip);
   // "Remember this device": a long-lived cookie, renewed on every visit by the proxy.
   // Otherwise a session cookie that ends when the browser closes.
-  (await cookies()).set(SESSION_COOKIE, (await sessionToken())!, {
+  (await cookies()).set(SESSION_COOKIE, await sessionToken(), {
     ...COOKIE_OPTIONS,
     ...(body?.remember === false ? {} : { maxAge: REMEMBER_SECONDS }),
   });
