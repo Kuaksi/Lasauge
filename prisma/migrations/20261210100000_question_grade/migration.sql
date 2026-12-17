@@ -1,1 +1,0 @@
-ALTER TABLE "Question" ADD COLUMN "grade" INTEGER;
