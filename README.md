@@ -4,6 +4,8 @@ Your own AI. You ask **Lasauge** a question; behind the scenes a team of AIs ans
 
 **The team:** Claude, ChatGPT, Gemini, Grok, Mistral, DeepSeek and Llama (via Groq). Each one needs its own API key; a model without a key sits out.
 
+**Raspberry Pi with your own logins:** host Lasauge on a Raspberry Pi and Claude and Gemini use your Claude and Google sign-ins (your Pro plans) instead of API keys. See [docs/raspberry-pi.md](docs/raspberry-pi.md).
+
 **How an answer is made:**
 1. **Web search** (optional): Claude, ChatGPT or Gemini searches the web, and the findings and links go to the whole team.
 2. **Opening answers:** every model answers at the same time.

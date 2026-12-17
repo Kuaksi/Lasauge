@@ -66,6 +66,8 @@ export type ProviderStatus = {
   name: string;
   keyVar: string;
   hasKey: boolean;
+  /** Signed in through the terminal app instead of an API key. */
+  login: boolean;
   defaultModel: string;
   model: string;
   enabled: boolean;

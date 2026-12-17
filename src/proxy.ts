@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { COOKIE_OPTIONS, isValidSession, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE } from "@/lib/auth";
+import { cookieOptions, isValidSession, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE } from "@/lib/auth";
 
 export async function proxy(request: NextRequest) {
   const token = request.cookies.get(SESSION_COOKIE)?.value;
@@ -7,8 +7,8 @@ export async function proxy(request: NextRequest) {
     const res = NextResponse.next();
     // Remembered devices: push the expiry a year out on every page visit.
     if (request.cookies.get(REMEMBER_COOKIE)?.value === "1" && !request.nextUrl.pathname.startsWith("/api/")) {
-      res.cookies.set(SESSION_COOKIE, token!, { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
-      res.cookies.set(REMEMBER_COOKIE, "1", { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
+      res.cookies.set(SESSION_COOKIE, token!, { ...cookieOptions(request), maxAge: REMEMBER_SECONDS });
+      res.cookies.set(REMEMBER_COOKIE, "1", { ...cookieOptions(request), maxAge: REMEMBER_SECONDS });
     }
     return res;
   }

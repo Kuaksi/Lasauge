@@ -57,7 +57,7 @@ export default function SettingsForm({ initial, panel, canSave, mock, canDraw, d
 
       {!canSave && (
         <p className="px-panel mb-4 p-3 text-sm text-[var(--gold)]">
-          DATABASE_URL isn&apos;t set, so changes here can&apos;t be saved. Add a Postgres database in Vercel to save settings.
+          DATABASE_URL isn&apos;t set, so changes here can&apos;t be saved. Add a Postgres database to save settings.
         </p>
       )}
       {mock && <p className="px-panel mb-4 p-3 text-sm text-[var(--muted)]">Mock mode is on: answers are fake and no API is called.</p>}
@@ -109,7 +109,7 @@ export default function SettingsForm({ initial, panel, canSave, mock, canDraw, d
                   <label className="flex items-center gap-2">
                     <input type="checkbox" checked={s.enabled.includes(p.id)} onChange={() => toggle(p.id)} className="size-4 accent-[var(--gold)]" />
                     <span className="font-pixel" style={{ color: PANEL_HEX[p.id] }}>{p.name}</span>
-                    <span className={`ml-auto text-xs ${p.hasKey ? "text-[var(--green)]" : "text-[var(--muted)]"}`}>{p.hasKey ? "key set" : `needs ${p.keyVar}`}</span>
+                    <span className={`ml-auto text-xs ${p.hasKey ? "text-[var(--green)]" : "text-[var(--muted)]"}`}>{p.login ? "signed in (login)" : p.hasKey ? "key set" : `needs ${p.keyVar}`}</span>
                   </label>
                   <input
                     aria-label={`${p.name} model id`}
@@ -129,7 +129,7 @@ export default function SettingsForm({ initial, panel, canSave, mock, canDraw, d
           <p className={label}>Art by Gemini</p>
           <p className={hint}>
             Redraw any character with Gemini. Describe the look, or leave it empty for a fresh take. You can also just ask {s.name || "Lasauge"} in the chat, like
-            &quot;give yourself a wizard hat&quot;. {!canDraw && "Needs GOOGLE_GENERATIVE_AI_API_KEY in Vercel."}
+            &quot;give yourself a wizard hat&quot;. {!canDraw && "Needs GOOGLE_GENERATIVE_AI_API_KEY (the Gemini login can't draw pictures)."}
           </p>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {ART_KEYS.map((k) => (

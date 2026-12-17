@@ -3,7 +3,8 @@ import { anthropic } from "@ai-sdk/anthropic";
 import { google } from "@ai-sdk/google";
 import { openai } from "@ai-sdk/openai";
 import { generateText, streamText, type LanguageModel, type ToolSet } from "ai";
-import { hasKey, member, mockMode, panelFor, type Member } from "./providers";
+import { runCli, usesLogin } from "./cli";
+import { hasApiKey, hasKey, member, mockMode, modelIdFor, panelFor, type Member } from "./providers";
 import { canDraw, drawPicture, redrawCharacter } from "./art";
 import { canCode, proposeCodeChange } from "./coder";
 import { artUrl, NOTES_MARKER, PROVIDER_INFO, type ArtKey, type AskEvent, type PastTurn, type ProviderId, type Settings, type Source, type SpeakerId } from "./protocol";
@@ -84,16 +85,42 @@ async function research(question: string, history: PastTurn[], s: Settings, sign
     { id: "chatgpt", tools: () => ({ web_search: openai.tools.webSearch() }) },
     { id: "gemini", tools: () => ({ google_search: google.tools.googleSearch({}) }) },
   ];
+  const notesOnly =
+    "You are a research assistant. Search the web for the facts needed to answer the user's question, " +
+    "focusing on anything recent or easy to get wrong. Write short, factual research notes (under 300 words). " +
+    "Don't answer the question itself; just report what the sources say.";
+  // Signed-in terminal apps search on their own; they list their sources at the end.
+  for (const id of ["claude", "gemini"] as const) {
+    if (!usesLogin(id) || !s.enabled.includes(id)) continue;
+    try {
+      const raw = await runCli(id, {
+        system:
+          `${notesOnly} Cite sources as [1], [2]… and end with a line "SOURCES:" followed by one line per source: ` +
+          `"[n] Title | https://url". Use at most 8 sources.`,
+        prompt: `${context(history)}Question: ${question}`,
+        tools: "search",
+        model: modelIdFor(id, s) || undefined,
+        signal,
+      });
+      const [notes, list = ""] = raw.split(/\n\s*\**SOURCES:?\**\s*\n/i);
+      const sources: Source[] = [];
+      for (const line of list.split("\n")) {
+        const m = line.match(/\[(\d+)\]\s*(.*?)\s*\|\s*(https?:\/\/\S+)/);
+        if (m && sources.length < 8) sources.push({ n: Number(m[1]), title: m[2] || new URL(m[3]).hostname, url: m[3] });
+      }
+      return { notes: notes.trim(), sources };
+    } catch (err) {
+      if (signal.aborted) throw err;
+      console.error(`web search with the ${id} login failed`, err);
+    }
+  }
   for (const sr of searchers) {
-    if (!hasKey(sr.id)) continue;
+    if (!hasApiKey(sr.id) || usesLogin(sr.id)) continue;
     try {
       const result = await generateText({
         model: member(sr.id, s).model,
         tools: sr.tools(),
-        instructions:
-          "You are a research assistant. Search the web for the facts needed to answer the user's question, " +
-          "focusing on anything recent or easy to get wrong. Write short, factual research notes (under 300 words). " +
-          "Don't answer the question itself; just report what the sources say.",
+        instructions: notesOnly,
         prompt: `${context(history)}Question: ${question}`,
         maxOutputTokens: 1200,
         abortSignal: signal,

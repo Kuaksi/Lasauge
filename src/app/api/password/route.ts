@@ -1,5 +1,5 @@
 import { cookies } from "next/headers";
-import { checkPassword, MAX_PASSWORD, MIN_PASSWORD, COOKIE_OPTIONS, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE, sessionToken, setPassword } from "@/lib/auth";
+import { checkPassword, MAX_PASSWORD, MIN_PASSWORD, cookieOptions, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE, sessionToken, setPassword } from "@/lib/auth";
 import { canSave } from "@/lib/settings";
 
 
@@ -19,6 +19,6 @@ export async function POST(request: Request) {
   // Keep this device logged in with a cookie signed for the new password; every other device is logged out.
   const jar = await cookies();
   const remembered = jar.get(REMEMBER_COOKIE)?.value === "1";
-  jar.set(SESSION_COOKIE, await sessionToken(), { ...COOKIE_OPTIONS, ...(remembered ? { maxAge: REMEMBER_SECONDS } : {}) });
+  jar.set(SESSION_COOKIE, await sessionToken(), { ...cookieOptions(request), ...(remembered ? { maxAge: REMEMBER_SECONDS } : {}) });
   return Response.json({ ok: true });
 }

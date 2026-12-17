@@ -1,5 +1,5 @@
 import { cookies } from "next/headers";
-import { checkPassword, COOKIE_OPTIONS, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE, sessionToken } from "@/lib/auth";
+import { checkPassword, cookieOptions, REMEMBER_COOKIE, REMEMBER_SECONDS, SESSION_COOKIE, sessionToken } from "@/lib/auth";
 
 const fails = new Map<string, { n: number; until: number }>();
 
@@ -28,11 +28,11 @@ export async function POST(request: Request) {
   // "Remember this device": a long-lived cookie, renewed on every visit by the proxy.
   // Otherwise a session cookie that ends when the browser closes.
   (await cookies()).set(SESSION_COOKIE, await sessionToken(), {
-    ...COOKIE_OPTIONS,
+    ...cookieOptions(request),
     ...(body?.remember === false ? {} : { maxAge: REMEMBER_SECONDS }),
   });
   if (body?.remember === false) (await cookies()).delete(REMEMBER_COOKIE);
-  else (await cookies()).set(REMEMBER_COOKIE, "1", { ...COOKIE_OPTIONS, maxAge: REMEMBER_SECONDS });
+  else (await cookies()).set(REMEMBER_COOKIE, "1", { ...cookieOptions(request), maxAge: REMEMBER_SECONDS });
   return Response.json({ ok: true });
 }
 

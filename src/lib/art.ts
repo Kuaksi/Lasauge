@@ -1,11 +1,12 @@
 import "server-only";
 import { google } from "@ai-sdk/google";
 import { generateImage } from "ai";
-import { hasKey, mockMode } from "./providers";
+import { hasApiKey, mockMode } from "./providers";
 import { PROVIDER_INFO, type ArtKey, type ProviderId, type Settings } from "./protocol";
 import { loadArt, saveArt, saveImage } from "./settings";
 
-export const canDraw = () => mockMode || hasKey("gemini");
+/** Pictures need a real Gemini API key: the Gemini terminal app can't draw. */
+export const canDraw = () => mockMode || hasApiKey("gemini");
 
 const STYLE =
   "Original pixel-art game character in a cozy early-2000s isometric virtual-hotel style: chunky visible pixels, " +

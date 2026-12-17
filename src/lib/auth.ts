@@ -17,12 +17,12 @@ export const SESSION_COOKIE = "trio_session";
 /** Cookies are capped at 400 days by browsers; a remembered device stays in for a year after its last visit. */
 export const REMEMBER_SECONDS = 60 * 60 * 24 * 365;
 export const REMEMBER_COOKIE = "trio_remember";
-export const COOKIE_OPTIONS = {
-  httpOnly: true,
-  secure: process.env.NODE_ENV === "production",
-  sameSite: "lax" as const,
-  path: "/",
-};
+/** Cookies are https-only when the visit is over https. On a home network (http://raspberrypi.local:3000)
+ * they can't be, or the browser would drop them and nobody could log in. */
+export function cookieOptions(request: Request) {
+  const proto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim() || new URL(request.url).protocol.replace(":", "");
+  return { httpOnly: true, secure: proto === "https", sameSite: "lax" as const, path: "/" };
+}
 
 const scrypt = promisify(scryptCb) as (pw: string, salt: Buffer, len: number) => Promise<Buffer>;
 

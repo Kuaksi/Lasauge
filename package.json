@@ -16,6 +16,7 @@
     "@ai-sdk/groq": "^4.0.98",
     "@ai-sdk/mistral": "^4.0.103",
     "@ai-sdk/openai": "^4.0.138",
+    "@ai-sdk/provider": "4.0.42",
     "@ai-sdk/xai": "^5.0.66",
     "ai": "^7.1.10",
     "next": "16.4.6",
